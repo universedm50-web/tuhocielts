@@ -80,6 +80,35 @@
   // UTILITIES
   // =========================================================
 
+  function normalizeText(str) {
+    return String(str || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd')
+      .trim();
+  }
+
+  function scoreSearchMatch(term, meaningVi, wordFamily, rawQuery) {
+    const q = normalizeText(rawQuery);
+    if (!q) return 0;
+
+    const t = normalizeText(term);
+    if (t === q) return 1;
+    if (t.startsWith(q)) return 2;
+    if (t.split(/[\s-]+/).some((part) => part.startsWith(q))) return 3;
+    if (t.includes(q)) return 4;
+
+    const m = normalizeText(meaningVi);
+    if (m.includes(q)) return 5;
+
+    if (Array.isArray(wordFamily) && wordFamily.some((wf) => normalizeText(wf).includes(q))) {
+      return 6;
+    }
+
+    return -1;
+  }
+
   function escapeHtml(str) {
     return String(str ?? '')
       .replace(/&/g, '&amp;')
@@ -507,7 +536,7 @@
   function getFilteredEntries() {
     const q = state.globalSearch.trim().toLowerCase();
 
-    return state.allEntries.filter((entry) => {
+    const matched = state.allEntries.filter((entry) => {
       if (state.topicFilter !== 'all' && !(entry.topics || []).includes(state.topicFilter)) {
         return false;
       }
@@ -549,20 +578,27 @@
         }
       }
       if (q) {
-        const haystack = [
-          entry.word || '',
-          entry.phrase || '',
+        const score = scoreSearchMatch(
+          entry.word || entry.phrase || '',
           entry.meaning_vi || '',
-          ...(entry.word_family || []),
-          ...(entry.topics || []),
-          ...(entry.occurrences || []).map((o) => o.title || ''),
-        ]
-          .join(' ')
-          .toLowerCase();
-        if (!haystack.includes(q)) return false;
+          entry.word_family || [],
+          q
+        );
+        if (score === -1) return false;
       }
       return true;
     });
+
+    if (q) {
+      return matched.sort((a, b) => {
+        const sa = scoreSearchMatch(a.word || a.phrase || '', a.meaning_vi || '', a.word_family || [], q);
+        const sb = scoreSearchMatch(b.word || b.phrase || '', b.meaning_vi || '', b.word_family || [], q);
+        if (sa !== sb) return sa - sb;
+        return compareByCefrThenAlpha(a, b);
+      });
+    }
+
+    return matched;
   }
 
   function renderVocabGrid() {
@@ -1504,24 +1540,35 @@
 
     const container = document.getElementById('passage-tab-content');
 
+    const qSearch = state.globalSearch.trim();
+
     if (state.passageSubTab === 'vocab') {
       if (p.vocab.length === 0) {
         container.innerHTML = '<div class="empty-state"><p>Bài này chưa có mục từ vựng nào.</p></div>';
         return;
       }
       const sortedVocab = [...p.vocab].sort(compareByCefrThenAlpha);
-      const filteredVocab =
+      let filteredVocab =
         state.passageCefrFilter === 'all'
           ? sortedVocab
           : sortedVocab.filter(
               (item) => String(item.cefr || 'B2').toUpperCase() === state.passageCefrFilter
             );
+      if (qSearch) {
+        filteredVocab = filteredVocab
+          .filter((item) => scoreSearchMatch(item.word, item.meaning_vi, item.word_family, qSearch) !== -1)
+          .sort((a, b) => {
+            const sa = scoreSearchMatch(a.word, a.meaning_vi, a.word_family, qSearch);
+            const sb = scoreSearchMatch(b.word, b.meaning_vi, b.word_family, qSearch);
+            return sa !== sb ? sa - sb : compareByCefrThenAlpha(a, b);
+          });
+      }
 
       const cefrBarHtml = renderPassageCefrBar(p.vocab);
       if (filteredVocab.length === 0) {
         container.innerHTML =
           cefrBarHtml +
-          `<div class="empty-state"><p>Không có từ vựng cấp độ <strong>${escapeHtml(state.passageCefrFilter)}</strong> trong bài này.</p></div>`;
+          `<div class="empty-state"><p>Không tìm thấy từ vựng phù hợp trong bài này.</p></div>`;
         return;
       }
 
@@ -1605,18 +1652,27 @@
         return;
       }
       const sortedCollocs = [...p.collocations].sort(compareByCefrThenAlpha);
-      const filteredCollocs =
+      let filteredCollocs =
         state.passageCefrFilter === 'all'
           ? sortedCollocs
           : sortedCollocs.filter(
               (item) => String(item.cefr || 'B2').toUpperCase() === state.passageCefrFilter
             );
+      if (qSearch) {
+        filteredCollocs = filteredCollocs
+          .filter((item) => scoreSearchMatch(item.phrase, item.meaning_vi, [], qSearch) !== -1)
+          .sort((a, b) => {
+            const sa = scoreSearchMatch(a.phrase, a.meaning_vi, [], qSearch);
+            const sb = scoreSearchMatch(b.phrase, b.meaning_vi, [], qSearch);
+            return sa !== sb ? sa - sb : compareByCefrThenAlpha(a, b);
+          });
+      }
 
       const cefrBarHtml = renderPassageCefrBar(p.collocations);
       if (filteredCollocs.length === 0) {
         container.innerHTML =
           cefrBarHtml +
-          `<div class="empty-state"><p>Không có collocation cấp độ <strong>${escapeHtml(state.passageCefrFilter)}</strong> trong bài này.</p></div>`;
+          `<div class="empty-state"><p>Không tìm thấy collocation phù hợp trong bài này.</p></div>`;
         return;
       }
 
@@ -1843,24 +1899,30 @@
       });
     });
 
-    // Global Search
+    // Global Search (live filter on every keystroke across all screens)
     const searchInput = document.getElementById('global-search');
     const clearSearchBtn = document.getElementById('clear-global-search');
+    const applyGlobalSearch = () => {
+      clearSearchBtn.classList.toggle('hidden', !state.globalSearch);
+      if (state.activeScreen === 'topics') {
+        renderVocabGrid();
+      } else if (state.activeScreen === 'paraphrases') {
+        renderParaphrasesScreen();
+      } else if (state.activeScreen === 'cambridge') {
+        if (state.selectedPassageId) renderPassageDetail();
+        else if (!state.selectedBook) renderBooksGrid();
+      }
+    };
+
     searchInput.addEventListener('input', (e) => {
       state.globalSearch = e.target.value;
-      clearSearchBtn.classList.toggle('hidden', !state.globalSearch);
-      if (state.activeScreen === 'topics') renderVocabGrid();
-      else if (state.activeScreen === 'paraphrases') renderParaphrasesScreen();
-      else if (state.activeScreen === 'cambridge' && !state.selectedBook) renderBooksGrid();
+      applyGlobalSearch();
     });
 
     clearSearchBtn.addEventListener('click', () => {
       state.globalSearch = '';
       searchInput.value = '';
-      clearSearchBtn.classList.add('hidden');
-      if (state.activeScreen === 'topics') renderVocabGrid();
-      else if (state.activeScreen === 'paraphrases') renderParaphrasesScreen();
-      else if (state.activeScreen === 'cambridge' && !state.selectedBook) renderBooksGrid();
+      applyGlobalSearch();
       searchInput.focus();
     });
 
