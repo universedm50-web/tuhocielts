@@ -4,6 +4,27 @@ const path = require('path');
 const DATA_DIR = path.join(__dirname, 'data');
 const OUTPUT_FILE = path.join(DATA_DIR, 'db.json');
 
+const FIXED_TOPICS = new Set([
+  'Environment & Nature',
+  'Technology & Innovation',
+  'Education & Learning',
+  'Health & Medicine',
+  'History & Archaeology',
+  'Culture, Art & Language',
+  'Business & Economy',
+  'Work & Career',
+  'Society & Demographics',
+  'Urbanization & Architecture',
+  'Transport & Infrastructure',
+  'Science & Space',
+  'Agriculture & Food',
+  'Media & Communication',
+  'Law, Crime & Governance',
+  'Travel, Leisure & Sports',
+]);
+
+const VALID_CEFR = new Set(['B1', 'B2', 'C1', 'C2']);
+
 function uniqueMerge(arrA = [], arrB = []) {
   const seen = new Set();
   const result = [];
@@ -226,6 +247,112 @@ function buildDatabase() {
   console.log(
     `  - Passages: ${db.stats.total_passages} | Vocab (unique): ${db.stats.total_vocab} | Collocations (unique): ${db.stats.total_collocations} | Paraphrases: ${db.stats.total_paraphrases}`
   );
+
+  runQualityAudit(db);
+}
+
+function runQualityAudit(db) {
+  let warningCount = 0;
+  const warn = (passageId, msg) => {
+    warningCount++;
+    console.warn(`  [WARN][${passageId}] ${msg}`);
+  };
+
+  console.log('\n--- KIỂM ĐỊNH CHẤT LƯỢNG TỰ ĐỘNG ---');
+
+  for (const p of db.passages) {
+    const isReading = String(p.skill || '').toLowerCase() === 'reading';
+    const fullText = (p.passage_text || []).join(' ');
+    const fullTextLower = fullText.toLowerCase();
+
+    // 1. Quantitative KPIs
+    if (isReading && p.vocab.length < 40) {
+      warn(p.id, `Số từ vựng thấp (${p.vocab.length} < 40). Cần kiểm tra xem có bị rút gọn không.`);
+    }
+    if (isReading && p.collocations.length < 20) {
+      warn(p.id, `Số collocations thấp (${p.collocations.length} < 20).`);
+    }
+    if (p.passage_text.length === 0) {
+      warn(p.id, 'Thiếu nội dung bài đọc (passage_text đang trống).');
+    }
+    if (!p.questions || p.questions.length === 0) {
+      warn(p.id, 'Thiếu bộ câu hỏi (questions đang trống).');
+    }
+
+    // 2. Topics & CEFR validation
+    const checkTopics = (arr, label) => {
+      for (const t of arr || []) {
+        if (!FIXED_TOPICS.has(t)) {
+          warn(p.id, `Topic không hợp lệ "${t}" trong ${label}`);
+        }
+      }
+    };
+    checkTopics(p.topics, 'passage.topics');
+
+    for (const v of p.vocab) {
+      checkTopics(v.topics, `vocab:${v.word}`);
+      if (!VALID_CEFR.has(String(v.cefr || '').toUpperCase())) {
+        warn(p.id, `CEFR không hợp lệ "${v.cefr}" ở từ "${v.word}"`);
+      }
+      if (!v.ipa || !v.meaning_vi || !v.context) {
+        warn(p.id, `Thiếu ipa/meaning_vi/context ở từ "${v.word}"`);
+      }
+    }
+
+    for (const c of p.collocations) {
+      checkTopics(c.topics, `collocation:${c.phrase}`);
+      if (!VALID_CEFR.has(String(c.cefr || '').toUpperCase())) {
+        warn(p.id, `CEFR không hợp lệ "${c.cefr}" ở collocation "${c.phrase}"`);
+      }
+    }
+
+    // 3. Paraphrase verbatim matching check (for "Dóng trong bài")
+    if (fullText) {
+      for (const para of p.paraphrases) {
+        checkTopics(para.topics, `paraphrase:${para.question_num}`);
+        const snippet = String(para.in_passage || '').trim().toLowerCase();
+        if (snippet && !fullTextLower.includes(snippet)) {
+          warn(
+            p.id,
+            `Paraphrase ${para.question_num} không khớp nguyên văn passage_text: "${para.in_passage}"`
+          );
+        }
+      }
+    }
+  }
+
+  // 4. Cross-passage shared vocab check
+  if (db.passages.length > 1) {
+    const missedByPassage = new Map();
+    for (const v of db.vocab) {
+      const existingPids = new Set(v.occurrences.map((o) => o.passage_id));
+      const escaped = v.word.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const regex = new RegExp(`\\b${escaped}(?:s|es|ed|ing|d)?\\b`, 'i');
+
+      for (const p of db.passages) {
+        if (existingPids.has(p.id)) continue;
+        const txt = (p.passage_text || []).join(' ');
+        if (txt && regex.test(txt)) {
+          if (!missedByPassage.has(p.id)) missedByPassage.set(p.id, []);
+          missedByPassage.get(p.id).push(v.word);
+        }
+      }
+    }
+
+    for (const [pid, words] of missedByPassage.entries()) {
+      if (words.length > 0) {
+        console.log(
+          `  [INFO][${pid}] Có ${words.length} từ đã xuất hiện ở bài khác & có mặt trong bài này: ${words.slice(0, 12).join(', ')}${words.length > 12 ? '…' : ''}`
+        );
+      }
+    }
+  }
+
+  if (warningCount === 0) {
+    console.log('✓ Tất cả các bài đều ĐẠT 100% tiêu chuẩn chất lượng!');
+  } else {
+    console.log(`! Phát hiện ${warningCount} cảnh báo cần kiểm tra.`);
+  }
 }
 
 buildDatabase();
