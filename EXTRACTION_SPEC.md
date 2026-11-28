@@ -32,9 +32,9 @@ Tài liệu quy chuẩn bắt buộc cho mọi bài Reading / Listening được
   - Câu Multiple Choice (A–D/E): ghi gọn dạng `"Câu dẫn: (A) ... | (B) ... | (C) ... | (D) ..."` hoặc dùng mảng `"options": ["(A) ...", "(B) ..."]`.
   - Danh sách chọn (Headings / Word Box / People): đặt trong `instruction` ngăn cách bằng ` | ` (VD: `(A) ... | (B) ...`).
   - Đáp án `answer` phải được kiểm chứng chính xác 100% theo bài đọc.
-- `vocab`: **45–65 từ vựng B1–C2** (đầy đủ cả B1, B2, C1, C2 từ cả bài đọc lẫn câu hỏi; bỏ A1–A2 và tên riêng), đưa về dạng nguyên thể (**lemma**), đủ trường:
+- `vocab`: trích **TOÀN BỘ** từ vựng B1–C2 có trong cả bài đọc lẫn câu hỏi (không giới hạn trần số lượng, tối thiểu >= 45 từ/bài Reading; đầy đủ cả B1, B2, C1, C2; chỉ bỏ A1–A2 và tên riêng), đưa về dạng nguyên thể (**lemma**), đủ trường:
   `word`, `ipa`, `pos`, `cefr`, `topics`, `meaning_vi`, `word_family`, `found_in` (`"passage"` | `"question"` | `"both"`), `context`.
-- `collocations`: **25–45 cụm collocations học thuật** (trích toàn bộ cụm hay từ cả bài đọc lẫn câu hỏi), đủ trường:
+- `collocations`: trích **TOÀN BỘ** cụm collocations học thuật hay có trong cả bài đọc lẫn câu hỏi (không giới hạn trần số lượng, tối thiểu >= 25 cụm/bài Reading), đủ trường:
   `phrase`, `cefr`, `topics`, `meaning_vi`, `found_in`, `context`.
 - `paraphrases`: đối chiếu đầy đủ **tất cả các câu hỏi có căn cứ trong bài** (trừ câu `NOT GIVEN`), đủ trường:
   `question_num` (VD `"Q1"`), `in_question`, `in_passage`, `topics`.
