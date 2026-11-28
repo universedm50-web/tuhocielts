@@ -1037,18 +1037,35 @@
     }
 
     if (!matchedFocus && state.highlightReaderVocab) {
-      const vocabTerms = (passage.vocab || [])
+      const vocabEntries = (passage.vocab || [])
         .filter((v) => String(v.found_in || 'passage').toLowerCase() !== 'question')
-        .map((v) => String(v.word || '').trim())
-        .filter((w) => w.length >= 3);
+        .map((v) => ({
+          word: String(v.word || '').trim().toLowerCase(),
+          key: canonicalVocabKey(v.word, v.pos),
+        }))
+        .filter((v) => v.word.length >= 3);
 
-      const uniqueTerms = Array.from(new Set(vocabTerms)).sort((a, b) => b.length - a.length);
-      if (uniqueTerms.length > 0) {
-        const escapedTerms = uniqueTerms.map((t) =>
-          escapeHtml(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+      const seenWords = new Set();
+      const uniqueEntries = [];
+      for (const entry of vocabEntries) {
+        if (!seenWords.has(entry.word)) {
+          seenWords.add(entry.word);
+          uniqueEntries.push(entry);
+        }
+      }
+      uniqueEntries.sort((a, b) => b.word.length - a.word.length);
+
+      if (uniqueEntries.length > 0) {
+        const escapedTerms = uniqueEntries.map((e) =>
+          escapeHtml(e.word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
         );
         const regex = new RegExp(`\\b((?:${escapedTerms.join('|')})\\w*)`, 'gi');
-        html = html.replace(regex, '<span class="reader-hl-vocab">$1</span>');
+        html = html.replace(regex, (match) => {
+          const lower = match.toLowerCase();
+          const hit = uniqueEntries.find((e) => lower.startsWith(e.word));
+          if (!hit) return `<span class="reader-hl-vocab">${match}</span>`;
+          return `<span class="reader-hl-vocab" data-jump-vocab="${escapeHtml(hit.key)}" title="Bấm để dóng sang thẻ từ vựng">${match}</span>`;
+        });
       }
     }
 
@@ -1147,6 +1164,46 @@
     const p = state.passagesById.get(state.selectedPassageId);
     if (p) renderPassageReader(p);
     syncLocateButtonsUI();
+  }
+
+  function jumpToVocabCard(vocabKey) {
+    const p = state.passagesById.get(state.selectedPassageId);
+    if (!p) return;
+
+    const targetItem = (p.vocab || []).find(
+      (v) => canonicalVocabKey(v.word, v.pos) === vocabKey
+    );
+    if (!targetItem) return;
+
+    const itemCefr = String(targetItem.cefr || 'B2').toUpperCase();
+    let needsRerender = false;
+    if (state.passageSubTab !== 'vocab') {
+      state.passageSubTab = 'vocab';
+      needsRerender = true;
+    }
+    if (state.passageCefrFilter !== 'all' && state.passageCefrFilter !== itemCefr) {
+      state.passageCefrFilter = 'all';
+      needsRerender = true;
+    }
+    if (needsRerender) {
+      renderPassageDetail();
+    }
+
+    document
+      .querySelectorAll('.entry-card.is-jump-focused')
+      .forEach((el) => el.classList.remove('is-jump-focused'));
+
+    const card = document.querySelector(
+      `.entry-card[data-card-vocab-key="${vocabKey.replace(/"/g, '\\"')}"]`
+    );
+    if (card) {
+      card.classList.add('is-jump-focused');
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      clearTimeout(jumpToVocabCard._timer);
+      jumpToVocabCard._timer = setTimeout(() => {
+        card.classList.remove('is-jump-focused');
+      }, 2800);
+    }
   }
 
   function locateInPassage(query) {
@@ -1414,7 +1471,7 @@
           const canLocate = hasPassageText && foundIn !== 'question';
 
           return `
-            <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}">
+            <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}" data-card-vocab-key="${escapeHtml(key)}">
               <div class="entry-top">
                 <div class="entry-head-left">
                   <div class="entry-title-row">
@@ -1509,7 +1566,7 @@
           const canLocate = hasPassageText && foundIn !== 'question';
 
           return `
-            <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}">
+            <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}" data-card-vocab-key="${escapeHtml(key)}">
               <div class="entry-top">
                 <div class="entry-head-left">
                   <div class="entry-title-row">
@@ -1910,6 +1967,13 @@
       if (toggleAnsBtn) {
         state.showQuestionAnswers = !state.showQuestionAnswers;
         renderPassageDetail();
+        return;
+      }
+
+      const jumpVocabEl = e.target.closest('[data-jump-vocab]');
+      if (jumpVocabEl) {
+        e.stopPropagation();
+        jumpToVocabCard(jumpVocabEl.dataset.jumpVocab);
         return;
       }
 
