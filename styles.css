@@ -2035,12 +2035,57 @@ select {
 
 @media (max-width: 1080px) {
   .passage-workspace.is-split {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: calc(100dvh - var(--header-height) - 20px);
+    min-height: 520px;
   }
 
-  .passage-reader-pane {
+  .passage-workspace.is-split .passage-reader-pane {
     position: static;
-    max-height: 440px;
+    flex: 0 0 42%;
+    min-height: 180px;
+    max-height: none;
+    overflow: hidden;
+  }
+
+  .passage-workspace.is-split .reader-body {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 12px 14px 16px;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .passage-workspace.is-split .passage-knowledge-pane {
+    flex: 1 1 58%;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xs);
+  }
+
+  .passage-workspace.is-split .sub-tabs {
+    position: static;
+    flex-shrink: 0;
+    margin-bottom: 0;
+    padding: 4px 10px 0;
+    background: #fafafa;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .passage-workspace.is-split #passage-tab-content {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 12px;
   }
 }
 
@@ -2227,16 +2272,33 @@ select {
 
 @media (max-width: 680px) {
   .header-inner {
-    padding: 10px 14px;
-    gap: 10px;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  .brand-title {
+    font-size: 13.5px;
+  }
+
+  .stat-label {
+    display: none;
   }
 
   .nav-inner {
-    padding: 0 14px;
+    padding: 0 12px;
   }
 
   .app-main {
-    padding: 16px 14px;
+    padding: 12px 10px;
+  }
+
+  .passage-header-card {
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+
+  .passage-detail-title {
+    font-size: 18px;
   }
 
   .header-right {
