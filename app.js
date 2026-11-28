@@ -1,0 +1,2095 @@
+(() => {
+  'use strict';
+
+  const FIXED_TOPICS = [
+    'Environment & Nature',
+    'Technology & Innovation',
+    'Education & Learning',
+    'Health & Medicine',
+    'History & Archaeology',
+    'Culture, Art & Language',
+    'Business & Economy',
+    'Work & Career',
+    'Society & Demographics',
+    'Urbanization & Architecture',
+    'Transport & Infrastructure',
+    'Science & Space',
+    'Agriculture & Food',
+    'Media & Communication',
+    'Law, Crime & Governance',
+    'Travel, Leisure & Sports',
+  ];
+
+  const STORAGE_KEY = 'ielts_cambridge_kb_progress_v1';
+  const TOTAL_CAMBRIDGE_BOOKS = 21;
+  const PARTS_PER_BOOK = 28; // 4 tests * (3 Reading + 4 Listening)
+  const CEFR_RANK = { B1: 1, B2: 2, C1: 3, C2: 4 };
+
+  function compareByCefrThenAlpha(a, b) {
+    const rankA = CEFR_RANK[String(a.cefr || 'B2').toUpperCase()] || 99;
+    const rankB = CEFR_RANK[String(b.cefr || 'B2').toUpperCase()] || 99;
+    if (rankA !== rankB) return rankA - rankB;
+    const nameA = a.word || a.phrase || '';
+    const nameB = b.word || b.phrase || '';
+    return nameA.localeCompare(nameB, 'en', { sensitivity: 'base' });
+  }
+
+  const state = {
+    db: null,
+    allEntries: [], // merged vocab + collocations for Screen 1
+    passagesById: new Map(),
+    progress: {
+      masteredVocab: new Set(),
+      masteredCollocations: new Set(),
+      completedPassages: new Set(),
+      flaggedVocab: new Set(),
+      flaggedCollocations: new Set(),
+      flaggedQuestions: new Set(),
+    },
+    activeScreen: 'topics', // 'topics' | 'paraphrases' | 'cambridge'
+    globalSearch: '',
+    // Screen 1 filters
+    topicFilter: 'all',
+    typeFilter: 'all',
+    cefrFilter: 'all',
+    foundInFilter: 'all',
+    statusFilter: 'all',
+    freqFilter: 'all',
+    // Screen 2 filters
+    paraTopicFilter: 'all',
+    paraBookFilter: 'all',
+    paraQuickSearch: '',
+    // Screen 3 navigation
+    selectedBook: null,
+    selectedTest: 1,
+    selectedPassageId: null,
+    passageSubTab: 'vocab', // 'vocab' | 'collocations' | 'paraphrases'
+    passageCefrFilter: 'all',
+    showReaderPane: true,
+    highlightReaderVocab: true,
+    readerFocusQuery: '',
+    showQuestionAnswers: false,
+    speechAccent: localStorage.getItem('ielts_kb_accent') || 'en-GB',
+    // Modal state
+    modalPassageId: null,
+  };
+
+  // =========================================================
+  // UTILITIES
+  // =========================================================
+
+  function escapeHtml(str) {
+    return String(str ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function formatPartCode(skill, part) {
+    const numMatch = String(part || '').match(/\d+/);
+    const num = numMatch ? numMatch[0] : '';
+    const prefix = String(skill || '').toLowerCase() === 'listening' ? 'L' : 'R';
+    return `${prefix}${num}`;
+  }
+
+  function formatSourceLabel(occ, questionNum = '') {
+    const partCode = formatPartCode(occ.skill, occ.part);
+    const base = `Cam ${occ.book} • T${occ.test} • ${partCode}`;
+    return questionNum ? `${base} • ${questionNum}` : base;
+  }
+
+  function formatFoundInLabel(foundIn) {
+    const val = String(foundIn || 'passage').toLowerCase();
+    if (val === 'question') return 'Question';
+    if (val === 'both') return 'Both';
+    return 'Passage';
+  }
+
+  function highlightTermInContext(context, term) {
+    const safeContext = escapeHtml(context || '');
+    const cleanTerm = String(term || '').trim();
+    if (!cleanTerm) return safeContext;
+    const escapedTerm = cleanTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = new RegExp(`(${escapedTerm}\\w*)`, 'gi');
+    return safeContext.replace(regex, '<mark>$1</mark>');
+  }
+
+  function canonicalVocabKey(word, pos) {
+    return `${String(word || '').toLowerCase().trim()}_${String(pos || '').toLowerCase().trim()}`;
+  }
+
+  function canonicalCollocKey(phrase) {
+    return String(phrase || '').toLowerCase().trim();
+  }
+
+  function isEntryMastered(type, key) {
+    return type === 'collocation'
+      ? state.progress.masteredCollocations.has(key)
+      : state.progress.masteredVocab.has(key);
+  }
+
+  function isEntryFlagged(type, key) {
+    return type === 'collocation'
+      ? state.progress.flaggedCollocations.has(key)
+      : state.progress.flaggedVocab.has(key);
+  }
+
+  function questionFlagKey(passageId, qNum) {
+    return `${passageId}_${String(qNum || '').toUpperCase().trim()}`;
+  }
+
+  function isQuestionFlagged(passageId, qNum) {
+    return state.progress.flaggedQuestions.has(questionFlagKey(passageId, qNum));
+  }
+
+  function showToast(message) {
+    const el = document.getElementById('toast');
+    el.textContent = message;
+    el.classList.remove('hidden');
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(() => {
+      el.classList.add('hidden');
+    }, 2600);
+  }
+
+  // =========================================================
+  // SPEECH SYNTHESIS (UK / US PRONUNCIATION)
+  // =========================================================
+
+  const SPEAKER_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`;
+
+  function renderSpeakButton(text, label = 'Nghe phát âm') {
+    return `<button type="button" class="speak-btn" data-speak="${escapeHtml(text)}" title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}">${SPEAKER_SVG}</button>`;
+  }
+
+  let cachedVoices = [];
+  function loadVoices() {
+    if (!('speechSynthesis' in window)) return;
+    cachedVoices = window.speechSynthesis.getVoices() || [];
+  }
+  if ('speechSynthesis' in window) {
+    loadVoices();
+    window.speechSynthesis.onvoiceschanged = loadVoices;
+  }
+
+  function pickEnglishVoice(accent) {
+    if (!cachedVoices.length) loadVoices();
+    const target = accent.toLowerCase();
+    const matching = cachedVoices.filter((v) =>
+      String(v.lang || '').toLowerCase().replace('_', '-').startsWith(target)
+    );
+    const pool = matching.length
+      ? matching
+      : cachedVoices.filter((v) => String(v.lang || '').toLowerCase().startsWith('en'));
+
+    if (!pool.length) return null;
+    // Prefer high-quality Google or Microsoft Natural/Online voices
+    return (
+      pool.find((v) => /natural|online|google/i.test(v.name)) ||
+      pool.find((v) => /libby|sonia|ryan|aria|guy|jenny|daniel|samantha/i.test(v.name)) ||
+      pool[0]
+    );
+  }
+
+  function speakText(text, btnEl = null) {
+    if (!('speechSynthesis' in window)) {
+      showToast('Trình duyệt của bạn không hỗ trợ phát âm tự động.');
+      return;
+    }
+    const clean = String(text || '').trim();
+    if (!clean) return;
+
+    window.speechSynthesis.cancel();
+    document.querySelectorAll('.speak-btn.is-speaking').forEach((b) => b.classList.remove('is-speaking'));
+
+    const utter = new SpeechSynthesisUtterance(clean);
+    utter.lang = state.speechAccent;
+    utter.rate = 0.94;
+    const voice = pickEnglishVoice(state.speechAccent);
+    if (voice) utter.voice = voice;
+
+    if (btnEl) {
+      btnEl.classList.add('is-speaking');
+      utter.onend = () => btnEl.classList.remove('is-speaking');
+      utter.onerror = () => btnEl.classList.remove('is-speaking');
+    }
+
+    window.speechSynthesis.speak(utter);
+  }
+
+  function syncAccentUI() {
+    document.querySelectorAll('#accent-toggle .accent-btn').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.accent === state.speechAccent);
+    });
+  }
+
+  // =========================================================
+  // PERSISTENCE (localStorage + Export/Import)
+  // =========================================================
+
+  function loadProgress() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed.masteredVocab)) {
+        state.progress.masteredVocab = new Set(parsed.masteredVocab);
+      }
+      if (Array.isArray(parsed.masteredCollocations)) {
+        state.progress.masteredCollocations = new Set(parsed.masteredCollocations);
+      }
+      if (Array.isArray(parsed.completedPassages)) {
+        state.progress.completedPassages = new Set(parsed.completedPassages);
+      }
+      if (Array.isArray(parsed.flaggedVocab)) {
+        state.progress.flaggedVocab = new Set(parsed.flaggedVocab);
+      }
+      if (Array.isArray(parsed.flaggedCollocations)) {
+        state.progress.flaggedCollocations = new Set(parsed.flaggedCollocations);
+      }
+      if (Array.isArray(parsed.flaggedQuestions)) {
+        state.progress.flaggedQuestions = new Set(parsed.flaggedQuestions);
+      }
+    } catch (err) {
+      console.warn('Không thể đọc tiến độ từ localStorage:', err);
+    }
+  }
+
+  function saveProgress() {
+    const payload = {
+      version: 1,
+      updated_at: new Date().toISOString(),
+      masteredVocab: Array.from(state.progress.masteredVocab),
+      masteredCollocations: Array.from(state.progress.masteredCollocations),
+      completedPassages: Array.from(state.progress.completedPassages),
+      flaggedVocab: Array.from(state.progress.flaggedVocab),
+      flaggedCollocations: Array.from(state.progress.flaggedCollocations),
+      flaggedQuestions: Array.from(state.progress.flaggedQuestions),
+    };
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+    } catch (err) {
+      console.warn('Không thể lưu tiến độ vào localStorage:', err);
+    }
+  }
+
+  function exportProgress() {
+    const payload = {
+      version: 1,
+      exported_at: new Date().toISOString(),
+      masteredVocab: Array.from(state.progress.masteredVocab),
+      masteredCollocations: Array.from(state.progress.masteredCollocations),
+      completedPassages: Array.from(state.progress.completedPassages),
+      flaggedVocab: Array.from(state.progress.flaggedVocab),
+      flaggedCollocations: Array.from(state.progress.flaggedCollocations),
+      flaggedQuestions: Array.from(state.progress.flaggedQuestions),
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], {
+      type: 'application/json',
+    });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    const dateStr = new Date().toISOString().slice(0, 10);
+    a.href = url;
+    a.download = `ielts-kb-progress-${dateStr}.json`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    showToast('Đã xuất file tiến độ JSON thành công.');
+  }
+
+  function importProgressFile(file) {
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = JSON.parse(String(reader.result || '{}'));
+        if (
+          !Array.isArray(parsed.masteredVocab) &&
+          !Array.isArray(parsed.masteredCollocations) &&
+          !Array.isArray(parsed.completedPassages)
+        ) {
+          throw new Error('Định dạng JSON không hợp lệ.');
+        }
+        state.progress.masteredVocab = new Set(parsed.masteredVocab || []);
+        state.progress.masteredCollocations = new Set(parsed.masteredCollocations || []);
+        state.progress.completedPassages = new Set(parsed.completedPassages || []);
+        state.progress.flaggedVocab = new Set(parsed.flaggedVocab || []);
+        state.progress.flaggedCollocations = new Set(parsed.flaggedCollocations || []);
+        state.progress.flaggedQuestions = new Set(parsed.flaggedQuestions || []);
+        saveProgress();
+        renderAll();
+        showToast('Đã nhập tiến độ học thành công!');
+      } catch (err) {
+        showToast(`Lỗi nhập file: ${err.message}`);
+      }
+    };
+    reader.readAsText(file);
+  }
+
+  function toggleMastered(type, key) {
+    const set =
+      type === 'collocation'
+        ? state.progress.masteredCollocations
+        : state.progress.masteredVocab;
+    if (set.has(key)) {
+      set.delete(key);
+    } else {
+      set.add(key);
+    }
+    saveProgress();
+    updateHeaderStats();
+    if (state.activeScreen === 'topics') {
+      renderVocabGrid();
+    } else if (state.activeScreen === 'cambridge' && state.selectedPassageId) {
+      renderPassageDetail();
+    }
+  }
+
+  function toggleFlagged(type, key) {
+    const set =
+      type === 'collocation'
+        ? state.progress.flaggedCollocations
+        : state.progress.flaggedVocab;
+    if (set.has(key)) {
+      set.delete(key);
+    } else {
+      set.add(key);
+    }
+    saveProgress();
+    if (state.activeScreen === 'topics') {
+      renderVocabGrid();
+    } else if (state.activeScreen === 'cambridge' && state.selectedPassageId) {
+      renderPassageDetail();
+    }
+  }
+
+  function toggleQuestionFlagged(passageId, qNum) {
+    const key = questionFlagKey(passageId, qNum);
+    if (state.progress.flaggedQuestions.has(key)) {
+      state.progress.flaggedQuestions.delete(key);
+    } else {
+      state.progress.flaggedQuestions.add(key);
+    }
+    saveProgress();
+    if (state.activeScreen === 'cambridge' && state.selectedPassageId) {
+      renderPassageDetail();
+    }
+  }
+
+  function togglePassageDone(passageId) {
+    if (state.progress.completedPassages.has(passageId)) {
+      state.progress.completedPassages.delete(passageId);
+    } else {
+      state.progress.completedPassages.add(passageId);
+    }
+    saveProgress();
+    updateHeaderStats();
+    renderCambridgeScreen();
+  }
+
+  // =========================================================
+  // HEADER STATS & NAVIGATION
+  // =========================================================
+
+  function updateHeaderStats() {
+    if (!state.db) return;
+    const totalItems = state.allEntries.length;
+    let masteredItems = 0;
+    for (const entry of state.allEntries) {
+      if (isEntryMastered(entry.type, entry.key)) masteredItems++;
+    }
+
+    const totalPassages = state.db.passages.length;
+    let completedPassages = 0;
+    for (const p of state.db.passages) {
+      if (state.progress.completedPassages.has(p.id)) completedPassages++;
+    }
+
+    document.getElementById('stat-vocab-progress').textContent = `${masteredItems} / ${totalItems}`;
+    document.getElementById('stat-passage-progress').textContent = `${completedPassages} / ${totalPassages}`;
+    document.getElementById('nav-count-topics').textContent = String(totalItems);
+    document.getElementById('nav-count-paraphrases').textContent = String(state.db.paraphrases.length);
+    document.getElementById('nav-count-passages').textContent = String(totalPassages);
+  }
+
+  function switchScreen(screenName) {
+    state.activeScreen = screenName;
+    document.querySelectorAll('.nav-tab').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.screen === screenName);
+    });
+    document.querySelectorAll('.screen').forEach((sec) => {
+      sec.classList.toggle('hidden', sec.id !== `screen-${screenName}`);
+    });
+
+    if (screenName === 'topics') {
+      renderTopicsSidebar();
+      renderVocabGrid();
+    } else if (screenName === 'paraphrases') {
+      renderParaphrasesScreen();
+    } else if (screenName === 'cambridge') {
+      renderCambridgeScreen();
+    }
+  }
+
+  function jumpToPassage(passageId, subTab = 'vocab') {
+    const passage = state.passagesById.get(passageId);
+    if (!passage) return;
+    state.selectedBook = passage.book;
+    state.selectedTest = passage.test;
+    state.selectedPassageId = passage.id;
+    state.passageSubTab = subTab;
+    state.passageCefrFilter = 'all';
+    state.readerFocusQuery = '';
+    switchScreen('cambridge');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // =========================================================
+  // SCREEN 1: KHO CHỦ ĐỀ
+  // =========================================================
+
+  function renderTopicsSidebar() {
+    const listEl = document.getElementById('topic-list');
+    const resetBtn = document.getElementById('btn-reset-topic-filters');
+
+    const hasFilters =
+      state.topicFilter !== 'all' ||
+      state.typeFilter !== 'all' ||
+      state.cefrFilter !== 'all' ||
+      state.foundInFilter !== 'all' ||
+      state.statusFilter !== 'all' ||
+      state.freqFilter !== 'all';
+    resetBtn.classList.toggle('hidden', !hasFilters);
+
+    const counts = new Map();
+    FIXED_TOPICS.forEach((t) => counts.set(t, 0));
+    for (const entry of state.allEntries) {
+      for (const topic of entry.topics || []) {
+        if (counts.has(topic)) {
+          counts.set(topic, counts.get(topic) + 1);
+        }
+      }
+    }
+
+    const itemsHtml = [
+      `<li>
+        <button type="button" class="topic-item-btn ${state.topicFilter === 'all' ? 'active' : ''}" data-topic="all">
+          <span>Tất cả chủ đề</span>
+          <span class="topic-count">${state.allEntries.length}</span>
+        </button>
+      </li>`,
+    ];
+
+    for (const topic of FIXED_TOPICS) {
+      const count = counts.get(topic) || 0;
+      const isActive = state.topicFilter === topic;
+      itemsHtml.push(`
+        <li>
+          <button type="button" class="topic-item-btn ${isActive ? 'active' : ''} ${count === 0 ? 'is-empty' : ''}" data-topic="${escapeHtml(topic)}">
+            <span>${escapeHtml(topic)}</span>
+            <span class="topic-count">${count}</span>
+          </button>
+        </li>
+      `);
+    }
+
+    listEl.innerHTML = itemsHtml.join('');
+  }
+
+  function getFilteredEntries() {
+    const q = state.globalSearch.trim().toLowerCase();
+
+    return state.allEntries.filter((entry) => {
+      if (state.topicFilter !== 'all' && !(entry.topics || []).includes(state.topicFilter)) {
+        return false;
+      }
+      if (state.typeFilter !== 'all' && entry.type !== state.typeFilter) {
+        return false;
+      }
+      if (state.cefrFilter !== 'all' && entry.cefr !== state.cefrFilter) {
+        return false;
+      }
+      if (state.foundInFilter !== 'all') {
+        const hasMatch = (entry.occurrences || []).some(
+          (occ) => String(occ.found_in || '').toLowerCase() === state.foundInFilter
+        );
+        if (!hasMatch) return false;
+      }
+      if (state.statusFilter !== 'all') {
+        const mastered = isEntryMastered(entry.type, entry.key);
+        const flagged = isEntryFlagged(entry.type, entry.key);
+        if (state.statusFilter === 'mastered' && !mastered) return false;
+        if (state.statusFilter === 'unmastered' && mastered) return false;
+        if (state.statusFilter === 'flagged' && !flagged) return false;
+      }
+      if (state.freqFilter !== 'all') {
+        const occCount = (entry.occurrences || []).length;
+        if (state.freqFilter === 'eq1' && occCount !== 1) return false;
+        if (state.freqFilter.startsWith('gte')) {
+          const min = Number(state.freqFilter.slice(3));
+          if (occCount < min) return false;
+        }
+      }
+      if (q) {
+        const haystack = [
+          entry.word || '',
+          entry.phrase || '',
+          entry.meaning_vi || '',
+          ...(entry.word_family || []),
+          ...(entry.topics || []),
+          ...(entry.occurrences || []).map((o) => o.title || ''),
+        ]
+          .join(' ')
+          .toLowerCase();
+        if (!haystack.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderVocabGrid() {
+    const gridEl = document.getElementById('vocab-grid');
+    const emptyEl = document.getElementById('vocab-empty');
+    const summaryEl = document.getElementById('topics-result-summary');
+
+    const filtered = getFilteredEntries();
+    summaryEl.textContent = `Hiển thị ${filtered.length} / ${state.allEntries.length} mục`;
+
+    if (filtered.length === 0) {
+      gridEl.innerHTML = '';
+      emptyEl.classList.remove('hidden');
+      return;
+    }
+
+    emptyEl.classList.add('hidden');
+
+    gridEl.innerHTML = filtered
+      .map((entry) => {
+        const mastered = isEntryMastered(entry.type, entry.key);
+        const flagged = isEntryFlagged(entry.type, entry.key);
+        const displayTitle = entry.type === 'collocation' ? entry.phrase : entry.word;
+        const cefr = escapeHtml(entry.cefr || 'B2');
+
+        const wordFamilyHtml =
+          entry.type === 'vocab' && entry.word_family && entry.word_family.length > 0
+            ? `<div class="word-family-row">
+                <span>Family:</span>
+                ${entry.word_family.map((wf) => `<span class="wf-chip">${escapeHtml(wf)}</span>`).join('')}
+              </div>`
+            : '';
+
+        const topicsHtml = (entry.topics || [])
+          .map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`)
+          .join('');
+
+        const sourcesHtml = (entry.occurrences || [])
+          .map(
+            (occ, idx) => `
+            <button
+              type="button"
+              class="source-tag"
+              data-entry-type="${escapeHtml(entry.type)}"
+              data-entry-key="${escapeHtml(entry.key)}"
+              data-occ-index="${idx}"
+              title="Xem câu ngữ cảnh trong ${escapeHtml(occ.title)}"
+            >
+              ${escapeHtml(formatSourceLabel(occ))}
+            </button>`
+          )
+          .join('');
+
+        return `
+          <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}">
+            <div class="entry-top">
+              <div class="entry-head-left">
+                <div class="entry-title-row">
+                  ${renderSpeakButton(displayTitle, `Nghe phát âm "${displayTitle}"`)}
+                  <span class="entry-word">${escapeHtml(displayTitle)}</span>
+                  ${
+                    entry.type === 'vocab' && entry.pos
+                      ? `<span class="entry-pos">(${escapeHtml(entry.pos)})</span>`
+                      : ''
+                  }
+                  ${
+                    entry.type === 'collocation'
+                      ? `<span class="entry-type-pill">Collocation</span>`
+                      : ''
+                  }
+                  ${
+                    (entry.occurrences || []).length >= 2
+                      ? `<span class="freq-badge" title="Xuất hiện ở ${(entry.occurrences || []).length} bài khác nhau">×${(entry.occurrences || []).length} bài</span>`
+                      : ''
+                  }
+                </div>
+                ${entry.ipa ? `<div class="entry-ipa">${escapeHtml(entry.ipa)}</div>` : ''}
+              </div>
+
+              <div class="entry-head-right">
+                <span class="cefr-badge cefr-${cefr}">${cefr}</span>
+                <button
+                  type="button"
+                  class="flag-btn ${flagged ? 'active' : ''}"
+                  data-toggle-flag="1"
+                  data-entry-type="${escapeHtml(entry.type)}"
+                  data-entry-key="${escapeHtml(entry.key)}"
+                  aria-pressed="${flagged}"
+                  title="Đánh dấu lưu ý"
+                >
+                  ${flagged ? '★ Lưu ý' : '☆ Lưu ý'}
+                </button>
+                <button
+                  type="button"
+                  class="master-btn ${mastered ? 'active' : ''}"
+                  data-toggle-master="1"
+                  data-entry-type="${escapeHtml(entry.type)}"
+                  data-entry-key="${escapeHtml(entry.key)}"
+                  aria-pressed="${mastered}"
+                >
+                  <span>${mastered ? '✓ Đã thuộc' : '○ Đã thuộc'}</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="entry-meaning">${escapeHtml(entry.meaning_vi)}</div>
+            ${wordFamilyHtml}
+            <div class="topic-chips-row">${topicsHtml}</div>
+            <div class="entry-sources">${sourcesHtml}</div>
+          </article>
+        `;
+      })
+      .join('');
+  }
+
+  // =========================================================
+  // CONTEXT MODAL
+  // =========================================================
+
+  function openContextModal(entryType, entryKey, occIndex) {
+    const entry = state.allEntries.find((e) => e.type === entryType && e.key === entryKey);
+    if (!entry) return;
+    const occ = (entry.occurrences || [])[occIndex];
+    if (!occ) return;
+
+    const term = entry.type === 'collocation' ? entry.phrase : entry.word;
+    const foundIn = String(occ.found_in || 'passage').toLowerCase();
+
+    state.modalPassageId = occ.passage_id;
+
+    document.getElementById('modal-kicker').textContent = formatSourceLabel(occ);
+    document.getElementById('modal-title').innerHTML = `
+      <span style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        ${renderSpeakButton(term, `Nghe phát âm "${term}"`)}
+        <span>${escapeHtml(term)}</span>
+        ${entry.ipa ? `<span class="entry-ipa" style="margin:0;">${escapeHtml(entry.ipa)}</span>` : ''}
+      </span>
+    `;
+    document.getElementById('modal-meta-row').innerHTML = `
+      <span class="cefr-badge cefr-${escapeHtml(entry.cefr)}">${escapeHtml(entry.cefr)}</span>
+      <span class="found-in-pill found-${escapeHtml(foundIn)}">Vị trí: ${escapeHtml(formatFoundInLabel(foundIn))}</span>
+      <span>Bài: <strong>${escapeHtml(occ.title)}</strong></span>
+    `;
+    document.getElementById('modal-context-text').innerHTML = highlightTermInContext(
+      occ.context,
+      term
+    );
+
+    document.getElementById('context-modal').classList.remove('hidden');
+  }
+
+  function closeContextModal() {
+    document.getElementById('context-modal').classList.add('hidden');
+    state.modalPassageId = null;
+  }
+
+  // =========================================================
+  // SCREEN 2: TỪ ĐIỂN PARAPHRASE
+  // =========================================================
+
+  function populateFrequencyFilter() {
+    const freqSelect = document.getElementById('filter-freq');
+    if (!freqSelect) return;
+    let maxOcc = 3;
+    for (const entry of state.allEntries) {
+      const n = (entry.occurrences || []).length;
+      if (n > maxOcc) maxOcc = n;
+    }
+
+    const countEq1 = state.allEntries.filter((e) => (e.occurrences || []).length === 1).length;
+    const opts = [
+      `<option value="all">Tất cả tần suất</option>`,
+      `<option value="eq1">Đúng 1 bài (${countEq1})</option>`,
+    ];
+
+    for (let k = 2; k <= maxOcc; k++) {
+      const countGte = state.allEntries.filter((e) => (e.occurrences || []).length >= k).length;
+      opts.push(`<option value="gte${k}">Từ ${k} bài trở lên (${countGte})</option>`);
+    }
+
+    freqSelect.innerHTML = opts.join('');
+    freqSelect.value = state.freqFilter;
+  }
+
+  function populateParaphraseFilters() {
+    const topicSelect = document.getElementById('para-filter-topic');
+    topicSelect.innerHTML =
+      '<option value="all">Tất cả 16 chủ đề</option>' +
+      FIXED_TOPICS.map((t) => `<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join('');
+
+    const bookSelect = document.getElementById('para-filter-book');
+    const availableBooks = new Set(state.db.passages.map((p) => p.book));
+    let bookOpts = '<option value="all">Tất cả Cambridge (1–21)</option>';
+    for (let b = 1; b <= TOTAL_CAMBRIDGE_BOOKS; b++) {
+      const suffix = availableBooks.has(b) ? ' (có dữ liệu)' : '';
+      bookOpts += `<option value="${b}">Cambridge ${b}${suffix}</option>`;
+    }
+    bookSelect.innerHTML = bookOpts;
+  }
+
+  function renderParaphrasesScreen() {
+    const tbody = document.getElementById('para-table-body');
+    const emptyEl = document.getElementById('para-empty');
+    const summaryEl = document.getElementById('para-result-summary');
+
+    const qGlobal = state.globalSearch.trim().toLowerCase();
+    const qLocal = state.paraQuickSearch.trim().toLowerCase();
+
+    const filtered = state.db.paraphrases.filter((item) => {
+      if (state.paraTopicFilter !== 'all' && !(item.topics || []).includes(state.paraTopicFilter)) {
+        return false;
+      }
+      if (state.paraBookFilter !== 'all' && String(item.book) !== String(state.paraBookFilter)) {
+        return false;
+      }
+      const haystack = [
+        item.in_question,
+        item.in_passage,
+        item.title,
+        item.question_num,
+        ...(item.topics || []),
+      ]
+        .join(' ')
+        .toLowerCase();
+
+      if (qGlobal && !haystack.includes(qGlobal)) return false;
+      if (qLocal && !haystack.includes(qLocal)) return false;
+      return true;
+    });
+
+    summaryEl.textContent = `Hiển thị ${filtered.length} / ${state.db.paraphrases.length} cặp paraphrase`;
+
+    if (filtered.length === 0) {
+      tbody.innerHTML = '';
+      emptyEl.classList.remove('hidden');
+      return;
+    }
+
+    emptyEl.classList.add('hidden');
+    tbody.innerHTML = filtered
+      .map(
+        (item) => `
+        <tr>
+          <td class="para-question-text">${escapeHtml(item.in_question)}</td>
+          <td class="para-arrow">↔</td>
+          <td class="para-passage-text">${escapeHtml(item.in_passage)}</td>
+          <td>
+            <div class="topic-chips-row">
+              ${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
+            </div>
+          </td>
+          <td>
+            <button
+              type="button"
+              class="source-tag"
+              data-jump-passage="${escapeHtml(item.passage_id)}"
+              data-jump-tab="paraphrases"
+              title="Mở chi tiết bài ${escapeHtml(item.title)}"
+            >
+              ${escapeHtml(formatSourceLabel(item, item.question_num))}
+            </button>
+          </td>
+        </tr>
+      `
+      )
+      .join('');
+  }
+
+  // =========================================================
+  // SCREEN 3: MỤC LỤC CAMBRIDGE (1–21)
+  // =========================================================
+
+  function renderCambridgeScreen() {
+    const booksView = document.getElementById('cam-books-view');
+    const bookDetailView = document.getElementById('cam-book-detail-view');
+    const passageDetailView = document.getElementById('cam-passage-detail-view');
+
+    renderCambridgeBreadcrumb();
+
+    if (state.selectedPassageId) {
+      booksView.classList.add('hidden');
+      bookDetailView.classList.add('hidden');
+      passageDetailView.classList.remove('hidden');
+      renderPassageDetail();
+    } else if (state.selectedBook !== null) {
+      booksView.classList.add('hidden');
+      bookDetailView.classList.remove('hidden');
+      passageDetailView.classList.add('hidden');
+      renderBookDetail();
+    } else {
+      booksView.classList.remove('hidden');
+      bookDetailView.classList.add('hidden');
+      passageDetailView.classList.add('hidden');
+      renderBooksGrid();
+    }
+  }
+
+  function renderCambridgeBreadcrumb() {
+    const bc = document.getElementById('cam-breadcrumb');
+    const parts = [];
+
+    if (state.selectedBook === null && !state.selectedPassageId) {
+      parts.push('<span class="breadcrumb-current">Mục lục Cambridge (1–21)</span>');
+    } else {
+      parts.push(
+        '<button type="button" class="breadcrumb-link" data-bc="books">Mục lục Cambridge (1–21)</button>'
+      );
+      parts.push('<span>/</span>');
+
+      if (!state.selectedPassageId) {
+        parts.push(`<span class="breadcrumb-current">Cambridge ${state.selectedBook}</span>`);
+      } else {
+        const p = state.passagesById.get(state.selectedPassageId);
+        parts.push(
+          `<button type="button" class="breadcrumb-link" data-bc="book">Cambridge ${p.book}</button>`
+        );
+        parts.push('<span>/</span>');
+        parts.push(
+          `<span class="breadcrumb-current">Test ${p.test} • ${escapeHtml(p.part)}: ${escapeHtml(p.title)}</span>`
+        );
+      }
+    }
+
+    bc.innerHTML = parts.join(' ');
+  }
+
+  function renderBooksGrid() {
+    const grid = document.getElementById('cam-books-grid');
+    const q = state.globalSearch.trim().toLowerCase();
+
+    const byBook = new Map();
+    for (const p of state.db.passages) {
+      if (!byBook.has(p.book)) byBook.set(p.book, []);
+      byBook.get(p.book).push(p);
+    }
+
+    const cards = [];
+    for (let b = 1; b <= TOTAL_CAMBRIDGE_BOOKS; b++) {
+      const passages = byBook.get(b) || [];
+      if (q) {
+        const matchBookName = `cambridge ${b}`.includes(q) || `cam ${b}`.includes(q);
+        const matchPassage = passages.some((p) => p.title.toLowerCase().includes(q));
+        if (!matchBookName && !matchPassage) continue;
+      }
+
+      const count = passages.length;
+      const doneCount = passages.filter((p) => state.progress.completedPassages.has(p.id)).length;
+      const pct = count > 0 ? Math.round((doneCount / count) * 100) : 0;
+
+      cards.push(`
+        <button type="button" class="book-card ${count > 0 ? 'has-data' : 'is-empty'}" data-select-book="${b}">
+          <div class="book-card-top">
+            <span class="book-number">Cam ${b}</span>
+            <span class="book-status-dot"></span>
+          </div>
+          <div class="book-count-label">
+            ${count > 0 ? `${count}/${PARTS_PER_BOOK} bài` : 'Chưa có dữ liệu'}
+          </div>
+          <div class="book-progress-bar">
+            <div class="book-progress-fill" style="width: ${pct}%"></div>
+          </div>
+          <div class="book-done-meta">
+            ${count > 0 ? `Hoàn thành: ${doneCount}/${count} bài` : '0/28 bài'}
+          </div>
+        </button>
+      `);
+    }
+
+    grid.innerHTML = cards.join('');
+  }
+
+  function renderBookDetail() {
+    const bookNum = state.selectedBook;
+    const bookPassages = state.db.passages.filter((p) => p.book === bookNum);
+    const doneCount = bookPassages.filter((p) => state.progress.completedPassages.has(p.id)).length;
+
+    document.getElementById('book-detail-title').textContent = `Cambridge IELTS ${bookNum}`;
+    document.getElementById('book-detail-subtitle').textContent =
+      bookPassages.length > 0
+        ? `Hiện có ${bookPassages.length}/${PARTS_PER_BOOK} bài • Đã hoàn thành ${doneCount}/${bookPassages.length} bài`
+        : 'Cuốn này chưa có dữ liệu bài học. Thêm file JSON vào thư mục data/cam' + bookNum + '/ rồi chạy node build.js.';
+
+    document.querySelectorAll('#book-test-tabs .test-tab').forEach((btn) => {
+      btn.classList.toggle('active', Number(btn.dataset.test) === state.selectedTest);
+    });
+
+    const testPassages = bookPassages.filter((p) => p.test === state.selectedTest);
+
+    const findSlot = (skill, partLabel) =>
+      testPassages.find(
+        (p) =>
+          String(p.skill).toLowerCase() === skill &&
+          String(p.part).toLowerCase() === partLabel.toLowerCase()
+      );
+
+    const readingSlots = ['Passage 1', 'Passage 2', 'Passage 3'];
+    const listeningSlots = ['Part 1', 'Part 2', 'Part 3', 'Part 4'];
+
+    const renderSlotCard = (skill, partLabel) => {
+      const p = findSlot(skill, partLabel);
+      if (!p) {
+        return `
+          <div class="part-card is-placeholder">
+            <div class="part-card-top">
+              <span class="part-label">${escapeHtml(partLabel)}</span>
+            </div>
+            <div class="part-stats">Chưa cập nhật dữ liệu</div>
+          </div>
+        `;
+      }
+      const isDone = state.progress.completedPassages.has(p.id);
+      return `
+        <button type="button" class="part-card ${isDone ? 'is-done' : ''}" data-open-passage="${escapeHtml(p.id)}">
+          <div class="part-card-top">
+            <span class="part-label">${escapeHtml(p.part)}</span>
+            ${isDone ? '<span class="part-done-badge">✓ Đã hoàn thành</span>' : ''}
+          </div>
+          <div class="part-title">${escapeHtml(p.title)}</div>
+          <div class="topic-chips-row">
+            ${(p.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
+          </div>
+          <div class="part-stats">
+            ${p.counts.vocab} từ vựng • ${p.counts.collocations} collocations • ${p.counts.paraphrases} paraphrases
+          </div>
+        </button>
+      `;
+    };
+
+    document.getElementById('book-test-content').innerHTML = `
+      <div class="skill-panel">
+        <h2 class="skill-panel-title">📖 Reading (Passages 1–3)</h2>
+        <div class="part-list">
+          ${readingSlots.map((slot) => renderSlotCard('reading', slot)).join('')}
+        </div>
+      </div>
+
+      <div class="skill-panel">
+        <h2 class="skill-panel-title">🎧 Listening (Parts 1–4)</h2>
+        <div class="part-list">
+          ${listeningSlots.map((slot) => renderSlotCard('listening', slot)).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  function buildPassageHighlightHtml(paragraphText, passage, focusQuery = '') {
+    let html = escapeHtml(paragraphText);
+    let matchedFocus = false;
+
+    if (focusQuery) {
+      const candidates = focusQuery
+        .split(/\s*\/\s*/)
+        .map((s) => s.trim())
+        .filter(Boolean);
+
+      for (const cand of candidates) {
+        const safeCand = escapeHtml(cand).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        // Match exact phrase or inflected single word
+        const pattern = cand.includes(' ')
+          ? new RegExp(`(${safeCand})`, 'gi')
+          : new RegExp(`\\b(${safeCand}\\w*)`, 'gi');
+        if (pattern.test(html)) {
+          html = html.replace(pattern, '<mark class="reader-focus-mark">$1</mark>');
+          matchedFocus = true;
+          break;
+        }
+      }
+
+      // Fallback for collocations like "come into one's inheritance" or "beyond one's means"
+      if (!matchedFocus && candidates.length > 0) {
+        const flex = candidates[0]
+          .replace(/one's/gi, "(?:his|her|their|its|my|our|your|\\w+'s)")
+          .replace(/^be\s+/i, '(?:is|are|was|were|been|be)\\s+');
+        if (flex !== candidates[0]) {
+          try {
+            const flexRegex = new RegExp(`(${flex})`, 'gi');
+            if (flexRegex.test(html)) {
+              html = html.replace(flexRegex, '<mark class="reader-focus-mark">$1</mark>');
+              matchedFocus = true;
+            }
+          } catch (_) {
+            // ignore regex error
+          }
+        }
+      }
+    }
+
+    if (!matchedFocus && state.highlightReaderVocab) {
+      const vocabTerms = (passage.vocab || [])
+        .filter((v) => String(v.found_in || 'passage').toLowerCase() !== 'question')
+        .map((v) => String(v.word || '').trim())
+        .filter((w) => w.length >= 3);
+
+      const uniqueTerms = Array.from(new Set(vocabTerms)).sort((a, b) => b.length - a.length);
+      if (uniqueTerms.length > 0) {
+        const escapedTerms = uniqueTerms.map((t) =>
+          escapeHtml(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+        );
+        const regex = new RegExp(`\\b((?:${escapedTerms.join('|')})\\w*)`, 'gi');
+        html = html.replace(regex, '<span class="reader-hl-vocab">$1</span>');
+      }
+    }
+
+    return { html, matchedFocus };
+  }
+
+  function renderPassageReader(passage) {
+    const workspace = document.getElementById('passage-workspace');
+    const readerPane = document.getElementById('passage-reader-pane');
+    const readerBody = document.getElementById('passage-reader-body');
+    const toggleBtn = document.getElementById('btn-toggle-reader');
+    const toggleLabel = document.getElementById('btn-toggle-reader-label');
+    const statusEl = document.getElementById('reader-locate-status');
+    const hlCheckbox = document.getElementById('toggle-reader-highlight');
+
+    const paragraphs = Array.isArray(passage.passage_text) ? passage.passage_text : [];
+    const hasText = paragraphs.length > 0;
+
+    toggleBtn.classList.toggle('hidden', !hasText);
+    hlCheckbox.checked = state.highlightReaderVocab;
+
+    if (!hasText || !state.showReaderPane) {
+      workspace.classList.remove('is-split');
+      readerPane.classList.add('hidden');
+      if (hasText) {
+        toggleLabel.textContent = '📖 Hiện bài đọc';
+      }
+      return;
+    }
+
+    workspace.classList.add('is-split');
+    readerPane.classList.remove('hidden');
+    toggleLabel.textContent = '📖 Ẩn bài đọc';
+
+    let anyMatched = false;
+    const paraHtml = paragraphs
+      .map((para, idx) => {
+        const { html, matchedFocus } = buildPassageHighlightHtml(
+          para,
+          passage,
+          state.readerFocusQuery
+        );
+        if (matchedFocus) anyMatched = true;
+        return `
+          <div class="reader-para ${matchedFocus ? 'is-focused' : ''}" data-para-index="${idx}" ${
+            matchedFocus ? 'data-clear-locate="1" title="Bấm để bỏ dóng"' : ''
+          }>
+            <span class="reader-para-num">P${idx + 1}</span>
+            <p class="reader-para-text">${html}</p>
+          </div>
+        `;
+      })
+      .join('');
+
+    const glossaryHtml =
+      Array.isArray(passage.glossary) && passage.glossary.length > 0
+        ? `<div class="reader-glossary">
+            <div class="reader-glossary-title">Glossary</div>
+            <ul>${passage.glossary.map((g) => `<li>${escapeHtml(g)}</li>`).join('')}</ul>
+          </div>`
+        : '';
+
+    readerBody.innerHTML = paraHtml + glossaryHtml;
+
+    if (state.readerFocusQuery) {
+      if (anyMatched) {
+        statusEl.textContent = `• Đang dóng: "${state.readerFocusQuery.slice(0, 36)}${
+          state.readerFocusQuery.length > 36 ? '…' : ''
+        }"`;
+        const targetEl =
+          readerBody.querySelector('.reader-focus-mark') ||
+          readerBody.querySelector('.reader-para.is-focused');
+        if (targetEl) {
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      } else {
+        statusEl.textContent = '';
+        showToast('Mục này xuất hiện trong phần câu hỏi (không có nguyên văn trong bài đọc).');
+      }
+    } else {
+      statusEl.textContent = '';
+    }
+  }
+
+  function syncLocateButtonsUI() {
+    const activeQuery = state.readerFocusQuery;
+    document.querySelectorAll('[data-locate-text]').forEach((btn) => {
+      const isMatch = Boolean(activeQuery) && btn.dataset.locateText === activeQuery;
+      btn.classList.toggle('is-active', isMatch);
+    });
+  }
+
+  function clearLocateInPassage() {
+    if (!state.readerFocusQuery) return;
+    state.readerFocusQuery = '';
+    const p = state.passagesById.get(state.selectedPassageId);
+    if (p) renderPassageReader(p);
+    syncLocateButtonsUI();
+  }
+
+  function locateInPassage(query) {
+    const p = state.passagesById.get(state.selectedPassageId);
+    if (!p || !Array.isArray(p.passage_text) || p.passage_text.length === 0) return;
+
+    // Clicking the same locate button again toggles focus OFF
+    if (state.readerFocusQuery === query) {
+      clearLocateInPassage();
+      return;
+    }
+
+    state.showReaderPane = true;
+    state.readerFocusQuery = query;
+    renderPassageReader(p);
+    syncLocateButtonsUI();
+  }
+
+  function renderGroupInstructionHtml(instruction) {
+    if (!instruction) return '';
+    // Detect structured lists formatted with " | " and "(A)" or "(i)"
+    if (instruction.includes(' | ')) {
+      const colonIdx = instruction.indexOf(':');
+      const lead = colonIdx !== -1 ? instruction.slice(0, colonIdx + 1).trim() : '';
+      const rest = colonIdx !== -1 ? instruction.slice(colonIdx + 1).trim() : instruction;
+      const parts = rest.split(/\s*\|\s*/).filter(Boolean);
+      if (parts.length >= 2) {
+        return `
+          <div class="q-inst-box">
+            ${lead ? `<p class="q-group-instruction" style="margin:0;">${escapeHtml(lead)}</p>` : ''}
+            <div class="q-inst-grid">
+              ${parts
+                .map((part) => {
+                  const m = part.match(/^\(([A-Za-z]+)\)\s*(.*)$/);
+                  if (m) {
+                    return `<div class="q-inst-chip"><span class="q-inst-key">${escapeHtml(m[1])}.</span><span>${escapeHtml(m[2])}</span></div>`;
+                  }
+                  return `<div class="q-inst-chip"><span>${escapeHtml(part)}</span></div>`;
+                })
+                .join('')}
+            </div>
+          </div>
+        `;
+      }
+    }
+    return `<p class="q-group-instruction">${escapeHtml(instruction)}</p>`;
+  }
+
+  function renderQuestionBodyHtml(qi, showAnswer) {
+    const rawText = String(qi.text || '');
+    const answerNorm = String(qi.answer || '').trim().toUpperCase();
+
+    // Case 1: Explicit options array in JSON
+    if (Array.isArray(qi.options) && qi.options.length > 0) {
+      return `
+        <div class="q-item-content">
+          <div class="q-stem">${escapeHtml(rawText)}</div>
+          <ul class="q-options-list">
+            ${qi.options
+              .map((opt) => {
+                const m = String(opt).match(/^\(?([A-E])\)?[.)]?\s*(.*)$/);
+                const letter = m ? m[1] : '';
+                const body = m ? m[2] : opt;
+                const isCorrect = showAnswer && letter && answerNorm === letter;
+                return `
+                  <li class="q-option-item ${isCorrect ? 'is-correct' : ''}">
+                    ${letter ? `<span class="q-option-letter">${escapeHtml(letter)}</span>` : ''}
+                    <span>${escapeHtml(body)}</span>
+                  </li>
+                `;
+              })
+              .join('')}
+          </ul>
+        </div>
+      `;
+    }
+
+    // Case 2: Inline multiple-choice options separated by " | " like "(A) ... | (B) ... | (C) ..."
+    if (/\([A-E]\)\s/.test(rawText) && rawText.includes(' | ')) {
+      const firstOptIdx = rawText.search(/\([A-E]\)\s/);
+      const stem = rawText.slice(0, firstOptIdx).trim();
+      const optsPart = rawText.slice(firstOptIdx).trim();
+      const parts = optsPart.split(/\s*\|\s*/).filter(Boolean);
+
+      return `
+        <div class="q-item-content">
+          ${stem ? `<div class="q-stem">${escapeHtml(stem)}</div>` : ''}
+          <ul class="q-options-list">
+            ${parts
+              .map((part) => {
+                const m = part.match(/^\(([A-E])\)\s*(.*)$/);
+                const letter = m ? m[1] : '';
+                const body = m ? m[2] : part;
+                const isCorrect = showAnswer && letter && answerNorm === letter;
+                return `
+                  <li class="q-option-item ${isCorrect ? 'is-correct' : ''}">
+                    ${letter ? `<span class="q-option-letter">${escapeHtml(letter)}</span>` : ''}
+                    <span>${escapeHtml(body)}</span>
+                  </li>
+                `;
+              })
+              .join('')}
+          </ul>
+        </div>
+      `;
+    }
+
+    return `<div class="q-item-content"><span>${escapeHtml(rawText)}</span></div>`;
+  }
+
+  function renderPassageCefrBar(items) {
+    const counts = { B1: 0, B2: 0, C1: 0, C2: 0 };
+    for (const item of items) {
+      const lvl = String(item.cefr || 'B2').toUpperCase();
+      if (counts[lvl] !== undefined) counts[lvl]++;
+    }
+    const levels = ['all', 'B1', 'B2', 'C1', 'C2'];
+    return `
+      <div class="passage-cefr-bar">
+        <div class="filter-group">
+          <span class="filter-label">Lọc CEFR:</span>
+          <div class="segmented">
+            ${levels
+              .map((lvl) => {
+                const label = lvl === 'all' ? `Tất cả (${items.length})` : `${lvl} (${counts[lvl]})`;
+                const active = state.passageCefrFilter === lvl ? 'active' : '';
+                return `<button type="button" class="seg-btn ${active}" data-passage-cefr="${lvl}" data-value="${lvl}">${label}</button>`;
+              })
+              .join('')}
+          </div>
+        </div>
+        <span class="results-meta" style="margin:0;">Sắp xếp: B1 → C2</span>
+      </div>
+    `;
+  }
+
+  function renderPassageMetaSelectors(p) {
+    const bookCounts = new Map();
+    for (const item of state.db.passages) {
+      bookCounts.set(item.book, (bookCounts.get(item.book) || 0) + 1);
+    }
+
+    let bookOpts = '';
+    for (let b = 1; b <= TOTAL_CAMBRIDGE_BOOKS; b++) {
+      const cnt = bookCounts.get(b) || 0;
+      const selected = b === p.book ? 'selected' : '';
+      const disabled = cnt === 0 ? 'disabled' : '';
+      const label = cnt > 0 ? `Cam ${b} (${cnt} bài)` : `Cam ${b} (trống)`;
+      bookOpts += `<option value="${b}" ${selected} ${disabled}>${label}</option>`;
+    }
+
+    const bookPassages = state.db.passages.filter((item) => item.book === p.book);
+    let testOpts = '';
+    for (let t = 1; t <= 4; t++) {
+      const cnt = bookPassages.filter((item) => item.test === t).length;
+      const selected = t === p.test ? 'selected' : '';
+      const disabled = cnt === 0 ? 'disabled' : '';
+      const label = cnt > 0 ? `Test ${t} (${cnt} bài)` : `Test ${t} (trống)`;
+      testOpts += `<option value="${t}" ${selected} ${disabled}>${label}</option>`;
+    }
+
+    const testPassages = bookPassages.filter((item) => item.test === p.test);
+    const allSlots = [
+      { skill: 'reading', part: 'Passage 1', label: 'Reading • Passage 1' },
+      { skill: 'reading', part: 'Passage 2', label: 'Reading • Passage 2' },
+      { skill: 'reading', part: 'Passage 3', label: 'Reading • Passage 3' },
+      { skill: 'listening', part: 'Part 1', label: 'Listening • Part 1' },
+      { skill: 'listening', part: 'Part 2', label: 'Listening • Part 2' },
+      { skill: 'listening', part: 'Part 3', label: 'Listening • Part 3' },
+      { skill: 'listening', part: 'Part 4', label: 'Listening • Part 4' },
+    ];
+
+    const partOpts = allSlots
+      .map((slot) => {
+        const found = testPassages.find(
+          (item) =>
+            String(item.skill).toLowerCase() === slot.skill &&
+            String(item.part).toLowerCase() === slot.part.toLowerCase()
+        );
+        if (found) {
+          const selected = found.id === p.id ? 'selected' : '';
+          return `<option value="${escapeHtml(found.id)}" ${selected}>${escapeHtml(slot.label)} — ${escapeHtml(found.title)}</option>`;
+        }
+        return `<option value="" disabled>${escapeHtml(slot.label)} (chưa có)</option>`;
+      })
+      .join('');
+
+    return `
+      <select id="jump-book" class="meta-select" aria-label="Chọn cuốn Cambridge">${bookOpts}</select>
+      <select id="jump-test" class="meta-select" aria-label="Chọn Test">${testOpts}</select>
+      <select id="jump-part" class="meta-select" aria-label="Chọn Reading Passage hoặc Listening Part">${partOpts}</select>
+    `;
+  }
+
+  function renderPassageDetail() {
+    const p = state.passagesById.get(state.selectedPassageId);
+    if (!p) return;
+
+    const isDone = state.progress.completedPassages.has(p.id);
+    const hasPassageText = Array.isArray(p.passage_text) && p.passage_text.length > 0;
+
+    document.getElementById('passage-meta-badges').innerHTML = renderPassageMetaSelectors(p);
+
+    document.getElementById('passage-detail-title').textContent = p.title;
+    document.getElementById('passage-detail-topics').innerHTML = (p.topics || [])
+      .map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`)
+      .join('');
+
+    const sourceLink = document.getElementById('passage-source-link');
+    if (p.source_url) {
+      sourceLink.href = p.source_url;
+      sourceLink.classList.remove('hidden');
+    } else {
+      sourceLink.classList.add('hidden');
+    }
+
+    const doneBtn = document.getElementById('btn-toggle-passage-done');
+    doneBtn.classList.toggle('is-done', isDone);
+    document.getElementById('btn-passage-done-label').textContent = isDone
+      ? 'Đã hoàn thành bài'
+      : 'Đánh dấu đã hoàn thành bài';
+
+    renderPassageReader(p);
+
+    document.getElementById('p-tab-count-vocab').textContent = String(p.vocab.length);
+    document.getElementById('p-tab-count-collocations').textContent = String(p.collocations.length);
+    document.getElementById('p-tab-count-paraphrases').textContent = String(p.paraphrases.length);
+
+    document.querySelectorAll('#passage-sub-tabs .sub-tab').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.tab === state.passageSubTab);
+    });
+
+    const container = document.getElementById('passage-tab-content');
+
+    if (state.passageSubTab === 'vocab') {
+      if (p.vocab.length === 0) {
+        container.innerHTML = '<div class="empty-state"><p>Bài này chưa có mục từ vựng nào.</p></div>';
+        return;
+      }
+      const sortedVocab = [...p.vocab].sort(compareByCefrThenAlpha);
+      const filteredVocab =
+        state.passageCefrFilter === 'all'
+          ? sortedVocab
+          : sortedVocab.filter(
+              (item) => String(item.cefr || 'B2').toUpperCase() === state.passageCefrFilter
+            );
+
+      const cefrBarHtml = renderPassageCefrBar(p.vocab);
+      if (filteredVocab.length === 0) {
+        container.innerHTML =
+          cefrBarHtml +
+          `<div class="empty-state"><p>Không có từ vựng cấp độ <strong>${escapeHtml(state.passageCefrFilter)}</strong> trong bài này.</p></div>`;
+        return;
+      }
+
+      container.innerHTML =
+        cefrBarHtml +
+        `<div class="vocab-grid">${filteredVocab
+        .map((item) => {
+          const key = canonicalVocabKey(item.word, item.pos);
+          const mastered = isEntryMastered('vocab', key);
+          const flagged = isEntryFlagged('vocab', key);
+          const cefr = escapeHtml((item.cefr || 'B2').toUpperCase());
+          const foundIn = String(item.found_in || 'passage').toLowerCase();
+          const canLocate = hasPassageText && foundIn !== 'question';
+
+          return `
+            <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}">
+              <div class="entry-top">
+                <div class="entry-head-left">
+                  <div class="entry-title-row">
+                    ${renderSpeakButton(item.word, `Nghe phát âm "${item.word}"`)}
+                    <span class="entry-word">${escapeHtml(item.word)}</span>
+                    ${item.pos ? `<span class="entry-pos">(${escapeHtml(item.pos)})</span>` : ''}
+                  </div>
+                  ${item.ipa ? `<div class="entry-ipa">${escapeHtml(item.ipa)}</div>` : ''}
+                </div>
+                <div class="entry-head-right">
+                  <span class="cefr-badge cefr-${cefr}">${cefr}</span>
+                  <button
+                    type="button"
+                    class="flag-btn ${flagged ? 'active' : ''}"
+                    data-toggle-flag="1"
+                    data-entry-type="vocab"
+                    data-entry-key="${escapeHtml(key)}"
+                    title="Đánh dấu lưu ý"
+                  >
+                    ${flagged ? '★ Lưu ý' : '☆ Lưu ý'}
+                  </button>
+                  <button
+                    type="button"
+                    class="master-btn ${mastered ? 'active' : ''}"
+                    data-toggle-master="1"
+                    data-entry-type="vocab"
+                    data-entry-key="${escapeHtml(key)}"
+                  >
+                    ${mastered ? '✓ Đã thuộc' : '○ Đã thuộc'}
+                  </button>
+                </div>
+              </div>
+              <div class="entry-meaning">${escapeHtml(item.meaning_vi)}</div>
+              ${
+                item.word_family && item.word_family.length > 0
+                  ? `<div class="word-family-row">
+                      <span>Family:</span>
+                      ${item.word_family.map((wf) => `<span class="wf-chip">${escapeHtml(wf)}</span>`).join('')}
+                    </div>`
+                  : ''
+              }
+              <div class="entry-card-footer">
+                <div class="topic-chips-row">
+                  <span class="found-in-pill found-${escapeHtml(foundIn)}">${escapeHtml(formatFoundInLabel(foundIn))}</span>
+                  ${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
+                </div>
+                ${
+                  canLocate
+                    ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(item.word)}" title="Tìm và tô sáng từ này trong bài đọc">📍 Dóng trong bài</button>`
+                    : ''
+                }
+              </div>
+              ${
+                item.context
+                  ? `<blockquote class="entry-context-inline">${highlightTermInContext(item.context, item.word)}</blockquote>`
+                  : ''
+              }
+            </article>
+          `;
+        })
+        .join('')}</div>`;
+    } else if (state.passageSubTab === 'collocations') {
+      if (p.collocations.length === 0) {
+        container.innerHTML = '<div class="empty-state"><p>Bài này chưa có collocation nào.</p></div>';
+        return;
+      }
+      const sortedCollocs = [...p.collocations].sort(compareByCefrThenAlpha);
+      const filteredCollocs =
+        state.passageCefrFilter === 'all'
+          ? sortedCollocs
+          : sortedCollocs.filter(
+              (item) => String(item.cefr || 'B2').toUpperCase() === state.passageCefrFilter
+            );
+
+      const cefrBarHtml = renderPassageCefrBar(p.collocations);
+      if (filteredCollocs.length === 0) {
+        container.innerHTML =
+          cefrBarHtml +
+          `<div class="empty-state"><p>Không có collocation cấp độ <strong>${escapeHtml(state.passageCefrFilter)}</strong> trong bài này.</p></div>`;
+        return;
+      }
+
+      container.innerHTML =
+        cefrBarHtml +
+        `<div class="vocab-grid">${filteredCollocs
+        .map((item) => {
+          const key = canonicalCollocKey(item.phrase);
+          const mastered = isEntryMastered('collocation', key);
+          const flagged = isEntryFlagged('collocation', key);
+          const cefr = escapeHtml((item.cefr || 'B2').toUpperCase());
+          const foundIn = String(item.found_in || 'passage').toLowerCase();
+          const canLocate = hasPassageText && foundIn !== 'question';
+
+          return `
+            <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}">
+              <div class="entry-top">
+                <div class="entry-head-left">
+                  <div class="entry-title-row">
+                    ${renderSpeakButton(item.phrase, `Nghe phát âm "${item.phrase}"`)}
+                    <span class="entry-word">${escapeHtml(item.phrase)}</span>
+                    <span class="entry-type-pill">Collocation</span>
+                  </div>
+                </div>
+                <div class="entry-head-right">
+                  <span class="cefr-badge cefr-${cefr}">${cefr}</span>
+                  <button
+                    type="button"
+                    class="flag-btn ${flagged ? 'active' : ''}"
+                    data-toggle-flag="1"
+                    data-entry-type="collocation"
+                    data-entry-key="${escapeHtml(key)}"
+                    title="Đánh dấu lưu ý"
+                  >
+                    ${flagged ? '★ Lưu ý' : '☆ Lưu ý'}
+                  </button>
+                  <button
+                    type="button"
+                    class="master-btn ${mastered ? 'active' : ''}"
+                    data-toggle-master="1"
+                    data-entry-type="collocation"
+                    data-entry-key="${escapeHtml(key)}"
+                  >
+                    ${mastered ? '✓ Đã thuộc' : '○ Đã thuộc'}
+                  </button>
+                </div>
+              </div>
+              <div class="entry-meaning">${escapeHtml(item.meaning_vi)}</div>
+              <div class="entry-card-footer">
+                <div class="topic-chips-row">
+                  <span class="found-in-pill found-${escapeHtml(foundIn)}">${escapeHtml(formatFoundInLabel(foundIn))}</span>
+                  ${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
+                </div>
+                ${
+                  canLocate
+                    ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(item.phrase)}" title="Tìm và tô sáng cụm này trong bài đọc">📍 Dóng trong bài</button>`
+                    : ''
+                }
+              </div>
+              ${
+                item.context
+                  ? `<blockquote class="entry-context-inline">${highlightTermInContext(item.context, item.phrase)}</blockquote>`
+                  : ''
+              }
+            </article>
+          `;
+        })
+        .join('')}</div>`;
+    } else {
+      const qGroups = Array.isArray(p.questions) ? p.questions : [];
+      const qMap = new Map();
+      for (const grp of qGroups) {
+        for (const qi of grp.items || []) {
+          qMap.set(String(qi.num || '').toUpperCase(), qi);
+        }
+      }
+
+      const questionsHtml =
+        qGroups.length > 0
+          ? `
+            <div class="questions-card">
+              <div class="questions-card-header">
+                <span class="questions-card-title">📝 Bộ câu hỏi của bài</span>
+                <button type="button" class="btn btn-ghost btn-sm" data-toggle-answers="1">
+                  ${state.showQuestionAnswers ? '🙈 Ẩn đáp án' : '👁️ Hiện đáp án'}
+                </button>
+              </div>
+              <div class="questions-card-body">
+                ${qGroups
+                  .map(
+                    (grp) => `
+                  <div class="q-group">
+                    <h3 class="q-group-title">${escapeHtml(grp.group)}</h3>
+                    ${renderGroupInstructionHtml(grp.instruction)}
+                    <ul class="q-items-list">
+                      ${(grp.items || [])
+                        .map((qi) => {
+                          const qFlagged = isQuestionFlagged(p.id, qi.num);
+                          return `
+                        <li class="q-item-row ${qFlagged ? 'is-flagged' : ''}">
+                          <div class="q-item-main">
+                            <span class="q-num-badge">${escapeHtml(qi.num)}</span>
+                            ${renderQuestionBodyHtml(qi, state.showQuestionAnswers)}
+                          </div>
+                          <div class="q-item-actions">
+                            ${
+                              state.showQuestionAnswers && qi.answer
+                                ? `<span class="q-answer-pill">${escapeHtml(qi.answer)}</span>`
+                                : ''
+                            }
+                            <button
+                              type="button"
+                              class="flag-btn flag-btn-xs ${qFlagged ? 'active' : ''}"
+                              data-toggle-q-flag="1"
+                              data-passage-id="${escapeHtml(p.id)}"
+                              data-q-num="${escapeHtml(qi.num)}"
+                              title="Đánh dấu lưu ý câu hỏi này"
+                            >
+                              ${qFlagged ? '★ Lưu ý' : '☆ Lưu ý'}
+                            </button>
+                          </div>
+                        </li>
+                      `;
+                        })
+                        .join('')}
+                    </ul>
+                  </div>
+                `
+                  )
+                  .join('')}
+              </div>
+            </div>
+          `
+          : '';
+
+      if (p.paraphrases.length === 0 && !questionsHtml) {
+        container.innerHTML = '<div class="empty-state"><p>Bài này chưa có cặp paraphrase nào.</p></div>';
+        return;
+      }
+
+      const paraTableHtml =
+        p.paraphrases.length > 0
+          ? `
+            <div class="table-card">
+              <div class="table-scroll">
+                <table class="para-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 10%">Câu</th>
+                      <th style="width: 34%">Trong câu hỏi</th>
+                      <th style="width: 4%" class="text-center"></th>
+                      <th style="width: 38%">Trong bài</th>
+                      ${hasPassageText ? '<th style="width: 14%">Dóng bài</th>' : '<th style="width: 14%">Chủ đề</th>'}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${p.paraphrases
+                      .map((item) => {
+                        const matchedQ = qMap.get(String(item.question_num || '').toUpperCase());
+                        const qFlagged = isQuestionFlagged(p.id, item.question_num);
+                        return `
+                      <tr class="${qFlagged ? 'is-flagged' : ''}">
+                        <td><span class="meta-pill">${escapeHtml(item.question_num || '—')}</span></td>
+                        <td class="para-question-text">
+                          <div>${escapeHtml(item.in_question)}</div>
+                          ${
+                            matchedQ
+                              ? `<div class="para-full-question">Câu hỏi: ${escapeHtml(
+                                  String(matchedQ.text || '').replace(/\s*\(A\)\s[\s\S]*$/, '').trim() ||
+                                    matchedQ.text
+                                )}</div>`
+                              : ''
+                          }
+                        </td>
+                        <td class="para-arrow">↔</td>
+                        <td class="para-passage-text">${escapeHtml(item.in_passage)}</td>
+                        <td>
+                          ${
+                            hasPassageText
+                              ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(item.in_passage)}" title="Dóng đoạn này trong bài đọc">📍 Dóng</button>`
+                              : `<div class="topic-chips-row">${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}</div>`
+                          }
+                        </td>
+                      </tr>
+                    `;
+                      })
+                      .join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          `
+          : '';
+
+      container.innerHTML = questionsHtml + paraTableHtml;
+    }
+    syncLocateButtonsUI();
+  }
+
+  function renderAll() {
+    updateHeaderStats();
+    switchScreen(state.activeScreen);
+  }
+
+  // =========================================================
+  // EVENT BINDINGS
+  // =========================================================
+
+  function bindEvents() {
+    // Brand click -> Home
+    document.getElementById('brand-home').addEventListener('click', () => {
+      switchScreen('topics');
+    });
+
+    // Primary Nav tabs
+    document.querySelectorAll('.nav-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.screen;
+        if (target === 'cambridge' && state.activeScreen === 'cambridge') {
+          state.selectedBook = null;
+          state.selectedPassageId = null;
+        }
+        switchScreen(target);
+      });
+    });
+
+    // Global Search
+    const searchInput = document.getElementById('global-search');
+    const clearSearchBtn = document.getElementById('clear-global-search');
+    searchInput.addEventListener('input', (e) => {
+      state.globalSearch = e.target.value;
+      clearSearchBtn.classList.toggle('hidden', !state.globalSearch);
+      if (state.activeScreen === 'topics') renderVocabGrid();
+      else if (state.activeScreen === 'paraphrases') renderParaphrasesScreen();
+      else if (state.activeScreen === 'cambridge' && !state.selectedBook) renderBooksGrid();
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+      state.globalSearch = '';
+      searchInput.value = '';
+      clearSearchBtn.classList.add('hidden');
+      if (state.activeScreen === 'topics') renderVocabGrid();
+      else if (state.activeScreen === 'paraphrases') renderParaphrasesScreen();
+      else if (state.activeScreen === 'cambridge' && !state.selectedBook) renderBooksGrid();
+      searchInput.focus();
+    });
+
+    // Accent toggle (UK / US)
+    document.getElementById('accent-toggle').addEventListener('click', (e) => {
+      const btn = e.target.closest('.accent-btn');
+      if (!btn) return;
+      state.speechAccent = btn.dataset.accent;
+      localStorage.setItem('ielts_kb_accent', state.speechAccent);
+      syncAccentUI();
+      showToast(`Đã chuyển giọng phát âm sang ${state.speechAccent === 'en-GB' ? 'Anh - Anh (UK)' : 'Anh - Mỹ (US)'}.`);
+    });
+
+    // Delegated speech button clicks (works across screens & modal)
+    document.addEventListener('click', (e) => {
+      const speakBtn = e.target.closest('[data-speak]');
+      if (!speakBtn) return;
+      e.stopPropagation();
+      speakText(speakBtn.dataset.speak, speakBtn);
+    });
+
+    // Export / Import
+    document.getElementById('btn-export').addEventListener('click', exportProgress);
+    const importInput = document.getElementById('import-file-input');
+    document.getElementById('btn-import').addEventListener('click', () => importInput.click());
+    importInput.addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      importProgressFile(file);
+      importInput.value = '';
+    });
+
+    // Screen 1: Topic sidebar clicks
+    document.getElementById('topic-list').addEventListener('click', (e) => {
+      const btn = e.target.closest('.topic-item-btn');
+      if (!btn) return;
+      state.topicFilter = btn.dataset.topic;
+      renderTopicsSidebar();
+      renderVocabGrid();
+    });
+
+    const syncSelectFilterColors = () => {
+      const foundEl = document.getElementById('filter-found-in');
+      const statusEl = document.getElementById('filter-status');
+      const freqEl = document.getElementById('filter-freq');
+      foundEl.dataset.activeValue = state.foundInFilter;
+      foundEl.classList.toggle('filter-active', state.foundInFilter !== 'all');
+      statusEl.dataset.activeValue = state.statusFilter;
+      statusEl.classList.toggle('filter-active', state.statusFilter !== 'all');
+      freqEl.dataset.activeValue = state.freqFilter;
+      freqEl.classList.toggle('filter-active', state.freqFilter !== 'all');
+    };
+
+    document.getElementById('btn-reset-topic-filters').addEventListener('click', () => {
+      state.topicFilter = 'all';
+      state.typeFilter = 'all';
+      state.cefrFilter = 'all';
+      state.foundInFilter = 'all';
+      state.statusFilter = 'all';
+      state.freqFilter = 'all';
+      document.querySelectorAll('#filter-type .seg-btn').forEach((b) =>
+        b.classList.toggle('active', b.dataset.value === 'all')
+      );
+      document.querySelectorAll('#filter-cefr .seg-btn').forEach((b) =>
+        b.classList.toggle('active', b.dataset.value === 'all')
+      );
+      document.getElementById('filter-found-in').value = 'all';
+      document.getElementById('filter-status').value = 'all';
+      document.getElementById('filter-freq').value = 'all';
+      syncSelectFilterColors();
+      renderTopicsSidebar();
+      renderVocabGrid();
+    });
+
+    // Screen 1: Segmented filters
+    document.getElementById('filter-type').addEventListener('click', (e) => {
+      const btn = e.target.closest('.seg-btn');
+      if (!btn) return;
+      state.typeFilter = btn.dataset.value;
+      document.querySelectorAll('#filter-type .seg-btn').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderTopicsSidebar();
+      renderVocabGrid();
+    });
+
+    document.getElementById('filter-cefr').addEventListener('click', (e) => {
+      const btn = e.target.closest('.seg-btn');
+      if (!btn) return;
+      state.cefrFilter = btn.dataset.value;
+      document.querySelectorAll('#filter-cefr .seg-btn').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderTopicsSidebar();
+      renderVocabGrid();
+    });
+
+    document.getElementById('filter-found-in').addEventListener('change', (e) => {
+      state.foundInFilter = e.target.value;
+      syncSelectFilterColors();
+      renderTopicsSidebar();
+      renderVocabGrid();
+    });
+
+    document.getElementById('filter-status').addEventListener('change', (e) => {
+      state.statusFilter = e.target.value;
+      syncSelectFilterColors();
+      renderTopicsSidebar();
+      renderVocabGrid();
+    });
+
+    document.getElementById('filter-freq').addEventListener('change', (e) => {
+      state.freqFilter = e.target.value;
+      syncSelectFilterColors();
+      renderTopicsSidebar();
+      renderVocabGrid();
+    });
+
+    // Delegated clicks inside main (Master toggle, Source tag modal, Jump to passage)
+    document.querySelector('.app-main').addEventListener('click', (e) => {
+      const masterBtn = e.target.closest('[data-toggle-master]');
+      if (masterBtn) {
+        toggleMastered(masterBtn.dataset.entryType, masterBtn.dataset.entryKey);
+        return;
+      }
+
+      const flagBtn = e.target.closest('[data-toggle-flag]');
+      if (flagBtn) {
+        toggleFlagged(flagBtn.dataset.entryType, flagBtn.dataset.entryKey);
+        return;
+      }
+
+      const qFlagBtn = e.target.closest('[data-toggle-q-flag]');
+      if (qFlagBtn) {
+        toggleQuestionFlagged(qFlagBtn.dataset.passageId, qFlagBtn.dataset.qNum);
+        return;
+      }
+
+      const sourceBtn = e.target.closest('.source-tag[data-entry-key]');
+      if (sourceBtn) {
+        openContextModal(
+          sourceBtn.dataset.entryType,
+          sourceBtn.dataset.entryKey,
+          Number(sourceBtn.dataset.occIndex)
+        );
+        return;
+      }
+
+      const jumpBtn = e.target.closest('[data-jump-passage]');
+      if (jumpBtn) {
+        jumpToPassage(jumpBtn.dataset.jumpPassage, jumpBtn.dataset.jumpTab || 'vocab');
+        return;
+      }
+
+      const bookCard = e.target.closest('[data-select-book]');
+      if (bookCard) {
+        state.selectedBook = Number(bookCard.dataset.selectBook);
+        state.selectedTest = 1;
+        state.selectedPassageId = null;
+        renderCambridgeScreen();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+
+      const passageCefrBtn = e.target.closest('[data-passage-cefr]');
+      if (passageCefrBtn) {
+        state.passageCefrFilter = passageCefrBtn.dataset.passageCefr;
+        renderPassageDetail();
+        return;
+      }
+
+      const toggleAnsBtn = e.target.closest('[data-toggle-answers]');
+      if (toggleAnsBtn) {
+        state.showQuestionAnswers = !state.showQuestionAnswers;
+        renderPassageDetail();
+        return;
+      }
+
+      const clearLocateEl = e.target.closest('[data-clear-locate], .reader-focus-mark');
+      if (clearLocateEl) {
+        clearLocateInPassage();
+        return;
+      }
+
+      const locateBtn = e.target.closest('[data-locate-text]');
+      if (locateBtn) {
+        locateInPassage(locateBtn.dataset.locateText);
+        return;
+      }
+
+      const passageCard = e.target.closest('[data-open-passage]');
+      if (passageCard) {
+        state.selectedPassageId = passageCard.dataset.openPassage;
+        state.passageSubTab = 'vocab';
+        state.passageCefrFilter = 'all';
+        state.readerFocusQuery = '';
+        renderCambridgeScreen();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+
+      const bcBtn = e.target.closest('[data-bc]');
+      if (bcBtn) {
+        if (bcBtn.dataset.bc === 'books') {
+          state.selectedBook = null;
+          state.selectedPassageId = null;
+        } else if (bcBtn.dataset.bc === 'book') {
+          state.selectedPassageId = null;
+        }
+        renderCambridgeScreen();
+      }
+    });
+
+    // Screen 2: Paraphrase filters
+    document.getElementById('para-filter-topic').addEventListener('change', (e) => {
+      state.paraTopicFilter = e.target.value;
+      renderParaphrasesScreen();
+    });
+    document.getElementById('para-filter-book').addEventListener('change', (e) => {
+      state.paraBookFilter = e.target.value;
+      renderParaphrasesScreen();
+    });
+    document.getElementById('para-quick-search').addEventListener('input', (e) => {
+      state.paraQuickSearch = e.target.value;
+      renderParaphrasesScreen();
+    });
+
+    // Screen 3: Back buttons, Test tabs, Passage sub-tabs, Done toggle
+    document.getElementById('btn-back-to-books').addEventListener('click', () => {
+      state.selectedBook = null;
+      state.selectedPassageId = null;
+      renderCambridgeScreen();
+    });
+
+    document.getElementById('btn-back-to-book').addEventListener('click', () => {
+      state.selectedPassageId = null;
+      renderCambridgeScreen();
+    });
+
+    // Quick dropdown switchers (Cam / Test / Reading-Listening Part) in Passage Detail
+    document.getElementById('passage-meta-badges').addEventListener('change', (e) => {
+      const target = e.target;
+      if (target.id === 'jump-book') {
+        const bookNum = Number(target.value);
+        const firstInBook = state.db.passages.find((item) => item.book === bookNum);
+        if (firstInBook) {
+          jumpToPassage(firstInBook.id, state.passageSubTab);
+        }
+      } else if (target.id === 'jump-test') {
+        const testNum = Number(target.value);
+        const firstInTest = state.db.passages.find(
+          (item) => item.book === state.selectedBook && item.test === testNum
+        );
+        if (firstInTest) {
+          jumpToPassage(firstInTest.id, state.passageSubTab);
+        }
+      } else if (target.id === 'jump-part') {
+        const passageId = target.value;
+        if (passageId) {
+          jumpToPassage(passageId, state.passageSubTab);
+        }
+      }
+    });
+
+    document.getElementById('book-test-tabs').addEventListener('click', (e) => {
+      const tab = e.target.closest('.test-tab');
+      if (!tab) return;
+      state.selectedTest = Number(tab.dataset.test);
+      renderBookDetail();
+    });
+
+    document.getElementById('passage-sub-tabs').addEventListener('click', (e) => {
+      const tab = e.target.closest('.sub-tab');
+      if (!tab) return;
+      state.passageSubTab = tab.dataset.tab;
+      renderPassageDetail();
+    });
+
+    document.getElementById('btn-toggle-passage-done').addEventListener('click', () => {
+      if (state.selectedPassageId) {
+        togglePassageDone(state.selectedPassageId);
+      }
+    });
+
+    document.getElementById('btn-toggle-reader').addEventListener('click', () => {
+      state.showReaderPane = !state.showReaderPane;
+      const p = state.passagesById.get(state.selectedPassageId);
+      if (p) renderPassageReader(p);
+    });
+
+    document.getElementById('toggle-reader-highlight').addEventListener('change', (e) => {
+      state.highlightReaderVocab = e.target.checked;
+      const p = state.passagesById.get(state.selectedPassageId);
+      if (p) renderPassageReader(p);
+    });
+
+    // Context Modal events
+    document.getElementById('modal-close').addEventListener('click', closeContextModal);
+    document.getElementById('modal-cancel').addEventListener('click', closeContextModal);
+    document.getElementById('context-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'context-modal') closeContextModal();
+    });
+    document.getElementById('modal-goto-passage').addEventListener('click', () => {
+      const pid = state.modalPassageId;
+      closeContextModal();
+      if (pid) jumpToPassage(pid, 'vocab');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeContextModal();
+    });
+  }
+
+  // =========================================================
+  // BOOTSTRAP
+  // =========================================================
+
+  function syncHeaderHeight() {
+    const header = document.querySelector('.app-header');
+    if (header) {
+      document.documentElement.style.setProperty('--header-height', `${header.offsetHeight}px`);
+    }
+  }
+
+  async function init() {
+    syncHeaderHeight();
+    syncAccentUI();
+    window.addEventListener('resize', syncHeaderHeight);
+    loadProgress();
+    bindEvents();
+
+    const loadingEl = document.getElementById('app-loading');
+    const errorEl = document.getElementById('app-error');
+
+    try {
+      const res = await fetch('./data/db.json', { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const db = await res.json();
+
+      state.db = db;
+      state.allEntries = [...(db.vocab || []), ...(db.collocations || [])].sort(
+        compareByCefrThenAlpha
+      );
+
+      state.passagesById = new Map((db.passages || []).map((p) => [p.id, p]));
+
+      populateFrequencyFilter();
+      populateParaphraseFilters();
+      loadingEl.classList.add('hidden');
+      renderAll();
+    } catch (err) {
+      console.error('Lỗi tải data/db.json:', err);
+      loadingEl.classList.add('hidden');
+      errorEl.classList.remove('hidden');
+    }
+  }
+
+  init();
+})();

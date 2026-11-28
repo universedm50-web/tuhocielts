@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS Cambridge Knowledge Base</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=7" />
+</head>
+<body>
+  <!-- Fixed Top Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand" id="brand-home" role="button" tabindex="0" title="Về trang chủ Kho Chủ đề">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+            <path d="M8 7h8" />
+            <path d="M8 11h6" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">IELTS Cambridge Knowledge Base</span>
+        </div>
+      </div>
+
+      <div class="global-search-wrap">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+        <input
+          type="search"
+          id="global-search"
+          class="global-search-input"
+          placeholder="Tìm từ tiếng Anh, nghĩa tiếng Việt, collocation, tên bài..."
+          autocomplete="off"
+        />
+        <button type="button" id="clear-global-search" class="clear-search-btn hidden" aria-label="Xóa tìm kiếm">&times;</button>
+      </div>
+
+      <div class="header-right">
+        <div class="progress-stats" aria-label="Tiến độ học tập">
+          <div class="stat-pill" title="Số từ vựng & collocations đã thuộc">
+            <span class="stat-dot stat-dot-vocab"></span>
+            <span class="stat-label">Từ đã thuộc:</span>
+            <strong id="stat-vocab-progress">0 / 0</strong>
+          </div>
+          <div class="stat-pill" title="Số bài Cambridge đã hoàn thành">
+            <span class="stat-dot stat-dot-passage"></span>
+            <span class="stat-label">Bài đã học:</span>
+            <strong id="stat-passage-progress">0 / 0</strong>
+          </div>
+        </div>
+
+        <div class="io-actions">
+          <div class="accent-toggle" id="accent-toggle" title="Chọn giọng phát âm tiếng Anh">
+            <button type="button" class="accent-btn active" data-accent="en-GB">UK</button>
+            <button type="button" class="accent-btn" data-accent="en-US">US</button>
+          </div>
+          <button type="button" id="btn-export" class="btn btn-ghost btn-sm" title="Xuất tiến độ học ra file JSON">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Export</span>
+          </button>
+          <button type="button" id="btn-import" class="btn btn-ghost btn-sm" title="Nhập tiến độ học từ file JSON">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="17 8 12 3 7 8" />
+              <line x1="12" y1="3" x2="12" y2="15" />
+            </svg>
+            <span>Import</span>
+          </button>
+          <input type="file" id="import-file-input" accept="application/json,.json" class="hidden" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary SPA Navigation -->
+    <nav class="primary-nav" aria-label="Điều hướng chính">
+      <div class="nav-inner">
+        <button type="button" class="nav-tab active" data-screen="topics">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="7" height="7" x="3" y="3" rx="1" />
+            <rect width="7" height="7" x="14" y="3" rx="1" />
+            <rect width="7" height="7" x="14" y="14" rx="1" />
+            <rect width="7" height="7" x="3" y="14" rx="1" />
+          </svg>
+          <span>Kho Chủ đề</span>
+          <span class="nav-count" id="nav-count-topics">0</span>
+        </button>
+
+        <button type="button" class="nav-tab" data-screen="paraphrases">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m16 3 4 4-4 4" />
+            <path d="M20 7H4" />
+            <path d="m8 21-4-4 4-4" />
+            <path d="M4 17h16" />
+          </svg>
+          <span>Từ điển Paraphrase</span>
+          <span class="nav-count" id="nav-count-paraphrases">0</span>
+        </button>
+
+        <button type="button" class="nav-tab" data-screen="cambridge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg>
+          <span>Mục lục Cambridge (1–21)</span>
+          <span class="nav-count" id="nav-count-passages">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="app-main">
+    <!-- Loading / Error State -->
+    <div id="app-loading" class="state-box">
+      <div class="spinner"></div>
+      <p>Đang tải kho dữ liệu IELTS Cambridge...</p>
+    </div>
+
+    <div id="app-error" class="state-box hidden">
+      <p class="error-title">Không thể tải dữ liệu <code>data/db.json</code></p>
+      <p class="error-desc">Hãy đảm bảo bạn đã chạy <code>node build.js</code> và mở trang web qua local server (không mở trực tiếp bằng giao thức <code>file://</code>).</p>
+    </div>
+
+    <!-- SCREEN 1: KHO CHỦ ĐỀ -->
+    <section id="screen-topics" class="screen hidden" aria-label="Kho Chủ đề">
+      <div class="topics-layout">
+        <!-- Left Sidebar: 16 Fixed Topics -->
+        <aside class="topics-sidebar" aria-label="Danh sách 16 chủ đề IELTS">
+          <div class="sidebar-header">
+            <h2 class="sidebar-title">16 Chủ đề IELTS</h2>
+            <button type="button" id="btn-reset-topic-filters" class="text-btn hidden">Đặt lại</button>
+          </div>
+          <ul id="topic-list" class="topic-list"></ul>
+        </aside>
+
+        <!-- Right Content: Filters + Cards -->
+        <div class="topics-content">
+          <div class="filter-bar">
+            <div class="filter-group">
+              <span class="filter-label">Loại:</span>
+              <div class="segmented" id="filter-type">
+                <button type="button" class="seg-btn active" data-value="all">Tất cả</button>
+                <button type="button" class="seg-btn" data-value="vocab">Từ vựng</button>
+                <button type="button" class="seg-btn" data-value="collocation">Collocations</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">CEFR:</span>
+              <div class="segmented" id="filter-cefr">
+                <button type="button" class="seg-btn active" data-value="all">Tất cả</button>
+                <button type="button" class="seg-btn" data-value="B1">B1</button>
+                <button type="button" class="seg-btn" data-value="B2">B2</button>
+                <button type="button" class="seg-btn" data-value="C1">C1</button>
+                <button type="button" class="seg-btn" data-value="C2">C2</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Nguồn:</span>
+              <select id="filter-found-in" class="select-control">
+                <option value="all">Tất cả nguồn</option>
+                <option value="passage">Passage</option>
+                <option value="question">Question</option>
+                <option value="both">Both</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Trạng thái:</span>
+              <select id="filter-status" class="select-control">
+                <option value="all">Tất cả</option>
+                <option value="unmastered">Chưa thuộc</option>
+                <option value="mastered">Đã thuộc</option>
+                <option value="flagged">★ Đã lưu ý</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Tần suất:</span>
+              <select id="filter-freq" class="select-control">
+                <option value="all">Tất cả</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="results-meta">
+            <span id="topics-result-summary">Hiển thị 0 mục</span>
+          </div>
+
+          <div id="vocab-grid" class="vocab-grid"></div>
+          <div id="vocab-empty" class="empty-state hidden">
+            <p>Không tìm thấy từ vựng hoặc collocation nào phù hợp với bộ lọc hiện tại.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: TỪ ĐIỂN PARAPHRASE -->
+    <section id="screen-paraphrases" class="screen hidden" aria-label="Từ điển Paraphrase">
+      <div class="section-header">
+        <div>
+          <h1 class="page-title">Từ điển Paraphrase</h1>
+          <p class="page-subtitle">Đối chiếu cách diễn đạt giữa câu hỏi và bài đọc / bài nghe trong bộ Cambridge IELTS.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar para-filter-bar">
+        <div class="filter-group">
+          <span class="filter-label">Chủ đề:</span>
+          <select id="para-filter-topic" class="select-control">
+            <option value="all">Tất cả 16 chủ đề</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Cuốn sách:</span>
+          <select id="para-filter-book" class="select-control">
+            <option value="all">Tất cả Cambridge (1–21)</option>
+          </select>
+        </div>
+
+        <div class="filter-group para-search-group">
+          <input
+            type="search"
+            id="para-quick-search"
+            class="text-input"
+            placeholder="Lọc nhanh theo cụm từ trong câu hỏi hoặc bài..."
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="para-result-summary">Hiển thị 0 cặp paraphrase</span>
+      </div>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="para-table">
+            <thead>
+              <tr>
+                <th style="width: 34%">Trong câu hỏi</th>
+                <th style="width: 4%" class="text-center" aria-label="Đối chiếu"></th>
+                <th style="width: 34%">Trong bài</th>
+                <th style="width: 14%">Chủ đề</th>
+                <th style="width: 14%">Nguồn</th>
+              </tr>
+            </thead>
+            <tbody id="para-table-body"></tbody>
+          </table>
+        </div>
+        <div id="para-empty" class="empty-state hidden">
+          <p>Không tìm thấy cặp paraphrase nào phù hợp.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: MỤC LỤC CAMBRIDGE (1–21) -->
+    <section id="screen-cambridge" class="screen hidden" aria-label="Mục lục Cambridge 1–21">
+      <!-- Breadcrumb -->
+      <nav id="cam-breadcrumb" class="breadcrumb" aria-label="Đường dẫn mục lục"></nav>
+
+      <!-- Level 1: 21 Books Grid -->
+      <div id="cam-books-view">
+        <div class="section-header">
+          <div>
+            <h1 class="page-title">Mục lục Cambridge IELTS (1–21)</h1>
+            <p class="page-subtitle">Mỗi cuốn gồm 4 Tests (12 bài Reading &amp; 16 phần Listening = 28 bài). Chọn một cuốn để xem chi tiết.</p>
+          </div>
+        </div>
+        <div id="cam-books-grid" class="books-grid"></div>
+      </div>
+
+      <!-- Level 2: Single Book -> Tests 1–4 -->
+      <div id="cam-book-detail-view" class="hidden">
+        <div class="section-header">
+          <div>
+            <h1 class="page-title" id="book-detail-title">Cambridge 18</h1>
+            <p class="page-subtitle" id="book-detail-subtitle"></p>
+          </div>
+          <button type="button" id="btn-back-to-books" class="btn btn-secondary">
+            &larr; Danh sách 21 cuốn
+          </button>
+        </div>
+
+        <div class="test-tabs" id="book-test-tabs">
+          <button type="button" class="test-tab active" data-test="1">Test 1</button>
+          <button type="button" class="test-tab" data-test="2">Test 2</button>
+          <button type="button" class="test-tab" data-test="3">Test 3</button>
+          <button type="button" class="test-tab" data-test="4">Test 4</button>
+        </div>
+
+        <div id="book-test-content" class="test-sections-grid"></div>
+      </div>
+
+      <!-- Level 3: Passage Detail View -->
+      <div id="cam-passage-detail-view" class="hidden">
+        <div class="passage-header-card">
+          <div class="passage-header-top">
+            <div class="passage-meta-row" id="passage-meta-badges"></div>
+            <button type="button" id="btn-back-to-book" class="btn btn-ghost btn-sm">
+              &larr; Quay lại mục lục cuốn
+            </button>
+          </div>
+
+          <h1 class="passage-detail-title" id="passage-detail-title"></h1>
+          <div class="passage-topics-row" id="passage-detail-topics"></div>
+
+          <div class="passage-actions-row">
+            <button type="button" id="btn-toggle-reader" class="btn btn-secondary hidden">
+              <span id="btn-toggle-reader-label">📖 Ẩn bài đọc</span>
+            </button>
+
+            <a id="passage-source-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span>Mở bài gốc trên Jumpinto</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+
+            <button type="button" id="btn-toggle-passage-done" class="btn btn-primary">
+              <span class="check-icon">✓</span>
+              <span id="btn-passage-done-label">Đánh dấu đã hoàn thành bài</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Split View Workspace: Left Reading Passage + Right Knowledge Tabs -->
+        <div id="passage-workspace" class="passage-workspace">
+          <!-- Left Pane: Full Reading Passage -->
+          <aside id="passage-reader-pane" class="passage-reader-pane hidden" aria-label="Nội dung bài đọc">
+            <div class="reader-toolbar">
+              <div class="reader-toolbar-title">
+                <span>📖 Nội dung bài đọc</span>
+                <span class="reader-hint" id="reader-locate-status"></span>
+              </div>
+              <label class="reader-hl-toggle">
+                <input type="checkbox" id="toggle-reader-highlight" checked />
+                <span>Tô sáng từ vựng</span>
+              </label>
+            </div>
+            <div id="passage-reader-body" class="reader-body"></div>
+          </aside>
+
+          <!-- Right Pane: Knowledge Tabs -->
+          <div class="passage-knowledge-pane">
+            <!-- Passage Sub-tabs -->
+            <div class="sub-tabs" id="passage-sub-tabs">
+              <button type="button" class="sub-tab active" data-tab="vocab">
+                Từ vựng B1–C2 <span class="tab-badge" id="p-tab-count-vocab">0</span>
+              </button>
+              <button type="button" class="sub-tab" data-tab="collocations">
+                Collocations <span class="tab-badge" id="p-tab-count-collocations">0</span>
+              </button>
+              <button type="button" class="sub-tab" data-tab="paraphrases">
+                Paraphrases <span class="tab-badge" id="p-tab-count-paraphrases">0</span>
+              </button>
+            </div>
+
+            <div id="passage-tab-content"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Context Modal (for clicking Source Tags in Screen 1) -->
+  <div id="context-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div class="modal-kicker" id="modal-kicker"></div>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button type="button" id="modal-close" class="icon-close-btn" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta-row" id="modal-meta-row"></div>
+        <div class="context-box">
+          <div class="context-label">Câu ngữ cảnh gốc</div>
+          <blockquote id="modal-context-text" class="context-quote"></blockquote>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="modal-cancel" class="btn btn-ghost">Đóng</button>
+        <button type="button" id="modal-goto-passage" class="btn btn-primary">
+          Xem chi tiết bài này &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js?v=7"></script>
+</body>
+</html>
