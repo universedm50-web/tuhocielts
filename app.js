@@ -70,7 +70,7 @@
     showReaderPane: true,
     highlightReaderVocab: true,
     readerFocusQuery: '',
-    showQuestionAnswers: false,
+    showQuestionAnswers: true,
     speechAccent: localStorage.getItem('ielts_kb_accent') || 'en-GB',
     // Modal state
     modalPassageId: null,
@@ -1743,131 +1743,153 @@
         .join('')}</div>`;
     } else {
       const qGroups = Array.isArray(p.questions) ? p.questions : [];
-      const qMap = new Map();
-      for (const grp of qGroups) {
-        for (const qi of grp.items || []) {
-          qMap.set(String(qi.num || '').toUpperCase(), qi);
-        }
+      const parasByQ = new Map();
+      for (const item of p.paraphrases || []) {
+        const qKey = String(item.question_num || '').toUpperCase().trim();
+        if (!parasByQ.has(qKey)) parasByQ.set(qKey, []);
+        parasByQ.get(qKey).push(item);
       }
 
-      const questionsHtml =
-        qGroups.length > 0
-          ? `
-            <div class="questions-card">
-              <div class="questions-card-header">
-                <span class="questions-card-title">📝 Bộ câu hỏi của bài</span>
-                <button type="button" class="btn btn-ghost btn-sm" data-toggle-answers="1">
-                  ${state.showQuestionAnswers ? '🙈 Ẩn đáp án' : '👁️ Hiện đáp án'}
-                </button>
-              </div>
-              <div class="questions-card-body">
-                ${qGroups
-                  .map(
-                    (grp) => `
-                  <div class="q-group">
-                    <h3 class="q-group-title">${escapeHtml(grp.group)}</h3>
-                    ${renderGroupInstructionHtml(grp.instruction)}
-                    <ul class="q-items-list">
-                      ${(grp.items || [])
-                        .map((qi) => {
-                          const qFlagged = isQuestionFlagged(p.id, qi.num);
-                          return `
-                        <li class="q-item-row ${qFlagged ? 'is-flagged' : ''}">
-                          <div class="q-item-main">
-                            <span class="q-num-badge">${escapeHtml(qi.num)}</span>
-                            ${renderQuestionBodyHtml(qi, state.showQuestionAnswers)}
-                          </div>
-                          <div class="q-item-actions">
-                            ${
-                              state.showQuestionAnswers && qi.answer
-                                ? `<span class="q-answer-pill">${escapeHtml(qi.answer)}</span>`
-                                : ''
-                            }
-                            <button
-                              type="button"
-                              class="flag-btn flag-btn-xs ${qFlagged ? 'active' : ''}"
-                              data-toggle-q-flag="1"
-                              data-passage-id="${escapeHtml(p.id)}"
-                              data-q-num="${escapeHtml(qi.num)}"
-                              title="Đánh dấu lưu ý câu hỏi này"
-                            >
-                              ${qFlagged ? '★ Lưu ý' : '☆ Lưu ý'}
-                            </button>
-                          </div>
-                        </li>
-                      `;
-                        })
-                        .join('')}
-                    </ul>
-                  </div>
-                `
-                  )
-                  .join('')}
-              </div>
+      if (qGroups.length > 0) {
+        container.innerHTML = `
+          <div class="questions-card">
+            <div class="questions-card-header">
+              <span class="questions-card-title">📝 Câu hỏi &amp; Giải thích đáp án (Paraphrases)</span>
+              <button type="button" class="btn btn-ghost btn-sm" data-toggle-answers="1">
+                ${state.showQuestionAnswers ? '🙈 Ẩn đáp án & Giải thích' : '👁️ Hiện đáp án & Giải thích'}
+              </button>
             </div>
-          `
-          : '';
+            <div class="questions-card-body">
+              ${qGroups
+                .map(
+                  (grp) => `
+                <div class="q-group">
+                  <h3 class="q-group-title">${escapeHtml(grp.group)}</h3>
+                  ${renderGroupInstructionHtml(grp.instruction)}
+                  <ul class="q-items-list">
+                    ${(grp.items || [])
+                      .map((qi) => {
+                        const qKey = String(qi.num || '').toUpperCase().trim();
+                        const qFlagged = isQuestionFlagged(p.id, qi.num);
+                        const matchedParas = parasByQ.get(qKey) || [];
+                        const isNotGiven = String(qi.answer || '').trim().toUpperCase() === 'NOT GIVEN';
 
-      if (p.paraphrases.length === 0 && !questionsHtml) {
-        container.innerHTML = '<div class="empty-state"><p>Bài này chưa có cặp paraphrase nào.</p></div>';
-        return;
-      }
+                        let explanationHtml = '';
+                        if (state.showQuestionAnswers) {
+                          if (matchedParas.length > 0) {
+                            explanationHtml = `
+                              <div class="q-explanation-box">
+                                <div class="q-exp-label">💡 Giải thích đáp án:</div>
+                                ${matchedParas
+                                  .map(
+                                    (mp) => `
+                                  <div class="q-exp-item">
+                                    <div class="q-exp-pair">
+                                      <span class="q-exp-q">${escapeHtml(mp.in_question)}</span>
+                                      <span class="q-exp-arrow">↔</span>
+                                      <span class="q-exp-p">${escapeHtml(mp.in_passage)}</span>
+                                    </div>
+                                    ${
+                                      hasPassageText
+                                        ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(mp.in_passage)}" title="Dóng đoạn này trong bài đọc">📍 Dóng</button>`
+                                        : ''
+                                    }
+                                  </div>
+                                `
+                                  )
+                                  .join('')}
+                              </div>
+                            `;
+                          } else if (isNotGiven) {
+                            explanationHtml = `
+                              <div class="q-explanation-box">
+                                <div class="q-exp-label">💡 Giải thích đáp án:</div>
+                                <div class="q-exp-ng">Không có thông tin đề cập trong bài đọc (NOT GIVEN).</div>
+                              </div>
+                            `;
+                          }
+                        }
 
-      const paraTableHtml =
-        p.paraphrases.length > 0
-          ? `
-            <div class="table-card">
-              <div class="table-scroll">
-                <table class="para-table">
-                  <thead>
-                    <tr>
-                      <th style="width: 10%">Câu</th>
-                      <th style="width: 34%">Trong câu hỏi</th>
-                      <th style="width: 4%" class="text-center"></th>
-                      <th style="width: 38%">Trong bài</th>
-                      ${hasPassageText ? '<th style="width: 14%">Dóng bài</th>' : '<th style="width: 14%">Chủ đề</th>'}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    ${p.paraphrases
-                      .map((item) => {
-                        const matchedQ = qMap.get(String(item.question_num || '').toUpperCase());
-                        const qFlagged = isQuestionFlagged(p.id, item.question_num);
                         return `
-                      <tr class="${qFlagged ? 'is-flagged' : ''}">
-                        <td><span class="meta-pill">${escapeHtml(item.question_num || '—')}</span></td>
-                        <td class="para-question-text">
-                          <div>${escapeHtml(item.in_question)}</div>
+                      <li class="q-item-row ${qFlagged ? 'is-flagged' : ''}">
+                        <div class="q-item-main">
+                          <span class="q-num-badge">${escapeHtml(qi.num)}</span>
+                          <div class="q-item-content">
+                            ${renderQuestionBodyHtml(qi, state.showQuestionAnswers)}
+                            ${explanationHtml}
+                          </div>
+                        </div>
+                        <div class="q-item-actions">
                           ${
-                            matchedQ
-                              ? `<div class="para-full-question">Câu hỏi: ${escapeHtml(
-                                  String(matchedQ.text || '').replace(/\s*\(A\)\s[\s\S]*$/, '').trim() ||
-                                    matchedQ.text
-                                )}</div>`
+                            state.showQuestionAnswers && qi.answer
+                              ? `<span class="q-answer-pill">${escapeHtml(qi.answer)}</span>`
                               : ''
                           }
-                        </td>
-                        <td class="para-arrow">↔</td>
-                        <td class="para-passage-text">${escapeHtml(item.in_passage)}</td>
-                        <td>
-                          ${
-                            hasPassageText
-                              ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(item.in_passage)}" title="Dóng đoạn này trong bài đọc">📍 Dóng</button>`
-                              : `<div class="topic-chips-row">${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}</div>`
-                          }
-                        </td>
-                      </tr>
+                          <button
+                            type="button"
+                            class="flag-btn flag-btn-xs ${qFlagged ? 'active' : ''}"
+                            data-toggle-q-flag="1"
+                            data-passage-id="${escapeHtml(p.id)}"
+                            data-q-num="${escapeHtml(qi.num)}"
+                            title="Đánh dấu lưu ý câu hỏi này"
+                          >
+                            ${qFlagged ? '★ Lưu ý' : '☆ Lưu ý'}
+                          </button>
+                        </div>
+                      </li>
                     `;
                       })
                       .join('')}
-                  </tbody>
-                </table>
-              </div>
+                  </ul>
+                </div>
+              `
+                )
+                .join('')}
             </div>
-          `
-          : '';
-
-      container.innerHTML = questionsHtml + paraTableHtml;
+          </div>
+        `;
+      } else if (p.paraphrases.length > 0) {
+        container.innerHTML = `
+          <div class="table-card">
+            <div class="table-scroll">
+              <table class="para-table">
+                <thead>
+                  <tr>
+                    <th style="width: 10%">Câu</th>
+                    <th style="width: 34%">Trong câu hỏi</th>
+                    <th style="width: 4%" class="text-center"></th>
+                    <th style="width: 38%">Trong bài</th>
+                    ${hasPassageText ? '<th style="width: 14%">Dóng bài</th>' : '<th style="width: 14%">Chủ đề</th>'}
+                  </tr>
+                </thead>
+                <tbody>
+                  ${p.paraphrases
+                    .map(
+                      (item) => `
+                    <tr>
+                      <td><span class="meta-pill">${escapeHtml(item.question_num || '—')}</span></td>
+                      <td class="para-question-text">${escapeHtml(item.in_question)}</td>
+                      <td class="para-arrow">↔</td>
+                      <td class="para-passage-text">${escapeHtml(item.in_passage)}</td>
+                      <td>
+                        ${
+                          hasPassageText
+                            ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(item.in_passage)}" title="Dóng đoạn này trong bài đọc">📍 Dóng</button>`
+                            : `<div class="topic-chips-row">${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}</div>`
+                        }
+                      </td>
+                    </tr>
+                  `
+                    )
+                    .join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+      } else {
+        container.innerHTML = '<div class="empty-state"><p>Bài này chưa có cặp paraphrase nào.</p></div>';
+      }
     }
     syncLocateButtonsUI();
   }
