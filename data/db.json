@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-28T05:35:16.978Z",
+  "generated_at": "2026-11-28T05:59:36.644Z",
   "stats": {
-    "total_passages": 4,
-    "total_vocab": 253,
-    "total_collocations": 150,
-    "total_paraphrases": 56
+    "total_passages": 5,
+    "total_vocab": 293,
+    "total_collocations": 179,
+    "total_paraphrases": 68
   },
   "vocab": [
     {
@@ -63,6 +63,34 @@
       ]
     },
     {
+      "key": "acknowledge_v",
+      "type": "vocab",
+      "word": "acknowledge",
+      "ipa": "/əkˈnɒl.ɪdʒ/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "thừa nhận, công nhận",
+      "word_family": [
+        "acknowledgement (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "The book also acknowledges that our attitude towards bacteria is not a simple one."
+        }
+      ]
+    },
+    {
       "key": "adapt_v",
       "type": "vocab",
       "word": "adapt",
@@ -101,6 +129,34 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "All workers will need to adapt as their occupations evolve alongside increasingly capable machines."
+        }
+      ]
+    },
+    {
+      "key": "adept_adj",
+      "type": "vocab",
+      "word": "adept",
+      "ipa": "/əˈdept/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Work & Career",
+        "Media & Communication"
+      ],
+      "meaning_vi": "tài giỏi, điêu luyện, khéo léo",
+      "word_family": [
+        "adeptly (adv)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Yong, a young British science journalist, is an extraordinarily adept guide."
         }
       ]
     },
@@ -814,7 +870,9 @@
       "cefr": "B1",
       "topics": [
         "Environment & Nature",
-        "History & Archaeology"
+        "History & Archaeology",
+        "Health & Medicine",
+        "Science & Space"
       ],
       "meaning_vi": "nỗ lực, sự cố gắng thử làm gì",
       "word_family": [
@@ -840,6 +898,16 @@
           "title": "The Step Pyramid of Djoser",
           "found_in": "passage",
           "context": "Other historians claim the vessels were dumped into the shafts as yet another attempt to prevent grave robbers."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "In an attempt to stop mosquitoes spreading dengue fever, mosquitoes are being loaded with a bacterium."
         }
       ]
     },
@@ -963,7 +1031,8 @@
       "cefr": "B1",
       "topics": [
         "Environment & Nature",
-        "Science & Space"
+        "Science & Space",
+        "Health & Medicine"
       ],
       "meaning_vi": "hành vi, cách cư xử",
       "word_family": [
@@ -980,6 +1049,16 @@
           "title": "Why we need to protect polar bears",
           "found_in": "both",
           "context": "The study demonstrates that bears are capable of agile and thought-out behaviours."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Bacteria aid digestion, regulate our immune systems, eliminate toxins, produce vitamins, and affect our behaviour."
         }
       ]
     },
@@ -1020,6 +1099,43 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "Telecoms salespeople use the benefit of experience to assess a situation and reach a decision."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "question",
+          "context": "New research shows that microbes have numerous benefits for humans."
+        }
+      ]
+    },
+    {
+      "key": "bizarre_adj",
+      "type": "vocab",
+      "word": "bizarre",
+      "ipa": "/bɪˈzɑːr/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space"
+      ],
+      "meaning_vi": "kỳ lạ, dị thường",
+      "word_family": [
+        "bizarrely (adv)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "He takes us into the world of microbes - a bizarre, alien planet."
         }
       ]
     },
@@ -1412,6 +1528,61 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "If routine cognitive tasks are taken over by AI, how do professions develop their future experts?"
+        }
+      ]
+    },
+    {
+      "key": "colony_n",
+      "type": "vocab",
+      "word": "colony",
+      "ipa": "/ˈkɒl.ə.ni/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "quần thể (vi sinh vật, động vật sống thành đàn)",
+      "word_family": [
+        "colonize (v)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Every species has its own colony of microbes, called a 'microbiome'."
+        }
+      ]
+    },
+    {
+      "key": "combat_v",
+      "type": "vocab",
+      "word": "combat",
+      "ipa": "/ˈkɒm.bæt/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "chống lại, đẩy lùi (bệnh tật, vấn nạn)",
+      "word_family": [
+        "combat (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Bacteria affect our behaviour and even combat obesity."
         }
       ]
     },
@@ -2153,6 +2324,35 @@
       ]
     },
     {
+      "key": "destructive_adj",
+      "type": "vocab",
+      "word": "destructive",
+      "ipa": "/dɪˈstrʌk.tɪv/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "mang tính phá hủy, gây hại",
+      "word_family": [
+        "destroy (v)",
+        "destruction (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "both",
+          "context": "We have a symbiotic relationship that can be mutually beneficial or mutually destructive."
+        }
+      ]
+    },
+    {
       "key": "deter_v",
       "type": "vocab",
       "word": "deter",
@@ -2354,6 +2554,16 @@
           "title": "The Step Pyramid of Djoser",
           "found_in": "passage",
           "context": "One of the most mysterious discoveries found inside the pyramid was a large number of stone vessels."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "question",
+          "context": "What is the writer doing in the fifth paragraph? Explaining how a discovery was made."
         }
       ]
     },
@@ -2381,6 +2591,16 @@
           "title": "Why we need to protect polar bears",
           "found_in": "passage",
           "context": "Humans with comparative levels of adipose tissue would be likely to suffer from diabetes and heart disease."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "both",
+          "context": "While fewer than one hundred species of bacteria bring disease, many thousands more play a vital role in maintaining our health."
         }
       ]
     },
@@ -2435,6 +2655,35 @@
       ]
     },
     {
+      "key": "disrupt_v",
+      "type": "vocab",
+      "word": "disrupt",
+      "ipa": "/dɪsˈrʌpt/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
+      "meaning_vi": "làm rối loạn, phá vỡ (sự cân bằng)",
+      "word_family": [
+        "disruption (n)",
+        "disruptive (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Our unhealthy, low-fibre diets are disrupting the bacterial balance."
+        }
+      ]
+    },
+    {
       "key": "disruptive_adj",
       "type": "vocab",
       "word": "disruptive",
@@ -2460,6 +2709,88 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "Automation is one aspect of the disruptive effects of technology on the labour market."
+        }
+      ]
+    },
+    {
+      "key": "distaste_n",
+      "type": "vocab",
+      "word": "distaste",
+      "ipa": "/dɪsˈteɪst/",
+      "pos": "n",
+      "cefr": "C2",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sự ghê tởm, ác cảm, không ưa",
+      "word_family": [
+        "distasteful (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "If you can overcome your distaste for some of the investigations, the reasons for Yong's enthusiasm become clear."
+        }
+      ]
+    },
+    {
+      "key": "diverse_adj",
+      "type": "vocab",
+      "word": "diverse",
+      "ipa": "/daɪˈvɜːs/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "đa dạng, phong phú",
+      "word_family": [
+        "diversity (n)",
+        "diversify (v)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Keeping a dog gives children early exposure to a diverse range of bacteria."
+        }
+      ]
+    },
+    {
+      "key": "dub_v",
+      "type": "vocab",
+      "word": "dub",
+      "ipa": "/dʌb/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "đặt biệt danh, gọi tên là",
+      "word_family": [],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Some scientists even suggest we should think of each species and its microbes as a single unit, dubbed a 'holobiont'."
         }
       ]
     },
@@ -2498,7 +2829,9 @@
       "pos": "n",
       "cefr": "B1",
       "topics": [
-        "Environment & Nature"
+        "Environment & Nature",
+        "Health & Medicine",
+        "Science & Space"
       ],
       "meaning_vi": "tác động, ảnh hưởng",
       "word_family": [
@@ -2515,6 +2848,43 @@
           "title": "Why we need to protect polar bears",
           "found_in": "passage",
           "context": "Polar bears are being increasingly threatened by the effects of climate change."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "question",
+          "context": "It is possible that using antibacterial products in the home fails to have the desired effect."
+        }
+      ]
+    },
+    {
+      "key": "eliminate_v",
+      "type": "vocab",
+      "word": "eliminate",
+      "ipa": "/ɪˈlɪm.ɪ.neɪt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "loại bỏ, đào thải hoàn toàn",
+      "word_family": [
+        "elimination (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Bacteria regulate our immune systems, eliminate toxins, and combat obesity."
         }
       ]
     },
@@ -2629,6 +2999,34 @@
       ]
     },
     {
+      "key": "endure_v",
+      "type": "vocab",
+      "word": "endure",
+      "ipa": "/ɪnˈdʒʊər/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "tồn tại dai dẳng, kéo dài qua thời gian",
+      "word_family": [
+        "endurance (n)",
+        "enduring (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "It was Pasteur's 'germ theory' that gave bacteria the poor image that endures today."
+        }
+      ]
+    },
+    {
       "key": "enforce_v",
       "type": "vocab",
       "word": "enforce",
@@ -2737,6 +3135,35 @@
           "title": "The Step Pyramid of Djoser",
           "found_in": "passage",
           "context": "The weight of the enormous mass was a challenge for the builders."
+        }
+      ]
+    },
+    {
+      "key": "enthralling_adj",
+      "type": "vocab",
+      "word": "enthralling",
+      "ipa": "/ɪnˈθrɔː.lɪŋ/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication"
+      ],
+      "meaning_vi": "mê hoặc, lôi cuốn tuyệt đối",
+      "word_family": [
+        "enthral (v)",
+        "enthralled (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "He explains complex science in terms that are both easy to understand and totally enthralling."
         }
       ]
     },
@@ -2947,6 +3374,34 @@
       ]
     },
     {
+      "key": "excessive_adj",
+      "type": "vocab",
+      "word": "excessive",
+      "ipa": "/ekˈses.ɪv/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "quá mức, thái quá",
+      "word_family": [
+        "excess (n)",
+        "excessively (adv)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "both",
+          "context": "The excessive use of household detergents and antibacterial products destroys helpful microbes."
+        }
+      ]
+    },
+    {
       "key": "experimentation_n",
       "type": "vocab",
       "word": "experimentation",
@@ -3071,6 +3526,35 @@
           "title": "The White Horse of Uffington",
           "found_in": "passage",
           "context": "People no longer bothered to clear away the grass to expose the chalk outline."
+        }
+      ]
+    },
+    {
+      "key": "exposure_n",
+      "type": "vocab",
+      "word": "exposure",
+      "ipa": "/ɪkˈspəʊ.ʒər/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự tiếp xúc (với vi khuẩn, môi trường)",
+      "word_family": [
+        "expose (v)",
+        "exposed (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Keeping a dog as a pet gives children early exposure to a diverse range of bacteria."
         }
       ]
     },
@@ -3469,6 +3953,34 @@
       ]
     },
     {
+      "key": "halt_v",
+      "type": "vocab",
+      "word": "halt",
+      "ipa": "/hɔːlt/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "ngăn chặn, làm dừng lại",
+      "word_family": [
+        "halt (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "A fungus wiping out entire populations of frogs can be halted by a rare microbial bacterium."
+        }
+      ]
+    },
+    {
       "key": "hibernate_v",
       "type": "vocab",
       "word": "hibernate",
@@ -3493,6 +4005,34 @@
           "title": "Why we need to protect polar bears",
           "found_in": "passage",
           "context": "Hibernating brown bears do not have this capacity and must therefore resort to major bone reformation in the following spring."
+        }
+      ]
+    },
+    {
+      "key": "hygiene_n",
+      "type": "vocab",
+      "word": "hygiene",
+      "ipa": "/ˈhaɪ.dʒiːn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "vệ sinh cá nhân / giữ gìn sạch sẽ",
+      "word_family": [
+        "hygienic (adj)",
+        "unhygienic (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Our obsession with hygiene and our overuse of antibiotics are disrupting the bacterial balance."
         }
       ]
     },
@@ -3579,6 +4119,35 @@
       ]
     },
     {
+      "key": "infection_n",
+      "type": "vocab",
+      "word": "infection",
+      "ipa": "/ɪnˈfek.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự nhiễm trùng, bệnh truyền nhiễm",
+      "word_family": [
+        "infect (v)",
+        "infectious (adj)",
+        "infected (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "both",
+          "context": "We could construct buildings with useful microbes built into their walls to fight off infections."
+        }
+      ]
+    },
+    {
       "key": "influence_v",
       "type": "vocab",
       "word": "influence",
@@ -3604,6 +4173,34 @@
           "title": "The future of work",
           "found_in": "both",
           "context": "Another issue is the extent to which the technology influences or even controls the workforce."
+        }
+      ]
+    },
+    {
+      "key": "inhabit_v",
+      "type": "vocab",
+      "word": "inhabit",
+      "ipa": "/ɪnˈhæb.ɪt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sinh sống, cư ngụ ở",
+      "word_family": [
+        "inhabitant (n)",
+        "habitat (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "They inhabit the soil, air, rocks and water and are present within every form of life."
         }
       ]
     },
@@ -4063,6 +4660,34 @@
       ]
     },
     {
+      "key": "magnify_v",
+      "type": "vocab",
+      "word": "magnify",
+      "ipa": "/ˈmæɡ.nɪ.faɪ/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "phóng đại (qua kính hiển vi)",
+      "word_family": [
+        "magnification (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Using microscopes of his own design that could magnify up to 270 times, he examined a drop of water."
+        }
+      ]
+    },
+    {
       "key": "majestic_adj",
       "type": "vocab",
       "word": "majestic",
@@ -4099,7 +4724,8 @@
       "cefr": "C1",
       "topics": [
         "Science & Space",
-        "Environment & Nature"
+        "Environment & Nature",
+        "Technology & Innovation"
       ],
       "meaning_vi": "thao tác, điều khiển, tác động khéo léo",
       "word_family": [
@@ -4116,6 +4742,16 @@
           "title": "Why we need to protect polar bears",
           "found_in": "both",
           "context": "A male bear called GoGo in Tennoji Zoo, Osaka, has even been observed making use of a tool to manipulate his environment."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "In the future, our ability to manipulate microbes means we could construct buildings with useful microbes."
         }
       ]
     },
@@ -4312,6 +4948,33 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "He agrees that 'apocalyptic' views about the future of work are misguided."
+        }
+      ]
+    },
+    {
+      "key": "misleading_adj",
+      "type": "vocab",
+      "word": "misleading",
+      "ipa": "/ˌmɪsˈliː.dɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "gây hiểu nhầm, sai lệch",
+      "word_family": [
+        "mislead (v)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "question",
+          "context": "Although it is misleading to think of microbes as 'friendly', we should also stop thinking of them as the enemy."
         }
       ]
     },
@@ -4524,6 +5187,31 @@
       ]
     },
     {
+      "key": "neonatal_adj",
+      "type": "vocab",
+      "word": "neonatal",
+      "ipa": "/ˌniː.əʊˈneɪ.təl/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "thuộc về trẻ sơ sinh",
+      "word_family": [],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Just imagine a neonatal hospital ward coated in a specially mixed cocktail of microbes."
+        }
+      ]
+    },
+    {
       "key": "novice_n",
       "type": "vocab",
       "word": "novice",
@@ -4546,6 +5234,34 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "A novice stands next to experts and learns by observation."
+        }
+      ]
+    },
+    {
+      "key": "nurture_v",
+      "type": "vocab",
+      "word": "nurture",
+      "ipa": "/ˈnɜː.tʃər/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "nuôi dưỡng, chăm bẵm cho phát triển",
+      "word_family": [
+        "nurture (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "We are sold yoghurts and drinks that supposedly nurture 'friendly' bacteria."
         }
       ]
     },
@@ -4607,6 +5323,33 @@
       ]
     },
     {
+      "key": "obesity_n",
+      "type": "vocab",
+      "word": "obesity",
+      "ipa": "/əʊˈbiː.sə.ti/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "bệnh béo phì",
+      "word_family": [
+        "obese (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "both",
+          "context": "Bacteria affect our behaviour and even combat obesity."
+        }
+      ]
+    },
+    {
       "key": "observe_v",
       "type": "vocab",
       "word": "observe",
@@ -4642,6 +5385,36 @@
           "title": "The future of work",
           "found_in": "both",
           "context": "Pachidi and colleagues even observed people developing strategies to make the algorithm work to their own advantage."
+        }
+      ]
+    },
+    {
+      "key": "obsession_n",
+      "type": "vocab",
+      "word": "obsession",
+      "ipa": "/əbˈseʃ.ən/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "nỗi ám ảnh thái quá",
+      "word_family": [
+        "obsess (v)",
+        "obsessive (adj)",
+        "obsessed (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Our obsession with hygiene and overuse of antibiotics are disrupting the bacterial balance."
         }
       ]
     },
@@ -4768,6 +5541,32 @@
       ]
     },
     {
+      "key": "outlive_v",
+      "type": "vocab",
+      "word": "outlive",
+      "ipa": "/ˌaʊtˈlɪv/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "sống lâu hơn, tồn tại lâu hơn ai đó",
+      "word_family": [],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Microbes have populated this planet since long before animal life developed and they will outlive us."
+        }
+      ]
+    },
+    {
       "key": "outperform_v",
       "type": "vocab",
       "word": "outperform",
@@ -4818,6 +5617,32 @@
           "title": "The Step Pyramid of Djoser",
           "found_in": "passage",
           "context": "All archaeologists found were a small number of his valuables overlooked by the thieves."
+        }
+      ]
+    },
+    {
+      "key": "panache_n",
+      "type": "vocab",
+      "word": "panache",
+      "ipa": "/pəˈnæʃ/",
+      "pos": "n",
+      "cefr": "C2",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication"
+      ],
+      "meaning_vi": "phong thái tự tin, duyên dáng và lôi cuốn",
+      "word_family": [],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Writing with lightness and panache, he has a knack of explaining complex science."
         }
       ]
     },
@@ -4878,6 +5703,34 @@
       ]
     },
     {
+      "key": "peril_n",
+      "type": "vocab",
+      "word": "peril",
+      "ipa": "/ˈper.əl/",
+      "pos": "n",
+      "cefr": "C2",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "nguy hiểm lớn, hiểm họa",
+      "word_family": [
+        "perilous (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "As Yong explains in his utterly absorbing and hugely important book, we mess with them at our peril."
+        }
+      ]
+    },
+    {
       "key": "peripheral_adj",
       "type": "vocab",
       "word": "peripheral",
@@ -4902,6 +5755,34 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "One way of learning about a job is 'legitimate peripheral participation' - a novice stands next to experts and learns by observation."
+        }
+      ]
+    },
+    {
+      "key": "persuade_v",
+      "type": "vocab",
+      "word": "persuade",
+      "ipa": "/pəˈsweɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "thuyết phục",
+      "word_family": [
+        "persuasion (n)",
+        "persuasive (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "He takes us into the world of microbes in a bid to persuade us to love them as much as he does."
         }
       ]
     },
@@ -4935,6 +5816,34 @@
       ]
     },
     {
+      "key": "plea_n",
+      "type": "vocab",
+      "word": "plea",
+      "ipa": "/pliː/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "lời kêu gọi khẩn thiết",
+      "word_family": [
+        "plead (v)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Yong's book is in many ways a plea for microbial tolerance."
+        }
+      ]
+    },
+    {
       "key": "policy_n",
       "type": "vocab",
       "word": "policy",
@@ -4957,6 +5866,35 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "Social policies can tackle redundancies through retraining and redeployment."
+        }
+      ]
+    },
+    {
+      "key": "populate_v",
+      "type": "vocab",
+      "word": "populate",
+      "ipa": "/ˈpɒp.jʊ.leɪt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "cư trú, sinh sống (trên một hành tinh/vùng)",
+      "word_family": [
+        "population (n)",
+        "populated (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Microbes have populated this planet since long before animal life developed and they will outlive us."
         }
       ]
     },
@@ -5014,6 +5952,34 @@
           "title": "The Step Pyramid of Djoser",
           "found_in": "question",
           "context": "A few of his possessions were still in his tomb when archaeologists found it."
+        }
+      ]
+    },
+    {
+      "key": "potent_adj",
+      "type": "vocab",
+      "word": "potent",
+      "ipa": "/ˈpəʊ.tənt/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "mạnh mẽ, có tác động/sức mạnh lớn",
+      "word_family": [
+        "potency (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "The first man to see these extraordinarily potent creatures was a Dutch lens-maker called Antony van Leeuwenhoek."
         }
       ]
     },
@@ -5097,6 +6063,33 @@
           "title": "The Step Pyramid of Djoser",
           "found_in": "passage",
           "context": "Unfortunately, all of the precautions and intricate design of the underground network did not prevent ancient robbers from finding a way in."
+        }
+      ]
+    },
+    {
+      "key": "predator_n",
+      "type": "vocab",
+      "word": "predator",
+      "ipa": "/ˈpred.ə.tər/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "động vật săn mồi, kẻ săn mồi",
+      "word_family": [
+        "predatory (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Squid carry luminescent bacteria that protect them against predators."
         }
       ]
     },
@@ -5220,7 +6213,9 @@
         "Urbanization & Architecture",
         "Law, Crime & Governance",
         "Work & Career",
-        "Technology & Innovation"
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Health & Medicine"
       ],
       "meaning_vi": "ngăn chặn, phòng ngừa",
       "word_family": [
@@ -5247,6 +6242,16 @@
           "title": "The future of work",
           "found_in": "question",
           "context": "Staff are deterred from experimenting and are therefore prevented from achieving innovation."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "question",
+          "context": "The case study about bacteria that prevent squid from being attacked may have limited appeal."
         }
       ]
     },
@@ -5475,7 +6480,8 @@
       "pos": "v",
       "cefr": "B1",
       "topics": [
-        "Environment & Nature"
+        "Environment & Nature",
+        "Health & Medicine"
       ],
       "meaning_vi": "bảo vệ",
       "word_family": [
@@ -5492,6 +6498,16 @@
           "title": "Why we need to protect polar bears",
           "found_in": "both",
           "context": "We tend to want to protect animals we think are intelligent and possess emotions."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Early exposure to a diverse range of bacteria may help protect children against allergies later."
         }
       ]
     },
@@ -5589,6 +6605,16 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "Organisations are attracted to using algorithms to reduce costs and enhance productivity."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "question",
+          "context": "Microbes aid digestion, remove poisons, produce vitamins and may even help reduce obesity."
         }
       ]
     },
@@ -5617,6 +6643,35 @@
           "title": "The future of work",
           "found_in": "both",
           "context": "History is clear that change can mean redundancies, but social policies can tackle this through retraining and redeployment."
+        }
+      ]
+    },
+    {
+      "key": "regulate_v",
+      "type": "vocab",
+      "word": "regulate",
+      "ipa": "/ˈreɡ.jʊ.leɪt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
+      "meaning_vi": "điều hòa, điều tiết",
+      "word_family": [
+        "regulation (n)",
+        "regulatory (adj)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Bacteria aid digestion, regulate our immune systems, eliminate toxins, and produce vitamins."
         }
       ]
     },
@@ -6405,6 +7460,34 @@
       ]
     },
     {
+      "key": "soaring_adj",
+      "type": "vocab",
+      "word": "soaring",
+      "ipa": "/ˈsɔː.rɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tăng vọt, tăng phi mã",
+      "word_family": [
+        "soar (v)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "This may be responsible for soaring rates of allergies and immune problems."
+        }
+      ]
+    },
+    {
       "key": "solution_n",
       "type": "vocab",
       "word": "solution",
@@ -6440,7 +7523,8 @@
       "pos": "n",
       "cefr": "B2",
       "topics": [
-        "Environment & Nature"
+        "Environment & Nature",
+        "Science & Space"
       ],
       "meaning_vi": "loài (sinh vật)",
       "word_family": [],
@@ -6454,6 +7538,16 @@
           "title": "Why we need to protect polar bears",
           "found_in": "both",
           "context": "Moreover, polar bears can form unusual relationships with other species."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "both",
+          "context": "Every species has its own colony of microbes, called a 'microbiome'."
         }
       ]
     },
@@ -6684,7 +7778,8 @@
       "topics": [
         "Urbanization & Architecture",
         "Environment & Nature",
-        "History & Archaeology"
+        "History & Archaeology",
+        "Science & Space"
       ],
       "meaning_vi": "bao quanh, vây quanh",
       "word_family": [
@@ -6711,6 +7806,16 @@
           "title": "The White Horse of Uffington",
           "found_in": "both",
           "context": "The Uffington Horse is also surrounded by Bronze Age burial mounds."
+        },
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "And, of course, we are surrounded by microbes."
         }
       ]
     },
@@ -6750,6 +7855,34 @@
           "title": "The White Horse of Uffington",
           "found_in": "passage",
           "context": "The fact that any ancient hill figures survive at all in England today is testament to local customs."
+        }
+      ]
+    },
+    {
+      "key": "symbiotic_adj",
+      "type": "vocab",
+      "word": "symbiotic",
+      "ipa": "/ˌsɪm.baɪˈɒt.ɪk/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "cộng sinh (cùng tồn tại và tương tác lẫn nhau)",
+      "word_family": [
+        "symbiosis (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Instead we should realise we have a symbiotic relationship, that can be mutually beneficial or mutually destructive."
         }
       ]
     },
@@ -6917,6 +8050,36 @@
       ]
     },
     {
+      "key": "tolerance_n",
+      "type": "vocab",
+      "word": "tolerance",
+      "ipa": "/ˈtɒl.ər.əns/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự khoan dung, chấp nhận cởi mở",
+      "word_family": [
+        "tolerate (v)",
+        "tolerant (adj)",
+        "intolerance (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "both",
+          "context": "Yong's book is in many ways a plea for microbial tolerance."
+        }
+      ]
+    },
+    {
       "key": "tomb_n",
       "type": "vocab",
       "word": "tomb",
@@ -6938,6 +8101,35 @@
           "title": "The Step Pyramid of Djoser",
           "found_in": "both",
           "context": "Imhotep conceived of building a taller, more impressive tomb for his king."
+        }
+      ]
+    },
+    {
+      "key": "toxin_n",
+      "type": "vocab",
+      "word": "toxin",
+      "ipa": "/ˈtɒk.sɪn/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "độc tố",
+      "word_family": [
+        "toxic (adj)",
+        "toxicity (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Bacteria aid digestion, regulate our immune systems, and eliminate toxins."
         }
       ]
     },
@@ -7145,6 +8337,34 @@
       ]
     },
     {
+      "key": "ubiquitous_adj",
+      "type": "vocab",
+      "word": "ubiquitous",
+      "ipa": "/juːˈbɪk.wɪ.təs/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "có mặt ở khắp mọi nơi, phổ biến khắp chốn",
+      "word_family": [
+        "ubiquity (n)"
+      ],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Invisible to the naked eye, they are ubiquitous."
+        }
+      ]
+    },
+    {
       "key": "undergo_v",
       "type": "vocab",
       "word": "undergo",
@@ -7223,6 +8443,31 @@
           "title": "The future of work",
           "found_in": "both",
           "context": "It is not the advent of new technologies that causes unemployment."
+        }
+      ]
+    },
+    {
+      "key": "unravel_v",
+      "type": "vocab",
+      "word": "unravel",
+      "ipa": "/ʌnˈræv.əl/",
+      "pos": "v",
+      "cefr": "C2",
+      "topics": [
+        "Science & Space"
+      ],
+      "meaning_vi": "làm sáng tỏ, gỡ rối (một cơ chế phức tạp)",
+      "word_family": [],
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "New research is now unravelling the ways in which bacteria aid digestion and regulate our immune systems."
         }
       ]
     },
@@ -7467,6 +8712,29 @@
       ]
     },
     {
+      "key": "a diverse range of",
+      "type": "collocation",
+      "phrase": "a diverse range of",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "một loạt đa dạng các",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Keeping a dog gives children early exposure to a diverse range of bacteria."
+        }
+      ]
+    },
+    {
       "key": "a fascinating glimpse into",
       "type": "collocation",
       "phrase": "a fascinating glimpse into",
@@ -7601,6 +8869,29 @@
       ]
     },
     {
+      "key": "a symbiotic relationship",
+      "type": "collocation",
+      "phrase": "a symbiotic relationship",
+      "cefr": "C2",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "mối quan hệ cộng sinh",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Instead we should realise we have a symbiotic relationship, that can be mutually beneficial or mutually destructive."
+        }
+      ]
+    },
+    {
       "key": "a thing of the past",
       "type": "collocation",
       "phrase": "a thing of the past",
@@ -7710,6 +9001,29 @@
           "title": "Why we need to protect polar bears",
           "found_in": "passage",
           "context": "Humans with comparative levels of adipose tissue would be considered obese and would be likely to suffer from diabetes and heart disease."
+        }
+      ]
+    },
+    {
+      "key": "aid digestion",
+      "type": "collocation",
+      "phrase": "aid digestion",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "hỗ trợ tiêu hóa",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "both",
+          "context": "New research is now unravelling the ways in which bacteria aid digestion."
         }
       ]
     },
@@ -7843,6 +9157,29 @@
           "title": "The Step Pyramid of Djoser",
           "found_in": "passage",
           "context": "The builders placed the stones at an inward incline in order to prevent the monument breaking up."
+        }
+      ]
+    },
+    {
+      "key": "at one's peril",
+      "type": "collocation",
+      "phrase": "at one's peril",
+      "cefr": "C2",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chuốc lấy hiểm họa lớn cho chính mình",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "We mess with them at our peril."
         }
       ]
     },
@@ -8207,6 +9544,28 @@
       ]
     },
     {
+      "key": "by and large",
+      "type": "collocation",
+      "phrase": "by and large",
+      "cefr": "C1",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "nhìn chung, về đại thể",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "In each human there are microbes that live only in the stomach, the mouth or the armpit and by and large they do so peacefully."
+        }
+      ]
+    },
+    {
       "key": "by genetic means",
       "type": "collocation",
       "phrase": "by genetic means",
@@ -8293,6 +9652,50 @@
           "title": "Why we need to protect polar bears",
           "found_in": "passage",
           "context": "They compared the genetic structure of polar bears with that of their closest relatives from a warmer climate, the brown bears."
+        }
+      ]
+    },
+    {
+      "key": "combat obesity",
+      "type": "collocation",
+      "phrase": "combat obesity",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "chống lại bệnh béo phì",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Bacteria affect our behaviour and even combat obesity."
+        }
+      ]
+    },
+    {
+      "key": "come into contact with",
+      "type": "collocation",
+      "phrase": "come into contact with",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "tiếp xúc với",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "question",
+          "context": "It is a good idea to ensure that children come into contact with as few bacteria as possible."
         }
       ]
     },
@@ -8545,6 +9948,28 @@
       ]
     },
     {
+      "key": "disrupt the bacterial balance",
+      "type": "collocation",
+      "phrase": "disrupt the bacterial balance",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "phá vỡ sự cân bằng hệ vi khuẩn",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Our unhealthy, low-fibre diets are disrupting the bacterial balance."
+        }
+      ]
+    },
+    {
       "key": "disruptive effects of technology",
       "type": "collocation",
       "phrase": "disruptive effects of technology",
@@ -8564,6 +9989,50 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "Automation is one aspect of the disruptive effects of technology on the labour market."
+        }
+      ]
+    },
+    {
+      "key": "early exposure to",
+      "type": "collocation",
+      "phrase": "early exposure to",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự tiếp xúc sớm với",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Keeping a dog as a pet gives children early exposure to a diverse range of bacteria."
+        }
+      ]
+    },
+    {
+      "key": "eliminate toxins",
+      "type": "collocation",
+      "phrase": "eliminate toxins",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "đào thải độc tố",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Bacteria regulate our immune systems, eliminate toxins, and produce vitamins."
         }
       ]
     },
@@ -8653,6 +10122,28 @@
           "title": "The Step Pyramid of Djoser",
           "found_in": "question",
           "context": "He failed to appreciate Imhotep's part in the design of the Step Pyramid."
+        }
+      ]
+    },
+    {
+      "key": "fight off infections",
+      "type": "collocation",
+      "phrase": "fight off infections",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "chống chọi / đẩy lùi các bệnh nhiễm trùng",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "We could construct buildings with useful microbes built into their walls to fight off infections."
         }
       ]
     },
@@ -8905,6 +10396,29 @@
       ]
     },
     {
+      "key": "have a knack of",
+      "type": "collocation",
+      "phrase": "have a knack of",
+      "cefr": "C1",
+      "topics": [
+        "Work & Career",
+        "Media & Communication"
+      ],
+      "meaning_vi": "có tài khéo léo trong việc",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Writing with lightness and panache, he has a knack of explaining complex science."
+        }
+      ]
+    },
+    {
       "key": "have far-reaching consequences",
       "type": "collocation",
       "phrase": "have far-reaching consequences",
@@ -8923,6 +10437,29 @@
           "title": "Why we need to protect polar bears",
           "found_in": "passage",
           "context": "Their disappearance could have far-reaching consequences."
+        }
+      ]
+    },
+    {
+      "key": "have the desired effect",
+      "type": "collocation",
+      "phrase": "have the desired effect",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
+      "meaning_vi": "đạt được hiệu quả như mong muốn",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "question",
+          "context": "It is possible that using antibacterial products in the home fails to have the desired effect."
         }
       ]
     },
@@ -9040,6 +10577,28 @@
       ]
     },
     {
+      "key": "in a bid to",
+      "type": "collocation",
+      "phrase": "in a bid to",
+      "cefr": "C1",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "trong nỗ lực nhằm",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "He takes us into the world of microbes in a bid to persuade us to love them as much as he does."
+        }
+      ]
+    },
+    {
       "key": "in an attempt to",
       "type": "collocation",
       "phrase": "in an attempt to",
@@ -9151,6 +10710,28 @@
       ]
     },
     {
+      "key": "invisible to the naked eye",
+      "type": "collocation",
+      "phrase": "invisible to the naked eye",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space"
+      ],
+      "meaning_vi": "vô hình trước mắt thường",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Invisible to the naked eye, they are ubiquitous."
+        }
+      ]
+    },
+    {
       "key": "job security",
       "type": "collocation",
       "phrase": "job security",
@@ -9169,6 +10750,28 @@
           "title": "The future of work",
           "found_in": "passage",
           "context": "Governments should improve policy to enforce good job security."
+        }
+      ]
+    },
+    {
+      "key": "keep ... at bay",
+      "type": "collocation",
+      "phrase": "keep ... at bay",
+      "cefr": "C2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "ngăn chặn, giữ khoảng cách không cho (mầm bệnh) tấn công",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Antibacterial products actually destroy the microbes that normally keep the more dangerous germs at bay."
         }
       ]
     },
@@ -9556,6 +11159,29 @@
       ]
     },
     {
+      "key": "mutually beneficial",
+      "type": "collocation",
+      "phrase": "mutually beneficial",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
+      "meaning_vi": "đôi bên cùng có lợi",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "We have a symbiotic relationship that can be mutually beneficial or mutually destructive."
+        }
+      ]
+    },
+    {
       "key": "native mythology",
       "type": "collocation",
       "phrase": "native mythology",
@@ -9598,6 +11224,28 @@
           "title": "Why we need to protect polar bears",
           "found_in": "passage",
           "context": "Bone is added or removed, depending on nutrient availability and the stress that the bone is under."
+        }
+      ]
+    },
+    {
+      "key": "obsession with hygiene",
+      "type": "collocation",
+      "phrase": "obsession with hygiene",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "nỗi ám ảnh với việc giữ vệ sinh sạch sẽ",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Our obsession with hygiene, our overuse of antibiotics and our unhealthy, low-fibre diets are disrupting the bacterial balance."
         }
       ]
     },
@@ -9646,6 +11294,29 @@
       ]
     },
     {
+      "key": "out of context",
+      "type": "collocation",
+      "phrase": "out of context",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "nằm sai vị trí / tách khỏi ngữ cảnh vốn có",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "So 'bad' microbes are just microbes out of context."
+        }
+      ]
+    },
+    {
       "key": "out of frustration",
       "type": "collocation",
       "phrase": "out of frustration",
@@ -9665,6 +11336,28 @@
           "title": "Why we need to protect polar bears",
           "found_in": "passage",
           "context": "Many bears have been seen to hit out at ice and snow - seemingly out of frustration - when they have just missed out on a kill."
+        }
+      ]
+    },
+    {
+      "key": "overcome one's distaste for",
+      "type": "collocation",
+      "phrase": "overcome one's distaste for",
+      "cefr": "C2",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "vượt qua cảm giác ghê sợ/không ưa đối với",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "If you can overcome your distaste for some of the investigations, the reasons for Yong's enthusiasm become clear."
         }
       ]
     },
@@ -9713,6 +11406,28 @@
       ]
     },
     {
+      "key": "overuse of antibiotics",
+      "type": "collocation",
+      "phrase": "overuse of antibiotics",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "việc lạm dụng thuốc kháng sinh",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "both",
+          "context": "Our overuse of antibiotics and low-fibre diets are disrupting the bacterial balance."
+        }
+      ]
+    },
+    {
       "key": "owing to",
       "type": "collocation",
       "phrase": "owing to",
@@ -9731,6 +11446,51 @@
           "title": "The Step Pyramid of Djoser",
           "found_in": "passage",
           "context": "Some historians attribute a much longer time for his rule, owing to the number and size of the monuments he built."
+        }
+      ]
+    },
+    {
+      "key": "play a vital role in",
+      "type": "collocation",
+      "phrase": "play a vital role in",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
+      "meaning_vi": "đóng một vai trò thiết yếu trong",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Many thousands more play a vital role in maintaining our health."
+        }
+      ]
+    },
+    {
+      "key": "pose dangers",
+      "type": "collocation",
+      "phrase": "pose dangers",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "gây ra mối nguy hiểm",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "We tend to see the dangers posed by bacteria."
         }
       ]
     },
@@ -9985,6 +11745,28 @@
       ]
     },
     {
+      "key": "regulate the immune system",
+      "type": "collocation",
+      "phrase": "regulate the immune system",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "điều hòa hệ miễn dịch",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "Bacteria aid digestion, regulate our immune systems, eliminate toxins, and produce vitamins."
+        }
+      ]
+    },
+    {
       "key": "resort to",
       "type": "collocation",
       "phrase": "resort to",
@@ -10188,6 +11970,28 @@
       ]
     },
     {
+      "key": "soaring rates of allergies",
+      "type": "collocation",
+      "phrase": "soaring rates of allergies",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "tỷ lệ dị ứng tăng vọt",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "This may be responsible for soaring rates of allergies and immune problems."
+        }
+      ]
+    },
+    {
       "key": "stretch back over millennia",
       "type": "collocation",
       "phrase": "stretch back over millennia",
@@ -10317,6 +12121,29 @@
           "title": "The future of work",
           "found_in": "question",
           "context": "Authorities should take measures to ensure that there will be adequately paid work for everyone."
+        }
+      ]
+    },
+    {
+      "key": "teeming with",
+      "type": "collocation",
+      "phrase": "teeming with",
+      "cefr": "C2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "đầy ắp, lúc nhúc (sinh vật)",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "He examined a drop of water from a nearby lake and found it teeming with tiny creatures."
         }
       ]
     },
@@ -10658,6 +12485,29 @@
       ]
     },
     {
+      "key": "turn accepted norms upside down",
+      "type": "collocation",
+      "phrase": "turn accepted norms upside down",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đảo ngược hoàn toàn những quan niệm đã được chấp nhận trước đây",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "The most recent research actually turns accepted norms upside down."
+        }
+      ]
+    },
+    {
       "key": "undergo extreme conditions",
       "type": "collocation",
       "phrase": "undergo extreme conditions",
@@ -10722,6 +12572,51 @@
           "title": "Why we need to protect polar bears",
           "found_in": "passage",
           "context": "They are uniquely adapted to the extreme conditions of the Arctic Circle, where temperatures can reach -40°C."
+        }
+      ]
+    },
+    {
+      "key": "utterly absorbing",
+      "type": "collocation",
+      "phrase": "utterly absorbing",
+      "cefr": "C2",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication"
+      ],
+      "meaning_vi": "cực kỳ lôi cuốn, hấp dẫn tuyệt đối",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "As Yong explains in his utterly absorbing and hugely important book, we mess with them at our peril."
+        }
+      ]
+    },
+    {
+      "key": "wipe out entire populations",
+      "type": "collocation",
+      "phrase": "wipe out entire populations",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "xóa sổ toàn bộ quần thể",
+      "occurrences": [
+        {
+          "passage_id": "cam16-t2-r2",
+          "book": 16,
+          "test": 2,
+          "skill": "reading",
+          "part": "Passage 2",
+          "title": "I contain multitudes",
+          "found_in": "passage",
+          "context": "A fungus is wiping out entire populations of frogs."
         }
       ]
     },
@@ -11659,6 +13554,193 @@
       "topics": [
         "Culture, Art & Language",
         "History & Archaeology"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_1",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q14",
+      "in_question": "will continue to exist for longer than the human race (Option D)",
+      "in_passage": "they will outlive us",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_2",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q15",
+      "in_question": "the average individual has more microbial cells than human ones (Option C)",
+      "in_passage": "while the number of human cells in the average person is about 30 trillion, the number of microbial ones is higher - about 39 trillion",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_3",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q16",
+      "in_question": "explaining how a discovery was made (Option A)",
+      "in_passage": "Using microscopes of his own design that could magnify up to 270 times, he examined a drop of water from a nearby lake and found it teeming with tiny creatures",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_4",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q17",
+      "in_question": "only a relatively small number lead to illness (G)",
+      "in_passage": "while fewer than one hundred species of bacteria bring disease",
+      "topics": [
+        "Health & Medicine"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_5",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q18",
+      "in_question": "our relationship with microbes is one based on partnership (B)",
+      "in_passage": "we should realise we have a symbiotic relationship",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_6",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q19",
+      "in_question": "Our poor nutrition (H)",
+      "in_passage": "our unhealthy, low-fibre diets",
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_7",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q20",
+      "in_question": "excessive focus on cleanliness (E)",
+      "in_passage": "Our obsession with hygiene",
+      "topics": [
+        "Health & Medicine"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_8",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q20",
+      "in_question": "upsetting the bacterial balance and contributing to the huge increase in allergies",
+      "in_passage": "disrupting the bacterial balance and may be responsible for soaring rates of allergies and immune problems",
+      "topics": [
+        "Health & Medicine"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_9",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q21",
+      "in_question": "using antibacterial products in the home fails to have the desired effect",
+      "in_passage": "the excessive use of household detergents and antibacterial products actually destroys the microbes that normally keep the more dangerous germs at bay",
+      "topics": [
+        "Health & Medicine"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_10",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q22",
+      "in_question": "ensure that children come into contact with as few bacteria as possible (NO)",
+      "in_passage": "gives children early exposure to a diverse range of bacteria, which may help protect them against allergies later",
+      "topics": [
+        "Health & Medicine"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_11",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q24",
+      "in_question": "case study about bacteria that prevent squid from being attacked may have limited appeal",
+      "in_passage": "Another is about squid that carry luminescent bacteria that protect them against predators",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ]
+    },
+    {
+      "id": "cam16-t2-r2_para_12",
+      "passage_id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "question_num": "Q26",
+      "in_question": "have already been put inside the walls of some hospital wards (NO)",
+      "in_passage": "In the future, our ability to manipulate microbes means we could construct buildings with useful microbes built into their walls to fight off infections",
+      "topics": [
+        "Health & Medicine",
+        "Urbanization & Architecture"
       ]
     }
   ],
@@ -18737,6 +20819,1361 @@
           "topics": [
             "Culture, Art & Language",
             "History & Archaeology"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cam16-t2-r2",
+      "book": 16,
+      "test": 2,
+      "skill": "reading",
+      "part": "Passage 2",
+      "title": "I contain multitudes",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "source_url": "",
+      "passage_text": [
+        "Microbes, most of them bacteria, have populated this planet since long before animal life developed and they will outlive us. Invisible to the naked eye, they are ubiquitous. They inhabit the soil, air, rocks and water and are present within every form of life, from seaweed and coral to dogs and humans. And, as Yong explains in his utterly absorbing and hugely important book, we mess with them at our peril.",
+        "Every species has its own colony of microbes, called a 'microbiome', and these microbes vary not only between species but also between individuals and within different parts of each individual. What is amazing is that while the number of human cells in the average person is about 30 trillion, the number of microbial ones is higher - about 39 trillion. At best, Yong informs us, we are only 50 per cent human. Indeed, some scientists even suggest we should think of each species and its microbes as a single unit, dubbed a 'holobiont'.",
+        "In each human there are microbes that live only in the stomach, the mouth or the armpit and by and large they do so peacefully. So 'bad' microbes are just microbes out of context. Microbes that sit contentedly in the human gut (where there are more microbes than there are stars in the galaxy) can become deadly if they find their way into the bloodstream. These communities are constantly changing too. The right hand shares just one sixth of its microbes with the left hand. And, of course, we are surrounded by microbes. Every time we eat, we swallow a million microbes in each gram of food; we are continually swapping microbes with other humans, pets and the world at large.",
+        "It's a fascinating topic and Yong, a young British science journalist, is an extraordinarily adept guide. Writing with lightness and panache, he has a knack of explaining complex science in terms that are both easy to understand and totally enthralling. Yong is on a mission. Leading us gently by the hand, he takes us into the world of microbes - a bizarre, alien planet - in a bid to persuade us to love them as much as he does. By the end, we do.",
+        "For most of human history we had no idea that microbes existed. The first man to see these extraordinarily potent creatures was a Dutch lens-maker called Antony van Leeuwenhoek in the 1670s. Using microscopes of his own design that could magnify up to 270 times, he examined a drop of water from a nearby lake and found it teeming with tiny creatures he called 'animalcules'. It wasn't until nearly two hundred years later that the research of French biologist Louis Pasteur indicated that some microbes caused disease. It was Pasteur's 'germ theory' that gave bacteria the poor image that endures today.",
+        "Yong's book is in many ways a plea for microbial tolerance, pointing out that while fewer than one hundred species of bacteria bring disease, many thousands more play a vital role in maintaining our health. The book also acknowledges that our attitude towards bacteria is not a simple one. We tend to see the dangers posed by bacteria, yet at the same time we are sold yoghurts and drinks that supposedly nurture 'friendly' bacteria. In reality, says Yong, bacteria should not be viewed as either friends or foes, villains or heroes. Instead we should realise we have a symbiotic relationship, that can be mutually beneficial or mutually destructive.",
+        "What then do these millions of organisms do? The answer is pretty much everything. New research is now unravelling the ways in which bacteria aid digestion, regulate our immune systems, eliminate toxins, produce vitamins, affect our behaviour and even combat obesity. \"They actually help us become who we are,\" says Yong. But we are facing a growing problem. Our obsession with hygiene, our overuse of antibiotics and our unhealthy, low-fibre diets are disrupting the bacterial balance and may be responsible for soaring rates of allergies and immune problems, such as inflammatory bowel disease (IBD).",
+        "The most recent research actually turns accepted norms upside down. For example, there are studies indicating that the excessive use of household detergents and antibacterial products actually destroys the microbes that normally keep the more dangerous germs at bay. Other studies show that keeping a dog as a pet gives children early exposure to a diverse range of bacteria, which may help protect them against allergies later.",
+        "The readers of Yong's book must be prepared for a decidedly unglamorous world. Among the less appealing case studies is one about a fungus that is wiping out entire populations of frogs and that can be halted by a rare microbial bacterium. Another is about squid that carry luminescent bacteria that protect them against predators. However, if you can overcome your distaste for some of the investigations, the reasons for Yong's enthusiasm become clear. The microbial world is a place of wonder. Already, in an attempt to stop mosquitoes spreading dengue fever - a disease that infects 400 million people a year - mosquitoes are being loaded with a bacterium to block the disease. In the future, our ability to manipulate microbes means we could construct buildings with useful microbes built into their walls to fight off infections. Just imagine a neonatal hospital ward coated in a specially mixed cocktail of microbes so that babies get the best start in life."
+      ],
+      "glossary": [],
+      "questions": [
+        {
+          "group": "Questions 14–16",
+          "instruction": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "num": "Q14",
+              "text": "What point does the writer make about microbes in the first paragraph? (A) They adapt quickly to their environment. | (B) The risk they pose has been exaggerated. | (C) They are more plentiful in animal life than plant life. | (D) They will continue to exist for longer than the human race.",
+              "answer": "D"
+            },
+            {
+              "num": "Q15",
+              "text": "In the second paragraph, the writer is impressed by the fact that: (A) each species tends to have vastly different microbes. | (B) some parts of the body contain relatively few microbes. | (C) the average individual has more microbial cells than human ones. | (D) scientists have limited understanding of how microbial cells behave.",
+              "answer": "C"
+            },
+            {
+              "num": "Q16",
+              "text": "What is the writer doing in the fifth paragraph? (A) explaining how a discovery was made | (B) comparing scientists' theories about microbes | (C) describing confusion among scientists | (D) giving details of how microbes cause disease",
+              "answer": "A"
+            }
+          ]
+        },
+        {
+          "group": "Questions 17–20",
+          "instruction": "Complete the summary using the list of words A–H: (A) solution | (B) partnership | (C) destruction | (D) exaggeration | (E) cleanliness | (F) regulations | (G) illness | (H) nutrition.",
+          "items": [
+            {
+              "num": "Q17",
+              "text": "Many have a beneficial effect, and only a relatively small number lead to [17] ________.",
+              "answer": "G (illness)"
+            },
+            {
+              "num": "Q18",
+              "text": "In fact, we should accept that our relationship with microbes is one based on [18] ________.",
+              "answer": "B (partnership)"
+            },
+            {
+              "num": "Q19",
+              "text": "Our poor [19] ________, our overuse of antibiotics, and our excessive focus on cleanliness are upsetting the bacterial balance.",
+              "answer": "H (nutrition)"
+            },
+            {
+              "num": "Q20",
+              "text": "Our excessive focus on [20] ________ may be contributing to the huge increase in allergies and immune system problems.",
+              "answer": "E (cleanliness)"
+            }
+          ]
+        },
+        {
+          "group": "Questions 21–26",
+          "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 2? (YES / NO / NOT GIVEN)",
+          "items": [
+            {
+              "num": "Q21",
+              "text": "It is possible that using antibacterial products in the home fails to have the desired effect.",
+              "answer": "YES"
+            },
+            {
+              "num": "Q22",
+              "text": "It is a good idea to ensure that children come into contact with as few bacteria as possible.",
+              "answer": "NO"
+            },
+            {
+              "num": "Q23",
+              "text": "Yong's book contains more case studies than are necessary.",
+              "answer": "NOT GIVEN"
+            },
+            {
+              "num": "Q24",
+              "text": "The case study about bacteria that prevent squid from being attacked may have limited appeal.",
+              "answer": "YES"
+            },
+            {
+              "num": "Q25",
+              "text": "Efforts to control dengue fever have been surprisingly successful.",
+              "answer": "NOT GIVEN"
+            },
+            {
+              "num": "Q26",
+              "text": "Microbes that reduce the risk of infection have already been put inside the walls of some hospital wards.",
+              "answer": "NO"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "vocab": 52,
+        "collocations": 29,
+        "paraphrases": 12
+      },
+      "vocab": [
+        {
+          "word": "disease",
+          "ipa": "/dɪˈziːz/",
+          "pos": "n",
+          "cefr": "B1",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "căn bệnh, bệnh tật",
+          "word_family": [
+            "diseased (adj)"
+          ],
+          "found_in": "both",
+          "context": "While fewer than one hundred species of bacteria bring disease, many thousands more play a vital role in maintaining our health."
+        },
+        {
+          "word": "surround",
+          "ipa": "/səˈraʊnd/",
+          "pos": "v",
+          "cefr": "B1",
+          "topics": [
+            "Environment & Nature",
+            "Science & Space"
+          ],
+          "meaning_vi": "bao quanh, vây quanh",
+          "word_family": [
+            "surrounding (adj)",
+            "surroundings (n)"
+          ],
+          "found_in": "passage",
+          "context": "And, of course, we are surrounded by microbes."
+        },
+        {
+          "word": "persuade",
+          "ipa": "/pəˈsweɪd/",
+          "pos": "v",
+          "cefr": "B1",
+          "topics": [
+            "Media & Communication"
+          ],
+          "meaning_vi": "thuyết phục",
+          "word_family": [
+            "persuasion (n)",
+            "persuasive (adj)"
+          ],
+          "found_in": "passage",
+          "context": "He takes us into the world of microbes in a bid to persuade us to love them as much as he does."
+        },
+        {
+          "word": "behaviour",
+          "ipa": "/bɪˈheɪ.vjər/",
+          "pos": "n",
+          "cefr": "B1",
+          "topics": [
+            "Health & Medicine",
+            "Science & Space"
+          ],
+          "meaning_vi": "hành vi, cách ứng xử",
+          "word_family": [
+            "behave (v)",
+            "behavioural (adj)"
+          ],
+          "found_in": "passage",
+          "context": "Bacteria aid digestion, regulate our immune systems, eliminate toxins, produce vitamins, and affect our behaviour."
+        },
+        {
+          "word": "protect",
+          "ipa": "/prəˈtekt/",
+          "pos": "v",
+          "cefr": "B1",
+          "topics": [
+            "Health & Medicine",
+            "Environment & Nature"
+          ],
+          "meaning_vi": "bảo vệ",
+          "word_family": [
+            "protection (n)",
+            "protective (adj)"
+          ],
+          "found_in": "passage",
+          "context": "Early exposure to a diverse range of bacteria may help protect children against allergies later."
+        },
+        {
+          "word": "attempt",
+          "ipa": "/əˈtempt/",
+          "pos": "n",
+          "cefr": "B1",
+          "topics": [
+            "Health & Medicine",
+            "Science & Space"
+          ],
+          "meaning_vi": "nỗ lực, sự cố gắng thử làm gì",
+          "word_family": [
+            "attempt (v)"
+          ],
+          "found_in": "passage",
+          "context": "In an attempt to stop mosquitoes spreading dengue fever, mosquitoes are being loaded with a bacterium."
+        },
+        {
+          "word": "infection",
+          "ipa": "/ɪnˈfek.ʃən/",
+          "pos": "n",
+          "cefr": "B1",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "sự nhiễm trùng, bệnh truyền nhiễm",
+          "word_family": [
+            "infect (v)",
+            "infectious (adj)",
+            "infected (adj)"
+          ],
+          "found_in": "both",
+          "context": "We could construct buildings with useful microbes built into their walls to fight off infections."
+        },
+        {
+          "word": "benefit",
+          "ipa": "/ˈben.ɪ.fɪt/",
+          "pos": "n",
+          "cefr": "B1",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "lợi ích, giá trị mang lại",
+          "word_family": [
+            "benefit (v)",
+            "beneficial (adj)"
+          ],
+          "found_in": "question",
+          "context": "New research shows that microbes have numerous benefits for humans."
+        },
+        {
+          "word": "effect",
+          "ipa": "/ɪˈfekt/",
+          "pos": "n",
+          "cefr": "B1",
+          "topics": [
+            "Health & Medicine",
+            "Science & Space"
+          ],
+          "meaning_vi": "tác động, hiệu quả",
+          "word_family": [
+            "effective (adj)",
+            "effectively (adv)"
+          ],
+          "found_in": "question",
+          "context": "It is possible that using antibacterial products in the home fails to have the desired effect."
+        },
+        {
+          "word": "reduce",
+          "ipa": "/rɪˈdʒuːs/",
+          "pos": "v",
+          "cefr": "B1",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "làm giảm, giảm bớt",
+          "word_family": [
+            "reduction (n)",
+            "reduced (adj)"
+          ],
+          "found_in": "question",
+          "context": "Microbes aid digestion, remove poisons, produce vitamins and may even help reduce obesity."
+        },
+        {
+          "word": "prevent",
+          "ipa": "/prɪˈvent/",
+          "pos": "v",
+          "cefr": "B1",
+          "topics": [
+            "Environment & Nature",
+            "Health & Medicine"
+          ],
+          "meaning_vi": "ngăn chặn, phòng ngừa",
+          "word_family": [
+            "prevention (n)",
+            "preventive (adj)"
+          ],
+          "found_in": "question",
+          "context": "The case study about bacteria that prevent squid from being attacked may have limited appeal."
+        },
+        {
+          "word": "discovery",
+          "ipa": "/dɪˈskʌv.ər.i/",
+          "pos": "n",
+          "cefr": "B1",
+          "topics": [
+            "Science & Space"
+          ],
+          "meaning_vi": "sự phát hiện, khám phá khoa học",
+          "word_family": [
+            "discover (v)"
+          ],
+          "found_in": "question",
+          "context": "What is the writer doing in the fifth paragraph? Explaining how a discovery was made."
+        },
+        {
+          "word": "populate",
+          "ipa": "/ˈpɒp.jʊ.leɪt/",
+          "pos": "v",
+          "cefr": "B2",
+          "topics": [
+            "Environment & Nature",
+            "Science & Space"
+          ],
+          "meaning_vi": "cư trú, sinh sống (trên một hành tinh/vùng)",
+          "word_family": [
+            "population (n)",
+            "populated (adj)"
+          ],
+          "found_in": "passage",
+          "context": "Microbes have populated this planet since long before animal life developed and they will outlive us."
+        },
+        {
+          "word": "outlive",
+          "ipa": "/ˌaʊtˈlɪv/",
+          "pos": "v",
+          "cefr": "C1",
+          "topics": [
+            "Environment & Nature",
+            "Science & Space"
+          ],
+          "meaning_vi": "sống lâu hơn, tồn tại lâu hơn ai đó",
+          "word_family": [],
+          "found_in": "passage",
+          "context": "Microbes have populated this planet since long before animal life developed and they will outlive us."
+        },
+        {
+          "word": "ubiquitous",
+          "ipa": "/juːˈbɪk.wɪ.təs/",
+          "pos": "adj",
+          "cefr": "C2",
+          "topics": [
+            "Science & Space",
+            "Environment & Nature"
+          ],
+          "meaning_vi": "có mặt ở khắp mọi nơi, phổ biến khắp chốn",
+          "word_family": [
+            "ubiquity (n)"
+          ],
+          "found_in": "passage",
+          "context": "Invisible to the naked eye, they are ubiquitous."
+        },
+        {
+          "word": "inhabit",
+          "ipa": "/ɪnˈhæb.ɪt/",
+          "pos": "v",
+          "cefr": "B2",
+          "topics": [
+            "Environment & Nature"
+          ],
+          "meaning_vi": "sinh sống, cư ngụ ở",
+          "word_family": [
+            "inhabitant (n)",
+            "habitat (n)"
+          ],
+          "found_in": "passage",
+          "context": "They inhabit the soil, air, rocks and water and are present within every form of life."
+        },
+        {
+          "word": "peril",
+          "ipa": "/ˈper.əl/",
+          "pos": "n",
+          "cefr": "C2",
+          "topics": [
+            "Health & Medicine",
+            "Environment & Nature"
+          ],
+          "meaning_vi": "nguy hiểm lớn, hiểm họa",
+          "word_family": [
+            "perilous (adj)"
+          ],
+          "found_in": "passage",
+          "context": "As Yong explains in his utterly absorbing and hugely important book, we mess with them at our peril."
+        },
+        {
+          "word": "species",
+          "ipa": "/ˈspiː.ʃiːz/",
+          "pos": "n",
+          "cefr": "B2",
+          "topics": [
+            "Environment & Nature",
+            "Science & Space"
+          ],
+          "meaning_vi": "loài (sinh vật)",
+          "word_family": [],
+          "found_in": "both",
+          "context": "Every species has its own colony of microbes, called a 'microbiome'."
+        },
+        {
+          "word": "colony",
+          "ipa": "/ˈkɒl.ə.ni/",
+          "pos": "n",
+          "cefr": "B2",
+          "topics": [
+            "Science & Space",
+            "Environment & Nature"
+          ],
+          "meaning_vi": "quần thể (vi sinh vật, động vật sống thành đàn)",
+          "word_family": [
+            "colonize (v)"
+          ],
+          "found_in": "passage",
+          "context": "Every species has its own colony of microbes, called a 'microbiome'."
+        },
+        {
+          "word": "dub",
+          "ipa": "/dʌb/",
+          "pos": "v",
+          "cefr": "C1",
+          "topics": [
+            "Media & Communication",
+            "Science & Space"
+          ],
+          "meaning_vi": "đặt biệt danh, gọi tên là",
+          "word_family": [],
+          "found_in": "passage",
+          "context": "Some scientists even suggest we should think of each species and its microbes as a single unit, dubbed a 'holobiont'."
+        },
+        {
+          "word": "adept",
+          "ipa": "/əˈdept/",
+          "pos": "adj",
+          "cefr": "C2",
+          "topics": [
+            "Work & Career",
+            "Media & Communication"
+          ],
+          "meaning_vi": "tài giỏi, điêu luyện, khéo léo",
+          "word_family": [
+            "adeptly (adv)"
+          ],
+          "found_in": "passage",
+          "context": "Yong, a young British science journalist, is an extraordinarily adept guide."
+        },
+        {
+          "word": "panache",
+          "ipa": "/pəˈnæʃ/",
+          "pos": "n",
+          "cefr": "C2",
+          "topics": [
+            "Culture, Art & Language",
+            "Media & Communication"
+          ],
+          "meaning_vi": "phong thái tự tin, duyên dáng và lôi cuốn",
+          "word_family": [],
+          "found_in": "passage",
+          "context": "Writing with lightness and panache, he has a knack of explaining complex science."
+        },
+        {
+          "word": "enthralling",
+          "ipa": "/ɪnˈθrɔː.lɪŋ/",
+          "pos": "adj",
+          "cefr": "C2",
+          "topics": [
+            "Culture, Art & Language",
+            "Media & Communication"
+          ],
+          "meaning_vi": "mê hoặc, lôi cuốn tuyệt đối",
+          "word_family": [
+            "enthral (v)",
+            "enthralled (adj)"
+          ],
+          "found_in": "passage",
+          "context": "He explains complex science in terms that are both easy to understand and totally enthralling."
+        },
+        {
+          "word": "bizarre",
+          "ipa": "/bɪˈzɑːr/",
+          "pos": "adj",
+          "cefr": "B2",
+          "topics": [
+            "Science & Space"
+          ],
+          "meaning_vi": "kỳ lạ, dị thường",
+          "word_family": [
+            "bizarrely (adv)"
+          ],
+          "found_in": "passage",
+          "context": "He takes us into the world of microbes - a bizarre, alien planet."
+        },
+        {
+          "word": "potent",
+          "ipa": "/ˈpəʊ.tənt/",
+          "pos": "adj",
+          "cefr": "C2",
+          "topics": [
+            "Science & Space",
+            "Health & Medicine"
+          ],
+          "meaning_vi": "mạnh mẽ, có tác động/sức mạnh lớn",
+          "word_family": [
+            "potency (n)"
+          ],
+          "found_in": "passage",
+          "context": "The first man to see these extraordinarily potent creatures was a Dutch lens-maker called Antony van Leeuwenhoek."
+        },
+        {
+          "word": "magnify",
+          "ipa": "/ˈmæɡ.nɪ.faɪ/",
+          "pos": "v",
+          "cefr": "C1",
+          "topics": [
+            "Science & Space",
+            "Technology & Innovation"
+          ],
+          "meaning_vi": "phóng đại (qua kính hiển vi)",
+          "word_family": [
+            "magnification (n)"
+          ],
+          "found_in": "passage",
+          "context": "Using microscopes of his own design that could magnify up to 270 times, he examined a drop of water."
+        },
+        {
+          "word": "endure",
+          "ipa": "/ɪnˈdʒʊər/",
+          "pos": "v",
+          "cefr": "C1",
+          "topics": [
+            "History & Archaeology"
+          ],
+          "meaning_vi": "tồn tại dai dẳng, kéo dài qua thời gian",
+          "word_family": [
+            "endurance (n)",
+            "enduring (adj)"
+          ],
+          "found_in": "passage",
+          "context": "It was Pasteur's 'germ theory' that gave bacteria the poor image that endures today."
+        },
+        {
+          "word": "plea",
+          "ipa": "/pliː/",
+          "pos": "n",
+          "cefr": "C1",
+          "topics": [
+            "Media & Communication",
+            "Society & Demographics"
+          ],
+          "meaning_vi": "lời kêu gọi khẩn thiết",
+          "word_family": [
+            "plead (v)"
+          ],
+          "found_in": "passage",
+          "context": "Yong's book is in many ways a plea for microbial tolerance."
+        },
+        {
+          "word": "tolerance",
+          "ipa": "/ˈtɒl.ər.əns/",
+          "pos": "n",
+          "cefr": "C1",
+          "topics": [
+            "Society & Demographics",
+            "Health & Medicine"
+          ],
+          "meaning_vi": "sự khoan dung, chấp nhận cởi mở",
+          "word_family": [
+            "tolerate (v)",
+            "tolerant (adj)",
+            "intolerance (n)"
+          ],
+          "found_in": "both",
+          "context": "Yong's book is in many ways a plea for microbial tolerance."
+        },
+        {
+          "word": "acknowledge",
+          "ipa": "/əkˈnɒl.ɪdʒ/",
+          "pos": "v",
+          "cefr": "B2",
+          "topics": [
+            "Media & Communication",
+            "Science & Space"
+          ],
+          "meaning_vi": "thừa nhận, công nhận",
+          "word_family": [
+            "acknowledgement (n)"
+          ],
+          "found_in": "passage",
+          "context": "The book also acknowledges that our attitude towards bacteria is not a simple one."
+        },
+        {
+          "word": "nurture",
+          "ipa": "/ˈnɜː.tʃər/",
+          "pos": "v",
+          "cefr": "C1",
+          "topics": [
+            "Health & Medicine",
+            "Environment & Nature"
+          ],
+          "meaning_vi": "nuôi dưỡng, chăm bẵm cho phát triển",
+          "word_family": [
+            "nurture (n)"
+          ],
+          "found_in": "passage",
+          "context": "We are sold yoghurts and drinks that supposedly nurture 'friendly' bacteria."
+        },
+        {
+          "word": "symbiotic",
+          "ipa": "/ˌsɪm.baɪˈɒt.ɪk/",
+          "pos": "adj",
+          "cefr": "C2",
+          "topics": [
+            "Science & Space",
+            "Environment & Nature"
+          ],
+          "meaning_vi": "cộng sinh (cùng tồn tại và tương tác lẫn nhau)",
+          "word_family": [
+            "symbiosis (n)"
+          ],
+          "found_in": "passage",
+          "context": "Instead we should realise we have a symbiotic relationship, that can be mutually beneficial or mutually destructive."
+        },
+        {
+          "word": "destructive",
+          "ipa": "/dɪˈstrʌk.tɪv/",
+          "pos": "adj",
+          "cefr": "B2",
+          "topics": [
+            "Environment & Nature",
+            "Health & Medicine"
+          ],
+          "meaning_vi": "mang tính phá hủy, gây hại",
+          "word_family": [
+            "destroy (v)",
+            "destruction (n)"
+          ],
+          "found_in": "both",
+          "context": "We have a symbiotic relationship that can be mutually beneficial or mutually destructive."
+        },
+        {
+          "word": "unravel",
+          "ipa": "/ʌnˈræv.əl/",
+          "pos": "v",
+          "cefr": "C2",
+          "topics": [
+            "Science & Space"
+          ],
+          "meaning_vi": "làm sáng tỏ, gỡ rối (một cơ chế phức tạp)",
+          "word_family": [],
+          "found_in": "passage",
+          "context": "New research is now unravelling the ways in which bacteria aid digestion and regulate our immune systems."
+        },
+        {
+          "word": "regulate",
+          "ipa": "/ˈreɡ.jʊ.leɪt/",
+          "pos": "v",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine",
+            "Science & Space"
+          ],
+          "meaning_vi": "điều hòa, điều tiết",
+          "word_family": [
+            "regulation (n)",
+            "regulatory (adj)"
+          ],
+          "found_in": "passage",
+          "context": "Bacteria aid digestion, regulate our immune systems, eliminate toxins, and produce vitamins."
+        },
+        {
+          "word": "eliminate",
+          "ipa": "/ɪˈlɪm.ɪ.neɪt/",
+          "pos": "v",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "loại bỏ, đào thải hoàn toàn",
+          "word_family": [
+            "elimination (n)"
+          ],
+          "found_in": "passage",
+          "context": "Bacteria regulate our immune systems, eliminate toxins, and combat obesity."
+        },
+        {
+          "word": "toxin",
+          "ipa": "/ˈtɒk.sɪn/",
+          "pos": "n",
+          "cefr": "C1",
+          "topics": [
+            "Health & Medicine",
+            "Environment & Nature"
+          ],
+          "meaning_vi": "độc tố",
+          "word_family": [
+            "toxic (adj)",
+            "toxicity (n)"
+          ],
+          "found_in": "passage",
+          "context": "Bacteria aid digestion, regulate our immune systems, and eliminate toxins."
+        },
+        {
+          "word": "combat",
+          "ipa": "/ˈkɒm.bæt/",
+          "pos": "v",
+          "cefr": "C1",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "chống lại, đẩy lùi (bệnh tật, vấn nạn)",
+          "word_family": [
+            "combat (n)"
+          ],
+          "found_in": "passage",
+          "context": "Bacteria affect our behaviour and even combat obesity."
+        },
+        {
+          "word": "obesity",
+          "ipa": "/əʊˈbiː.sə.ti/",
+          "pos": "n",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "bệnh béo phì",
+          "word_family": [
+            "obese (adj)"
+          ],
+          "found_in": "both",
+          "context": "Bacteria affect our behaviour and even combat obesity."
+        },
+        {
+          "word": "obsession",
+          "ipa": "/əbˈseʃ.ən/",
+          "pos": "n",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine",
+            "Society & Demographics"
+          ],
+          "meaning_vi": "nỗi ám ảnh thái quá",
+          "word_family": [
+            "obsess (v)",
+            "obsessive (adj)",
+            "obsessed (adj)"
+          ],
+          "found_in": "passage",
+          "context": "Our obsession with hygiene and overuse of antibiotics are disrupting the bacterial balance."
+        },
+        {
+          "word": "hygiene",
+          "ipa": "/ˈhaɪ.dʒiːn/",
+          "pos": "n",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "vệ sinh cá nhân / giữ gìn sạch sẽ",
+          "word_family": [
+            "hygienic (adj)",
+            "unhygienic (adj)"
+          ],
+          "found_in": "passage",
+          "context": "Our obsession with hygiene and our overuse of antibiotics are disrupting the bacterial balance."
+        },
+        {
+          "word": "disrupt",
+          "ipa": "/dɪsˈrʌpt/",
+          "pos": "v",
+          "cefr": "C1",
+          "topics": [
+            "Health & Medicine",
+            "Science & Space"
+          ],
+          "meaning_vi": "làm rối loạn, phá vỡ (sự cân bằng)",
+          "word_family": [
+            "disruption (n)",
+            "disruptive (adj)"
+          ],
+          "found_in": "passage",
+          "context": "Our unhealthy, low-fibre diets are disrupting the bacterial balance."
+        },
+        {
+          "word": "soaring",
+          "ipa": "/ˈsɔː.rɪŋ/",
+          "pos": "adj",
+          "cefr": "C1",
+          "topics": [
+            "Health & Medicine",
+            "Business & Economy"
+          ],
+          "meaning_vi": "tăng vọt, tăng phi mã",
+          "word_family": [
+            "soar (v)"
+          ],
+          "found_in": "passage",
+          "context": "This may be responsible for soaring rates of allergies and immune problems."
+        },
+        {
+          "word": "excessive",
+          "ipa": "/ekˈses.ɪv/",
+          "pos": "adj",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "quá mức, thái quá",
+          "word_family": [
+            "excess (n)",
+            "excessively (adv)"
+          ],
+          "found_in": "both",
+          "context": "The excessive use of household detergents and antibacterial products destroys helpful microbes."
+        },
+        {
+          "word": "exposure",
+          "ipa": "/ɪkˈspəʊ.ʒər/",
+          "pos": "n",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine",
+            "Environment & Nature"
+          ],
+          "meaning_vi": "sự tiếp xúc (với vi khuẩn, môi trường)",
+          "word_family": [
+            "expose (v)",
+            "exposed (adj)"
+          ],
+          "found_in": "passage",
+          "context": "Keeping a dog as a pet gives children early exposure to a diverse range of bacteria."
+        },
+        {
+          "word": "diverse",
+          "ipa": "/daɪˈvɜːs/",
+          "pos": "adj",
+          "cefr": "B2",
+          "topics": [
+            "Environment & Nature",
+            "Science & Space"
+          ],
+          "meaning_vi": "đa dạng, phong phú",
+          "word_family": [
+            "diversity (n)",
+            "diversify (v)"
+          ],
+          "found_in": "passage",
+          "context": "Keeping a dog gives children early exposure to a diverse range of bacteria."
+        },
+        {
+          "word": "halt",
+          "ipa": "/hɔːlt/",
+          "pos": "v",
+          "cefr": "C1",
+          "topics": [
+            "Environment & Nature",
+            "Health & Medicine"
+          ],
+          "meaning_vi": "ngăn chặn, làm dừng lại",
+          "word_family": [
+            "halt (n)"
+          ],
+          "found_in": "passage",
+          "context": "A fungus wiping out entire populations of frogs can be halted by a rare microbial bacterium."
+        },
+        {
+          "word": "predator",
+          "ipa": "/ˈpred.ə.tər/",
+          "pos": "n",
+          "cefr": "C1",
+          "topics": [
+            "Environment & Nature"
+          ],
+          "meaning_vi": "động vật săn mồi, kẻ săn mồi",
+          "word_family": [
+            "predatory (adj)"
+          ],
+          "found_in": "passage",
+          "context": "Squid carry luminescent bacteria that protect them against predators."
+        },
+        {
+          "word": "distaste",
+          "ipa": "/dɪsˈteɪst/",
+          "pos": "n",
+          "cefr": "C2",
+          "topics": [
+            "Culture, Art & Language"
+          ],
+          "meaning_vi": "sự ghê tởm, ác cảm, không ưa",
+          "word_family": [
+            "distasteful (adj)"
+          ],
+          "found_in": "passage",
+          "context": "If you can overcome your distaste for some of the investigations, the reasons for Yong's enthusiasm become clear."
+        },
+        {
+          "word": "manipulate",
+          "ipa": "/məˈnɪp.jʊ.leɪt/",
+          "pos": "v",
+          "cefr": "C1",
+          "topics": [
+            "Science & Space",
+            "Technology & Innovation"
+          ],
+          "meaning_vi": "thao tác, điều khiển, tác động có chủ đích",
+          "word_family": [
+            "manipulation (n)",
+            "manipulative (adj)"
+          ],
+          "found_in": "passage",
+          "context": "In the future, our ability to manipulate microbes means we could construct buildings with useful microbes."
+        },
+        {
+          "word": "neonatal",
+          "ipa": "/ˌniː.əʊˈneɪ.təl/",
+          "pos": "adj",
+          "cefr": "C2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "thuộc về trẻ sơ sinh",
+          "word_family": [],
+          "found_in": "passage",
+          "context": "Just imagine a neonatal hospital ward coated in a specially mixed cocktail of microbes."
+        },
+        {
+          "word": "misleading",
+          "ipa": "/ˌmɪsˈliː.dɪŋ/",
+          "pos": "adj",
+          "cefr": "B2",
+          "topics": [
+            "Media & Communication"
+          ],
+          "meaning_vi": "gây hiểu nhầm, sai lệch",
+          "word_family": [
+            "mislead (v)"
+          ],
+          "found_in": "question",
+          "context": "Although it is misleading to think of microbes as 'friendly', we should also stop thinking of them as the enemy."
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "invisible to the naked eye",
+          "cefr": "C1",
+          "topics": [
+            "Science & Space"
+          ],
+          "meaning_vi": "vô hình trước mắt thường",
+          "found_in": "passage",
+          "context": "Invisible to the naked eye, they are ubiquitous."
+        },
+        {
+          "phrase": "utterly absorbing",
+          "cefr": "C2",
+          "topics": [
+            "Culture, Art & Language",
+            "Media & Communication"
+          ],
+          "meaning_vi": "cực kỳ lôi cuốn, hấp dẫn tuyệt đối",
+          "found_in": "passage",
+          "context": "As Yong explains in his utterly absorbing and hugely important book, we mess with them at our peril."
+        },
+        {
+          "phrase": "at one's peril",
+          "cefr": "C2",
+          "topics": [
+            "Health & Medicine",
+            "Environment & Nature"
+          ],
+          "meaning_vi": "chuốc lấy hiểm họa lớn cho chính mình",
+          "found_in": "passage",
+          "context": "We mess with them at our peril."
+        },
+        {
+          "phrase": "by and large",
+          "cefr": "C1",
+          "topics": [
+            "Media & Communication"
+          ],
+          "meaning_vi": "nhìn chung, về đại thể",
+          "found_in": "passage",
+          "context": "In each human there are microbes that live only in the stomach, the mouth or the armpit and by and large they do so peacefully."
+        },
+        {
+          "phrase": "out of context",
+          "cefr": "B2",
+          "topics": [
+            "Science & Space",
+            "Media & Communication"
+          ],
+          "meaning_vi": "nằm sai vị trí / tách khỏi ngữ cảnh vốn có",
+          "found_in": "passage",
+          "context": "So 'bad' microbes are just microbes out of context."
+        },
+        {
+          "phrase": "have a knack of",
+          "cefr": "C1",
+          "topics": [
+            "Work & Career",
+            "Media & Communication"
+          ],
+          "meaning_vi": "có tài khéo léo trong việc",
+          "found_in": "passage",
+          "context": "Writing with lightness and panache, he has a knack of explaining complex science."
+        },
+        {
+          "phrase": "in a bid to",
+          "cefr": "C1",
+          "topics": [
+            "Media & Communication"
+          ],
+          "meaning_vi": "trong nỗ lực nhằm",
+          "found_in": "passage",
+          "context": "He takes us into the world of microbes in a bid to persuade us to love them as much as he does."
+        },
+        {
+          "phrase": "teeming with",
+          "cefr": "C2",
+          "topics": [
+            "Environment & Nature",
+            "Science & Space"
+          ],
+          "meaning_vi": "đầy ắp, lúc nhúc (sinh vật)",
+          "found_in": "passage",
+          "context": "He examined a drop of water from a nearby lake and found it teeming with tiny creatures."
+        },
+        {
+          "phrase": "play a vital role in",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine",
+            "Science & Space"
+          ],
+          "meaning_vi": "đóng một vai trò thiết yếu trong",
+          "found_in": "passage",
+          "context": "Many thousands more play a vital role in maintaining our health."
+        },
+        {
+          "phrase": "pose dangers",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "gây ra mối nguy hiểm",
+          "found_in": "passage",
+          "context": "We tend to see the dangers posed by bacteria."
+        },
+        {
+          "phrase": "a symbiotic relationship",
+          "cefr": "C2",
+          "topics": [
+            "Science & Space",
+            "Environment & Nature"
+          ],
+          "meaning_vi": "mối quan hệ cộng sinh",
+          "found_in": "passage",
+          "context": "Instead we should realise we have a symbiotic relationship, that can be mutually beneficial or mutually destructive."
+        },
+        {
+          "phrase": "mutually beneficial",
+          "cefr": "C1",
+          "topics": [
+            "Science & Space",
+            "Business & Economy"
+          ],
+          "meaning_vi": "đôi bên cùng có lợi",
+          "found_in": "passage",
+          "context": "We have a symbiotic relationship that can be mutually beneficial or mutually destructive."
+        },
+        {
+          "phrase": "aid digestion",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine",
+            "Agriculture & Food"
+          ],
+          "meaning_vi": "hỗ trợ tiêu hóa",
+          "found_in": "both",
+          "context": "New research is now unravelling the ways in which bacteria aid digestion."
+        },
+        {
+          "phrase": "regulate the immune system",
+          "cefr": "C1",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "điều hòa hệ miễn dịch",
+          "found_in": "passage",
+          "context": "Bacteria aid digestion, regulate our immune systems, eliminate toxins, and produce vitamins."
+        },
+        {
+          "phrase": "eliminate toxins",
+          "cefr": "C1",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "đào thải độc tố",
+          "found_in": "passage",
+          "context": "Bacteria regulate our immune systems, eliminate toxins, and produce vitamins."
+        },
+        {
+          "phrase": "combat obesity",
+          "cefr": "C1",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "chống lại bệnh béo phì",
+          "found_in": "passage",
+          "context": "Bacteria affect our behaviour and even combat obesity."
+        },
+        {
+          "phrase": "obsession with hygiene",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "nỗi ám ảnh với việc giữ vệ sinh sạch sẽ",
+          "found_in": "passage",
+          "context": "Our obsession with hygiene, our overuse of antibiotics and our unhealthy, low-fibre diets are disrupting the bacterial balance."
+        },
+        {
+          "phrase": "overuse of antibiotics",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "việc lạm dụng thuốc kháng sinh",
+          "found_in": "both",
+          "context": "Our overuse of antibiotics and low-fibre diets are disrupting the bacterial balance."
+        },
+        {
+          "phrase": "disrupt the bacterial balance",
+          "cefr": "C1",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "phá vỡ sự cân bằng hệ vi khuẩn",
+          "found_in": "passage",
+          "context": "Our unhealthy, low-fibre diets are disrupting the bacterial balance."
+        },
+        {
+          "phrase": "soaring rates of allergies",
+          "cefr": "C1",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "tỷ lệ dị ứng tăng vọt",
+          "found_in": "passage",
+          "context": "This may be responsible for soaring rates of allergies and immune problems."
+        },
+        {
+          "phrase": "turn accepted norms upside down",
+          "cefr": "C1",
+          "topics": [
+            "Science & Space",
+            "Society & Demographics"
+          ],
+          "meaning_vi": "đảo ngược hoàn toàn những quan niệm đã được chấp nhận trước đây",
+          "found_in": "passage",
+          "context": "The most recent research actually turns accepted norms upside down."
+        },
+        {
+          "phrase": "keep ... at bay",
+          "cefr": "C2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "ngăn chặn, giữ khoảng cách không cho (mầm bệnh) tấn công",
+          "found_in": "passage",
+          "context": "Antibacterial products actually destroy the microbes that normally keep the more dangerous germs at bay."
+        },
+        {
+          "phrase": "early exposure to",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "sự tiếp xúc sớm với",
+          "found_in": "passage",
+          "context": "Keeping a dog as a pet gives children early exposure to a diverse range of bacteria."
+        },
+        {
+          "phrase": "a diverse range of",
+          "cefr": "B2",
+          "topics": [
+            "Environment & Nature",
+            "Science & Space"
+          ],
+          "meaning_vi": "một loạt đa dạng các",
+          "found_in": "passage",
+          "context": "Keeping a dog gives children early exposure to a diverse range of bacteria."
+        },
+        {
+          "phrase": "wipe out entire populations",
+          "cefr": "C1",
+          "topics": [
+            "Environment & Nature"
+          ],
+          "meaning_vi": "xóa sổ toàn bộ quần thể",
+          "found_in": "passage",
+          "context": "A fungus is wiping out entire populations of frogs."
+        },
+        {
+          "phrase": "overcome one's distaste for",
+          "cefr": "C2",
+          "topics": [
+            "Culture, Art & Language"
+          ],
+          "meaning_vi": "vượt qua cảm giác ghê sợ/không ưa đối với",
+          "found_in": "passage",
+          "context": "If you can overcome your distaste for some of the investigations, the reasons for Yong's enthusiasm become clear."
+        },
+        {
+          "phrase": "fight off infections",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "chống chọi / đẩy lùi các bệnh nhiễm trùng",
+          "found_in": "passage",
+          "context": "We could construct buildings with useful microbes built into their walls to fight off infections."
+        },
+        {
+          "phrase": "have the desired effect",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine",
+            "Science & Space"
+          ],
+          "meaning_vi": "đạt được hiệu quả như mong muốn",
+          "found_in": "question",
+          "context": "It is possible that using antibacterial products in the home fails to have the desired effect."
+        },
+        {
+          "phrase": "come into contact with",
+          "cefr": "B2",
+          "topics": [
+            "Health & Medicine"
+          ],
+          "meaning_vi": "tiếp xúc với",
+          "found_in": "question",
+          "context": "It is a good idea to ensure that children come into contact with as few bacteria as possible."
+        }
+      ],
+      "paraphrases": [
+        {
+          "question_num": "Q14",
+          "in_question": "will continue to exist for longer than the human race (Option D)",
+          "in_passage": "they will outlive us",
+          "topics": [
+            "Environment & Nature",
+            "Science & Space"
+          ]
+        },
+        {
+          "question_num": "Q15",
+          "in_question": "the average individual has more microbial cells than human ones (Option C)",
+          "in_passage": "while the number of human cells in the average person is about 30 trillion, the number of microbial ones is higher - about 39 trillion",
+          "topics": [
+            "Science & Space",
+            "Health & Medicine"
+          ]
+        },
+        {
+          "question_num": "Q16",
+          "in_question": "explaining how a discovery was made (Option A)",
+          "in_passage": "Using microscopes of his own design that could magnify up to 270 times, he examined a drop of water from a nearby lake and found it teeming with tiny creatures",
+          "topics": [
+            "Science & Space",
+            "History & Archaeology"
+          ]
+        },
+        {
+          "question_num": "Q17",
+          "in_question": "only a relatively small number lead to illness (G)",
+          "in_passage": "while fewer than one hundred species of bacteria bring disease",
+          "topics": [
+            "Health & Medicine"
+          ]
+        },
+        {
+          "question_num": "Q18",
+          "in_question": "our relationship with microbes is one based on partnership (B)",
+          "in_passage": "we should realise we have a symbiotic relationship",
+          "topics": [
+            "Science & Space",
+            "Health & Medicine"
+          ]
+        },
+        {
+          "question_num": "Q19",
+          "in_question": "Our poor nutrition (H)",
+          "in_passage": "our unhealthy, low-fibre diets",
+          "topics": [
+            "Health & Medicine",
+            "Agriculture & Food"
+          ]
+        },
+        {
+          "question_num": "Q20",
+          "in_question": "excessive focus on cleanliness (E)",
+          "in_passage": "Our obsession with hygiene",
+          "topics": [
+            "Health & Medicine"
+          ]
+        },
+        {
+          "question_num": "Q20",
+          "in_question": "upsetting the bacterial balance and contributing to the huge increase in allergies",
+          "in_passage": "disrupting the bacterial balance and may be responsible for soaring rates of allergies and immune problems",
+          "topics": [
+            "Health & Medicine"
+          ]
+        },
+        {
+          "question_num": "Q21",
+          "in_question": "using antibacterial products in the home fails to have the desired effect",
+          "in_passage": "the excessive use of household detergents and antibacterial products actually destroys the microbes that normally keep the more dangerous germs at bay",
+          "topics": [
+            "Health & Medicine"
+          ]
+        },
+        {
+          "question_num": "Q22",
+          "in_question": "ensure that children come into contact with as few bacteria as possible (NO)",
+          "in_passage": "gives children early exposure to a diverse range of bacteria, which may help protect them against allergies later",
+          "topics": [
+            "Health & Medicine"
+          ]
+        },
+        {
+          "question_num": "Q24",
+          "in_question": "case study about bacteria that prevent squid from being attacked may have limited appeal",
+          "in_passage": "Another is about squid that carry luminescent bacteria that protect them against predators",
+          "topics": [
+            "Environment & Nature",
+            "Science & Space"
+          ]
+        },
+        {
+          "question_num": "Q26",
+          "in_question": "have already been put inside the walls of some hospital wards (NO)",
+          "in_passage": "In the future, our ability to manipulate microbes means we could construct buildings with useful microbes built into their walls to fight off infections",
+          "topics": [
+            "Health & Medicine",
+            "Urbanization & Architecture"
           ]
         }
       ]
