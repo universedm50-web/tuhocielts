@@ -104,6 +104,7 @@ function buildDatabase() {
 
   const vocabMap = new Map();
   const collocationMap = new Map();
+  const phrasalVerbMap = new Map();
   const paraphrases = [];
   const passages = [];
 
@@ -119,6 +120,7 @@ function buildDatabase() {
 
     const pVocab = Array.isArray(p.vocab) ? p.vocab : [];
     const pCollocations = Array.isArray(p.collocations) ? p.collocations : [];
+    const pPhrasalVerbs = Array.isArray(p.phrasal_verbs) ? p.phrasal_verbs : [];
     const pParaphrases = Array.isArray(p.paraphrases) ? p.paraphrases : [];
 
     // Process vocab
@@ -187,6 +189,36 @@ function buildDatabase() {
       }
     }
 
+    // Process phrasal verbs
+    for (const item of pPhrasalVerbs) {
+      const phrase = (item.phrase || '').trim();
+      if (!phrase) continue;
+
+      const key = phrase.toLowerCase();
+      const occurrence = {
+        ...passageMeta,
+        found_in: item.found_in || 'passage',
+        context: item.context || '',
+      };
+
+      if (!phrasalVerbMap.has(key)) {
+        phrasalVerbMap.set(key, {
+          key,
+          type: 'phrasal_verb',
+          phrase,
+          cefr: (item.cefr || 'B1').toUpperCase(),
+          topics: uniqueMerge([], item.topics),
+          meaning_vi: item.meaning_vi || '',
+          occurrences: [occurrence],
+        });
+      } else {
+        const existing = phrasalVerbMap.get(key);
+        existing.topics = uniqueMerge(existing.topics, item.topics);
+        if (!existing.meaning_vi && item.meaning_vi) existing.meaning_vi = item.meaning_vi;
+        existing.occurrences.push(occurrence);
+      }
+    }
+
     // Process paraphrases
     const normalizedParaphrases = pParaphrases.map((item) => ({
       ...item,
@@ -236,10 +268,12 @@ function buildDatabase() {
       counts: {
         vocab: pVocab.length,
         collocations: pCollocations.length,
+        phrasal_verbs: pPhrasalVerbs.length,
         paraphrases: normalizedParaphrases.length,
       },
       vocab: pVocab,
       collocations: pCollocations,
+      phrasal_verbs: pPhrasalVerbs,
       paraphrases: normalizedParaphrases,
     });
   }
@@ -250,6 +284,9 @@ function buildDatabase() {
   const collocations = Array.from(collocationMap.values()).sort((a, b) =>
     a.phrase.localeCompare(b.phrase, 'en', { sensitivity: 'base' })
   );
+  const phrasal_verbs = Array.from(phrasalVerbMap.values()).sort((a, b) =>
+    a.phrase.localeCompare(b.phrase, 'en', { sensitivity: 'base' })
+  );
 
   const db = {
     generated_at: new Date().toISOString(),
@@ -257,10 +294,12 @@ function buildDatabase() {
       total_passages: passages.length,
       total_vocab: vocab.length,
       total_collocations: collocations.length,
+      total_phrasal_verbs: phrasal_verbs.length,
       total_paraphrases: paraphrases.length,
     },
     vocab,
     collocations,
+    phrasal_verbs,
     paraphrases,
     passages,
   };
@@ -269,7 +308,7 @@ function buildDatabase() {
 
   console.log('✓ Build thành công: data/db.json');
   console.log(
-    `  - Passages: ${db.stats.total_passages} | Vocab (unique): ${db.stats.total_vocab} | Collocations (unique): ${db.stats.total_collocations} | Paraphrases: ${db.stats.total_paraphrases}`
+    `  - Passages: ${db.stats.total_passages} | Vocab (unique): ${db.stats.total_vocab} | Collocations (unique): ${db.stats.total_collocations} | Phrasal Verbs (unique): ${db.stats.total_phrasal_verbs} | Paraphrases: ${db.stats.total_paraphrases}`
   );
 
   runQualityAudit(db);
@@ -327,6 +366,20 @@ function runQualityAudit(db) {
       checkTopics(c.topics, `collocation:${c.phrase}`);
       if (!VALID_CEFR.has(String(c.cefr || '').toUpperCase())) {
         warn(p.id, `CEFR không hợp lệ "${c.cefr}" ở collocation "${c.phrase}"`);
+      }
+    }
+
+    const isListening = String(p.skill || '').toLowerCase() === 'listening';
+    if (isListening && (!Array.isArray(p.phrasal_verbs) || p.phrasal_verbs.length === 0)) {
+      warn(p.id, 'Bài Listening thiếu danh sách phrasal_verbs.');
+    }
+    for (const pv of p.phrasal_verbs || []) {
+      checkTopics(pv.topics, `phrasal_verb:${pv.phrase}`);
+      if (!VALID_CEFR.has(String(pv.cefr || '').toUpperCase())) {
+        warn(p.id, `CEFR không hợp lệ "${pv.cefr}" ở phrasal verb "${pv.phrase}"`);
+      }
+      if (!pv.meaning_vi || !pv.context) {
+        warn(p.id, `Thiếu meaning_vi/context ở phrasal verb "${pv.phrase}"`);
       }
     }
 

@@ -41,9 +41,11 @@
     progress: {
       masteredVocab: new Set(),
       masteredCollocations: new Set(),
+      masteredPhrasalVerbs: new Set(),
       completedPassages: new Set(),
       flaggedVocab: new Set(),
       flaggedCollocations: new Set(),
+      flaggedPhrasalVerbs: new Set(),
       flaggedQuestions: new Set(),
     },
     activeScreen: 'topics', // 'topics' | 'paraphrases' | 'cambridge'
@@ -156,15 +158,15 @@
   }
 
   function isEntryMastered(type, key) {
-    return type === 'collocation'
-      ? state.progress.masteredCollocations.has(key)
-      : state.progress.masteredVocab.has(key);
+    if (type === 'collocation') return state.progress.masteredCollocations.has(key);
+    if (type === 'phrasal_verb') return state.progress.masteredPhrasalVerbs.has(key);
+    return state.progress.masteredVocab.has(key);
   }
 
   function isEntryFlagged(type, key) {
-    return type === 'collocation'
-      ? state.progress.flaggedCollocations.has(key)
-      : state.progress.flaggedVocab.has(key);
+    if (type === 'collocation') return state.progress.flaggedCollocations.has(key);
+    if (type === 'phrasal_verb') return state.progress.flaggedPhrasalVerbs.has(key);
+    return state.progress.flaggedVocab.has(key);
   }
 
   function questionFlagKey(passageId, qNum) {
@@ -271,6 +273,9 @@
       if (Array.isArray(parsed.masteredCollocations)) {
         state.progress.masteredCollocations = new Set(parsed.masteredCollocations);
       }
+      if (Array.isArray(parsed.masteredPhrasalVerbs)) {
+        state.progress.masteredPhrasalVerbs = new Set(parsed.masteredPhrasalVerbs);
+      }
       if (Array.isArray(parsed.completedPassages)) {
         state.progress.completedPassages = new Set(parsed.completedPassages);
       }
@@ -279,6 +284,9 @@
       }
       if (Array.isArray(parsed.flaggedCollocations)) {
         state.progress.flaggedCollocations = new Set(parsed.flaggedCollocations);
+      }
+      if (Array.isArray(parsed.flaggedPhrasalVerbs)) {
+        state.progress.flaggedPhrasalVerbs = new Set(parsed.flaggedPhrasalVerbs);
       }
       if (Array.isArray(parsed.flaggedQuestions)) {
         state.progress.flaggedQuestions = new Set(parsed.flaggedQuestions);
@@ -294,9 +302,11 @@
       updated_at: new Date().toISOString(),
       masteredVocab: Array.from(state.progress.masteredVocab),
       masteredCollocations: Array.from(state.progress.masteredCollocations),
+      masteredPhrasalVerbs: Array.from(state.progress.masteredPhrasalVerbs),
       completedPassages: Array.from(state.progress.completedPassages),
       flaggedVocab: Array.from(state.progress.flaggedVocab),
       flaggedCollocations: Array.from(state.progress.flaggedCollocations),
+      flaggedPhrasalVerbs: Array.from(state.progress.flaggedPhrasalVerbs),
       flaggedQuestions: Array.from(state.progress.flaggedQuestions),
     };
     try {
@@ -312,9 +322,11 @@
       exported_at: new Date().toISOString(),
       masteredVocab: Array.from(state.progress.masteredVocab),
       masteredCollocations: Array.from(state.progress.masteredCollocations),
+      masteredPhrasalVerbs: Array.from(state.progress.masteredPhrasalVerbs),
       completedPassages: Array.from(state.progress.completedPassages),
       flaggedVocab: Array.from(state.progress.flaggedVocab),
       flaggedCollocations: Array.from(state.progress.flaggedCollocations),
+      flaggedPhrasalVerbs: Array.from(state.progress.flaggedPhrasalVerbs),
       flaggedQuestions: Array.from(state.progress.flaggedQuestions),
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], {
@@ -347,9 +359,11 @@
         }
         state.progress.masteredVocab = new Set(parsed.masteredVocab || []);
         state.progress.masteredCollocations = new Set(parsed.masteredCollocations || []);
+        state.progress.masteredPhrasalVerbs = new Set(parsed.masteredPhrasalVerbs || []);
         state.progress.completedPassages = new Set(parsed.completedPassages || []);
         state.progress.flaggedVocab = new Set(parsed.flaggedVocab || []);
         state.progress.flaggedCollocations = new Set(parsed.flaggedCollocations || []);
+        state.progress.flaggedPhrasalVerbs = new Set(parsed.flaggedPhrasalVerbs || []);
         state.progress.flaggedQuestions = new Set(parsed.flaggedQuestions || []);
         saveProgress();
         renderAll();
@@ -365,7 +379,9 @@
     const set =
       type === 'collocation'
         ? state.progress.masteredCollocations
-        : state.progress.masteredVocab;
+        : type === 'phrasal_verb'
+          ? state.progress.masteredPhrasalVerbs
+          : state.progress.masteredVocab;
     if (set.has(key)) {
       set.delete(key);
     } else {
@@ -384,7 +400,9 @@
     const set =
       type === 'collocation'
         ? state.progress.flaggedCollocations
-        : state.progress.flaggedVocab;
+        : type === 'phrasal_verb'
+          ? state.progress.flaggedPhrasalVerbs
+          : state.progress.flaggedVocab;
     if (set.has(key)) {
       set.delete(key);
     } else {
@@ -621,7 +639,8 @@
       .map((entry) => {
         const mastered = isEntryMastered(entry.type, entry.key);
         const flagged = isEntryFlagged(entry.type, entry.key);
-        const displayTitle = entry.type === 'collocation' ? entry.phrase : entry.word;
+        const displayTitle =
+          entry.type === 'collocation' || entry.type === 'phrasal_verb' ? entry.phrase : entry.word;
         const cefr = escapeHtml(entry.cefr || 'B2');
 
         const wordFamilyHtml =
@@ -667,7 +686,9 @@
                   ${
                     entry.type === 'collocation'
                       ? `<span class="entry-type-pill">Collocation</span>`
-                      : ''
+                      : entry.type === 'phrasal_verb'
+                        ? `<span class="entry-type-pill entry-type-pill-pv">Phrasal Verb</span>`
+                        : ''
                   }
                   ${
                     (entry.occurrences || []).length >= 2
@@ -724,7 +745,8 @@
     const occ = (entry.occurrences || [])[occIndex];
     if (!occ) return;
 
-    const term = entry.type === 'collocation' ? entry.phrase : entry.word;
+    const term =
+      entry.type === 'collocation' || entry.type === 'phrasal_verb' ? entry.phrase : entry.word;
     const foundIn = String(occ.found_in || 'passage').toLowerCase();
 
     state.modalPassageId = occ.passage_id;
@@ -1129,7 +1151,11 @@
             ${(p.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
           </div>
           <div class="part-stats">
-            ${p.counts.vocab} từ vựng • ${p.counts.collocations} collocations • ${p.counts.paraphrases} paraphrases
+            ${p.counts.vocab} từ vựng • ${p.counts.collocations} collocations${
+              String(p.skill).toLowerCase() === 'listening' || (p.counts.phrasal_verbs || 0) > 0
+                ? ` • ${p.counts.phrasal_verbs || 0} phrasal verbs`
+                : ''
+            } • ${p.counts.paraphrases} paraphrases
           </div>
         </button>
       `;
@@ -1192,6 +1218,30 @@
           }
         }
       }
+
+      // Fallback for collocations/phrasal verbs with inflected verb or short pronoun object (e.g. "sort out" -> "sorted it out")
+      if (!matchedFocus && candidates.length > 0 && candidates[0].includes(' ')) {
+        const words = candidates[0].split(/\s+/).filter(Boolean);
+        if (words.length >= 2 && words.length <= 4) {
+          const firstStem = escapeHtml(words[0].replace(/e$/i, '')).replace(
+            /[.*+?^${}()|[\]\\]/g,
+            '\\$&'
+          );
+          const restEscaped = words
+            .slice(1)
+            .map((w) => escapeHtml(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+            .join('\\s+');
+          try {
+            const pvRegex = new RegExp(`(\\b${firstStem}\\w*(?:\\s+\\w+){0,2}\\s+${restEscaped}\\b)`, 'gi');
+            if (pvRegex.test(html)) {
+              html = html.replace(pvRegex, '<mark class="reader-focus-mark">$1</mark>');
+              matchedFocus = true;
+            }
+          } catch (_) {
+            // ignore regex error
+          }
+        }
+      }
     }
 
     if (!matchedFocus && state.highlightReaderVocab) {
@@ -1241,6 +1291,11 @@
 
     const paragraphs = Array.isArray(passage.passage_text) ? passage.passage_text : [];
     const hasText = paragraphs.length > 0;
+    const isListening = String(passage.skill || '').toLowerCase() === 'listening';
+    const headingEl = document.getElementById('reader-toolbar-heading');
+    if (headingEl) {
+      headingEl.textContent = isListening ? '🎧 Audio Transcript' : '📖 Nội dung bài đọc';
+    }
 
     toggleBtn.classList.toggle('hidden', !hasText);
     hlCheckbox.checked = state.highlightReaderVocab;
@@ -1249,14 +1304,14 @@
       workspace.classList.remove('is-split');
       readerPane.classList.add('hidden');
       if (hasText) {
-        toggleLabel.textContent = '📖 Hiện bài đọc';
+        toggleLabel.textContent = isListening ? '🎧 Hiện transcript' : '📖 Hiện bài đọc';
       }
       return;
     }
 
     workspace.classList.add('is-split');
     readerPane.classList.remove('hidden');
-    toggleLabel.textContent = '📖 Ẩn bài đọc';
+    toggleLabel.textContent = isListening ? '🎧 Ẩn transcript' : '📖 Ẩn bài đọc';
 
     let anyMatched = false;
     const paraHtml = paragraphs
@@ -1586,8 +1641,21 @@
 
     renderPassageReader(p);
 
+    const pPhrasalVerbs = Array.isArray(p.phrasal_verbs) ? p.phrasal_verbs : [];
+    const showPhrasalVerbsTab =
+      String(p.skill || '').toLowerCase() === 'listening' || pPhrasalVerbs.length > 0;
+    const pvTabBtn = document.getElementById('sub-tab-phrasal-verbs');
+    if (pvTabBtn) {
+      pvTabBtn.classList.toggle('hidden', !showPhrasalVerbsTab);
+    }
+    if (!showPhrasalVerbsTab && state.passageSubTab === 'phrasal_verbs') {
+      state.passageSubTab = 'vocab';
+    }
+
     document.getElementById('p-tab-count-vocab').textContent = String(p.vocab.length);
     document.getElementById('p-tab-count-collocations').textContent = String(p.collocations.length);
+    const pvCountEl = document.getElementById('p-tab-count-phrasal-verbs');
+    if (pvCountEl) pvCountEl.textContent = String(pPhrasalVerbs.length);
     document.getElementById('p-tab-count-paraphrases').textContent = String(p.paraphrases.length);
 
     document.querySelectorAll('#passage-sub-tabs .sub-tab').forEach((btn) => {
@@ -1797,6 +1865,101 @@
           `;
         })
         .join('')}</div>`;
+    } else if (state.passageSubTab === 'phrasal_verbs') {
+      if (pPhrasalVerbs.length === 0) {
+        container.innerHTML = '<div class="empty-state"><p>Bài này chưa có phrasal verb nào.</p></div>';
+        return;
+      }
+      const sortedPvs = [...pPhrasalVerbs].sort(compareByCefrThenAlpha);
+      let filteredPvs =
+        state.passageCefrFilter === 'all'
+          ? sortedPvs
+          : sortedPvs.filter(
+              (item) => String(item.cefr || 'B1').toUpperCase() === state.passageCefrFilter
+            );
+      if (qSearch) {
+        filteredPvs = filteredPvs
+          .filter((item) => scoreSearchMatch(item.phrase, item.meaning_vi, [], qSearch) !== -1)
+          .sort((a, b) => {
+            const sa = scoreSearchMatch(a.phrase, a.meaning_vi, [], qSearch);
+            const sb = scoreSearchMatch(b.phrase, b.meaning_vi, [], qSearch);
+            return sa !== sb ? sa - sb : compareByCefrThenAlpha(a, b);
+          });
+      }
+
+      const cefrBarHtml = renderPassageCefrBar(pPhrasalVerbs);
+      if (filteredPvs.length === 0) {
+        container.innerHTML =
+          cefrBarHtml +
+          `<div class="empty-state"><p>Không tìm thấy phrasal verb phù hợp trong bài này.</p></div>`;
+        return;
+      }
+
+      container.innerHTML =
+        cefrBarHtml +
+        `<div class="vocab-grid">${filteredPvs
+          .map((item) => {
+            const key = canonicalCollocKey(item.phrase);
+            const mastered = isEntryMastered('phrasal_verb', key);
+            const flagged = isEntryFlagged('phrasal_verb', key);
+            const cefr = escapeHtml((item.cefr || 'B1').toUpperCase());
+            const foundIn = String(item.found_in || 'passage').toLowerCase();
+            const canLocate = hasPassageText && foundIn !== 'question';
+
+            return `
+              <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}" data-card-vocab-key="${escapeHtml(key)}">
+                <div class="entry-top">
+                  <div class="entry-head-left">
+                    <div class="entry-title-row">
+                      ${renderSpeakButton(item.phrase, `Nghe phát âm "${item.phrase}"`)}
+                      <span class="entry-word">${escapeHtml(item.phrase)}</span>
+                      <span class="entry-type-pill entry-type-pill-pv">Phrasal Verb</span>
+                    </div>
+                  </div>
+                  <div class="entry-head-right">
+                    <span class="cefr-badge cefr-${cefr}">${cefr}</span>
+                    <button
+                      type="button"
+                      class="flag-btn ${flagged ? 'active' : ''}"
+                      data-toggle-flag="1"
+                      data-entry-type="phrasal_verb"
+                      data-entry-key="${escapeHtml(key)}"
+                      title="Đánh dấu lưu ý"
+                    >
+                      ${flagged ? '★ Lưu ý' : '☆ Lưu ý'}
+                    </button>
+                    <button
+                      type="button"
+                      class="master-btn ${mastered ? 'active' : ''}"
+                      data-toggle-master="1"
+                      data-entry-type="phrasal_verb"
+                      data-entry-key="${escapeHtml(key)}"
+                    >
+                      ${mastered ? '✓ Đã thuộc' : '○ Đã thuộc'}
+                    </button>
+                  </div>
+                </div>
+                <div class="entry-meaning">${escapeHtml(item.meaning_vi)}</div>
+                <div class="entry-card-footer">
+                  <div class="topic-chips-row">
+                    <span class="found-in-pill found-${escapeHtml(foundIn)}">${escapeHtml(formatFoundInLabel(foundIn))}</span>
+                    ${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
+                  </div>
+                  ${
+                    canLocate
+                      ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(item.phrase)}" title="Tìm và tô sáng cụm động từ này trong bài">📍 Dóng trong bài</button>`
+                      : ''
+                  }
+                </div>
+                ${
+                  item.context
+                    ? `<blockquote class="entry-context-inline">${highlightTermInContext(item.context, item.phrase)}</blockquote>`
+                    : ''
+                }
+              </article>
+            `;
+          })
+          .join('')}</div>`;
     } else {
       const normQKey = (val) => {
         const s = String(val ?? '').trim().toUpperCase();
@@ -2409,9 +2572,11 @@
       const db = await res.json();
 
       state.db = db;
-      state.allEntries = [...(db.vocab || []), ...(db.collocations || [])].sort(
-        compareByCefrThenAlpha
-      );
+      state.allEntries = [
+        ...(db.vocab || []),
+        ...(db.collocations || []),
+        ...(db.phrasal_verbs || []),
+      ].sort(compareByCefrThenAlpha);
 
       state.passagesById = new Map((db.passages || []).map((p) => [p.id, p]));
 

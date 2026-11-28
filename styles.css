@@ -961,6 +961,12 @@ select {
   border: 1px solid #c7d2fe;
 }
 
+.entry-type-pill-pv {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
 .entry-ipa {
   font-family: var(--font-mono);
   font-size: 12.5px;
