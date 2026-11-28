@@ -759,6 +759,61 @@
   // SCREEN 2: TỪ ĐIỂN PARAPHRASE
   // =========================================================
 
+  function syncNavQuickJump(bookVal = null, testVal = null, passageIdVal = null) {
+    const camEl = document.getElementById('nav-jump-cam');
+    const testEl = document.getElementById('nav-jump-test');
+    const partEl = document.getElementById('nav-jump-part');
+    if (!camEl || !testEl || !partEl || !state.db) return;
+
+    const books = Array.from(new Set(state.db.passages.map((p) => p.book))).sort((a, b) => a - b);
+    const chosenBook =
+      bookVal !== null
+        ? String(bookVal)
+        : state.selectedBook !== null
+          ? String(state.selectedBook)
+          : books.length === 1
+            ? String(books[0])
+            : '';
+
+    camEl.innerHTML =
+      '<option value="">Cam…</option>' +
+      books.map((b) => `<option value="${b}">Cam ${b}</option>`).join('');
+    camEl.value = books.map(String).includes(chosenBook) ? chosenBook : '';
+
+    const bookPassages = camEl.value
+      ? state.db.passages.filter((p) => String(p.book) === camEl.value)
+      : state.db.passages;
+    const tests = Array.from(new Set(bookPassages.map((p) => p.test))).sort((a, b) => a - b);
+    const chosenTest =
+      testVal !== null
+        ? String(testVal)
+        : state.selectedBook !== null && String(state.selectedBook) === camEl.value
+          ? String(state.selectedTest)
+          : '';
+
+    testEl.innerHTML =
+      '<option value="">Test…</option>' +
+      tests.map((t) => `<option value="${t}">Test ${t}</option>`).join('');
+    testEl.value = tests.map(String).includes(chosenTest) ? chosenTest : '';
+
+    const testPassages = testEl.value
+      ? bookPassages.filter((p) => String(p.test) === testEl.value)
+      : bookPassages;
+
+    partEl.innerHTML =
+      '<option value="">Passage / Part…</option>' +
+      testPassages
+        .map((p) => {
+          const code = formatPartCode(p.skill, p.part);
+          const prefix = camEl.value && testEl.value ? code : `C${p.book}•T${p.test}•${code}`;
+          return `<option value="${escapeHtml(p.id)}">${escapeHtml(prefix)} — ${escapeHtml(p.title)}</option>`;
+        })
+        .join('');
+
+    const chosenPassage = passageIdVal !== null ? passageIdVal : state.selectedPassageId || '';
+    partEl.value = testPassages.some((p) => p.id === chosenPassage) ? chosenPassage : '';
+  }
+
   function populatePassageFilters() {
     const camSelect = document.getElementById('filter-cam');
     const testSelect = document.getElementById('filter-test');
@@ -929,6 +984,7 @@
     const passageDetailView = document.getElementById('cam-passage-detail-view');
 
     renderCambridgeBreadcrumb();
+    syncNavQuickJump();
 
     if (state.selectedPassageId) {
       booksView.classList.add('hidden');
@@ -1921,6 +1977,46 @@
       });
     });
 
+    // Primary Nav quick jump (Cam / Test / Passage)
+    document.getElementById('nav-jump-cam').addEventListener('change', (e) => {
+      const val = e.target.value;
+      if (!val) {
+        syncNavQuickJump('', '', '');
+        return;
+      }
+      state.selectedBook = Number(val);
+      state.selectedTest = 1;
+      state.selectedPassageId = null;
+      syncNavQuickJump(val, '', '');
+      switchScreen('cambridge');
+    });
+
+    document.getElementById('nav-jump-test').addEventListener('change', (e) => {
+      const testVal = e.target.value;
+      const camVal = document.getElementById('nav-jump-cam').value;
+      if (!testVal) {
+        syncNavQuickJump(camVal, '', '');
+        return;
+      }
+      const bookNum = camVal
+        ? Number(camVal)
+        : (state.db.passages.find((p) => String(p.test) === testVal) || {}).book;
+      if (bookNum) {
+        state.selectedBook = bookNum;
+        state.selectedTest = Number(testVal);
+        state.selectedPassageId = null;
+        syncNavQuickJump(String(bookNum), testVal, '');
+        switchScreen('cambridge');
+      }
+    });
+
+    document.getElementById('nav-jump-part').addEventListener('change', (e) => {
+      const passageId = e.target.value;
+      if (passageId) {
+        jumpToPassage(passageId, state.passageSubTab || 'vocab');
+      }
+    });
+
     // Global Search (live filter on every keystroke across all screens)
     const searchInput = document.getElementById('global-search');
     const clearSearchBtn = document.getElementById('clear-global-search');
@@ -2315,6 +2411,7 @@
 
       state.passagesById = new Map((db.passages || []).map((p) => [p.id, p]));
 
+      syncNavQuickJump();
       populatePassageFilters();
       populateFrequencyFilter();
       populateParaphraseFilters();

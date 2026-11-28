@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=12" />
+  <link rel="stylesheet" href="./styles.css?v=13" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -114,6 +114,18 @@
           <span>Mục lục Cambridge (1–21)</span>
           <span class="nav-count" id="nav-count-passages">0</span>
         </button>
+
+        <div class="nav-quick-jump" aria-label="Đi nhanh tới bài Cambridge">
+          <select id="nav-jump-cam" class="nav-jump-select" aria-label="Chọn cuốn Cambridge">
+            <option value="">Cam…</option>
+          </select>
+          <select id="nav-jump-test" class="nav-jump-select" aria-label="Chọn Test">
+            <option value="">Test…</option>
+          </select>
+          <select id="nav-jump-part" class="nav-jump-select nav-jump-part" aria-label="Chọn Passage hoặc Part">
+            <option value="">Passage / Part…</option>
+          </select>
+        </div>
       </div>
     </nav>
   </header>
@@ -409,6 +421,6 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=12"></script>
+  <script src="./app.js?v=13"></script>
 </body>
 </html>
