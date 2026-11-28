@@ -1798,10 +1798,14 @@
         })
         .join('')}</div>`;
     } else {
+      const normQKey = (val) => {
+        const s = String(val ?? '').trim().toUpperCase();
+        return /^\d/.test(s) ? `Q${s}` : s;
+      };
       const qGroups = Array.isArray(p.questions) ? p.questions : [];
       const parasByQ = new Map();
       for (const item of p.paraphrases || []) {
-        const qKey = String(item.question_num || '').toUpperCase().trim();
+        const qKey = normQKey(item.question_num);
         if (!parasByQ.has(qKey)) parasByQ.set(qKey, []);
         parasByQ.get(qKey).push(item);
       }
@@ -1825,8 +1829,8 @@
                   <ul class="q-items-list">
                     ${(grp.items || [])
                       .map((qi) => {
-                        const qKey = String(qi.num || '').toUpperCase().trim();
-                        const qFlagged = isQuestionFlagged(p.id, qi.num);
+                        const qKey = normQKey(qi.num);
+                        const qFlagged = isQuestionFlagged(p.id, qKey);
                         const matchedParas = parasByQ.get(qKey) || [];
                         const isNotGiven = String(qi.answer || '').trim().toUpperCase() === 'NOT GIVEN';
 

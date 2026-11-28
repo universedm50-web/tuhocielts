@@ -25,6 +25,13 @@ const FIXED_TOPICS = new Set([
 
 const VALID_CEFR = new Set(['B1', 'B2', 'C1', 'C2']);
 
+function normalizeQNum(val) {
+  const s = String(val ?? '').trim();
+  if (!s) return '';
+  if (/^\d+(-\d+)?$/.test(s)) return `Q${s}`;
+  return s.toUpperCase();
+}
+
 function uniqueMerge(arrA = [], arrB = []) {
   const seen = new Set();
   const result = [];
@@ -181,16 +188,33 @@ function buildDatabase() {
     }
 
     // Process paraphrases
-    pParaphrases.forEach((item, idx) => {
+    const normalizedParaphrases = pParaphrases.map((item) => ({
+      ...item,
+      question_num: normalizeQNum(item.question_num),
+    }));
+
+    normalizedParaphrases.forEach((item, idx) => {
       paraphrases.push({
         id: `${p.id}_para_${idx + 1}`,
         ...passageMeta,
-        question_num: item.question_num || '',
+        question_num: item.question_num,
         in_question: item.in_question || '',
         in_passage: item.in_passage || '',
         topics: uniqueMerge([], item.topics),
       });
     });
+
+    const normalizedQuestions = Array.isArray(p.questions)
+      ? p.questions.map((grp) => ({
+          ...grp,
+          items: Array.isArray(grp.items)
+            ? grp.items.map((qi) => ({
+                ...qi,
+                num: normalizeQNum(qi.num),
+              }))
+            : [],
+        }))
+      : [];
 
     // Store passage summary + full data
     passages.push({
@@ -208,15 +232,15 @@ function buildDatabase() {
           ? p.passage_text.split(/\n\s*\n/).map((s) => s.trim()).filter(Boolean)
           : [],
       glossary: Array.isArray(p.glossary) ? p.glossary : [],
-      questions: Array.isArray(p.questions) ? p.questions : [],
+      questions: normalizedQuestions,
       counts: {
         vocab: pVocab.length,
         collocations: pCollocations.length,
-        paraphrases: pParaphrases.length,
+        paraphrases: normalizedParaphrases.length,
       },
       vocab: pVocab,
       collocations: pCollocations,
-      paraphrases: pParaphrases,
+      paraphrases: normalizedParaphrases,
     });
   }
 
