@@ -52,7 +52,9 @@
     topicFilter: 'all',
     typeFilter: 'all',
     cefrFilter: 'all',
-    foundInFilter: 'all',
+    camFilter: 'all',
+    testFilter: 'all',
+    partFilter: 'all',
     statusFilter: 'all',
     freqFilter: 'all',
     // Screen 2 filters
@@ -460,7 +462,9 @@
       state.topicFilter !== 'all' ||
       state.typeFilter !== 'all' ||
       state.cefrFilter !== 'all' ||
-      state.foundInFilter !== 'all' ||
+      state.camFilter !== 'all' ||
+      state.testFilter !== 'all' ||
+      state.partFilter !== 'all' ||
       state.statusFilter !== 'all' ||
       state.freqFilter !== 'all';
     resetBtn.classList.toggle('hidden', !hasFilters);
@@ -513,10 +517,20 @@
       if (state.cefrFilter !== 'all' && entry.cefr !== state.cefrFilter) {
         return false;
       }
-      if (state.foundInFilter !== 'all') {
-        const hasMatch = (entry.occurrences || []).some(
-          (occ) => String(occ.found_in || '').toLowerCase() === state.foundInFilter
-        );
+      if (state.camFilter !== 'all' || state.testFilter !== 'all' || state.partFilter !== 'all') {
+        const hasMatch = (entry.occurrences || []).some((occ) => {
+          if (state.camFilter !== 'all' && String(occ.book) !== String(state.camFilter)) {
+            return false;
+          }
+          if (state.testFilter !== 'all' && String(occ.test) !== String(state.testFilter)) {
+            return false;
+          }
+          if (state.partFilter !== 'all') {
+            const occPartKey = `${String(occ.skill || '').toLowerCase()}|${String(occ.part || '').toLowerCase()}`;
+            if (occPartKey !== state.partFilter) return false;
+          }
+          return true;
+        });
         if (!hasMatch) return false;
       }
       if (state.statusFilter !== 'all') {
@@ -708,6 +722,58 @@
   // =========================================================
   // SCREEN 2: TỪ ĐIỂN PARAPHRASE
   // =========================================================
+
+  function populatePassageFilters() {
+    const camSelect = document.getElementById('filter-cam');
+    const testSelect = document.getElementById('filter-test');
+    const partSelect = document.getElementById('filter-part');
+    if (!camSelect || !testSelect || !partSelect) return;
+
+    const books = Array.from(new Set(state.db.passages.map((p) => p.book))).sort((a, b) => a - b);
+    camSelect.innerHTML =
+      '<option value="all">Tất cả Cam</option>' +
+      books.map((b) => `<option value="${b}">Cam ${b}</option>`).join('');
+    camSelect.value = books.map(String).includes(String(state.camFilter)) ? state.camFilter : 'all';
+    state.camFilter = camSelect.value;
+
+    const matchingByCam =
+      state.camFilter === 'all'
+        ? state.db.passages
+        : state.db.passages.filter((p) => String(p.book) === String(state.camFilter));
+
+    const tests = Array.from(new Set(matchingByCam.map((p) => p.test))).sort((a, b) => a - b);
+    testSelect.innerHTML =
+      '<option value="all">Tất cả Test</option>' +
+      tests.map((t) => `<option value="${t}">Test ${t}</option>`).join('');
+    testSelect.value = tests.map(String).includes(String(state.testFilter)) ? state.testFilter : 'all';
+    state.testFilter = testSelect.value;
+
+    const matchingByTest =
+      state.testFilter === 'all'
+        ? matchingByCam
+        : matchingByCam.filter((p) => String(p.test) === String(state.testFilter));
+
+    const slotOrder = [
+      { key: 'reading|passage 1', label: 'Reading • Passage 1' },
+      { key: 'reading|passage 2', label: 'Reading • Passage 2' },
+      { key: 'reading|passage 3', label: 'Reading • Passage 3' },
+      { key: 'listening|part 1', label: 'Listening • Part 1' },
+      { key: 'listening|part 2', label: 'Listening • Part 2' },
+      { key: 'listening|part 3', label: 'Listening • Part 3' },
+      { key: 'listening|part 4', label: 'Listening • Part 4' },
+    ];
+    const availablePartKeys = new Set(
+      matchingByTest.map(
+        (p) => `${String(p.skill || '').toLowerCase()}|${String(p.part || '').toLowerCase()}`
+      )
+    );
+    const validSlots = slotOrder.filter((s) => availablePartKeys.has(s.key));
+    partSelect.innerHTML =
+      '<option value="all">Tất cả phần</option>' +
+      validSlots.map((s) => `<option value="${s.key}">${s.label}</option>`).join('');
+    partSelect.value = validSlots.some((s) => s.key === state.partFilter) ? state.partFilter : 'all';
+    state.partFilter = partSelect.value;
+  }
 
   function populateFrequencyFilter() {
     const freqSelect = document.getElementById('filter-freq');
@@ -1836,11 +1902,14 @@
     });
 
     const syncSelectFilterColors = () => {
-      const foundEl = document.getElementById('filter-found-in');
+      const camEl = document.getElementById('filter-cam');
+      const testEl = document.getElementById('filter-test');
+      const partEl = document.getElementById('filter-part');
       const statusEl = document.getElementById('filter-status');
       const freqEl = document.getElementById('filter-freq');
-      foundEl.dataset.activeValue = state.foundInFilter;
-      foundEl.classList.toggle('filter-active', state.foundInFilter !== 'all');
+      camEl.classList.toggle('filter-active', state.camFilter !== 'all');
+      testEl.classList.toggle('filter-active', state.testFilter !== 'all');
+      partEl.classList.toggle('filter-active', state.partFilter !== 'all');
       statusEl.dataset.activeValue = state.statusFilter;
       statusEl.classList.toggle('filter-active', state.statusFilter !== 'all');
       freqEl.dataset.activeValue = state.freqFilter;
@@ -1851,7 +1920,9 @@
       state.topicFilter = 'all';
       state.typeFilter = 'all';
       state.cefrFilter = 'all';
-      state.foundInFilter = 'all';
+      state.camFilter = 'all';
+      state.testFilter = 'all';
+      state.partFilter = 'all';
       state.statusFilter = 'all';
       state.freqFilter = 'all';
       document.querySelectorAll('#filter-type .seg-btn').forEach((b) =>
@@ -1860,7 +1931,7 @@
       document.querySelectorAll('#filter-cefr .seg-btn').forEach((b) =>
         b.classList.toggle('active', b.dataset.value === 'all')
       );
-      document.getElementById('filter-found-in').value = 'all';
+      populatePassageFilters();
       document.getElementById('filter-status').value = 'all';
       document.getElementById('filter-freq').value = 'all';
       syncSelectFilterColors();
@@ -1889,8 +1960,24 @@
       renderVocabGrid();
     });
 
-    document.getElementById('filter-found-in').addEventListener('change', (e) => {
-      state.foundInFilter = e.target.value;
+    document.getElementById('filter-cam').addEventListener('change', (e) => {
+      state.camFilter = e.target.value;
+      populatePassageFilters();
+      syncSelectFilterColors();
+      renderTopicsSidebar();
+      renderVocabGrid();
+    });
+
+    document.getElementById('filter-test').addEventListener('change', (e) => {
+      state.testFilter = e.target.value;
+      populatePassageFilters();
+      syncSelectFilterColors();
+      renderTopicsSidebar();
+      renderVocabGrid();
+    });
+
+    document.getElementById('filter-part').addEventListener('change', (e) => {
+      state.partFilter = e.target.value;
       syncSelectFilterColors();
       renderTopicsSidebar();
       renderVocabGrid();
@@ -2144,6 +2231,7 @@
 
       state.passagesById = new Map((db.passages || []).map((p) => [p.id, p]));
 
+      populatePassageFilters();
       populateFrequencyFilter();
       populateParaphraseFilters();
       loadingEl.classList.add('hidden');

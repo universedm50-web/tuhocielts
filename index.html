@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=9" />
+  <link rel="stylesheet" href="./styles.css?v=10" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -167,12 +167,15 @@
             </div>
 
             <div class="filter-group">
-              <span class="filter-label">Nguồn:</span>
-              <select id="filter-found-in" class="select-control">
-                <option value="all">Tất cả nguồn</option>
-                <option value="passage">Passage</option>
-                <option value="question">Question</option>
-                <option value="both">Both</option>
+              <span class="filter-label">Bài học:</span>
+              <select id="filter-cam" class="select-control" aria-label="Lọc theo cuốn Cambridge">
+                <option value="all">Tất cả Cam</option>
+              </select>
+              <select id="filter-test" class="select-control" aria-label="Lọc theo Test">
+                <option value="all">Tất cả Test</option>
+              </select>
+              <select id="filter-part" class="select-control" aria-label="Lọc theo Passage hoặc Part">
+                <option value="all">Tất cả phần</option>
               </select>
             </div>
 
@@ -406,6 +409,6 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=9"></script>
+  <script src="./app.js?v=10"></script>
 </body>
 </html>

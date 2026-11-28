@@ -755,22 +755,12 @@ select {
   font-weight: 600;
 }
 
-#filter-found-in[data-active-value="passage"] {
-  background: #e2e8f0;
-  border-color: #64748b;
-  color: #0f172a;
-}
-
-#filter-found-in[data-active-value="question"] {
-  background: #fef3c7;
-  border-color: #f59e0b;
-  color: #92400e;
-}
-
-#filter-found-in[data-active-value="both"] {
-  background: #e0e7ff;
-  border-color: #6366f1;
-  color: #3730a3;
+#filter-cam.filter-active,
+#filter-test.filter-active,
+#filter-part.filter-active {
+  background: #eff6ff;
+  border-color: #2563eb;
+  color: #1d4ed8;
 }
 
 #filter-status[data-active-value="mastered"] {
