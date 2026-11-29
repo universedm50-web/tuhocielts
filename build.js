@@ -103,7 +103,6 @@ function buildDatabase() {
   const rawPassages = loadPassageFiles();
 
   const vocabMap = new Map();
-  const collocationMap = new Map();
   const phrasalVerbMap = new Map();
   const paraphrases = [];
   const passages = [];
@@ -119,7 +118,6 @@ function buildDatabase() {
     };
 
     const pVocab = Array.isArray(p.vocab) ? p.vocab : [];
-    const pCollocations = Array.isArray(p.collocations) ? p.collocations : [];
     const pPhrasalVerbs = Array.isArray(p.phrasal_verbs) ? p.phrasal_verbs : [];
     const pParaphrases = Array.isArray(p.paraphrases) ? p.paraphrases : [];
 
@@ -154,36 +152,6 @@ function buildDatabase() {
         existing.topics = uniqueMerge(existing.topics, item.topics);
         existing.word_family = uniqueMerge(existing.word_family, item.word_family);
         if (!existing.ipa && item.ipa) existing.ipa = item.ipa;
-        if (!existing.meaning_vi && item.meaning_vi) existing.meaning_vi = item.meaning_vi;
-        existing.occurrences.push(occurrence);
-      }
-    }
-
-    // Process collocations
-    for (const item of pCollocations) {
-      const phrase = (item.phrase || '').trim();
-      if (!phrase) continue;
-
-      const key = phrase.toLowerCase();
-      const occurrence = {
-        ...passageMeta,
-        found_in: item.found_in || 'passage',
-        context: item.context || '',
-      };
-
-      if (!collocationMap.has(key)) {
-        collocationMap.set(key, {
-          key,
-          type: 'collocation',
-          phrase,
-          cefr: (item.cefr || 'B2').toUpperCase(),
-          topics: uniqueMerge([], item.topics),
-          meaning_vi: item.meaning_vi || '',
-          occurrences: [occurrence],
-        });
-      } else {
-        const existing = collocationMap.get(key);
-        existing.topics = uniqueMerge(existing.topics, item.topics);
         if (!existing.meaning_vi && item.meaning_vi) existing.meaning_vi = item.meaning_vi;
         existing.occurrences.push(occurrence);
       }
@@ -267,12 +235,10 @@ function buildDatabase() {
       questions: normalizedQuestions,
       counts: {
         vocab: pVocab.length,
-        collocations: pCollocations.length,
         phrasal_verbs: pPhrasalVerbs.length,
         paraphrases: normalizedParaphrases.length,
       },
       vocab: pVocab,
-      collocations: pCollocations,
       phrasal_verbs: pPhrasalVerbs,
       paraphrases: normalizedParaphrases,
     });
@@ -280,9 +246,6 @@ function buildDatabase() {
 
   const vocab = Array.from(vocabMap.values()).sort((a, b) =>
     a.word.localeCompare(b.word, 'en', { sensitivity: 'base' })
-  );
-  const collocations = Array.from(collocationMap.values()).sort((a, b) =>
-    a.phrase.localeCompare(b.phrase, 'en', { sensitivity: 'base' })
   );
   const phrasal_verbs = Array.from(phrasalVerbMap.values()).sort((a, b) =>
     a.phrase.localeCompare(b.phrase, 'en', { sensitivity: 'base' })
@@ -293,12 +256,10 @@ function buildDatabase() {
     stats: {
       total_passages: passages.length,
       total_vocab: vocab.length,
-      total_collocations: collocations.length,
       total_phrasal_verbs: phrasal_verbs.length,
       total_paraphrases: paraphrases.length,
     },
     vocab,
-    collocations,
     phrasal_verbs,
     paraphrases,
     passages,
@@ -308,7 +269,7 @@ function buildDatabase() {
 
   console.log('✓ Build thành công: data/db.json');
   console.log(
-    `  - Passages: ${db.stats.total_passages} | Vocab (unique): ${db.stats.total_vocab} | Collocations (unique): ${db.stats.total_collocations} | Phrasal Verbs (unique): ${db.stats.total_phrasal_verbs} | Paraphrases: ${db.stats.total_paraphrases}`
+    `  - Passages: ${db.stats.total_passages} | Vocab (unique): ${db.stats.total_vocab} | Phrasal Verbs (unique): ${db.stats.total_phrasal_verbs} | Paraphrases: ${db.stats.total_paraphrases}`
   );
 
   runQualityAudit(db);
@@ -331,9 +292,6 @@ function runQualityAudit(db) {
     // 1. Quantitative KPIs
     if (isReading && p.vocab.length < 40) {
       warn(p.id, `Số từ vựng thấp (${p.vocab.length} < 40). Cần kiểm tra xem có bị rút gọn không.`);
-    }
-    if (isReading && p.collocations.length < 20) {
-      warn(p.id, `Số collocations thấp (${p.collocations.length} < 20).`);
     }
     if (p.passage_text.length === 0) {
       warn(p.id, 'Thiếu nội dung bài đọc (passage_text đang trống).');
@@ -359,13 +317,6 @@ function runQualityAudit(db) {
       }
       if (!v.ipa || !v.meaning_vi || !v.context) {
         warn(p.id, `Thiếu ipa/meaning_vi/context ở từ "${v.word}"`);
-      }
-    }
-
-    for (const c of p.collocations) {
-      checkTopics(c.topics, `collocation:${c.phrase}`);
-      if (!VALID_CEFR.has(String(c.cefr || '').toUpperCase())) {
-        warn(p.id, `CEFR không hợp lệ "${c.cefr}" ở collocation "${c.phrase}"`);
       }
     }
 

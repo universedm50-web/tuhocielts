@@ -34,8 +34,6 @@ Tài liệu quy chuẩn bắt buộc cho mọi bài Reading / Listening được
   - Đáp án `answer` phải được kiểm chứng chính xác 100% theo bài đọc / transcript.
 - `vocab`: trích **TOÀN BỘ** từ vựng B1–C2 có trong cả bài đọc/transcript lẫn câu hỏi (không giới hạn trần số lượng, tối thiểu >= 45 từ/bài Reading; đầy đủ cả B1, B2, C1, C2; chỉ bỏ A1–A2 và tên riêng), đưa về dạng nguyên thể (**lemma**), đủ trường:
   `word`, `ipa`, `pos`, `cefr`, `topics`, `meaning_vi`, `word_family`, `found_in` (`"passage"` | `"question"` | `"both"`), `context`.
-- `collocations`: trích **TOÀN BỘ** cụm collocations học thuật hay có trong cả bài đọc/transcript lẫn câu hỏi (không giới hạn trần số lượng, tối thiểu >= 25 cụm/bài Reading), đủ trường:
-  `phrase`, `cefr`, `topics`, `meaning_vi`, `found_in`, `context`.
 - `phrasal_verbs`: (**BẮT BUỘC đối với mọi bài Listening**, tùy chọn với Reading) trích **TOÀN BỘ** cụm động từ (Phrasal Verbs) xuất hiện trong cả transcript lẫn câu hỏi (đưa động từ về nguyên thể, VD `"look forward to"`, `"put off"`, `"come across"`, `"sort out"`), đủ trường:
   `phrase`, `cefr` (`"B1"` | `"B2"` | `"C1"` | `"C2"`), `topics`, `meaning_vi`, `found_in` (`"passage"` | `"question"` | `"both"`), `context`.
 - `paraphrases`: đối chiếu đầy đủ **tất cả các câu hỏi có căn cứ trong bài** (trừ câu `NOT GIVEN`), đủ trường:

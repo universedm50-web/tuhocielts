@@ -1151,7 +1151,7 @@
             ${(p.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
           </div>
           <div class="part-stats">
-            ${p.counts.vocab} từ vựng • ${p.counts.collocations} collocations${
+            ${p.counts.vocab} từ vựng${
               String(p.skill).toLowerCase() === 'listening' || (p.counts.phrasal_verbs || 0) > 0
                 ? ` • ${p.counts.phrasal_verbs || 0} phrasal verbs`
                 : ''
@@ -1653,7 +1653,6 @@
     }
 
     document.getElementById('p-tab-count-vocab').textContent = String(p.vocab.length);
-    document.getElementById('p-tab-count-collocations').textContent = String(p.collocations.length);
     const pvCountEl = document.getElementById('p-tab-count-phrasal-verbs');
     if (pvCountEl) pvCountEl.textContent = String(pPhrasalVerbs.length);
     document.getElementById('p-tab-count-paraphrases').textContent = String(p.paraphrases.length);
@@ -1764,101 +1763,6 @@
               ${
                 item.context
                   ? `<blockquote class="entry-context-inline">${highlightTermInContext(item.context, item.word)}</blockquote>`
-                  : ''
-              }
-            </article>
-          `;
-        })
-        .join('')}</div>`;
-    } else if (state.passageSubTab === 'collocations') {
-      if (p.collocations.length === 0) {
-        container.innerHTML = '<div class="empty-state"><p>Bài này chưa có collocation nào.</p></div>';
-        return;
-      }
-      const sortedCollocs = [...p.collocations].sort(compareByCefrThenAlpha);
-      let filteredCollocs =
-        state.passageCefrFilter === 'all'
-          ? sortedCollocs
-          : sortedCollocs.filter(
-              (item) => String(item.cefr || 'B2').toUpperCase() === state.passageCefrFilter
-            );
-      if (qSearch) {
-        filteredCollocs = filteredCollocs
-          .filter((item) => scoreSearchMatch(item.phrase, item.meaning_vi, [], qSearch) !== -1)
-          .sort((a, b) => {
-            const sa = scoreSearchMatch(a.phrase, a.meaning_vi, [], qSearch);
-            const sb = scoreSearchMatch(b.phrase, b.meaning_vi, [], qSearch);
-            return sa !== sb ? sa - sb : compareByCefrThenAlpha(a, b);
-          });
-      }
-
-      const cefrBarHtml = renderPassageCefrBar(p.collocations);
-      if (filteredCollocs.length === 0) {
-        container.innerHTML =
-          cefrBarHtml +
-          `<div class="empty-state"><p>Không tìm thấy collocation phù hợp trong bài này.</p></div>`;
-        return;
-      }
-
-      container.innerHTML =
-        cefrBarHtml +
-        `<div class="vocab-grid">${filteredCollocs
-        .map((item) => {
-          const key = canonicalCollocKey(item.phrase);
-          const mastered = isEntryMastered('collocation', key);
-          const flagged = isEntryFlagged('collocation', key);
-          const cefr = escapeHtml((item.cefr || 'B2').toUpperCase());
-          const foundIn = String(item.found_in || 'passage').toLowerCase();
-          const canLocate = hasPassageText && foundIn !== 'question';
-
-          return `
-            <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}" data-card-vocab-key="${escapeHtml(key)}">
-              <div class="entry-top">
-                <div class="entry-head-left">
-                  <div class="entry-title-row">
-                    ${renderSpeakButton(item.phrase, `Nghe phát âm "${item.phrase}"`)}
-                    <span class="entry-word">${escapeHtml(item.phrase)}</span>
-                    <span class="entry-type-pill">Collocation</span>
-                  </div>
-                </div>
-                <div class="entry-head-right">
-                  <span class="cefr-badge cefr-${cefr}">${cefr}</span>
-                  <button
-                    type="button"
-                    class="flag-btn ${flagged ? 'active' : ''}"
-                    data-toggle-flag="1"
-                    data-entry-type="collocation"
-                    data-entry-key="${escapeHtml(key)}"
-                    title="Đánh dấu lưu ý"
-                  >
-                    ${flagged ? '★ Lưu ý' : '☆ Lưu ý'}
-                  </button>
-                  <button
-                    type="button"
-                    class="master-btn ${mastered ? 'active' : ''}"
-                    data-toggle-master="1"
-                    data-entry-type="collocation"
-                    data-entry-key="${escapeHtml(key)}"
-                  >
-                    ${mastered ? '✓ Đã thuộc' : '○ Đã thuộc'}
-                  </button>
-                </div>
-              </div>
-              <div class="entry-meaning">${escapeHtml(item.meaning_vi)}</div>
-              <div class="entry-card-footer">
-                <div class="topic-chips-row">
-                  <span class="found-in-pill found-${escapeHtml(foundIn)}">${escapeHtml(formatFoundInLabel(foundIn))}</span>
-                  ${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
-                </div>
-                ${
-                  canLocate
-                    ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(item.phrase)}" title="Tìm và tô sáng cụm này trong bài đọc">📍 Dóng trong bài</button>`
-                    : ''
-                }
-              </div>
-              ${
-                item.context
-                  ? `<blockquote class="entry-context-inline">${highlightTermInContext(item.context, item.phrase)}</blockquote>`
                   : ''
               }
             </article>
@@ -2574,7 +2478,6 @@
       state.db = db;
       state.allEntries = [
         ...(db.vocab || []),
-        ...(db.collocations || []),
         ...(db.phrasal_verbs || []),
       ].sort(compareByCefrThenAlpha);
 
