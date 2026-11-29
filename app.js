@@ -70,6 +70,7 @@
     passageSubTab: 'vocab', // 'vocab' | 'collocations' | 'paraphrases'
     passageCefrFilter: 'all',
     showReaderPane: true,
+    studyMode: false,
     highlightReaderVocab: true,
     readerFocusQuery: '',
     showQuestionAnswers: true,
@@ -1298,6 +1299,8 @@
     }
 
     toggleBtn.classList.toggle('hidden', !hasText);
+    const studyBtn = document.getElementById('btn-study-mode');
+    if (studyBtn) studyBtn.classList.toggle('hidden', !hasText);
     hlCheckbox.checked = state.highlightReaderVocab;
 
     if (!hasText || !state.showReaderPane) {
@@ -2421,6 +2424,78 @@
       }
     });
 
+    async function enterStudyMode() {
+      const p = state.passagesById.get(state.selectedPassageId);
+      if (!p) return;
+      if (!state.showReaderPane) {
+        state.showReaderPane = true;
+        renderPassageReader(p);
+      }
+      state.studyMode = true;
+      document.body.classList.add('study-mode');
+
+      try {
+        const el = document.documentElement;
+        if (!document.fullscreenElement) {
+          if (el.requestFullscreen) {
+            await el.requestFullscreen();
+          } else if (el.webkitRequestFullscreen) {
+            el.webkitRequestFullscreen();
+          }
+        }
+      } catch (_) {
+        // Fullscreen may not be supported (e.g. iOS Safari); CSS fallback handles layout
+      }
+
+      try {
+        if (screen.orientation && typeof screen.orientation.lock === 'function') {
+          await screen.orientation.lock('landscape');
+        }
+      } catch (_) {
+        // Orientation lock unsupported or blocked; CSS portrait fallback rotates workspace 90deg
+      }
+    }
+
+    function exitStudyMode() {
+      if (!state.studyMode && !document.body.classList.contains('study-mode')) return;
+      state.studyMode = false;
+      document.body.classList.remove('study-mode');
+
+      try {
+        if (screen.orientation && typeof screen.orientation.unlock === 'function') {
+          screen.orientation.unlock();
+        }
+      } catch (_) {
+        // ignore
+      }
+
+      try {
+        if (document.fullscreenElement && document.exitFullscreen) {
+          document.exitFullscreen().catch(() => {});
+        } else if (document.webkitFullscreenElement && document.webkitExitFullscreen) {
+          document.webkitExitFullscreen();
+        }
+      } catch (_) {
+        // ignore
+      }
+    }
+
+    const studyBtn = document.getElementById('btn-study-mode');
+    if (studyBtn) {
+      studyBtn.addEventListener('click', enterStudyMode);
+    }
+
+    const exitStudyBtn = document.getElementById('btn-exit-study-mode');
+    if (exitStudyBtn) {
+      exitStudyBtn.addEventListener('click', exitStudyMode);
+    }
+
+    document.addEventListener('fullscreenchange', () => {
+      if (!document.fullscreenElement && state.studyMode) {
+        exitStudyMode();
+      }
+    });
+
     document.getElementById('btn-toggle-reader').addEventListener('click', () => {
       state.showReaderPane = !state.showReaderPane;
       const p = state.passagesById.get(state.selectedPassageId);
@@ -2445,7 +2520,10 @@
       if (pid) jumpToPassage(pid, 'vocab');
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeContextModal();
+      if (e.key === 'Escape') {
+        closeContextModal();
+        exitStudyMode();
+      }
     });
   }
 

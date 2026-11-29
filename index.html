@@ -333,6 +333,10 @@
           <div class="passage-topics-row" id="passage-detail-topics"></div>
 
           <div class="passage-actions-row">
+            <button type="button" id="btn-study-mode" class="btn btn-study-mode hidden">
+              <span>📱 Chế độ làm bài</span>
+            </button>
+
             <button type="button" id="btn-toggle-reader" class="btn btn-secondary hidden">
               <span id="btn-toggle-reader-label">📖 Ẩn bài đọc</span>
             </button>
@@ -362,10 +366,15 @@
                 <span id="reader-toolbar-heading">📖 Nội dung bài đọc</span>
                 <span class="reader-hint" id="reader-locate-status"></span>
               </div>
-              <label class="reader-hl-toggle">
-                <input type="checkbox" id="toggle-reader-highlight" checked />
-                <span>Tô sáng từ vựng</span>
-              </label>
+              <div class="reader-toolbar-controls">
+                <label class="reader-hl-toggle">
+                  <input type="checkbox" id="toggle-reader-highlight" checked />
+                  <span>Tô sáng từ vựng</span>
+                </label>
+                <button type="button" id="btn-exit-study-mode" class="btn-exit-study-mode" title="Thoát chế độ làm bài">
+                  ✕ Thoát
+                </button>
+              </div>
             </div>
             <div id="passage-reader-body" class="reader-body"></div>
           </aside>
