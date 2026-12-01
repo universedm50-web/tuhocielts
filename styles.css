@@ -2239,7 +2239,7 @@ select {
   }
 }
 
-/* Mobile Fullscreen Landscape Study Mode */
+/* Mobile Fullscreen Portrait Study Mode */
 body.study-mode {
   overflow: hidden;
   background: var(--bg-page);
@@ -2266,8 +2266,8 @@ body.study-mode #passage-workspace.is-split {
   gap: 8px;
   background: var(--bg-page);
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
-  grid-template-rows: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 3fr) minmax(0, 1fr);
   align-items: stretch;
   box-sizing: border-box;
 }
@@ -2348,19 +2348,6 @@ body.study-mode #passage-workspace.is-split .entry-card {
 body.study-mode #passage-workspace.is-split .passage-cefr-bar {
   margin-bottom: 8px;
   padding: 6px 8px;
-}
-
-@media (orientation: portrait) {
-  body.study-mode #passage-workspace.is-split {
-    width: 100dvh;
-    height: 100dvw;
-    top: 50%;
-    left: 50%;
-    right: auto;
-    bottom: auto;
-    transform: translate(-50%, -50%) rotate(90deg);
-    transform-origin: center center;
-  }
 }
 
 /* =========================================================

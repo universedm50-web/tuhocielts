@@ -2767,15 +2767,7 @@
           }
         }
       } catch (_) {
-        // Fullscreen may not be supported (e.g. iOS Safari); CSS fallback handles layout
-      }
-
-      try {
-        if (screen.orientation && typeof screen.orientation.lock === 'function') {
-          await screen.orientation.lock('landscape');
-        }
-      } catch (_) {
-        // Orientation lock unsupported or blocked; CSS portrait fallback rotates workspace 90deg
+        // Fullscreen may not be supported (e.g. iOS Safari); CSS handles layout
       }
     }
 
@@ -2783,14 +2775,6 @@
       if (!state.studyMode && !document.body.classList.contains('study-mode')) return;
       state.studyMode = false;
       document.body.classList.remove('study-mode');
-
-      try {
-        if (screen.orientation && typeof screen.orientation.unlock === 'function') {
-          screen.orientation.unlock();
-        }
-      } catch (_) {
-        // ignore
-      }
 
       try {
         if (document.fullscreenElement && document.exitFullscreen) {
