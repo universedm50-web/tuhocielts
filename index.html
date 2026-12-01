@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=16" />
+  <link rel="stylesheet" href="./styles.css?v=20" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -115,6 +115,14 @@
           <span class="nav-count" id="nav-count-passages">0</span>
         </button>
 
+        <button type="button" id="filter-fab" class="nav-filter-btn hidden" aria-haspopup="dialog" aria-expanded="false" aria-controls="filter-panel" title="Mở bộ lọc">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
+          </svg>
+          <span>Bộ lọc</span>
+          <span id="filter-fab-badge" class="filter-fab-badge hidden">0</span>
+        </button>
+
         <div class="nav-quick-jump" aria-label="Đi nhanh tới bài Cambridge">
           <select id="nav-jump-cam" class="nav-jump-select" aria-label="Chọn cuốn Cambridge">
             <option value="">Cam…</option>
@@ -145,6 +153,16 @@
 
     <!-- SCREEN 1: KHO CHỦ ĐỀ -->
     <section id="screen-topics" class="screen hidden" aria-label="Kho Chủ đề">
+      <!-- Filter popover (opened by the "Bộ lọc" button in the nav bar; sidebar & filter bar are moved in by JS) -->
+      <div id="filter-backdrop" class="filter-backdrop hidden"></div>
+      <div id="filter-panel" class="filter-panel hidden" role="dialog" aria-label="Bộ lọc Kho Chủ đề">
+        <div class="filter-panel-head">
+          <span class="filter-panel-title">Bộ lọc</span>
+          <button type="button" id="filter-panel-close" class="icon-close-btn" aria-label="Đóng bộ lọc">&times;</button>
+        </div>
+        <div id="filter-panel-body" class="filter-panel-body"></div>
+      </div>
+
       <div class="topics-layout">
         <!-- Left Sidebar: 16 Fixed Topics -->
         <aside class="topics-sidebar" aria-label="Danh sách 16 chủ đề IELTS">
@@ -430,6 +448,9 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=16"></script>
+  <script src="./app.js?v=20"></script>
 </body>
 </html>
+
+
+

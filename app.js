@@ -593,6 +593,18 @@
       sec.classList.toggle('hidden', sec.id !== `screen-${screenName}`);
     });
 
+    // Filter button in nav bar only belongs to "Kho Chủ đề"; close the panel when leaving
+    const filterFab = document.getElementById('filter-fab');
+    if (filterFab) {
+      filterFab.classList.toggle('hidden', screenName !== 'topics');
+      if (screenName !== 'topics') {
+        document.getElementById('filter-panel').classList.add('hidden');
+        document.getElementById('filter-backdrop').classList.add('hidden');
+        filterFab.classList.remove('is-open');
+        filterFab.setAttribute('aria-expanded', 'false');
+      }
+    }
+
     if (!forceRender && !state.dirtyScreens[screenName]) {
       return;
     }
@@ -640,6 +652,24 @@
       state.statusFilter !== 'all' ||
       state.freqFilter !== 'all';
     resetBtn.classList.toggle('hidden', !hasFilters);
+
+    // Floating filter button badge = number of active filters
+    const fabBadge = document.getElementById('filter-fab-badge');
+    if (fabBadge) {
+      const activeCount = [
+        state.topicFilter,
+        state.typeFilter,
+        state.cefrFilter,
+        state.camFilter,
+        state.testFilter,
+        state.partFilter,
+        state.statusFilter,
+        state.freqFilter,
+      ].filter((v) => v !== 'all').length;
+      fabBadge.textContent = String(activeCount);
+      fabBadge.classList.toggle('hidden', activeCount === 0);
+      document.getElementById('filter-fab').classList.toggle('has-filters', activeCount > 0);
+    }
 
     const counts = state.topicCounts;
 
@@ -1624,7 +1654,14 @@
     );
     if (card) {
       card.classList.add('is-jump-focused');
-      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      // Instant scroll (smooth scroll drifts off-target while neighbouring cards finish layout),
+      // then re-centre on the next frames once layout has settled.
+      const centerCard = () => card.scrollIntoView({ behavior: 'auto', block: 'center' });
+      centerCard();
+      requestAnimationFrame(() => {
+        centerCard();
+        requestAnimationFrame(centerCard);
+      });
       clearTimeout(jumpToVocabCard._timer);
       jumpToVocabCard._timer = setTimeout(() => {
         card.classList.remove('is-jump-focused');
@@ -2264,7 +2301,40 @@
   // EVENT BINDINGS
   // =========================================================
 
+  // Topic sidebar + filter bar live inside a popover (desktop) / bottom sheet (mobile)
+  // opened by the "Bộ lọc" button in the primary nav bar.
+  function initFilterPanel() {
+    const fab = document.getElementById('filter-fab');
+    const panel = document.getElementById('filter-panel');
+    const body = document.getElementById('filter-panel-body');
+    const backdrop = document.getElementById('filter-backdrop');
+    const layout = document.querySelector('#screen-topics .topics-layout');
+    const sidebar = layout.querySelector('.topics-sidebar');
+    const content = layout.querySelector('.topics-content');
+    const filterBar = content.querySelector('.filter-bar');
+    const setOpen = (open) => {
+      panel.classList.toggle('hidden', !open);
+      backdrop.classList.toggle('hidden', !open);
+      fab.classList.toggle('is-open', open);
+      fab.setAttribute('aria-expanded', String(open));
+    };
+
+    // All screen sizes: filters live in the panel opened from the nav bar
+    body.appendChild(sidebar);
+    body.appendChild(filterBar);
+    layout.classList.add('filters-in-panel');
+
+    fab.addEventListener('click', () => setOpen(panel.classList.contains('hidden')));
+    backdrop.addEventListener('click', () => setOpen(false));
+    document.getElementById('filter-panel-close').addEventListener('click', () => setOpen(false));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !panel.classList.contains('hidden')) setOpen(false);
+    });
+  }
+
   function bindEvents() {
+    initFilterPanel();
+
     // Brand click -> Home
     document.getElementById('brand-home').addEventListener('click', () => {
       switchScreen('topics');
