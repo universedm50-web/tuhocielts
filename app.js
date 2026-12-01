@@ -2787,6 +2787,134 @@
       }
     }
 
+    // Unified draggable divider between reading/transcript pane and vocab/paraphrase pane
+    // Works on desktop (horizontal left/right), mobile normal view (vertical top/bottom),
+    // and mobile study mode (vertical top/bottom). Saves ratio per mode in localStorage.
+    const splitResizer = document.getElementById('split-resizer');
+    if (splitResizer) {
+      const ws = document.getElementById('passage-workspace');
+      const STORAGE_KEYS = {
+        desktop: 'ielts_kb_split_desktop',
+        mobile: 'ielts_kb_split_mobile',
+        study: 'ielts_kb_split_study',
+      };
+
+      const applyDesktopSplit = (pct) => {
+        ws.style.setProperty('--split-left-fr', `${pct.toFixed(2)}fr`);
+        ws.style.setProperty('--split-right-fr', `${(100 - pct).toFixed(2)}fr`);
+      };
+      const applyMobileSplit = (pct) => {
+        ws.style.setProperty('--split-mobile-top', `${pct.toFixed(2)}%`);
+      };
+      const applyStudySplit = (pct) => {
+        ws.style.setProperty('--study-top-fr', `${pct.toFixed(2)}fr`);
+        ws.style.setProperty('--study-bottom-fr', `${(100 - pct).toFixed(2)}fr`);
+      };
+
+      // Restore saved ratios if present
+      const savedDesktop = parseFloat(localStorage.getItem(STORAGE_KEYS.desktop));
+      if (!Number.isNaN(savedDesktop) && savedDesktop >= 25 && savedDesktop <= 80) {
+        applyDesktopSplit(savedDesktop);
+      }
+      const savedMobile = parseFloat(localStorage.getItem(STORAGE_KEYS.mobile));
+      if (!Number.isNaN(savedMobile) && savedMobile >= 18 && savedMobile <= 82) {
+        applyMobileSplit(savedMobile);
+      }
+      const savedStudy = parseFloat(localStorage.getItem(STORAGE_KEYS.study));
+      if (!Number.isNaN(savedStudy) && savedStudy >= 15 && savedStudy <= 82) {
+        applyStudySplit(savedStudy);
+      }
+
+      const getCurrentMode = () => {
+        if (document.body.classList.contains('study-mode')) return 'study';
+        if (window.matchMedia('(max-width: 1080px)').matches) return 'mobile';
+        return 'desktop';
+      };
+
+      const resetCurrentMode = () => {
+        const mode = getCurrentMode();
+        localStorage.removeItem(STORAGE_KEYS[mode]);
+        if (mode === 'desktop') {
+          ws.style.removeProperty('--split-left-fr');
+          ws.style.removeProperty('--split-right-fr');
+        } else if (mode === 'mobile') {
+          ws.style.removeProperty('--split-mobile-top');
+        } else {
+          ws.style.removeProperty('--study-top-fr');
+          ws.style.removeProperty('--study-bottom-fr');
+        }
+      };
+
+      let dragging = false;
+      let dragMode = 'desktop';
+      let lastTapTime = 0;
+
+      const updateAtPointer = (clientX, clientY) => {
+        const rect = ws.getBoundingClientRect();
+        if (dragMode === 'desktop') {
+          if (rect.width <= 0) return;
+          const pct = Math.min(80, Math.max(25, ((clientX - rect.left) / rect.width) * 100));
+          applyDesktopSplit(pct);
+          localStorage.setItem(STORAGE_KEYS.desktop, pct.toFixed(2));
+        } else if (dragMode === 'mobile') {
+          if (rect.height <= 0) return;
+          const pct = Math.min(82, Math.max(18, ((clientY - rect.top) / rect.height) * 100));
+          applyMobileSplit(pct);
+          localStorage.setItem(STORAGE_KEYS.mobile, pct.toFixed(2));
+        } else {
+          if (rect.height <= 0) return;
+          const pct = Math.min(82, Math.max(15, ((clientY - rect.top) / rect.height) * 100));
+          applyStudySplit(pct);
+          localStorage.setItem(STORAGE_KEYS.study, pct.toFixed(2));
+        }
+      };
+
+      splitResizer.addEventListener('pointerdown', (e) => {
+        const now = Date.now();
+        if (now - lastTapTime < 300) {
+          resetCurrentMode();
+          lastTapTime = 0;
+          return;
+        }
+        lastTapTime = now;
+
+        dragging = true;
+        dragMode = getCurrentMode();
+        splitResizer.classList.add('is-dragging');
+        document.body.classList.add('is-resizing-split');
+        if (splitResizer.setPointerCapture) {
+          try {
+            splitResizer.setPointerCapture(e.pointerId);
+          } catch (_) {
+            // ignore
+          }
+        }
+        e.preventDefault();
+      });
+
+      splitResizer.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        updateAtPointer(e.clientX, e.clientY);
+      });
+
+      const endDrag = (e) => {
+        if (!dragging) return;
+        dragging = false;
+        splitResizer.classList.remove('is-dragging');
+        document.body.classList.remove('is-resizing-split');
+        if (splitResizer.releasePointerCapture) {
+          try {
+            splitResizer.releasePointerCapture(e.pointerId);
+          } catch (_) {
+            // ignore
+          }
+        }
+      };
+
+      splitResizer.addEventListener('pointerup', endDrag);
+      splitResizer.addEventListener('pointercancel', endDrag);
+    }
+
     const studyBtn = document.getElementById('btn-study-mode');
     if (studyBtn) {
       studyBtn.addEventListener('click', enterStudyMode);

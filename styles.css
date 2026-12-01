@@ -1644,9 +1644,45 @@ select {
 
 .passage-workspace.is-split {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
-  gap: 20px;
+  grid-template-columns: minmax(0, var(--split-left-fr, 62fr)) 14px minmax(0, var(--split-right-fr, 38fr));
+  gap: 4px;
   align-items: start;
+}
+
+.split-resizer {
+  display: none;
+}
+
+.passage-workspace.is-split > .split-resizer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: calc(var(--header-height) + 12px);
+  height: calc(100vh - var(--header-height) - 24px);
+  cursor: col-resize;
+  touch-action: none;
+  user-select: none;
+  z-index: 5;
+}
+
+.split-resizer-pill {
+  width: 4px;
+  height: 48px;
+  border-radius: 999px;
+  background: #cbd5e1;
+  transition: background 0.14s, height 0.14s, width 0.14s;
+}
+
+.passage-workspace.is-split > .split-resizer:hover .split-resizer-pill,
+.passage-workspace.is-split > .split-resizer.is-dragging .split-resizer-pill {
+  background: var(--accent);
+  height: 68px;
+}
+
+body.is-resizing-split {
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .passage-workspace.is-split .vocab-grid {
@@ -2183,17 +2219,36 @@ select {
   .passage-workspace.is-split {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 0;
     height: calc(100dvh - var(--header-height) - 20px);
     min-height: 520px;
   }
 
   .passage-workspace.is-split .passage-reader-pane {
     position: static;
-    flex: 0 0 42%;
-    min-height: 180px;
+    flex: 0 0 var(--split-mobile-top, 50%);
+    min-height: 110px;
     max-height: none;
     overflow: hidden;
+  }
+
+  .passage-workspace.is-split > .split-resizer {
+    position: static;
+    flex: 0 0 18px;
+    width: 100%;
+    height: 18px;
+    cursor: row-resize;
+  }
+
+  .passage-workspace.is-split > .split-resizer .split-resizer-pill {
+    width: 44px;
+    height: 4px;
+  }
+
+  .passage-workspace.is-split > .split-resizer:hover .split-resizer-pill,
+  .passage-workspace.is-split > .split-resizer.is-dragging .split-resizer-pill {
+    width: 64px;
+    height: 4px;
   }
 
   .passage-workspace.is-split .reader-body {
@@ -2206,8 +2261,8 @@ select {
   }
 
   .passage-workspace.is-split .passage-knowledge-pane {
-    flex: 1 1 58%;
-    min-height: 0;
+    flex: 1 1 0;
+    min-height: 110px;
     display: flex;
     flex-direction: column;
     overflow: hidden;
@@ -2267,9 +2322,28 @@ body.study-mode #passage-workspace.is-split {
   background: var(--bg-page);
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: minmax(0, 3fr) minmax(0, 1fr);
+  grid-template-rows: minmax(0, var(--study-top-fr, 65fr)) 18px minmax(0, var(--study-bottom-fr, 35fr));
+  gap: 0;
   align-items: stretch;
   box-sizing: border-box;
+}
+
+body.study-mode #passage-workspace.is-split > .split-resizer {
+  position: static;
+  width: 100%;
+  height: 18px;
+  cursor: row-resize;
+}
+
+body.study-mode #passage-workspace.is-split > .split-resizer .split-resizer-pill {
+  width: 48px;
+  height: 4px;
+}
+
+body.study-mode #passage-workspace.is-split > .split-resizer:hover .split-resizer-pill,
+body.study-mode #passage-workspace.is-split > .split-resizer.is-dragging .split-resizer-pill {
+  width: 68px;
+  height: 4px;
 }
 
 body.study-mode #passage-workspace.is-split .passage-reader-pane,
