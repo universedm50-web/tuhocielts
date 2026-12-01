@@ -165,9 +165,12 @@ function parseCliArgs() {
   return { jobs, force };
 }
 
-function alreadyInData(job) {
-  const target = path.join(DATA_DIR, `cam${job.book}`, `${job.id}.json`);
-  return fs.existsSync(target);
+function alreadyDone(job) {
+  const inData = path.join(DATA_DIR, `cam${job.book}`, `${job.id}.json`);
+  if (fs.existsSync(inData)) return true;
+  const inRaw = path.join(RAW_DIR, `${job.id}.txt`);
+  if (fs.existsSync(inRaw) && fs.statSync(inRaw).size >= 1000) return true;
+  return false;
 }
 
 // ---------- Mini client Chrome DevTools Protocol (0 dependencies) ----------
@@ -282,22 +285,28 @@ async function ensureLoggedIn(cdp, url) {
   throw new Error('Hết thời gian chờ đăng nhập (5 phút).');
 }
 
-async function waitForStableText(cdp, minLength = 250, timeoutMs = 25000) {
+async function waitForStableText(cdp, minLength = 250, timeoutMs = 20000) {
   let last = -1;
   let stable = 0;
   const start = Date.now();
   while (Date.now() - start < timeoutMs) {
-    const len = await cdp
-      .eval('(document.querySelector("main")||document.body).innerText.length')
-      .catch(() => 0);
-    if (len >= minLength && len === last) {
-      if (++stable >= 3) return;
+    const info = await cdp
+      .eval(`(() => {
+        const t = ((document.querySelector("main") || document.body).innerText || '').trim();
+        const notFound = /404|page not found|cannot be found/i.test(document.title + ' ' + t.slice(0, 200));
+        return { len: t.length, notFound };
+      })()`)
+      .catch(() => ({ len: 0, notFound: false }));
+    if (info.notFound) return 'NOT_FOUND';
+    if (info.len >= minLength && info.len === last) {
+      if (++stable >= 3) return 'OK';
     } else {
       stable = 0;
     }
-    last = len;
-    await sleep(550);
+    last = info.len;
+    await sleep(500);
   }
+  return 'TIMEOUT';
 }
 
 const REVEAL_TRANSCRIPT_JS = `(() => {
@@ -325,7 +334,10 @@ const EXTRACT_PAGE_JS = `(() => {
 async function scrapePage(cdp, url, { revealTranscript = false } = {}) {
   await navigate(cdp, url);
   await ensureLoggedIn(cdp, url);
-  await waitForStableText(cdp);
+  const status = await waitForStableText(cdp);
+  if (status === 'NOT_FOUND') {
+    return { notFound: true, document_title: '', text: '', transcript_buttons_clicked: 0 };
+  }
 
   let beforeText = '';
   let clicked = 0;
@@ -390,7 +402,7 @@ async function main() {
   const todo = [];
   let skipped = 0;
   for (const job of jobs) {
-    if (!force && alreadyInData(job)) {
+    if (!force && alreadyDone(job)) {
       skipped++;
     } else {
       todo.push(job);
@@ -398,7 +410,7 @@ async function main() {
   }
 
   if (skipped > 0) {
-    console.log(`↷ Tự động bỏ qua ${skipped} bài đã có sẵn trong data\\ (dùng --force nếu muốn quét lại).`);
+    console.log(`↷ Tự động bỏ qua ${skipped} bài đã có sẵn trong data\\ hoặc raw\\ (dùng --force nếu muốn quét lại).`);
   }
   if (todo.length === 0) {
     console.log('✓ Tất cả bài yêu cầu đều đã có trong data\\. Không cần quét thêm.');
@@ -419,6 +431,11 @@ async function main() {
         const pageData = await scrapePage(cdp, job.url, {
           revealTranscript: job.skill === 'listening',
         });
+
+        if (pageData.notFound || pageData.text.length < 200) {
+          console.log(`BỎ QUA (không có trên Jumpinto / trang trống)`);
+          continue;
+        }
 
         if (!scoreCache.has(job.scoreUrl)) {
           scoreCache.set(
