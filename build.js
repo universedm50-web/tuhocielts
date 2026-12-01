@@ -74,6 +74,7 @@ function loadPassageFiles() {
       try {
         const raw = fs.readFileSync(filePath, 'utf8');
         const parsed = JSON.parse(raw);
+        parsed._relFile = path.relative(__dirname, filePath).replace(/\\/g, '/');
         passages.push(parsed);
       } catch (err) {
         console.error(`[ERROR] Không thể đọc file ${filePath}:`, err.message);
@@ -129,7 +130,7 @@ function buildDatabase() {
 
       const key = `${word.toLowerCase()}_${pos.toLowerCase()}`;
       const occurrence = {
-        ...passageMeta,
+        passage_id: p.id,
         found_in: item.found_in || 'passage',
         context: item.context || '',
       };
@@ -164,7 +165,7 @@ function buildDatabase() {
 
       const key = phrase.toLowerCase();
       const occurrence = {
-        ...passageMeta,
+        passage_id: p.id,
         found_in: item.found_in || 'passage',
         context: item.context || '',
       };
@@ -196,7 +197,7 @@ function buildDatabase() {
     normalizedParaphrases.forEach((item, idx) => {
       paraphrases.push({
         id: `${p.id}_para_${idx + 1}`,
-        ...passageMeta,
+        passage_id: p.id,
         question_num: item.question_num,
         in_question: item.in_question || '',
         in_passage: item.in_passage || '',
@@ -216,7 +217,7 @@ function buildDatabase() {
         }))
       : [];
 
-    // Store passage summary + full data
+    // Store full passage for quality audit & lightweight summary for fast db.json load
     passages.push({
       id: p.id,
       book: p.book,
@@ -226,6 +227,7 @@ function buildDatabase() {
       title: p.title,
       topics: uniqueMerge([], p.topics),
       source_url: p.source_url || '',
+      file: p._relFile || `data/cam${p.book}/${p.id}.json`,
       passage_text: Array.isArray(p.passage_text)
         ? p.passage_text
         : typeof p.passage_text === 'string' && p.passage_text.trim()
@@ -251,10 +253,24 @@ function buildDatabase() {
     a.phrase.localeCompare(b.phrase, 'en', { sensitivity: 'base' })
   );
 
+  // Lightweight passage index for db.json; full passage JSON is lazy-loaded on demand from p.file
+  const passageSummaries = passages.map((p) => ({
+    id: p.id,
+    book: p.book,
+    test: p.test,
+    skill: p.skill,
+    part: p.part,
+    title: p.title,
+    topics: p.topics,
+    source_url: p.source_url,
+    file: p.file,
+    counts: p.counts,
+  }));
+
   const db = {
     generated_at: new Date().toISOString(),
     stats: {
-      total_passages: passages.length,
+      total_passages: passageSummaries.length,
       total_vocab: vocab.length,
       total_phrasal_verbs: phrasal_verbs.length,
       total_paraphrases: paraphrases.length,
@@ -262,17 +278,18 @@ function buildDatabase() {
     vocab,
     phrasal_verbs,
     paraphrases,
-    passages,
+    passages: passageSummaries,
   };
 
-  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(db, null, 2), 'utf8');
+  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(db), 'utf8');
 
-  console.log('✓ Build thành công: data/db.json');
+  const sizeMB = (fs.statSync(OUTPUT_FILE).size / (1024 * 1024)).toFixed(2);
+  console.log(`✓ Build thành công: data/db.json (${sizeMB} MB minified)`);
   console.log(
     `  - Passages: ${db.stats.total_passages} | Vocab (unique): ${db.stats.total_vocab} | Phrasal Verbs (unique): ${db.stats.total_phrasal_verbs} | Paraphrases: ${db.stats.total_paraphrases}`
   );
 
-  runQualityAudit(db);
+  runQualityAudit({ ...db, passages });
 }
 
 function runQualityAudit(db) {

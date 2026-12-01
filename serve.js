@@ -1,7 +1,8 @@
-// Server tĩnh chạy local, không cần cài thêm gì. Chạy: node serve.js
+// Server tĩnh chạy local có nén gzip, không cần cài thêm gì. Chạy: node serve.js
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const zlib = require('zlib');
 
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT) || 5500;
@@ -15,6 +16,7 @@ const TYPES = {
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
 };
+const COMPRESSIBLE = new Set(['.html', '.js', '.css', '.json', '.svg']);
 
 http
   .createServer((req, res) => {
@@ -30,10 +32,18 @@ http
         res.writeHead(404);
         return res.end('Not found');
       }
-      res.writeHead(200, {
-        'Content-Type': TYPES[path.extname(filePath).toLowerCase()] || 'application/octet-stream',
-        'Cache-Control': 'no-store',
-      });
+      const ext = path.extname(filePath).toLowerCase();
+      const headers = {
+        'Content-Type': TYPES[ext] || 'application/octet-stream',
+        'Cache-Control': ext === '.json' ? 'public, max-age=0, must-revalidate' : 'no-store',
+      };
+      const acceptGzip = /\bgzip\b/i.test(req.headers['accept-encoding'] || '');
+      if (acceptGzip && COMPRESSIBLE.has(ext) && data.length > 1024) {
+        headers['Content-Encoding'] = 'gzip';
+        res.writeHead(200, headers);
+        return res.end(zlib.gzipSync(data, { level: 6 }));
+      }
+      res.writeHead(200, headers);
       res.end(data);
     });
   })

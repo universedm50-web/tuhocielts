@@ -36,8 +36,15 @@
 
   const state = {
     db: null,
-    allEntries: [], // merged vocab + collocations for Screen 1
+    allEntries: [], // merged vocab + phrasal verbs for Screen 1
+    entriesByKey: new Map(), // O(1) lookup by `${type}|${key}`
+    topicCounts: new Map(), // precomputed once at startup
     passagesById: new Map(),
+    passagePromises: new Map(), // lazy-load cache for full passage JSON
+    dirtyScreens: { topics: true, paraphrases: true, cambridge: true },
+    vocabRender: { items: [], rendered: 0, observer: null },
+    paraRender: { items: [], rendered: 0, observer: null },
+    lastReaderKey: '',
     progress: {
       masteredVocab: new Set(),
       masteredCollocations: new Set(),
@@ -78,6 +85,75 @@
     // Modal state
     modalPassageId: null,
   };
+
+  function debounce(fn, delayMs = 120) {
+    let timer = null;
+    return function (...args) {
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(() => {
+        timer = null;
+        fn.apply(this, args);
+      }, delayMs);
+    };
+  }
+
+  function normalizeQNumClient(val) {
+    const s = String(val ?? '').trim();
+    if (!s) return '';
+    if (/^\d+(-\d+)?$/.test(s)) return `Q${s}`;
+    return s.toUpperCase();
+  }
+
+  function ensurePassageLoaded(passageId) {
+    const p = state.passagesById.get(passageId);
+    if (!p) return Promise.resolve(null);
+    if (p._fullLoaded || Array.isArray(p.passage_text)) {
+      p._fullLoaded = true;
+      return Promise.resolve(p);
+    }
+    if (state.passagePromises.has(passageId)) {
+      return state.passagePromises.get(passageId);
+    }
+    const url = `./${p.file || `data/cam${p.book}/${p.id}.json`}`;
+    const promise = fetch(url)
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((full) => {
+        p.passage_text = Array.isArray(full.passage_text)
+          ? full.passage_text
+          : typeof full.passage_text === 'string' && full.passage_text.trim()
+            ? full.passage_text.split(/\n\s*\n/).map((s) => s.trim()).filter(Boolean)
+            : [];
+        p.glossary = Array.isArray(full.glossary) ? full.glossary : [];
+        p.questions = Array.isArray(full.questions)
+          ? full.questions.map((grp) => ({
+              ...grp,
+              items: Array.isArray(grp.items)
+                ? grp.items.map((qi) => ({ ...qi, num: normalizeQNumClient(qi.num) }))
+                : [],
+            }))
+          : [];
+        p.vocab = Array.isArray(full.vocab) ? full.vocab : [];
+        p.phrasal_verbs = Array.isArray(full.phrasal_verbs) ? full.phrasal_verbs : [];
+        p.paraphrases = Array.isArray(full.paraphrases)
+          ? full.paraphrases.map((item) => ({
+              ...item,
+              question_num: normalizeQNumClient(item.question_num),
+            }))
+          : [];
+        p._fullLoaded = true;
+        return p;
+      })
+      .catch((err) => {
+        state.passagePromises.delete(passageId);
+        console.error(`Lỗi tải bài ${passageId}:`, err);
+        return p;
+      });
+    state.passagePromises.set(passageId, promise);
+    return promise;
+  }
 
   // =========================================================
   // UTILITIES
@@ -376,6 +452,35 @@
     reader.readAsText(file);
   }
 
+  function syncEntryCardButtonsInPlace(type, key) {
+    const mastered = isEntryMastered(type, key);
+    const flagged = isEntryFlagged(type, key);
+    const escType = CSS.escape(type);
+    const escKey = CSS.escape(key);
+
+    document
+      .querySelectorAll(`[data-toggle-master="1"][data-entry-type="${escType}"][data-entry-key="${escKey}"]`)
+      .forEach((btn) => {
+        btn.classList.toggle('active', mastered);
+        btn.setAttribute('aria-pressed', String(mastered));
+        const span = btn.querySelector('span');
+        if (span) span.textContent = mastered ? '✓ Đã thuộc' : '○ Đã thuộc';
+        else btn.textContent = mastered ? '✓ Đã thuộc' : '○ Đã thuộc';
+        const card = btn.closest('.entry-card');
+        if (card) card.classList.toggle('is-mastered', mastered);
+      });
+
+    document
+      .querySelectorAll(`[data-toggle-flag="1"][data-entry-type="${escType}"][data-entry-key="${escKey}"]`)
+      .forEach((btn) => {
+        btn.classList.toggle('active', flagged);
+        btn.setAttribute('aria-pressed', String(flagged));
+        btn.textContent = flagged ? '★ Lưu ý' : '☆ Lưu ý';
+        const card = btn.closest('.entry-card');
+        if (card) card.classList.toggle('is-flagged', flagged);
+      });
+  }
+
   function toggleMastered(type, key) {
     const set =
       type === 'collocation'
@@ -390,10 +495,12 @@
     }
     saveProgress();
     updateHeaderStats();
-    if (state.activeScreen === 'topics') {
+
+    if (state.activeScreen === 'topics' && state.statusFilter !== 'all') {
       renderVocabGrid();
-    } else if (state.activeScreen === 'cambridge' && state.selectedPassageId) {
-      renderPassageDetail();
+    } else {
+      syncEntryCardButtonsInPlace(type, key);
+      if (state.activeScreen !== 'topics') state.dirtyScreens.topics = true;
     }
   }
 
@@ -410,10 +517,12 @@
       set.add(key);
     }
     saveProgress();
-    if (state.activeScreen === 'topics') {
+
+    if (state.activeScreen === 'topics' && state.statusFilter === 'flagged') {
       renderVocabGrid();
-    } else if (state.activeScreen === 'cambridge' && state.selectedPassageId) {
-      renderPassageDetail();
+    } else {
+      syncEntryCardButtonsInPlace(type, key);
+      if (state.activeScreen !== 'topics') state.dirtyScreens.topics = true;
     }
   }
 
@@ -425,9 +534,18 @@
       state.progress.flaggedQuestions.add(key);
     }
     saveProgress();
-    if (state.activeScreen === 'cambridge' && state.selectedPassageId) {
-      renderPassageDetail();
-    }
+    const flagged = state.progress.flaggedQuestions.has(key);
+    const escPid = CSS.escape(passageId);
+    const escQ = CSS.escape(qNum);
+    document
+      .querySelectorAll(`[data-toggle-q-flag="1"][data-passage-id="${escPid}"][data-q-num="${escQ}"]`)
+      .forEach((btn) => {
+        btn.classList.toggle('active', flagged);
+        btn.setAttribute('aria-pressed', String(flagged));
+        btn.textContent = flagged ? '★ Lưu ý' : '☆ Lưu ý';
+        const qItem = btn.closest('.q-item');
+        if (qItem) qItem.classList.toggle('is-flagged', flagged);
+      });
   }
 
   function togglePassageDone(passageId) {
@@ -466,7 +584,7 @@
     document.getElementById('nav-count-passages').textContent = String(totalPassages);
   }
 
-  function switchScreen(screenName) {
+  function switchScreen(screenName, forceRender = false) {
     state.activeScreen = screenName;
     document.querySelectorAll('.nav-tab').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.screen === screenName);
@@ -475,6 +593,11 @@
       sec.classList.toggle('hidden', sec.id !== `screen-${screenName}`);
     });
 
+    if (!forceRender && !state.dirtyScreens[screenName]) {
+      return;
+    }
+
+    state.dirtyScreens[screenName] = false;
     if (screenName === 'topics') {
       renderTopicsSidebar();
       renderVocabGrid();
@@ -494,8 +617,9 @@
     state.passageSubTab = subTab;
     state.passageCefrFilter = 'all';
     state.readerFocusQuery = '';
-    switchScreen('cambridge');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    state.dirtyScreens.cambridge = true;
+    switchScreen('cambridge', true);
+    window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
   // =========================================================
@@ -517,15 +641,7 @@
       state.freqFilter !== 'all';
     resetBtn.classList.toggle('hidden', !hasFilters);
 
-    const counts = new Map();
-    FIXED_TOPICS.forEach((t) => counts.set(t, 0));
-    for (const entry of state.allEntries) {
-      for (const topic of entry.topics || []) {
-        if (counts.has(topic)) {
-          counts.set(topic, counts.get(topic) + 1);
-        }
-      }
-    }
+    const counts = state.topicCounts;
 
     const itemsHtml = [
       `<li>
@@ -620,120 +736,163 @@
     return matched;
   }
 
+  const VOCAB_CHUNK_SIZE = 48;
+
+  function renderEntryCardHtml(entry) {
+    const mastered = isEntryMastered(entry.type, entry.key);
+    const flagged = isEntryFlagged(entry.type, entry.key);
+    const displayTitle =
+      entry.type === 'collocation' || entry.type === 'phrasal_verb' ? entry.phrase : entry.word;
+    const cefr = escapeHtml(entry.cefr || 'B2');
+
+    const wordFamilyHtml =
+      entry.type === 'vocab' && entry.word_family && entry.word_family.length > 0
+        ? `<div class="word-family-row">
+            <span>Family:</span>
+            ${entry.word_family.map((wf) => `<span class="wf-chip">${escapeHtml(wf)}</span>`).join('')}
+          </div>`
+        : '';
+
+    const topicsHtml = (entry.topics || [])
+      .map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`)
+      .join('');
+
+    const sourcesHtml = (entry.occurrences || [])
+      .map(
+        (occ, idx) => `
+        <button
+          type="button"
+          class="source-tag"
+          data-entry-type="${escapeHtml(entry.type)}"
+          data-entry-key="${escapeHtml(entry.key)}"
+          data-occ-index="${idx}"
+          title="Xem câu ngữ cảnh trong ${escapeHtml(occ.title)}"
+        >
+          ${escapeHtml(formatSourceLabel(occ))}
+        </button>`
+      )
+      .join('');
+
+    return `
+      <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}">
+        <div class="entry-top">
+          <div class="entry-head-left">
+            <div class="entry-title-row">
+              ${renderSpeakButton(displayTitle, `Nghe phát âm "${displayTitle}"`)}
+              <span class="entry-word">${escapeHtml(displayTitle)}</span>
+              ${
+                entry.type === 'vocab' && entry.pos
+                  ? `<span class="entry-pos">(${escapeHtml(entry.pos)})</span>`
+                  : ''
+              }
+              ${
+                entry.type === 'collocation'
+                  ? `<span class="entry-type-pill">Collocation</span>`
+                  : entry.type === 'phrasal_verb'
+                    ? `<span class="entry-type-pill entry-type-pill-pv">Phrasal Verb</span>`
+                    : ''
+              }
+              ${
+                (entry.occurrences || []).length >= 2
+                  ? `<span class="freq-badge" title="Xuất hiện ở ${(entry.occurrences || []).length} bài khác nhau">×${(entry.occurrences || []).length} bài</span>`
+                  : ''
+              }
+            </div>
+            ${entry.ipa ? `<div class="entry-ipa">${escapeHtml(entry.ipa)}</div>` : ''}
+          </div>
+
+          <div class="entry-head-right">
+            <span class="cefr-badge cefr-${cefr}">${cefr}</span>
+            <button
+              type="button"
+              class="flag-btn ${flagged ? 'active' : ''}"
+              data-toggle-flag="1"
+              data-entry-type="${escapeHtml(entry.type)}"
+              data-entry-key="${escapeHtml(entry.key)}"
+              aria-pressed="${flagged}"
+              title="Đánh dấu lưu ý"
+            >
+              ${flagged ? '★ Lưu ý' : '☆ Lưu ý'}
+            </button>
+            <button
+              type="button"
+              class="master-btn ${mastered ? 'active' : ''}"
+              data-toggle-master="1"
+              data-entry-type="${escapeHtml(entry.type)}"
+              data-entry-key="${escapeHtml(entry.key)}"
+              aria-pressed="${mastered}"
+            >
+              <span>${mastered ? '✓ Đã thuộc' : '○ Đã thuộc'}</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="entry-meaning">${escapeHtml(entry.meaning_vi)}</div>
+        ${wordFamilyHtml}
+        <div class="topic-chips-row">${topicsHtml}</div>
+        <div class="entry-sources">${sourcesHtml}</div>
+      </article>
+    `;
+  }
+
+  function appendNextVocabChunk() {
+    const gridEl = document.getElementById('vocab-grid');
+    const vr = state.vocabRender;
+    if (!gridEl || vr.rendered >= vr.items.length) return;
+
+    const oldSentinel = document.getElementById('vocab-load-sentinel');
+    if (oldSentinel) oldSentinel.remove();
+
+    const slice = vr.items.slice(vr.rendered, vr.rendered + VOCAB_CHUNK_SIZE);
+    vr.rendered += slice.length;
+    gridEl.insertAdjacentHTML('beforeend', slice.map(renderEntryCardHtml).join(''));
+
+    if (vr.rendered < vr.items.length) {
+      const sentinel = document.createElement('div');
+      sentinel.id = 'vocab-load-sentinel';
+      sentinel.className = 'chunk-load-sentinel';
+      sentinel.innerHTML = `<button type="button" class="btn btn-ghost btn-sm" id="btn-load-more-vocab">Tải thêm (${vr.rendered} / ${vr.items.length})</button>`;
+      gridEl.appendChild(sentinel);
+      sentinel.querySelector('#btn-load-more-vocab').addEventListener('click', appendNextVocabChunk);
+      if (vr.observer) vr.observer.observe(sentinel);
+    }
+  }
+
   function renderVocabGrid() {
     const gridEl = document.getElementById('vocab-grid');
     const emptyEl = document.getElementById('vocab-empty');
     const summaryEl = document.getElementById('topics-result-summary');
+
+    if (state.vocabRender.observer) {
+      state.vocabRender.observer.disconnect();
+    }
 
     const filtered = getFilteredEntries();
     summaryEl.textContent = `Hiển thị ${filtered.length} / ${state.allEntries.length} mục`;
 
     if (filtered.length === 0) {
       gridEl.innerHTML = '';
+      state.vocabRender.items = [];
+      state.vocabRender.rendered = 0;
       emptyEl.classList.remove('hidden');
       return;
     }
 
     emptyEl.classList.add('hidden');
-
-    gridEl.innerHTML = filtered
-      .map((entry) => {
-        const mastered = isEntryMastered(entry.type, entry.key);
-        const flagged = isEntryFlagged(entry.type, entry.key);
-        const displayTitle =
-          entry.type === 'collocation' || entry.type === 'phrasal_verb' ? entry.phrase : entry.word;
-        const cefr = escapeHtml(entry.cefr || 'B2');
-
-        const wordFamilyHtml =
-          entry.type === 'vocab' && entry.word_family && entry.word_family.length > 0
-            ? `<div class="word-family-row">
-                <span>Family:</span>
-                ${entry.word_family.map((wf) => `<span class="wf-chip">${escapeHtml(wf)}</span>`).join('')}
-              </div>`
-            : '';
-
-        const topicsHtml = (entry.topics || [])
-          .map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`)
-          .join('');
-
-        const sourcesHtml = (entry.occurrences || [])
-          .map(
-            (occ, idx) => `
-            <button
-              type="button"
-              class="source-tag"
-              data-entry-type="${escapeHtml(entry.type)}"
-              data-entry-key="${escapeHtml(entry.key)}"
-              data-occ-index="${idx}"
-              title="Xem câu ngữ cảnh trong ${escapeHtml(occ.title)}"
-            >
-              ${escapeHtml(formatSourceLabel(occ))}
-            </button>`
-          )
-          .join('');
-
-        return `
-          <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}">
-            <div class="entry-top">
-              <div class="entry-head-left">
-                <div class="entry-title-row">
-                  ${renderSpeakButton(displayTitle, `Nghe phát âm "${displayTitle}"`)}
-                  <span class="entry-word">${escapeHtml(displayTitle)}</span>
-                  ${
-                    entry.type === 'vocab' && entry.pos
-                      ? `<span class="entry-pos">(${escapeHtml(entry.pos)})</span>`
-                      : ''
-                  }
-                  ${
-                    entry.type === 'collocation'
-                      ? `<span class="entry-type-pill">Collocation</span>`
-                      : entry.type === 'phrasal_verb'
-                        ? `<span class="entry-type-pill entry-type-pill-pv">Phrasal Verb</span>`
-                        : ''
-                  }
-                  ${
-                    (entry.occurrences || []).length >= 2
-                      ? `<span class="freq-badge" title="Xuất hiện ở ${(entry.occurrences || []).length} bài khác nhau">×${(entry.occurrences || []).length} bài</span>`
-                      : ''
-                  }
-                </div>
-                ${entry.ipa ? `<div class="entry-ipa">${escapeHtml(entry.ipa)}</div>` : ''}
-              </div>
-
-              <div class="entry-head-right">
-                <span class="cefr-badge cefr-${cefr}">${cefr}</span>
-                <button
-                  type="button"
-                  class="flag-btn ${flagged ? 'active' : ''}"
-                  data-toggle-flag="1"
-                  data-entry-type="${escapeHtml(entry.type)}"
-                  data-entry-key="${escapeHtml(entry.key)}"
-                  aria-pressed="${flagged}"
-                  title="Đánh dấu lưu ý"
-                >
-                  ${flagged ? '★ Lưu ý' : '☆ Lưu ý'}
-                </button>
-                <button
-                  type="button"
-                  class="master-btn ${mastered ? 'active' : ''}"
-                  data-toggle-master="1"
-                  data-entry-type="${escapeHtml(entry.type)}"
-                  data-entry-key="${escapeHtml(entry.key)}"
-                  aria-pressed="${mastered}"
-                >
-                  <span>${mastered ? '✓ Đã thuộc' : '○ Đã thuộc'}</span>
-                </button>
-              </div>
-            </div>
-
-            <div class="entry-meaning">${escapeHtml(entry.meaning_vi)}</div>
-            ${wordFamilyHtml}
-            <div class="topic-chips-row">${topicsHtml}</div>
-            <div class="entry-sources">${sourcesHtml}</div>
-          </article>
-        `;
-      })
-      .join('');
+    gridEl.innerHTML = '';
+    state.vocabRender.items = filtered;
+    state.vocabRender.rendered = 0;
+    if (typeof IntersectionObserver !== 'undefined') {
+      state.vocabRender.observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            appendNextVocabChunk();
+          }
+        },
+        { rootMargin: '500px 0px' }
+      );
+    }
+    appendNextVocabChunk();
   }
 
   // =========================================================
@@ -741,7 +900,7 @@
   // =========================================================
 
   function openContextModal(entryType, entryKey, occIndex) {
-    const entry = state.allEntries.find((e) => e.type === entryType && e.key === entryKey);
+    const entry = state.entriesByKey.get(`${entryType}|${entryKey}`);
     if (!entry) return;
     const occ = (entry.occurrences || [])[occIndex];
     if (!occ) return;
@@ -929,10 +1088,64 @@
     bookSelect.innerHTML = bookOpts;
   }
 
+  const PARA_CHUNK_SIZE = 60;
+
+  function renderParaRowHtml(item) {
+    return `
+      <tr>
+        <td class="para-question-text">${escapeHtml(item.in_question)}</td>
+        <td class="para-arrow">↔</td>
+        <td class="para-passage-text">${escapeHtml(item.in_passage)}</td>
+        <td>
+          <div class="topic-chips-row">
+            ${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
+          </div>
+        </td>
+        <td>
+          <button
+            type="button"
+            class="source-tag"
+            data-jump-passage="${escapeHtml(item.passage_id)}"
+            data-jump-tab="paraphrases"
+            title="Mở chi tiết bài ${escapeHtml(item.title)}"
+          >
+            ${escapeHtml(formatSourceLabel(item, item.question_num))}
+          </button>
+        </td>
+      </tr>
+    `;
+  }
+
+  function appendNextParaChunk() {
+    const tbody = document.getElementById('para-table-body');
+    const pr = state.paraRender;
+    if (!tbody || pr.rendered >= pr.items.length) return;
+
+    const oldSentinel = document.getElementById('para-load-sentinel');
+    if (oldSentinel) oldSentinel.remove();
+
+    const slice = pr.items.slice(pr.rendered, pr.rendered + PARA_CHUNK_SIZE);
+    pr.rendered += slice.length;
+    tbody.insertAdjacentHTML('beforeend', slice.map(renderParaRowHtml).join(''));
+
+    if (pr.rendered < pr.items.length) {
+      const sentinel = document.createElement('tr');
+      sentinel.id = 'para-load-sentinel';
+      sentinel.innerHTML = `<td colspan="5" style="text-align:center;padding:12px;"><button type="button" class="btn btn-ghost btn-sm" id="btn-load-more-para">Tải thêm (${pr.rendered} / ${pr.items.length})</button></td>`;
+      tbody.appendChild(sentinel);
+      sentinel.querySelector('#btn-load-more-para').addEventListener('click', appendNextParaChunk);
+      if (pr.observer) pr.observer.observe(sentinel);
+    }
+  }
+
   function renderParaphrasesScreen() {
     const tbody = document.getElementById('para-table-body');
     const emptyEl = document.getElementById('para-empty');
     const summaryEl = document.getElementById('para-result-summary');
+
+    if (state.paraRender.observer) {
+      state.paraRender.observer.disconnect();
+    }
 
     const qGlobal = state.globalSearch.trim().toLowerCase();
     const qLocal = state.paraQuickSearch.trim().toLowerCase();
@@ -944,18 +1157,11 @@
       if (state.paraBookFilter !== 'all' && String(item.book) !== String(state.paraBookFilter)) {
         return false;
       }
-      const haystack = [
-        item.in_question,
-        item.in_passage,
-        item.title,
-        item.question_num,
-        ...(item.topics || []),
-      ]
-        .join(' ')
-        .toLowerCase();
-
-      if (qGlobal && !haystack.includes(qGlobal)) return false;
-      if (qLocal && !haystack.includes(qLocal)) return false;
+      if (qGlobal || qLocal) {
+        const haystack = item._searchHaystack || '';
+        if (qGlobal && !haystack.includes(qGlobal)) return false;
+        if (qLocal && !haystack.includes(qLocal)) return false;
+      }
       return true;
     });
 
@@ -963,38 +1169,27 @@
 
     if (filtered.length === 0) {
       tbody.innerHTML = '';
+      state.paraRender.items = [];
+      state.paraRender.rendered = 0;
       emptyEl.classList.remove('hidden');
       return;
     }
 
     emptyEl.classList.add('hidden');
-    tbody.innerHTML = filtered
-      .map(
-        (item) => `
-        <tr>
-          <td class="para-question-text">${escapeHtml(item.in_question)}</td>
-          <td class="para-arrow">↔</td>
-          <td class="para-passage-text">${escapeHtml(item.in_passage)}</td>
-          <td>
-            <div class="topic-chips-row">
-              ${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
-            </div>
-          </td>
-          <td>
-            <button
-              type="button"
-              class="source-tag"
-              data-jump-passage="${escapeHtml(item.passage_id)}"
-              data-jump-tab="paraphrases"
-              title="Mở chi tiết bài ${escapeHtml(item.title)}"
-            >
-              ${escapeHtml(formatSourceLabel(item, item.question_num))}
-            </button>
-          </td>
-        </tr>
-      `
-      )
-      .join('');
+    tbody.innerHTML = '';
+    state.paraRender.items = filtered;
+    state.paraRender.rendered = 0;
+    if (typeof IntersectionObserver !== 'undefined') {
+      state.paraRender.observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            appendNextParaChunk();
+          }
+        },
+        { rootMargin: '500px 0px' }
+      );
+    }
+    appendNextParaChunk();
   }
 
   // =========================================================
@@ -1246,30 +1441,40 @@
     }
 
     if (!matchedFocus && state.highlightReaderVocab) {
-      const vocabEntries = (passage.vocab || [])
-        .filter((v) => String(v.found_in || 'passage').toLowerCase() !== 'question')
-        .map((v) => ({
-          word: String(v.word || '').trim().toLowerCase(),
-          key: canonicalVocabKey(v.word, v.pos),
-        }))
-        .filter((v) => v.word.length >= 3);
+      if (!passage._hlCache) {
+        const vocabEntries = (passage.vocab || [])
+          .filter((v) => String(v.found_in || 'passage').toLowerCase() !== 'question')
+          .map((v) => ({
+            word: String(v.word || '').trim().toLowerCase(),
+            key: canonicalVocabKey(v.word, v.pos),
+          }))
+          .filter((v) => v.word.length >= 3);
 
-      const seenWords = new Set();
-      const uniqueEntries = [];
-      for (const entry of vocabEntries) {
-        if (!seenWords.has(entry.word)) {
-          seenWords.add(entry.word);
-          uniqueEntries.push(entry);
+        const seenWords = new Set();
+        const uniqueEntries = [];
+        for (const entry of vocabEntries) {
+          if (!seenWords.has(entry.word)) {
+            seenWords.add(entry.word);
+            uniqueEntries.push(entry);
+          }
         }
-      }
-      uniqueEntries.sort((a, b) => b.word.length - a.word.length);
+        uniqueEntries.sort((a, b) => b.word.length - a.word.length);
 
-      if (uniqueEntries.length > 0) {
         const escapedTerms = uniqueEntries.map((e) =>
           escapeHtml(e.word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
         );
-        const regex = new RegExp(`\\b((?:${escapedTerms.join('|')})\\w*)`, 'gi');
-        html = html.replace(regex, (match) => {
+        passage._hlCache =
+          uniqueEntries.length > 0
+            ? {
+                entries: uniqueEntries,
+                regex: new RegExp(`\\b((?:${escapedTerms.join('|')})\\w*)`, 'gi'),
+              }
+            : { entries: [], regex: null };
+      }
+
+      if (passage._hlCache.regex) {
+        const uniqueEntries = passage._hlCache.entries;
+        html = html.replace(passage._hlCache.regex, (match) => {
           const lower = match.toLowerCase();
           const hit = uniqueEntries.find((e) => lower.startsWith(e.word));
           if (!hit) return `<span class="reader-hl-vocab">${match}</span>`;
@@ -1292,6 +1497,11 @@
 
     const paragraphs = Array.isArray(passage.passage_text) ? passage.passage_text : [];
     const hasText = paragraphs.length > 0;
+    const renderKey = `${passage.id}|${hasText ? 1 : 0}|${state.showReaderPane ? 1 : 0}|${state.highlightReaderVocab ? 1 : 0}|${state.readerFocusQuery}`;
+    if (state.lastReaderKey === renderKey && readerBody.childElementCount > 0) {
+      return;
+    }
+    state.lastReaderKey = renderKey;
     const isListening = String(passage.skill || '').toLowerCase() === 'listening';
     const headingEl = document.getElementById('reader-toolbar-heading');
     if (headingEl) {
@@ -1617,6 +1827,24 @@
   function renderPassageDetail() {
     const p = state.passagesById.get(state.selectedPassageId);
     if (!p) return;
+
+    if (!p._fullLoaded && !Array.isArray(p.passage_text)) {
+      document.getElementById('passage-meta-badges').innerHTML = renderPassageMetaSelectors(p);
+      document.getElementById('passage-detail-title').textContent = p.title;
+      document.getElementById('passage-detail-topics').innerHTML = (p.topics || [])
+        .map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`)
+        .join('');
+      const container = document.getElementById('passage-tab-content');
+      container.innerHTML = '<div class="empty-state"><p>Đang tải nội dung bài...</p></div>';
+      const targetId = p.id;
+      ensurePassageLoaded(targetId).then(() => {
+        if (state.selectedPassageId === targetId && state.activeScreen === 'cambridge') {
+          state.lastReaderKey = '';
+          renderPassageDetail();
+        }
+      });
+      return;
+    }
 
     const isDone = state.progress.completedPassages.has(p.id);
     const hasPassageText = Array.isArray(p.passage_text) && p.passage_text.length > 0;
@@ -2026,7 +2254,10 @@
 
   function renderAll() {
     updateHeaderStats();
-    switchScreen(state.activeScreen);
+    state.dirtyScreens.topics = true;
+    state.dirtyScreens.paraphrases = true;
+    state.dirtyScreens.cambridge = true;
+    switchScreen(state.activeScreen, true);
   }
 
   // =========================================================
@@ -2046,9 +2277,20 @@
         if (target === 'cambridge' && state.activeScreen === 'cambridge') {
           state.selectedBook = null;
           state.selectedPassageId = null;
+          state.dirtyScreens.cambridge = true;
+          switchScreen(target, true);
+          return;
         }
         switchScreen(target);
       });
+    });
+
+    // Prefetch passage JSON on hover so opening a passage is instant (0ms)
+    document.addEventListener('mouseover', (e) => {
+      const card = e.target.closest('[data-open-passage], [data-jump-passage]');
+      if (!card) return;
+      const pid = card.dataset.openPassage || card.dataset.jumpPassage;
+      if (pid) ensurePassageLoaded(pid);
     });
 
     // Primary Nav quick jump (Cam / Test / Passage)
@@ -2062,7 +2304,8 @@
       state.selectedTest = 1;
       state.selectedPassageId = null;
       syncNavQuickJump(val, '', '');
-      switchScreen('cambridge');
+      state.dirtyScreens.cambridge = true;
+      switchScreen('cambridge', true);
     });
 
     document.getElementById('nav-jump-test').addEventListener('change', (e) => {
@@ -2080,7 +2323,8 @@
         state.selectedTest = Number(testVal);
         state.selectedPassageId = null;
         syncNavQuickJump(String(bookNum), testVal, '');
-        switchScreen('cambridge');
+        state.dirtyScreens.cambridge = true;
+        switchScreen('cambridge', true);
       }
     });
 
@@ -2091,24 +2335,32 @@
       }
     });
 
-    // Global Search (live filter on every keystroke across all screens)
+    // Global Search (debounced for instant typing with zero stutter)
     const searchInput = document.getElementById('global-search');
     const clearSearchBtn = document.getElementById('clear-global-search');
     const applyGlobalSearch = () => {
       clearSearchBtn.classList.toggle('hidden', !state.globalSearch);
+      state.dirtyScreens.topics = true;
+      state.dirtyScreens.paraphrases = true;
+      state.dirtyScreens.cambridge = true;
       if (state.activeScreen === 'topics') {
+        state.dirtyScreens.topics = false;
         renderVocabGrid();
       } else if (state.activeScreen === 'paraphrases') {
+        state.dirtyScreens.paraphrases = false;
         renderParaphrasesScreen();
       } else if (state.activeScreen === 'cambridge') {
+        state.dirtyScreens.cambridge = false;
         if (state.selectedPassageId) renderPassageDetail();
         else if (!state.selectedBook) renderBooksGrid();
       }
     };
+    const debouncedGlobalSearch = debounce(applyGlobalSearch, 120);
 
     searchInput.addEventListener('input', (e) => {
       state.globalSearch = e.target.value;
-      applyGlobalSearch();
+      clearSearchBtn.classList.toggle('hidden', !state.globalSearch);
+      debouncedGlobalSearch();
     });
 
     clearSearchBtn.addEventListener('click', () => {
@@ -2362,9 +2614,10 @@
       state.paraBookFilter = e.target.value;
       renderParaphrasesScreen();
     });
+    const debouncedParaSearch = debounce(renderParaphrasesScreen, 120);
     document.getElementById('para-quick-search').addEventListener('input', (e) => {
       state.paraQuickSearch = e.target.value;
-      renderParaphrasesScreen();
+      debouncedParaSearch();
     });
 
     // Screen 3: Back buttons, Test tabs, Passage sub-tabs, Done toggle
@@ -2549,17 +2802,71 @@
     const errorEl = document.getElementById('app-error');
 
     try {
-      const res = await fetch('./data/db.json', { cache: 'no-store' });
+      const res = await fetch('./data/db.json');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const db = await res.json();
 
       state.db = db;
+      state.passagesById = new Map((db.passages || []).map((p) => [p.id, p]));
+
+      // Hydrate compact occurrences & paraphrases from passagesById once (keeps db.json 4x smaller)
+      const hydrateOccurrences = (list) => {
+        for (const item of list || []) {
+          for (const occ of item.occurrences || []) {
+            if (occ.book == null) {
+              const meta = state.passagesById.get(occ.passage_id);
+              if (meta) {
+                occ.book = meta.book;
+                occ.test = meta.test;
+                occ.skill = meta.skill;
+                occ.part = meta.part;
+                occ.title = meta.title;
+              }
+            }
+          }
+        }
+      };
+      hydrateOccurrences(db.vocab);
+      hydrateOccurrences(db.phrasal_verbs);
+
+      for (const item of db.paraphrases || []) {
+        if (item.book == null) {
+          const meta = state.passagesById.get(item.passage_id);
+          if (meta) {
+            item.book = meta.book;
+            item.test = meta.test;
+            item.skill = meta.skill;
+            item.part = meta.part;
+            item.title = meta.title;
+          }
+        }
+        item._searchHaystack = [
+          item.in_question,
+          item.in_passage,
+          item.title,
+          item.question_num,
+          ...(item.topics || []),
+        ]
+          .join(' ')
+          .toLowerCase();
+      }
+
       state.allEntries = [
         ...(db.vocab || []),
         ...(db.phrasal_verbs || []),
       ].sort(compareByCefrThenAlpha);
 
-      state.passagesById = new Map((db.passages || []).map((p) => [p.id, p]));
+      state.entriesByKey = new Map(state.allEntries.map((e) => [`${e.type}|${e.key}`, e]));
+
+      state.topicCounts = new Map();
+      FIXED_TOPICS.forEach((t) => state.topicCounts.set(t, 0));
+      for (const entry of state.allEntries) {
+        for (const topic of entry.topics || []) {
+          if (state.topicCounts.has(topic)) {
+            state.topicCounts.set(topic, state.topicCounts.get(topic) + 1);
+          }
+        }
+      }
 
       syncNavQuickJump();
       populatePassageFilters();

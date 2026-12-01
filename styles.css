@@ -2592,3 +2592,16 @@ body.study-mode #passage-workspace.is-split .passage-cefr-bar {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* Performance optimizations: off-screen rendering + chunked load sentinel */
+.entry-card {
+  content-visibility: auto;
+  contain-intrinsic-size: 160px;
+}
+
+.chunk-load-sentinel {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  padding: 14px 0 8px;
+}
