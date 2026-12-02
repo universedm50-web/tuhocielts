@@ -891,7 +891,8 @@
     listEl.innerHTML = itemsHtml.join('');
   }
 
-  function getFilteredEntries() {
+  function getFilteredEntries(options = {}) {
+    const ignoreFreq = Boolean(options.ignoreFreq);
     const rawQ = state.globalSearch.trim();
     const normQ = rawQ ? normalizeText(rawQ) : '';
     if (normQ) ensureSearchIndex();
@@ -899,7 +900,7 @@
     const hasPassageFilter =
       state.camFilter !== 'all' || state.testFilter !== 'all' || state.partFilter !== 'all';
     const minFreq =
-      state.freqFilter.startsWith('gte') ? Number(state.freqFilter.slice(3)) : 0;
+      !ignoreFreq && state.freqFilter.startsWith('gte') ? Number(state.freqFilter.slice(3)) : 0;
 
     const matched = [];
     const scored = normQ ? [] : null;
@@ -942,7 +943,7 @@
         if (state.statusFilter === 'unmastered' && mastered) continue;
         if (state.statusFilter === 'flagged' && !flagged) continue;
       }
-      if (state.freqFilter !== 'all') {
+      if (!ignoreFreq && state.freqFilter !== 'all') {
         const occCount = (entry.occurrences || []).length;
         if (state.freqFilter === 'eq1' && occCount !== 1) continue;
         if (minFreq > 0 && occCount < minFreq) continue;
@@ -1096,7 +1097,19 @@
       state.vocabRender.observer.disconnect();
     }
 
-    const filtered = getFilteredEntries();
+    const baseEntries = getFilteredEntries({ ignoreFreq: true });
+    populateFrequencyFilter(baseEntries);
+
+    let filtered = baseEntries;
+    if (state.freqFilter !== 'all') {
+      const minFreq = state.freqFilter.startsWith('gte') ? Number(state.freqFilter.slice(3)) : 0;
+      filtered = baseEntries.filter((entry) => {
+        const occCount = (entry.occurrences || []).length;
+        if (state.freqFilter === 'eq1') return occCount === 1;
+        if (minFreq > 0) return occCount >= minFreq;
+        return true;
+      });
+    }
     let pvCount = 0;
     for (let i = 0; i < filtered.length; i++) {
       if (filtered[i].type === 'phrasal_verb') pvCount++;
@@ -1303,19 +1316,20 @@
     state.partFilter = partSelect.value;
   }
 
-  function populateFrequencyFilter() {
+  function populateFrequencyFilter(entries = state.allEntries) {
     const freqSelect = document.getElementById('filter-freq');
     if (!freqSelect) return;
-    let maxOcc = 3;
-    for (let i = 0; i < state.allEntries.length; i++) {
-      const n = (state.allEntries[i].occurrences || []).length;
+    const list = Array.isArray(entries) ? entries : state.allEntries;
+    let maxOcc = 1;
+    for (let i = 0; i < list.length; i++) {
+      const n = (list[i].occurrences || []).length;
       if (n > maxOcc) maxOcc = n;
     }
 
-    // O(N) histogram + suffix sum instead of O(maxOcc * N) repeated filters
+    // O(N) histogram + suffix sum on currently filtered base entries
     const exact = new Int32Array(maxOcc + 1);
-    for (let i = 0; i < state.allEntries.length; i++) {
-      const n = (state.allEntries[i].occurrences || []).length;
+    for (let i = 0; i < list.length; i++) {
+      const n = (list[i].occurrences || []).length;
       if (n <= maxOcc) exact[n]++;
     }
     const gte = new Int32Array(maxOcc + 2);
@@ -1324,14 +1338,16 @@
     }
 
     const opts = [
-      `<option value="all">Tất cả tần suất</option>`,
-      `<option value="eq1">Đúng 1 bài (${exact[1]})</option>`,
+      `<option value="all">Tất cả tần suất (${list.length})</option>`,
+      `<option value="eq1">Đúng 1 bài (${exact[1] || 0})</option>`,
     ];
 
     const FREQ_STEPS = [2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15, 20, 30, 50, 75, 100, 150, 200];
     for (const k of FREQ_STEPS) {
-      if (k > maxOcc) break;
-      opts.push(`<option value="gte${k}">Từ ${k} bài trở lên (${gte[k]})</option>`);
+      const count = k <= maxOcc ? gte[k] : 0;
+      const val = `gte${k}`;
+      if (count === 0 && state.freqFilter !== val) continue;
+      opts.push(`<option value="${val}">Từ ${k} bài trở lên (${count})</option>`);
     }
 
     freqSelect.innerHTML = opts.join('');
