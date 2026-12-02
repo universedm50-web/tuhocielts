@@ -1794,9 +1794,7 @@ body.is-resizing-split {
 }
 
 .reader-para {
-  display: grid;
-  grid-template-columns: 28px minmax(0, 1fr);
-  gap: 10px;
+  display: block;
   padding: 8px 10px;
   border-radius: 8px;
   transition: background 0.25s ease;
@@ -1810,15 +1808,6 @@ body.is-resizing-split {
 
 .reader-para.is-focused:hover {
   background: #e0edff;
-}
-
-.reader-para-num {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--text-muted);
-  padding-top: 4px;
-  user-select: none;
 }
 
 .reader-para-text {

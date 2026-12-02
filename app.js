@@ -1708,7 +1708,6 @@
           <div class="reader-para ${matchedFocus ? 'is-focused' : ''}" data-para-index="${idx}" ${
             matchedFocus ? 'data-clear-locate="1" title="Bấm để bỏ dóng"' : ''
           }>
-            <span class="reader-para-num">P${idx + 1}</span>
             <p class="reader-para-text">${html}</p>
           </div>
         `;
