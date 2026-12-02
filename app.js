@@ -41,6 +41,9 @@
     topicCounts: new Map(), // precomputed once at startup
     passagesById: new Map(),
     passagePromises: new Map(), // lazy-load cache for full passage JSON
+    paraphrasesLoaded: false,
+    paraphrasesPromise: null,
+    searchIndexed: false,
     dirtyScreens: { topics: true, paraphrases: true, cambridge: true },
     vocabRender: { items: [], rendered: 0, observer: null },
     paraRender: { items: [], rendered: 0, observer: null },
@@ -166,6 +169,41 @@
       .replace(/[\u0300-\u036f]/g, '')
       .replace(/đ/g, 'd')
       .trim();
+  }
+
+  function ensureSearchIndex() {
+    if (state.searchIndexed) return;
+    state.searchIndexed = true;
+    for (const entry of state.allEntries) {
+      const term = entry.word || entry.phrase || '';
+      const normTerm = normalizeText(term);
+      entry._normTerm = normTerm;
+      entry._normTermParts = normTerm.split(/[\s-]+/);
+      entry._normMeaning = normalizeText(entry.meaning_vi || '');
+      entry._normFamily = Array.isArray(entry.word_family)
+        ? entry.word_family.map((wf) => normalizeText(wf))
+        : [];
+    }
+  }
+
+  function scoreEntrySearchMatch(entry, normQuery) {
+    if (!normQuery) return 0;
+
+    const t = entry._normTerm;
+    if (t === normQuery) return 1;
+    if (t.startsWith(normQuery)) return 2;
+    const parts = entry._normTermParts;
+    for (let i = 0; i < parts.length; i++) {
+      if (parts[i].startsWith(normQuery)) return 3;
+    }
+    if (t.includes(normQuery)) return 4;
+    if (entry._normMeaning.includes(normQuery)) return 5;
+    const wf = entry._normFamily;
+    for (let i = 0; i < wf.length; i++) {
+      if (wf[i].includes(normQuery)) return 6;
+    }
+
+    return -1;
   }
 
   function scoreSearchMatch(term, meaningVi, wordFamily, rawQuery) {
@@ -592,7 +630,11 @@
     document.getElementById('stat-vocab-progress').textContent = `${masteredItems} / ${totalItems}`;
     document.getElementById('stat-passage-progress').textContent = `${completedPassages} / ${totalPassages}`;
     document.getElementById('nav-count-topics').textContent = String(totalItems);
-    document.getElementById('nav-count-paraphrases').textContent = String(state.db.paraphrases.length);
+    const totalParas =
+      state.db.stats && typeof state.db.stats.total_paraphrases === 'number'
+        ? state.db.stats.total_paraphrases
+        : (state.db.paraphrases || []).length;
+    document.getElementById('nav-count-paraphrases').textContent = String(totalParas);
     document.getElementById('nav-count-passages').textContent = String(totalPassages);
   }
 
@@ -650,38 +692,32 @@
   // SCREEN 1: KHO CHỦ ĐỀ
   // =========================================================
 
-  function renderTopicsSidebar() {
-    const listEl = document.getElementById('topic-list');
+  function updateFilterBadgesAndReset() {
     const resetBtn = document.getElementById('btn-reset-topic-filters');
+    const activeCount = [
+      state.topicFilter,
+      state.typeFilter,
+      state.cefrFilter,
+      state.camFilter,
+      state.testFilter,
+      state.partFilter,
+      state.statusFilter,
+      state.freqFilter,
+    ].filter((v) => v !== 'all').length;
 
-    const hasFilters =
-      state.topicFilter !== 'all' ||
-      state.typeFilter !== 'all' ||
-      state.cefrFilter !== 'all' ||
-      state.camFilter !== 'all' ||
-      state.testFilter !== 'all' ||
-      state.partFilter !== 'all' ||
-      state.statusFilter !== 'all' ||
-      state.freqFilter !== 'all';
-    resetBtn.classList.toggle('hidden', !hasFilters);
+    if (resetBtn) resetBtn.classList.toggle('hidden', activeCount === 0);
 
-    // Floating filter button badge = number of active filters
     const fabBadge = document.getElementById('filter-fab-badge');
     if (fabBadge) {
-      const activeCount = [
-        state.topicFilter,
-        state.typeFilter,
-        state.cefrFilter,
-        state.camFilter,
-        state.testFilter,
-        state.partFilter,
-        state.statusFilter,
-        state.freqFilter,
-      ].filter((v) => v !== 'all').length;
       fabBadge.textContent = String(activeCount);
       fabBadge.classList.toggle('hidden', activeCount === 0);
       document.getElementById('filter-fab').classList.toggle('has-filters', activeCount > 0);
     }
+  }
+
+  function renderTopicsSidebar() {
+    const listEl = document.getElementById('topic-list');
+    updateFilterBadgesAndReset();
 
     const counts = state.topicCounts;
 
@@ -711,68 +747,74 @@
   }
 
   function getFilteredEntries() {
-    const q = state.globalSearch.trim().toLowerCase();
+    const rawQ = state.globalSearch.trim();
+    const normQ = rawQ ? normalizeText(rawQ) : '';
+    if (normQ) ensureSearchIndex();
 
-    const matched = state.allEntries.filter((entry) => {
+    const hasPassageFilter =
+      state.camFilter !== 'all' || state.testFilter !== 'all' || state.partFilter !== 'all';
+    const minFreq =
+      state.freqFilter.startsWith('gte') ? Number(state.freqFilter.slice(3)) : 0;
+
+    const matched = [];
+    const scored = normQ ? [] : null;
+
+    for (let i = 0; i < state.allEntries.length; i++) {
+      const entry = state.allEntries[i];
       if (state.topicFilter !== 'all' && !(entry.topics || []).includes(state.topicFilter)) {
-        return false;
+        continue;
       }
       if (state.typeFilter !== 'all' && entry.type !== state.typeFilter) {
-        return false;
+        continue;
       }
       if (state.cefrFilter !== 'all' && entry.cefr !== state.cefrFilter) {
-        return false;
+        continue;
       }
-      if (state.camFilter !== 'all' || state.testFilter !== 'all' || state.partFilter !== 'all') {
-        const hasMatch = (entry.occurrences || []).some((occ) => {
+      if (hasPassageFilter) {
+        const occs = entry.occurrences || [];
+        let hasMatch = false;
+        for (let j = 0; j < occs.length; j++) {
+          const occ = occs[j];
           if (state.camFilter !== 'all' && String(occ.book) !== String(state.camFilter)) {
-            return false;
+            continue;
           }
           if (state.testFilter !== 'all' && String(occ.test) !== String(state.testFilter)) {
-            return false;
+            continue;
           }
           if (state.partFilter !== 'all') {
             const occPartKey = `${String(occ.skill || '').toLowerCase()}|${String(occ.part || '').toLowerCase()}`;
-            if (occPartKey !== state.partFilter) return false;
+            if (occPartKey !== state.partFilter) continue;
           }
-          return true;
-        });
-        if (!hasMatch) return false;
+          hasMatch = true;
+          break;
+        }
+        if (!hasMatch) continue;
       }
       if (state.statusFilter !== 'all') {
         const mastered = isEntryMastered(entry.type, entry.key);
         const flagged = isEntryFlagged(entry.type, entry.key);
-        if (state.statusFilter === 'mastered' && !mastered) return false;
-        if (state.statusFilter === 'unmastered' && mastered) return false;
-        if (state.statusFilter === 'flagged' && !flagged) return false;
+        if (state.statusFilter === 'mastered' && !mastered) continue;
+        if (state.statusFilter === 'unmastered' && mastered) continue;
+        if (state.statusFilter === 'flagged' && !flagged) continue;
       }
       if (state.freqFilter !== 'all') {
         const occCount = (entry.occurrences || []).length;
-        if (state.freqFilter === 'eq1' && occCount !== 1) return false;
-        if (state.freqFilter.startsWith('gte')) {
-          const min = Number(state.freqFilter.slice(3));
-          if (occCount < min) return false;
-        }
+        if (state.freqFilter === 'eq1' && occCount !== 1) continue;
+        if (minFreq > 0 && occCount < minFreq) continue;
       }
-      if (q) {
-        const score = scoreSearchMatch(
-          entry.word || entry.phrase || '',
-          entry.meaning_vi || '',
-          entry.word_family || [],
-          q
-        );
-        if (score === -1) return false;
+      if (normQ) {
+        const score = scoreEntrySearchMatch(entry, normQ);
+        if (score === -1) continue;
+        scored.push({ entry, score, idx: i });
+      } else {
+        matched.push(entry);
       }
-      return true;
-    });
+    }
 
-    if (q) {
-      return matched.sort((a, b) => {
-        const sa = scoreSearchMatch(a.word || a.phrase || '', a.meaning_vi || '', a.word_family || [], q);
-        const sb = scoreSearchMatch(b.word || b.phrase || '', b.meaning_vi || '', b.word_family || [], q);
-        if (sa !== sb) return sa - sb;
-        return compareByCefrThenAlpha(a, b);
-      });
+    if (normQ) {
+      // state.allEntries is already sorted by CEFR then alpha, so tie-breaking by `idx` is O(1)!
+      scored.sort((a, b) => (a.score !== b.score ? a.score - b.score : a.idx - b.idx));
+      return scored.map((s) => s.entry);
     }
 
     return matched;
@@ -1110,20 +1152,29 @@
     const freqSelect = document.getElementById('filter-freq');
     if (!freqSelect) return;
     let maxOcc = 3;
-    for (const entry of state.allEntries) {
-      const n = (entry.occurrences || []).length;
+    for (let i = 0; i < state.allEntries.length; i++) {
+      const n = (state.allEntries[i].occurrences || []).length;
       if (n > maxOcc) maxOcc = n;
     }
 
-    const countEq1 = state.allEntries.filter((e) => (e.occurrences || []).length === 1).length;
+    // O(N) histogram + suffix sum instead of O(maxOcc * N) repeated filters
+    const exact = new Int32Array(maxOcc + 1);
+    for (let i = 0; i < state.allEntries.length; i++) {
+      const n = (state.allEntries[i].occurrences || []).length;
+      if (n <= maxOcc) exact[n]++;
+    }
+    const gte = new Int32Array(maxOcc + 2);
+    for (let k = maxOcc; k >= 1; k--) {
+      gte[k] = exact[k] + gte[k + 1];
+    }
+
     const opts = [
       `<option value="all">Tất cả tần suất</option>`,
-      `<option value="eq1">Đúng 1 bài (${countEq1})</option>`,
+      `<option value="eq1">Đúng 1 bài (${exact[1]})</option>`,
     ];
 
     for (let k = 2; k <= maxOcc; k++) {
-      const countGte = state.allEntries.filter((e) => (e.occurrences || []).length >= k).length;
-      opts.push(`<option value="gte${k}">Từ ${k} bài trở lên (${countGte})</option>`);
+      opts.push(`<option value="gte${k}">Từ ${k} bài trở lên (${gte[k]})</option>`);
     }
 
     freqSelect.innerHTML = opts.join('');
@@ -1196,6 +1247,53 @@
     }
   }
 
+  function ensureParaphrasesLoaded() {
+    if (state.paraphrasesLoaded) return Promise.resolve(state.db.paraphrases);
+    if (state.paraphrasesPromise) return state.paraphrasesPromise;
+
+    state.paraphrasesPromise = fetch('./data/paraphrases.json')
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((payload) => {
+        const passages = state.db.passages || [];
+        const topicDict = state.db._topicDict || FIXED_TOPICS;
+        const rawItems = Array.isArray(payload.items) ? payload.items : [];
+        const unpacked = new Array(rawItems.length);
+        for (let i = 0; i < rawItems.length; i++) {
+          const row = rawItems[i];
+          const p = passages[row[0]];
+          const topics = (row[4] || []).map((ti) => topicDict[ti]).filter(Boolean);
+          const item = {
+            id: `${p ? p.id : 'p'}_para_${i + 1}`,
+            passage_id: p ? p.id : '',
+            book: p ? p.book : 0,
+            test: p ? p.test : 0,
+            skill: p ? p.skill : '',
+            part: p ? p.part : '',
+            title: p ? p.title : '',
+            question_num: row[1] || '',
+            in_question: row[2] || '',
+            in_passage: row[3] || '',
+            topics,
+          };
+          item._searchHaystack = `${item.in_question} ${item.in_passage} ${item.title} ${item.question_num} ${topics.join(' ')}`.toLowerCase();
+          unpacked[i] = item;
+        }
+        state.db.paraphrases = unpacked;
+        state.paraphrasesLoaded = true;
+        return unpacked;
+      })
+      .catch((err) => {
+        state.paraphrasesPromise = null;
+        console.error('Lỗi tải data/paraphrases.json:', err);
+        return [];
+      });
+
+    return state.paraphrasesPromise;
+  }
+
   function renderParaphrasesScreen() {
     const tbody = document.getElementById('para-table-body');
     const emptyEl = document.getElementById('para-empty');
@@ -1203,6 +1301,19 @@
 
     if (state.paraRender.observer) {
       state.paraRender.observer.disconnect();
+    }
+
+    if (!state.paraphrasesLoaded) {
+      emptyEl.classList.add('hidden');
+      summaryEl.textContent = 'Đang tải từ điển paraphrase...';
+      tbody.innerHTML =
+        '<tr><td colspan="5" style="text-align:center;padding:32px;color:var(--text-muted);">Đang tải dữ liệu paraphrase...</td></tr>';
+      ensureParaphrasesLoaded().then(() => {
+        if (state.activeScreen === 'paraphrases') {
+          renderParaphrasesScreen();
+        }
+      });
+      return;
     }
 
     const qGlobal = state.globalSearch.trim().toLowerCase();
@@ -2431,8 +2542,13 @@
       });
     });
 
-    // Prefetch passage JSON on hover so opening a passage is instant (0ms)
+    // Prefetch passage JSON or paraphrases.json on hover so navigation feels instant (0ms)
     document.addEventListener('mouseover', (e) => {
+      const paraTab = e.target.closest('.nav-tab[data-screen="paraphrases"]');
+      if (paraTab && !state.paraphrasesLoaded) {
+        ensureParaphrasesLoaded();
+        return;
+      }
       const card = e.target.closest('[data-open-passage], [data-jump-passage]');
       if (!card) return;
       const pid = card.dataset.openPassage || card.dataset.jumpPassage;
@@ -2598,7 +2714,7 @@
       state.typeFilter = btn.dataset.value;
       document.querySelectorAll('#filter-type .seg-btn').forEach((b) => b.classList.remove('active'));
       btn.classList.add('active');
-      renderTopicsSidebar();
+      updateFilterBadgesAndReset();
       renderVocabGrid();
     });
 
@@ -2608,7 +2724,7 @@
       state.cefrFilter = btn.dataset.value;
       document.querySelectorAll('#filter-cefr .seg-btn').forEach((b) => b.classList.remove('active'));
       btn.classList.add('active');
-      renderTopicsSidebar();
+      updateFilterBadgesAndReset();
       renderVocabGrid();
     });
 
@@ -2616,7 +2732,7 @@
       state.camFilter = e.target.value;
       populatePassageFilters();
       syncSelectFilterColors();
-      renderTopicsSidebar();
+      updateFilterBadgesAndReset();
       renderVocabGrid();
     });
 
@@ -2624,28 +2740,28 @@
       state.testFilter = e.target.value;
       populatePassageFilters();
       syncSelectFilterColors();
-      renderTopicsSidebar();
+      updateFilterBadgesAndReset();
       renderVocabGrid();
     });
 
     document.getElementById('filter-part').addEventListener('change', (e) => {
       state.partFilter = e.target.value;
       syncSelectFilterColors();
-      renderTopicsSidebar();
+      updateFilterBadgesAndReset();
       renderVocabGrid();
     });
 
     document.getElementById('filter-status').addEventListener('change', (e) => {
       state.statusFilter = e.target.value;
       syncSelectFilterColors();
-      renderTopicsSidebar();
+      updateFilterBadgesAndReset();
       renderVocabGrid();
     });
 
     document.getElementById('filter-freq').addEventListener('change', (e) => {
       state.freqFilter = e.target.value;
       syncSelectFilterColors();
-      renderTopicsSidebar();
+      updateFilterBadgesAndReset();
       renderVocabGrid();
     });
 
@@ -2929,25 +3045,30 @@
       let dragging = false;
       let dragMode = 'desktop';
       let lastTapTime = 0;
+      let pendingPct = null;
+      let rafId = 0;
+
+      const applyPendingPct = () => {
+        rafId = 0;
+        if (pendingPct === null) return;
+        if (dragMode === 'desktop') applyDesktopSplit(pendingPct);
+        else if (dragMode === 'mobile') applyMobileSplit(pendingPct);
+        else applyStudySplit(pendingPct);
+      };
 
       const updateAtPointer = (clientX, clientY) => {
         const rect = ws.getBoundingClientRect();
         if (dragMode === 'desktop') {
           if (rect.width <= 0) return;
-          const pct = Math.min(80, Math.max(25, ((clientX - rect.left) / rect.width) * 100));
-          applyDesktopSplit(pct);
-          localStorage.setItem(STORAGE_KEYS.desktop, pct.toFixed(2));
+          pendingPct = Math.min(80, Math.max(25, ((clientX - rect.left) / rect.width) * 100));
         } else if (dragMode === 'mobile') {
           if (rect.height <= 0) return;
-          const pct = Math.min(82, Math.max(18, ((clientY - rect.top) / rect.height) * 100));
-          applyMobileSplit(pct);
-          localStorage.setItem(STORAGE_KEYS.mobile, pct.toFixed(2));
+          pendingPct = Math.min(82, Math.max(18, ((clientY - rect.top) / rect.height) * 100));
         } else {
           if (rect.height <= 0) return;
-          const pct = Math.min(82, Math.max(15, ((clientY - rect.top) / rect.height) * 100));
-          applyStudySplit(pct);
-          localStorage.setItem(STORAGE_KEYS.study, pct.toFixed(2));
+          pendingPct = Math.min(82, Math.max(15, ((clientY - rect.top) / rect.height) * 100));
         }
+        if (!rafId) rafId = requestAnimationFrame(applyPendingPct);
       };
 
       splitResizer.addEventListener('pointerdown', (e) => {
@@ -2960,6 +3081,7 @@
         lastTapTime = now;
 
         dragging = true;
+        pendingPct = null;
         dragMode = getCurrentMode();
         splitResizer.classList.add('is-dragging');
         document.body.classList.add('is-resizing-split');
@@ -2981,6 +3103,14 @@
       const endDrag = (e) => {
         if (!dragging) return;
         dragging = false;
+        if (rafId) {
+          cancelAnimationFrame(rafId);
+          applyPendingPct();
+        }
+        if (pendingPct !== null) {
+          localStorage.setItem(STORAGE_KEYS[dragMode], pendingPct.toFixed(2));
+          pendingPct = null;
+        }
         splitResizer.classList.remove('is-dragging');
         document.body.classList.remove('is-resizing-split');
         if (splitResizer.releasePointerCapture) {
@@ -3054,30 +3184,41 @@
     }
   }
 
-  async function init() {
-    syncHeaderHeight();
-    syncAccentUI();
-    window.addEventListener('resize', syncHeaderHeight);
-    loadProgress();
-    bindEvents();
+  let resizeRaf = 0;
+  function onWindowResize() {
+    if (resizeRaf) return;
+    resizeRaf = requestAnimationFrame(() => {
+      resizeRaf = 0;
+      syncHeaderHeight();
+    });
+  }
 
-    const loadingEl = document.getElementById('app-loading');
-    const errorEl = document.getElementById('app-error');
+  function mergePresortedEntries(listA, listB) {
+    const out = new Array(listA.length + listB.length);
+    let i = 0;
+    let j = 0;
+    let k = 0;
+    while (i < listA.length && j < listB.length) {
+      if (compareByCefrThenAlpha(listA[i], listB[j]) <= 0) {
+        out[k++] = listA[i++];
+      } else {
+        out[k++] = listB[j++];
+      }
+    }
+    while (i < listA.length) out[k++] = listA[i++];
+    while (j < listB.length) out[k++] = listB[j++];
+    return out;
+  }
 
-    try {
-      const res = await (window.__dbPromise || fetch('./data/db.json'));
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const db = await res.json();
-
-      state.db = db;
-      state.passagesById = new Map((db.passages || []).map((p) => [p.id, p]));
-
-      // Hydrate compact occurrences & paraphrases from passagesById once (keeps db.json 4x smaller)
+  function unpackCompactDb(rawDb) {
+    if (rawDb.v !== 2) {
+      // Backwards compatibility with legacy v1 db.json
+      const passagesById = new Map((rawDb.passages || []).map((p) => [p.id, p]));
       const hydrateOccurrences = (list) => {
         for (const item of list || []) {
           for (const occ of item.occurrences || []) {
             if (occ.book == null) {
-              const meta = state.passagesById.get(occ.passage_id);
+              const meta = passagesById.get(occ.passage_id);
               if (meta) {
                 occ.book = meta.book;
                 occ.test = meta.test;
@@ -3089,12 +3230,11 @@
           }
         }
       };
-      hydrateOccurrences(db.vocab);
-      hydrateOccurrences(db.phrasal_verbs);
-
-      for (const item of db.paraphrases || []) {
+      hydrateOccurrences(rawDb.vocab);
+      hydrateOccurrences(rawDb.phrasal_verbs);
+      for (const item of rawDb.paraphrases || []) {
         if (item.book == null) {
-          const meta = state.passagesById.get(item.passage_id);
+          const meta = passagesById.get(item.passage_id);
           if (meta) {
             item.book = meta.book;
             item.test = meta.test;
@@ -3103,28 +3243,133 @@
             item.title = meta.title;
           }
         }
-        item._searchHaystack = [
-          item.in_question,
-          item.in_passage,
-          item.title,
-          item.question_num,
-          ...(item.topics || []),
-        ]
-          .join(' ')
-          .toLowerCase();
+        item._searchHaystack = `${item.in_question} ${item.in_passage} ${item.title} ${item.question_num} ${(item.topics || []).join(' ')}`.toLowerCase();
       }
+      state.paraphrasesLoaded = true;
+      return {
+        db: rawDb,
+        passagesById,
+        allEntries: [...(rawDb.vocab || []), ...(rawDb.phrasal_verbs || [])].sort(
+          compareByCefrThenAlpha
+        ),
+      };
+    }
 
-      state.allEntries = [
-        ...(db.vocab || []),
-        ...(db.phrasal_verbs || []),
-      ].sort(compareByCefrThenAlpha);
+    const topicDict = Array.isArray(rawDb.topics) ? rawDb.topics : FIXED_TOPICS;
+    const cefrDict = ['B1', 'B2', 'C1', 'C2'];
+    const foundInDict = ['passage', 'question', 'both'];
+
+    const passages = (rawDb.passages || []).map((p) => ({
+      ...p,
+      topics: (p.topics || []).map((ti) => topicDict[ti]).filter(Boolean),
+    }));
+    const passagesById = new Map(passages.map((p) => [p.id, p]));
+
+    const decodeOccs = (rawOccs) => {
+      const len = rawOccs ? rawOccs.length : 0;
+      const out = new Array(len);
+      for (let i = 0; i < len; i++) {
+        const entry = rawOccs[i];
+        const isArr = Array.isArray(entry);
+        const pIdx = isArr ? entry[0] : entry;
+        const fCode = isArr ? entry[1] : 0;
+        const meta = passages[pIdx];
+        out[i] = meta
+          ? {
+              passage_id: meta.id,
+              found_in: foundInDict[fCode] || 'passage',
+              book: meta.book,
+              test: meta.test,
+              skill: meta.skill,
+              part: meta.part,
+              title: meta.title,
+            }
+          : { passage_id: '', found_in: 'passage' };
+      }
+      return out;
+    };
+
+    const rawVocab = rawDb.vocab || [];
+    const vocab = new Array(rawVocab.length);
+    for (let i = 0; i < rawVocab.length; i++) {
+      const r = rawVocab[i];
+      const word = r[0];
+      vocab[i] = {
+        key: word.toLowerCase(),
+        type: 'vocab',
+        word,
+        ipa: r[1] || '',
+        pos: r[2] || '',
+        cefr: cefrDict[r[3]] || 'B2',
+        topics: (r[4] || []).map((ti) => topicDict[ti]).filter(Boolean),
+        meaning_vi: r[5] || '',
+        word_family: r[6] || [],
+        occurrences: decodeOccs(r[7]),
+      };
+    }
+
+    const rawPv = rawDb.phrasal_verbs || [];
+    const phrasal_verbs = new Array(rawPv.length);
+    for (let i = 0; i < rawPv.length; i++) {
+      const r = rawPv[i];
+      const phrase = r[0];
+      phrasal_verbs[i] = {
+        key: phrase.toLowerCase(),
+        type: 'phrasal_verb',
+        phrase,
+        cefr: cefrDict[r[1]] || 'B1',
+        topics: (r[2] || []).map((ti) => topicDict[ti]).filter(Boolean),
+        meaning_vi: r[3] || '',
+        occurrences: decodeOccs(r[4]),
+      };
+    }
+
+    const db = {
+      generated_at: rawDb.generated_at,
+      stats: rawDb.stats,
+      _topicDict: topicDict,
+      passages,
+      vocab,
+      phrasal_verbs,
+      paraphrases: [],
+    };
+    state.paraphrasesLoaded = false;
+
+    return {
+      db,
+      passagesById,
+      allEntries: mergePresortedEntries(vocab, phrasal_verbs),
+    };
+  }
+
+  async function init() {
+    syncHeaderHeight();
+    syncAccentUI();
+    window.addEventListener('resize', onWindowResize, { passive: true });
+    loadProgress();
+    bindEvents();
+
+    const loadingEl = document.getElementById('app-loading');
+    const errorEl = document.getElementById('app-error');
+
+    try {
+      const res = await (window.__dbPromise || fetch('./data/db.json'));
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const rawDb = await res.json();
+
+      const unpacked = unpackCompactDb(rawDb);
+      state.db = unpacked.db;
+      state.passagesById = unpacked.passagesById;
+      state.allEntries = unpacked.allEntries;
 
       state.entriesByKey = new Map(state.allEntries.map((e) => [`${e.type}|${e.key}`, e]));
 
       state.topicCounts = new Map();
       FIXED_TOPICS.forEach((t) => state.topicCounts.set(t, 0));
-      for (const entry of state.allEntries) {
-        for (const topic of entry.topics || []) {
+      for (let i = 0; i < state.allEntries.length; i++) {
+        const topics = state.allEntries[i].topics || [];
+        for (let j = 0; j < topics.length; j++) {
+          const topic = topics[j];
           if (state.topicCounts.has(topic)) {
             state.topicCounts.set(topic, state.topicCounts.get(topic) + 1);
           }
@@ -3137,6 +3382,11 @@
       populateParaphraseFilters();
       loadingEl.classList.add('hidden');
       renderAll();
+
+      // Build normalized search index during idle time so first keystroke is instant
+      if (typeof requestIdleCallback === 'function') {
+        requestIdleCallback(() => ensureSearchIndex(), { timeout: 1500 });
+      }
     } catch (err) {
       console.error('Lỗi tải data/db.json:', err);
       loadingEl.classList.add('hidden');

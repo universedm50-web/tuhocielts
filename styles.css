@@ -2897,3 +2897,23 @@ body.study-mode #passage-workspace.is-split .passage-cefr-bar {
   content-visibility: auto;
   contain-intrinsic-size: auto 190px;
 }
+
+
+/* =========================================================
+   PERFORMANCE: CONTENT VISIBILITY & LAYOUT CONTAINMENT
+   ========================================================= */
+
+.entry-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 172px;
+}
+
+.para-table tbody tr {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 64px;
+}
+
+.book-card,
+.part-card {
+  contain: layout style;
+}

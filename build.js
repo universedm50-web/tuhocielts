@@ -3,8 +3,9 @@ const path = require('path');
 
 const DATA_DIR = path.join(__dirname, 'data');
 const OUTPUT_FILE = path.join(DATA_DIR, 'db.json');
+const PARAPHRASES_FILE = path.join(DATA_DIR, 'paraphrases.json');
 
-const FIXED_TOPICS = new Set([
+const TOPIC_LIST = [
   'Environment & Nature',
   'Technology & Innovation',
   'Education & Learning',
@@ -21,7 +22,12 @@ const FIXED_TOPICS = new Set([
   'Media & Communication',
   'Law, Crime & Governance',
   'Travel, Leisure & Sports',
-]);
+];
+const FIXED_TOPICS = new Set(TOPIC_LIST);
+const TOPIC_TO_IDX = new Map(TOPIC_LIST.map((t, i) => [t, i]));
+const CEFR_LIST = ['B1', 'B2', 'C1', 'C2'];
+const CEFR_TO_IDX = new Map(CEFR_LIST.map((c, i) => [c, i]));
+const FOUND_IN_CODE = { passage: 0, question: 1, both: 2 };
 
 const VALID_CEFR = new Set(['B1', 'B2', 'C1', 'C2']);
 
@@ -284,58 +290,116 @@ function buildDatabase() {
     });
   }
 
-  const vocab = Array.from(vocabMap.values()).map((v) => {
-    delete v._meaningByPos;
-    return v;
-  }).sort((a, b) =>
-    a.word.localeCompare(b.word, 'en', { sensitivity: 'base' })
-  );
-  const phrasal_verbs = Array.from(phrasalVerbMap.values()).sort((a, b) =>
-    a.phrase.localeCompare(b.phrase, 'en', { sensitivity: 'base' })
-  );
-
-  // Lightweight passage index for db.json; full passage JSON is lazy-loaded on demand from p.file
-  const passageSummaries = passages.map((p) => ({
-    id: p.id,
-    book: p.book,
-    test: p.test,
-    skill: p.skill,
-    part: p.part,
-    title: p.title,
-    topics: p.topics,
-    source_url: p.source_url,
-    file: p.file,
-    counts: p.counts,
-  }));
-
-  const db = {
-    generated_at: new Date().toISOString(),
-    stats: {
-      total_passages: passageSummaries.length,
-      total_vocab: vocab.length,
-      total_phrasal_verbs: phrasal_verbs.length,
-      total_paraphrases: paraphrases.length,
-    },
-    vocab,
-    phrasal_verbs,
-    paraphrases,
-    passages: passageSummaries,
+  const cefrRank = (c) => CEFR_TO_IDX.get(String(c || 'B2').toUpperCase()) ?? 1;
+  const sortByCefrThenAlpha = (a, b) => {
+    const rA = cefrRank(a.cefr);
+    const rB = cefrRank(b.cefr);
+    if (rA !== rB) return rA - rB;
+    return (a.word || a.phrase || '').localeCompare(b.word || b.phrase || '', 'en', {
+      sensitivity: 'base',
+    });
   };
 
-  // Bỏ `context` của từng occurrence khỏi db.json (≈5MB); app tải context theo bài khi mở popup
-  fs.writeFileSync(
-    OUTPUT_FILE,
-    JSON.stringify(db, (k, v) => (k === 'context' ? undefined : v)),
-    'utf8'
-  );
+  const vocab = Array.from(vocabMap.values())
+    .map((v) => {
+      delete v._meaningByPos;
+      return v;
+    })
+    .sort(sortByCefrThenAlpha);
+  const phrasal_verbs = Array.from(phrasalVerbMap.values()).sort(sortByCefrThenAlpha);
+
+  // Map passage_id -> integer index for compact encoding
+  const passageIdToIdx = new Map();
+  const encodeTopics = (arr) =>
+    (arr || []).map((t) => TOPIC_TO_IDX.get(t)).filter((idx) => idx !== undefined);
+  const encodeOccs = (occs) =>
+    (occs || []).map((o) => {
+      const pIdx = passageIdToIdx.get(o.passage_id);
+      const fCode = FOUND_IN_CODE[String(o.found_in || 'passage').toLowerCase()] || 0;
+      return fCode === 0 ? pIdx : [pIdx, fCode];
+    });
+
+  // Lightweight passage index for db.json; full passage JSON is lazy-loaded on demand from p.file
+  const passageSummaries = passages.map((p, idx) => {
+    passageIdToIdx.set(p.id, idx);
+    return {
+      id: p.id,
+      book: p.book,
+      test: p.test,
+      skill: p.skill,
+      part: p.part,
+      title: p.title,
+      topics: encodeTopics(p.topics),
+      source_url: p.source_url,
+      file: p.file,
+      counts: p.counts,
+    };
+  });
+
+  // Compact tuple format (v2) removes ~65% redundant JSON keys/strings for fast initial load
+  const compactVocab = vocab.map((v) => [
+    v.word,
+    v.ipa,
+    v.pos,
+    cefrRank(v.cefr),
+    encodeTopics(v.topics),
+    v.meaning_vi,
+    v.word_family,
+    encodeOccs(v.occurrences),
+  ]);
+
+  const compactPhrasalVerbs = phrasal_verbs.map((pv) => [
+    pv.phrase,
+    cefrRank(pv.cefr),
+    encodeTopics(pv.topics),
+    pv.meaning_vi,
+    encodeOccs(pv.occurrences),
+  ]);
+
+  const compactParaphrases = paraphrases.map((para) => [
+    passageIdToIdx.get(para.passage_id),
+    para.question_num,
+    para.in_question,
+    para.in_passage,
+    encodeTopics(para.topics),
+  ]);
+
+  const stats = {
+    total_passages: passageSummaries.length,
+    total_vocab: vocab.length,
+    total_phrasal_verbs: phrasal_verbs.length,
+    total_paraphrases: paraphrases.length,
+  };
+
+  const compactDb = {
+    v: 2,
+    generated_at: new Date().toISOString(),
+    topics: TOPIC_LIST,
+    stats,
+    passages: passageSummaries,
+    vocab: compactVocab,
+    phrasal_verbs: compactPhrasalVerbs,
+  };
+
+  const paraphrasesPayload = {
+    v: 2,
+    generated_at: compactDb.generated_at,
+    items: compactParaphrases,
+  };
+
+  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(compactDb), 'utf8');
+  fs.writeFileSync(PARAPHRASES_FILE, JSON.stringify(paraphrasesPayload), 'utf8');
 
   const sizeMB = (fs.statSync(OUTPUT_FILE).size / (1024 * 1024)).toFixed(2);
-  console.log(`✓ Build thành công: data/db.json (${sizeMB} MB minified)`);
+  const paraMB = (fs.statSync(PARAPHRASES_FILE).size / (1024 * 1024)).toFixed(2);
   console.log(
-    `  - Passages: ${db.stats.total_passages} | Vocab (unique): ${db.stats.total_vocab} | Phrasal Verbs (unique): ${db.stats.total_phrasal_verbs} | Paraphrases: ${db.stats.total_paraphrases}`
+    `✓ Build thành công: data/db.json (${sizeMB} MB) + data/paraphrases.json (${paraMB} MB lazy-load)`
+  );
+  console.log(
+    `  - Passages: ${stats.total_passages} | Vocab (unique): ${stats.total_vocab} | Phrasal Verbs (unique): ${stats.total_phrasal_verbs} | Paraphrases: ${stats.total_paraphrases}`
   );
 
-  runQualityAudit({ ...db, passages });
+  runQualityAudit({ stats, vocab, phrasal_verbs, paraphrases, passages });
 }
 
 function runQualityAudit(db) {
