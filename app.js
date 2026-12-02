@@ -255,13 +255,158 @@
     return 'Passage';
   }
 
+  const IRREGULAR_VERB_FORMS = {
+    be: ['am', 'is', 'are', 'was', 'were', 'been', 'being'],
+    become: ['became'],
+    begin: ['began', 'begun'],
+    bring: ['brought'],
+    build: ['built'],
+    buy: ['bought'],
+    catch: ['caught'],
+    come: ['came'],
+    cut: ['cutting'],
+    do: ['does', 'did', 'done', 'doing'],
+    draw: ['drew', 'drawn'],
+    drive: ['drove', 'driven', 'driving'],
+    eat: ['ate', 'eaten'],
+    fall: ['fell', 'fallen'],
+    feel: ['felt'],
+    find: ['found'],
+    get: ['got', 'gotten', 'getting'],
+    give: ['gave', 'given', 'giving'],
+    go: ['goes', 'went', 'gone', 'going'],
+    grow: ['grew', 'grown'],
+    have: ['has', 'had', 'having'],
+    hold: ['held'],
+    keep: ['kept'],
+    know: ['knew', 'known'],
+    lay: ['laid'],
+    lead: ['led'],
+    leave: ['left', 'leaving'],
+    let: ['letting'],
+    lose: ['lost', 'losing'],
+    make: ['made', 'making'],
+    pay: ['paid'],
+    put: ['putting'],
+    read: ['reading'],
+    ride: ['rode', 'ridden'],
+    ring: ['rang', 'rung'],
+    rise: ['rose', 'risen'],
+    run: ['ran', 'running'],
+    say: ['said'],
+    see: ['saw', 'seen'],
+    sell: ['sold'],
+    send: ['sent'],
+    set: ['setting'],
+    show: ['showed', 'shown'],
+    sit: ['sat', 'sitting'],
+    speak: ['spoke', 'spoken'],
+    spend: ['spent'],
+    stand: ['stood'],
+    take: ['took', 'taken', 'taking'],
+    tell: ['told'],
+    think: ['thought'],
+    throw: ['threw', 'thrown'],
+    understand: ['understood'],
+    wake: ['woke', 'woken', 'waking'],
+    wear: ['wore', 'worn'],
+    win: ['won', 'winning'],
+    write: ['wrote', 'written', 'writing'],
+  };
+
+  function regexEscape(str) {
+    return String(str).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  // Tất cả dạng chia có thể có của động từ gốc (drop -> drops, dropped, dropping...)
+  function verbFormsPattern(base) {
+    const b = String(base || '').toLowerCase();
+    const forms = new Set([b]);
+    if (/^[a-z]+$/.test(b)) {
+      forms.add(/(s|x|z|ch|sh|o)$/.test(b) ? `${b}es` : /[^aeiou]y$/.test(b) ? `${b.slice(0, -1)}ies` : `${b}s`);
+      if (/e$/.test(b)) {
+        forms.add(`${b}d`);
+        forms.add(`${b.slice(0, -1)}ing`);
+      } else if (/[^aeiou]y$/.test(b)) {
+        forms.add(`${b.slice(0, -1)}ied`);
+        forms.add(`${b}ing`);
+      } else {
+        forms.add(`${b}ed`);
+        forms.add(`${b}ing`);
+        if (/[^aeiou][aeiou][^aeiouwxy]$/.test(b)) {
+          forms.add(`${b}${b.slice(-1)}ed`);
+          forms.add(`${b}${b.slice(-1)}ing`);
+        }
+      }
+    }
+    for (const f of IRREGULAR_VERB_FORMS[b] || []) forms.add(f);
+    return Array.from(forms)
+      .sort((a, c) => c.length - a.length)
+      .map(regexEscape)
+      .join('|');
+  }
+
+  const WORD_TOKEN = "(?:[\\w-]|&#39;|’)+";
+
   function highlightTermInContext(context, term) {
     const safeContext = escapeHtml(context || '');
     const cleanTerm = String(term || '').trim();
     if (!cleanTerm) return safeContext;
-    const escapedTerm = cleanTerm.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const regex = new RegExp(`(${escapedTerm}\\w*)`, 'gi');
-    return safeContext.replace(regex, '<mark>$1</mark>');
+
+    // 1) Khớp nguyên cụm (kèm biến tố đuôi từ cuối)
+    const exact = new RegExp(`(\\b${regexEscape(escapeHtml(cleanTerm))}\\w*)`, 'gi');
+    if (exact.test(safeContext)) {
+      exact.lastIndex = 0;
+      return safeContext.replace(exact, '<mark>$1</mark>');
+    }
+
+    // 2) Cụm nhiều từ (phrasal verb / collocation): chia động từ + cho phép chen 0–3 từ
+    //    VD "drop off" -> "dropping off", "sort out" -> "sorted it out", "take part in" -> "took part in"
+    const words = cleanTerm.split(/\s+/).filter(Boolean);
+    if (words.length >= 2) {
+      const first = words[0].replace(/^[(\[]|[)\]]$/g, '');
+      const rest = words.slice(1).map((w) => {
+        const lw = w.toLowerCase();
+        if (lw === "one's" || lw === 'ones') {
+          return "(?:my|your|his|her|its|our|their|(?:[\\w-]|&#39;)+(?:&#39;|’)s)";
+        }
+        if (lw === 'someone' || lw === 'somebody' || lw === 'something' || lw === 'sb' || lw === 'sth') {
+          return WORD_TOKEN;
+        }
+        return regexEscape(escapeHtml(w));
+      });
+      const firstPattern =
+        first.toLowerCase() === 'be'
+          ? `(?:${verbFormsPattern('be')})`
+          : `(?:${verbFormsPattern(first)})`;
+      try {
+        const flex = new RegExp(
+          `(\\b${firstPattern}(?:\\s+${WORD_TOKEN}){0,3}?\\s+${rest.join('\\s+')}\\b)`,
+          'gi'
+        );
+        if (flex.test(safeContext)) {
+          flex.lastIndex = 0;
+          return safeContext.replace(flex, '<mark>$1</mark>');
+        }
+      } catch (_) {
+        // ignore regex error
+      }
+    }
+
+    // 3) Đơn từ bất quy tắc / chia động từ (VD "took" cho "take")
+    if (words.length === 1) {
+      try {
+        const single = new RegExp(`(\\b(?:${verbFormsPattern(cleanTerm)})\\b)`, 'gi');
+        if (single.test(safeContext)) {
+          single.lastIndex = 0;
+          return safeContext.replace(single, '<mark>$1</mark>');
+        }
+      } catch (_) {
+        // ignore
+      }
+    }
+
+    return safeContext;
   }
 
   function canonicalVocabKey(word, pos) {
