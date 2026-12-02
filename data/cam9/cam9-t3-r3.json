@@ -1,0 +1,1944 @@
+{
+  "id": "cam9-t3-r3",
+  "book": 9,
+  "test": 3,
+  "skill": "reading",
+  "part": "Passage 3",
+  "title": "Information theory - the big idea",
+  "topics": [
+    "Technology & Innovation",
+    "Science & Space",
+    "Media & Communication"
+  ],
+  "source_url": "https://www.jumpinto.com/ielts/practice/academic/9/3/reading/3",
+  "passage_text": [
+    "Information theory lies at the heart of everything - from DVD players and the genetic code of DNA to the physics of the universe at its most fundamental. It has been central to the development of the science of communication, which enables data to be sent electronically and has therefore had a major impact on our lives.",
+    "A. In April 2002 an event took place which demonstrated one of the many applications of information theory. The space probe Voyager I, launched in 1977, had sent back spectacular images of Jupiter and Saturn and then soared out of the Solar System on a one-way mission to the stars. After 25 years of exposure to the freezing temperatures of deep space, the probe was beginning to show its age. Sensors and circuits were on the brink of failing and NASA experts realized that they had to do something or lose contact with their probe forever. The solution was to get a message to Voyager I to instruct it to use spares to change the failing parts. With the probe 12 billion kilometers from Earth, this was not an easy task. By means of a radio dish belonging to NASA's Deep Space Network, the message was sent out into the depths of space. Even travelling at the speed of light, it took over 11 hours to reach its target, far beyond the orbit of Pluto. Yet, incredibly, the little probe managed to hear the faint call from its home planet and successfully made the switchover.",
+    "B. It was the longest-distance repair job history, and a triumph for the NASA engineers. But it also highlighted the astonishing power of the techniques developed by American communications engineer Claude Shannon, who had died just a year earlier. Born in 1916 in Petoskey, Michigan, Shannon showed an early talent for maths and for building gadgets, and made breakthroughs in the foundations of computer technology when still a student. While at Bell Laboratories, Shannon developed information theory, but shunned the resulting acclaim. In the 1940s, he single-handedly created an entire science of communication which has since inveigled its way into a host of applications, from DVDs to satellite communications to bar codes - any area, in short, where data has to be conveyed rapidly yet accurately.",
+    "C. This all seems light years away from the down-to-earth uses Shannon originally had for his work, which began when he was a 22-year-old graduate engineering student at the prestigious Massachusetts Institute of Technology in 1939. He set out with an apparently simple aim: to pin down the precise meaning of the concept of 'information'. The most basic form of information, Shannon argued, is whether something is true or false - which can be captured in the binary unit, or 'bit', of the form 1 or 0. Having identified this fundamental unit, Shannon set about defining otherwise vague ideas about information and how to transmit it from place to place. In the process he discovered something surprising: it is always possible to guarantee information will get through random interference - 'noise' - intact.",
+    "D. Noise usually means unwanted sounds which interfere with genuine information. Information theory generalises this idea via theorems that capture the effects of noise with mathematical precision. In particular, Shannon showed that noise sets a limit on the rate at which information can pass along communication channels while remaining error-free. This rate depends on the relative strengths of the signal and noise travelling down the communication channel, and on its capacity (its 'bandwidth'). The resulting limit, given in units of bits per second, is the absolute maximum rate of error-free communication given signal strength and noise level. The trick, Shannon showed, is to find ways of packaging up - 'coding' - information to cope with the ravages of noise, while staying within the information-carrying capacity - 'bandwidth' - of the communication system being used.",
+    "E. Over the years scientists have devised many such coding methods, and they have proved crucial in many technological feats. The Voyager spacecraft transmitted data using codes which added one extra bit for every single bit of information; the result was an error rate of just one bit in 10,000-and stunningly clear pictures of the planets. Other codes have become part of everyday life - such as the Universal Product Code, or bar code, which uses a simple error-detecting system that ensures supermarket check-out lasers can read the price even on, say, a crumpled bag of crisps. As recently as 1993, engineers made a major breakthrough by discovering so-called turbo codes - which come very close to Shannon's ultimate limit for the maximum rate that data can be transmitted reliably, and now play a key role in the mobile videophone revolution.",
+    "F. Shannon also laid the foundations of more efficient ways of storing information, by stripping out superfluous ('redundant') bits from data which contributed little real information. As mobile phone text messages like 'I CN C U' show, it is often possible to leave out a lot of data without losing much meaning. As with error correction, however, there's a limit beyond which messages become too ambiguous. Shannon showed how to calculate this limit, opening the way to the design of compression methods that cram maximum information into the minimum space."
+  ],
+  "glossary": [],
+  "questions": [
+    {
+      "group": "Questions 27-32",
+      "instruction": "Reading Passage 3 has six paragraphs, A-F. Which paragraph contains the following information? Choose the correct letter, A-F, in boxes 27-32 on your answer sheet.",
+      "items": [
+        {
+          "num": "Q27",
+          "text": "an explanation of the factors affecting the transmission of information",
+          "answer": "D"
+        },
+        {
+          "num": "Q28",
+          "text": "an example of how unnecessary information can be omitted",
+          "answer": "F"
+        },
+        {
+          "num": "Q29",
+          "text": "a reference to Shannon's attitude to fame",
+          "answer": "B"
+        },
+        {
+          "num": "Q30",
+          "text": "details of a machine capable of interpreting incomplete information",
+          "answer": "E"
+        },
+        {
+          "num": "Q31",
+          "text": "a detailed account of an incident involving information theory",
+          "answer": "A"
+        },
+        {
+          "num": "Q32",
+          "text": "a reference to what Shannon initially intended to achieve in his research",
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "group": "Questions 33-37",
+      "instruction": "Complete the notes below. Choose NO MORE THAN TWO WORDS from the passage for each answer. Write your answers in boxes 33-37 on your answer sheet. | The Voyager 1 Space Probe",
+      "items": [
+        {
+          "num": "Q33",
+          "text": "The probe transmitted pictures of both [33] and [33], then left the [34].",
+          "answer": "Jupiter & Saturn"
+        },
+        {
+          "num": "Q34",
+          "text": "The probe transmitted pictures of both [33] and [33], then left the [34].",
+          "answer": "Solar System"
+        },
+        {
+          "num": "Q35",
+          "text": "The freezing temperatures were found to have a negative effect on parts of the space probe. Scientists feared that both the [35] and [35] were about to stop working.",
+          "answer": "sensors & circuits"
+        },
+        {
+          "num": "Q36",
+          "text": "The only hope was to tell the probe to replace them with [36] - but distance made communication with the probe difficult.",
+          "answer": "spares"
+        },
+        {
+          "num": "Q37",
+          "text": "A [37] was used to transmit the message at the speed of light. The message was picked up by the probe and the switchover took place.",
+          "answer": "radio dish"
+        }
+      ]
+    },
+    {
+      "group": "Questions 38-40",
+      "instruction": "Do the following statements agree with the information given in Reading Passage 3? In boxes 38-40 on your answer sheet, choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "num": "Q38",
+          "text": "The concept of describing something as true or false was the starting point for Shannon in his attempts to send messages over distances.",
+          "answer": "TRUE"
+        },
+        {
+          "num": "Q39",
+          "text": "The amount of information that can be sent in a given time period is determined with reference to the signal strength and noise level.",
+          "answer": "TRUE"
+        },
+        {
+          "num": "Q40",
+          "text": "Products have now been developed which can convey more information than Shannon had anticipated as possible.",
+          "answer": "FALSE"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "theory",
+      "ipa": "/ˈθɪəri/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "lý thuyết, học thuyết",
+      "word_family": ["theory (n)", "theoretical (adj)", "theoretically (adv)", "theorize (v)"],
+      "found_in": "both",
+      "context": "Information theory lies at the heart of everything."
+    },
+    {
+      "word": "genetic",
+      "ipa": "/dʒəˈnetɪk/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Health & Medicine"],
+      "meaning_vi": "thuộc về di truyền",
+      "word_family": ["gene (n)", "genetic (adj)", "genetics (n)", "genetically (adv)"],
+      "found_in": "passage",
+      "context": "from DVD players and the genetic code of DNA to the physics of the universe"
+    },
+    {
+      "word": "code",
+      "ipa": "/kəʊd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "mã, mật mã",
+      "word_family": ["code (n)", "code (v)", "coding (n)", "decode (v)"],
+      "found_in": "passage",
+      "context": "The Voyager spacecraft transmitted data using codes which added one extra bit."
+    },
+    {
+      "word": "physics",
+      "ipa": "/ˈfɪzɪks/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Science & Space"],
+      "meaning_vi": "vật lý học",
+      "word_family": ["physics (n)", "physical (adj)", "physicist (n)"],
+      "found_in": "passage",
+      "context": "to the physics of the universe at its most fundamental."
+    },
+    {
+      "word": "universe",
+      "ipa": "/ˈjuːnɪvɜːs/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "vũ trụ",
+      "word_family": ["universe (n)", "universal (adj)", "universally (adv)"],
+      "found_in": "passage",
+      "context": "to the physics of the universe at its most fundamental."
+    },
+    {
+      "word": "fundamental",
+      "ipa": "/ˌfʌndəˈmentl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "cơ bản, nền tảng",
+      "word_family": ["fundamental (adj)", "fundamentally (adv)"],
+      "found_in": "passage",
+      "context": "Having identified this fundamental unit, Shannon set about defining otherwise vague ideas."
+    },
+    {
+      "word": "central",
+      "ipa": "/ˈsentrəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "trung tâm, cốt lõi",
+      "word_family": ["centre (n)", "central (adj)", "centrally (adv)", "centralize (v)"],
+      "found_in": "passage",
+      "context": "It has been central to the development of the science of communication."
+    },
+    {
+      "word": "enable",
+      "ipa": "/ɪˈneɪbl/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "cho phép, làm cho có thể",
+      "word_family": ["enable (v)", "able (adj)", "ability (n)"],
+      "found_in": "passage",
+      "context": "which enables data to be sent electronically"
+    },
+    {
+      "word": "data",
+      "ipa": "/ˈdeɪtə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "dữ liệu",
+      "word_family": ["data (n)", "database (n)"],
+      "found_in": "passage",
+      "context": "which enables data to be sent electronically"
+    },
+    {
+      "word": "electronically",
+      "ipa": "/ɪˌlekˈtrɒnɪkli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "bằng phương tiện điện tử",
+      "word_family": ["electronic (adj)", "electronically (adv)", "electronics (n)"],
+      "found_in": "passage",
+      "context": "which enables data to be sent electronically"
+    },
+    {
+      "word": "therefore",
+      "ipa": "/ˈðeəfɔː/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": ["Education & Learning"],
+      "meaning_vi": "do đó, vì vậy",
+      "word_family": ["therefore (adv)"],
+      "found_in": "passage",
+      "context": "and has therefore had a major impact on our lives."
+    },
+    {
+      "word": "major",
+      "ipa": "/ˈmeɪdʒə/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "lớn, quan trọng, chủ yếu",
+      "word_family": ["major (adj)", "majority (n)"],
+      "found_in": "passage",
+      "context": "and has therefore had a major impact on our lives."
+    },
+    {
+      "word": "impact",
+      "ipa": "/ˈɪmpækt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Society & Demographics"],
+      "meaning_vi": "tác động, ảnh hưởng",
+      "word_family": ["impact (n)", "impact (v)", "impactful (adj)"],
+      "found_in": "passage",
+      "context": "and has therefore had a major impact on our lives."
+    },
+    {
+      "word": "demonstrate",
+      "ipa": "/ˈdemənstreɪt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "chứng minh, minh họa",
+      "word_family": ["demonstrate (v)", "demonstration (n)", "demonstrative (adj)"],
+      "found_in": "passage",
+      "context": "In April 2002 an event took place which demonstrated one of the many applications of information theory."
+    },
+    {
+      "word": "application",
+      "ipa": "/ˌæplɪˈkeɪʃn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "ứng dụng",
+      "word_family": ["apply (v)", "application (n)", "applicable (adj)"],
+      "found_in": "passage",
+      "context": "which demonstrated one of the many applications of information theory."
+    },
+    {
+      "word": "probe",
+      "ipa": "/prəʊb/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "tàu thăm dò không gian",
+      "word_family": ["probe (n)", "probe (v)"],
+      "found_in": "both",
+      "context": "The space probe Voyager I, launched in 1977, had sent back spectacular images of Jupiter and Saturn."
+    },
+    {
+      "word": "launch",
+      "ipa": "/lɔːntʃ/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "phóng (tàu vũ trụ, tên lửa)",
+      "word_family": ["launch (v)", "launch (n)"],
+      "found_in": "passage",
+      "context": "The space probe Voyager I, launched in 1977, had sent back spectacular images."
+    },
+    {
+      "word": "spectacular",
+      "ipa": "/spekˈtækjələ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "ngoạn mục, ấn tượng",
+      "word_family": ["spectacular (adj)", "spectacularly (adv)", "spectacle (n)"],
+      "found_in": "passage",
+      "context": "had sent back spectacular images of Jupiter and Saturn"
+    },
+    {
+      "word": "soar",
+      "ipa": "/sɔː/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": ["Science & Space"],
+      "meaning_vi": "bay vút lên, lao vút đi",
+      "word_family": ["soar (v)", "soaring (adj)"],
+      "found_in": "passage",
+      "context": "and then soared out of the Solar System on a one-way mission to the stars."
+    },
+    {
+      "word": "mission",
+      "ipa": "/ˈmɪʃn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "sứ mệnh, nhiệm vụ",
+      "word_family": ["mission (n)", "missionary (n)"],
+      "found_in": "passage",
+      "context": "on a one-way mission to the stars."
+    },
+    {
+      "word": "exposure",
+      "ipa": "/ɪkˈspəʊʒə/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Environment & Nature"],
+      "meaning_vi": "sự tiếp xúc, phơi nhiễm",
+      "word_family": ["expose (v)", "exposure (n)", "exposed (adj)"],
+      "found_in": "passage",
+      "context": "After 25 years of exposure to the freezing temperatures of deep space, the probe was beginning to show its age."
+    },
+    {
+      "word": "freezing",
+      "ipa": "/ˈfriːzɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": ["Science & Space", "Environment & Nature"],
+      "meaning_vi": "đóng băng, lạnh cóng",
+      "word_family": ["freeze (v)", "freezing (adj)", "frozen (adj)"],
+      "found_in": "both",
+      "context": "After 25 years of exposure to the freezing temperatures of deep space"
+    },
+    {
+      "word": "sensor",
+      "ipa": "/ˈsensə/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "cảm biến",
+      "word_family": ["sense (n)", "sensor (n)", "sensory (adj)"],
+      "found_in": "both",
+      "context": "Sensors and circuits were on the brink of failing."
+    },
+    {
+      "word": "circuit",
+      "ipa": "/ˈsɜːkɪt/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "mạch điện",
+      "word_family": ["circuit (n)", "circuitry (n)"],
+      "found_in": "both",
+      "context": "Sensors and circuits were on the brink of failing."
+    },
+    {
+      "word": "brink",
+      "ipa": "/brɪŋk/",
+      "pos": "n",
+      "cefr": "C2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "bờ vực, ngưỡng (sắp hỏng/sắp xảy ra)",
+      "word_family": ["brink (n)"],
+      "found_in": "passage",
+      "context": "Sensors and circuits were on the brink of failing."
+    },
+    {
+      "word": "expert",
+      "ipa": "/ˈekspɜːt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Science & Space", "Work & Career"],
+      "meaning_vi": "chuyên gia",
+      "word_family": ["expert (n)", "expertise (n)", "expertly (adv)"],
+      "found_in": "passage",
+      "context": "NASA experts realized that they had to do something or lose contact with their probe forever."
+    },
+    {
+      "word": "contact",
+      "ipa": "/ˈkɒntækt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Media & Communication", "Science & Space"],
+      "meaning_vi": "liên lạc, sự tiếp xúc",
+      "word_family": ["contact (n)", "contact (v)"],
+      "found_in": "passage",
+      "context": "or lose contact with their probe forever."
+    },
+    {
+      "word": "solution",
+      "ipa": "/səˈluːʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "giải pháp",
+      "word_family": ["solve (v)", "solution (n)", "solvable (adj)"],
+      "found_in": "passage",
+      "context": "The solution was to get a message to Voyager I to instruct it to use spares."
+    },
+    {
+      "word": "instruct",
+      "ipa": "/ɪnˈstrʌkt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "ra lệnh, chỉ dẫn",
+      "word_family": ["instruct (v)", "instruction (n)", "instructive (adj)"],
+      "found_in": "passage",
+      "context": "to instruct it to use spares to change the failing parts."
+    },
+    {
+      "word": "spare",
+      "ipa": "/speə/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "bộ phận dự phòng, linh kiện thay thế",
+      "word_family": ["spare (n)", "spare (adj)", "spare (v)"],
+      "found_in": "both",
+      "context": "to instruct it to use spares to change the failing parts."
+    },
+    {
+      "word": "depth",
+      "ipa": "/depθ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "chiều sâu, vùng sâu thẳm",
+      "word_family": ["deep (adj)", "depth (n)", "deepen (v)"],
+      "found_in": "passage",
+      "context": "the message was sent out into the depths of space."
+    },
+    {
+      "word": "target",
+      "ipa": "/ˈtɑːɡɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "mục tiêu, đích đến",
+      "word_family": ["target (n)", "target (v)"],
+      "found_in": "passage",
+      "context": "it took over 11 hours to reach its target, far beyond the orbit of Pluto."
+    },
+    {
+      "word": "orbit",
+      "ipa": "/ˈɔːbɪt/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Science & Space"],
+      "meaning_vi": "quỹ đạo",
+      "word_family": ["orbit (n)", "orbit (v)", "orbital (adj)"],
+      "found_in": "passage",
+      "context": "far beyond the orbit of Pluto."
+    },
+    {
+      "word": "incredibly",
+      "ipa": "/ɪnˈkredəbli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "đáng kinh ngạc, không thể tin được",
+      "word_family": ["incredible (adj)", "incredibly (adv)"],
+      "found_in": "passage",
+      "context": "Yet, incredibly, the little probe managed to hear the faint call from its home planet."
+    },
+    {
+      "word": "faint",
+      "ipa": "/feɪnt/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Media & Communication", "Science & Space"],
+      "meaning_vi": "mờ nhạt, yếu ớt",
+      "word_family": ["faint (adj)", "faintly (adv)", "faintness (n)"],
+      "found_in": "passage",
+      "context": "the little probe managed to hear the faint call from its home planet."
+    },
+    {
+      "word": "switchover",
+      "ipa": "/ˈswɪtʃəʊvə/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "sự chuyển đổi (sang hệ thống/linh kiện dự phòng)",
+      "word_family": ["switchover (n)", "switch over (v)"],
+      "found_in": "both",
+      "context": "and successfully made the switchover."
+    },
+    {
+      "word": "triumph",
+      "ipa": "/ˈtraɪʌmf/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "thắng lợi vang dội, thành tựu lớn",
+      "word_family": ["triumph (n)", "triumph (v)", "triumphant (adj)"],
+      "found_in": "passage",
+      "context": "It was the longest-distance repair job history, and a triumph for the NASA engineers."
+    },
+    {
+      "word": "highlight",
+      "ipa": "/ˈhaɪlaɪt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "làm nổi bật",
+      "word_family": ["highlight (v)", "highlight (n)"],
+      "found_in": "passage",
+      "context": "But it also highlighted the astonishing power of the techniques developed by American communications engineer Claude Shannon."
+    },
+    {
+      "word": "astonishing",
+      "ipa": "/əˈstɒnɪʃɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "đáng kinh ngạc, gây sửng sốt",
+      "word_family": ["astonish (v)", "astonishing (adj)", "astonishment (n)"],
+      "found_in": "passage",
+      "context": "it also highlighted the astonishing power of the techniques"
+    },
+    {
+      "word": "technique",
+      "ipa": "/tekˈniːk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "kỹ thuật",
+      "word_family": ["technique (n)", "technical (adj)", "technician (n)"],
+      "found_in": "passage",
+      "context": "the astonishing power of the techniques developed by American communications engineer Claude Shannon"
+    },
+    {
+      "word": "talent",
+      "ipa": "/ˈtælənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Education & Learning", "Work & Career"],
+      "meaning_vi": "tài năng",
+      "word_family": ["talent (n)", "talented (adj)"],
+      "found_in": "passage",
+      "context": "Shannon showed an early talent for maths and for building gadgets."
+    },
+    {
+      "word": "gadget",
+      "ipa": "/ˈɡædʒɪt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "thiết bị tiện ích nhỏ",
+      "word_family": ["gadget (n)", "gadgetry (n)"],
+      "found_in": "passage",
+      "context": "Shannon showed an early talent for maths and for building gadgets."
+    },
+    {
+      "word": "breakthrough",
+      "ipa": "/ˈbreɪkθruː/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "bước đột phá",
+      "word_family": ["breakthrough (n)"],
+      "found_in": "passage",
+      "context": "and made breakthroughs in the foundations of computer technology when still a student."
+    },
+    {
+      "word": "foundation",
+      "ipa": "/faʊnˈdeɪʃn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "nền tảng, cơ sở",
+      "word_family": ["found (v)", "foundation (n)", "foundational (adj)"],
+      "found_in": "passage",
+      "context": "Shannon also laid the foundations of more efficient ways of storing information."
+    },
+    {
+      "word": "laboratory",
+      "ipa": "/ləˈbɒrətri/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "phòng thí nghiệm",
+      "word_family": ["laboratory (n)"],
+      "found_in": "passage",
+      "context": "While at Bell Laboratories, Shannon developed information theory."
+    },
+    {
+      "word": "shun",
+      "ipa": "/ʃʌn/",
+      "pos": "v",
+      "cefr": "C2",
+      "topics": ["Society & Demographics"],
+      "meaning_vi": "né tránh, xa lánh",
+      "word_family": ["shun (v)"],
+      "found_in": "passage",
+      "context": "Shannon developed information theory, but shunned the resulting acclaim."
+    },
+    {
+      "word": "resulting",
+      "ipa": "/rɪˈzʌltɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "phát sinh, kết quả từ đó",
+      "word_family": ["result (n)", "result (v)", "resulting (adj)"],
+      "found_in": "passage",
+      "context": "Shannon developed information theory, but shunned the resulting acclaim."
+    },
+    {
+      "word": "acclaim",
+      "ipa": "/əˈkleɪm/",
+      "pos": "n",
+      "cefr": "C2",
+      "topics": ["Society & Demographics", "Culture, Art & Language"],
+      "meaning_vi": "sự ca ngợi, tiếng vang, danh tiếng",
+      "word_family": ["acclaim (n)", "acclaim (v)", "acclaimed (adj)"],
+      "found_in": "passage",
+      "context": "Shannon developed information theory, but shunned the resulting acclaim."
+    },
+    {
+      "word": "single-handedly",
+      "ipa": "/ˌsɪŋɡl ˈhændɪdli/",
+      "pos": "adv",
+      "cefr": "C2",
+      "topics": ["Work & Career", "Science & Space"],
+      "meaning_vi": "một mình, đơn độc tự làm",
+      "word_family": ["single-handed (adj)", "single-handedly (adv)"],
+      "found_in": "passage",
+      "context": "In the 1940s, he single-handedly created an entire science of communication."
+    },
+    {
+      "word": "entire",
+      "ipa": "/ɪnˈtaɪə/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "toàn bộ, cả một",
+      "word_family": ["entire (adj)", "entirely (adv)", "entirety (n)"],
+      "found_in": "passage",
+      "context": "he single-handedly created an entire science of communication."
+    },
+    {
+      "word": "inveigle",
+      "ipa": "/ɪnˈveɪɡl/",
+      "pos": "v",
+      "cefr": "C2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "len lỏi vào, thâm nhập vào",
+      "word_family": ["inveigle (v)"],
+      "found_in": "passage",
+      "context": "which has since inveigled its way into a host of applications"
+    },
+    {
+      "word": "host",
+      "ipa": "/həʊst/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "vô số, rất nhiều (a host of)",
+      "word_family": ["host (n)"],
+      "found_in": "passage",
+      "context": "which has since inveigled its way into a host of applications"
+    },
+    {
+      "word": "satellite",
+      "ipa": "/ˈsætəlaɪt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Media & Communication"],
+      "meaning_vi": "vệ tinh",
+      "word_family": ["satellite (n)"],
+      "found_in": "passage",
+      "context": "from DVDs to satellite communications to bar codes"
+    },
+    {
+      "word": "convey",
+      "ipa": "/kənˈveɪ/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Media & Communication", "Technology & Innovation"],
+      "meaning_vi": "truyền tải, truyền đạt",
+      "word_family": ["convey (v)", "conveyance (n)"],
+      "found_in": "both",
+      "context": "any area, in short, where data has to be conveyed rapidly yet accurately."
+    },
+    {
+      "word": "rapidly",
+      "ipa": "/ˈræpɪdli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "nhanh chóng",
+      "word_family": ["rapid (adj)", "rapidly (adv)", "rapidity (n)"],
+      "found_in": "passage",
+      "context": "where data has to be conveyed rapidly yet accurately."
+    },
+    {
+      "word": "accurately",
+      "ipa": "/ˈækjərətli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "một cách chính xác",
+      "word_family": ["accurate (adj)", "accurately (adv)", "accuracy (n)"],
+      "found_in": "passage",
+      "context": "where data has to be conveyed rapidly yet accurately."
+    },
+    {
+      "word": "down-to-earth",
+      "ipa": "/ˌdaʊn tu ˈɜːθ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "thực tế, thiết thực",
+      "word_family": ["down-to-earth (adj)"],
+      "found_in": "passage",
+      "context": "This all seems light years away from the down-to-earth uses Shannon originally had for his work."
+    },
+    {
+      "word": "originally",
+      "ipa": "/əˈrɪdʒənəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": ["History & Archaeology"],
+      "meaning_vi": "ban đầu, nguyên gốc",
+      "word_family": ["origin (n)", "original (adj)", "originally (adv)"],
+      "found_in": "passage",
+      "context": "from the down-to-earth uses Shannon originally had for his work"
+    },
+    {
+      "word": "graduate",
+      "ipa": "/ˈɡrædʒuət/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Education & Learning"],
+      "meaning_vi": "nghiên cứu sinh, sinh viên sau đại học",
+      "word_family": ["graduate (n)", "graduate (v)", "graduation (n)"],
+      "found_in": "passage",
+      "context": "which began when he was a 22-year-old graduate engineering student"
+    },
+    {
+      "word": "prestigious",
+      "ipa": "/preˈstɪdʒəs/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": ["Education & Learning"],
+      "meaning_vi": "danh giá, có uy tín cao",
+      "word_family": ["prestige (n)", "prestigious (adj)"],
+      "found_in": "passage",
+      "context": "at the prestigious Massachusetts Institute of Technology in 1939."
+    },
+    {
+      "word": "apparently",
+      "ipa": "/əˈpærəntli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": ["Education & Learning"],
+      "meaning_vi": "tưởng chừng như, bề ngoài có vẻ",
+      "word_family": ["apparent (adj)", "apparently (adv)"],
+      "found_in": "passage",
+      "context": "He set out with an apparently simple aim."
+    },
+    {
+      "word": "aim",
+      "ipa": "/eɪm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Education & Learning", "Science & Space"],
+      "meaning_vi": "mục đích, mục tiêu",
+      "word_family": ["aim (n)", "aim (v)", "aimless (adj)"],
+      "found_in": "passage",
+      "context": "He set out with an apparently simple aim: to pin down the precise meaning."
+    },
+    {
+      "word": "precise",
+      "ipa": "/prɪˈsaɪs/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "chính xác, rõ ràng",
+      "word_family": ["precise (adj)", "precisely (adv)", "precision (n)"],
+      "found_in": "passage",
+      "context": "to pin down the precise meaning of the concept of 'information'."
+    },
+    {
+      "word": "concept",
+      "ipa": "/ˈkɒnsept/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Education & Learning"],
+      "meaning_vi": "khái niệm",
+      "word_family": ["concept (n)", "conceptual (adj)", "conceptualize (v)"],
+      "found_in": "both",
+      "context": "to pin down the precise meaning of the concept of 'information'."
+    },
+    {
+      "word": "argue",
+      "ipa": "/ˈɑːɡjuː/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": ["Education & Learning", "Science & Space"],
+      "meaning_vi": "lập luận, cho rằng",
+      "word_family": ["argue (v)", "argument (n)", "arguable (adj)"],
+      "found_in": "passage",
+      "context": "The most basic form of information, Shannon argued, is whether something is true or false."
+    },
+    {
+      "word": "capture",
+      "ipa": "/ˈkæptʃə/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "nắm bắt, thể hiện, ghi lại",
+      "word_family": ["capture (v)", "capture (n)"],
+      "found_in": "passage",
+      "context": "which can be captured in the binary unit, or 'bit', of the form 1 or 0."
+    },
+    {
+      "word": "binary",
+      "ipa": "/ˈbaɪnəri/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "nhị phân",
+      "word_family": ["binary (adj)", "binary (n)"],
+      "found_in": "passage",
+      "context": "which can be captured in the binary unit, or 'bit', of the form 1 or 0."
+    },
+    {
+      "word": "unit",
+      "ipa": "/ˈjuːnɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "đơn vị",
+      "word_family": ["unit (n)", "unite (v)", "unity (n)"],
+      "found_in": "passage",
+      "context": "Having identified this fundamental unit, Shannon set about defining otherwise vague ideas."
+    },
+    {
+      "word": "identify",
+      "ipa": "/aɪˈdentɪfaɪ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": ["Science & Space"],
+      "meaning_vi": "xác định, nhận diện",
+      "word_family": ["identify (v)", "identification (n)", "identity (n)"],
+      "found_in": "passage",
+      "context": "Having identified this fundamental unit, Shannon set about defining otherwise vague ideas."
+    },
+    {
+      "word": "define",
+      "ipa": "/dɪˈfaɪn/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Education & Learning"],
+      "meaning_vi": "định nghĩa",
+      "word_family": ["define (v)", "definition (n)", "definite (adj)"],
+      "found_in": "passage",
+      "context": "Shannon set about defining otherwise vague ideas about information."
+    },
+    {
+      "word": "otherwise",
+      "ipa": "/ˈʌðəwaɪz/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": ["Education & Learning"],
+      "meaning_vi": "nếu không thì, vốn dĩ",
+      "word_family": ["otherwise (adv)"],
+      "found_in": "passage",
+      "context": "Shannon set about defining otherwise vague ideas about information."
+    },
+    {
+      "word": "vague",
+      "ipa": "/veɪɡ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Media & Communication", "Education & Learning"],
+      "meaning_vi": "mơ hồ, không rõ ràng",
+      "word_family": ["vague (adj)", "vaguely (adv)", "vagueness (n)"],
+      "found_in": "passage",
+      "context": "Shannon set about defining otherwise vague ideas about information."
+    },
+    {
+      "word": "transmit",
+      "ipa": "/trænzˈmɪt/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "truyền đi, phát đi (tín hiệu, dữ liệu)",
+      "word_family": ["transmit (v)", "transmission (n)", "transmitter (n)"],
+      "found_in": "both",
+      "context": "how to transmit it from place to place."
+    },
+    {
+      "word": "guarantee",
+      "ipa": "/ˌɡærənˈtiː/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "đảm bảo, bảo đảm",
+      "word_family": ["guarantee (v)", "guarantee (n)"],
+      "found_in": "passage",
+      "context": "it is always possible to guarantee information will get through random interference - 'noise' - intact."
+    },
+    {
+      "word": "random",
+      "ipa": "/ˈrændəm/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "ngẫu nhiên",
+      "word_family": ["random (adj)", "randomly (adv)", "randomness (n)"],
+      "found_in": "passage",
+      "context": "information will get through random interference - 'noise' - intact."
+    },
+    {
+      "word": "interference",
+      "ipa": "/ˌɪntəˈfɪərəns/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "sự nhiễu sóng, sự can thiệp",
+      "word_family": ["interfere (v)", "interference (n)"],
+      "found_in": "passage",
+      "context": "information will get through random interference - 'noise' - intact."
+    },
+    {
+      "word": "intact",
+      "ipa": "/ɪnˈtækt/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "nguyên vẹn, không bị hư hại",
+      "word_family": ["intact (adj)"],
+      "found_in": "passage",
+      "context": "it is always possible to guarantee information will get through random interference - 'noise' - intact."
+    },
+    {
+      "word": "unwanted",
+      "ipa": "/ʌnˈwɒntɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Media & Communication"],
+      "meaning_vi": "không mong muốn",
+      "word_family": ["want (v)", "unwanted (adj)"],
+      "found_in": "passage",
+      "context": "Noise usually means unwanted sounds which interfere with genuine information."
+    },
+    {
+      "word": "interfere",
+      "ipa": "/ˌɪntəˈfɪə/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "gây nhiễu, cản trở",
+      "word_family": ["interfere (v)", "interference (n)"],
+      "found_in": "passage",
+      "context": "unwanted sounds which interfere with genuine information."
+    },
+    {
+      "word": "genuine",
+      "ipa": "/ˈdʒenjuɪn/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Media & Communication"],
+      "meaning_vi": "thật, chính xác, đích thực",
+      "word_family": ["genuine (adj)", "genuinely (adv)"],
+      "found_in": "passage",
+      "context": "unwanted sounds which interfere with genuine information."
+    },
+    {
+      "word": "generalise",
+      "ipa": "/ˈdʒenrəlaɪz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": ["Science & Space"],
+      "meaning_vi": "khái quát hóa",
+      "word_family": ["general (adj)", "generalise (v)", "generalisation (n)"],
+      "found_in": "passage",
+      "context": "Information theory generalises this idea via theorems."
+    },
+    {
+      "word": "via",
+      "ipa": "/ˈvaɪə/",
+      "pos": "prep",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "thông qua, bằng cách",
+      "word_family": ["via (prep)"],
+      "found_in": "passage",
+      "context": "Information theory generalises this idea via theorems that capture the effects of noise."
+    },
+    {
+      "word": "theorem",
+      "ipa": "/ˈθɪərəm/",
+      "pos": "n",
+      "cefr": "C2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "định lý",
+      "word_family": ["theorem (n)", "theory (n)"],
+      "found_in": "passage",
+      "context": "Information theory generalises this idea via theorems that capture the effects of noise with mathematical precision."
+    },
+    {
+      "word": "mathematical",
+      "ipa": "/ˌmæθəˈmætɪkl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "thuộc toán học",
+      "word_family": ["mathematics (n)", "mathematical (adj)", "mathematically (adv)", "mathematician (n)"],
+      "found_in": "passage",
+      "context": "that capture the effects of noise with mathematical precision."
+    },
+    {
+      "word": "precision",
+      "ipa": "/prɪˈsɪʒn/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "độ chính xác",
+      "word_family": ["precise (adj)", "precisely (adv)", "precision (n)"],
+      "found_in": "passage",
+      "context": "that capture the effects of noise with mathematical precision."
+    },
+    {
+      "word": "rate",
+      "ipa": "/reɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "tốc độ, tỷ lệ",
+      "word_family": ["rate (n)", "rate (v)", "rating (n)"],
+      "found_in": "passage",
+      "context": "noise sets a limit on the rate at which information can pass along communication channels."
+    },
+    {
+      "word": "channel",
+      "ipa": "/ˈtʃænl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Media & Communication", "Technology & Innovation"],
+      "meaning_vi": "kênh (truyền thông tin)",
+      "word_family": ["channel (n)", "channel (v)"],
+      "found_in": "passage",
+      "context": "at which information can pass along communication channels while remaining error-free."
+    },
+    {
+      "word": "error-free",
+      "ipa": "/ˌerə ˈfriː/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "không có lỗi",
+      "word_family": ["error (n)", "error-free (adj)"],
+      "found_in": "passage",
+      "context": "is the absolute maximum rate of error-free communication."
+    },
+    {
+      "word": "relative",
+      "ipa": "/ˈrelətɪv/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "tương đối",
+      "word_family": ["relative (adj)", "relatively (adv)", "relation (n)"],
+      "found_in": "passage",
+      "context": "This rate depends on the relative strengths of the signal and noise."
+    },
+    {
+      "word": "strength",
+      "ipa": "/streŋθ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "cường độ, độ mạnh",
+      "word_family": ["strong (adj)", "strength (n)", "strengthen (v)"],
+      "found_in": "both",
+      "context": "This rate depends on the relative strengths of the signal and noise."
+    },
+    {
+      "word": "signal",
+      "ipa": "/ˈsɪɡnəl/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "tín hiệu",
+      "word_family": ["signal (n)", "signal (v)"],
+      "found_in": "both",
+      "context": "given signal strength and noise level."
+    },
+    {
+      "word": "capacity",
+      "ipa": "/kəˈpæsəti/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "dung lượng, sức chứa, khả năng truyền tải",
+      "word_family": ["capacity (n)", "capable (adj)"],
+      "found_in": "passage",
+      "context": "and on its capacity (its 'bandwidth')."
+    },
+    {
+      "word": "bandwidth",
+      "ipa": "/ˈbændwɪdθ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "băng thông",
+      "word_family": ["bandwidth (n)"],
+      "found_in": "passage",
+      "context": "while staying within the information-carrying capacity - 'bandwidth' - of the communication system being used."
+    },
+    {
+      "word": "absolute",
+      "ipa": "/ˈæbsəluːt/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "tuyệt đối",
+      "word_family": ["absolute (adj)", "absolutely (adv)"],
+      "found_in": "passage",
+      "context": "is the absolute maximum rate of error-free communication."
+    },
+    {
+      "word": "maximum",
+      "ipa": "/ˈmæksɪməm/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "tối đa",
+      "word_family": ["maximum (adj)", "maximum (n)", "maximize (v)"],
+      "found_in": "passage",
+      "context": "is the absolute maximum rate of error-free communication."
+    },
+    {
+      "word": "trick",
+      "ipa": "/trɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "bí quyết, mẹo",
+      "word_family": ["trick (n)", "trick (v)", "tricky (adj)"],
+      "found_in": "passage",
+      "context": "The trick, Shannon showed, is to find ways of packaging up - 'coding' - information."
+    },
+    {
+      "word": "code",
+      "ipa": "/kəʊd/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "mã hóa",
+      "word_family": ["code (v)", "code (n)", "coding (n)", "encode (v)"],
+      "found_in": "passage",
+      "context": "find ways of packaging up - 'coding' - information to cope with the ravages of noise."
+    },
+    {
+      "word": "cope",
+      "ipa": "/kəʊp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "đối phó, xử lý",
+      "word_family": ["cope (v)"],
+      "found_in": "passage",
+      "context": "to cope with the ravages of noise"
+    },
+    {
+      "word": "ravage",
+      "ipa": "/ˈrævɪdʒ/",
+      "pos": "n",
+      "cefr": "C2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "sự tàn phá, tác hại nghiêm trọng",
+      "word_family": ["ravage (n)", "ravage (v)"],
+      "found_in": "passage",
+      "context": "to cope with the ravages of noise"
+    },
+    {
+      "word": "devise",
+      "ipa": "/dɪˈvaɪz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "sáng chế, nghĩ ra (phương pháp)",
+      "word_family": ["devise (v)"],
+      "found_in": "passage",
+      "context": "Over the years scientists have devised many such coding methods."
+    },
+    {
+      "word": "crucial",
+      "ipa": "/ˈkruːʃl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "then chốt, vô cùng quan trọng",
+      "word_family": ["crucial (adj)", "crucially (adv)"],
+      "found_in": "passage",
+      "context": "and they have proved crucial in many technological feats."
+    },
+    {
+      "word": "technological",
+      "ipa": "/ˌteknəˈlɒdʒɪkl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "thuộc về công nghệ",
+      "word_family": ["technology (n)", "technological (adj)", "technologically (adv)"],
+      "found_in": "passage",
+      "context": "and they have proved crucial in many technological feats."
+    },
+    {
+      "word": "feat",
+      "ipa": "/fiːt/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "kỳ công, thành tựu phi thường",
+      "word_family": ["feat (n)"],
+      "found_in": "passage",
+      "context": "and they have proved crucial in many technological feats."
+    },
+    {
+      "word": "spacecraft",
+      "ipa": "/ˈspeɪskrɑːft/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Transport & Infrastructure"],
+      "meaning_vi": "tàu vũ trụ",
+      "word_family": ["spacecraft (n)"],
+      "found_in": "passage",
+      "context": "The Voyager spacecraft transmitted data using codes."
+    },
+    {
+      "word": "error",
+      "ipa": "/ˈerə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "lỗi, sai sót",
+      "word_family": ["error (n)", "erroneous (adj)"],
+      "found_in": "passage",
+      "context": "the result was an error rate of just one bit in 10,000."
+    },
+    {
+      "word": "stunningly",
+      "ipa": "/ˈstʌnɪŋli/",
+      "pos": "adv",
+      "cefr": "C1",
+      "topics": ["Science & Space"],
+      "meaning_vi": "đẹp kinh ngạc, tuyệt vời đến sững sờ",
+      "word_family": ["stun (v)", "stunning (adj)", "stunningly (adv)"],
+      "found_in": "passage",
+      "context": "and stunningly clear pictures of the planets."
+    },
+    {
+      "word": "universal",
+      "ipa": "/ˌjuːnɪˈvɜːsl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Business & Economy"],
+      "meaning_vi": "phổ quát, toàn cầu",
+      "word_family": ["universal (adj)", "universally (adv)", "universe (n)"],
+      "found_in": "passage",
+      "context": "such as the Universal Product Code, or bar code"
+    },
+    {
+      "word": "error-detecting",
+      "ipa": "/ˈerə dɪˌtektɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "phát hiện lỗi",
+      "word_family": ["detect (v)", "detection (n)", "error-detecting (adj)"],
+      "found_in": "passage",
+      "context": "which uses a simple error-detecting system"
+    },
+    {
+      "word": "ensure",
+      "ipa": "/ɪnˈʃʊə/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "đảm bảo",
+      "word_family": ["ensure (v)"],
+      "found_in": "passage",
+      "context": "that ensures supermarket check-out lasers can read the price."
+    },
+    {
+      "word": "laser",
+      "ipa": "/ˈleɪzə/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "tia la-ze, máy quét la-ze",
+      "word_family": ["laser (n)"],
+      "found_in": "passage",
+      "context": "that ensures supermarket check-out lasers can read the price."
+    },
+    {
+      "word": "crumpled",
+      "ipa": "/ˈkrʌmpld/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "nhàu nát, bị vò nhăn",
+      "word_family": ["crumple (v)", "crumpled (adj)"],
+      "found_in": "passage",
+      "context": "can read the price even on, say, a crumpled bag of crisps."
+    },
+    {
+      "word": "so-called",
+      "ipa": "/ˌsəʊ ˈkɔːld/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "cái gọi là",
+      "word_family": ["so-called (adj)"],
+      "found_in": "passage",
+      "context": "by discovering so-called turbo codes"
+    },
+    {
+      "word": "ultimate",
+      "ipa": "/ˈʌltɪmət/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "tối hậu, cuối cùng, tuyệt đối",
+      "word_family": ["ultimate (adj)", "ultimately (adv)"],
+      "found_in": "passage",
+      "context": "which come very close to Shannon's ultimate limit"
+    },
+    {
+      "word": "reliably",
+      "ipa": "/rɪˈlaɪəbli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "một cách đáng tin cậy",
+      "word_family": ["rely (v)", "reliable (adj)", "reliably (adv)", "reliability (n)"],
+      "found_in": "passage",
+      "context": "for the maximum rate that data can be transmitted reliably"
+    },
+    {
+      "word": "revolution",
+      "ipa": "/ˌrevəˈluːʃn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "cuộc cách mạng",
+      "word_family": ["revolution (n)", "revolutionary (adj)", "revolutionize (v)"],
+      "found_in": "passage",
+      "context": "and now play a key role in the mobile videophone revolution."
+    },
+    {
+      "word": "efficient",
+      "ipa": "/ɪˈfɪʃnt/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "hiệu quả, ít lãng phí",
+      "word_family": ["efficient (adj)", "efficiently (adv)", "efficiency (n)"],
+      "found_in": "passage",
+      "context": "Shannon also laid the foundations of more efficient ways of storing information."
+    },
+    {
+      "word": "superfluous",
+      "ipa": "/suːˈpɜːfluəs/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "dư thừa, không cần thiết",
+      "word_family": ["superfluous (adj)", "superfluity (n)"],
+      "found_in": "passage",
+      "context": "by stripping out superfluous ('redundant') bits from data"
+    },
+    {
+      "word": "redundant",
+      "ipa": "/rɪˈdʌndənt/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "thừa thãi, dư thừa",
+      "word_family": ["redundant (adj)", "redundancy (n)"],
+      "found_in": "passage",
+      "context": "by stripping out superfluous ('redundant') bits from data"
+    },
+    {
+      "word": "contribute",
+      "ipa": "/kənˈtrɪbjuːt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "đóng góp",
+      "word_family": ["contribute (v)", "contribution (n)", "contributor (n)"],
+      "found_in": "passage",
+      "context": "bits from data which contributed little real information."
+    },
+    {
+      "word": "correction",
+      "ipa": "/kəˈrekʃn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "sự sửa lỗi",
+      "word_family": ["correct (v)", "correct (adj)", "correction (n)"],
+      "found_in": "passage",
+      "context": "As with error correction, however, there's a limit beyond which messages become too ambiguous."
+    },
+    {
+      "word": "ambiguous",
+      "ipa": "/æmˈbɪɡjuəs/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": ["Media & Communication", "Culture, Art & Language"],
+      "meaning_vi": "mơ hồ, nhập nhằng, đa nghĩa",
+      "word_family": ["ambiguous (adj)", "ambiguously (adv)", "ambiguity (n)"],
+      "found_in": "passage",
+      "context": "there's a limit beyond which messages become too ambiguous."
+    },
+    {
+      "word": "calculate",
+      "ipa": "/ˈkælkjuleɪt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "tính toán",
+      "word_family": ["calculate (v)", "calculation (n)", "calculator (n)"],
+      "found_in": "passage",
+      "context": "Shannon showed how to calculate this limit."
+    },
+    {
+      "word": "compression",
+      "ipa": "/kəmˈpreʃn/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "sự nén (dữ liệu)",
+      "word_family": ["compress (v)", "compression (n)", "compressed (adj)"],
+      "found_in": "passage",
+      "context": "opening the way to the design of compression methods"
+    },
+    {
+      "word": "cram",
+      "ipa": "/kræm/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "nhồi nhét, nén chặt",
+      "word_family": ["cram (v)"],
+      "found_in": "passage",
+      "context": "compression methods that cram maximum information into the minimum space."
+    },
+    {
+      "word": "minimum",
+      "ipa": "/ˈmɪnɪməm/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "tối thiểu",
+      "word_family": ["minimum (adj)", "minimum (n)", "minimize (v)"],
+      "found_in": "passage",
+      "context": "that cram maximum information into the minimum space."
+    },
+    {
+      "word": "explanation",
+      "ipa": "/ˌekspləˈneɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Education & Learning"],
+      "meaning_vi": "lời giải thích",
+      "word_family": ["explain (v)", "explanation (n)", "explanatory (adj)"],
+      "found_in": "question",
+      "context": "an explanation of the factors affecting the transmission of information"
+    },
+    {
+      "word": "factor",
+      "ipa": "/ˈfæktə/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "yếu tố, nhân tố",
+      "word_family": ["factor (n)"],
+      "found_in": "question",
+      "context": "an explanation of the factors affecting the transmission of information"
+    },
+    {
+      "word": "affect",
+      "ipa": "/əˈfekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": ["Science & Space"],
+      "meaning_vi": "ảnh hưởng đến, tác động đến",
+      "word_family": ["affect (v)", "affected (adj)"],
+      "found_in": "question",
+      "context": "an explanation of the factors affecting the transmission of information"
+    },
+    {
+      "word": "transmission",
+      "ipa": "/trænzˈmɪʃn/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "sự truyền dẫn, sự phát tín hiệu",
+      "word_family": ["transmit (v)", "transmission (n)", "transmitter (n)"],
+      "found_in": "question",
+      "context": "an explanation of the factors affecting the transmission of information"
+    },
+    {
+      "word": "unnecessary",
+      "ipa": "/ʌnˈnesəsəri/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": ["Media & Communication"],
+      "meaning_vi": "không cần thiết",
+      "word_family": ["necessary (adj)", "unnecessary (adj)", "unnecessarily (adv)"],
+      "found_in": "question",
+      "context": "an example of how unnecessary information can be omitted"
+    },
+    {
+      "word": "omit",
+      "ipa": "/əˈmɪt/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": ["Media & Communication", "Technology & Innovation"],
+      "meaning_vi": "lược bỏ, bỏ sót",
+      "word_family": ["omit (v)", "omission (n)"],
+      "found_in": "question",
+      "context": "an example of how unnecessary information can be omitted"
+    },
+    {
+      "word": "reference",
+      "ipa": "/ˈrefrəns/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Education & Learning", "Media & Communication"],
+      "meaning_vi": "sự đề cập, sự tham chiếu",
+      "word_family": ["refer (v)", "reference (n)"],
+      "found_in": "question",
+      "context": "a reference to Shannon's attitude to fame"
+    },
+    {
+      "word": "attitude",
+      "ipa": "/ˈætɪtjuːd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": ["Society & Demographics"],
+      "meaning_vi": "thái độ",
+      "word_family": ["attitude (n)", "attitudinal (adj)"],
+      "found_in": "question",
+      "context": "a reference to Shannon's attitude to fame"
+    },
+    {
+      "word": "fame",
+      "ipa": "/feɪm/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Society & Demographics", "Culture, Art & Language"],
+      "meaning_vi": "danh tiếng, sự nổi tiếng",
+      "word_family": ["fame (n)", "famous (adj)"],
+      "found_in": "question",
+      "context": "a reference to Shannon's attitude to fame"
+    },
+    {
+      "word": "capable",
+      "ipa": "/ˈkeɪpəbl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "có khả năng",
+      "word_family": ["capable (adj)", "capability (n)", "incapable (adj)"],
+      "found_in": "question",
+      "context": "details of a machine capable of interpreting incomplete information"
+    },
+    {
+      "word": "interpret",
+      "ipa": "/ɪnˈtɜːprɪt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation", "Media & Communication"],
+      "meaning_vi": "diễn giải, đọc hiểu",
+      "word_family": ["interpret (v)", "interpretation (n)", "interpreter (n)"],
+      "found_in": "question",
+      "context": "details of a machine capable of interpreting incomplete information"
+    },
+    {
+      "word": "incomplete",
+      "ipa": "/ˌɪnkəmˈpliːt/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "không đầy đủ, chưa hoàn chỉnh",
+      "word_family": ["complete (adj)", "incomplete (adj)"],
+      "found_in": "question",
+      "context": "details of a machine capable of interpreting incomplete information"
+    },
+    {
+      "word": "account",
+      "ipa": "/əˈkaʊnt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Media & Communication"],
+      "meaning_vi": "bản tường thuật, lời kể",
+      "word_family": ["account (n)", "account (v)"],
+      "found_in": "question",
+      "context": "a detailed account of an incident involving information theory"
+    },
+    {
+      "word": "incident",
+      "ipa": "/ˈɪnsɪdənt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Society & Demographics"],
+      "meaning_vi": "sự việc, sự cố",
+      "word_family": ["incident (n)", "incidental (adj)"],
+      "found_in": "question",
+      "context": "a detailed account of an incident involving information theory"
+    },
+    {
+      "word": "involve",
+      "ipa": "/ɪnˈvɒlv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "liên quan đến, bao gồm",
+      "word_family": ["involve (v)", "involvement (n)", "involved (adj)"],
+      "found_in": "question",
+      "context": "a detailed account of an incident involving information theory"
+    },
+    {
+      "word": "initially",
+      "ipa": "/ɪˈnɪʃəli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "ban đầu, lúc đầu",
+      "word_family": ["initial (adj)", "initially (adv)"],
+      "found_in": "question",
+      "context": "a reference to what Shannon initially intended to achieve in his research"
+    },
+    {
+      "word": "intend",
+      "ipa": "/ɪnˈtend/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": ["Education & Learning"],
+      "meaning_vi": "dự định, có ý định",
+      "word_family": ["intend (v)", "intention (n)", "intentional (adj)"],
+      "found_in": "question",
+      "context": "a reference to what Shannon initially intended to achieve in his research"
+    },
+    {
+      "word": "achieve",
+      "ipa": "/əˈtʃiːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": ["Education & Learning", "Work & Career"],
+      "meaning_vi": "đạt được",
+      "word_family": ["achieve (v)", "achievement (n)", "achievable (adj)"],
+      "found_in": "question",
+      "context": "what Shannon initially intended to achieve in his research"
+    },
+    {
+      "word": "fear",
+      "ipa": "/fɪə/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "lo ngại, lo sợ",
+      "word_family": ["fear (v)", "fear (n)", "fearful (adj)"],
+      "found_in": "question",
+      "context": "Scientists feared that both the sensors and circuits were about to stop working."
+    },
+    {
+      "word": "replace",
+      "ipa": "/rɪˈpleɪs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "thay thế",
+      "word_family": ["replace (v)", "replacement (n)", "replaceable (adj)"],
+      "found_in": "question",
+      "context": "The only hope was to tell the probe to replace them with spares."
+    },
+    {
+      "word": "attempt",
+      "ipa": "/əˈtempt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "nỗ lực, sự cố gắng",
+      "word_family": ["attempt (n)", "attempt (v)"],
+      "found_in": "question",
+      "context": "was the starting point for Shannon in his attempts to send messages over distances."
+    },
+    {
+      "word": "determine",
+      "ipa": "/dɪˈtɜːmɪn/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": ["Science & Space"],
+      "meaning_vi": "xác định, quyết định",
+      "word_family": ["determine (v)", "determination (n)", "determined (adj)"],
+      "found_in": "question",
+      "context": "is determined with reference to the signal strength and noise level."
+    },
+    {
+      "word": "anticipate",
+      "ipa": "/ænˈtɪsɪpeɪt/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation", "Science & Space"],
+      "meaning_vi": "dự đoán, lường trước",
+      "word_family": ["anticipate (v)", "anticipation (n)"],
+      "found_in": "question",
+      "context": "which can convey more information than Shannon had anticipated as possible."
+    }
+  ],
+  "phrasal_verbs": [
+    {
+      "phrase": "take place",
+      "cefr": "B1",
+      "topics": ["Science & Space", "Technology & Innovation"],
+      "meaning_vi": "diễn ra, xảy ra",
+      "found_in": "both",
+      "context": "In April 2002 an event took place which demonstrated one of the many applications of information theory."
+    },
+    {
+      "phrase": "send back",
+      "cefr": "B1",
+      "topics": ["Science & Space", "Media & Communication"],
+      "meaning_vi": "gửi trả lại, truyền về",
+      "found_in": "passage",
+      "context": "The space probe Voyager I, launched in 1977, had sent back spectacular images of Jupiter and Saturn."
+    },
+    {
+      "phrase": "soar out of",
+      "cefr": "C1",
+      "topics": ["Science & Space"],
+      "meaning_vi": "bay vút ra khỏi",
+      "found_in": "passage",
+      "context": "and then soared out of the Solar System on a one-way mission to the stars."
+    },
+    {
+      "phrase": "send out",
+      "cefr": "B1",
+      "topics": ["Media & Communication", "Science & Space"],
+      "meaning_vi": "phát đi, gửi đi",
+      "found_in": "passage",
+      "context": "the message was sent out into the depths of space."
+    },
+    {
+      "phrase": "set out",
+      "cefr": "B2",
+      "topics": ["Science & Space", "Education & Learning"],
+      "meaning_vi": "bắt đầu (với mục tiêu nào đó)",
+      "found_in": "passage",
+      "context": "He set out with an apparently simple aim: to pin down the precise meaning of the concept of 'information'."
+    },
+    {
+      "phrase": "pin down",
+      "cefr": "C1",
+      "topics": ["Science & Space", "Education & Learning"],
+      "meaning_vi": "xác định rõ ràng, chỉ ra chính xác",
+      "found_in": "passage",
+      "context": "to pin down the precise meaning of the concept of 'information'."
+    },
+    {
+      "phrase": "set about",
+      "cefr": "C1",
+      "topics": ["Science & Space", "Work & Career"],
+      "meaning_vi": "bắt tay vào làm",
+      "found_in": "passage",
+      "context": "Shannon set about defining otherwise vague ideas about information."
+    },
+    {
+      "phrase": "get through",
+      "cefr": "B2",
+      "topics": ["Media & Communication", "Technology & Innovation"],
+      "meaning_vi": "vượt qua, truyền đi trót lọt",
+      "found_in": "passage",
+      "context": "it is always possible to guarantee information will get through random interference - 'noise' - intact."
+    },
+    {
+      "phrase": "pass along",
+      "cefr": "B2",
+      "topics": ["Media & Communication", "Technology & Innovation"],
+      "meaning_vi": "truyền đi dọc theo (kênh thông tin)",
+      "found_in": "passage",
+      "context": "noise sets a limit on the rate at which information can pass along communication channels."
+    },
+    {
+      "phrase": "package up",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "đóng gói (dữ liệu)",
+      "found_in": "passage",
+      "context": "The trick, Shannon showed, is to find ways of packaging up - 'coding' - information."
+    },
+    {
+      "phrase": "cope with",
+      "cefr": "B2",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "đối phó với, khắc phục",
+      "found_in": "passage",
+      "context": "to cope with the ravages of noise"
+    },
+    {
+      "phrase": "strip out",
+      "cefr": "C1",
+      "topics": ["Technology & Innovation"],
+      "meaning_vi": "loại bỏ, tách bỏ",
+      "found_in": "passage",
+      "context": "by stripping out superfluous ('redundant') bits from data"
+    },
+    {
+      "phrase": "leave out",
+      "cefr": "B1",
+      "topics": ["Media & Communication"],
+      "meaning_vi": "bỏ qua, lược bỏ",
+      "found_in": "passage",
+      "context": "it is often possible to leave out a lot of data without losing much meaning."
+    },
+    {
+      "phrase": "pick up",
+      "cefr": "B1",
+      "topics": ["Media & Communication", "Technology & Innovation"],
+      "meaning_vi": "thu nhận, bắt được (tín hiệu, thông điệp)",
+      "found_in": "question",
+      "context": "The message was picked up by the probe and the switchover took place."
+    }
+  ],
+  "paraphrases": [
+    {
+      "question_num": "Q27",
+      "in_question": "an explanation of the factors affecting the transmission of information",
+      "in_passage": "This rate depends on the relative strengths of the signal and noise travelling down the communication channel, and on its capacity (its 'bandwidth').",
+      "topics": ["Technology & Innovation", "Media & Communication"]
+    },
+    {
+      "question_num": "Q28",
+      "in_question": "an example of how unnecessary information can be omitted",
+      "in_passage": "As mobile phone text messages like 'I CN C U' show, it is often possible to leave out a lot of data without losing much meaning.",
+      "topics": ["Technology & Innovation", "Media & Communication"]
+    },
+    {
+      "question_num": "Q29",
+      "in_question": "a reference to Shannon's attitude to fame",
+      "in_passage": "While at Bell Laboratories, Shannon developed information theory, but shunned the resulting acclaim.",
+      "topics": ["Society & Demographics", "Science & Space"]
+    },
+    {
+      "question_num": "Q30",
+      "in_question": "details of a machine capable of interpreting incomplete information",
+      "in_passage": "which uses a simple error-detecting system that ensures supermarket check-out lasers can read the price even on, say, a crumpled bag of crisps.",
+      "topics": ["Technology & Innovation"]
+    },
+    {
+      "question_num": "Q31",
+      "in_question": "a detailed account of an incident involving information theory",
+      "in_passage": "In April 2002 an event took place which demonstrated one of the many applications of information theory.",
+      "topics": ["Science & Space", "Technology & Innovation"]
+    },
+    {
+      "question_num": "Q32",
+      "in_question": "a reference to what Shannon initially intended to achieve in his research",
+      "in_passage": "He set out with an apparently simple aim: to pin down the precise meaning of the concept of 'information'.",
+      "topics": ["Science & Space", "Education & Learning"]
+    },
+    {
+      "question_num": "Q33",
+      "in_question": "The probe transmitted pictures of both [Jupiter & Saturn]",
+      "in_passage": "The space probe Voyager I, launched in 1977, had sent back spectacular images of Jupiter and Saturn",
+      "topics": ["Science & Space"]
+    },
+    {
+      "question_num": "Q34",
+      "in_question": "then left the [Solar System]",
+      "in_passage": "and then soared out of the Solar System on a one-way mission to the stars.",
+      "topics": ["Science & Space"]
+    },
+    {
+      "question_num": "Q35",
+      "in_question": "Scientists feared that both the [sensors & circuits] were about to stop working.",
+      "in_passage": "Sensors and circuits were on the brink of failing and NASA experts realized that they had to do something or lose contact with their probe forever.",
+      "topics": ["Science & Space", "Technology & Innovation"]
+    },
+    {
+      "question_num": "Q36",
+      "in_question": "The only hope was to tell the probe to replace them with [spares]",
+      "in_passage": "The solution was to get a message to Voyager I to instruct it to use spares to change the failing parts.",
+      "topics": ["Science & Space", "Technology & Innovation"]
+    },
+    {
+      "question_num": "Q37",
+      "in_question": "A [radio dish] was used to transmit the message at the speed of light.",
+      "in_passage": "By means of a radio dish belonging to NASA's Deep Space Network, the message was sent out into the depths of space.",
+      "topics": ["Science & Space", "Media & Communication"]
+    },
+    {
+      "question_num": "Q38",
+      "in_question": "The concept of describing something as true or false was the starting point for Shannon in his attempts to send messages over distances.",
+      "in_passage": "The most basic form of information, Shannon argued, is whether something is true or false - which can be captured in the binary unit, or 'bit', of the form 1 or 0. Having identified this fundamental unit, Shannon set about defining otherwise vague ideas about information and how to transmit it from place to place.",
+      "topics": ["Science & Space", "Technology & Innovation", "Media & Communication"]
+    },
+    {
+      "question_num": "Q39",
+      "in_question": "The amount of information that can be sent in a given time period is determined with reference to the signal strength and noise level.",
+      "in_passage": "The resulting limit, given in units of bits per second, is the absolute maximum rate of error-free communication given signal strength and noise level.",
+      "topics": ["Technology & Innovation", "Media & Communication"]
+    },
+    {
+      "question_num": "Q40",
+      "in_question": "Products have now been developed which can convey more information than Shannon had anticipated as possible.",
+      "in_passage": "which come very close to Shannon's ultimate limit for the maximum rate that data can be transmitted reliably",
+      "topics": ["Technology & Innovation", "Media & Communication"]
+    }
+  ]
+}

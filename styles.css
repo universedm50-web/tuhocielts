@@ -1739,7 +1739,9 @@ body.is-resizing-split {
 }
 
 .btn-study-mode {
-  display: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   background: var(--accent);
   color: #fff;
   border-color: var(--accent);
@@ -2864,4 +2866,34 @@ body.study-mode #passage-workspace.is-split .passage-cefr-bar {
 #passage-tab-content .entry-card {
   content-visibility: visible;
   contain-intrinsic-size: auto;
+  scroll-margin-top: calc(var(--header-height) + 76px);
+}
+
+
+/* Desktop Fullscreen Study Mode: bài đọc (trái) | từ vựng + paraphrase (phải) */
+@media (min-width: 900px) and (orientation: landscape) {
+  body.study-mode #passage-workspace.is-split {
+    grid-template-columns: minmax(0, var(--split-left-fr, 58fr)) 18px minmax(0, var(--split-right-fr, 42fr));
+    grid-template-rows: minmax(0, 1fr);
+    padding: 8px;
+  }
+
+  body.study-mode #passage-workspace.is-split > .split-resizer {
+    width: 18px;
+    height: 100%;
+    cursor: col-resize;
+  }
+
+  body.study-mode #passage-workspace.is-split > .split-resizer .split-resizer-pill,
+  body.study-mode #passage-workspace.is-split > .split-resizer:hover .split-resizer-pill,
+  body.study-mode #passage-workspace.is-split > .split-resizer.is-dragging .split-resizer-pill {
+    width: 4px;
+    height: 56px;
+  }
+}
+
+/* Hiệu năng: chỉ vẽ thẻ khi cuộn tới (danh sách dài mượt hơn, chuyển tab nhanh hơn) */
+.entry-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 190px;
 }

@@ -227,7 +227,19 @@
   }
 
   function canonicalVocabKey(word, pos) {
-    return `${String(word || '').toLowerCase().trim()}_${String(pos || '').toLowerCase().trim()}`;
+    // Khóa theo từ (lemma) — khớp với build.js, mỗi từ chỉ 1 thẻ bất kể pos
+    return String(word || '').toLowerCase().trim();
+  }
+
+  // Chuyển khóa cũ "từ_pos" (vd "ability_n.") sang khóa mới "từ"
+  function migrateVocabKeys(keys) {
+    const out = new Set();
+    for (const k of keys || []) {
+      const s = String(k || '');
+      const i = s.lastIndexOf('_');
+      out.add(i > 0 ? s.slice(0, i) : s);
+    }
+    return out;
   }
 
   function canonicalCollocKey(phrase) {
@@ -345,7 +357,7 @@
       if (!raw) return;
       const parsed = JSON.parse(raw);
       if (Array.isArray(parsed.masteredVocab)) {
-        state.progress.masteredVocab = new Set(parsed.masteredVocab);
+        state.progress.masteredVocab = migrateVocabKeys(parsed.masteredVocab);
       }
       if (Array.isArray(parsed.masteredCollocations)) {
         state.progress.masteredCollocations = new Set(parsed.masteredCollocations);
@@ -357,7 +369,7 @@
         state.progress.completedPassages = new Set(parsed.completedPassages);
       }
       if (Array.isArray(parsed.flaggedVocab)) {
-        state.progress.flaggedVocab = new Set(parsed.flaggedVocab);
+        state.progress.flaggedVocab = migrateVocabKeys(parsed.flaggedVocab);
       }
       if (Array.isArray(parsed.flaggedCollocations)) {
         state.progress.flaggedCollocations = new Set(parsed.flaggedCollocations);
@@ -434,11 +446,11 @@
         ) {
           throw new Error('Định dạng JSON không hợp lệ.');
         }
-        state.progress.masteredVocab = new Set(parsed.masteredVocab || []);
+        state.progress.masteredVocab = migrateVocabKeys(parsed.masteredVocab || []);
         state.progress.masteredCollocations = new Set(parsed.masteredCollocations || []);
         state.progress.masteredPhrasalVerbs = new Set(parsed.masteredPhrasalVerbs || []);
         state.progress.completedPassages = new Set(parsed.completedPassages || []);
-        state.progress.flaggedVocab = new Set(parsed.flaggedVocab || []);
+        state.progress.flaggedVocab = migrateVocabKeys(parsed.flaggedVocab || []);
         state.progress.flaggedCollocations = new Set(parsed.flaggedCollocations || []);
         state.progress.flaggedPhrasalVerbs = new Set(parsed.flaggedPhrasalVerbs || []);
         state.progress.flaggedQuestions = new Set(parsed.flaggedQuestions || []);
@@ -954,10 +966,26 @@
       <span class="found-in-pill found-${escapeHtml(foundIn)}">Vị trí: ${escapeHtml(formatFoundInLabel(foundIn))}</span>
       <span>Bài: <strong>${escapeHtml(occ.title)}</strong></span>
     `;
-    document.getElementById('modal-context-text').innerHTML = highlightTermInContext(
-      occ.context,
-      term
-    );
+    const ctxEl = document.getElementById('modal-context-text');
+    if (occ.context) {
+      ctxEl.innerHTML = highlightTermInContext(occ.context, term);
+    } else {
+      // db.json không chứa context để nhẹ: lấy từ file bài (đã prefetch/cached)
+      ctxEl.textContent = 'Đang tải ngữ cảnh...';
+      const modalPid = occ.passage_id;
+      ensurePassageLoaded(modalPid).then((p) => {
+        if (!p || state.modalPassageId !== modalPid) return;
+        const list = entry.type === 'phrasal_verb' ? p.phrasal_verbs : p.vocab;
+        const needle = String(term || '').toLowerCase().trim();
+        const hit = (list || []).find(
+          (it) => String(it.word || it.phrase || '').toLowerCase().trim() === needle
+        );
+        occ.context = hit ? hit.context || '' : '';
+        ctxEl.innerHTML = occ.context
+          ? highlightTermInContext(occ.context, term)
+          : 'Không có câu ngữ cảnh.';
+      });
+    }
 
     document.getElementById('context-modal').classList.remove('hidden');
   }
@@ -1654,13 +1682,61 @@
     );
     if (card) {
       card.classList.add('is-jump-focused');
-      // Instant scroll (smooth scroll drifts off-target while neighbouring cards finish layout),
-      // then re-centre on the next frames once layout has settled.
-      const centerCard = () => card.scrollIntoView({ behavior: 'auto', block: 'center' });
-      centerCard();
+      // Position the card cleanly inside the visible area below sticky header + sub-tabs
+      // so the word title at the top of the card is never clipped behind the tab bar.
+      const alignCard = () => {
+        const tabContent = document.getElementById('passage-tab-content');
+        const tabStyle = tabContent ? window.getComputedStyle(tabContent) : null;
+        const isInternalScroll =
+          tabContent &&
+          tabStyle &&
+          (tabStyle.overflowY === 'auto' || tabStyle.overflowY === 'scroll') &&
+          tabContent.scrollHeight > tabContent.clientHeight + 2;
+
+        if (isInternalScroll) {
+          const containerRect = tabContent.getBoundingClientRect();
+          const cardRect = card.getBoundingClientRect();
+          const offsetInside = cardRect.top - containerRect.top + tabContent.scrollTop;
+          const usableH = tabContent.clientHeight - 24;
+          const extra =
+            cardRect.height <= usableH ? Math.floor((usableH - cardRect.height) / 2) : 0;
+          tabContent.scrollTo({
+            top: Math.max(0, offsetInside - 12 - extra),
+            behavior: 'auto',
+          });
+          return;
+        }
+
+        const headerEl = document.querySelector('.app-header');
+        const subTabsEl = document.getElementById('passage-sub-tabs');
+        const headerH =
+          headerEl && window.getComputedStyle(headerEl).display !== 'none'
+            ? headerEl.getBoundingClientRect().height
+            : 0;
+        const subTabsH =
+          subTabsEl && window.getComputedStyle(subTabsEl).position === 'sticky'
+            ? subTabsEl.getBoundingClientRect().height
+            : 0;
+
+        const topClearance = headerH + subTabsH + 14;
+        const bottomMargin = 16;
+        const usableHeight = Math.max(0, window.innerHeight - topClearance - bottomMargin);
+        const cardRect = card.getBoundingClientRect();
+        const cardDocTop = cardRect.top + window.scrollY;
+        const extra =
+          cardRect.height <= usableHeight
+            ? Math.floor((usableHeight - cardRect.height) / 2)
+            : 0;
+        window.scrollTo({
+          top: Math.max(0, cardDocTop - topClearance - extra),
+          behavior: 'auto',
+        });
+      };
+
+      alignCard();
       requestAnimationFrame(() => {
-        centerCard();
-        requestAnimationFrame(centerCard);
+        alignCard();
+        requestAnimationFrame(alignCard);
       });
       clearTimeout(jumpToVocabCard._timer);
       jumpToVocabCard._timer = setTimeout(() => {
@@ -2826,7 +2902,12 @@
       }
 
       const getCurrentMode = () => {
-        if (document.body.classList.contains('study-mode')) return 'study';
+        if (document.body.classList.contains('study-mode')) {
+          // Màn hình máy tính: chia trái/phải như desktop; điện thoại dọc: chia trên/dưới
+          return window.matchMedia('(min-width: 900px) and (orientation: landscape)').matches
+            ? 'desktop'
+            : 'study';
+        }
         if (window.matchMedia('(max-width: 1080px)').matches) return 'mobile';
         return 'desktop';
       };
@@ -2984,7 +3065,7 @@
     const errorEl = document.getElementById('app-error');
 
     try {
-      const res = await fetch('./data/db.json');
+      const res = await (window.__dbPromise || fetch('./data/db.json'));
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const db = await res.json();
 

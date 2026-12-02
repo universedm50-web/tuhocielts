@@ -32,6 +32,32 @@ function normalizeQNum(val) {
   return s.toUpperCase();
 }
 
+function canonicalWordKey(word) {
+  return String(word || '').toLowerCase().trim();
+}
+
+const POS_MAP = {
+  n: 'n.', noun: 'n.',
+  v: 'v.', verb: 'v.',
+  adj: 'adj.', adjective: 'adj.',
+  adv: 'adv.', adverb: 'adv.',
+  prep: 'prep.', preposition: 'prep.',
+  conj: 'conj.', conjunction: 'conj.',
+  pron: 'pron.', pronoun: 'pron.',
+  det: 'det.', determiner: 'det.',
+  num: 'num.', phrase: 'phr.',
+};
+
+function normalizePos(pos) {
+  const parts = String(pos || '')
+    .toLowerCase()
+    .split(/[\/,;]+/)
+    .map((s) => s.trim().replace(/\.$/, ''))
+    .filter(Boolean)
+    .map((s) => POS_MAP[s] || (s.endsWith('.') ? s : s + '.'));
+  return Array.from(new Set(parts)).join('/');
+}
+
 function uniqueMerge(arrA = [], arrB = []) {
   const seen = new Set();
   const result = [];
@@ -128,7 +154,9 @@ function buildDatabase() {
       const pos = (item.pos || '').trim();
       if (!word) continue;
 
-      const key = `${word.toLowerCase()}_${pos.toLowerCase()}`;
+      // Khóa theo TỪ (lemma) — gộp mọi biến thể pos (n. / n / noun ...) vào 1 thẻ duy nhất
+      const key = canonicalWordKey(word);
+      const normPos = normalizePos(pos);
       const occurrence = {
         passage_id: p.id,
         found_in: item.found_in || 'passage',
@@ -141,12 +169,13 @@ function buildDatabase() {
           type: 'vocab',
           word,
           ipa: item.ipa || '',
-          pos,
+          pos: normPos,
           cefr: (item.cefr || 'B2').toUpperCase(),
           topics: uniqueMerge([], item.topics),
           meaning_vi: item.meaning_vi || '',
           word_family: uniqueMerge([], item.word_family),
           occurrences: [occurrence],
+          _meaningByPos: new Map(normPos ? [[normPos, item.meaning_vi || '']] : []),
         });
       } else {
         const existing = vocabMap.get(key);
@@ -154,6 +183,15 @@ function buildDatabase() {
         existing.word_family = uniqueMerge(existing.word_family, item.word_family);
         if (!existing.ipa && item.ipa) existing.ipa = item.ipa;
         if (!existing.meaning_vi && item.meaning_vi) existing.meaning_vi = item.meaning_vi;
+        // Gộp pos khác loại (vd adj. + n.) và nghĩa tương ứng
+        if (normPos && !existing._meaningByPos.has(normPos)) {
+          existing._meaningByPos.set(normPos, item.meaning_vi || '');
+          existing.pos = uniqueMerge(existing.pos.split('/'), [normPos]).join('/');
+        }
+        // Giữ CEFR thấp nhất (phổ biến nhất) nếu các bài ghi khác nhau
+        const order = { B1: 1, B2: 2, C1: 3, C2: 4 };
+        const c = (item.cefr || 'B2').toUpperCase();
+        if ((order[c] || 9) < (order[existing.cefr] || 9)) existing.cefr = c;
         existing.occurrences.push(occurrence);
       }
     }
@@ -246,7 +284,10 @@ function buildDatabase() {
     });
   }
 
-  const vocab = Array.from(vocabMap.values()).sort((a, b) =>
+  const vocab = Array.from(vocabMap.values()).map((v) => {
+    delete v._meaningByPos;
+    return v;
+  }).sort((a, b) =>
     a.word.localeCompare(b.word, 'en', { sensitivity: 'base' })
   );
   const phrasal_verbs = Array.from(phrasalVerbMap.values()).sort((a, b) =>
@@ -281,7 +322,12 @@ function buildDatabase() {
     passages: passageSummaries,
   };
 
-  fs.writeFileSync(OUTPUT_FILE, JSON.stringify(db), 'utf8');
+  // Bỏ `context` của từng occurrence khỏi db.json (≈5MB); app tải context theo bài khi mở popup
+  fs.writeFileSync(
+    OUTPUT_FILE,
+    JSON.stringify(db, (k, v) => (k === 'context' ? undefined : v)),
+    'utf8'
+  );
 
   const sizeMB = (fs.statSync(OUTPUT_FILE).size / (1024 * 1024)).toFixed(2);
   console.log(`✓ Build thành công: data/db.json (${sizeMB} MB minified)`);

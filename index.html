@@ -6,7 +6,10 @@
   <title>IELTS Cambridge Knowledge Base</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- Bắt đầu tải dữ liệu ngay, song song với CSS/JS -->
+  <script>window.__dbPromise = fetch('./data/db.json');</script>
+  <!-- Font tải không chặn việc vẽ trang -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <link rel="stylesheet" href="./styles.css?v=23" />
 </head>
 <body>
@@ -352,7 +355,7 @@
 
           <div class="passage-actions-row">
             <button type="button" id="btn-study-mode" class="btn btn-study-mode hidden">
-              <span>📱 Chế độ làm bài</span>
+              <span>🖥️ Làm bài (toàn màn hình)</span>
             </button>
 
             <button type="button" id="btn-toggle-reader" class="btn btn-secondary hidden">
