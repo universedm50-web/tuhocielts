@@ -1097,7 +1097,17 @@
     }
 
     const filtered = getFilteredEntries();
-    summaryEl.textContent = `Hiển thị ${filtered.length} / ${state.allEntries.length} mục`;
+    let pvCount = 0;
+    for (let i = 0; i < filtered.length; i++) {
+      if (filtered[i].type === 'phrasal_verb') pvCount++;
+    }
+    const vocabCount = filtered.length - pvCount;
+    const fmt = (n) => n.toLocaleString('vi-VN');
+    summaryEl.innerHTML = `Kết quả lọc: <strong>${fmt(filtered.length)}</strong> / ${fmt(state.allEntries.length)} mục <span class="results-breakdown">(${fmt(vocabCount)} từ vựng • ${fmt(pvCount)} phrasal verbs)</span>`;
+    const panelCountEl = document.getElementById('filter-panel-count');
+    if (panelCountEl) {
+      panelCountEl.innerHTML = `<strong>${fmt(filtered.length)}</strong> kết quả <span class="results-breakdown">(${fmt(vocabCount)} từ • ${fmt(pvCount)} PV)</span>`;
+    }
 
     if (filtered.length === 0) {
       gridEl.innerHTML = '';
@@ -1318,7 +1328,9 @@
       `<option value="eq1">Đúng 1 bài (${exact[1]})</option>`,
     ];
 
-    for (let k = 2; k <= maxOcc; k++) {
+    const FREQ_STEPS = [2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15, 20, 30, 50, 75, 100, 150, 200];
+    for (const k of FREQ_STEPS) {
+      if (k > maxOcc) break;
       opts.push(`<option value="gte${k}">Từ ${k} bài trở lên (${gte[k]})</option>`);
     }
 

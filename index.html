@@ -11,7 +11,7 @@
   <!-- Font tải không chặn việc vẽ trang -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="./styles.css?v=25" />
+  <link rel="stylesheet" href="./styles.css?v=26" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -162,6 +162,7 @@
       <div id="filter-panel" class="filter-panel hidden" role="dialog" aria-label="Bộ lọc Kho Chủ đề">
         <div class="filter-panel-head">
           <span class="filter-panel-title">Bộ lọc</span>
+          <span id="filter-panel-count" class="filter-panel-count" aria-live="polite"></span>
           <button type="button" id="filter-panel-close" class="icon-close-btn" aria-label="Đóng bộ lọc">&times;</button>
         </div>
         <div id="filter-panel-body" class="filter-panel-body"></div>
@@ -456,7 +457,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=26" defer></script>
+  <script src="./app.js?v=27" defer></script>
 </body>
 </html>
 
