@@ -38,6 +38,7 @@
     db: null,
     allEntries: [], // merged vocab + phrasal verbs for Screen 1
     entriesByKey: new Map(), // O(1) lookup by `${type}|${key}`
+    passageEntryKeyMap: new Map(), // O(1) lookup `${type}|${passage_id}|${termLower}` -> sense key
     topicCounts: new Map(), // precomputed once at startup
     passagesById: new Map(),
     passagePromises: new Map(), // lazy-load cache for full passage JSON
@@ -427,6 +428,12 @@
 
   function canonicalCollocKey(phrase) {
     return String(phrase || '').toLowerCase().trim();
+  }
+
+  function resolveSenseKey(type, term, passageId) {
+    const base = String(term || '').toLowerCase().trim();
+    if (!passageId) return base;
+    return state.passageEntryKeyMap.get(`${type}|${passageId}|${base}`) || base;
   }
 
   function isEntryMastered(type, key) {
@@ -1187,9 +1194,13 @@
         if (!p || state.modalPassageId !== modalPid) return;
         const list = entry.type === 'phrasal_verb' ? p.phrasal_verbs : p.vocab;
         const needle = String(term || '').toLowerCase().trim();
-        const hit = (list || []).find(
+        const matches = (list || []).filter(
           (it) => String(it.word || it.phrase || '').toLowerCase().trim() === needle
         );
+        const targetMeaning = String(entry.meaning_vi || '').toLowerCase().trim();
+        const hit =
+          matches.find((it) => String(it.meaning_vi || '').toLowerCase().trim() === targetMeaning) ||
+          matches[0];
         occ.context = hit ? hit.context || '' : '';
         ctxEl.innerHTML = occ.context
           ? highlightTermInContext(occ.context, term)
@@ -2326,7 +2337,7 @@
         cefrBarHtml +
         `<div class="vocab-grid">${filteredVocab
         .map((item) => {
-          const key = canonicalVocabKey(item.word, item.pos);
+          const key = resolveSenseKey('vocab', item.word, passage.id);
           const mastered = isEntryMastered('vocab', key);
           const flagged = isEntryFlagged('vocab', key);
           const cefr = escapeHtml((item.cefr || 'B2').toUpperCase());
@@ -2430,7 +2441,7 @@
         cefrBarHtml +
         `<div class="vocab-grid">${filteredPvs
           .map((item) => {
-            const key = canonicalCollocKey(item.phrase);
+            const key = resolveSenseKey('phrasal_verb', item.phrase, passage.id);
             const mastered = isEntryMastered('phrasal_verb', key);
             const flagged = isEntryFlagged('phrasal_verb', key);
             const cefr = escapeHtml((item.cefr || 'B1').toUpperCase());
@@ -3467,7 +3478,7 @@
       const r = rawVocab[i];
       const word = r[0];
       vocab[i] = {
-        key: word.toLowerCase(),
+        key: r[8] || word.toLowerCase(),
         type: 'vocab',
         word,
         ipa: r[1] || '',
@@ -3486,7 +3497,7 @@
       const r = rawPv[i];
       const phrase = r[0];
       phrasal_verbs[i] = {
-        key: phrase.toLowerCase(),
+        key: r[5] || phrase.toLowerCase(),
         type: 'phrasal_verb',
         phrase,
         cefr: cefrDict[r[1]] || 'B1',
@@ -3535,6 +3546,18 @@
       state.allEntries = unpacked.allEntries;
 
       state.entriesByKey = new Map(state.allEntries.map((e) => [`${e.type}|${e.key}`, e]));
+      state.passageEntryKeyMap = new Map();
+      for (let i = 0; i < state.allEntries.length; i++) {
+        const e = state.allEntries[i];
+        const termLower = (e.word || e.phrase || '').toLowerCase().trim();
+        const occs = e.occurrences || [];
+        for (let j = 0; j < occs.length; j++) {
+          const mapKey = `${e.type}|${occs[j].passage_id}|${termLower}`;
+          if (!state.passageEntryKeyMap.has(mapKey)) {
+            state.passageEntryKeyMap.set(mapKey, e.key);
+          }
+        }
+      }
 
       state.topicCounts = new Map();
       FIXED_TOPICS.forEach((t) => state.topicCounts.set(t, 0));

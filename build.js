@@ -64,6 +64,109 @@ function normalizePos(pos) {
   return Array.from(new Set(parts)).join('/');
 }
 
+function primaryPos(pos) {
+  const norm = normalizePos(pos);
+  return norm.split('/')[0] || '';
+}
+
+const VI_STOP = new Set([
+  'một', 'cái', 'con', 'của', 'và', 'hoặc', 'hay', 'với', 'cho', 'từ', 'đến', 'tới',
+  'vào', 'ra', 'lên', 'xuống', 'lại', 'đi', 'về', 'bị', 'được', 'làm', 'có', 'là',
+  'trong', 'ngoài', 'trên', 'dưới', 'như', 'các', 'những', 'này', 'đó', 'ai', 'gì',
+  'người', 'vật', 'thứ', 'điều', 'sự', 'việc', 'tính', 'nên', 'thành', 'theo', 'cách',
+  'rất', 'nhiều', 'khác', 'nhau', 'mới', 'hơn', 'nhất', 'tự', 'thường', 'dùng', 'cụm',
+]);
+
+function normViMeaning(str) {
+  return String(str || '')
+    .toLowerCase()
+    .replace(/\btỉ\b/g, 'tỷ')
+    .replace(/\bkĩ\b/g, 'kỹ')
+    .replace(/\blĩ\b/g, 'lý')
+    .replace(/\bmĩ\b/g, 'mỹ')
+    .replace(/\bqũy\b/g, 'quỹ')
+    .replace(/["""''`]/g, '')
+    .trim();
+}
+
+function extractMeaningFeatures(meaningVi) {
+  const raw = normViMeaning(meaningVi);
+  const core = raw.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+  const clauses = core
+    .split(/[,;\/]+/)
+    .map((c) => c.trim().replace(/^(sự|việc)\s+/, '').trim())
+    .filter((c) => c.length >= 2);
+
+  const tokens = new Set();
+  for (const c of clauses) {
+    for (const tok of c.split(/\s+/)) {
+      const clean = tok.replace(
+        /[^a-zàáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/g,
+        ''
+      );
+      if (clean.length >= 2 && !VI_STOP.has(clean)) tokens.add(clean);
+    }
+  }
+  return { raw, core, clauses: new Set(clauses), tokens };
+}
+
+function isSameSense(featA, featB) {
+  if (!featA.core || !featB.core) return true;
+  if (featA.core === featB.core) return true;
+
+  // 1. Exact shared synonym clause
+  for (const c of featA.clauses) {
+    if (featB.clauses.has(c)) return true;
+  }
+
+  // 2. Clause containment or leading-verb match (e.g., "chiếm" vs "chiếm tỷ lệ", "đón" vs "đón ai bằng xe")
+  for (const ca of featA.clauses) {
+    for (const cb of featB.clauses) {
+      if (ca.length >= 6 && cb.length >= 6 && (ca.includes(cb) || cb.includes(ca))) {
+        return true;
+      }
+      if (ca.length >= 3 && cb.startsWith(`${ca} `)) return true;
+      if (cb.length >= 3 && ca.startsWith(`${cb} `)) return true;
+    }
+  }
+
+  // 3. Content-word overlap
+  if (featA.tokens.size > 0 && featB.tokens.size > 0) {
+    let overlap = 0;
+    for (const t of featA.tokens) {
+      if (featB.tokens.has(t)) overlap++;
+    }
+    const minSize = Math.min(featA.tokens.size, featB.tokens.size);
+    const unionSize = featA.tokens.size + featB.tokens.size - overlap;
+    if (overlap >= 2 && overlap / minSize >= 0.5) return true;
+    if (overlap >= 1 && minSize <= 2 && overlap / unionSize >= 0.4) return true;
+  }
+
+  return false;
+}
+
+// Compare against cluster seed (first representative item) to avoid multi-meaning bridge chaining
+function clusterItemsBySense(rawItems) {
+  const clusters = [];
+  for (const entry of rawItems) {
+    const feat = extractMeaningFeatures(entry.item.meaning_vi);
+    let target = null;
+    for (const cl of clusters) {
+      if (isSameSense(cl.seedFeat, feat)) {
+        target = cl;
+        break;
+      }
+    }
+    if (target) {
+      target.entries.push(entry);
+    } else {
+      clusters.push({ seedFeat: feat, entries: [entry] });
+    }
+  }
+  clusters.sort((a, b) => b.entries.length - a.entries.length);
+  return clusters;
+}
+
 function uniqueMerge(arrA = [], arrB = []) {
   const seen = new Set();
   const result = [];
@@ -135,101 +238,39 @@ function loadPassageFiles() {
 function buildDatabase() {
   const rawPassages = loadPassageFiles();
 
-  const vocabMap = new Map();
-  const phrasalVerbMap = new Map();
+  // Group raw occurrences by word/phrase first, then split by POS + distinct Vietnamese meaning
+  const rawVocabByWord = new Map();
+  const rawPvByPhrase = new Map();
   const paraphrases = [];
   const passages = [];
 
   for (const p of rawPassages) {
-    const passageMeta = {
-      passage_id: p.id,
-      book: p.book,
-      test: p.test,
-      skill: p.skill,
-      part: p.part,
-      title: p.title,
-    };
-
     const pVocab = Array.isArray(p.vocab) ? p.vocab : [];
     const pPhrasalVerbs = Array.isArray(p.phrasal_verbs) ? p.phrasal_verbs : [];
     const pParaphrases = Array.isArray(p.paraphrases) ? p.paraphrases : [];
 
-    // Process vocab
     for (const item of pVocab) {
       const word = (item.word || '').trim();
-      const pos = (item.pos || '').trim();
       if (!word) continue;
-
-      // Khóa theo TỪ (lemma) — gộp mọi biến thể pos (n. / n / noun ...) vào 1 thẻ duy nhất
-      const key = canonicalWordKey(word);
-      const normPos = normalizePos(pos);
-      const occurrence = {
+      const baseKey = canonicalWordKey(word);
+      if (!rawVocabByWord.has(baseKey)) rawVocabByWord.set(baseKey, []);
+      rawVocabByWord.get(baseKey).push({
         passage_id: p.id,
-        found_in: item.found_in || 'passage',
-        context: item.context || '',
-      };
-
-      if (!vocabMap.has(key)) {
-        vocabMap.set(key, {
-          key,
-          type: 'vocab',
-          word,
-          ipa: item.ipa || '',
-          pos: normPos,
-          cefr: (item.cefr || 'B2').toUpperCase(),
-          topics: uniqueMerge([], item.topics),
-          meaning_vi: item.meaning_vi || '',
-          word_family: uniqueMerge([], item.word_family),
-          occurrences: [occurrence],
-          _meaningByPos: new Map(normPos ? [[normPos, item.meaning_vi || '']] : []),
-        });
-      } else {
-        const existing = vocabMap.get(key);
-        existing.topics = uniqueMerge(existing.topics, item.topics);
-        existing.word_family = uniqueMerge(existing.word_family, item.word_family);
-        if (!existing.ipa && item.ipa) existing.ipa = item.ipa;
-        if (!existing.meaning_vi && item.meaning_vi) existing.meaning_vi = item.meaning_vi;
-        // Gộp pos khác loại (vd adj. + n.) và nghĩa tương ứng
-        if (normPos && !existing._meaningByPos.has(normPos)) {
-          existing._meaningByPos.set(normPos, item.meaning_vi || '');
-          existing.pos = uniqueMerge(existing.pos.split('/'), [normPos]).join('/');
-        }
-        // Giữ CEFR thấp nhất (phổ biến nhất) nếu các bài ghi khác nhau
-        const order = { B1: 1, B2: 2, C1: 3, C2: 4 };
-        const c = (item.cefr || 'B2').toUpperCase();
-        if ((order[c] || 9) < (order[existing.cefr] || 9)) existing.cefr = c;
-        existing.occurrences.push(occurrence);
-      }
+        item,
+        normPos: normalizePos(item.pos),
+        pPos: primaryPos(item.pos),
+      });
     }
 
-    // Process phrasal verbs
     for (const item of pPhrasalVerbs) {
       const phrase = (item.phrase || '').trim();
       if (!phrase) continue;
-
-      const key = phrase.toLowerCase();
-      const occurrence = {
+      const baseKey = phrase.toLowerCase();
+      if (!rawPvByPhrase.has(baseKey)) rawPvByPhrase.set(baseKey, []);
+      rawPvByPhrase.get(baseKey).push({
         passage_id: p.id,
-        found_in: item.found_in || 'passage',
-        context: item.context || '',
-      };
-
-      if (!phrasalVerbMap.has(key)) {
-        phrasalVerbMap.set(key, {
-          key,
-          type: 'phrasal_verb',
-          phrase,
-          cefr: (item.cefr || 'B1').toUpperCase(),
-          topics: uniqueMerge([], item.topics),
-          meaning_vi: item.meaning_vi || '',
-          occurrences: [occurrence],
-        });
-      } else {
-        const existing = phrasalVerbMap.get(key);
-        existing.topics = uniqueMerge(existing.topics, item.topics);
-        if (!existing.meaning_vi && item.meaning_vi) existing.meaning_vi = item.meaning_vi;
-        existing.occurrences.push(occurrence);
-      }
+        item,
+      });
     }
 
     // Process paraphrases
@@ -295,18 +336,110 @@ function buildDatabase() {
     const rA = cefrRank(a.cefr);
     const rB = cefrRank(b.cefr);
     if (rA !== rB) return rA - rB;
-    return (a.word || a.phrase || '').localeCompare(b.word || b.phrase || '', 'en', {
+    const cmp = (a.word || a.phrase || '').localeCompare(b.word || b.phrase || '', 'en', {
       sensitivity: 'base',
     });
+    if (cmp !== 0) return cmp;
+    return (b.occurrences ? b.occurrences.length : 0) - (a.occurrences ? a.occurrences.length : 0);
   };
 
-  const vocab = Array.from(vocabMap.values())
-    .map((v) => {
-      delete v._meaningByPos;
-      return v;
-    })
-    .sort(sortByCefrThenAlpha);
-  const phrasal_verbs = Array.from(phrasalVerbMap.values()).sort(sortByCefrThenAlpha);
+  // Build sense-separated vocab cards: split by primary POS first, then cluster by Vietnamese meaning
+  const vocab = [];
+  for (const [baseKey, allForWord] of rawVocabByWord.entries()) {
+    const byPos = new Map();
+    for (const rec of allForWord) {
+      const pk = rec.pPos || '';
+      if (!byPos.has(pk)) byPos.set(pk, []);
+      byPos.get(pk).push(rec);
+    }
+
+    const wordCards = [];
+    for (const posRecs of byPos.values()) {
+      const clusters = clusterItemsBySense(posRecs);
+      for (const cl of clusters) {
+        const first = cl.entries[0];
+        let bestCefr = (first.item.cefr || 'B2').toUpperCase();
+        let ipa = first.item.ipa || '';
+        let topics = [];
+        let wordFamily = [];
+        const occurrences = [];
+
+        for (const rec of cl.entries) {
+          topics = uniqueMerge(topics, rec.item.topics);
+          wordFamily = uniqueMerge(wordFamily, rec.item.word_family);
+          if (!ipa && rec.item.ipa) ipa = rec.item.ipa;
+          const c = (rec.item.cefr || 'B2').toUpperCase();
+          if (cefrRank(c) < cefrRank(bestCefr)) bestCefr = c;
+          occurrences.push({
+            passage_id: rec.passage_id,
+            found_in: rec.item.found_in || 'passage',
+            context: rec.item.context || '',
+          });
+        }
+
+        wordCards.push({
+          key: baseKey,
+          type: 'vocab',
+          word: (first.item.word || '').trim(),
+          ipa,
+          pos: first.pPos || first.normPos,
+          cefr: bestCefr,
+          topics,
+          meaning_vi: (first.item.meaning_vi || '').trim(),
+          word_family: wordFamily,
+          occurrences,
+        });
+      }
+    }
+
+    // Most frequent sense keeps classic `baseKey` (preserves user progress); secondary senses get `baseKey#2`, `#3`...
+    wordCards.sort((a, b) => b.occurrences.length - a.occurrences.length);
+    wordCards.forEach((card, idx) => {
+      if (idx > 0) card.key = `${baseKey}#${idx + 1}`;
+      vocab.push(card);
+    });
+  }
+  vocab.sort(sortByCefrThenAlpha);
+
+  // Build sense-separated phrasal verb cards: cluster by Vietnamese meaning
+  const phrasal_verbs = [];
+  for (const [baseKey, allForPhrase] of rawPvByPhrase.entries()) {
+    const clusters = clusterItemsBySense(allForPhrase);
+    const pvCards = clusters.map((cl) => {
+      const first = cl.entries[0];
+      let bestCefr = (first.item.cefr || 'B1').toUpperCase();
+      let topics = [];
+      const occurrences = [];
+
+      for (const rec of cl.entries) {
+        topics = uniqueMerge(topics, rec.item.topics);
+        const c = (rec.item.cefr || 'B1').toUpperCase();
+        if (cefrRank(c) < cefrRank(bestCefr)) bestCefr = c;
+        occurrences.push({
+          passage_id: rec.passage_id,
+          found_in: rec.item.found_in || 'passage',
+          context: rec.item.context || '',
+        });
+      }
+
+      return {
+        key: baseKey,
+        type: 'phrasal_verb',
+        phrase: (first.item.phrase || '').trim(),
+        cefr: bestCefr,
+        topics,
+        meaning_vi: (first.item.meaning_vi || '').trim(),
+        occurrences,
+      };
+    });
+
+    pvCards.sort((a, b) => b.occurrences.length - a.occurrences.length);
+    pvCards.forEach((card, idx) => {
+      if (idx > 0) card.key = `${baseKey}#${idx + 1}`;
+      phrasal_verbs.push(card);
+    });
+  }
+  phrasal_verbs.sort(sortByCefrThenAlpha);
 
   // Map passage_id -> integer index for compact encoding
   const passageIdToIdx = new Map();
@@ -336,25 +469,33 @@ function buildDatabase() {
     };
   });
 
-  // Compact tuple format (v2) removes ~65% redundant JSON keys/strings for fast initial load
-  const compactVocab = vocab.map((v) => [
-    v.word,
-    v.ipa,
-    v.pos,
-    cefrRank(v.cefr),
-    encodeTopics(v.topics),
-    v.meaning_vi,
-    v.word_family,
-    encodeOccs(v.occurrences),
-  ]);
+  // Compact tuple format (v2): append optional key only when multi-sense (key !== word.toLowerCase())
+  const compactVocab = vocab.map((v) => {
+    const row = [
+      v.word,
+      v.ipa,
+      v.pos,
+      cefrRank(v.cefr),
+      encodeTopics(v.topics),
+      v.meaning_vi,
+      v.word_family,
+      encodeOccs(v.occurrences),
+    ];
+    if (v.key !== v.word.toLowerCase()) row.push(v.key);
+    return row;
+  });
 
-  const compactPhrasalVerbs = phrasal_verbs.map((pv) => [
-    pv.phrase,
-    cefrRank(pv.cefr),
-    encodeTopics(pv.topics),
-    pv.meaning_vi,
-    encodeOccs(pv.occurrences),
-  ]);
+  const compactPhrasalVerbs = phrasal_verbs.map((pv) => {
+    const row = [
+      pv.phrase,
+      cefrRank(pv.cefr),
+      encodeTopics(pv.topics),
+      pv.meaning_vi,
+      encodeOccs(pv.occurrences),
+    ];
+    if (pv.key !== pv.phrase.toLowerCase()) row.push(pv.key);
+    return row;
+  });
 
   const compactParaphrases = paraphrases.map((para) => [
     passageIdToIdx.get(para.passage_id),
