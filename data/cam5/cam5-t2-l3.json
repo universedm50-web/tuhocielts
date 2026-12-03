@@ -109,9 +109,18 @@
       "ipa": "/æmˈbɪʃ.əs/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "đầy tham vọng, đặt mục tiêu cao",
-      "word_family": "ambition (n), ambitiously (adv)",
+      "word_family": [
+        "ambition (n.)",
+        "ambitiously (adv.)",
+        "ambitiousness (n.)",
+        "unambitious (adj.)",
+        "unambitiously (adv.)"
+      ],
       "found_in": "passage",
       "context": "In fact, I think we were too ambitious."
     },
@@ -120,9 +129,13 @@
       "ipa": "/əˈmaʊnt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "số lượng, khối lượng",
-      "word_family": "amount (v)",
+      "word_family": [
+        "amount (v.)"
+      ],
       "found_in": "question",
       "context": "listening to British students' language because of normal speed and large amount of slang"
     },
@@ -131,9 +144,17 @@
       "ipa": "/ˈæŋ.ɡəl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Media & Communication", "Technology & Innovation"],
+      "topics": [
+        "Media & Communication",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "góc quay, góc độ",
-      "word_family": "angular (adj)",
+      "word_family": [
+        "angle (v.)",
+        "angled (adj.)",
+        "angular (adj.)",
+        "angularity (n.)"
+      ],
       "found_in": "passage",
       "context": "I mean with angles and the focus and that kind of thing."
     },
@@ -142,9 +163,13 @@
       "ipa": "/ˈæs.pekt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "khía cạnh, mặt",
-      "word_family": "aspect (n)",
+      "word_family": [
+        "aspectual (adj.)"
+      ],
       "found_in": "passage",
       "context": "What was the most useful aspect of the project from the point of view of the English practice?"
     },
@@ -153,9 +178,16 @@
       "ipa": "/ˈben.ɪ.fɪt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "lợi ích",
-      "word_family": "benefit (v), beneficial (adj)",
+      "word_family": [
+        "benefit (v.)",
+        "beneficial (adj.)",
+        "beneficially (adv.)",
+        "beneficiary (n.)"
+      ],
       "found_in": "passage",
       "context": "Were there any other benefits?"
     },
@@ -164,9 +196,15 @@
       "ipa": "/tʃɑːns/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Society & Demographics"],
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics"
+      ],
       "meaning_vi": "cơ hội",
-      "word_family": "chancy (adj)",
+      "word_family": [
+        "chance (v.)",
+        "chancy (adj.)"
+      ],
       "found_in": "passage",
       "context": "Well, for me, it was a very good chance to get to know students who are on other courses."
     },
@@ -175,9 +213,21 @@
       "ipa": "/kəmˈpliːt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "hoàn thành",
-      "word_family": "completion (n), complete (adj), completely (adv)",
+      "word_family": [
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
       "found_in": "both",
       "context": "we didn't decide on dates when we'd complete each separate step of the project."
     },
@@ -186,9 +236,18 @@
       "ipa": "/ˈkɒm.prə.maɪz/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Work & Career", "Society & Demographics"],
+      "topics": [
+        "Work & Career",
+        "Society & Demographics"
+      ],
       "meaning_vi": "thỏa hiệp, nhượng bộ",
-      "word_family": "compromise (n), uncompromising (adj)",
+      "word_family": [
+        "compromise (n.)",
+        "compromised (adj.)",
+        "compromising (adj.)",
+        "uncompromising (adj.)",
+        "uncompromisingly (adv.)"
+      ],
       "found_in": "both",
       "context": "we had to find ways of cooperating, um, and compromising"
     },
@@ -197,9 +256,17 @@
       "ipa": "/ˈkɒn.tækt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Society & Demographics"],
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
       "meaning_vi": "sự liên lạc, mối quan hệ tiếp xúc",
-      "word_family": "contact (v)",
+      "word_family": [
+        "contact (v.)",
+        "contactable (adj.)",
+        "contactless (adj.)",
+        "non-contact (adj.)"
+      ],
       "found_in": "both",
       "context": "Do you think you'll maintain the contact now?"
     },
@@ -208,9 +275,26 @@
       "ipa": "/ˈkɒn.tent/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Media & Communication", "Education & Learning"],
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ],
       "meaning_vi": "nội dung",
-      "word_family": "contents (n)",
+      "word_family": [
+        "content (adj.)",
+        "content (v.)",
+        "contented (adj.)",
+        "contentedly (adv.)",
+        "contentment (n.)",
+        "discontent (n.)",
+        "discontent (v.)",
+        "discontented (adj.)",
+        "discontentment (n.)",
+        "contents (n.)",
+        "contain (v.)",
+        "container (n.)",
+        "containment (n.)"
+      ],
       "found_in": "passage",
       "context": "Next semester we will be doing another video project - with a different content, of course."
     },
@@ -219,9 +303,20 @@
       "ipa": "/kəʊˈɒp.ə.reɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Work & Career", "Education & Learning"],
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
       "meaning_vi": "hợp tác, phối hợp",
-      "word_family": "cooperation (n), cooperative (adj)",
+      "word_family": [
+        "cooperation (n.)",
+        "cooperative (adj.)",
+        "cooperative (n.)",
+        "cooperatively (adv.)",
+        "uncooperative (adj.)",
+        "uncooperatively (adv.)",
+        "non-cooperation (n.)"
+      ],
       "found_in": "both",
       "context": "we had to find ways of cooperating, um, and compromising"
     },
@@ -230,9 +325,13 @@
       "ipa": "/kɔːs/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "khóa học",
-      "word_family": "coursework (n)",
+      "word_family": [
+        "course (v.)"
+      ],
       "found_in": "both",
       "context": "it was a very good chance to get to know students who are on other courses"
     },
@@ -241,9 +340,21 @@
       "ipa": "/ˈdɪf.ər.ənt.li/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "theo cách khác",
-      "word_family": "different (adj), difference (n), differ (v)",
+      "word_family": [
+        "differ (v.)",
+        "difference (n.)",
+        "different (adj.)",
+        "differing (adj.)",
+        "differentiate (v.)",
+        "differentiation (n.)",
+        "indifference (n.)",
+        "indifferent (adj.)",
+        "indifferently (adv.)"
+      ],
       "found_in": "both",
       "context": "if you had to do it all over again, is there anything you'd do differently?"
     },
@@ -252,9 +363,15 @@
       "ipa": "/dɪˈskʌʃ.ən/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Media & Communication"],
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
       "meaning_vi": "cuộc thảo luận",
-      "word_family": "discuss (v)",
+      "word_family": [
+        "discuss (v.)",
+        "discussant (n.)"
+      ],
       "found_in": "passage",
       "context": "you will hear a discussion between a college tutor and two students"
     },
@@ -263,9 +380,14 @@
       "ipa": "/dɪʃ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Agriculture & Food", "Culture, Art & Language"],
+      "topics": [
+        "Agriculture & Food",
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "món ăn",
-      "word_family": "dish (n)",
+      "word_family": [
+        "dish (v.)"
+      ],
       "found_in": "passage",
       "context": "I can tell you they'll love trying Arab dishes."
     },
@@ -274,9 +396,24 @@
       "ipa": "/ˈed.ɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Media & Communication", "Technology & Innovation"],
+      "topics": [
+        "Media & Communication",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "biên tập, dựng phim",
-      "word_family": "editing (n), editor (n), edition (n), editorial (adj)",
+      "word_family": [
+        "edit (n.)",
+        "editing (n.)",
+        "edition (n.)",
+        "editor (n.)",
+        "editorship (n.)",
+        "editorial (adj.)",
+        "editorial (n.)",
+        "editorially (adv.)",
+        "editorialize (v.)",
+        "editorialise (v.)",
+        "unedited (adj.)"
+      ],
       "found_in": "both",
       "context": "I think when we were being shown how to edit the film, we had to follow the instructions."
     },
@@ -285,9 +422,16 @@
       "ipa": "/ˈef.ət/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "nỗ lực, cố gắng",
-      "word_family": "effortless (adj), effortlessly (adv)",
+      "word_family": [
+        "effortless (adj.)",
+        "effortlessly (adv.)",
+        "effortlessness (n.)"
+      ],
       "found_in": "question",
       "context": "make more effort to experiment with the camera"
     },
@@ -296,9 +440,18 @@
       "ipa": "/ɪnˈdʒɔɪ.mənt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Travel, Leisure & Sports", "Education & Learning"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Education & Learning"
+      ],
       "meaning_vi": "niềm vui, sự thích thú",
-      "word_family": "enjoy (v), enjoyable (adj)",
+      "word_family": [
+        "enjoy (v.)",
+        "enjoyable (adj.)",
+        "enjoyably (adv.)",
+        "unenjoyable (adj.)",
+        "unenjoyably (adv.)"
+      ],
       "found_in": "passage",
       "context": "Well, we've talked a little bit about enjoyment and about language practice."
     },
@@ -307,9 +460,18 @@
       "ipa": "/ɪkˈspɪə.ri.əns/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "trải nghiệm, kinh nghiệm",
-      "word_family": "experience (v), experienced (adj), inexperienced (adj)",
+      "word_family": [
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
       "found_in": "passage",
       "context": "where you reflect on the experience of doing the project."
     },
@@ -318,9 +480,18 @@
       "ipa": "/ɪkˈsper.ɪ.mənt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Education & Learning", "Media & Communication"],
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
       "meaning_vi": "thử nghiệm",
-      "word_family": "experiment (n), experimental (adj), experimentation (n)",
+      "word_family": [
+        "experiment (n.)",
+        "experimental (adj.)",
+        "experimentally (adv.)",
+        "experimentation (n.)",
+        "experimenter (n.)"
+      ],
       "found_in": "both",
       "context": "I think we should have tried to experiment more with the camera."
     },
@@ -329,9 +500,15 @@
       "ipa": "/ˈfiːd.bæk/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "phản hồi, nhận xét",
-      "word_family": "feedback (n)",
+      "word_family": [
+        "feed (n.)",
+        "feed (v.)"
+      ],
       "found_in": "passage",
       "context": "I'd like to use this tutorial as a feedback session where you reflect on the experience."
     },
@@ -340,9 +517,20 @@
       "ipa": "/fɪlm/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "quay phim",
-      "word_family": "film (n), filming (n), filmmaker (n)",
+      "word_family": [
+        "film (n.)",
+        "filmy (adj.)",
+        "filming (n.)",
+        "filmmaker (n.)",
+        "filmmaking (n.)",
+        "filmic (adj.)",
+        "microfilm (n.)",
+        "unfilmed (adj.)"
+      ],
       "found_in": "passage",
       "context": "When you're filming, you think that everything is going to be interesting."
     },
@@ -351,9 +539,15 @@
       "ipa": "/ˈfɜːst.li/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "trước hết, đầu tiên",
-      "word_family": "first (adj/adv)",
+      "word_family": [
+        "first (adj.)",
+        "first (adv.)",
+        "first (n.)"
+      ],
       "found_in": "passage",
       "context": "Yes, well, firstly I learned how to use a video camera."
     },
@@ -362,9 +556,18 @@
       "ipa": "/ˈfəʊ.kəs/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Media & Communication", "Technology & Innovation"],
+      "topics": [
+        "Media & Communication",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "tiêu điểm, độ lấy nét",
-      "word_family": "focus (v), focused (adj)",
+      "word_family": [
+        "focus (v.)",
+        "focal (adj.)",
+        "focused (adj.)",
+        "unfocused (adj.)",
+        "refocus (v.)"
+      ],
       "found_in": "passage",
       "context": "I mean with angles and the focus and that kind of thing."
     },
@@ -373,9 +576,28 @@
       "ipa": "/fɔːs/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "buộc phải, ép buộc",
-      "word_family": "force (n), forceful (adj)",
+      "word_family": [
+        "force (n.)",
+        "forced (adj.)",
+        "unforced (adj.)",
+        "forceful (adj.)",
+        "forcefully (adv.)",
+        "forcefulness (n.)",
+        "forcible (adj.)",
+        "forcibly (adv.)",
+        "enforce (v.)",
+        "enforceable (adj.)",
+        "unenforceable (adj.)",
+        "enforcement (n.)",
+        "enforcer (n.)",
+        "reinforce (v.)",
+        "reinforcement (n.)",
+        "reinforced (adj.)"
+      ],
       "found_in": "passage",
       "context": "I think they speak at natural speed, so it forces me to get used to it."
     },
@@ -384,9 +606,24 @@
       "ipa": "/ˈdʒen.ər.əl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "chung, tổng quát",
-      "word_family": "generally (adv), generalize (v)",
+      "word_family": [
+        "general (n.)",
+        "generalise (v.)",
+        "generalize (v.)",
+        "generalisation (n.)",
+        "generalization (n.)",
+        "generalised (adj.)",
+        "generalized (adj.)",
+        "generally (adv.)",
+        "generality (n.)",
+        "generalship (n.)",
+        "generalist (n.)",
+        "generalist (adj.)"
+      ],
       "found_in": "question",
       "context": "General usefulness: operating video camera"
     },
@@ -395,9 +632,15 @@
       "ipa": "/ɪmˈpɔː.təns/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "tầm quan trọng",
-      "word_family": "important (adj), importantly (adv)",
+      "word_family": [
+        "important (adj.)",
+        "importantly (adv.)",
+        "unimportant (adj.)"
+      ],
       "found_in": "question",
       "context": "the importance of editing"
     },
@@ -406,9 +649,18 @@
       "ipa": "/ˌɪn.ɪkˈspɪə.ri.ənst/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "thiếu kinh nghiệm",
-      "word_family": "inexperience (n), experienced (adj), experience (n)",
+      "word_family": [
+        "experience (n.)",
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperience (n.)",
+        "experiential (adj.)"
+      ],
       "found_in": "passage",
       "context": "We were inexperienced, and we didn't have a lot of time."
     },
@@ -417,9 +669,18 @@
       "ipa": "/ɪnˈstrʌk.ʃən/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "hướng dẫn, chỉ dẫn",
-      "word_family": "instruct (v), instructor (n), instructive (adj)",
+      "word_family": [
+        "instruct (v.)",
+        "instructional (adj.)",
+        "instructive (adj.)",
+        "instructively (adv.)",
+        "instructor (n.)",
+        "uninstructed (adj.)"
+      ],
       "found_in": "both",
       "context": "we had to follow the instructions, and that was very good practice for me."
     },
@@ -428,9 +689,18 @@
       "ipa": "/ɪnˈvaɪt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "mời",
-      "word_family": "invitation (n), inviting (adj)",
+      "word_family": [
+        "invite (n.)",
+        "invitation (n.)",
+        "inviting (adj.)",
+        "invitingly (adv.)",
+        "uninvited (adj.)",
+        "uninviting (adj.)"
+      ],
       "found_in": "passage",
       "context": "I've invited 3 of them to have dinner with me next week."
     },
@@ -439,9 +709,19 @@
       "ipa": "/meɪnˈteɪn/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Society & Demographics", "Media & Communication"],
+      "topics": [
+        "Society & Demographics",
+        "Media & Communication"
+      ],
       "meaning_vi": "duy trì, giữ vững",
-      "word_family": "maintenance (n)",
+      "word_family": [
+        "maintenance (n.)",
+        "maintainable (adj.)",
+        "unmaintainable (adj.)",
+        "maintained (adj.)",
+        "unmaintained (adj.)",
+        "maintainer (n.)"
+      ],
       "found_in": "passage",
       "context": "Do you think you'll maintain the contact now?"
     },
@@ -450,9 +730,17 @@
       "ipa": "/mɪˈsteɪk/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "sai lầm, lỗi",
-      "word_family": "mistake (v), mistaken (adj)",
+      "word_family": [
+        "mistake (v.)",
+        "mistaken (adj.)",
+        "mistakenly (adv.)",
+        "unmistakable (adj.)",
+        "unmistakably (adv.)"
+      ],
       "found_in": "passage",
       "context": "What mistakes do you think you, as a group that is, made?"
     },
@@ -461,9 +749,26 @@
       "ipa": "/ˈnætʃ.ər.əl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Culture, Art & Language"],
+      "topics": [
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "tự nhiên",
-      "word_family": "naturally (adv), nature (n)",
+      "word_family": [
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "nature (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
       "found_in": "passage",
       "context": "I think they speak at natural speed, so it forces me to get used to it."
     },
@@ -472,9 +777,27 @@
       "ipa": "/ˈnɔː.məl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Culture, Art & Language"],
+      "topics": [
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "bình thường",
-      "word_family": "normally (adv), normality (n)",
+      "word_family": [
+        "norm (n.)",
+        "normal (n.)",
+        "normally (adv.)",
+        "normality (n.)",
+        "normalcy (n.)",
+        "normalize (v.)",
+        "normalise (v.)",
+        "normalization (n.)",
+        "normalisation (n.)",
+        "normative (adj.)",
+        "normatively (adv.)",
+        "abnormal (adj.)",
+        "abnormally (adv.)",
+        "abnormality (n.)",
+        "subnormal (adj.)"
+      ],
       "found_in": "question",
       "context": "listening to British students' language because of normal speed"
     },
@@ -483,9 +806,24 @@
       "ipa": "/ˈɒp.ər.eɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Media & Communication"],
+      "topics": [
+        "Technology & Innovation",
+        "Media & Communication"
+      ],
       "meaning_vi": "vận hành, điều khiển (thiết bị)",
-      "word_family": "operation (n), operator (n), operational (adj)",
+      "word_family": [
+        "operation (n.)",
+        "operational (adj.)",
+        "operationally (adv.)",
+        "operative (adj.)",
+        "operative (n.)",
+        "operator (n.)",
+        "operable (adj.)",
+        "inoperable (adj.)",
+        "inoperative (adj.)",
+        "post-operative (adj.)",
+        "pre-operative (adj.)"
+      ],
       "found_in": "both",
       "context": "Is it the first time you've operated one like that?"
     },
@@ -494,9 +832,22 @@
       "ipa": "/ˌɒp.əˈtʃuː.nə.ti/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "cơ hội",
-      "word_family": "opportune (adj)",
+      "word_family": [
+        "opportune (adj.)",
+        "inopportune (adj.)",
+        "opportunely (adv.)",
+        "inopportunely (adv.)",
+        "opportunism (n.)",
+        "opportunist (n.)",
+        "opportunist (adj.)",
+        "opportunistic (adj.)",
+        "opportunistically (adv.)"
+      ],
       "found_in": "passage",
       "context": "you'll have an opportunity to put into practice what you've learned this time."
     },
@@ -505,9 +856,23 @@
       "ipa": "/pəˈsweɪd/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Work & Career"],
+      "topics": [
+        "Media & Communication",
+        "Work & Career"
+      ],
       "meaning_vi": "thuyết phục",
-      "word_family": "persuasion (n), persuasive (adj)",
+      "word_family": [
+        "persuasion (n.)",
+        "persuasive (adj.)",
+        "persuasively (adv.)",
+        "persuasiveness (n.)",
+        "persuadable (adj.)",
+        "persuader (n.)",
+        "unpersuaded (adj.)",
+        "unpersuasive (adj.)",
+        "dissuade (v.)",
+        "dissuasion (n.)"
+      ],
       "found_in": "both",
       "context": "sometimes persuading people when they don't agree with you."
     },
@@ -516,9 +881,20 @@
       "ipa": "/ˈprɒdʒ.ekt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "dự án, đồ án",
-      "word_family": "project (v)",
+      "word_family": [
+        "project (v.)",
+        "projected (adj.)",
+        "projection (n.)",
+        "projector (n.)",
+        "projectile (n.)",
+        "projectile (adj.)",
+        "projectionist (n.)"
+      ],
       "found_in": "both",
       "context": "reflect on the experience of doing the project."
     },
@@ -527,9 +903,15 @@
       "ipa": "/ˈkwɒl.ə.ti/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Work & Career"],
+      "topics": [
+        "Media & Communication",
+        "Work & Career"
+      ],
       "meaning_vi": "chất lượng",
-      "word_family": "qualitative (adj)",
+      "word_family": [
+        "qualitative (adj.)",
+        "qualitatively (adv.)"
+      ],
       "found_in": "passage",
       "context": "Next time I would make a shorter one, and try to get the quality better."
     },
@@ -538,9 +920,18 @@
       "ipa": "/rɪˈflekt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "suy ngẫm, nhìn lại",
-      "word_family": "reflection (n), reflective (adj)",
+      "word_family": [
+        "reflection (n.)",
+        "reflective (adj.)",
+        "reflectively (adv.)",
+        "reflectiveness (n.)",
+        "reflector (n.)",
+        "unreflective (adj.)"
+      ],
       "found_in": "passage",
       "context": "a feedback session where you reflect on the experience of doing the project."
     },
@@ -549,9 +940,16 @@
       "ipa": "/rɪˈzʌlt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "kết quả",
-      "word_family": "result (v), resultant (adj)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
       "found_in": "passage",
       "context": "Well, the results were very good."
     },
@@ -560,9 +958,11 @@
       "ipa": "/sɪˈmes.tər/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "học kỳ",
-      "word_family": "semester (n)",
+      "word_family": [],
       "found_in": "passage",
       "context": "Next semester we will be doing another video project."
     },
@@ -571,9 +971,26 @@
       "ipa": "/ˈsep.ər.ət/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "riêng biệt, tách rời",
-      "word_family": "separate (v), separation (n), separately (adv)",
+      "word_family": [
+        "separate (v.)",
+        "separated (adj.)",
+        "separately (adv.)",
+        "separateness (n.)",
+        "separation (n.)",
+        "separatist (adj.)",
+        "separatist (n.)",
+        "separatism (n.)",
+        "separator (n.)",
+        "separable (adj.)",
+        "inseparable (adj.)",
+        "inseparably (adv.)",
+        "inseparability (n.)"
+      ],
       "found_in": "passage",
       "context": "we didn't decide on dates when we'd complete each separate step of the project."
     },
@@ -582,9 +999,13 @@
       "ipa": "/ˈseʃ.ən/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "buổi học, phiên họp",
-      "word_family": "session (n)",
+      "word_family": [
+        "sessional (adj.)"
+      ],
       "found_in": "passage",
       "context": "I'd like to use this tutorial as a feedback session."
     },
@@ -593,9 +1014,14 @@
       "ipa": "/slæŋ/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Culture, Art & Language", "Media & Communication"],
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication"
+      ],
       "meaning_vi": "tiếng lóng",
-      "word_family": "slangy (adj)",
+      "word_family": [
+        "slangy (adj.)"
+      ],
       "found_in": "both",
       "context": "they use a lot of slang."
     },
@@ -604,9 +1030,18 @@
       "ipa": "/spiːd/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Culture, Art & Language"],
+      "topics": [
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "tốc độ",
-      "word_family": "speed (v), speedy (adj)",
+      "word_family": [
+        "speed (v.)",
+        "speedy (adj.)",
+        "speedily (adv.)",
+        "speediness (n.)",
+        "speeding (n.)",
+        "speedometer (n.)"
+      ],
       "found_in": "both",
       "context": "I think they speak at natural speed."
     },
@@ -615,9 +1050,23 @@
       "ipa": "/steɪdʒ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "giai đoạn, bước",
-      "word_family": "stage (v)",
+      "word_family": [
+        "stage (v.)",
+        "staged (adj.)",
+        "unstaged (adj.)",
+        "staging (n.)",
+        "backstage (adj.)",
+        "backstage (adv.)",
+        "onstage (adj.)",
+        "onstage (adv.)",
+        "offstage (adj.)",
+        "offstage (adv.)"
+      ],
       "found_in": "question",
       "context": "decide when to complete each stage at the beginning"
     },
@@ -626,9 +1075,19 @@
       "ipa": "/step/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "bước (trong quy trình)",
-      "word_family": "step (v)",
+      "word_family": [
+        "step (v.)",
+        "misstep (n.)",
+        "misstep (v.)",
+        "overstep (v.)",
+        "sidestep (v.)",
+        "sidestep (n.)"
+      ],
       "found_in": "passage",
       "context": "when we'd complete each separate step of the project."
     },
@@ -637,9 +1096,18 @@
       "ipa": "/ˈtek.nɪ.kəl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Culture, Art & Language"],
+      "topics": [
+        "Technology & Innovation",
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "thuộc kỹ thuật, chuyên ngành",
-      "word_family": "technically (adv), technician (n), technique (n)",
+      "word_family": [
+        "technicality (n.)",
+        "technically (adv.)",
+        "technician (n.)",
+        "technique (n.)",
+        "nontechnical (adj.)"
+      ],
       "found_in": "both",
       "context": "I also learned some technical words that I hadn't heard before."
     },
@@ -648,9 +1116,18 @@
       "ipa": "/ˈtʃuː.tər/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "giảng viên hướng dẫn, gia sư",
-      "word_family": "tutor (v), tutorial (n), tuition (n)",
+      "word_family": [
+        "tutor (v.)",
+        "tuition (n.)",
+        "tutorial (n.)",
+        "tutorial (adj.)",
+        "tutoring (n.)",
+        "tutorship (n.)"
+      ],
       "found_in": "passage",
       "context": "you will hear a discussion between a college tutor and two students."
     },
@@ -659,9 +1136,17 @@
       "ipa": "/tʃuːˈtɔː.ri.əl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "buổi hướng dẫn học thuật nhóm nhỏ",
-      "word_family": "tutor (n/v)",
+      "word_family": [
+        "tutorial (adj.)",
+        "tutor (n.)",
+        "tutor (v.)",
+        "tutoring (n.)",
+        "tuition (n.)"
+      ],
       "found_in": "passage",
       "context": "I'd like to use this tutorial as a feedback session."
     },
@@ -670,9 +1155,30 @@
       "ipa": "/ˈjuːs.fəl.nəs/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "tính hữu ích",
-      "word_family": "useful (adj), use (v/n), useless (adj)",
+      "word_family": [
+        "use (v.)",
+        "use (n.)",
+        "useful (adj.)",
+        "usefully (adv.)",
+        "useless (adj.)",
+        "uselessly (adv.)",
+        "uselessness (n.)",
+        "usable (adj.)",
+        "unusable (adj.)",
+        "usability (n.)",
+        "usage (n.)",
+        "user (n.)",
+        "used (adj.)",
+        "unused (adj.)",
+        "reuse (v.)",
+        "reusable (adj.)",
+        "misuse (v.)",
+        "misuse (n.)"
+      ],
       "found_in": "question",
       "context": "General usefulness: operating video camera"
     },
@@ -681,9 +1187,25 @@
       "ipa": "/vjuː/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Society & Demographics"],
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
       "meaning_vi": "quan điểm, góc nhìn",
-      "word_family": "view (v), viewpoint (n)",
+      "word_family": [
+        "view (v.)",
+        "viewer (n.)",
+        "viewing (n.)",
+        "viewpoint (n.)",
+        "viewable (adj.)",
+        "viewless (adj.)",
+        "review (n.)",
+        "review (v.)",
+        "reviewer (n.)",
+        "preview (n.)",
+        "preview (v.)",
+        "overview (n.)"
+      ],
       "found_in": "both",
       "context": "persuading people who have different views"
     },
@@ -692,9 +1214,12 @@
       "ipa": "/vəˈkæb.jə.lər.i/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Culture, Art & Language", "Education & Learning"],
+      "topics": [
+        "Culture, Art & Language",
+        "Education & Learning"
+      ],
       "meaning_vi": "từ vựng",
-      "word_family": "vocabulary (n)",
+      "word_family": [],
       "found_in": "question",
       "context": "learning technical vocabulary"
     },
@@ -703,9 +1228,20 @@
       "ipa": "/ˈwʌn.dər/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "tự hỏi, muốn biết",
-      "word_family": "wonder (n), wonderful (adj)",
+      "word_family": [
+        "wonder (n.)",
+        "wonderful (adj.)",
+        "wonderfully (adv.)",
+        "wondering (adj.)",
+        "wonderingly (adv.)",
+        "wonderment (n.)",
+        "wondrous (adj.)",
+        "wondrously (adv.)"
+      ],
       "found_in": "passage",
       "context": "So, Cristina, I was wondering what you enjoyed most about making the video?"
     }
@@ -714,7 +1250,9 @@
     {
       "phrase": "get out of",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "thu được lợi ích/giá trị từ việc gì",
       "found_in": "passage",
       "context": "You did really well, and I hope that you got a lot out of it."
@@ -722,7 +1260,9 @@
     {
       "phrase": "reflect on",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "suy ngẫm, nhìn lại điều gì",
       "found_in": "passage",
       "context": "I'd like to use this tutorial as a feedback session where you reflect on the experience of doing the project."
@@ -730,7 +1270,9 @@
     {
       "phrase": "get to know",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "làm quen, tìm hiểu ai đó",
       "found_in": "passage",
       "context": "Well, for me, it was a very good chance to get to know students who are on other courses."
@@ -738,7 +1280,9 @@
     {
       "phrase": "have to do with",
       "cefr": "B2",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "có liên quan, giao tiếp với",
       "found_in": "passage",
       "context": "we don't usually have much to do with the rest of the college."
@@ -746,7 +1290,10 @@
     {
       "phrase": "get used to",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Culture, Art & Language"],
+      "topics": [
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "làm quen dần với",
       "found_in": "passage",
       "context": "I think they speak at natural speed, so it forces me to get used to it."
@@ -754,7 +1301,9 @@
     {
       "phrase": "agree with",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "đồng ý với ai/điều gì",
       "found_in": "passage",
       "context": "sometimes persuading people when they don't agree with you."
@@ -762,7 +1311,10 @@
     {
       "phrase": "do over",
       "cefr": "B2",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "làm lại từ đầu",
       "found_in": "passage",
       "context": "if you had to do it all over again, is there anything you'd do differently?"
@@ -770,7 +1322,10 @@
     {
       "phrase": "decide on",
       "cefr": "B1",
-      "topics": ["Work & Career", "Education & Learning"],
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
       "meaning_vi": "quyết định chọn",
       "found_in": "passage",
       "context": "we didn't decide on dates when we'd complete each separate step of the project."
@@ -778,7 +1333,10 @@
     {
       "phrase": "experiment with",
       "cefr": "B2",
-      "topics": ["Media & Communication", "Education & Learning"],
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ],
       "meaning_vi": "thử nghiệm với",
       "found_in": "both",
       "context": "I think we should have tried to experiment more with the camera."
@@ -786,7 +1344,10 @@
     {
       "phrase": "put into practice",
       "cefr": "B2",
-      "topics": ["Education & Learning", "Work & Career"],
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
       "meaning_vi": "áp dụng vào thực tế",
       "found_in": "passage",
       "context": "you'll have an opportunity to put into practice what you've learned this time."
@@ -797,61 +1358,91 @@
       "question_num": "Q21",
       "in_question": "going to a British [home]",
       "in_passage": "I also enjoyed visiting one of the British students we filmed. I'd never been inside a British home before.",
-      "topics": ["Culture, Art & Language", "Society & Demographics"]
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics"
+      ]
     },
     {
       "question_num": "Q22",
       "in_question": "has asked some to [have dinner] with him",
       "in_passage": "I've invited 3 of them to have dinner with me next week.",
-      "topics": ["Society & Demographics", "Agriculture & Food"]
+      "topics": [
+        "Society & Demographics",
+        "Agriculture & Food"
+      ]
     },
     {
       "question_num": "Q23",
       "in_question": "learning [technical] vocabulary",
       "in_passage": "I also learned some technical words that I hadn't heard before.",
-      "topics": ["Culture, Art & Language", "Technology & Innovation"]
+      "topics": [
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ]
     },
     {
       "question_num": "Q24",
       "in_question": "normal speed; large amount of [slang]",
       "in_passage": "I think they speak at natural speed, so it forces me to get used to it, and they use a lot of slang.",
-      "topics": ["Culture, Art & Language", "Education & Learning"]
+      "topics": [
+        "Culture, Art & Language",
+        "Education & Learning"
+      ]
     },
     {
       "question_num": "Q25",
       "in_question": "working with other people: learning about [cooperating], compromising",
       "in_passage": "we had to find ways of cooperating, um, and compromising",
-      "topics": ["Work & Career", "Education & Learning"]
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ]
     },
     {
       "question_num": "Q26",
       "in_question": "[persuading] people who have different views",
       "in_passage": "sometimes persuading people when they don't agree with you.",
-      "topics": ["Media & Communication", "Work & Career"]
+      "topics": [
+        "Media & Communication",
+        "Work & Career"
+      ]
     },
     {
       "question_num": "Q27",
       "in_question": "the importance of [editing]",
       "in_passage": "I think I learned a lot about how important editing is.",
-      "topics": ["Media & Communication", "Education & Learning"]
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ]
     },
     {
       "question_num": "Q28",
       "in_question": "decide when to [complete] each stage at the beginning",
       "in_passage": "we didn't decide on dates when we'd complete each separate step of the project. And we should have agreed about that in the beginning",
-      "topics": ["Education & Learning", "Work & Career"]
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ]
     },
     {
       "question_num": "Q29",
       "in_question": "make more effort to [experiment] with the camera",
       "in_passage": "I think we should have tried to experiment more with the camera.",
-      "topics": ["Media & Communication", "Technology & Innovation"]
+      "topics": [
+        "Media & Communication",
+        "Technology & Innovation"
+      ]
     },
     {
       "question_num": "Q30",
       "in_question": "don't make the film too [long]",
       "in_passage": "we tried to do too much, to make a long film. Hmm. Next time I would make a shorter one",
-      "topics": ["Media & Communication", "Education & Learning"]
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ]
     }
   ]
 }

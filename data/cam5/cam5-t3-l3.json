@@ -135,7 +135,12 @@
         "Media & Communication"
       ],
       "meaning_vi": "thực ra, trên thực tế",
-      "word_family": "actual (adj), actuality (n)",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
       "found_in": "passage",
       "context": "Yes, I thought all the handouts were good, actually, and some were great with website addresses and everything."
     },
@@ -148,7 +153,21 @@
         "Society & Demographics"
       ],
       "meaning_vi": "rất lâu (dạng số nhiều: ages)",
-      "word_family": "aged (adj), ageing (n)",
+      "word_family": [
+        "age (v.)",
+        "aged (adj.)",
+        "ageing (adj.)",
+        "ageing (n.)",
+        "aging (adj.)",
+        "aging (n.)",
+        "ageless (adj.)",
+        "agelessness (n.)",
+        "underage (adj.)",
+        "overage (adj.)",
+        "ageism (n.)",
+        "ageist (adj.)",
+        "ageist (n.)"
+      ],
       "found_in": "passage",
       "context": "Yeah, and not enough computers, you have to wait ages to get one."
     },
@@ -161,7 +180,18 @@
         "Media & Communication"
       ],
       "meaning_vi": "đồng ý, tán thành",
-      "word_family": "agreement (n), agreeable (adj), disagree (v)",
+      "word_family": [
+        "agreeable (adj.)",
+        "agreeably (adv.)",
+        "agreeableness (n.)",
+        "disagreeable (adj.)",
+        "disagreeably (adv.)",
+        "disagreeableness (n.)",
+        "agreement (n.)",
+        "disagree (v.)",
+        "disagreement (n.)",
+        "agreed (adj.)"
+      ],
       "found_in": "passage",
       "context": "Oh, yes, I'd agree."
     },
@@ -174,7 +204,9 @@
         "Education & Learning"
       ],
       "meaning_vi": "khía cạnh, mặt",
-      "word_family": "aspectual (adj)",
+      "word_family": [
+        "aspectual (adj.)"
+      ],
       "found_in": "both",
       "context": "Please give your comments on the following aspects of the course."
     },
@@ -188,7 +220,16 @@
         "Work & Career"
       ],
       "meaning_vi": "bài tập được giao, nhiệm vụ",
-      "word_family": "assign (v), assignee (n)",
+      "word_family": [
+        "assign (v.)",
+        "assigned (adj.)",
+        "unassigned (adj.)",
+        "assignable (adj.)",
+        "assignee (n.)",
+        "assignor (n.)",
+        "reassign (v.)",
+        "reassignment (n.)"
+      ],
       "found_in": "passage",
       "context": "It's hard to say until we got our written assignments back."
     },
@@ -202,7 +243,13 @@
         "Business & Economy"
       ],
       "meaning_vi": "có sẵn, sẵn dùng",
-      "word_family": "availability (n), unavailable (adj)",
+      "word_family": [
+        "avail (v.)",
+        "avail (n.)",
+        "availability (n.)",
+        "unavailable (adj.)",
+        "unavailability (n.)"
+      ],
       "found_in": "question",
       "context": "not enough copies of key texts available"
     },
@@ -215,7 +262,15 @@
         "Education & Learning"
       ],
       "meaning_vi": "cân bằng, đồng đều",
-      "word_family": "balance (n, v), unbalanced (adj)",
+      "word_family": [
+        "balance (n.)",
+        "balance (v.)",
+        "unbalanced (adj.)",
+        "imbalance (n.)",
+        "imbalanced (adj.)",
+        "rebalance (v.)",
+        "rebalance (n.)"
+      ],
       "found_in": "question",
       "context": "too much work in second half of the course - could be more evenly balanced"
     },
@@ -228,7 +283,9 @@
         "Media & Communication"
       ],
       "meaning_vi": "phần, một chút",
-      "word_family": "bitty (adj)",
+      "word_family": [
+        "bitty (adj.)"
+      ],
       "found_in": "passage",
       "context": "Right, that was the easy bit."
     },
@@ -241,7 +298,18 @@
         "Education & Learning"
       ],
       "meaning_vi": "một cách cẩn thận",
-      "word_family": "care (n, v), careful (adj), careless (adj)",
+      "word_family": [
+        "care (n.)",
+        "care (v.)",
+        "careful (adj.)",
+        "carefulness (n.)",
+        "careless (adj.)",
+        "carelessly (adv.)",
+        "carelessness (n.)",
+        "caring (adj.)",
+        "uncaring (adj.)",
+        "carer (n.)"
+      ],
       "found_in": "passage",
       "context": "Now listen carefully and answer questions 21 to 27."
     },
@@ -255,7 +323,14 @@
         "Media & Communication"
       ],
       "meaning_vi": "sự rõ ràng, mạch lạc",
-      "word_family": "clear (adj), clarify (v), clearly (adv)",
+      "word_family": [
+        "clarify (v.)",
+        "clarification (n.)",
+        "clear (adj.)",
+        "clear (v.)",
+        "clearly (adv.)",
+        "clearness (n.)"
+      ],
       "found_in": "passage",
       "context": "We knew the criteria, so we knew we had to think about clarity, organization, and so on."
     },
@@ -269,7 +344,20 @@
         "Technology & Innovation"
       ],
       "meaning_vi": "mã số, mật mã",
-      "word_family": "code (v), coding (n), encode (v)",
+      "word_family": [
+        "code (v.)",
+        "coded (adj.)",
+        "coder (n.)",
+        "codification (n.)",
+        "codify (v.)",
+        "coding (n.)",
+        "decode (v.)",
+        "decoder (n.)",
+        "decoding (n.)",
+        "encode (v.)",
+        "encoder (n.)",
+        "encoding (n.)"
+      ],
       "found_in": "both",
       "context": "Communication in business, I do know that, but what's the code?"
     },
@@ -283,7 +371,12 @@
         "Media & Communication"
       ],
       "meaning_vi": "nhận xét, bình luận",
-      "word_family": "comment (v), commentary (n), commentator (n)",
+      "word_family": [
+        "comment (v.)",
+        "commentary (n.)",
+        "commentate (v.)",
+        "commentator (n.)"
+      ],
       "found_in": "both",
       "context": "Please give your comments on the following aspects of the course."
     },
@@ -297,7 +390,16 @@
         "Business & Economy"
       ],
       "meaning_vi": "giao tiếp, truyền thông",
-      "word_family": "communicate (v), communicative (adj), communicator (n)",
+      "word_family": [
+        "communicable (adj.)",
+        "communicate (v.)",
+        "communicative (adj.)",
+        "communicatively (adv.)",
+        "communicator (n.)",
+        "miscommunicate (v.)",
+        "miscommunication (n.)",
+        "uncommunicative (adj.)"
+      ],
       "found_in": "both",
       "context": "Uh, it's communication in business."
     },
@@ -310,7 +412,16 @@
         "Education & Learning"
       ],
       "meaning_vi": "hoàn thành, điền đầy đủ",
-      "word_family": "complete (adj), completion (n), completely (adv)",
+      "word_family": [
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
       "found_in": "question",
       "context": "Complete the notes below."
     },
@@ -323,7 +434,12 @@
         "Education & Learning"
       ],
       "meaning_vi": "bản sao, cuốn sách (trong thư viện)",
-      "word_family": "copy (v), copyright (n)",
+      "word_family": [
+        "copy (v.)",
+        "copier (n.)",
+        "copyist (n.)",
+        "uncopied (adj.)"
+      ],
       "found_in": "both",
       "context": "There just weren't enough copies on reserve in the library."
     },
@@ -336,7 +452,7 @@
         "Education & Learning"
       ],
       "meaning_vi": "tiêu chí, tiêu chuẩn đánh giá (số nhiều: criteria)",
-      "word_family": "criteria (n, pl)",
+      "word_family": [],
       "found_in": "both",
       "context": "And I don't see why they can't let us know the criteria they use for marking."
     },
@@ -349,7 +465,20 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "cực kỳ, rất (khẩu ngữ)",
-      "word_family": "deadly (adj, adv)",
+      "word_family": [
+        "dead (adj.)",
+        "dead (n.)",
+        "deadly (adj.)",
+        "deadly (adv.)",
+        "deaden (v.)",
+        "deadness (n.)",
+        "death (n.)",
+        "deathly (adj.)",
+        "deathly (adv.)",
+        "die (v.)",
+        "undead (adj.)",
+        "undead (n.)"
+      ],
       "found_in": "passage",
       "context": "I mean at the beginning, it seemed dead easy."
     },
@@ -363,7 +492,16 @@
         "Media & Communication"
       ],
       "meaning_vi": "cách truyền đạt, phương pháp giảng dạy",
-      "word_family": "deliver (v), deliverable (n)",
+      "word_family": [
+        "deliver (v.)",
+        "deliverable (adj.)",
+        "deliverable (n.)",
+        "deliverance (n.)",
+        "deliverer (n.)",
+        "undelivered (adj.)",
+        "redeliver (v.)",
+        "redelivery (n.)"
+      ],
       "found_in": "both",
       "context": "OK, now course delivery. Does that mean teaching?"
     },
@@ -377,7 +515,10 @@
         "Media & Communication"
       ],
       "meaning_vi": "thảo luận, bàn bạc",
-      "word_family": "discussion (n), discussant (n)",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
       "found_in": "passage",
       "context": "Section 3, you will hear two friends discussing a course they have just done."
     },
@@ -391,7 +532,10 @@
         "Media & Communication"
       ],
       "meaning_vi": "cuộc thảo luận",
-      "word_family": "discuss (v)",
+      "word_family": [
+        "discuss (v.)",
+        "discussant (n.)"
+      ],
       "found_in": "both",
       "context": "I don't mean we shouldn't have group discussions, just that they shouldn't go on too long."
     },
@@ -405,7 +549,12 @@
         "Technology & Innovation"
       ],
       "meaning_vi": "trang thiết bị",
-      "word_family": "equip (v), equipped (adj)",
+      "word_family": [
+        "equip (v.)",
+        "equipped (adj.)",
+        "unequipped (adj.)",
+        "well-equipped (adj.)"
+      ],
       "found_in": "both",
       "context": "Now on to materials and equipment."
     },
@@ -418,7 +567,10 @@
         "Education & Learning"
       ],
       "meaning_vi": "bài tiểu luận",
-      "word_family": "essayist (n)",
+      "word_family": [
+        "essay (v.)",
+        "essayist (n.)"
+      ],
       "found_in": "passage",
       "context": "we got a whole load of work, reading to do and essays and things."
     },
@@ -431,7 +583,13 @@
         "Education & Learning"
       ],
       "meaning_vi": "đánh giá, chấm điểm",
-      "word_family": "evaluation (n), evaluative (adj), evaluator (n)",
+      "word_family": [
+        "evaluation (n.)",
+        "evaluative (adj.)",
+        "evaluator (n.)",
+        "re-evaluate (v.)",
+        "re-evaluation (n.)"
+      ],
       "found_in": "passage",
       "context": "And I like the way we knew what it would be evaluated on."
     },
@@ -444,7 +602,13 @@
         "Education & Learning"
       ],
       "meaning_vi": "sự đánh giá",
-      "word_family": "evaluate (v), evaluative (adj)",
+      "word_family": [
+        "evaluate (v.)",
+        "evaluative (adj.)",
+        "evaluator (n.)",
+        "re-evaluate (v.)",
+        "re-evaluation (n.)"
+      ],
       "found_in": "both",
       "context": "OK, testing and evaluation."
     },
@@ -457,7 +621,15 @@
         "Education & Learning"
       ],
       "meaning_vi": "đều đặn, cân đối",
-      "word_family": "evenly (adv), uneven (adj), evenness (n)",
+      "word_family": [
+        "even (v.)",
+        "even (adv.)",
+        "evenly (adv.)",
+        "evenness (n.)",
+        "uneven (adj.)",
+        "unevenly (adv.)",
+        "unevenness (n.)"
+      ],
       "found_in": "passage",
       "context": "Yeah, it'd be better if it was more even."
     },
@@ -470,7 +642,14 @@
         "Education & Learning"
       ],
       "meaning_vi": "một cách đồng đều",
-      "word_family": "even (adj), unevenly (adv)",
+      "word_family": [
+        "even (adj.)",
+        "even (v.)",
+        "evenness (n.)",
+        "uneven (adj.)",
+        "unevenly (adv.)",
+        "unevenness (n.)"
+      ],
       "found_in": "question",
       "context": "could be more evenly balanced"
     },
@@ -483,7 +662,11 @@
         "Education & Learning"
       ],
       "meaning_vi": "xuất sắc, tuyệt vời",
-      "word_family": "excellence (n), excel (v), excellently (adv)",
+      "word_family": [
+        "excel (v.)",
+        "excellence (n.)",
+        "excellently (adv.)"
+      ],
       "found_in": "both",
       "context": "I thought student support was excellent."
     },
@@ -496,7 +679,15 @@
         "Education & Learning"
       ],
       "meaning_vi": "kết quả trượt, không đạt",
-      "word_family": "fail (v), failure (n), failing (n)",
+      "word_family": [
+        "fail (v.)",
+        "failing (n.)",
+        "failing (adj.)",
+        "failing (prep.)",
+        "failure (n.)",
+        "unfailing (adj.)",
+        "unfailingly (adv.)"
+      ],
       "found_in": "passage",
       "context": "What makes a pass or a fail?"
     },
@@ -510,7 +701,10 @@
         "Media & Communication"
       ],
       "meaning_vi": "phản hồi, ý kiến đóng góp",
-      "word_family": "feed (v)",
+      "word_family": [
+        "feed (n.)",
+        "feed (v.)"
+      ],
       "found_in": "both",
       "context": "I thought that was good, the way I got my feedback really quickly."
     },
@@ -523,7 +717,18 @@
         "Education & Learning"
       ],
       "meaning_vi": "cuối kỳ, cuối cùng",
-      "word_family": "finally (adv), finalize (v), finality (n)",
+      "word_family": [
+        "final (n.)",
+        "finally (adv.)",
+        "finality (n.)",
+        "finalize (v.)",
+        "finalise (v.)",
+        "finalization (n.)",
+        "finalisation (n.)",
+        "finalist (n.)",
+        "semifinal (n.)",
+        "semifinalist (n.)"
+      ],
       "found_in": "both",
       "context": "No, for the final exams."
     },
@@ -536,7 +741,14 @@
         "Education & Learning"
       ],
       "meaning_vi": "sau đây, tiếp theo",
-      "word_family": "follow (v), follower (n)",
+      "word_family": [
+        "following (n.)",
+        "following (prep.)",
+        "follow (v.)",
+        "follower (n.)",
+        "follow-up (n.)",
+        "follow-up (adj.)"
+      ],
       "found_in": "both",
       "context": "Please give your comments on the following aspects of the course."
     },
@@ -550,7 +762,30 @@
         "Work & Career"
       ],
       "meaning_vi": "biểu mẫu, mẫu đơn",
-      "word_family": "form (v), format (n)",
+      "word_family": [
+        "form (v.)",
+        "formable (adj.)",
+        "formability (n.)",
+        "formal (adj.)",
+        "formality (n.)",
+        "formally (adv.)",
+        "informal (adj.)",
+        "informality (n.)",
+        "informally (adv.)",
+        "formalize (v.)",
+        "formalise (v.)",
+        "formalization (n.)",
+        "formalisation (n.)",
+        "format (n.)",
+        "format (v.)",
+        "formation (n.)",
+        "formative (adj.)",
+        "formless (adj.)",
+        "formed (adj.)",
+        "unformed (adj.)",
+        "well-formed (adj.)",
+        "malformed (adj.)"
+      ],
       "found_in": "both",
       "context": "Oh, Ben, I just remembered, I never filled in that form for Nick."
     },
@@ -563,7 +798,18 @@
         "Education & Learning"
       ],
       "meaning_vi": "nhìn chung, nói chung",
-      "word_family": "general (adj), generalize (v), generality (n)",
+      "word_family": [
+        "general (adj.)",
+        "general (n.)",
+        "generalise (v.)",
+        "generalize (v.)",
+        "generalisation (n.)",
+        "generalization (n.)",
+        "generalised (adj.)",
+        "generalized (adj.)",
+        "generality (n.)",
+        "generalist (n.)"
+      ],
       "found_in": "passage",
       "context": "but the standard generally was fine, much better than other courses I've been on."
     },
@@ -576,7 +822,7 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "trời ơi, chà (thán từ biểu lộ ngạc nhiên)",
-      "word_family": "",
+      "word_family": [],
       "found_in": "passage",
       "context": "Gosh, doesn't seem that long ago, does it?"
     },
@@ -589,7 +835,7 @@
         "Education & Learning"
       ],
       "meaning_vi": "tài liệu phát tay (trong lớp học)",
-      "word_family": "hand out (phr v)",
+      "word_family": [],
       "found_in": "both",
       "context": "Oh, now what was good about some sessions was the handouts."
     },
@@ -603,7 +849,12 @@
         "Business & Economy"
       ],
       "meaning_vi": "sự cải thiện, cải tiến",
-      "word_family": "improve (v), improved (adj)",
+      "word_family": [
+        "improve (v.)",
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improving (adj.)"
+      ],
       "found_in": "both",
       "context": "Now, going on to suggestions for improvement, one thing that wasn't so good..."
     },
@@ -616,7 +867,14 @@
         "Education & Learning"
       ],
       "meaning_vi": "chủ chốt, then chốt, quan trọng nhất",
-      "word_family": "key (n)",
+      "word_family": [
+        "key (n.)",
+        "key (v.)",
+        "keynote (n.)",
+        "keynote (adj.)",
+        "keyboard (n.)",
+        "keyhole (n.)"
+      ],
       "found_in": "both",
       "context": "One problem though with materials was the key texts."
     },
@@ -630,7 +888,27 @@
         "Education & Learning"
       ],
       "meaning_vi": "một lượng lớn, khối lượng nhiều",
-      "word_family": "load (v), workload (n), overload (v, n)",
+      "word_family": [
+        "load (v.)",
+        "loaded (adj.)",
+        "unloaded (adj.)",
+        "loader (n.)",
+        "loading (n.)",
+        "overload (v.)",
+        "overload (n.)",
+        "overloaded (adj.)",
+        "unload (v.)",
+        "unloader (n.)",
+        "upload (v.)",
+        "upload (n.)",
+        "download (v.)",
+        "download (n.)",
+        "downloadable (adj.)",
+        "reload (v.)",
+        "reload (n.)",
+        "reloadable (adj.)",
+        "offload (v.)"
+      ],
       "found_in": "passage",
       "context": "in the second half of the course, we got a whole load of work"
     },
@@ -643,7 +921,14 @@
         "Education & Learning"
       ],
       "meaning_vi": "chấm điểm; điểm số (danh từ)",
-      "word_family": "mark (n), marker (n), marking (n)",
+      "word_family": [
+        "mark (n.)",
+        "marked (adj.)",
+        "unmarked (adj.)",
+        "markedly (adv.)",
+        "marker (n.)",
+        "marking (n.)"
+      ],
       "found_in": "both",
       "context": "And I don't see why they can't let us know the criteria they use for marking."
     },
@@ -656,7 +941,18 @@
         "Education & Learning"
       ],
       "meaning_vi": "tài liệu, học liệu",
-      "word_family": "material (adj), materialize (v)",
+      "word_family": [
+        "material (adj.)",
+        "materially (adv.)",
+        "immaterial (adj.)",
+        "materialise (v.)",
+        "materialize (v.)",
+        "materialisation (n.)",
+        "materialization (n.)",
+        "materialism (n.)",
+        "materialist (n.)",
+        "materialistic (adj.)"
+      ],
       "found_in": "both",
       "context": "Now on to materials and equipment."
     },
@@ -669,7 +965,19 @@
         "Media & Communication"
       ],
       "meaning_vi": "có nghĩa là, có ý định nói",
-      "word_family": "meaning (n), meaningful (adj), meaningless (adj)",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)",
+        "meaning (n.)",
+        "meaningful (adj.)",
+        "meaningfully (adv.)",
+        "meaningless (adj.)",
+        "meaninglessly (adv.)",
+        "meaninglessness (n.)",
+        "meanness (n.)",
+        "meanly (adv.)",
+        "means (n.)"
+      ],
       "found_in": "passage",
       "context": "OK, now course delivery. Does that mean teaching?"
     },
@@ -682,7 +990,7 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "cũng không",
-      "word_family": "neither (conj, pron)",
+      "word_family": [],
       "found_in": "passage",
       "context": "Hmm, nor me. OK, so that's done."
     },
@@ -695,7 +1003,21 @@
         "Education & Learning"
       ],
       "meaning_vi": "ghi chú",
-      "word_family": "note (v), notable (adj), notebook (n)",
+      "word_family": [
+        "note (v.)",
+        "notable (adj.)",
+        "notable (n.)",
+        "notably (adv.)",
+        "notability (n.)",
+        "notation (n.)",
+        "notational (adj.)",
+        "noted (adj.)",
+        "noteworthy (adj.)",
+        "noteworthiness (n.)",
+        "notebook (n.)",
+        "note-taking (n.)",
+        "note-taker (n.)"
+      ],
       "found_in": "question",
       "context": "Complete the notes below."
     },
@@ -709,7 +1031,11 @@
         "Media & Communication"
       ],
       "meaning_vi": "bằng lời nói, vấn đáp",
-      "word_family": "orally (adv)",
+      "word_family": [
+        "oral (n.)",
+        "orally (adv.)",
+        "orality (n.)"
+      ],
       "found_in": "both",
       "context": "Yeah, but at least we've done the oral presentation."
     },
@@ -723,7 +1049,19 @@
         "Business & Economy"
       ],
       "meaning_vi": "sự tổ chức, bố cục",
-      "word_family": "organize (v), organized (adj), organizational (adj)",
+      "word_family": [
+        "organize (v.)",
+        "organizational (adj.)",
+        "organizationally (adv.)",
+        "organized (adj.)",
+        "organizer (n.)",
+        "disorganize (v.)",
+        "disorganization (n.)",
+        "disorganized (adj.)",
+        "unorganized (adj.)",
+        "reorganize (v.)",
+        "reorganization (n.)"
+      ],
       "found_in": "both",
       "context": "Yeah, I think the organization was clear."
     },
@@ -736,7 +1074,9 @@
         "Education & Learning"
       ],
       "meaning_vi": "đề cương, dàn ý khái quát",
-      "word_family": "outline (v)",
+      "word_family": [
+        "outline (v.)"
+      ],
       "found_in": "both",
       "context": "It was a good thing he gave us the course outline at the beginning in the first session."
     },
@@ -749,7 +1089,17 @@
         "Education & Learning"
       ],
       "meaning_vi": "kết quả đậu, đạt yêu cầu",
-      "word_family": "pass (v), passable (adj)",
+      "word_family": [
+        "pass (v.)",
+        "passable (adj.)",
+        "passably (adv.)",
+        "impassable (adj.)",
+        "passage (n.)",
+        "passenger (n.)",
+        "passing (adj.)",
+        "passing (n.)",
+        "passer (n.)"
+      ],
       "found_in": "passage",
       "context": "What makes a pass or a fail?"
     },
@@ -762,7 +1112,18 @@
         "Education & Learning"
       ],
       "meaning_vi": "điểm, khía cạnh (điểm tốt)",
-      "word_family": "point (v), pointless (adj)",
+      "word_family": [
+        "point (v.)",
+        "pointed (adj.)",
+        "pointedly (adv.)",
+        "pointedness (n.)",
+        "pointless (adj.)",
+        "pointlessly (adv.)",
+        "pointlessness (n.)",
+        "pointer (n.)",
+        "pointing (n.)",
+        "pointy (adj.)"
+      ],
       "found_in": "question",
       "context": "Good Points"
     },
@@ -776,7 +1137,18 @@
         "Business & Economy"
       ],
       "meaning_vi": "bài thuyết trình",
-      "word_family": "present (v), presenter (n)",
+      "word_family": [
+        "present (v.)",
+        "present (n.)",
+        "present (adj.)",
+        "presenter (n.)",
+        "presentable (adj.)",
+        "presentably (adv.)",
+        "unpresentable (adj.)",
+        "presentational (adj.)",
+        "presence (n.)",
+        "presently (adv.)"
+      ],
       "found_in": "both",
       "context": "Yeah, but at least we've done the oral presentation."
     },
@@ -789,7 +1161,15 @@
         "Education & Learning"
       ],
       "meaning_vi": "kho dự trữ / sách chỉ đọc tại chỗ (on reserve)",
-      "word_family": "reserve (v), reservation (n), reserved (adj)",
+      "word_family": [
+        "reserve (v.)",
+        "reservation (n.)",
+        "reserved (adj.)",
+        "reservedly (adv.)",
+        "unreserved (adj.)",
+        "unreservedly (adv.)",
+        "reservist (n.)"
+      ],
       "found_in": "passage",
       "context": "There just weren't enough copies on reserve in the library."
     },
@@ -802,7 +1182,17 @@
         "Education & Learning"
       ],
       "meaning_vi": "phần còn lại",
-      "word_family": "",
+      "word_family": [
+        "rest (v.)",
+        "restful (adj.)",
+        "restfully (adv.)",
+        "restfulness (n.)",
+        "restless (adj.)",
+        "restlessly (adv.)",
+        "restlessness (n.)",
+        "unrest (n.)",
+        "rested (adj.)"
+      ],
       "found_in": "passage",
       "context": "Before you hear the rest of the discussion, you have some time to look at questions 28 to 30."
     },
@@ -815,7 +1205,11 @@
         "Education & Learning"
       ],
       "meaning_vi": "phần, mục",
-      "word_family": "sectional (adj)",
+      "word_family": [
+        "section (v.)",
+        "sectional (adj.)",
+        "subsection (n.)"
+      ],
       "found_in": "passage",
       "context": "That is the end of section 3."
     },
@@ -828,7 +1222,13 @@
         "Media & Communication"
       ],
       "meaning_vi": "dường như, có vẻ",
-      "word_family": "seeming (adj), seemingly (adv)",
+      "word_family": [
+        "seeming (adj.)",
+        "seemingly (adv.)",
+        "seemly (adj.)",
+        "unseemly (adj.)",
+        "unseemliness (n.)"
+      ],
       "found_in": "passage",
       "context": "Gosh, doesn't seem that long ago, does it?"
     },
@@ -841,7 +1241,9 @@
         "Education & Learning"
       ],
       "meaning_vi": "buổi học, phiên thảo luận",
-      "word_family": "sessional (adj)",
+      "word_family": [
+        "sessional (adj.)"
+      ],
       "found_in": "both",
       "context": "I didn't think it was all that wonderful when we had great long group discussion sessions that went on for hours and hours."
     },
@@ -854,7 +1256,17 @@
         "Education & Learning"
       ],
       "meaning_vi": "chất lượng, tiêu chuẩn",
-      "word_family": "standard (adj), standardize (v), standardization (n)",
+      "word_family": [
+        "standard (adj.)",
+        "standardise (v.)",
+        "standardize (v.)",
+        "standardisation (n.)",
+        "standardization (n.)",
+        "standardised (adj.)",
+        "standardized (adj.)",
+        "substandard (adj.)",
+        "nonstandard (adj.)"
+      ],
       "found_in": "passage",
       "context": "Well, what I thought was really good on this course was the standard of teaching."
     },
@@ -868,7 +1280,14 @@
         "Education & Learning"
       ],
       "meaning_vi": "gây căng thẳng, áp lực",
-      "word_family": "stress (n, v), stressed (adj)",
+      "word_family": [
+        "stress (n.)",
+        "stress (v.)",
+        "stressed (adj.)",
+        "unstressed (adj.)",
+        "stressfully (adv.)",
+        "stressfulness (n.)"
+      ],
       "found_in": "passage",
       "context": "One thing I think is that there's just too much. It's really stressful."
     },
@@ -882,7 +1301,11 @@
         "Work & Career"
       ],
       "meaning_vi": "việc chật vật, khó khăn lớn",
-      "word_family": "struggle (v), struggling (adj)",
+      "word_family": [
+        "struggle (v.)",
+        "struggler (n.)",
+        "struggling (adj.)"
+      ],
       "found_in": "passage",
       "context": "I only got mine in yesterday. It was a real struggle."
     },
@@ -895,7 +1318,11 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "bất ngờ, đột ngột (trong cụm: all of a sudden)",
-      "word_family": "sudden (adj), suddenly (adv), suddenness (n)",
+      "word_family": [
+        "sudden (adj.)",
+        "suddenly (adv.)",
+        "suddenness (n.)"
+      ],
       "found_in": "passage",
       "context": "I thought it was gonna be really easy, and then all of a sudden, in the second half of the course, we got a whole load of work"
     },
@@ -909,7 +1336,15 @@
         "Media & Communication"
       ],
       "meaning_vi": "đề xuất, gợi ý",
-      "word_family": "suggest (v), suggestive (adj)",
+      "word_family": [
+        "suggest (v.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
       "found_in": "both",
       "context": "OK, what about suggestions for improvement?"
     },
@@ -923,7 +1358,18 @@
         "Society & Demographics"
       ],
       "meaning_vi": "sự hỗ trợ",
-      "word_family": "support (v), supportive (adj), supporter (n)",
+      "word_family": [
+        "support (v.)",
+        "supporter (n.)",
+        "supporting (adj.)",
+        "supportive (adj.)",
+        "supportively (adv.)",
+        "supportiveness (n.)",
+        "supportable (adj.)",
+        "unsupportable (adj.)",
+        "unsupported (adj.)",
+        "unsupportive (adj.)"
+      ],
       "found_in": "passage",
       "context": "I thought student support was excellent."
     },
@@ -936,7 +1382,12 @@
         "Media & Communication"
       ],
       "meaning_vi": "cho rằng, đoán rằng; được yêu cầu phải làm gì (be supposed to)",
-      "word_family": "supposed (adj), supposedly (adv), supposition (n)",
+      "word_family": [
+        "supposed (adj.)",
+        "supposedly (adv.)",
+        "supposition (n.)",
+        "suppositional (adj.)"
+      ],
       "found_in": "passage",
       "context": "And if you can't get the key text before the session, how are you supposed to do the reading?"
     },
@@ -949,7 +1400,16 @@
         "Education & Learning"
       ],
       "meaning_vi": "việc kiểm tra, thi cử",
-      "word_family": "test (n, v), tester (n)",
+      "word_family": [
+        "test (n.)",
+        "test (v.)",
+        "tester (n.)",
+        "testing (adj.)",
+        "testable (adj.)",
+        "untested (adj.)",
+        "retest (v.)",
+        "retest (n.)"
+      ],
       "found_in": "both",
       "context": "OK, testing and evaluation."
     },
@@ -962,7 +1422,15 @@
         "Education & Learning"
       ],
       "meaning_vi": "tài liệu đọc, giáo trình, văn bản",
-      "word_family": "textbook (n), textual (adj)",
+      "word_family": [
+        "text (v.)",
+        "textbook (n.)",
+        "textbook (adj.)",
+        "texting (n.)",
+        "textual (adj.)",
+        "textually (adv.)",
+        "subtext (n.)"
+      ],
       "found_in": "both",
       "context": "One problem though with materials was the key texts."
     },
@@ -975,7 +1443,9 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "tuy nhiên, dù vậy",
-      "word_family": "although (conj)",
+      "word_family": [
+        "although (conj.)"
+      ],
       "found_in": "passage",
       "context": "One problem though with materials was the key texts."
     },
@@ -988,7 +1458,26 @@
         "Education & Learning"
       ],
       "meaning_vi": "hữu ích, có ích",
-      "word_family": "use (v, n), usefulness (n), useless (adj)",
+      "word_family": [
+        "use (v.)",
+        "use (n.)",
+        "usefully (adv.)",
+        "usefulness (n.)",
+        "useless (adj.)",
+        "uselessly (adv.)",
+        "uselessness (n.)",
+        "usable (adj.)",
+        "unusable (adj.)",
+        "usability (n.)",
+        "usage (n.)",
+        "user (n.)",
+        "used (adj.)",
+        "unused (adj.)",
+        "reuse (v.)",
+        "reusable (adj.)",
+        "misuse (v.)",
+        "misuse (n.)"
+      ],
       "found_in": "both",
       "context": "That was useful, so I'll put that down, shall I?"
     },
@@ -1001,7 +1490,14 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "tuyệt vời",
-      "word_family": "wonder (n, v), wonderfully (adv)",
+      "word_family": [
+        "wonder (n.)",
+        "wonder (v.)",
+        "wonderfully (adv.)",
+        "wonderment (n.)",
+        "wondrous (adj.)",
+        "wondrously (adv.)"
+      ],
       "found_in": "passage",
       "context": "I didn't think it was all that wonderful when we had great long group discussion sessions that went on for hours and hours."
     },
@@ -1014,7 +1510,14 @@
         "Education & Learning"
       ],
       "meaning_vi": "bằng văn bản, bài viết",
-      "word_family": "write (v), writer (n), writing (n)",
+      "word_family": [
+        "write (v.)",
+        "writer (n.)",
+        "writing (n.)",
+        "unwritten (adj.)",
+        "rewrite (v.)",
+        "rewrite (n.)"
+      ],
       "found_in": "both",
       "context": "Yeah, but I'm not so sure about the written work."
     }

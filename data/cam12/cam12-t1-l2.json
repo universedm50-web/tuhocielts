@@ -99,9 +99,12 @@
       ],
       "meaning_vi": "trợ lý, phụ việc (phụ bếp)",
       "word_family": [
-        "assist (v)",
-        "assistance (n)",
-        "assistant (n)"
+        "assist (v.)",
+        "assist (n.)",
+        "assistance (n.)",
+        "assistant (adj.)",
+        "assisted (adj.)",
+        "unassisted (adj.)"
       ],
       "found_in": "both",
       "context": "new staff who are starting work as kitchen assistants in a restaurant."
@@ -116,8 +119,13 @@
       ],
       "meaning_vi": "nhân viên, đội ngũ nhân sự",
       "word_family": [
-        "staff (n, v)",
-        "staffing (n)"
+        "staff (v.)",
+        "staffed (adj.)",
+        "staffing (n.)",
+        "overstaffed (adj.)",
+        "understaffed (adj.)",
+        "unstaffed (adj.)",
+        "staffroom (n.)"
       ],
       "found_in": "both",
       "context": "talking to a small group of new staff who are starting work as kitchen assistants"
@@ -132,8 +140,7 @@
       ],
       "meaning_vi": "trước đây, trước đó",
       "word_family": [
-        "previous (adj)",
-        "previously (adv)"
+        "previously (adv.)"
       ],
       "found_in": "passage",
       "context": "I understand that none of you've had any previous experience as kitchen assistants."
@@ -148,9 +155,11 @@
       ],
       "meaning_vi": "kinh nghiệm",
       "word_family": [
-        "experience (n, v)",
-        "experienced (adj)",
-        "inexperienced (adj)"
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
       ],
       "found_in": "passage",
       "context": "I understand that none of you've had any previous experience as kitchen assistants."
@@ -166,10 +175,15 @@
       ],
       "meaning_vi": "lo lắng, hồi hộp",
       "word_family": [
-        "nervous (adj)",
-        "nervously (adv)",
-        "nervousness (n)",
-        "nerve (n)"
+        "nerve (n.)",
+        "nerve (v.)",
+        "nervously (adv.)",
+        "nervousness (n.)",
+        "nervy (adj.)",
+        "nerveless (adj.)",
+        "unnerve (v.)",
+        "unnerving (adj.)",
+        "unnervingly (adv.)"
       ],
       "found_in": "passage",
       "context": "Well, you might be feeling a bit nervous now, but most of our kitchen assistants say they enjoy the work."
@@ -185,10 +199,26 @@
       ],
       "meaning_vi": "mang tính cá nhân",
       "word_family": [
-        "personal (adj)",
-        "personally (adv)",
-        "personality (n)",
-        "person (n)"
+        "person (n.)",
+        "persona (n.)",
+        "personality (n.)",
+        "personalize (v.)",
+        "personalise (v.)",
+        "personalization (n.)",
+        "personalisation (n.)",
+        "personalized (adj.)",
+        "personalised (adj.)",
+        "personally (adv.)",
+        "personify (v.)",
+        "personification (n.)",
+        "impersonal (adj.)",
+        "impersonally (adv.)",
+        "impersonality (n.)",
+        "impersonate (v.)",
+        "impersonation (n.)",
+        "impersonator (n.)",
+        "interpersonal (adj.)",
+        "personnel (n.)"
       ],
       "found_in": "passage",
       "context": "OK, they might get shouted at sometimes, but it's nothing personal."
@@ -203,10 +233,18 @@
       ],
       "meaning_vi": "hài lòng, vui mừng",
       "word_family": [
-        "please (v)",
-        "pleased (adj)",
-        "pleasant (adj)",
-        "pleasure (n)"
+        "please (v.)",
+        "pleasing (adj.)",
+        "pleasingly (adv.)",
+        "displease (v.)",
+        "displeased (adj.)",
+        "displeasing (adj.)",
+        "pleasant (adj.)",
+        "unpleasant (adj.)",
+        "pleasantly (adv.)",
+        "pleasure (n.)",
+        "displeasure (n.)",
+        "pleasurable (adj.)"
       ],
       "found_in": "passage",
       "context": "And they're pleased that they have so many different things to do, which means they never get bored."
@@ -221,7 +259,7 @@
       ],
       "meaning_vi": "ngay lập tức",
       "word_family": [
-        "straight away (adv)"
+        "straightaway (adv.)"
       ],
       "found_in": "passage",
       "context": "when someone tells you to do something, you need to do it straight away."
@@ -236,10 +274,11 @@
       ],
       "meaning_vi": "trách nhiệm",
       "word_family": [
-        "responsible (adj)",
-        "irresponsible (adj)",
-        "responsibility (n)",
-        "responsibly (adv)"
+        "responsible (adj.)",
+        "irresponsible (adj.)",
+        "responsibly (adv.)",
+        "irresponsibly (adv.)",
+        "irresponsibility (n.)"
       ],
       "found_in": "both",
       "context": "we might think about moving you up and giving you some more responsibility."
@@ -254,10 +293,15 @@
       ],
       "meaning_vi": "không phù hợp",
       "word_family": [
-        "suit (v)",
-        "suitable (adj)",
-        "unsuitable (adj)",
-        "suitability (n)"
+        "suit (v.)",
+        "suit (n.)",
+        "suitable (adj.)",
+        "suitably (adv.)",
+        "suitability (n.)",
+        "unsuitably (adv.)",
+        "unsuitability (n.)",
+        "suited (adj.)",
+        "unsuited (adj.)"
       ],
       "found_in": "passage",
       "context": "Now I'm glad to see none of you have unsuitable footwear, so that's good."
@@ -271,10 +315,7 @@
         "Work & Career"
       ],
       "meaning_vi": "giày dép",
-      "word_family": [
-        "footwear (n)",
-        "foot (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "Now I'm glad to see none of you have unsuitable footwear, so that's good."
     },
@@ -289,8 +330,10 @@
       ],
       "meaning_vi": "trơn trượt",
       "word_family": [
-        "slip (v, n)",
-        "slippery (adj)"
+        "slip (v.)",
+        "slip (n.)",
+        "slipperiness (n.)",
+        "slippage (n.)"
       ],
       "found_in": "passage",
       "context": "You need to be careful as the floors can get very wet and slippery."
@@ -305,9 +348,12 @@
       ],
       "meaning_vi": "tháo bỏ, gỡ bỏ",
       "word_family": [
-        "remove (v)",
-        "removal (n)",
-        "removable (adj)"
+        "remove (n.)",
+        "removal (n.)",
+        "removable (adj.)",
+        "irremovable (adj.)",
+        "remover (n.)",
+        "removed (adj.)"
       ],
       "found_in": "passage",
       "context": "some of you'll need to remove your rings and bracelets, just put them somewhere safe for today."
@@ -321,9 +367,7 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "vòng tay, lắc tay",
-      "word_family": [
-        "bracelet (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "some of you'll need to remove your rings and bracelets"
     },
@@ -338,10 +382,12 @@
       ],
       "meaning_vi": "sự an toàn",
       "word_family": [
-        "safe (adj)",
-        "safely (adv)",
-        "safety (n)",
-        "unsafe (adj)"
+        "safe (adj.)",
+        "safe (n.)",
+        "safely (adv.)",
+        "safeness (n.)",
+        "unsafe (adj.)",
+        "unsafely (adv.)"
       ],
       "found_in": "passage",
       "context": "And remember to leave them at home tomorrow, as they can be a safety hazard."
@@ -357,8 +403,11 @@
       ],
       "meaning_vi": "mối nguy hiểm, rủi ro",
       "word_family": [
-        "hazard (n)",
-        "hazardous (adj)"
+        "hazard (v.)",
+        "hazardous (adj.)",
+        "hazardously (adv.)",
+        "hazardousness (n.)",
+        "non-hazardous (adj.)"
       ],
       "found_in": "passage",
       "context": "And remember to leave them at home tomorrow, as they can be a safety hazard."
@@ -373,10 +422,11 @@
       ],
       "meaning_vi": "may mắn thay",
       "word_family": [
-        "fortune (n)",
-        "fortunate (adj)",
-        "fortunately (adv)",
-        "unfortunately (adv)"
+        "fortunate (adj.)",
+        "unfortunate (adj.)",
+        "unfortunately (adv.)",
+        "fortune (n.)",
+        "misfortune (n.)"
       ],
       "found_in": "passage",
       "context": "Fortunately, we've got our head chef back."
@@ -391,9 +441,7 @@
         "Agriculture & Food"
       ],
       "meaning_vi": "đầu bếp",
-      "word_family": [
-        "chef (n)"
-      ],
+      "word_family": [],
       "found_in": "both",
       "context": "Fortunately, we've got our head chef back."
     },
@@ -407,9 +455,18 @@
       ],
       "meaning_vi": "chung, tổng quát",
       "word_family": [
-        "general (adj)",
-        "generally (adv)",
-        "generalize (v)"
+        "general (n.)",
+        "generalise (v.)",
+        "generalize (v.)",
+        "generalisation (n.)",
+        "generalization (n.)",
+        "generalised (adj.)",
+        "generalized (adj.)",
+        "generally (adv.)",
+        "generality (n.)",
+        "generalship (n.)",
+        "generalist (n.)",
+        "generalist (adj.)"
       ],
       "found_in": "passage",
       "context": "but first some general regulations for all of you, whatever your age."
@@ -425,9 +482,15 @@
       ],
       "meaning_vi": "quy định, nội quy",
       "word_family": [
-        "regulate (v)",
-        "regulation (n)",
-        "regulatory (adj)"
+        "regulate (v.)",
+        "regulated (adj.)",
+        "unregulated (adj.)",
+        "regulator (n.)",
+        "regulatory (adj.)",
+        "deregulate (v.)",
+        "deregulation (n.)",
+        "self-regulate (v.)",
+        "self-regulation (n.)"
       ],
       "found_in": "passage",
       "context": "but first some general regulations for all of you, whatever your age."
@@ -443,9 +506,10 @@
       ],
       "meaning_vi": "thiết bị, trang thiết bị",
       "word_family": [
-        "equip (v)",
-        "equipment (n)",
-        "equipped (adj)"
+        "equip (v.)",
+        "equipped (adj.)",
+        "unequipped (adj.)",
+        "well-equipped (adj.)"
       ],
       "found_in": "passage",
       "context": "There's some equipment you mustn't use until you've been properly trained"
@@ -460,9 +524,11 @@
       ],
       "meaning_vi": "đúng cách, bài bản",
       "word_family": [
-        "proper (adj)",
-        "properly (adv)",
-        "improper (adj)"
+        "proper (adj.)",
+        "improper (adj.)",
+        "improperly (adv.)",
+        "propriety (n.)",
+        "impropriety (n.)"
       ],
       "found_in": "passage",
       "context": "There's some equipment you mustn't use until you've been properly trained"
@@ -478,11 +544,14 @@
       ],
       "meaning_vi": "đào tạo, huấn luyện",
       "word_family": [
-        "train (v)",
-        "training (n)",
-        "trainer (n)",
-        "trainee (n)",
-        "trained (adj)"
+        "trained (adj.)",
+        "untrained (adj.)",
+        "trainable (adj.)",
+        "trainee (n.)",
+        "trainer (n.)",
+        "training (n.)",
+        "retrain (v.)",
+        "retraining (n.)"
       ],
       "found_in": "passage",
       "context": "He's trained to give basic treatment to staff himself"
@@ -498,8 +567,16 @@
       ],
       "meaning_vi": "chất thải, rác thải",
       "word_family": [
-        "waste (n, v)",
-        "wasteful (adj)"
+        "waste (v.)",
+        "waste (adj.)",
+        "wastage (n.)",
+        "wasted (adj.)",
+        "unwasted (adj.)",
+        "wasteful (adj.)",
+        "wastefully (adv.)",
+        "wastefulness (n.)",
+        "wasting (adj.)",
+        "waster (n.)"
       ],
       "found_in": "both",
       "context": "like the waste disposal system for example, for health and safety reasons."
@@ -515,9 +592,12 @@
       ],
       "meaning_vi": "sự xử lý, vứt bỏ (rác thải)",
       "word_family": [
-        "dispose (v)",
-        "disposal (n)",
-        "disposable (adj)"
+        "disposable (adj.)",
+        "disposability (n.)",
+        "dispose (v.)",
+        "disposed (adj.)",
+        "indisposed (adj.)",
+        "disposition (n.)"
       ],
       "found_in": "both",
       "context": "like the waste disposal system for example, for health and safety reasons."
@@ -533,9 +613,16 @@
       ],
       "meaning_vi": "hệ thống",
       "word_family": [
-        "system (n)",
-        "systematic (adj)",
-        "systematically (adv)"
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
       ],
       "found_in": "passage",
       "context": "But at least we do have a very efficient air conditioning system, compared with some kitchens."
@@ -551,8 +638,10 @@
       ],
       "meaning_vi": "máy thái lát",
       "word_family": [
-        "slice (v, n)",
-        "slicer (n)"
+        "slice (n.)",
+        "slice (v.)",
+        "sliced (adj.)",
+        "slicing (n.)"
       ],
       "found_in": "both",
       "context": "Right, so for you two the meat slicer is out of bounds"
@@ -568,7 +657,7 @@
       ],
       "meaning_vi": "bị cấm sử dụng / ngoài phạm vi cho phép",
       "word_family": [
-        "out of bounds (phrase)"
+        "out of bounds (adj.)"
       ],
       "found_in": "passage",
       "context": "Right, so for you two the meat slicer is out of bounds"
@@ -584,9 +673,12 @@
       ],
       "meaning_vi": "cho phép",
       "word_family": [
-        "allow (v)",
-        "allowance (n)",
-        "allowable (adj)"
+        "allowance (n.)",
+        "allowable (adj.)",
+        "allowably (adv.)",
+        "allowed (adj.)",
+        "unallowed (adj.)",
+        "disallow (v.)"
       ],
       "found_in": "both",
       "context": "none of you are allowed to use the electric mixer until you've been shown how it works."
@@ -601,10 +693,20 @@
       ],
       "meaning_vi": "chạy bằng điện",
       "word_family": [
-        "electric (adj)",
-        "electrical (adj)",
-        "electricity (n)",
-        "electronic (adj)"
+        "electric (n.)",
+        "electrical (adj.)",
+        "electrically (adv.)",
+        "electrician (n.)",
+        "electricity (n.)",
+        "electrics (n.)",
+        "electrify (v.)",
+        "electrification (n.)",
+        "electrifying (adj.)",
+        "electrified (adj.)",
+        "electron (n.)",
+        "electronic (adj.)",
+        "electronically (adv.)",
+        "electronics (n.)"
       ],
       "found_in": "both",
       "context": "none of you are allowed to use the electric mixer until you've been shown how it works."
@@ -620,9 +722,11 @@
       ],
       "meaning_vi": "máy trộn",
       "word_family": [
-        "mix (v, n)",
-        "mixer (n)",
-        "mixture (n)"
+        "mix (n.)",
+        "mix (v.)",
+        "mixed (adj.)",
+        "mixture (n.)",
+        "mixing (n.)"
       ],
       "found_in": "both",
       "context": "none of you are allowed to use the electric mixer until you've been shown how it works."
@@ -638,9 +742,12 @@
       ],
       "meaning_vi": "căng thẳng, gây áp lực",
       "word_family": [
-        "stress (n, v)",
-        "stressed (adj)",
-        "stressful (adj)"
+        "stress (n.)",
+        "stress (v.)",
+        "stressed (adj.)",
+        "unstressed (adj.)",
+        "stressfully (adv.)",
+        "stressfulness (n.)"
       ],
       "found_in": "both",
       "context": "Now, you may have heard that this can be a stressful job, and I have to say that can be true."
@@ -655,7 +762,8 @@
       ],
       "meaning_vi": "cơ hội",
       "word_family": [
-        "chance (n, v)"
+        "chance (v.)",
+        "chancy (adj.)"
       ],
       "found_in": "passage",
       "context": "Though you'll have the chance to do overtime after that as well, if you want to."
@@ -670,7 +778,7 @@
       ],
       "meaning_vi": "làm thêm giờ",
       "word_family": [
-        "overtime (n, adv)"
+        "overtime (adv.)"
       ],
       "found_in": "both",
       "context": "Though you'll have the chance to do overtime after that as well, if you want to."
@@ -685,7 +793,22 @@
       ],
       "meaning_vi": "giờ nghỉ giải lao",
       "word_family": [
-        "break (n, v)"
+        "break (v.)",
+        "breakable (adj.)",
+        "unbreakable (adj.)",
+        "breakage (n.)",
+        "breaker (n.)",
+        "breaking (adj.)",
+        "broken (adj.)",
+        "unbroken (adj.)",
+        "brokenly (adv.)",
+        "brokenness (n.)",
+        "breakdown (n.)",
+        "break-in (n.)",
+        "breakout (n.)",
+        "breakthrough (n.)",
+        "break-up (n.)",
+        "outbreak (n.)"
       ],
       "found_in": "both",
       "context": "But however long the hours are, you'll get a break in the middle."
@@ -700,7 +823,12 @@
       ],
       "meaning_vi": "nhấc, nâng lên",
       "word_family": [
-        "lift (v, n)"
+        "lift (n.)",
+        "lifter (n.)",
+        "lifting (n.)",
+        "uplift (n.)",
+        "uplift (v.)",
+        "uplifting (adj.)"
       ],
       "found_in": "passage",
       "context": "What you will find is that you're on your feet all day long, lifting and carrying."
@@ -716,9 +844,23 @@
       ],
       "meaning_vi": "khỏe mạnh, dẻo dai",
       "word_family": [
-        "fit (adj)",
-        "fitness (n)",
-        "unfit (adj)"
+        "fit (v.)",
+        "fit (n.)",
+        "fitness (n.)",
+        "fitly (adv.)",
+        "fitting (adj.)",
+        "fitting (n.)",
+        "fittingly (adv.)",
+        "fitted (adj.)",
+        "fitter (n.)",
+        "unfit (adj.)",
+        "unfitness (n.)",
+        "befit (v.)",
+        "befitting (adj.)",
+        "misfit (n.)",
+        "outfit (n.)",
+        "outfit (v.)",
+        "retrofit (v.)"
       ],
       "found_in": "passage",
       "context": "So, if you're not fit now, you soon will be."
@@ -733,9 +875,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "thư giãn, nghỉ ngơi, làm việc thong thả",
-      "word_family": [
-        "take it easy (phrase)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "You'll find you don't have much chance to take it easy"
     },
@@ -750,10 +890,11 @@
       ],
       "meaning_vi": "hiệu quả, năng suất cao",
       "word_family": [
-        "efficient (adj)",
-        "efficiently (adv)",
-        "efficiency (n)",
-        "inefficient (adj)"
+        "efficiency (n.)",
+        "inefficiency (n.)",
+        "inefficient (adj.)",
+        "efficiently (adv.)",
+        "inefficiently (adv.)"
       ],
       "found_in": "passage",
       "context": "But at least we do have a very efficient air conditioning system, compared with some kitchens."
@@ -769,9 +910,8 @@
       ],
       "meaning_vi": "hệ thống điều hòa không khí",
       "word_family": [
-        "air conditioning (n)",
-        "air conditioner (n)",
-        "air-conditioned (adj)"
+        "air conditioner (n.)",
+        "air-conditioned (adj.)"
       ],
       "found_in": "passage",
       "context": "But at least we do have a very efficient air conditioning system, compared with some kitchens."
@@ -786,10 +926,15 @@
       ],
       "meaning_vi": "so sánh",
       "word_family": [
-        "compare (v)",
-        "comparison (n)",
-        "comparable (adj)",
-        "comparative (adj)"
+        "comparison (n.)",
+        "comparable (adj.)",
+        "comparably (adv.)",
+        "comparability (n.)",
+        "incomparable (adj.)",
+        "incomparably (adv.)",
+        "comparative (adj.)",
+        "comparative (n.)",
+        "comparatively (adv.)"
       ],
       "found_in": "passage",
       "context": "But at least we do have a very efficient air conditioning system, compared with some kitchens."
@@ -804,9 +949,7 @@
         "Education & Learning"
       ],
       "meaning_vi": "trong quá trình làm việc thực tế",
-      "word_family": [
-        "on the job (phrase)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "so that you learn while you're on the job."
     },
@@ -821,9 +964,11 @@
       ],
       "meaning_vi": "làm bị thương",
       "word_family": [
-        "injure (v)",
-        "injury (n)",
-        "injured (adj)"
+        "injury (n.)",
+        "injured (adj.)",
+        "uninjured (adj.)",
+        "injurious (adj.)",
+        "injuriously (adv.)"
       ],
       "found_in": "passage",
       "context": "If you injure yourself at all, even if it's really minor, you must report to him"
@@ -839,8 +984,9 @@
       ],
       "meaning_vi": "nhỏ, không nghiêm trọng",
       "word_family": [
-        "minor (adj)",
-        "minority (n)"
+        "minor (n.)",
+        "minor (v.)",
+        "minority (n.)"
       ],
       "found_in": "passage",
       "context": "If you injure yourself at all, even if it's really minor, you must report to him"
@@ -856,9 +1002,11 @@
       ],
       "meaning_vi": "sự cố, vụ việc",
       "word_family": [
-        "incident (n)",
-        "incidental (adj)",
-        "incidentally (adv)"
+        "incident (adj.)",
+        "incidence (n.)",
+        "incidental (adj.)",
+        "incidental (n.)",
+        "incidentally (adv.)"
       ],
       "found_in": "passage",
       "context": "and he'll make sure the incident is recorded."
@@ -873,8 +1021,13 @@
       ],
       "meaning_vi": "ghi nhận, ghi chép lại",
       "word_family": [
-        "record (v, n)",
-        "recording (n)"
+        "record (n.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
+        "recorder (n.)",
+        "recording (n.)",
+        "record-breaking (adj.)"
       ],
       "found_in": "passage",
       "context": "and he'll make sure the incident is recorded."
@@ -890,9 +1043,15 @@
       ],
       "meaning_vi": "thích hợp, phù hợp",
       "word_family": [
-        "appropriate (adj)",
-        "appropriately (adv)",
-        "inappropriate (adj)"
+        "appropriately (adv.)",
+        "appropriateness (n.)",
+        "inappropriate (adj.)",
+        "inappropriately (adv.)",
+        "inappropriateness (n.)",
+        "appropriate (v.)",
+        "appropriation (n.)",
+        "misappropriate (v.)",
+        "misappropriation (n.)"
       ],
       "found_in": "passage",
       "context": "And you get the appropriate treatment."
@@ -907,8 +1066,16 @@
       ],
       "meaning_vi": "sự điều trị, sơ cứu",
       "word_family": [
-        "treat (v)",
-        "treatment (n)"
+        "treat (v.)",
+        "treat (n.)",
+        "treatable (adj.)",
+        "untreatable (adj.)",
+        "treated (adj.)",
+        "untreated (adj.)",
+        "mistreat (v.)",
+        "mistreatment (n.)",
+        "maltreat (v.)",
+        "maltreatment (n.)"
       ],
       "found_in": "passage",
       "context": "He's trained to give basic treatment to staff himself"
@@ -924,9 +1091,15 @@
       ],
       "meaning_vi": "cơ bản",
       "word_family": [
-        "basic (adj)",
-        "basically (adv)",
-        "base (n, v)"
+        "basic (n.)",
+        "base (n.)",
+        "base (v.)",
+        "based (adj.)",
+        "baseless (adj.)",
+        "basement (n.)",
+        "basically (adv.)",
+        "basics (n.)",
+        "basis (n.)"
       ],
       "found_in": "passage",
       "context": "He's trained to give basic treatment to staff himself"
@@ -941,10 +1114,11 @@
       ],
       "meaning_vi": "cần thiết",
       "word_family": [
-        "necessary (adj)",
-        "necessarily (adv)",
-        "unnecessary (adj)",
-        "necessity (n)"
+        "necessarily (adv.)",
+        "necessitate (v.)",
+        "necessity (n.)",
+        "unnecessary (adj.)",
+        "unnecessarily (adv.)"
       ],
       "found_in": "passage",
       "context": "or he'll send you off somewhere else if necessary."
@@ -959,8 +1133,11 @@
       ],
       "meaning_vi": "làm vỡ tan, đập vỡ",
       "word_family": [
-        "smash (v, n)",
-        "smashed (adj)"
+        "smash (n.)",
+        "smashed (adj.)",
+        "smashing (adj.)",
+        "smashingly (adv.)",
+        "smasher (n.)"
       ],
       "found_in": "passage",
       "context": "He's the person you need to see, if you smash a plate or something like that."
@@ -975,9 +1152,16 @@
       ],
       "meaning_vi": "nhận thấy, chú ý",
       "word_family": [
-        "notice (v, n)",
-        "noticeable (adj)",
-        "noticeably (adv)"
+        "notice (n.)",
+        "noticeable (adj.)",
+        "noticeably (adv.)",
+        "unnoticeable (adj.)",
+        "unnoticeably (adv.)",
+        "unnoticed (adj.)",
+        "noticeboard (n.)",
+        "notify (v.)",
+        "notification (n.)",
+        "notifiable (adj.)"
       ],
       "found_in": "passage",
       "context": "Don't just leave it and hope no one will notice."
@@ -992,8 +1176,19 @@
       ],
       "meaning_vi": "ghi chú, ghi nhận",
       "word_family": [
-        "note (v, n)",
-        "notable (adj)"
+        "note (n.)",
+        "notable (adj.)",
+        "notable (n.)",
+        "notably (adv.)",
+        "notability (n.)",
+        "notation (n.)",
+        "notational (adj.)",
+        "noted (adj.)",
+        "noteworthy (adj.)",
+        "noteworthiness (n.)",
+        "notebook (n.)",
+        "note-taking (n.)",
+        "note-taker (n.)"
       ],
       "found_in": "passage",
       "context": "It's really important to get things noted and replaced, or there could be problems later."
@@ -1008,10 +1203,9 @@
       ],
       "meaning_vi": "thay thế",
       "word_family": [
-        "replace (v)",
-        "replacement (n)",
-        "replaceable (adj)",
-        "irreplaceable (adj)"
+        "replacement (n.)",
+        "replaceable (adj.)",
+        "irreplaceable (adj.)"
       ],
       "found_in": "passage",
       "context": "It's really important to get things noted and replaced, or there could be problems later."
@@ -1027,8 +1221,9 @@
       ],
       "meaning_vi": "kho dự trữ, nguồn dự trữ",
       "word_family": [
-        "store (n, v)",
-        "storage (n)"
+        "store (v.)",
+        "storage (n.)",
+        "storable (adj.)"
       ],
       "found_in": "passage",
       "context": "He's the member of staff who takes care of all the stores of perishables."
@@ -1043,8 +1238,11 @@
       ],
       "meaning_vi": "thực phẩm dễ hỏng (tươi sống)",
       "word_family": [
-        "perish (v)",
-        "perishable (adj, n)"
+        "perishable (adj.)",
+        "perish (v.)",
+        "perishability (n.)",
+        "imperishable (adj.)",
+        "imperishably (adv.)"
       ],
       "found_in": "passage",
       "context": "He's the member of staff who takes care of all the stores of perishables."
@@ -1059,7 +1257,9 @@
       ],
       "meaning_vi": "bột mì",
       "word_family": [
-        "flour (n)"
+        "flour (v.)",
+        "floury (adj.)",
+        "floured (adj.)"
       ],
       "found_in": "passage",
       "context": "So, if you notice we're getting low in flour or sugar or something, make sure you let him know"
@@ -1075,8 +1275,18 @@
       ],
       "meaning_vi": "đơn đặt hàng; mệnh lệnh, chỉ thị",
       "word_family": [
-        "order (n, v)",
-        "orderly (adj)"
+        "order (v.)",
+        "orderly (adj.)",
+        "orderly (n.)",
+        "orderliness (n.)",
+        "disorder (n.)",
+        "disorderly (adj.)",
+        "disorderliness (n.)",
+        "disordered (adj.)",
+        "reorder (v.)",
+        "reorder (n.)",
+        "ordered (adj.)",
+        "unordered (adj.)"
       ],
       "found_in": "both",
       "context": "make sure you let him know, so he can put in an order."
@@ -1091,8 +1301,10 @@
       ],
       "meaning_vi": "theo như",
       "word_family": [
-        "according to (prep)",
-        "accordingly (adv)"
+        "accord (n.)",
+        "accord (v.)",
+        "accordance (n.)",
+        "accordingly (adv.)"
       ],
       "found_in": "question",
       "context": "According to the manager, what do most people like about the job of kitchen assistant?"
@@ -1107,10 +1319,21 @@
       ],
       "meaning_vi": "sự đa dạng",
       "word_family": [
-        "vary (v)",
-        "variety (n)",
-        "various (adj)",
-        "varied (adj)"
+        "vary (v.)",
+        "variable (adj.)",
+        "variable (n.)",
+        "variability (n.)",
+        "variably (adv.)",
+        "invariable (adj.)",
+        "invariably (adv.)",
+        "variant (n.)",
+        "variant (adj.)",
+        "variation (n.)",
+        "varied (adj.)",
+        "unvaried (adj.)",
+        "various (adj.)",
+        "variously (adv.)",
+        "varying (adj.)"
       ],
       "found_in": "question",
       "context": "(A) the variety of work"
@@ -1125,8 +1348,9 @@
       ],
       "meaning_vi": "bầu không khí (làm việc)",
       "word_family": [
-        "atmosphere (n)",
-        "atmospheric (adj)"
+        "atmospheric (adj.)",
+        "atmospherically (adv.)",
+        "atmospherics (n.)"
       ],
       "found_in": "question",
       "context": "(B) the friendly atmosphere"
@@ -1141,8 +1365,15 @@
       ],
       "meaning_vi": "cơ hội",
       "word_family": [
-        "opportunity (n)",
-        "opportune (adj)"
+        "opportune (adj.)",
+        "inopportune (adj.)",
+        "opportunely (adv.)",
+        "inopportunely (adv.)",
+        "opportunism (n.)",
+        "opportunist (n.)",
+        "opportunist (adj.)",
+        "opportunistic (adj.)",
+        "opportunistically (adv.)"
       ],
       "found_in": "question",
       "context": "(C) the opportunities for promotion"
@@ -1157,9 +1388,9 @@
       ],
       "meaning_vi": "sự thăng chức",
       "word_family": [
-        "promote (v)",
-        "promotion (n)",
-        "promotional (adj)"
+        "promote (v.)",
+        "promoter (n.)",
+        "promotional (adj.)"
       ],
       "found_in": "question",
       "context": "(C) the opportunities for promotion"
@@ -1174,9 +1405,11 @@
       ],
       "meaning_vi": "lo ngại, quan ngại",
       "word_family": [
-        "concern (n, v)",
-        "concerned (adj)",
-        "concerning (prep)"
+        "concern (n./v.)",
+        "concernedly (adv.)",
+        "unconcerned (adj.)",
+        "concerning (adj.)",
+        "concerning (prep.)"
       ],
       "found_in": "question",
       "context": "The manager is concerned about some of the new staff's"
@@ -1191,9 +1424,13 @@
       ],
       "meaning_vi": "đồ trang sức",
       "word_family": [
-        "jewel (n)",
-        "jewellery (n)",
-        "jeweller (n)"
+        "jewel (n.)",
+        "jewel (v.)",
+        "jewelled (adj.)",
+        "jeweled (adj.)",
+        "jeweller (n.)",
+        "jeweler (n.)",
+        "jewelry (n.)"
       ],
       "found_in": "question",
       "context": "(A) jewellery."
@@ -1208,8 +1445,8 @@
       ],
       "meaning_vi": "kiểu tóc",
       "word_family": [
-        "hair style (n)",
-        "hairstylist (n)"
+        "hairstyling (n.)",
+        "hairstylist (n.)"
       ],
       "found_in": "question",
       "context": "(B) hair styles."
@@ -1224,9 +1461,10 @@
       ],
       "meaning_vi": "có khả năng, có lẽ",
       "word_family": [
-        "likely (adj, adv)",
-        "unlikely (adj)",
-        "likelihood (n)"
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)"
       ],
       "found_in": "question",
       "context": "The manager says that the day is likely to be busy for kitchen staff"
@@ -1241,9 +1479,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "ngày lễ quốc gia, ngày nghỉ lễ",
-      "word_family": [
-        "public holiday (n)"
-      ],
+      "word_family": [],
       "found_in": "question",
       "context": "(A) it is a public holiday."
     },
@@ -1257,9 +1493,11 @@
       ],
       "meaning_vi": "vắng mặt",
       "word_family": [
-        "absent (adj)",
-        "absence (n)",
-        "absentee (n)"
+        "absence (n.)",
+        "absent (v.)",
+        "absentee (n.)",
+        "absenteeism (n.)",
+        "absently (adv.)"
       ],
       "found_in": "question",
       "context": "(B) the head chef is absent."
@@ -1274,11 +1512,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "được đặt kín chỗ",
-      "word_family": [
-        "book (v)",
-        "booking (n)",
-        "fully booked (adj)"
-      ],
+      "word_family": [],
       "found_in": "question",
       "context": "(C) the restaurant is almost fully booked."
     },
@@ -1292,7 +1526,14 @@
       ],
       "meaning_vi": "thiết bị, bộ phận, đơn vị",
       "word_family": [
-        "unit (n)"
+        "unite (v.)",
+        "united (adj.)",
+        "unity (n.)",
+        "union (n.)",
+        "unify (v.)",
+        "unification (n.)",
+        "unitary (adj.)",
+        "subunit (n.)"
       ],
       "found_in": "question",
       "context": "(A) the waste disposal unit."
@@ -1307,8 +1548,8 @@
       ],
       "meaning_vi": "ngay lập tức",
       "word_family": [
-        "immediate (adj)",
-        "immediately (adv)"
+        "immediate (adj.)",
+        "immediacy (n.)"
       ],
       "found_in": "question",
       "context": "(A) They have to follow orders immediately."
@@ -1324,8 +1565,12 @@
       ],
       "meaning_vi": "về mặt thể chất",
       "word_family": [
-        "physical (adj)",
-        "physically (adv)"
+        "physical (adj.)",
+        "physical (n.)",
+        "physics (n.)",
+        "physicist (n.)",
+        "physique (n.)",
+        "physicality (n.)"
       ],
       "found_in": "question",
       "context": "(E) The work is physically demanding."
@@ -1340,8 +1585,10 @@
       ],
       "meaning_vi": "đòi hỏi cao, vất vả",
       "word_family": [
-        "demand (v, n)",
-        "demanding (adj)"
+        "demand (n.)",
+        "demand (v.)",
+        "undemanding (adj.)",
+        "in-demand (adj.)"
       ],
       "found_in": "question",
       "context": "(E) The work is physically demanding."
@@ -1357,10 +1604,14 @@
       ],
       "meaning_vi": "sự đào tạo, huấn luyện",
       "word_family": [
-        "train (v)",
-        "training (n)",
-        "trainer (n)",
-        "trainee (n)"
+        "train (v.)",
+        "trained (adj.)",
+        "untrained (adj.)",
+        "trainable (adj.)",
+        "trainee (n.)",
+        "trainer (n.)",
+        "retrain (v.)",
+        "retraining (n.)"
       ],
       "found_in": "question",
       "context": "(A) training courses"
@@ -1376,8 +1627,13 @@
       ],
       "meaning_vi": "hàng tồn kho, nguồn dự trữ",
       "word_family": [
-        "stock (n, v)",
-        "stockist (n)"
+        "stock (v.)",
+        "restock (v.)",
+        "overstock (v.)",
+        "understock (v.)",
+        "stockist (n.)",
+        "stockholder (n.)",
+        "stockholding (n.)"
       ],
       "found_in": "question",
       "context": "(B) food stocks"
@@ -1391,9 +1647,7 @@
         "Health & Medicine"
       ],
       "meaning_vi": "sơ cứu",
-      "word_family": [
-        "first aid (n)"
-      ],
+      "word_family": [],
       "found_in": "question",
       "context": "(C) first aid"
     },
@@ -1407,9 +1661,13 @@
       ],
       "meaning_vi": "đồ bị đổ vỡ, sự gãy vỡ",
       "word_family": [
-        "break (v, n)",
-        "breakage (n)",
-        "breakable (adj)"
+        "break (n.)",
+        "break (v.)",
+        "breakable (adj.)",
+        "unbreakable (adj.)",
+        "breaker (n.)",
+        "broken (adj.)",
+        "unbroken (adj.)"
       ],
       "found_in": "question",
       "context": "(D) breakages"
@@ -1425,7 +1683,9 @@
       ],
       "meaning_vi": "giảm giá, chiết khấu",
       "word_family": [
-        "discount (n, v)"
+        "discount (v.)",
+        "discounted (adj.)",
+        "discounter (n.)"
       ],
       "found_in": "question",
       "context": "(E) staff discounts"
@@ -1440,7 +1700,10 @@
       ],
       "meaning_vi": "lịch làm việc, thời gian biểu",
       "word_family": [
-        "timetable (n, v)"
+        "timetable (v.)",
+        "timetabling (n.)",
+        "time (n.)",
+        "table (n.)"
       ],
       "found_in": "question",
       "context": "(F) timetables"

@@ -144,9 +144,14 @@
       ],
       "meaning_vi": "ngành kế toán, nghề kế toán",
       "word_family": [
-        "account (n/v)",
-        "accountant (n)",
-        "accounting (n)"
+        "account (n.)",
+        "account (v.)",
+        "accountable (adj.)",
+        "unaccountable (adj.)",
+        "unaccountably (adv.)",
+        "accountability (n.)",
+        "accountant (n.)",
+        "accounting (n.)"
       ],
       "found_in": "question",
       "context": "The student is looking for the School of (D) Accountancy."
@@ -162,9 +167,14 @@
       ],
       "meaning_vi": "kế toán, khoa kế toán",
       "word_family": [
-        "account (n/v)",
-        "accountant (n)",
-        "accountancy (n)"
+        "account (n.)",
+        "account (v.)",
+        "accountable (adj.)",
+        "unaccountable (adj.)",
+        "unaccountably (adv.)",
+        "accountability (n.)",
+        "accountant (n.)",
+        "accountancy (n.)"
       ],
       "found_in": "passage",
       "context": "But I could only find the school of accounting and economic history."
@@ -179,7 +189,10 @@
       ],
       "meaning_vi": "thực ra, thực tế là",
       "word_family": [
-        "actual (adj)"
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
       ],
       "found_in": "passage",
       "context": "Oh, quite a few things actually."
@@ -194,9 +207,12 @@
       ],
       "meaning_vi": "sự bổ sung; ngoài ra (in addition to)",
       "word_family": [
-        "add (v)",
-        "additional (adj)",
-        "additionally (adv)"
+        "add (v.)",
+        "added (adj.)",
+        "additional (adj.)",
+        "additionally (adv.)",
+        "additive (n.)",
+        "additive (adj.)"
       ],
       "found_in": "passage",
       "context": "And in addition to that, there is an exam."
@@ -212,8 +228,13 @@
       ],
       "meaning_vi": "phân bổ, sắp xếp (thời gian, nguồn lực)",
       "word_family": [
-        "allocation (n)",
-        "allocated (adj)"
+        "allocation (n.)",
+        "allocated (adj.)",
+        "unallocated (adj.)",
+        "allocator (n.)",
+        "allocable (adj.)",
+        "reallocate (v.)",
+        "reallocation (n.)"
       ],
       "found_in": "passage",
       "context": "Yours will be allocated at the first lecture."
@@ -228,8 +249,13 @@
       ],
       "meaning_vi": "phương án lựa chọn, sự lựa chọn thay thế",
       "word_family": [
-        "alternate (v/adj)",
-        "alternatively (adv)"
+        "alternative (adj.)",
+        "alternate (adj.)",
+        "alternate (v.)",
+        "alternately (adv.)",
+        "alternation (n.)",
+        "alternating (adj.)",
+        "alternatively (adv.)"
       ],
       "found_in": "passage",
       "context": "Look at questions 22 to 25 for each of the questions, four alternatives are given."
@@ -244,9 +270,15 @@
       ],
       "meaning_vi": "phù hợp, thích hợp",
       "word_family": [
-        "appropriately (adv)",
-        "inappropriate (adj)",
-        "appropriateness (n)"
+        "appropriately (adv.)",
+        "appropriateness (n.)",
+        "inappropriate (adj.)",
+        "inappropriately (adv.)",
+        "inappropriateness (n.)",
+        "appropriate (v.)",
+        "appropriation (n.)",
+        "misappropriate (v.)",
+        "misappropriation (n.)"
       ],
       "found_in": "passage",
       "context": "And circle the appropriate letter."
@@ -261,9 +293,20 @@
       ],
       "meaning_vi": "tham dự, có mặt (lớp học, bài giảng)",
       "word_family": [
-        "attendance (n)",
-        "attendee (n)",
-        "attendant (n)"
+        "attendance (n.)",
+        "attendant (n.)",
+        "attendant (adj.)",
+        "attendee (n.)",
+        "attending (adj.)",
+        "unattended (adj.)",
+        "attention (n.)",
+        "attentive (adj.)",
+        "attentively (adv.)",
+        "attentiveness (n.)",
+        "inattention (n.)",
+        "inattentive (adj.)",
+        "inattentively (adv.)",
+        "inattentiveness (n.)"
       ],
       "found_in": "passage",
       "context": "Firstly, how many lectures a week do I have to attend?"
@@ -278,8 +321,19 @@
       ],
       "meaning_vi": "sự tham dự, tỷ lệ chuyên cần",
       "word_family": [
-        "attend (v)",
-        "attendee (n)"
+        "attend (v.)",
+        "attendant (n.)",
+        "attendant (adj.)",
+        "attendee (n.)",
+        "attending (adj.)",
+        "unattended (adj.)",
+        "nonattendance (n.)",
+        "attention (n.)",
+        "attentive (adj.)",
+        "attentively (adv.)",
+        "attentiveness (n.)",
+        "inattention (n.)",
+        "inattentive (adj.)"
       ],
       "found_in": "both",
       "context": "And attendance at lectures is necessary. We expect at least 90% attendance at this university, you know?"
@@ -294,7 +348,8 @@
       ],
       "meaning_vi": "cơ hội, khả năng",
       "word_family": [
-        "chancy (adj)"
+        "chance (v.)",
+        "chancy (adj.)"
       ],
       "found_in": "passage",
       "context": "Oh, so my chances of getting a job are good?"
@@ -309,8 +364,9 @@
       ],
       "meaning_vi": "chặt chẽ, sát sao",
       "word_family": [
-        "close (adj/v)",
-        "closeness (n)"
+        "close (adj.)",
+        "close (adv.)",
+        "closeness (n.)"
       ],
       "found_in": "question",
       "context": "Attendance at lectures is (B) closely monitored."
@@ -325,9 +381,14 @@
       ],
       "meaning_vi": "hoàn thành",
       "word_family": [
-        "completion (n)",
-        "completely (adv)",
-        "incomplete (adj)"
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
       ],
       "found_in": "both",
       "context": "Well, you have to complete a tutorial paper."
@@ -342,7 +403,19 @@
       ],
       "meaning_vi": "nội dung (khóa học, tài liệu)",
       "word_family": [
-        "contents (n)"
+        "content (adj.)",
+        "content (v.)",
+        "contented (adj.)",
+        "contentedly (adv.)",
+        "contentment (n.)",
+        "discontent (n.)",
+        "discontent (v.)",
+        "discontented (adj.)",
+        "discontentment (n.)",
+        "contents (n.)",
+        "contain (v.)",
+        "container (n.)",
+        "containment (n.)"
       ],
       "found_in": "passage",
       "context": "And can you give me any idea about the content of the first year of economics, so that I can get into some reading?"
@@ -357,7 +430,9 @@
       ],
       "meaning_vi": "cốt lõi, chính yếu, bắt buộc",
       "word_family": [
-        "core (n)"
+        "core (n.)",
+        "core (v.)",
+        "corer (n.)"
       ],
       "found_in": "passage",
       "context": "However, we do recommend that you buy the core books."
@@ -373,10 +448,16 @@
       ],
       "meaning_vi": "thuộc về kinh tế",
       "word_family": [
-        "economy (n)",
-        "economics (n)",
-        "economist (n)",
-        "economical (adj)"
+        "economy (n.)",
+        "economical (adj.)",
+        "uneconomical (adj.)",
+        "uneconomic (adj.)",
+        "economically (adv.)",
+        "uneconomically (adv.)",
+        "economics (n.)",
+        "economist (n.)",
+        "economize (v.)",
+        "economise (v.)"
       ],
       "found_in": "both",
       "context": "But I could only find the school of accounting and economic history."
@@ -392,9 +473,16 @@
       ],
       "meaning_vi": "kinh tế học",
       "word_family": [
-        "economy (n)",
-        "economic (adj)",
-        "economist (n)"
+        "economy (n.)",
+        "economic (adj.)",
+        "economical (adj.)",
+        "uneconomic (adj.)",
+        "uneconomical (adj.)",
+        "economically (adv.)",
+        "uneconomically (adv.)",
+        "economist (n.)",
+        "economize (v.)",
+        "economise (v.)"
       ],
       "found_in": "both",
       "context": "I was looking for the economics office."
@@ -410,11 +498,16 @@
       ],
       "meaning_vi": "việc làm, sự tuyển dụng",
       "word_family": [
-        "employ (v)",
-        "employer (n)",
-        "employee (n)",
-        "unemployment (n)",
-        "employable (adj)"
+        "employ (v.)",
+        "employ (n.)",
+        "employee (n.)",
+        "employer (n.)",
+        "employable (adj.)",
+        "employability (n.)",
+        "unemployable (adj.)",
+        "employed (adj.)",
+        "unemployed (adj.)",
+        "unemployment (n.)"
       ],
       "found_in": "passage",
       "context": "That is a focus on preparing its graduates for work, so we're oriented very much towards employment."
@@ -430,8 +523,12 @@
       ],
       "meaning_vi": "thi hành, thực thi, bắt tuân thủ (quy định)",
       "word_family": [
-        "enforcement (n)",
-        "enforceable (adj)"
+        "enforcement (n.)",
+        "enforceable (adj.)",
+        "unenforceable (adj.)",
+        "enforcer (n.)",
+        "enforced (adj.)",
+        "unenforced (adj.)"
       ],
       "found_in": "both",
       "context": "90 percent, that's high. Do they enforce that rule?"
@@ -446,7 +543,8 @@
       ],
       "meaning_vi": "bài tiểu luận",
       "word_family": [
-        "essayist (n)"
+        "essay (v.)",
+        "essayist (n.)"
       ],
       "found_in": "both",
       "context": "No, you also have to complete a 3,000 word essay on a topic."
@@ -461,9 +559,15 @@
       ],
       "meaning_vi": "yêu cầu, mong đợi",
       "word_family": [
-        "expectation (n)",
-        "expected (adj)",
-        "unexpected (adj)"
+        "expectation (n.)",
+        "expectancy (n.)",
+        "expectant (adj.)",
+        "expectantly (adv.)",
+        "expected (adj.)",
+        "expectedly (adv.)",
+        "unexpected (adj.)",
+        "unexpectedly (adv.)",
+        "unexpectedness (n.)"
       ],
       "found_in": "passage",
       "context": "We expect at least 90% attendance at this university, you know?"
@@ -505,8 +609,11 @@
       ],
       "meaning_vi": "trọng tâm, tiêu điểm",
       "word_family": [
-        "focus (v)",
-        "focused (adj)"
+        "focus (v.)",
+        "focal (adj.)",
+        "focused (adj.)",
+        "unfocused (adj.)",
+        "refocus (v.)"
       ],
       "found_in": "both",
       "context": "Well, the course at this university has a vocational focus."
@@ -521,7 +628,12 @@
       ],
       "meaning_vi": "cho trước, được chỉ định sẵn",
       "word_family": [
-        "give (v)"
+        "given (n.)",
+        "give (v.)",
+        "give (n.)",
+        "giver (n.)",
+        "giving (n.)",
+        "giving (adj.)"
       ],
       "found_in": "both",
       "context": "Well, it's a piece of work on a given topic, based on some set reading texts."
@@ -537,10 +649,13 @@
       ],
       "meaning_vi": "sinh viên đã tốt nghiệp, cử nhân",
       "word_family": [
-        "graduate (v)",
-        "graduation (n)",
-        "postgraduate (n/adj)",
-        "undergraduate (n/adj)"
+        "graduate (v.)",
+        "graduated (adj.)",
+        "graduation (n.)",
+        "postgraduate (n.)",
+        "postgraduate (adj.)",
+        "undergraduate (n.)",
+        "undergraduate (adj.)"
       ],
       "found_in": "passage",
       "context": "That is a focus on preparing its graduates for work, so we're oriented very much towards employment."
@@ -554,9 +669,7 @@
         "Education & Learning"
       ],
       "meaning_vi": "tài liệu phát tay",
-      "word_family": [
-        "hand out (v)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "You know this information is all in the handout which you should have received yesterday at the orientation meeting."
     },
@@ -570,9 +683,17 @@
       ],
       "meaning_vi": "hữu ích, nhiệt tình giúp đỡ",
       "word_family": [
-        "help (v/n)",
-        "unhelpful (adj)",
-        "helpfully (adv)"
+        "help (v.)",
+        "help (n.)",
+        "helper (n.)",
+        "helpfully (adv.)",
+        "helpfulness (n.)",
+        "unhelpful (adj.)",
+        "unhelpfully (adv.)",
+        "unhelpfulness (n.)",
+        "helpless (adj.)",
+        "helplessly (adv.)",
+        "helplessness (n.)"
       ],
       "found_in": "passage",
       "context": "You've been really helpful."
@@ -587,8 +708,11 @@
       ],
       "meaning_vi": "lưu giữ, cất giữ (sách trong thư viện)",
       "word_family": [
-        "holder (n)",
-        "holding (n)"
+        "hold (n.)",
+        "holder (n.)",
+        "holding (n.)",
+        "uphold (v.)",
+        "withhold (v.)"
       ],
       "found_in": "passage",
       "context": "But most of the important ones are held in Closed Reserve."
@@ -603,8 +727,9 @@
       ],
       "meaning_vi": "bao gồm, đòi hỏi, liên quan đến",
       "word_family": [
-        "involvement (n)",
-        "involved (adj)"
+        "involved (adj.)",
+        "uninvolved (adj.)",
+        "involvement (n.)"
       ],
       "found_in": "passage",
       "context": "What does that involve?"
@@ -619,8 +744,10 @@
       ],
       "meaning_vi": "bài giảng (ở đại học); (v) giảng dạy",
       "word_family": [
-        "lecture (v)",
-        "lecturer (n)"
+        "lecture (v.)",
+        "lecturer (n.)",
+        "lecturing (n.)",
+        "lectureship (n.)"
       ],
       "found_in": "both",
       "context": "I lecture on that program. Firstly, how many lectures a week do I have to attend?"
@@ -636,7 +763,10 @@
       ],
       "meaning_vi": "giảng viên đại học",
       "word_family": [
-        "lecture (n/v)"
+        "lecture (n.)",
+        "lecture (v.)",
+        "lecturing (n.)",
+        "lectureship (n.)"
       ],
       "found_in": "both",
       "context": "Maybe maybe not, you'll have to talk to the lecturer on the course."
@@ -651,9 +781,12 @@
       ],
       "meaning_vi": "chấm điểm (bài thi, bài tập)",
       "word_family": [
-        "mark (n)",
-        "marker (n)",
-        "marking (n)"
+        "mark (n.)",
+        "marked (adj.)",
+        "unmarked (adj.)",
+        "markedly (adv.)",
+        "marker (n.)",
+        "marking (n.)"
       ],
       "found_in": "both",
       "context": "And then you have to write up your piece of work, and give it to the lecturer to be marked."
@@ -668,8 +801,10 @@
       ],
       "meaning_vi": "theo dõi, giám sát",
       "word_family": [
-        "monitor (n)",
-        "monitoring (n)"
+        "monitor (n.)",
+        "monitoring (n.)",
+        "monitored (adj.)",
+        "unmonitored (adj.)"
       ],
       "found_in": "question",
       "context": "Attendance at lectures is (B) closely monitored."
@@ -684,9 +819,11 @@
       ],
       "meaning_vi": "cần thiết, bắt buộc",
       "word_family": [
-        "necessarily (adv)",
-        "necessity (n)",
-        "unnecessary (adj)"
+        "necessarily (adv.)",
+        "necessitate (v.)",
+        "necessity (n.)",
+        "unnecessary (adj.)",
+        "unnecessarily (adv.)"
       ],
       "found_in": "passage",
       "context": "And attendance at lectures is necessary."
@@ -714,8 +851,10 @@
       ],
       "meaning_vi": "tự chọn, không bắt buộc",
       "word_family": [
-        "option (n)",
-        "optionally (adv)"
+        "opt (v.)",
+        "option (n.)",
+        "option (v.)",
+        "optionally (adv.)"
       ],
       "found_in": "question",
       "context": "Attendance at lectures is (A) optional after 4 pm."
@@ -731,8 +870,18 @@
       ],
       "meaning_vi": "định hướng, hướng tới",
       "word_family": [
-        "orientation (n)",
-        "oriented (adj)"
+        "orientate (v.)",
+        "orientation (n.)",
+        "oriented (adj.)",
+        "orientated (adj.)",
+        "disorient (v.)",
+        "disorientate (v.)",
+        "disorientated (adj.)",
+        "disoriented (adj.)",
+        "disorientation (n.)",
+        "reorient (v.)",
+        "reorientate (v.)",
+        "reorientation (n.)"
       ],
       "found_in": "passage",
       "context": "That is a focus on preparing its graduates for work, so we're oriented very much towards employment."
@@ -747,9 +896,17 @@
       ],
       "meaning_vi": "buổi định hướng (cho sinh viên mới)",
       "word_family": [
-        "orient (v)",
-        "orientate (v)",
-        "oriented (adj)"
+        "orient (v.)",
+        "orientate (v.)",
+        "oriented (adj.)",
+        "disorient (v.)",
+        "disorientate (v.)",
+        "disoriented (adj.)",
+        "disorienting (adj.)",
+        "disorientation (n.)",
+        "reorient (v.)",
+        "reorientate (v.)",
+        "reorientation (n.)"
       ],
       "found_in": "both",
       "context": "You know this information is all in the handout which you should have received yesterday at the orientation meeting."
@@ -764,7 +921,8 @@
       ],
       "meaning_vi": "bán thời gian",
       "word_family": [
-        "full-time (adj/adv)"
+        "part-time (adv.)",
+        "part-timer (n.)"
       ],
       "found_in": "passage",
       "context": "I've got a part-time job that starts at 4:30."
@@ -780,9 +938,14 @@
       ],
       "meaning_vi": "chuẩn bị, đào tạo sẵn sàng",
       "word_family": [
-        "preparation (n)",
-        "prepared (adj)",
-        "preparatory (adj)"
+        "preparation (n.)",
+        "preparatory (adj.)",
+        "prepared (adj.)",
+        "unprepared (adj.)",
+        "preparedness (n.)",
+        "unpreparedness (n.)",
+        "prep (n.)",
+        "prep (v.)"
       ],
       "found_in": "passage",
       "context": "That is a focus on preparing its graduates for work, so we're oriented very much towards employment."
@@ -797,8 +960,12 @@
       ],
       "meaning_vi": "miễn là, với điều kiện là",
       "word_family": [
-        "provide (v)",
-        "provision (n)"
+        "provide (v.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
       ],
       "found_in": "passage",
       "context": "Well, provided you get good results."
@@ -813,9 +980,17 @@
       ],
       "meaning_vi": "nhận được",
       "word_family": [
-        "receipt (n)",
-        "receiver (n)",
-        "reception (n)"
+        "receipt (n.)",
+        "received (adj.)",
+        "receiver (n.)",
+        "receivership (n.)",
+        "reception (n.)",
+        "receptionist (n.)",
+        "receptive (adj.)",
+        "receptively (adv.)",
+        "receptiveness (n.)",
+        "receptivity (n.)",
+        "recipient (n.)"
       ],
       "found_in": "passage",
       "context": "You know this information is all in the handout which you should have received yesterday at the orientation meeting."
@@ -830,7 +1005,9 @@
       ],
       "meaning_vi": "gần đây, mới đây",
       "word_family": [
-        "recent (adj)"
+        "recent (adj.)",
+        "recency (n.)",
+        "recentness (n.)"
       ],
       "found_in": "question",
       "context": "The orientation meeting (A) took place recently."
@@ -845,8 +1022,10 @@
       ],
       "meaning_vi": "khuyên, khuyến nghị, đề xuất",
       "word_family": [
-        "recommendation (n)",
-        "recommended (adj)"
+        "recommendation (n.)",
+        "recommended (adj.)",
+        "unrecommended (adj.)",
+        "recommendable (adj.)"
       ],
       "found_in": "passage",
       "context": "However, we do recommend that you buy the core books."
@@ -861,8 +1040,8 @@
       ],
       "meaning_vi": "yêu cầu, điều kiện bắt buộc",
       "word_family": [
-        "require (v)",
-        "required (adj)"
+        "require (v.)",
+        "required (adj.)"
       ],
       "found_in": "both",
       "context": "Do you know what the course requirements are?"
@@ -877,9 +1056,13 @@
       ],
       "meaning_vi": "khu lưu trữ hạn chế / sách dự trữ (trong thư viện)",
       "word_family": [
-        "reserve (v)",
-        "reservation (n)",
-        "reserved (adj)"
+        "reserve (v.)",
+        "reservation (n.)",
+        "reserved (adj.)",
+        "reservedly (adv.)",
+        "unreserved (adj.)",
+        "unreservedly (adv.)",
+        "reservist (n.)"
       ],
       "found_in": "passage",
       "context": "But most of the important ones are held in Closed Reserve."
@@ -894,8 +1077,10 @@
       ],
       "meaning_vi": "kết quả (học tập, thi cử)",
       "word_family": [
-        "result (v)",
-        "resultant (adj)"
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
       ],
       "found_in": "passage",
       "context": "Well, provided you get good results."
@@ -910,8 +1095,13 @@
       ],
       "meaning_vi": "lên lịch, sắp lịch",
       "word_family": [
-        "schedule (n)",
-        "scheduled (adj)"
+        "schedule (n.)",
+        "scheduled (adj.)",
+        "unscheduled (adj.)",
+        "scheduling (n.)",
+        "reschedule (v.)",
+        "rescheduling (n.)",
+        "scheduler (n.)"
       ],
       "found_in": "passage",
       "context": "Oh, the lectures are scheduled for Tuesday and Thursday."
@@ -926,7 +1116,9 @@
       ],
       "meaning_vi": "khu vực, phần, mục",
       "word_family": [
-        "sectional (adj)"
+        "section (v.)",
+        "sectional (adj.)",
+        "subsection (n.)"
       ],
       "found_in": "passage",
       "context": "What did you call that section of the library?"
@@ -941,7 +1133,14 @@
       ],
       "meaning_vi": "được quy định, bắt buộc (tài liệu đọc)",
       "word_family": [
-        "set (v/n)"
+        "set (v.)",
+        "set (n.)",
+        "setting (n.)",
+        "setting (adj.)",
+        "reset (v.)",
+        "reset (n.)",
+        "setup (n.)",
+        "setback (n.)"
       ],
       "found_in": "passage",
       "context": "Well, it's a piece of work on a given topic, based on some set reading texts."
@@ -956,8 +1155,8 @@
       ],
       "meaning_vi": "nghiêm khắc, khắt khe",
       "word_family": [
-        "strictly (adv)",
-        "strictness (n)"
+        "strictly (adv.)",
+        "strictness (n.)"
       ],
       "found_in": "passage",
       "context": "Yes we do. We're pretty strict about it actually."
@@ -972,9 +1171,10 @@
       ],
       "meaning_vi": "cho rằng, đoán là",
       "word_family": [
-        "supposed (adj)",
-        "supposedly (adv)",
-        "supposition (n)"
+        "supposed (adj.)",
+        "supposedly (adv.)",
+        "supposition (n.)",
+        "suppositional (adj.)"
       ],
       "found_in": "passage",
       "context": "Yes, I suppose I will."
@@ -989,7 +1189,12 @@
       ],
       "meaning_vi": "học kỳ",
       "word_family": [
-        "termly (adj/adv)"
+        "term (v.)",
+        "termly (adj.)",
+        "termly (adv.)",
+        "terminology (n.)",
+        "terminological (adj.)",
+        "terminologically (adv.)"
       ],
       "found_in": "question",
       "context": "The orientation meeting (B) took place last term."
@@ -1004,8 +1209,13 @@
       ],
       "meaning_vi": "văn bản, tài liệu đọc, giáo trình",
       "word_family": [
-        "textual (adj)",
-        "textbook (n)"
+        "text (v.)",
+        "textbook (n.)",
+        "textbook (adj.)",
+        "texting (n.)",
+        "textual (adj.)",
+        "textually (adv.)",
+        "subtext (n.)"
       ],
       "found_in": "passage",
       "context": "Well, it's a piece of work on a given topic, based on some set reading texts."
@@ -1020,7 +1230,12 @@
       ],
       "meaning_vi": "sách giáo khoa, giáo trình",
       "word_family": [
-        "text (n)"
+        "text (n.)",
+        "text (v.)",
+        "textbook (adj.)",
+        "textual (adj.)",
+        "textually (adv.)",
+        "texting (n.)"
       ],
       "found_in": "passage",
       "context": "Does that mean I can have the textbook with me during the exam?"
@@ -1035,7 +1250,9 @@
       ],
       "meaning_vi": "chủ đề, đề tài",
       "word_family": [
-        "topical (adj)"
+        "topical (adj.)",
+        "topically (adv.)",
+        "topicality (n.)"
       ],
       "found_in": "both",
       "context": "No, you also have to complete a 3,000 word essay on a topic."
@@ -1050,7 +1267,11 @@
       ],
       "meaning_vi": "buổi thảo luận nhóm nhỏ với giảng viên hướng dẫn",
       "word_family": [
-        "tutor (n/v)"
+        "tutorial (adj.)",
+        "tutor (n.)",
+        "tutor (v.)",
+        "tutoring (n.)",
+        "tuition (n.)"
       ],
       "found_in": "both",
       "context": "Oh, well, the Economics 1 course is a double unit, so there are two lectures a week and one tutorial."
@@ -1065,8 +1286,14 @@
       ],
       "meaning_vi": "học phần, đơn vị tín chỉ",
       "word_family": [
-        "unite (v)",
-        "unity (n)"
+        "unite (v.)",
+        "united (adj.)",
+        "unity (n.)",
+        "union (n.)",
+        "unify (v.)",
+        "unification (n.)",
+        "unitary (adj.)",
+        "subunit (n.)"
       ],
       "found_in": "passage",
       "context": "Oh, well, the Economics 1 course is a double unit, so there are two lectures a week and one tutorial."
@@ -1081,8 +1308,11 @@
       ],
       "meaning_vi": "không cần thiết",
       "word_family": [
-        "necessary (adj)",
-        "unnecessarily (adv)"
+        "necessary (adj.)",
+        "necessarily (adv.)",
+        "unnecessarily (adv.)",
+        "necessity (n.)",
+        "necessitate (v.)"
       ],
       "found_in": "question",
       "context": "Attendance at lectures is (D) sometimes unnecessary."
@@ -1098,8 +1328,9 @@
       ],
       "meaning_vi": "hướng nghiệp, mang tính nghề nghiệp",
       "word_family": [
-        "vocation (n)",
-        "vocationally (adv)"
+        "vocation (n.)",
+        "vocationally (adv.)",
+        "nonvocational (adj.)"
       ],
       "found_in": "passage",
       "context": "Well, the course at this university has a vocational focus."
@@ -1113,10 +1344,7 @@
         "Education & Learning"
       ],
       "meaning_vi": "có đông người tham dự / theo học",
-      "word_family": [
-        "attend (v)",
-        "attendance (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "That's a very well attended course, so there's a number of tutorial times, um, Monday, Wednesday and Friday, all at 9:00."
     },
@@ -1130,8 +1358,14 @@
       ],
       "meaning_vi": "tự hỏi, muốn biết (cách hỏi lịch sự)",
       "word_family": [
-        "wonder (n)",
-        "wonderful (adj)"
+        "wonder (n.)",
+        "wonderful (adj.)",
+        "wonderfully (adv.)",
+        "wondering (adj.)",
+        "wonderingly (adv.)",
+        "wonderment (n.)",
+        "wondrous (adj.)",
+        "wondrously (adv.)"
       ],
       "found_in": "passage",
       "context": "I'm a new student, and I was wondering if someone could give me some information."

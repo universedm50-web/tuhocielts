@@ -10,7 +10,6 @@
     "Health & Medicine",
     "Science & Space"
   ],
-  "source_url": "",
   "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/1/reading/1",
   "passage_text": [
     "Polar bears are being increasingly threatened by the effects of climate change, but their disappearance could have far-reaching consequences. They are uniquely adapted to the extreme conditions of the Arctic Circle, where temperatures can reach -40°C. One reason for this is that they have up to 11 centimetres of fat underneath their skin. Humans with comparative levels of adipose tissue would be considered obese and would be likely to suffer from diabetes and heart disease. Yet the polar bear experiences no such consequences.",
@@ -28,25 +27,77 @@
       "group": "Questions 1–7",
       "instruction": "Do the following statements agree with the information given in Reading Passage 1? (TRUE / FALSE / NOT GIVEN)",
       "items": [
-        { "num": "Q1", "text": "Polar bears suffer from various health problems due to the build-up of fat under their skin.", "answer": "FALSE" },
-        { "num": "Q2", "text": "The study done by Liu and his colleagues compared different groups of polar bears.", "answer": "FALSE" },
-        { "num": "Q3", "text": "Liu and colleagues were the first researchers to compare polar bears and brown bears genetically.", "answer": "NOT GIVEN" },
-        { "num": "Q4", "text": "Polar bears are able to control their levels of 'bad' cholesterol by genetic means.", "answer": "TRUE" },
-        { "num": "Q5", "text": "Female polar bears are able to survive for about six months without food.", "answer": "TRUE" },
-        { "num": "Q6", "text": "It was found that the bones of female polar bears were very weak when they came out of their dens in spring.", "answer": "FALSE" },
-        { "num": "Q7", "text": "The polar bear's mechanism for increasing bone density could also be used by people one day.", "answer": "TRUE" }
+        {
+          "num": "Q1",
+          "text": "Polar bears suffer from various health problems due to the build-up of fat under their skin.",
+          "answer": "FALSE"
+        },
+        {
+          "num": "Q2",
+          "text": "The study done by Liu and his colleagues compared different groups of polar bears.",
+          "answer": "FALSE"
+        },
+        {
+          "num": "Q3",
+          "text": "Liu and colleagues were the first researchers to compare polar bears and brown bears genetically.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "num": "Q4",
+          "text": "Polar bears are able to control their levels of 'bad' cholesterol by genetic means.",
+          "answer": "TRUE"
+        },
+        {
+          "num": "Q5",
+          "text": "Female polar bears are able to survive for about six months without food.",
+          "answer": "TRUE"
+        },
+        {
+          "num": "Q6",
+          "text": "It was found that the bones of female polar bears were very weak when they came out of their dens in spring.",
+          "answer": "FALSE"
+        },
+        {
+          "num": "Q7",
+          "text": "The polar bear's mechanism for increasing bone density could also be used by people one day.",
+          "answer": "TRUE"
+        }
       ]
     },
     {
       "group": "Questions 8–13",
       "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
       "items": [
-        { "num": "Q8", "text": "People think of bears as unintelligent and [8] ________.", "answer": "violent" },
-        { "num": "Q9", "text": "In Tennoji Zoo, a bear has been seen using a branch as a [9] ________.", "answer": "tool" },
-        { "num": "Q10", "text": "This allowed him to knock down some [10] ________.", "answer": "meat" },
-        { "num": "Q11", "text": "A wild polar bear worked out a method of reaching a platform where a [11] ________ was located.", "answer": "photographer" },
-        { "num": "Q12", "text": "Polar bears have displayed behaviour such as conscious manipulation of objects and activity similar to a [12] ________.", "answer": "game" },
-        { "num": "Q13", "text": "They may make movements suggesting [13] ________ if disappointed when hunting.", "answer": "frustration" }
+        {
+          "num": "Q8",
+          "text": "People think of bears as unintelligent and [8] ________.",
+          "answer": "violent"
+        },
+        {
+          "num": "Q9",
+          "text": "In Tennoji Zoo, a bear has been seen using a branch as a [9] ________.",
+          "answer": "tool"
+        },
+        {
+          "num": "Q10",
+          "text": "This allowed him to knock down some [10] ________.",
+          "answer": "meat"
+        },
+        {
+          "num": "Q11",
+          "text": "A wild polar bear worked out a method of reaching a platform where a [11] ________ was located.",
+          "answer": "photographer"
+        },
+        {
+          "num": "Q12",
+          "text": "Polar bears have displayed behaviour such as conscious manipulation of objects and activity similar to a [12] ________.",
+          "answer": "game"
+        },
+        {
+          "num": "Q13",
+          "text": "They may make movements suggesting [13] ________ if disappointed when hunting.",
+          "answer": "frustration"
+        }
       ]
     }
   ],
@@ -56,9 +107,22 @@
       "ipa": "/prəˈtekt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "bảo vệ",
-      "word_family": ["protection (n)", "protective (adj)"],
+      "word_family": [
+        "protected (adj.)",
+        "unprotected (adj.)",
+        "protection (n.)",
+        "protectionism (n.)",
+        "protectionist (n.)",
+        "protectionist (adj.)",
+        "protective (adj.)",
+        "protectively (adv.)",
+        "protectiveness (n.)",
+        "protector (n.)"
+      ],
       "found_in": "both",
       "context": "We tend to want to protect animals we think are intelligent and possess emotions."
     },
@@ -67,9 +131,23 @@
       "ipa": "/ɪˈfekt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "tác động, ảnh hưởng",
-      "word_family": ["effective (adj)", "effectively (adv)"],
+      "word_family": [
+        "effect (v.)",
+        "effective (adj.)",
+        "ineffective (adj.)",
+        "effectively (adv.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
+      ],
       "found_in": "passage",
       "context": "Polar bears are being increasingly threatened by the effects of climate change."
     },
@@ -78,9 +156,13 @@
       "ipa": "/dɪˈziːz/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "căn bệnh, bệnh tật",
-      "word_family": ["diseased (adj)"],
+      "word_family": [
+        "diseased (adj.)"
+      ],
       "found_in": "passage",
       "context": "Humans with comparative levels of adipose tissue would be likely to suffer from diabetes and heart disease."
     },
@@ -89,9 +171,20 @@
       "ipa": "/ˈmɪs.tər.i/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "bí ẩn, điều chưa lý giải được",
-      "word_family": ["mysterious (adj)", "mysteriously (adv)"],
+      "word_family": [
+        "mysterious (adj.)",
+        "mysteriously (adv.)",
+        "mysteriousness (n.)",
+        "mystify (v.)",
+        "mystification (n.)",
+        "mystified (adj.)",
+        "mystifying (adj.)",
+        "mystifyingly (adv.)"
+      ],
       "found_in": "passage",
       "context": "A 2014 study by Shi Ping Liu and colleagues sheds light on this mystery."
     },
@@ -100,9 +193,25 @@
       "ipa": "/ˈstrʌk.tʃər/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "cấu trúc, kết cấu",
-      "word_family": ["structural (adj)", "structure (v)"],
+      "word_family": [
+        "structure (v.)",
+        "structural (adj.)",
+        "structurally (adv.)",
+        "structured (adj.)",
+        "unstructured (adj.)",
+        "structuring (n.)",
+        "restructure (v.)",
+        "restructuring (n.)",
+        "infrastructure (n.)",
+        "infrastructural (adj.)",
+        "structuralism (n.)",
+        "structuralist (n.)",
+        "structuralist (adj.)"
+      ],
       "found_in": "passage",
       "context": "They compared the genetic structure of polar bears with that of their closest relatives, the brown bears."
     },
@@ -111,9 +220,21 @@
       "ipa": "/rɪˈdʒuːs/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "làm giảm, cắt giảm",
-      "word_family": ["reduction (n)", "reduced (adj)"],
+      "word_family": [
+        "reduced (adj.)",
+        "reducible (adj.)",
+        "irreducible (adj.)",
+        "reduction (n.)",
+        "reductive (adj.)",
+        "reductionism (n.)",
+        "reductionist (n.)",
+        "reductionist (adj.)"
+      ],
       "found_in": "passage",
       "context": "Polar bears have a gene known as APoB, which reduces levels of low-density lipoproteins."
     },
@@ -122,9 +243,22 @@
       "ipa": "/səˈluː.ʃən/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "giải pháp, lời giải",
-      "word_family": ["solve (v)"],
+      "word_family": [
+        "solve (v.)",
+        "solver (n.)",
+        "solvable (adj.)",
+        "unsolvable (adj.)",
+        "unsolved (adj.)",
+        "soluble (adj.)",
+        "insoluble (adj.)",
+        "solubility (n.)",
+        "insolubility (n.)"
+      ],
       "found_in": "passage",
       "context": "The genome of the polar bear may also provide the solution for another condition: osteoporosis."
     },
@@ -133,9 +267,26 @@
       "ipa": "/kənˈdɪʃ.ən/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine", "Environment & Nature"],
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
       "meaning_vi": "tình trạng bệnh lý; điều kiện môi trường",
-      "word_family": ["conditional (adj)"],
+      "word_family": [
+        "condition (v.)",
+        "conditional (adj.)",
+        "conditional (n.)",
+        "conditionally (adv.)",
+        "unconditional (adj.)",
+        "unconditionally (adv.)",
+        "conditioned (adj.)",
+        "unconditioned (adj.)",
+        "conditioner (n.)",
+        "conditioning (n.)",
+        "precondition (n.)",
+        "precondition (v.)",
+        "recondition (v.)"
+      ],
       "found_in": "passage",
       "context": "The genome of the polar bear may also provide the solution for another condition: osteoporosis."
     },
@@ -144,9 +295,21 @@
       "ipa": "/ˈprəʊ.ses/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "quá trình, quy trình",
-      "word_family": ["process (v)"],
+      "word_family": [
+        "process (v.)",
+        "processed (adj.)",
+        "unprocessed (adj.)",
+        "processing (n.)",
+        "processor (n.)",
+        "processable (adj.)",
+        "reprocess (v.)",
+        "reprocessing (n.)"
+      ],
       "found_in": "passage",
       "context": "This process results in about six months of fasting, where the female bears have to keep themselves and their cubs alive."
     },
@@ -155,9 +318,20 @@
       "ipa": "/ˌek.spləˈneɪ.ʃən/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "lời giải thích, sự lý giải",
-      "word_family": ["explain (v)", "explanatory (adj)"],
+      "word_family": [
+        "explain (v.)",
+        "explanatory (adj.)",
+        "explainable (adj.)",
+        "unexplainable (adj.)",
+        "explicable (adj.)",
+        "inexplicable (adj.)",
+        "inexplicably (adv.)",
+        "unexplained (adj.)"
+      ],
       "found_in": "passage",
       "context": "Physiologists Alanda Lennox and Allen Goodship found an explanation for this paradox in 2008."
     },
@@ -166,9 +340,17 @@
       "ipa": "/ˈev.ɪ.dəns/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "bằng chứng, chứng cứ",
-      "word_family": ["evident (adj)", "evidently (adv)"],
+      "word_family": [
+        "evidence (v.)",
+        "evident (adj.)",
+        "evidently (adv.)",
+        "evidential (adj.)",
+        "evidentiary (adj.)"
+      ],
       "found_in": "passage",
       "context": "When they finally emerged from the den with their cubs, there was no evidence of significant loss of bone density."
     },
@@ -177,9 +359,17 @@
       "ipa": "/ˈben.ɪ.fɪt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine", "Environment & Nature"],
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
       "meaning_vi": "lợi ích, giá trị mang lại",
-      "word_family": ["benefit (v)", "beneficial (adj)"],
+      "word_family": [
+        "benefit (v.)",
+        "beneficial (adj.)",
+        "beneficially (adv.)",
+        "beneficiary (n.)"
+      ],
       "found_in": "passage",
       "context": "The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts."
     },
@@ -188,9 +378,20 @@
       "ipa": "/ɪˈməʊ.ʃən/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Health & Medicine"],
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine"
+      ],
       "meaning_vi": "cảm xúc",
-      "word_family": ["emotional (adj)", "emotionally (adv)"],
+      "word_family": [
+        "emotional (adj.)",
+        "emotionally (adv.)",
+        "unemotional (adj.)",
+        "unemotionally (adv.)",
+        "emotionless (adj.)",
+        "emotive (adj.)",
+        "emotively (adv.)"
+      ],
       "found_in": "both",
       "context": "We tend to want to protect animals we think are intelligent and possess emotions."
     },
@@ -199,9 +400,15 @@
       "ipa": "/ɪnˈvɒlv/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "bao gồm, liên quan đến",
-      "word_family": ["involvement (n)", "involved (adj)"],
+      "word_family": [
+        "involved (adj.)",
+        "uninvolved (adj.)",
+        "involvement (n.)"
+      ],
       "found_in": "passage",
       "context": "A calculated move by a male bear involved running and jumping onto barrels."
     },
@@ -210,9 +417,15 @@
       "ipa": "/əˈtempt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "nỗ lực, sự cố gắng thử làm gì",
-      "word_family": ["attempt (v)"],
+      "word_family": [
+        "attempt (v.)",
+        "attempted (adj.)",
+        "unattempted (adj.)"
+      ],
       "found_in": "passage",
       "context": "A male bear jumped onto barrels in an attempt to get to a photographer standing on a platform."
     },
@@ -221,9 +434,29 @@
       "ipa": "/bɪˈheɪ.vjər/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "hành vi, cách cư xử",
-      "word_family": ["behave (v)", "behavioural (adj)"],
+      "word_family": [
+        "behave (v.)",
+        "behavior (n.)",
+        "behavioral (adj.)",
+        "behaviorally (adv.)",
+        "behaviorism (n.)",
+        "behaviorist (n.)",
+        "behaviorist (adj.)",
+        "behavioural (adj.)",
+        "behaviourally (adv.)",
+        "behaviourism (n.)",
+        "behaviourist (n.)",
+        "behaviourist (adj.)",
+        "misbehave (v.)",
+        "misbehavior (n.)",
+        "misbehaviour (n.)",
+        "well-behaved (adj.)"
+      ],
       "found_in": "both",
       "context": "The study demonstrates that bears are capable of agile and thought-out behaviours."
     },
@@ -232,9 +465,23 @@
       "ipa": "/ˌkriː.eɪˈtɪv.ə.ti/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Education & Learning"],
+      "topics": [
+        "Science & Space",
+        "Education & Learning"
+      ],
       "meaning_vi": "sự sáng tạo, óc sáng tạo",
-      "word_family": ["create (v)", "creative (adj)", "creatively (adv)"],
+      "word_family": [
+        "create (v.)",
+        "creation (n.)",
+        "creative (adj.)",
+        "creative (n.)",
+        "creatively (adv.)",
+        "creativeness (n.)",
+        "creator (n.)",
+        "creature (n.)",
+        "uncreative (adj.)",
+        "uncreatively (adv.)"
+      ],
       "found_in": "passage",
       "context": "These examples suggest bears have greater creativity and problem-solving abilities than previously thought."
     },
@@ -243,9 +490,17 @@
       "ipa": "/rɪˈsɜː.tʃər/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "nhà nghiên cứu",
-      "word_family": ["research (n)", "research (v)"],
+      "word_family": [
+        "research (n.)",
+        "research (v.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
       "found_in": "question",
       "context": "Liu and colleagues were the first researchers to compare polar bears and brown bears genetically."
     },
@@ -254,9 +509,19 @@
       "ipa": "/ˈmeθ.əd/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "phương pháp, cách thức",
-      "word_family": ["methodical (adj)", "methodology (n)"],
+      "word_family": [
+        "methodical (adj.)",
+        "methodically (adv.)",
+        "unmethodical (adj.)",
+        "methodology (n.)",
+        "methodological (adj.)",
+        "methodologically (adv.)",
+        "methodologist (n.)"
+      ],
       "found_in": "question",
       "context": "A wild polar bear worked out a method of reaching a platform where a photographer was located."
     },
@@ -265,9 +530,17 @@
       "ipa": "/ˈθret.ən/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "đe dọa, gây nguy cơ",
-      "word_family": ["threat (n)", "threatening (adj)", "threatened (adj)"],
+      "word_family": [
+        "threat (n.)",
+        "threatened (adj.)",
+        "threatening (adj.)",
+        "threateningly (adv.)",
+        "unthreatened (adj.)"
+      ],
       "found_in": "passage",
       "context": "Polar bears are being increasingly threatened by the effects of climate change."
     },
@@ -276,9 +549,17 @@
       "ipa": "/ˌdɪs.əˈpɪə.rəns/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "sự biến mất, sự tuyệt chủng",
-      "word_family": ["disappear (v)"],
+      "word_family": [
+        "appear (v.)",
+        "appearance (n.)",
+        "disappear (v.)",
+        "reappear (v.)",
+        "reappearance (n.)"
+      ],
       "found_in": "passage",
       "context": "Their disappearance could have far-reaching consequences."
     },
@@ -287,7 +568,9 @@
       "ipa": "/ˌfɑːˈriː.tʃɪŋ/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "có ảnh hưởng sâu rộng, lâu dài",
       "word_family": [],
       "found_in": "passage",
@@ -298,9 +581,18 @@
       "ipa": "/ˈkɒn.sɪ.kwəns/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "hệ quả, hậu quả",
-      "word_family": ["consequent (adj)", "consequently (adv)"],
+      "word_family": [
+        "consequent (adj.)",
+        "consequently (adv.)",
+        "consequential (adj.)",
+        "consequentially (adv.)",
+        "inconsequential (adj.)",
+        "inconsequentially (adv.)"
+      ],
       "found_in": "passage",
       "context": "Yet the polar bear experiences no such consequences."
     },
@@ -309,9 +601,24 @@
       "ipa": "/əˈdæpt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "thích nghi, điều chỉnh cho phù hợp",
-      "word_family": ["adaptation (n)", "adaptable (adj)", "adapted (adj)"],
+      "word_family": [
+        "adaptability (n.)",
+        "adaptable (adj.)",
+        "adaptation (n.)",
+        "adapted (adj.)",
+        "adaptedness (n.)",
+        "adapter (n.)",
+        "adaptive (adj.)",
+        "adaptively (adv.)",
+        "unadapted (adj.)",
+        "maladaptive (adj.)",
+        "maladaptation (n.)"
+      ],
       "found_in": "passage",
       "context": "They are uniquely adapted to the extreme conditions of the Arctic Circle, where temperatures can reach -40°C."
     },
@@ -320,9 +627,18 @@
       "ipa": "/ɪkˈstriːm/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "khắc nghiệt, cực độ",
-      "word_family": ["extremely (adv)", "extremity (n)"],
+      "word_family": [
+        "extreme (n.)",
+        "extremely (adv.)",
+        "extremism (n.)",
+        "extremist (n.)",
+        "extremist (adj.)",
+        "extremity (n.)"
+      ],
       "found_in": "passage",
       "context": "They are uniquely adapted to the extreme conditions of the Arctic Circle."
     },
@@ -331,9 +647,22 @@
       "ipa": "/kəmˈpær.ə.tɪv/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "tương đương, mang tính so sánh",
-      "word_family": ["compare (v)", "comparison (n)", "comparatively (adv)"],
+      "word_family": [
+        "comparative (n.)",
+        "comparatively (adv.)",
+        "compare (v.)",
+        "comparison (n.)",
+        "comparable (adj.)",
+        "comparably (adv.)",
+        "comparability (n.)",
+        "incomparable (adj.)",
+        "incomparably (adv.)"
+      ],
       "found_in": "passage",
       "context": "Humans with comparative levels of adipose tissue would be considered obese."
     },
@@ -342,7 +671,10 @@
       "ipa": "/ˈtɪʃ.uː/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "mô (sinh học)",
       "word_family": [],
       "found_in": "passage",
@@ -353,9 +685,13 @@
       "ipa": "/əʊˈbiːs/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "béo phì (ở mức nghiêm trọng)",
-      "word_family": ["obesity (n)"],
+      "word_family": [
+        "obesity (n.)"
+      ],
       "found_in": "passage",
       "context": "Humans with comparative levels of adipose tissue would be considered obese and would be likely to suffer from diabetes and heart disease."
     },
@@ -364,9 +700,14 @@
       "ipa": "/ˌdaɪ.əˈbiː.tiːz/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "bệnh tiểu đường",
-      "word_family": ["diabetic (adj)", "diabetic (n)"],
+      "word_family": [
+        "diabetic (adj.)",
+        "diabetic (n.)"
+      ],
       "found_in": "passage",
       "context": "Humans with comparative levels of adipose tissue would be likely to suffer from diabetes and heart disease."
     },
@@ -375,9 +716,20 @@
       "ipa": "/dʒəˈnet.ɪk/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "thuộc về di truyền, gen",
-      "word_family": ["gene (n)", "genetics (n)", "genetically (adv)"],
+      "word_family": [
+        "gene (n.)",
+        "genetically (adv.)",
+        "geneticist (n.)",
+        "genetics (n.)",
+        "genome (n.)",
+        "genomic (adj.)",
+        "genomics (n.)"
+      ],
       "found_in": "both",
       "context": "They compared the genetic structure of polar bears with that of their closest relatives from a warmer climate, the brown bears."
     },
@@ -386,9 +738,23 @@
       "ipa": "/dɪˈtɜː.mɪn/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "xác định, tìm ra chính xác",
-      "word_family": ["determination (n)", "determined (adj)"],
+      "word_family": [
+        "determinant (n.)",
+        "determinant (adj.)",
+        "determination (n.)",
+        "determined (adj.)",
+        "determinedly (adv.)",
+        "determining (adj.)",
+        "determinable (adj.)",
+        "indeterminate (adj.)",
+        "predetermine (v.)",
+        "predetermined (adj.)",
+        "undetermined (adj.)"
+      ],
       "found_in": "passage",
       "context": "This allowed them to determine the genes that have allowed polar bears to survive in one of the toughest environments on Earth."
     },
@@ -397,9 +763,16 @@
       "ipa": "/səˈvaɪv/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "sống sót, tồn tại",
-      "word_family": ["survival (n)", "survivor (n)"],
+      "word_family": [
+        "survival (n.)",
+        "surviving (adj.)",
+        "survivor (n.)",
+        "survivorship (n.)"
+      ],
       "found_in": "both",
       "context": "Female polar bears are able to survive for about six months without food."
     },
@@ -408,9 +781,18 @@
       "ipa": "/mjuːˈteɪ.ʃən/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "đột biến (gen)",
-      "word_family": ["mutate (v)", "mutant (n)"],
+      "word_family": [
+        "mutate (v.)",
+        "mutant (n.)",
+        "mutant (adj.)",
+        "mutational (adj.)",
+        "mutated (adj.)"
+      ],
       "found_in": "passage",
       "context": "In humans, mutations of this gene are associated with increased risk of heart disease."
     },
@@ -419,9 +801,21 @@
       "ipa": "/əˈsəʊ.si.eɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "liên hệ, gắn liền với",
-      "word_family": ["association (n)", "associated (adj)"],
+      "word_family": [
+        "associate (adj.)",
+        "associate (n.)",
+        "associated (adj.)",
+        "unassociated (adj.)",
+        "association (n.)",
+        "associational (adj.)",
+        "associative (adj.)",
+        "disassociate (v.)",
+        "disassociation (n.)"
+      ],
       "found_in": "passage",
       "context": "In humans, mutations of this gene are associated with increased risk of heart disease."
     },
@@ -430,9 +824,20 @@
       "ipa": "/ˈdʒiː.nəʊm/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "bộ gen",
-      "word_family": ["genomic (adj)", "gene (n)", "genetic (adj)"],
+      "word_family": [
+        "gene (n.)",
+        "genetic (adj.)",
+        "genetically (adv.)",
+        "geneticist (n.)",
+        "genetics (n.)",
+        "genomic (adj.)",
+        "genomics (n.)"
+      ],
       "found_in": "passage",
       "context": "The genome of the polar bear may also provide the solution for another condition: osteoporosis."
     },
@@ -441,9 +846,13 @@
       "ipa": "/ˌɒs.ti.əʊ.pəˈrəʊ.sɪs/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "bệnh loãng xương",
-      "word_family": [],
+      "word_family": [
+        "osteoporotic (adj.)"
+      ],
       "found_in": "passage",
       "context": "The genome of the polar bear may also provide the solution for another condition, one that particularly affects our older generation: osteoporosis."
     },
@@ -452,9 +861,16 @@
       "ipa": "/ˈden.sə.ti/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "mật độ, độ đặc",
-      "word_family": ["dense (adj)", "densely (adv)"],
+      "word_family": [
+        "dense (adj.)",
+        "densely (adv.)",
+        "denseness (n.)"
+      ],
       "found_in": "both",
       "context": "This is a disease where bones show reduced density, usually caused by insufficient exercise, reduced calcium intake or food starvation."
     },
@@ -463,9 +879,18 @@
       "ipa": "/ˌɪn.səˈfɪʃ.ənt/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "không đủ, thiếu hụt",
-      "word_family": ["sufficient (adj)", "insufficiency (n)", "insufficiently (adv)"],
+      "word_family": [
+        "insufficiency (n.)",
+        "insufficiently (adv.)",
+        "sufficient (adj.)",
+        "sufficiently (adv.)",
+        "sufficiency (n.)",
+        "suffice (v.)"
+      ],
       "found_in": "passage",
       "context": "Osteoporosis is usually caused by insufficient exercise, reduced calcium intake or food starvation."
     },
@@ -474,7 +899,10 @@
       "ipa": "/ˈɪn.teɪk/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Agriculture & Food"],
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food"
+      ],
       "meaning_vi": "lượng hấp thụ, lượng nạp vào cơ thể",
       "word_family": [],
       "found_in": "passage",
@@ -485,9 +913,16 @@
       "ipa": "/stɑːˈveɪ.ʃən/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Agriculture & Food"],
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food"
+      ],
       "meaning_vi": "sự đói ăn, tình trạng thiếu đói kéo dài",
-      "word_family": ["starve (v)", "starving (adj)"],
+      "word_family": [
+        "starve (v.)",
+        "starving (adj.)",
+        "starved (adj.)"
+      ],
       "found_in": "passage",
       "context": "This is a disease where bones show reduced density, usually caused by insufficient exercise, reduced calcium intake or food starvation."
     },
@@ -496,9 +931,17 @@
       "ipa": "/ˌriːˈmɒd.əl/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "tái cấu trúc, tái tạo lại (mô xương)",
-      "word_family": ["remodelling (n)"],
+      "word_family": [
+        "remodelled (adj.)",
+        "remodelling (n.)",
+        "model (n.)",
+        "model (v.)"
+      ],
       "found_in": "passage",
       "context": "Bone tissue is constantly being remodelled, meaning that bone is added or removed, depending on nutrient availability."
     },
@@ -507,9 +950,25 @@
       "ipa": "/ˈnjuː.tri.ənt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Agriculture & Food"],
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food"
+      ],
       "meaning_vi": "chất dinh dưỡng",
-      "word_family": ["nutrition (n)", "nutritious (adj)", "nutritional (adj)"],
+      "word_family": [
+        "nutrient (adj.)",
+        "nutrition (n.)",
+        "nutritional (adj.)",
+        "nutritionally (adv.)",
+        "nutritionist (n.)",
+        "nutritious (adj.)",
+        "nutritiously (adv.)",
+        "nutritiousness (n.)",
+        "nutritive (adj.)",
+        "malnutrition (n.)",
+        "undernutrition (n.)",
+        "nutrient-rich (adj.)"
+      ],
       "found_in": "passage",
       "context": "Bone is added or removed, depending on nutrient availability and the stress that the bone is under."
     },
@@ -518,7 +977,9 @@
       "ipa": "/ˌʌn.dəˈɡəʊ/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "trải qua (điều kiện khắc nghiệt, quá trình)",
       "word_family": [],
       "found_in": "passage",
@@ -529,9 +990,13 @@
       "ipa": "/ˈpreɡ.nən.si/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "thai kỳ, quá trình mang thai",
-      "word_family": ["pregnant (adj)"],
+      "word_family": [
+        "pregnant (adj.)"
+      ],
       "found_in": "passage",
       "context": "Female polar bears undergo extreme conditions during every pregnancy."
     },
@@ -540,9 +1005,16 @@
       "ipa": "/məˈtɜː.nə.ti/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Environment & Nature"],
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
       "meaning_vi": "thuộc về sinh sản, dành cho mẹ sinh con",
-      "word_family": ["maternal (adj)"],
+      "word_family": [
+        "maternity (n.)",
+        "maternal (adj.)",
+        "maternally (adv.)"
+      ],
       "found_in": "passage",
       "context": "Once autumn comes around, these females will dig maternity dens in the snow."
     },
@@ -551,9 +1023,15 @@
       "ipa": "/ˈfɑː.stɪŋ/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Agriculture & Food"],
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food"
+      ],
       "meaning_vi": "sự nhịn ăn kéo dài",
-      "word_family": ["fast (v)"],
+      "word_family": [
+        "fast (v.)",
+        "fast (n.)"
+      ],
       "found_in": "passage",
       "context": "This process results in about six months of fasting, where the female bears have to keep themselves and their cubs alive."
     },
@@ -562,9 +1040,16 @@
       "ipa": "/dɪˈpliːt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Environment & Nature"],
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
       "meaning_vi": "làm cạn kiệt, rút cạn nguồn dự trữ",
-      "word_family": ["depletion (n)", "depleted (adj)"],
+      "word_family": [
+        "depleted (adj.)",
+        "undepleted (adj.)",
+        "depletion (n.)"
+      ],
       "found_in": "passage",
       "context": "Female bears have to keep themselves and their cubs alive, depleting their own calcium and calorie reserves."
     },
@@ -573,9 +1058,20 @@
       "ipa": "/rɪˈzɜːv/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Environment & Nature"],
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
       "meaning_vi": "nguồn dự trữ (năng lượng, khoáng chất)",
-      "word_family": ["reserve (v)"],
+      "word_family": [
+        "reserve (v.)",
+        "reservation (n.)",
+        "reserved (adj.)",
+        "reservedly (adv.)",
+        "unreserved (adj.)",
+        "unreservedly (adv.)",
+        "reservist (n.)"
+      ],
       "found_in": "passage",
       "context": "Female bears survive by depleting their own calcium and calorie reserves."
     },
@@ -584,9 +1080,17 @@
       "ipa": "/ˌfɪz.iˈɒl.ə.dʒɪst/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "nhà sinh lý học",
-      "word_family": ["physiology (n)", "physiological (adj)"],
+      "word_family": [
+        "physiology (n.)",
+        "physiological (adj.)",
+        "physiologically (adv.)",
+        "physiologic (adj.)"
+      ],
       "found_in": "passage",
       "context": "Physiologists Alanda Lennox and Allen Goodship found an explanation for this paradox in 2008."
     },
@@ -595,9 +1099,14 @@
       "ipa": "/ˈpær.ə.dɒks/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "nghịch lý",
-      "word_family": ["paradoxical (adj)", "paradoxically (adv)"],
+      "word_family": [
+        "paradoxical (adj.)",
+        "paradoxically (adv.)"
+      ],
       "found_in": "passage",
       "context": "Physiologists Alanda Lennox and Allen Goodship found an explanation for this paradox in 2008."
     },
@@ -606,9 +1115,17 @@
       "ipa": "/ɪˈmɜːdʒ/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "chui ra, xuất hiện, bước ra khỏi",
-      "word_family": ["emergence (n)", "emerging (adj)"],
+      "word_family": [
+        "emergence (n.)",
+        "emergent (adj.)",
+        "emerging (adj.)",
+        "re-emerge (v.)",
+        "re-emergence (n.)"
+      ],
       "found_in": "passage",
       "context": "Six months later, when they finally emerged from the den with their cubs, there was no evidence of significant loss of bone density."
     },
@@ -617,9 +1134,21 @@
       "ipa": "/sɪɡˈnɪf.ɪ.kənt/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "đáng kể, có ý nghĩa quan trọng",
-      "word_family": ["significance (n)", "significantly (adv)", "insignificant (adj)"],
+      "word_family": [
+        "significance (n.)",
+        "significantly (adv.)",
+        "insignificance (n.)",
+        "insignificant (adj.)",
+        "insignificantly (adv.)",
+        "signify (v.)",
+        "signification (n.)",
+        "sign (n.)",
+        "sign (v.)"
+      ],
       "found_in": "passage",
       "context": "There was no evidence of significant loss of bone density."
     },
@@ -628,9 +1157,15 @@
       "ipa": "/ˈhaɪ.bə.neɪt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "ngủ đông",
-      "word_family": ["hibernation (n)", "hibernating (adj)"],
+      "word_family": [
+        "hibernation (n.)",
+        "hibernating (adj.)",
+        "hibernator (n.)"
+      ],
       "found_in": "passage",
       "context": "Hibernating brown bears do not have this capacity and must therefore resort to major bone reformation in the following spring."
     },
@@ -639,9 +1174,17 @@
       "ipa": "/kəˈpæs.ə.ti/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "khả năng, năng lực sinh học",
-      "word_family": ["capable (adj)"],
+      "word_family": [
+        "incapacity (n.)",
+        "capacious (adj.)",
+        "incapacitate (v.)",
+        "incapacitation (n.)"
+      ],
       "found_in": "passage",
       "context": "Hibernating brown bears do not have this capacity and must therefore resort to major bone reformation in the following spring."
     },
@@ -650,9 +1193,13 @@
       "ipa": "/rɪˈzɔːt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "phải dùng đến, buộc phải nhờ đến (biện pháp)",
-      "word_family": ["resort (n)"],
+      "word_family": [
+        "resort (n.)"
+      ],
       "found_in": "passage",
       "context": "Hibernating brown bears must therefore resort to major bone reformation in the following spring."
     },
@@ -661,9 +1208,22 @@
       "ipa": "/ˈmek.ə.nɪ.zəm/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "cơ chế hoạt động",
-      "word_family": ["mechanical (adj)"],
+      "word_family": [
+        "mechanic (n.)",
+        "mechanics (n.)",
+        "mechanical (adj.)",
+        "mechanically (adv.)",
+        "mechanistic (adj.)",
+        "mechanise (v.)",
+        "mechanize (v.)",
+        "mechanisation (n.)",
+        "mechanization (n.)"
+      ],
       "found_in": "both",
       "context": "If the mechanism of bone remodelling in polar bears can be understood, many bedridden humans, and even astronauts, could potentially benefit."
     },
@@ -672,7 +1232,9 @@
       "ipa": "/ˈbedˌrɪd.ən/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "nằm liệt giường (do bệnh tật hoặc tuổi già)",
       "word_family": [],
       "found_in": "passage",
@@ -683,9 +1245,15 @@
       "ipa": "/pəˈten.ʃəl.i/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "có tiềm năng, có khả năng",
-      "word_family": ["potential (adj)", "potential (n)"],
+      "word_family": [
+        "potential (adj.)",
+        "potential (n.)",
+        "potentiality (n.)"
+      ],
       "found_in": "passage",
       "context": "Many bedridden humans, and even astronauts, could potentially benefit."
     },
@@ -694,9 +1262,20 @@
       "ipa": "/ˌkɒn.səˈveɪ.ʃən/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "sự bảo tồn (thiên nhiên, động vật hoang dã)",
-      "word_family": ["conserve (v)", "conservationist (n)"],
+      "word_family": [
+        "conserve (v.)",
+        "conservationist (n.)",
+        "conservator (n.)",
+        "conservatory (n.)",
+        "conservative (adj.)",
+        "conservative (n.)",
+        "conservatively (adv.)",
+        "conservatism (n.)"
+      ],
       "found_in": "passage",
       "context": "The medical benefits of the polar bear for humanity certainly have their importance in our conservation efforts."
     },
@@ -705,9 +1284,25 @@
       "ipa": "/pəˈzes/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "sở hữu, có (đặc tính, cảm xúc)",
-      "word_family": ["possession (n)", "possessive (adj)"],
+      "word_family": [
+        "possession (n.)",
+        "possessive (adj.)",
+        "possessive (n.)",
+        "possessively (adv.)",
+        "possessiveness (n.)",
+        "possessor (n.)",
+        "possessed (adj.)",
+        "dispossess (v.)",
+        "dispossessed (adj.)",
+        "dispossession (n.)",
+        "repossess (v.)",
+        "repossession (n.)"
+      ],
       "found_in": "passage",
       "context": "We tend to want to protect animals we think are intelligent and possess emotions, such as elephants and primates."
     },
@@ -716,9 +1311,14 @@
       "ipa": "/ˈpraɪ.meɪt/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "động vật linh trưởng",
-      "word_family": [],
+      "word_family": [
+        "primatology (n.)",
+        "primatologist (n.)"
+      ],
       "found_in": "passage",
       "context": "We tend to want to protect animals we think are intelligent and possess emotions, such as elephants and primates."
     },
@@ -727,9 +1327,32 @@
       "ipa": "/pəˈsiːv/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "nhìn nhận, coi là, cảm nhận",
-      "word_family": ["perception (n)", "perceptive (adj)"],
+      "word_family": [
+        "perception (n.)",
+        "misperceive (v.)",
+        "misperception (n.)",
+        "perceptible (adj.)",
+        "perceptibly (adv.)",
+        "perceptibility (n.)",
+        "imperceptible (adj.)",
+        "imperceptibly (adv.)",
+        "imperceptibility (n.)",
+        "perceivable (adj.)",
+        "unperceivable (adj.)",
+        "perceptive (adj.)",
+        "perceptively (adv.)",
+        "perceptiveness (n.)",
+        "unperceptive (adj.)",
+        "perceptual (adj.)",
+        "perceptually (adv.)",
+        "perceived (adj.)",
+        "unperceived (adj.)",
+        "perceiver (n.)"
+      ],
       "found_in": "passage",
       "context": "Bears, on the other hand, seem to be perceived as stupid and in many cases violent."
     },
@@ -738,9 +1361,19 @@
       "ipa": "/ˈvaɪə.lənt/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Society & Demographics"],
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
       "meaning_vi": "hung dữ, bạo lực",
-      "word_family": ["violence (n)", "violently (adv)"],
+      "word_family": [
+        "violence (n.)",
+        "violently (adv.)",
+        "nonviolent (adj.)",
+        "non-violent (adj.)",
+        "nonviolence (n.)",
+        "non-violence (n.)"
+      ],
       "found_in": "passage",
       "context": "Bears, on the other hand, seem to be perceived as stupid and in many cases violent."
     },
@@ -749,9 +1382,14 @@
       "ipa": "/ˌæn.ɪkˈdəʊ.təl/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "mang tính giai thoại, dựa trên quan sát cá nhân (chưa phải thí nghiệm chính thức)",
-      "word_family": ["anecdote (n)", "anecdotally (adv)"],
+      "word_family": [
+        "anecdote (n.)",
+        "anecdotally (adv.)"
+      ],
       "found_in": "passage",
       "context": "And yet anecdotal evidence from the field challenges those assumptions."
     },
@@ -760,9 +1398,19 @@
       "ipa": "/əˈsʌmp.ʃən/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "giả định, nhận định mặc nhiên",
-      "word_family": ["assume (v)"],
+      "word_family": [
+        "assume (v.)",
+        "assumed (adj.)",
+        "assuming (conj.)",
+        "assuming (adj.)",
+        "unassuming (adj.)",
+        "unassumingly (adv.)",
+        "assumable (adj.)"
+      ],
       "found_in": "passage",
       "context": "Anecdotal evidence from the field challenges those assumptions, suggesting that polar bears have good problem-solving abilities."
     },
@@ -771,9 +1419,24 @@
       "ipa": "/əbˈzɜːv/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "quan sát, theo dõi (nghiên cứu)",
-      "word_family": ["observation (n)", "observer (n)"],
+      "word_family": [
+        "observer (n.)",
+        "observable (adj.)",
+        "observably (adv.)",
+        "unobservable (adj.)",
+        "observant (adj.)",
+        "observantly (adv.)",
+        "observation (n.)",
+        "observational (adj.)",
+        "observance (n.)",
+        "observatory (n.)",
+        "observed (adj.)",
+        "unobserved (adj.)"
+      ],
       "found_in": "passage",
       "context": "A male bear called GoGo in Tennoji Zoo has even been observed making use of a tool to manipulate his environment."
     },
@@ -782,9 +1445,19 @@
       "ipa": "/məˈnɪp.jʊ.leɪt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "thao tác, điều khiển, tác động khéo léo",
-      "word_family": ["manipulation (n)", "manipulative (adj)"],
+      "word_family": [
+        "manipulation (n.)",
+        "manipulative (adj.)",
+        "manipulatively (adv.)",
+        "manipulativeness (n.)",
+        "manipulator (n.)",
+        "manipulable (adj.)"
+      ],
       "found_in": "both",
       "context": "A male bear called GoGo in Tennoji Zoo, Osaka, has even been observed making use of a tool to manipulate his environment."
     },
@@ -793,9 +1466,17 @@
       "ipa": "/dɪsˈlɒdʒ/",
       "pos": "v",
       "cefr": "C2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "làm rơi xuống, đánh bật ra khỏi vị trí",
-      "word_family": [],
+      "word_family": [
+        "dislodgement (n.)",
+        "lodge (v.)",
+        "lodge (n.)",
+        "lodger (n.)",
+        "lodging (n.)"
+      ],
       "found_in": "passage",
       "context": "The bear used a tree branch on multiple occasions to dislodge a piece of meat hung out of his reach."
     },
@@ -804,9 +1485,15 @@
       "ipa": "/ˈwɪt.nəs/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "chứng kiến, ghi nhận trực tiếp",
-      "word_family": ["witness (n)"],
+      "word_family": [
+        "witness (n.)",
+        "eyewitness (n.)",
+        "unwitnessed (adj.)"
+      ],
       "found_in": "passage",
       "context": "Problem-solving ability has also been witnessed in wild polar bears, although not as obviously as with GoGo."
     },
@@ -815,9 +1502,26 @@
       "ipa": "/ˈkæl.kjʊ.leɪ.tɪd/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "có tính toán kỹ lưỡng, có chủ đích",
-      "word_family": ["calculate (v)", "calculation (n)"],
+      "word_family": [
+        "calculate (v.)",
+        "calculation (n.)",
+        "calculator (n.)",
+        "calculable (adj.)",
+        "incalculable (adj.)",
+        "incalculably (adv.)",
+        "calculatedly (adv.)",
+        "uncalculated (adj.)",
+        "calculating (adj.)",
+        "calculatingly (adv.)",
+        "miscalculate (v.)",
+        "miscalculation (n.)",
+        "recalculate (v.)",
+        "recalculation (n.)"
+      ],
       "found_in": "passage",
       "context": "A calculated move by a male bear involved running and jumping onto barrels in an attempt to get to a photographer."
     },
@@ -826,9 +1530,17 @@
       "ipa": "/dɪˈlɪb.ər.ət/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "có chủ ý, có cân nhắc",
-      "word_family": ["deliberately (adv)", "deliberation (n)"],
+      "word_family": [
+        "deliberate (v.)",
+        "deliberately (adv.)",
+        "deliberateness (n.)",
+        "deliberation (n.)",
+        "deliberative (adj.)"
+      ],
       "found_in": "passage",
       "context": "In other studies, such as one by Alison Ames in 2008, polar bears showed deliberate and focused manipulation."
     },
@@ -837,9 +1549,18 @@
       "ipa": "/ˈdem.ən.streɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "chứng minh, cho thấy rõ",
-      "word_family": ["demonstration (n)"],
+      "word_family": [
+        "demonstrable (adj.)",
+        "demonstrably (adv.)",
+        "demonstration (n.)",
+        "demonstrative (adj.)",
+        "demonstratively (adv.)",
+        "demonstrator (n.)"
+      ],
       "found_in": "passage",
       "context": "The study demonstrates that bears are capable of agile and thought-out behaviours."
     },
@@ -848,9 +1569,17 @@
       "ipa": "/ˈkeɪ.pə.bəl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "có khả năng làm được",
-      "word_family": ["capability (n)", "incapable (adj)"],
+      "word_family": [
+        "capability (n.)",
+        "capably (adv.)",
+        "incapable (adj.)",
+        "incapably (adv.)",
+        "incapability (n.)"
+      ],
       "found_in": "passage",
       "context": "The study demonstrates that bears are capable of agile and thought-out behaviours."
     },
@@ -859,9 +1588,14 @@
       "ipa": "/ˈædʒ.aɪl/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "nhanh nhẹn, linh hoạt (cả thể chất lẫn tư duy)",
-      "word_family": ["agility (n)"],
+      "word_family": [
+        "agility (n.)",
+        "agilely (adv.)"
+      ],
       "found_in": "passage",
       "context": "The study demonstrates that bears are capable of agile and thought-out behaviours."
     },
@@ -870,9 +1604,17 @@
       "ipa": "/frʌsˈtreɪ.ʃən/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Health & Medicine"],
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine"
+      ],
       "meaning_vi": "sự bực bội, thất vọng, ức chế",
-      "word_family": ["frustrate (v)", "frustrated (adj)", "frustrating (adj)"],
+      "word_family": [
+        "frustrate (v.)",
+        "frustrated (adj.)",
+        "frustrating (adj.)",
+        "frustratingly (adv.)"
+      ],
       "found_in": "passage",
       "context": "Many bears have been seen to hit out at ice and snow - seemingly out of frustration - when they have just missed out on a kill."
     },
@@ -881,9 +1623,14 @@
       "ipa": "/ˈspiː.ʃiːz/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "loài (sinh vật)",
-      "word_family": [],
+      "word_family": [
+        "speciation (n.)",
+        "subspecies (n.)"
+      ],
       "found_in": "both",
       "context": "Moreover, polar bears can form unusual relationships with other species."
     },
@@ -892,9 +1639,16 @@
       "ipa": "/rɪˈmɑː.kə.bli/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "đáng chú ý, kỳ diệu thay",
-      "word_family": ["remarkable (adj)", "remark (n)"],
+      "word_family": [
+        "remark (n.)",
+        "remark (v.)",
+        "remarkable (adj.)",
+        "unremarkable (adj.)"
+      ],
       "found_in": "passage",
       "context": "Remarkably, one hand-raised polar bear called Agee has formed a close relationship with her owner Mark Dumas."
     },
@@ -903,9 +1657,16 @@
       "ipa": "/əˈstɒn.ɪ.ʃɪŋ/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "đáng kinh ngạc, gây bất ngờ lớn",
-      "word_family": ["astonish (v)", "astonishment (n)", "astonished (adj)"],
+      "word_family": [
+        "astonish (v.)",
+        "astonished (adj.)",
+        "astonishingly (adv.)",
+        "astonishment (n.)"
+      ],
       "found_in": "passage",
       "context": "This is even more astonishing since polar bears are known to actively hunt humans in the wild."
     },
@@ -914,9 +1675,13 @@
       "ipa": "/ɪkˈstɪŋk.ʃən/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "sự tuyệt chủng",
-      "word_family": ["extinct (adj)"],
+      "word_family": [
+        "extinct (adj.)"
+      ],
       "found_in": "passage",
       "context": "If climate change were to lead to their extinction, this would mean the loss of potential breakthroughs in human medicine."
     },
@@ -925,9 +1690,16 @@
       "ipa": "/ˈbreɪk.θruː/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "bước đột phá (khoa học, y học)",
-      "word_family": [],
+      "word_family": [
+        "break through (v.)",
+        "break (n.)",
+        "break (v.)"
+      ],
       "found_in": "passage",
       "context": "Their extinction would mean not only the loss of potential breakthroughs in human medicine, but the disappearance of an intelligent, majestic animal."
     },
@@ -936,9 +1708,14 @@
       "ipa": "/məˈdʒes.tɪk/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "oai vệ, hùng vĩ, tráng lệ",
-      "word_family": ["majesty (n)", "majestically (adv)"],
+      "word_family": [
+        "majesty (n.)",
+        "majestically (adv.)"
+      ],
       "found_in": "passage",
       "context": "More importantly, it would mean the disappearance of an intelligent, majestic animal."
     },
@@ -947,9 +1724,16 @@
       "ipa": "/ˈbɪld.ʌp/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "sự tích tụ dần dần",
-      "word_family": ["build up (phr v)"],
+      "word_family": [
+        "build up (v.)",
+        "built-up (adj.)",
+        "build (n.)",
+        "build (v.)"
+      ],
       "found_in": "question",
       "context": "Polar bears suffer from various health problems due to the build-up of fat under their skin."
     },
@@ -958,9 +1742,24 @@
       "ipa": "/ˈkɒn.ʃəs/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "có ý thức, có chủ đích",
-      "word_family": ["consciousness (n)", "consciously (adv)", "unconscious (adj)"],
+      "word_family": [
+        "consciously (adv.)",
+        "consciousness (n.)",
+        "unconscious (adj.)",
+        "unconscious (n.)",
+        "unconsciously (adv.)",
+        "unconsciousness (n.)",
+        "subconscious (adj.)",
+        "subconscious (n.)",
+        "subconsciously (adv.)",
+        "self-conscious (adj.)",
+        "self-consciously (adv.)",
+        "self-consciousness (n.)"
+      ],
       "found_in": "question",
       "context": "Polar bears have displayed behaviour such as conscious manipulation of objects and activity similar to a game."
     }
@@ -970,85 +1769,121 @@
       "question_num": "Q1",
       "in_question": "suffer from various health problems due to the build-up of fat under their skin",
       "in_passage": "up to 11 centimetres of fat underneath their skin",
-      "topics": ["Health & Medicine"]
+      "topics": [
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q1",
       "in_question": "suffer from various health problems (FALSE)",
       "in_passage": "Yet the polar bear experiences no such consequences",
-      "topics": ["Health & Medicine"]
+      "topics": [
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q2",
       "in_question": "compared different groups of polar bears (FALSE)",
       "in_passage": "compared the genetic structure of polar bears with that of their closest relatives from a warmer climate, the brown bears",
-      "topics": ["Science & Space", "Environment & Nature"]
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q4",
       "in_question": "control their levels of 'bad' cholesterol by genetic means",
       "in_passage": "a gene known as APoB, which reduces levels of low-density lipoproteins (LDLs) - a form of 'bad' cholesterol",
-      "topics": ["Health & Medicine", "Science & Space"]
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q5",
       "in_question": "survive for about six months without food",
       "in_passage": "about six months of fasting, where the female bears have to keep themselves and their cubs alive",
-      "topics": ["Environment & Nature", "Health & Medicine"]
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q6",
       "in_question": "bones of female polar bears were very weak when they came out of their dens",
       "in_passage": "when they finally emerged from the den with their cubs, there was no evidence of significant loss of bone density",
-      "topics": ["Health & Medicine", "Environment & Nature"]
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q7",
       "in_question": "mechanism for increasing bone density could also be used by people one day",
       "in_passage": "If the mechanism of bone remodelling in polar bears can be understood, many bedridden humans, and even astronauts, could potentially benefit",
-      "topics": ["Health & Medicine", "Science & Space"]
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q8",
       "in_question": "People think of bears as unintelligent and violent",
       "in_passage": "seem to be perceived as stupid and in many cases violent",
-      "topics": ["Environment & Nature", "Society & Demographics"]
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics"
+      ]
     },
     {
       "question_num": "Q9",
       "in_question": "using a branch as a tool",
       "in_passage": "making use of a tool to manipulate his environment",
-      "topics": ["Environment & Nature", "Science & Space"]
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q10",
       "in_question": "knock down some meat",
       "in_passage": "dislodge a piece of meat hung out of his reach",
-      "topics": ["Environment & Nature"]
+      "topics": [
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q11",
       "in_question": "worked out a method of reaching a platform where a photographer was located",
       "in_passage": "A calculated move by a male bear involved running and jumping onto barrels in an attempt to get to a photographer standing on a platform four metres high",
-      "topics": ["Environment & Nature"]
+      "topics": [
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q12",
       "in_question": "conscious manipulation of objects",
       "in_passage": "deliberate and focused manipulation",
-      "topics": ["Science & Space", "Environment & Nature"]
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q12",
       "in_question": "activity similar to a game",
       "in_passage": "putting objects in piles and then knocking them over in what appeared to be a game",
-      "topics": ["Environment & Nature"]
+      "topics": [
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q13",
       "in_question": "make movements suggesting frustration if disappointed when hunting",
       "in_passage": "hit out at ice and snow-seemingly out of frustration - when they have just missed out on a kill",
-      "topics": ["Environment & Nature"]
+      "topics": [
+        "Environment & Nature"
+      ]
     }
   ]
 }

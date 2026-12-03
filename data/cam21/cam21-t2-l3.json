@@ -143,9 +143,12 @@
       ],
       "meaning_vi": "gia sư, giảng viên hướng dẫn",
       "word_family": [
-        "tutor",
-        "tutorial",
-        "tutoring"
+        "tutor (v.)",
+        "tuition (n.)",
+        "tutorial (n.)",
+        "tutorial (adj.)",
+        "tutoring (n.)",
+        "tutorship (n.)"
       ],
       "found_in": "passage",
       "context": "You will hear two food science students called Nadia and Fergus talking to their tutor about their course."
@@ -161,7 +164,8 @@
       ],
       "meaning_vi": "ý kiến phản hồi, nhận xét",
       "word_family": [
-        "feedback"
+        "feed (n.)",
+        "feed (v.)"
       ],
       "found_in": "passage",
       "context": "So, this is a chance for you to give us some feedback about different aspects of your course."
@@ -176,7 +180,7 @@
       ],
       "meaning_vi": "khía cạnh, mặt",
       "word_family": [
-        "aspect"
+        "aspectual (adj.)"
       ],
       "found_in": "passage",
       "context": "So, this is a chance for you to give us some feedback about different aspects of your course."
@@ -191,7 +195,7 @@
       ],
       "meaning_vi": "buổi học, phiên thảo luận",
       "word_family": [
-        "session"
+        "sessional (adj.)"
       ],
       "found_in": "both",
       "context": "I've enjoyed the sessions on food safety."
@@ -207,10 +211,12 @@
       ],
       "meaning_vi": "sự an toàn",
       "word_family": [
-        "safe",
-        "safely",
-        "safety",
-        "unsafe"
+        "safe (adj.)",
+        "safe (n.)",
+        "safely (adv.)",
+        "safeness (n.)",
+        "unsafe (adj.)",
+        "unsafely (adv.)"
       ],
       "found_in": "both",
       "context": "I've enjoyed the sessions on food safety."
@@ -226,8 +232,14 @@
       ],
       "meaning_vi": "tỷ lệ, mức độ",
       "word_family": [
-        "rate",
-        "rating"
+        "rate (v.)",
+        "rating (n.)",
+        "rated (adj.)",
+        "unrated (adj.)",
+        "overrate (v.)",
+        "overrated (adj.)",
+        "underrate (v.)",
+        "underrated (adj.)"
       ],
       "found_in": "passage",
       "context": "There was some information there that I found really surprising, although some was stuff I knew already, like the rise in rates of obesity."
@@ -243,8 +255,7 @@
       ],
       "meaning_vi": "bệnh béo phì",
       "word_family": [
-        "obese",
-        "obesity"
+        "obese (adj.)"
       ],
       "found_in": "passage",
       "context": "There was some information there that I found really surprising, although some was stuff I knew already, like the rise in rates of obesity."
@@ -260,8 +271,7 @@
       ],
       "meaning_vi": "béo phì",
       "word_family": [
-        "obese",
-        "obesity"
+        "obesity (n.)"
       ],
       "found_in": "question",
       "context": "the number of people who are obese"
@@ -276,8 +286,19 @@
       ],
       "meaning_vi": "nhận ra, nhận thức được",
       "word_family": [
-        "realize",
-        "realization"
+        "real (adj.)",
+        "really (adv.)",
+        "realizable (adj.)",
+        "unrealizable (adj.)",
+        "realization (n.)",
+        "realized (adj.)",
+        "unrealized (adj.)",
+        "realism (n.)",
+        "realist (n.)",
+        "realistic (adj.)",
+        "unrealistic (adj.)",
+        "realistically (adv.)",
+        "reality (n.)"
       ],
       "found_in": "passage",
       "context": "I hadn't realized that unsafe food causes more than 200 different diseases."
@@ -293,9 +314,12 @@
       ],
       "meaning_vi": "không an toàn, nguy hiểm",
       "word_family": [
-        "safe",
-        "unsafe",
-        "safety"
+        "safe (adj.)",
+        "safe (n.)",
+        "safely (adv.)",
+        "safety (n.)",
+        "safeguard (v.)",
+        "safeguard (n.)"
       ],
       "found_in": "passage",
       "context": "I hadn't realized that unsafe food causes more than 200 different diseases."
@@ -310,8 +334,7 @@
       ],
       "meaning_vi": "bệnh tật, căn bệnh",
       "word_family": [
-        "disease",
-        "diseased"
+        "diseased (adj.)"
       ],
       "found_in": "both",
       "context": "I hadn't realized that unsafe food causes more than 200 different diseases."
@@ -328,9 +351,12 @@
       ],
       "meaning_vi": "bị ô nhiễm, bị nhiễm bẩn/nhiễm khuẩn",
       "word_family": [
-        "contaminate",
-        "contaminated",
-        "contamination"
+        "contaminate (v.)",
+        "contaminant (n.)",
+        "uncontaminated (adj.)",
+        "contamination (n.)",
+        "decontaminate (v.)",
+        "decontamination (n.)"
       ],
       "found_in": "question",
       "context": "the number of diseases caused by contaminated food"
@@ -346,9 +372,13 @@
       ],
       "meaning_vi": "sự kháng thuốc, sức đề kháng",
       "word_family": [
-        "resist",
-        "resistance",
-        "resistant"
+        "resist (v.)",
+        "resistant (adj.)",
+        "resister (n.)",
+        "resistible (adj.)",
+        "irresistible (adj.)",
+        "irresistibly (adv.)",
+        "unresisting (adj.)"
       ],
       "found_in": "passage",
       "context": "And speaking of diseases, I knew resistance to antibiotics is on the increase, but I didn't know why."
@@ -364,7 +394,8 @@
       ],
       "meaning_vi": "thuốc kháng sinh",
       "word_family": [
-        "antibiotic"
+        "antibiotic (adj.)",
+        "antibiotic-resistant (adj.)"
       ],
       "found_in": "both",
       "context": "And speaking of diseases, I knew resistance to antibiotics is on the increase, but I didn't know why."
@@ -379,11 +410,7 @@
         "Health & Medicine"
       ],
       "meaning_vi": "đang gia tăng",
-      "word_family": [
-        "increase",
-        "increasing",
-        "increasingly"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "And speaking of diseases, I knew resistance to antibiotics is on the increase, but I didn't know why."
     },
@@ -397,10 +424,14 @@
       ],
       "meaning_vi": "một phần, phần nào",
       "word_family": [
-        "part",
-        "partly",
-        "partial",
-        "partially"
+        "part (n.)",
+        "part (v.)",
+        "partial (adj.)",
+        "partially (adv.)",
+        "partiality (n.)",
+        "impartial (adj.)",
+        "impartially (adv.)",
+        "impartiality (n.)"
       ],
       "found_in": "passage",
       "context": "That it's partly because when animals are treated with antibiotics then consumed by humans."
@@ -416,8 +447,16 @@
       ],
       "meaning_vi": "điều trị, xử lý",
       "word_family": [
-        "treat",
-        "treatment"
+        "treat (n.)",
+        "treatment (n.)",
+        "treatable (adj.)",
+        "untreatable (adj.)",
+        "treated (adj.)",
+        "untreated (adj.)",
+        "mistreat (v.)",
+        "mistreatment (n.)",
+        "maltreat (v.)",
+        "maltreatment (n.)"
       ],
       "found_in": "both",
       "context": "That it's partly because when animals are treated with antibiotics then consumed by humans."
@@ -433,9 +472,17 @@
       ],
       "meaning_vi": "tiêu thụ, ăn uống",
       "word_family": [
-        "consume",
-        "consumer",
-        "consumption"
+        "consumer (n.)",
+        "consumerism (n.)",
+        "consumerist (adj.)",
+        "consumption (n.)",
+        "consumable (adj.)",
+        "consumable (n.)",
+        "consuming (adj.)",
+        "all-consuming (adj.)",
+        "time-consuming (adj.)",
+        "consumed (adj.)",
+        "unconsumed (adj.)"
       ],
       "found_in": "passage",
       "context": "That it's partly because when animals are treated with antibiotics then consumed by humans."
@@ -450,9 +497,7 @@
         "Environment & Nature"
       ],
       "meaning_vi": "chuỗi thức ăn",
-      "word_family": [
-        "food chain"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "The antibiotics get into the food chain."
     },
@@ -466,9 +511,13 @@
       ],
       "meaning_vi": "cung cấp",
       "word_family": [
-        "provide",
-        "provider",
-        "provision"
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
       ],
       "found_in": "both",
       "context": "Then the sessions provided a lot of information about plastic pollution from food packaging in the ocean."
@@ -483,10 +532,12 @@
       ],
       "meaning_vi": "sự ô nhiễm",
       "word_family": [
-        "pollute",
-        "polluted",
-        "pollution",
-        "pollutant"
+        "pollute (v.)",
+        "pollutant (n.)",
+        "polluter (n.)",
+        "polluted (adj.)",
+        "unpolluted (adj.)",
+        "polluting (adj.)"
       ],
       "found_in": "passage",
       "context": "Then the sessions provided a lot of information about plastic pollution from food packaging in the ocean."
@@ -503,9 +554,17 @@
       ],
       "meaning_vi": "bao bì, vật liệu đóng gói",
       "word_family": [
-        "pack",
-        "package",
-        "packaging"
+        "pack (n.)",
+        "pack (v.)",
+        "package (n.)",
+        "package (v.)",
+        "packaged (adj.)",
+        "packed (adj.)",
+        "packer (n.)",
+        "packet (n.)",
+        "packing (n.)",
+        "repackage (v.)",
+        "unpack (v.)"
       ],
       "found_in": "passage",
       "context": "Then the sessions provided a lot of information about plastic pollution from food packaging in the ocean."
@@ -521,9 +580,12 @@
       ],
       "meaning_vi": "nhận thức được, biết về",
       "word_family": [
-        "aware",
-        "awareness",
-        "unaware"
+        "awareness (n.)",
+        "unaware (adj.)",
+        "unawares (adv.)",
+        "unawareness (n.)",
+        "self-aware (adj.)",
+        "self-awareness (n.)"
       ],
       "found_in": "passage",
       "context": "But I think that most of us were already aware of that."
@@ -539,10 +601,11 @@
       ],
       "meaning_vi": "một cách không cần thiết",
       "word_family": [
-        "necessary",
-        "unnecessary",
-        "unnecessarily",
-        "necessity"
+        "necessary (adj.)",
+        "necessarily (adv.)",
+        "unnecessary (adj.)",
+        "necessity (n.)",
+        "necessitate (v.)"
       ],
       "found_in": "passage",
       "context": "But I thought we could have done more on how much food is thrown away unnecessarily through fear of it being out of date."
@@ -557,9 +620,11 @@
       ],
       "meaning_vi": "không cần thiết",
       "word_family": [
-        "necessary",
-        "unnecessary",
-        "unnecessarily"
+        "necessary (adj.)",
+        "necessarily (adv.)",
+        "unnecessarily (adv.)",
+        "necessity (n.)",
+        "necessitate (v.)"
       ],
       "found_in": "question",
       "context": "This seemed like an unnecessary stage."
@@ -574,9 +639,7 @@
       ],
       "meaning_vi": "hết hạn sử dụng, lỗi thời",
       "word_family": [
-        "date",
-        "outdated",
-        "out of date"
+        "out of date (adj.)"
       ],
       "found_in": "passage",
       "context": "But I thought we could have done more on how much food is thrown away unnecessarily through fear of it being out of date."
@@ -592,7 +655,10 @@
       ],
       "meaning_vi": "đề cập, nhắc đến",
       "word_family": [
-        "mention"
+        "mention (n.)",
+        "mentionable (adj.)",
+        "unmentionable (adj.)",
+        "unmentioned (adj.)"
       ],
       "found_in": "passage",
       "context": "That was only mentioned in passing."
@@ -607,9 +673,13 @@
       ],
       "meaning_vi": "nhân tiện, lướt qua, đề cập sơ qua",
       "word_family": [
-        "pass",
-        "passing",
-        "in passing"
+        "pass (v.)",
+        "pass (n.)",
+        "passing (adj.)",
+        "passing (n.)",
+        "passable (adj.)",
+        "passably (adv.)",
+        "passage (n.)"
       ],
       "found_in": "passage",
       "context": "That was only mentioned in passing."
@@ -623,9 +693,7 @@
         "Education & Learning"
       ],
       "meaning_vi": "ghi nhớ, lưu tâm",
-      "word_family": [
-        "bear in mind"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "OK, I'll bear that in mind."
     },
@@ -640,8 +708,10 @@
       ],
       "meaning_vi": "giảng viên đại học",
       "word_family": [
-        "lecture",
-        "lecturer"
+        "lecture (n.)",
+        "lecture (v.)",
+        "lecturing (n.)",
+        "lectureship (n.)"
       ],
       "found_in": "passage",
       "context": "What did you think about the sessions from visiting lecturers, Fergus?"
@@ -657,10 +727,14 @@
       ],
       "meaning_vi": "ngăn chặn, phòng ngừa",
       "word_family": [
-        "prevent",
-        "prevention",
-        "preventive",
-        "preventable"
+        "prevention (n.)",
+        "preventable (adj.)",
+        "unpreventable (adj.)",
+        "preventive (adj.)",
+        "preventive (n.)",
+        "preventative (adj.)",
+        "preventative (n.)",
+        "preventively (adv.)"
       ],
       "found_in": "both",
       "context": "For me, the most interesting one was about that project to prevent companies giving incorrect information to consumers about food."
@@ -676,9 +750,14 @@
       ],
       "meaning_vi": "không chính xác, sai lệch",
       "word_family": [
-        "correct",
-        "incorrect",
-        "incorrectly"
+        "correct (adj.)",
+        "correct (v.)",
+        "correctly (adv.)",
+        "correctness (n.)",
+        "correction (n.)",
+        "corrective (adj.)",
+        "incorrectly (adv.)",
+        "incorrectness (n.)"
       ],
       "found_in": "passage",
       "context": "For me, the most interesting one was about that project to prevent companies giving incorrect information to consumers about food."
@@ -694,9 +773,14 @@
       ],
       "meaning_vi": "người tiêu dùng",
       "word_family": [
-        "consume",
-        "consumer",
-        "consumption"
+        "consume (v.)",
+        "consumerism (n.)",
+        "consumerist (adj.)",
+        "consumption (n.)",
+        "consumable (adj.)",
+        "consumable (n.)",
+        "consuming (adj.)",
+        "all-consuming (adj.)"
       ],
       "found_in": "passage",
       "context": "For me, the most interesting one was about that project to prevent companies giving incorrect information to consumers about food."
@@ -713,8 +797,11 @@
       ],
       "meaning_vi": "sự gian lận, lừa đảo",
       "word_family": [
-        "fraud",
-        "fraudulent"
+        "fraudster (n.)",
+        "fraudulent (adj.)",
+        "fraudulently (adv.)",
+        "fraudulence (n.)",
+        "defraud (v.)"
       ],
       "found_in": "both",
       "context": "Food fraud, yes."
@@ -730,7 +817,10 @@
       ],
       "meaning_vi": "giải quyết, xử lý (vấn đề)",
       "word_family": [
-        "address"
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
       ],
       "found_in": "passage",
       "context": "I thought it was really good to address a problem that's faced by so many different groups, people with special religious rules, as well as vegetarians and vegans."
@@ -746,9 +836,11 @@
       ],
       "meaning_vi": "thuộc về tôn giáo",
       "word_family": [
-        "religion",
-        "religious",
-        "religiously"
+        "religion (n.)",
+        "religiously (adv.)",
+        "religiousness (n.)",
+        "irreligious (adj.)",
+        "non-religious (adj.)"
       ],
       "found_in": "passage",
       "context": "I thought it was really good to address a problem that's faced by so many different groups, people with special religious rules, as well as vegetarians and vegans."
@@ -764,8 +856,10 @@
       ],
       "meaning_vi": "người ăn chay",
       "word_family": [
-        "vegetarian",
-        "vegetarianism"
+        "vegetarian (adj.)",
+        "vegetarianism (n.)",
+        "vegetable (n.)",
+        "vegetation (n.)"
       ],
       "found_in": "passage",
       "context": "I thought it was really good to address a problem that's faced by so many different groups, people with special religious rules, as well as vegetarians and vegans."
@@ -781,8 +875,8 @@
       ],
       "meaning_vi": "người ăn thuần chay",
       "word_family": [
-        "vegan",
-        "veganism"
+        "vegan (adj.)",
+        "veganism (n.)"
       ],
       "found_in": "passage",
       "context": "I thought it was really good to address a problem that's faced by so many different groups, people with special religious rules, as well as vegetarians and vegans."
@@ -798,9 +892,11 @@
       ],
       "meaning_vi": "chứng dị ứng",
       "word_family": [
-        "allergy",
-        "allergic",
-        "allergen"
+        "allergic (adj.)",
+        "allergen (n.)",
+        "allergenic (adj.)",
+        "allergist (n.)",
+        "non-allergic (adj.)"
       ],
       "found_in": "passage",
       "context": "And those with allergies."
@@ -816,11 +912,17 @@
       ],
       "meaning_vi": "hiệu quả, có tác dụng",
       "word_family": [
-        "effect",
-        "effective",
-        "effectively",
-        "effectiveness",
-        "ineffective"
+        "effect (n.)",
+        "effect (v.)",
+        "ineffective (adj.)",
+        "effectively (adv.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
       ],
       "found_in": "passage",
       "context": "And another thing, we've had effective ways of analyzing DNA for some time now, and these can easily be applied to analyzing food."
@@ -836,10 +938,12 @@
       ],
       "meaning_vi": "phân tích",
       "word_family": [
-        "analyze",
-        "analysis",
-        "analytical",
-        "analyst"
+        "analyse (v.)",
+        "analysis (n.)",
+        "analyst (n.)",
+        "analytical (adj.)",
+        "analytic (adj.)",
+        "analytically (adv.)"
       ],
       "found_in": "passage",
       "context": "And another thing, we've had effective ways of analyzing DNA for some time now, and these can easily be applied to analyzing food."
@@ -854,9 +958,7 @@
         "Health & Medicine"
       ],
       "meaning_vi": "ADN (vật chất di truyền)",
-      "word_family": [
-        "DNA"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "And another thing, we've had effective ways of analyzing DNA for some time now, and these can easily be applied to analyzing food."
     },
@@ -871,9 +973,15 @@
       ],
       "meaning_vi": "áp dụng, ứng dụng",
       "word_family": [
-        "apply",
-        "application",
-        "applicable"
+        "application (n.)",
+        "applicant (n.)",
+        "appliance (n.)",
+        "applicable (adj.)",
+        "inapplicable (adj.)",
+        "applicability (n.)",
+        "applied (adj.)",
+        "reapply (v.)",
+        "misapply (v.)"
       ],
       "found_in": "passage",
       "context": "And another thing, we've had effective ways of analyzing DNA for some time now, and these can easily be applied to analyzing food."
@@ -889,8 +997,11 @@
       ],
       "meaning_vi": "nhà nghiên cứu",
       "word_family": [
-        "research",
-        "researcher"
+        "research (n.)",
+        "research (v.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
       ],
       "found_in": "passage",
       "context": "But what the researchers succeeded in doing was to ensure that these tests were carried out at different stages in the food's journey."
@@ -906,7 +1017,14 @@
       ],
       "meaning_vi": "đảm bảo, chắc chắn",
       "word_family": [
-        "ensure"
+        "sure (adj.)",
+        "surely (adv.)",
+        "assure (v.)",
+        "assurance (n.)",
+        "insure (v.)",
+        "insurance (n.)",
+        "reassure (v.)",
+        "reassurance (n.)"
       ],
       "found_in": "passage",
       "context": "But what the researchers succeeded in doing was to ensure that these tests were carried out at different stages in the food's journey."
@@ -922,7 +1040,16 @@
       ],
       "meaning_vi": "giai đoạn, bước",
       "word_family": [
-        "stage"
+        "stage (v.)",
+        "staged (adj.)",
+        "unstaged (adj.)",
+        "staging (n.)",
+        "backstage (adj.)",
+        "backstage (adv.)",
+        "onstage (adj.)",
+        "onstage (adv.)",
+        "offstage (adj.)",
+        "offstage (adv.)"
       ],
       "found_in": "both",
       "context": "But what the researchers succeeded in doing was to ensure that these tests were carried out at different stages in the food's journey."
@@ -938,10 +1065,14 @@
       ],
       "meaning_vi": "nhà sản xuất",
       "word_family": [
-        "produce",
-        "producer",
-        "product",
-        "production"
+        "produce (n./v.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
       ],
       "found_in": "passage",
       "context": "From the producer to the consumer."
@@ -956,8 +1087,10 @@
       ],
       "meaning_vi": "thực sự, trên thực tế",
       "word_family": [
-        "actual",
-        "actually"
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
       ],
       "found_in": "passage",
       "context": "So they knew that the food actually came from the place it was supposed to, and had the ingredients it was meant to."
@@ -972,8 +1105,10 @@
       ],
       "meaning_vi": "được cho là, lẽ ra phải",
       "word_family": [
-        "suppose",
-        "supposedly"
+        "suppose (v.)",
+        "supposed (adj.)",
+        "supposedly (adv.)",
+        "supposition (n.)"
       ],
       "found_in": "passage",
       "context": "So they knew that the food actually came from the place it was supposed to, and had the ingredients it was meant to."
@@ -987,9 +1122,7 @@
         "Agriculture & Food"
       ],
       "meaning_vi": "nguyên liệu, thành phần",
-      "word_family": [
-        "ingredient"
-      ],
+      "word_family": [],
       "found_in": "both",
       "context": "So they knew that the food actually came from the place it was supposed to, and had the ingredients it was meant to."
     },
@@ -1004,9 +1137,16 @@
       ],
       "meaning_vi": "tự tin, tin tưởng",
       "word_family": [
-        "confident",
-        "confidently",
-        "confidence"
+        "confide (v.)",
+        "confidence (n.)",
+        "confidently (adv.)",
+        "confidential (adj.)",
+        "confidentially (adv.)",
+        "confidentiality (n.)",
+        "self-confidence (n.)",
+        "self-confident (adj.)",
+        "overconfidence (n.)",
+        "overconfident (adj.)"
       ],
       "found_in": "passage",
       "context": "So customers can be confident about what they buy."
@@ -1021,9 +1161,13 @@
       ],
       "meaning_vi": "công bố rộng rãi, quảng bá",
       "word_family": [
-        "public",
-        "publicity",
-        "publicize"
+        "public (adj.)",
+        "public (n.)",
+        "publicise (v.)",
+        "publicity (n.)",
+        "publicist (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
       ],
       "found_in": "passage",
       "context": "And the researchers had a good system for publicizing their findings too."
@@ -1038,9 +1182,12 @@
       ],
       "meaning_vi": "sự chú ý của công chúng, sự quảng bá",
       "word_family": [
-        "public",
-        "publicity",
-        "publicize"
+        "public (adj.)",
+        "public (n.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicly (adv.)"
       ],
       "found_in": "question",
       "context": "the publicity it received"
@@ -1056,8 +1203,9 @@
       ],
       "meaning_vi": "kết quả nghiên cứu, phát hiện",
       "word_family": [
-        "find",
-        "finding"
+        "find (v.)",
+        "find (n.)",
+        "finder (n.)"
       ],
       "found_in": "passage",
       "context": "And the researchers had a good system for publicizing their findings too."
@@ -1072,8 +1220,10 @@
       ],
       "meaning_vi": "đề xuất, khuyến nghị",
       "word_family": [
-        "recommend",
-        "recommendation"
+        "recommend (v.)",
+        "recommended (adj.)",
+        "recommendable (adj.)",
+        "unrecommended (adj.)"
       ],
       "found_in": "passage",
       "context": "OK, and do you have any recommendations for new topics that we could include in the course?"
@@ -1088,8 +1238,10 @@
       ],
       "meaning_vi": "đề xuất, giới thiệu",
       "word_family": [
-        "recommend",
-        "recommendation"
+        "recommendation (n.)",
+        "recommended (adj.)",
+        "unrecommended (adj.)",
+        "recommendable (adj.)"
       ],
       "found_in": "question",
       "context": "Which TWO topics do both students recommend should be included in the course?"
@@ -1104,7 +1256,9 @@
       ],
       "meaning_vi": "cây trồng, vụ mùa",
       "word_family": [
-        "crop"
+        "crop (v.)",
+        "cropping (n.)",
+        "cropped (adj.)"
       ],
       "found_in": "passage",
       "context": "Well, I'm interested in how crop yields can be increased without damaging the environment."
@@ -1120,7 +1274,12 @@
       ],
       "meaning_vi": "năng suất, sản lượng",
       "word_family": [
-        "yield"
+        "yield (v.)",
+        "yielding (adj.)",
+        "unyielding (adj.)",
+        "unyieldingly (adv.)",
+        "high-yielding (adj.)",
+        "low-yielding (adj.)"
       ],
       "found_in": "passage",
       "context": "Well, I'm interested in how crop yields can be increased without damaging the environment."
@@ -1135,9 +1294,12 @@
       ],
       "meaning_vi": "gây hại, làm hư hại",
       "word_family": [
-        "damage",
-        "damaging",
-        "damaged"
+        "damage (n.)",
+        "damages (n.)",
+        "damaged (adj.)",
+        "undamaged (adj.)",
+        "damaging (adj.)",
+        "damagingly (adv.)"
       ],
       "found_in": "passage",
       "context": "Well, I'm interested in how crop yields can be increased without damaging the environment."
@@ -1152,9 +1314,10 @@
       ],
       "meaning_vi": "môi trường",
       "word_family": [
-        "environment",
-        "environmental",
-        "environmentalist"
+        "environmental (adj.)",
+        "environmentally (adv.)",
+        "environmentalism (n.)",
+        "environmentalist (n.)"
       ],
       "found_in": "passage",
       "context": "Well, I'm interested in how crop yields can be increased without damaging the environment."
@@ -1168,9 +1331,7 @@
         "Agriculture & Food"
       ],
       "meaning_vi": "hải sản",
-      "word_family": [
-        "seafood"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "But not so much on the seafood industry, where stocks are in danger of being over exploited as a food source, unless we can find ways of keeping stocks up."
     },
@@ -1185,9 +1346,19 @@
       ],
       "meaning_vi": "ngành công nghiệp",
       "word_family": [
-        "industry",
-        "industrial",
-        "industrialize"
+        "industrial (adj.)",
+        "industrialist (n.)",
+        "industrialism (n.)",
+        "industrialize (v.)",
+        "industrialise (v.)",
+        "industrialized (adj.)",
+        "industrialised (adj.)",
+        "industrialization (n.)",
+        "industrialisation (n.)",
+        "industrially (adv.)",
+        "industrious (adj.)",
+        "industriously (adv.)",
+        "industriousness (n.)"
       ],
       "found_in": "passage",
       "context": "But not so much on the seafood industry, where stocks are in danger of being over exploited as a food source, unless we can find ways of keeping stocks up."
@@ -1203,7 +1374,13 @@
       ],
       "meaning_vi": "trữ lượng, nguồn dự trữ (cá, tài nguyên)",
       "word_family": [
-        "stock"
+        "stock (v.)",
+        "restock (v.)",
+        "overstock (v.)",
+        "understock (v.)",
+        "stockist (n.)",
+        "stockholder (n.)",
+        "stockholding (n.)"
       ],
       "found_in": "passage",
       "context": "But not so much on the seafood industry, where stocks are in danger of being over exploited as a food source, unless we can find ways of keeping stocks up."
@@ -1219,9 +1396,15 @@
       ],
       "meaning_vi": "khai thác quá mức",
       "word_family": [
-        "exploit",
-        "overexploit",
-        "overexploitation"
+        "overexploitation (n.)",
+        "overexploited (adj.)",
+        "exploit (v.)",
+        "exploit (n.)",
+        "exploitation (n.)",
+        "exploitative (adj.)",
+        "exploited (adj.)",
+        "unexploited (adj.)",
+        "exploiter (n.)"
       ],
       "found_in": "passage",
       "context": "But not so much on the seafood industry, where stocks are in danger of being over exploited as a food source, unless we can find ways of keeping stocks up."
@@ -1237,7 +1420,15 @@
       ],
       "meaning_vi": "nguồn (thực phẩm, tài nguyên)",
       "word_family": [
-        "source"
+        "source (v.)",
+        "sourcing (n.)",
+        "outsource (v.)",
+        "outsourcing (n.)",
+        "resource (n.)",
+        "resource (v.)",
+        "resourceful (adj.)",
+        "resourcefully (adv.)",
+        "resourcefulness (n.)"
       ],
       "found_in": "passage",
       "context": "But not so much on the seafood industry, where stocks are in danger of being over exploited as a food source, unless we can find ways of keeping stocks up."
@@ -1253,10 +1444,15 @@
       ],
       "meaning_vi": "được cá nhân hóa",
       "word_family": [
-        "personal",
-        "personalize",
-        "personalized",
-        "personalization"
+        "person (n.)",
+        "personal (adj.)",
+        "personally (adv.)",
+        "personality (n.)",
+        "personalize (v.)",
+        "personalization (n.)",
+        "unpersonalized (adj.)",
+        "impersonal (adj.)",
+        "interpersonal (adj.)"
       ],
       "found_in": "passage",
       "context": "Yes. That'd be a good topic, and I'm interested in the idea of a personalized approach to diet."
@@ -1272,8 +1468,10 @@
       ],
       "meaning_vi": "cách tiếp cận, phương pháp",
       "word_family": [
-        "approach",
-        "approachable"
+        "approach (v.)",
+        "approachable (adj.)",
+        "unapproachable (adj.)",
+        "approachability (n.)"
       ],
       "found_in": "passage",
       "context": "Yes. That'd be a good topic, and I'm interested in the idea of a personalized approach to diet."
@@ -1289,9 +1487,13 @@
       ],
       "meaning_vi": "chế độ ăn uống",
       "word_family": [
-        "diet",
-        "dietary",
-        "dietitian"
+        "diet (v.)",
+        "dietary (adj.)",
+        "dieter (n.)",
+        "dietician (n.)",
+        "dietitian (n.)",
+        "dietetics (n.)",
+        "dietetic (adj.)"
       ],
       "found_in": "passage",
       "context": "Yes. That'd be a good topic, and I'm interested in the idea of a personalized approach to diet."
@@ -1307,9 +1509,18 @@
       ],
       "meaning_vi": "cá nhân",
       "word_family": [
-        "individual",
-        "individually",
-        "individualism"
+        "individual (adj.)",
+        "individualism (n.)",
+        "individualist (n.)",
+        "individualist (adj.)",
+        "individualistic (adj.)",
+        "individualistically (adv.)",
+        "individuality (n.)",
+        "individualize (v.)",
+        "individualise (v.)",
+        "individualization (n.)",
+        "individualisation (n.)",
+        "individually (adv.)"
       ],
       "found_in": "passage",
       "context": "Now we have the technology to analyze exactly what individuals need."
@@ -1324,9 +1535,15 @@
       ],
       "meaning_vi": "thuộc về y học, y tế",
       "word_family": [
-        "medicine",
-        "medical",
-        "medically"
+        "medical (n.)",
+        "medically (adv.)",
+        "medic (n.)",
+        "medicine (n.)",
+        "medicinal (adj.)",
+        "medicinally (adv.)",
+        "medicate (v.)",
+        "medication (n.)",
+        "paramedic (n.)"
       ],
       "found_in": "passage",
       "context": "That sounds more like a medical topic than food science."
@@ -1342,10 +1559,21 @@
       ],
       "meaning_vi": "sự đa dạng, nhiều loại",
       "word_family": [
-        "vary",
-        "variety",
-        "various",
-        "varied"
+        "vary (v.)",
+        "variable (adj.)",
+        "variable (n.)",
+        "variability (n.)",
+        "variably (adv.)",
+        "invariable (adj.)",
+        "invariably (adv.)",
+        "variant (n.)",
+        "variant (adj.)",
+        "variation (n.)",
+        "varied (adj.)",
+        "unvaried (adj.)",
+        "various (adj.)",
+        "variously (adv.)",
+        "varying (adj.)"
       ],
       "found_in": "both",
       "context": "What about sessions on the variety of food and eating habits around the world?"
@@ -1360,9 +1588,12 @@
       ],
       "meaning_vi": "có liên quan, thiết thực, phù hợp",
       "word_family": [
-        "relevant",
-        "relevance",
-        "irrelevant"
+        "relevance (n.)",
+        "relevancy (n.)",
+        "relevantly (adv.)",
+        "irrelevant (adj.)",
+        "irrelevance (n.)",
+        "irrelevantly (adv.)"
       ],
       "found_in": "passage",
       "context": "That's very relevant nowadays."
@@ -1376,9 +1607,7 @@
         "Society & Demographics"
       ],
       "meaning_vi": "ngày nay, hiện nay",
-      "word_family": [
-        "nowadays"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "That's very relevant nowadays."
     },
@@ -1392,9 +1621,9 @@
       ],
       "meaning_vi": "thuộc về công nghệ",
       "word_family": [
-        "technology",
-        "technological",
-        "technologically"
+        "technology (n.)",
+        "technologist (n.)",
+        "technologically (adv.)"
       ],
       "found_in": "passage",
       "context": "Then there's technological stuff, things like 3D printing of food and smart packaging."
@@ -1410,10 +1639,19 @@
       ],
       "meaning_vi": "chuyên sâu, chuyên ngành",
       "word_family": [
-        "special",
-        "specialist",
-        "specialize",
-        "specialization"
+        "specialist (n.)",
+        "special (adj.)",
+        "special (n.)",
+        "specially (adv.)",
+        "specialisation (n.)",
+        "specialise (v.)",
+        "specialised (adj.)",
+        "specialism (n.)",
+        "speciality (n.)",
+        "specialization (n.)",
+        "specialize (v.)",
+        "specialized (adj.)",
+        "specialty (n.)"
       ],
       "found_in": "passage",
       "context": "Mmm - maybe too specialist."
@@ -1428,8 +1666,12 @@
       ],
       "meaning_vi": "đặc biệt là",
       "word_family": [
-        "particular",
-        "particularly"
+        "particular (adj.)",
+        "particular (n.)",
+        "particulars (n.)",
+        "particularity (n.)",
+        "particularize (v.)",
+        "particularization (n.)"
       ],
       "found_in": "passage",
       "context": "Now, I'm particularly interested in your project, the one where you developed a new food product."
@@ -1445,9 +1687,16 @@
       ],
       "meaning_vi": "phát triển, sáng chế",
       "word_family": [
-        "develop",
-        "development",
-        "developer"
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "development (n.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdeveloped (adj.)",
+        "undeveloped (adj.)"
       ],
       "found_in": "both",
       "context": "Now, I'm particularly interested in your project, the one where you developed a new food product."
@@ -1462,9 +1711,15 @@
       ],
       "meaning_vi": "ban đầu, khởi đầu",
       "word_family": [
-        "initial",
-        "initially",
-        "initiate"
+        "initial (n.)",
+        "initial (v.)",
+        "initially (adv.)",
+        "initiate (v.)",
+        "initiate (n.)",
+        "initiation (n.)",
+        "initiative (n.)",
+        "initiator (n.)",
+        "uninitiated (adj.)"
       ],
       "found_in": "both",
       "context": "First, you had to decide on your initial aim."
@@ -1480,8 +1735,10 @@
       ],
       "meaning_vi": "mục tiêu, mục đích",
       "word_family": [
-        "aim",
-        "aimless"
+        "aim (v.)",
+        "aimless (adj.)",
+        "aimlessly (adv.)",
+        "aimlessness (n.)"
       ],
       "found_in": "both",
       "context": "First, you had to decide on your initial aim."
@@ -1496,9 +1753,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "khi đang di chuyển, mang đi tiện lợi",
-      "word_family": [
-        "on the go"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "We decided we wanted to create something people could eat on the go, rather than in a restaurant."
     },
@@ -1513,9 +1768,14 @@
       ],
       "meaning_vi": "ban đầu, có nguồn gốc từ",
       "word_family": [
-        "origin",
-        "original",
-        "originally"
+        "origin (n.)",
+        "original (adj.)",
+        "original (n.)",
+        "originality (n.)",
+        "unoriginal (adj.)",
+        "originate (v.)",
+        "origination (n.)",
+        "originator (n.)"
       ],
       "found_in": "passage",
       "context": "Yeah, so we chose falafel, which was originally a Middle Eastern snack."
@@ -1529,9 +1789,7 @@
         "Education & Learning"
       ],
       "meaning_vi": "quyết định",
-      "word_family": [
-        "make up one's mind"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "We made up our minds about that pretty quickly."
     },
@@ -1546,9 +1804,16 @@
       ],
       "meaning_vi": "lãng phí",
       "word_family": [
-        "waste",
-        "wasteful",
-        "wastage"
+        "waste (n.)",
+        "waste (adj.)",
+        "wastage (n.)",
+        "wasted (adj.)",
+        "unwasted (adj.)",
+        "wasteful (adj.)",
+        "wastefully (adv.)",
+        "wastefulness (n.)",
+        "wasting (adj.)",
+        "waster (n.)"
       ],
       "found_in": "both",
       "context": "I know some students found it a lot harder to choose, and wasted a lot of time."
@@ -1562,10 +1827,7 @@
         "Education & Learning"
       ],
       "meaning_vi": "tổng quan tài liệu nghiên cứu",
-      "word_family": [
-        "literature",
-        "review"
-      ],
+      "word_family": [],
       "found_in": "both",
       "context": "Then we had to do the literature review."
     },
@@ -1578,9 +1840,7 @@
         "Education & Learning"
       ],
       "meaning_vi": "tài liệu phát tay",
-      "word_family": [
-        "handout"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "We hadn't done one of these before, so the handout with advice for the project was very useful here."
     },
@@ -1595,9 +1855,16 @@
       ],
       "meaning_vi": "trình bày, thuyết trình",
       "word_family": [
-        "present",
-        "presentation",
-        "presenter"
+        "present (adj.)",
+        "present (n.)",
+        "presence (n.)",
+        "presently (adv.)",
+        "presentable (adj.)",
+        "presentably (adv.)",
+        "unpresentable (adj.)",
+        "presentation (n.)",
+        "presentational (adj.)",
+        "presenter (n.)"
       ],
       "found_in": "passage",
       "context": "Yes, especially the advice on how to present the information."
@@ -1612,9 +1879,12 @@
       ],
       "meaning_vi": "bình thường, thông thường",
       "word_family": [
-        "ordinary",
-        "ordinarily",
-        "extraordinary"
+        "ordinary (n.)",
+        "ordinarily (adv.)",
+        "ordinariness (n.)",
+        "extraordinary (adj.)",
+        "extraordinarily (adv.)",
+        "extraordinariness (n.)"
       ],
       "found_in": "passage",
       "context": "And for me, the interesting thing about that was that we wanted it to be something a bit different from an ordinary falafel."
@@ -1629,7 +1899,15 @@
       ],
       "meaning_vi": "mặn, đậm đà (không ngọt)",
       "word_family": [
-        "savory"
+        "savory (n.)",
+        "savour (n.)",
+        "savour (v.)",
+        "savor (n.)",
+        "savor (v.)",
+        "unsavory (adj.)",
+        "unsavoury (adj.)",
+        "savoriness (n.)",
+        "savouriness (n.)"
       ],
       "found_in": "passage",
       "context": "Yeah, like the name tells you, it's a fruit, but actually it's really good in savory dishes."
@@ -1645,10 +1923,14 @@
       ],
       "meaning_vi": "sự sản xuất, quy trình chế biến",
       "word_family": [
-        "produce",
-        "product",
-        "production",
-        "productive"
+        "produce (n./v.)",
+        "producer (n.)",
+        "product (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
       ],
       "found_in": "both",
       "context": "The product production working out how to make the falafel was harder than I expected because I'd never made them before."
@@ -1664,8 +1946,13 @@
       ],
       "meaning_vi": "phương pháp thử và sai",
       "word_family": [
-        "trial",
-        "error"
+        "trial (n.)",
+        "trial (v.)",
+        "try (v.)",
+        "error (n.)",
+        "err (v.)",
+        "erroneous (adj.)",
+        "erroneously (adv.)"
       ],
       "found_in": "passage",
       "context": "It was mostly trial and error."
@@ -1679,9 +1966,7 @@
         "Agriculture & Food"
       ],
       "meaning_vi": "công thức nấu ăn",
-      "word_family": [
-        "recipe"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "We started off with the basic recipe, and then experimented, and when it went wrong."
     },
@@ -1696,9 +1981,11 @@
       ],
       "meaning_vi": "thử nghiệm, thí nghiệm",
       "word_family": [
-        "experiment",
-        "experimental",
-        "experimentation"
+        "experiment (n.)",
+        "experimental (adj.)",
+        "experimentally (adv.)",
+        "experimentation (n.)",
+        "experimenter (n.)"
       ],
       "found_in": "passage",
       "context": "We started off with the basic recipe, and then experimented, and when it went wrong."
@@ -1714,9 +2001,17 @@
       ],
       "meaning_vi": "điều chỉnh, thích nghi",
       "word_family": [
-        "adapt",
-        "adaptation",
-        "adaptable"
+        "adaptability (n.)",
+        "adaptable (adj.)",
+        "adaptation (n.)",
+        "adapted (adj.)",
+        "adaptedness (n.)",
+        "adapter (n.)",
+        "adaptive (adj.)",
+        "adaptively (adv.)",
+        "unadapted (adj.)",
+        "maladaptive (adj.)",
+        "maladaptation (n.)"
       ],
       "found_in": "passage",
       "context": "We just moved on and kept adapting it, and in the end, it turned out fine, and we had a lot of fun."
@@ -1732,7 +2027,9 @@
       ],
       "meaning_vi": "đặc điểm, tính năng",
       "word_family": [
-        "feature"
+        "feature (v.)",
+        "featured (adj.)",
+        "featureless (adj.)"
       ],
       "found_in": "question",
       "context": "Which TWO features of a project aiming to prevent food fraud impressed Fergus?"
@@ -1747,9 +2044,17 @@
       ],
       "meaning_vi": "gây ấn tượng",
       "word_family": [
-        "impress",
-        "impressive",
-        "impression"
+        "impressed (adj.)",
+        "unimpressed (adj.)",
+        "impression (n.)",
+        "impressionable (adj.)",
+        "impressionism (n.)",
+        "impressionist (n.)",
+        "impressionistic (adj.)",
+        "impressive (adj.)",
+        "unimpressive (adj.)",
+        "impressively (adv.)",
+        "impressiveness (n.)"
       ],
       "found_in": "question",
       "context": "Which TWO features of a project aiming to prevent food fraud impressed Fergus?"
@@ -1765,8 +2070,12 @@
       ],
       "meaning_vi": "nhiều, đa dạng",
       "word_family": [
-        "multiple",
-        "multiply"
+        "multiple (n.)",
+        "multiply (v.)",
+        "multiplication (n.)",
+        "multiplicity (n.)",
+        "multiplicative (adj.)",
+        "multiplier (n.)"
       ],
       "found_in": "question",
       "context": "the use of multiple tests on food items"
@@ -1782,8 +2091,13 @@
       ],
       "meaning_vi": "thuộc về chế độ ăn uống",
       "word_family": [
-        "diet",
-        "dietary"
+        "diet (n.)",
+        "diet (v.)",
+        "dieter (n.)",
+        "dietician (n.)",
+        "dietitian (n.)",
+        "dietetics (n.)",
+        "dietetic (adj.)"
       ],
       "found_in": "question",
       "context": "the variety of dietary requirements included"
@@ -1799,8 +2113,8 @@
       ],
       "meaning_vi": "yêu cầu, nhu cầu đòi hỏi",
       "word_family": [
-        "require",
-        "requirement"
+        "require (v.)",
+        "required (adj.)"
       ],
       "found_in": "question",
       "context": "the variety of dietary requirements included"
@@ -1815,9 +2129,10 @@
       ],
       "meaning_vi": "một cách rộng rãi",
       "word_family": [
-        "wide",
-        "widely",
-        "widen"
+        "wide (adj.)",
+        "wide (adv.)",
+        "widen (v.)",
+        "width (n.)"
       ],
       "found_in": "question",
       "context": "the way information was made widely accessible"
@@ -1833,10 +2148,11 @@
       ],
       "meaning_vi": "dễ tiếp cận, có thể truy cập được",
       "word_family": [
-        "access",
-        "accessible",
-        "accessibility",
-        "inaccessible"
+        "access (n.)",
+        "access (v.)",
+        "inaccessible (adj.)",
+        "accessibility (n.)",
+        "inaccessibility (n.)"
       ],
       "found_in": "question",
       "context": "the way information was made widely accessible"
@@ -1852,10 +2168,13 @@
       ],
       "meaning_vi": "bền vững",
       "word_family": [
-        "sustain",
-        "sustainable",
-        "sustainability",
-        "unsustainable"
+        "sustain (v.)",
+        "sustainability (n.)",
+        "sustainably (adv.)",
+        "unsustainable (adj.)",
+        "unsustainably (adv.)",
+        "sustained (adj.)",
+        "sustenance (n.)"
       ],
       "found_in": "question",
       "context": "sustainable fishing"
@@ -1871,8 +2190,10 @@
       ],
       "meaning_vi": "có mục tiêu cụ thể, nhắm đúng đối tượng",
       "word_family": [
-        "target",
-        "targeted"
+        "target (n.)",
+        "target (v.)",
+        "untargeted (adj.)",
+        "targeting (n.)"
       ],
       "found_in": "question",
       "context": "targeted nutrition"
@@ -1888,10 +2209,17 @@
       ],
       "meaning_vi": "dinh dưỡng",
       "word_family": [
-        "nutrition",
-        "nutritional",
-        "nutritious",
-        "nutrient"
+        "nutritional (adj.)",
+        "nutritionally (adv.)",
+        "nutritionist (n.)",
+        "nutritious (adj.)",
+        "nutritiously (adv.)",
+        "nutritiousness (n.)",
+        "nutritive (adj.)",
+        "nutrient (n.)",
+        "nutrient (adj.)",
+        "malnutrition (n.)",
+        "undernutrition (n.)"
       ],
       "found_in": "question",
       "context": "targeted nutrition"
@@ -1907,10 +2235,14 @@
       ],
       "meaning_vi": "toàn cầu",
       "word_family": [
-        "globe",
-        "global",
-        "globally",
-        "globalization"
+        "globe (n.)",
+        "globally (adv.)",
+        "globalize (v.)",
+        "globalise (v.)",
+        "globalization (n.)",
+        "globalisation (n.)",
+        "globalized (adj.)",
+        "globalised (adj.)"
       ],
       "found_in": "question",
       "context": "global differences in consumption"
@@ -1926,9 +2258,13 @@
       ],
       "meaning_vi": "sự tiêu thụ",
       "word_family": [
-        "consume",
-        "consumer",
-        "consumption"
+        "consume (v.)",
+        "consumer (n.)",
+        "consumerism (n.)",
+        "consumerist (adj.)",
+        "consumable (adj.)",
+        "consumable (n.)",
+        "consuming (adj.)"
       ],
       "found_in": "question",
       "context": "global differences in consumption"
@@ -1943,8 +2279,10 @@
       ],
       "meaning_vi": "nông nghiệp",
       "word_family": [
-        "agriculture",
-        "agricultural"
+        "agricultural (adj.)",
+        "agriculturally (adv.)",
+        "agriculturalist (n.)",
+        "agriculturist (n.)"
       ],
       "found_in": "question",
       "context": "sustainable agriculture"
@@ -1959,9 +2297,15 @@
       ],
       "meaning_vi": "kỹ thuật số",
       "word_family": [
-        "digital",
-        "digitally",
-        "digitize"
+        "digit (n.)",
+        "digitally (adv.)",
+        "digitize (v.)",
+        "digitise (v.)",
+        "digitization (n.)",
+        "digitisation (n.)",
+        "digitized (adj.)",
+        "digitalize (v.)",
+        "digitalization (n.)"
       ],
       "found_in": "question",
       "context": "digital technology and food"
@@ -1975,9 +2319,7 @@
         "Education & Learning"
       ],
       "meaning_vi": "sơ đồ quy trình, lưu đồ",
-      "word_family": [
-        "flowchart"
-      ],
+      "word_family": [],
       "found_in": "question",
       "context": "Complete the flowchart below."
     },
@@ -1992,8 +2334,13 @@
       ],
       "meaning_vi": "đầy thử thách, khó khăn",
       "word_family": [
-        "challenge",
-        "challenging"
+        "challenge (n.)",
+        "challenge (v.)",
+        "challenger (n.)",
+        "challengingly (adv.)",
+        "unchallenged (adj.)",
+        "unchallenging (adj.)",
+        "challenged (adj.)"
       ],
       "found_in": "question",
       "context": "This was challenging but enjoyable."
@@ -2009,9 +2356,11 @@
       ],
       "meaning_vi": "thú vị, đáng tận hưởng",
       "word_family": [
-        "enjoy",
-        "enjoyable",
-        "enjoyment"
+        "enjoy (v.)",
+        "enjoyment (n.)",
+        "enjoyably (adv.)",
+        "unenjoyable (adj.)",
+        "unenjoyably (adv.)"
       ],
       "found_in": "question",
       "context": "This was challenging but enjoyable."
@@ -2027,9 +2376,13 @@
       ],
       "meaning_vi": "sự bất đồng ý kiến",
       "word_family": [
-        "agree",
-        "disagree",
-        "disagreement"
+        "agree (v.)",
+        "disagree (v.)",
+        "agreement (n.)",
+        "agreeable (adj.)",
+        "agreeably (adv.)",
+        "disagreeable (adj.)",
+        "disagreeably (adv.)"
       ],
       "found_in": "question",
       "context": "This led to some disagreement."
@@ -2044,11 +2397,7 @@
         "Law, Crime & Governance"
       ],
       "meaning_vi": "hướng dẫn, nguyên tắc chỉ đạo",
-      "word_family": [
-        "guide",
-        "guideline",
-        "guidance"
-      ],
+      "word_family": [],
       "found_in": "question",
       "context": "This was helped by the guidelines provided."
     },
@@ -2063,9 +2412,9 @@
       ],
       "meaning_vi": "bao gồm, liên quan đến",
       "word_family": [
-        "involve",
-        "involved",
-        "involvement"
+        "involved (adj.)",
+        "uninvolved (adj.)",
+        "involvement (n.)"
       ],
       "found_in": "question",
       "context": "This involved selecting a new ingredient."
@@ -2080,9 +2429,19 @@
       ],
       "meaning_vi": "lựa chọn, tuyển chọn",
       "word_family": [
-        "select",
-        "selection",
-        "selective"
+        "select (adj.)",
+        "selection (n.)",
+        "selective (adj.)",
+        "selectively (adv.)",
+        "selectivity (n.)",
+        "selectiveness (n.)",
+        "selector (n.)",
+        "selected (adj.)",
+        "unselected (adj.)",
+        "selectable (adj.)",
+        "deselect (v.)",
+        "preselect (v.)",
+        "reselect (v.)"
       ],
       "found_in": "question",
       "context": "This involved selecting a new ingredient."

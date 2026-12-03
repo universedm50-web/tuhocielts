@@ -16,8 +16,14 @@ const TYPES = {
   '.jpg': 'image/jpeg',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
+  '.mp3': 'audio/mpeg',
+  '.m4a': 'audio/mp4',
+  '.ogg': 'audio/ogg',
+  '.wav': 'audio/wav',
+  '.webm': 'audio/webm',
 };
 const COMPRESSIBLE = new Set(['.html', '.js', '.css', '.json', '.svg']);
+const STREAMABLE = new Set(['.mp3', '.m4a', '.ogg', '.wav', '.webm']);
 
 // filePath -> { mtimeMs, size, etag, raw, gzip, br }
 const cache = new Map();
@@ -75,6 +81,48 @@ http
         res.writeHead(404);
         return res.end('Not found');
       }
+      const ext = path.extname(filePath).toLowerCase();
+
+      // Stream audio/media files with HTTP Range (206 Partial Content) for instant, accurate seeking
+      if (STREAMABLE.has(ext)) {
+        const total = stat.size;
+        const etag = `W/"${total.toString(16)}-${Math.floor(stat.mtimeMs).toString(16)}"`;
+        const contentType = TYPES[ext] || 'application/octet-stream';
+        const range = req.headers.range;
+
+        if (range) {
+          const m = range.match(/bytes=(\d*)-(\d*)/);
+          if (!m) {
+            res.writeHead(416, { 'Content-Range': `bytes */${total}` });
+            return res.end();
+          }
+          const start = m[1] ? parseInt(m[1], 10) : 0;
+          const end = m[2] ? Math.min(parseInt(m[2], 10), total - 1) : total - 1;
+          if (Number.isNaN(start) || Number.isNaN(end) || start > end || start >= total) {
+            res.writeHead(416, { 'Content-Range': `bytes */${total}` });
+            return res.end();
+          }
+          res.writeHead(206, {
+            'Content-Type': contentType,
+            'Content-Range': `bytes ${start}-${end}/${total}`,
+            'Accept-Ranges': 'bytes',
+            'Content-Length': end - start + 1,
+            'Cache-Control': 'public, max-age=86400',
+            ETag: etag,
+          });
+          return fs.createReadStream(filePath, { start, end }).pipe(res);
+        }
+
+        res.writeHead(200, {
+          'Content-Type': contentType,
+          'Accept-Ranges': 'bytes',
+          'Content-Length': total,
+          'Cache-Control': 'public, max-age=86400',
+          ETag: etag,
+        });
+        return fs.createReadStream(filePath).pipe(res);
+      }
+
       let entry;
       try {
         entry = loadEntry(filePath, stat);
@@ -83,7 +131,6 @@ http
         return res.end('Read error');
       }
 
-      const ext = path.extname(filePath).toLowerCase();
       const headers = {
         'Content-Type': TYPES[ext] || 'application/octet-stream',
         // Luôn hỏi lại bằng ETag: file không đổi -> 304 (gần như tức thì), file mới -> tải bản mới ngay

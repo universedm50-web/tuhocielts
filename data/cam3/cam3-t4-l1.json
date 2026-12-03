@@ -146,8 +146,9 @@
       ],
       "meaning_vi": "phần, mục",
       "word_family": [
-        "section (n)",
-        "sectional (adj)"
+        "section (v.)",
+        "sectional (adj.)",
+        "subsection (n.)"
       ],
       "found_in": "passage",
       "context": "ANNOUNCER:Section 1."
@@ -162,9 +163,9 @@
       ],
       "meaning_vi": "dịp, cơ hội, lần",
       "word_family": [
-        "occasion (n)",
-        "occasional (adj)",
-        "occasionally (adv)"
+        "occasion (v.)",
+        "occasional (adj.)",
+        "occasionally (adv.)"
       ],
       "found_in": "passage",
       "context": "On this occasion only, the conversation relating to this will be played first."
@@ -179,11 +180,15 @@
       ],
       "meaning_vi": "liên quan đến, kết nối với",
       "word_family": [
-        "relate (v)",
-        "related (adj)",
-        "relation (n)",
-        "relationship (n)",
-        "relative (adj/n)"
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
       ],
       "found_in": "passage",
       "context": "On this occasion only, the conversation relating to this will be played first."
@@ -199,9 +204,11 @@
       ],
       "meaning_vi": "bản ghi âm",
       "word_family": [
-        "record (v/n)",
-        "recording (n)",
-        "recorder (n)"
+        "record (n./v.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
+        "recorder (n.)"
       ],
       "found_in": "passage",
       "context": "You should answer the questions as you listen, because you will not hear the recording a second time."
@@ -216,8 +223,9 @@
       ],
       "meaning_vi": "chi tiết, thông tin cụ thể",
       "word_family": [
-        "detail (n/v)",
-        "detailed (adj)"
+        "detail (v.)",
+        "detailed (adj.)",
+        "detailing (n.)"
       ],
       "found_in": "passage",
       "context": "Give me the details, and I'll make a note for everyone at work."
@@ -233,9 +241,19 @@
       ],
       "meaning_vi": "ghi chú, bản ghi chép",
       "word_family": [
-        "note (n/v)",
-        "notable (adj)",
-        "notably (adv)"
+        "note (v.)",
+        "notable (adj.)",
+        "notable (n.)",
+        "notably (adv.)",
+        "notability (n.)",
+        "notation (n.)",
+        "notational (adj.)",
+        "noted (adj.)",
+        "noteworthy (adj.)",
+        "noteworthiness (n.)",
+        "notebook (n.)",
+        "note-taking (n.)",
+        "note-taker (n.)"
       ],
       "found_in": "both",
       "context": "Give me the details, and I'll make a note for everyone at work."
@@ -250,7 +268,11 @@
       ],
       "meaning_vi": "âm hưởng, cảm giác nghe hay/quen tai (trong cụm 'have a good ring to it')",
       "word_family": [
-        "ring (n/v)"
+        "ring (v.)",
+        "ringing (n.)",
+        "ringing (adj.)",
+        "ringer (n.)",
+        "ringed (adj.)"
       ],
       "found_in": "passage",
       "context": "Yes, that has quite a good ring to it."
@@ -266,10 +288,21 @@
       ],
       "meaning_vi": "cân nặng, nặng bao nhiêu",
       "word_family": [
-        "weigh (v)",
-        "weight (n)",
-        "overweight (adj)",
-        "underweight (adj)"
+        "weighing (n.)",
+        "weight (n.)",
+        "weight (v.)",
+        "weighted (adj.)",
+        "unweighted (adj.)",
+        "weighting (n.)",
+        "weighty (adj.)",
+        "weightily (adv.)",
+        "weightiness (n.)",
+        "weightless (adj.)",
+        "weightlessly (adv.)",
+        "weightlessness (n.)",
+        "outweigh (v.)",
+        "overweight (adj.)",
+        "underweight (adj.)"
       ],
       "found_in": "passage",
       "context": "He weighed four and a quarter kilos when he was born."
@@ -285,8 +318,8 @@
       ],
       "meaning_vi": "ki-lô-gam (đơn vị đo khối lượng)",
       "word_family": [
-        "kilo (n)",
-        "kilogram (n)"
+        "kilogram (n.)",
+        "kilogramme (n.)"
       ],
       "found_in": "both",
       "context": "He weighed four and a quarter kilos when he was born."
@@ -301,10 +334,7 @@
         "Science & Space"
       ],
       "meaning_vi": "xăng-ti-mét",
-      "word_family": [
-        "centimeter (n)",
-        "centimetre (n)"
-      ],
+      "word_family": [],
       "found_in": "both",
       "context": "And he's long too, 46 centimeters."
     },
@@ -318,9 +348,12 @@
       ],
       "meaning_vi": "rất nhiều, một lượng lớn (dùng ở số nhiều 'masses of')",
       "word_family": [
-        "mass (n/adj)",
-        "massive (adj)",
-        "massively (adv)"
+        "mass (adj.)",
+        "mass (v.)",
+        "massive (adj.)",
+        "massively (adv.)",
+        "massiveness (n.)",
+        "amass (v.)"
       ],
       "found_in": "passage",
       "context": "With masses of black hair, curly black hair."
@@ -335,9 +368,13 @@
       ],
       "meaning_vi": "xoăn, quăn (tóc)",
       "word_family": [
-        "curl (n/v)",
-        "curly (adj)",
-        "curled (adj)"
+        "curl (n./v.)",
+        "curled (adj.)",
+        "curling (adj.)",
+        "curler (n.)",
+        "curliness (n.)",
+        "uncurl (v.)",
+        "uncurled (adj.)"
       ],
       "found_in": "passage",
       "context": "With masses of black hair, curly black hair."
@@ -352,9 +389,12 @@
       ],
       "meaning_vi": "làm mới lại, gợi nhớ lại (trí nhớ)",
       "word_family": [
-        "refresh (v)",
-        "refreshing (adj)",
-        "refreshment (n)"
+        "refreshed (adj.)",
+        "refreshing (adj.)",
+        "refreshingly (adv.)",
+        "refreshment (n.)",
+        "refresher (n.)",
+        "unrefreshing (adj.)"
       ],
       "found_in": "passage",
       "context": "Just refresh my memory, uh, what's the address again?"
@@ -370,10 +410,17 @@
       ],
       "meaning_vi": "trí nhớ, ký ức",
       "word_family": [
-        "memory (n)",
-        "memorize (v)",
-        "memorable (adj)",
-        "memorial (n/adj)"
+        "memorable (adj.)",
+        "memorably (adv.)",
+        "unmemorable (adj.)",
+        "memorial (n.)",
+        "memorial (adj.)",
+        "memorialise (v.)",
+        "memorialize (v.)",
+        "memorise (v.)",
+        "memorize (v.)",
+        "memorisation (n.)",
+        "memorization (n.)"
       ],
       "found_in": "passage",
       "context": "Just refresh my memory, uh, what's the address again?"
@@ -388,9 +435,15 @@
       ],
       "meaning_vi": "chính xác, đúng hẳn là",
       "word_family": [
-        "exact (adj)",
-        "exactly (adv)",
-        "inexact (adj)"
+        "exact (adj.)",
+        "exact (v.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
       ],
       "found_in": "passage",
       "context": "Uh. Not exactly, it's next to a bank."
@@ -405,8 +458,10 @@
       ],
       "meaning_vi": "thực ra, trên thực tế",
       "word_family": [
-        "actual (adj)",
-        "actually (adv)"
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
       ],
       "found_in": "passage",
       "context": "The State Bank actually."
@@ -421,9 +476,16 @@
       ],
       "meaning_vi": "đối diện với",
       "word_family": [
-        "opposite (prep/adj/n)",
-        "oppose (v)",
-        "opposition (n)"
+        "opposite (n.)",
+        "opposite (adj.)",
+        "opponent (n.)",
+        "oppose (v.)",
+        "opposed (adj.)",
+        "opposing (adj.)",
+        "opposite (adv.)",
+        "opposition (n.)",
+        "oppositional (adj.)",
+        "unopposed (adj.)"
       ],
       "found_in": "passage",
       "context": "The library is opposite us, on the corner."
@@ -439,7 +501,7 @@
       ],
       "meaning_vi": "ga-ra, xưởng sửa chữa ô tô / trạm xăng",
       "word_family": [
-        "garage (n)"
+        "garage (v.)"
       ],
       "found_in": "both",
       "context": "That's right, and there's a garage on the other street corner, I remember now."
@@ -454,9 +516,14 @@
       ],
       "meaning_vi": "dễ dàng, dư dả (thời gian)",
       "word_family": [
-        "easy (adj)",
-        "easily (adv)",
-        "ease (n/v)"
+        "ease (n.)",
+        "ease (v.)",
+        "easy (adj.)",
+        "easiness (n.)",
+        "unease (n.)",
+        "uneasy (adj.)",
+        "uneasily (adv.)",
+        "uneasiness (n.)"
       ],
       "found_in": "passage",
       "context": "So you'll pick me up at a quarter to 1, and we'll be there at 1 easily."
@@ -471,7 +538,15 @@
       ],
       "meaning_vi": "phần còn lại",
       "word_family": [
-        "rest (n)"
+        "rest (v.)",
+        "restful (adj.)",
+        "restfully (adv.)",
+        "restfulness (n.)",
+        "restless (adj.)",
+        "restlessly (adv.)",
+        "restlessness (n.)",
+        "unrest (n.)",
+        "rested (adj.)"
       ],
       "found_in": "passage",
       "context": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
@@ -486,8 +561,11 @@
       ],
       "meaning_vi": "kéo dài, bền lâu, tươi lâu",
       "word_family": [
-        "last (v)",
-        "lasting (adj)"
+        "lasting (adj.)",
+        "lastingly (adv.)",
+        "everlasting (adj.)",
+        "everlastingly (adv.)",
+        "outlast (v.)"
       ],
       "found_in": "passage",
       "context": "Everyone always brings flowers, and they don't last."
@@ -501,9 +579,7 @@
         "Environment & Nature"
       ],
       "meaning_vi": "cây cảnh trồng trong chậu",
-      "word_family": [
-        "pot plant (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "I think it's much better to take a pot plant, so she can take it home with her."
     },
@@ -517,8 +593,15 @@
       ],
       "meaning_vi": "tưới nước (cho cây)",
       "word_family": [
-        "water (v/n)",
-        "watery (adj)"
+        "water (n.)",
+        "watery (adj.)",
+        "wateriness (n.)",
+        "waterless (adj.)",
+        "watering (n.)",
+        "watered (adj.)",
+        "unwatered (adj.)",
+        "underwater (adj.)",
+        "underwater (adv.)"
       ],
       "found_in": "passage",
       "context": "Yes, but then she has to remember to water it."
@@ -533,7 +616,7 @@
       ],
       "meaning_vi": "dầu gội đầu",
       "word_family": [
-        "shampoo (n/v)"
+        "shampoo (v.)"
       ],
       "found_in": "passage",
       "context": "What do you think of something like baby shampoo or talcum powder?"
@@ -547,10 +630,7 @@
         "Health & Medicine"
       ],
       "meaning_vi": "phấn rôm (cho trẻ em)",
-      "word_family": [
-        "talcum powder (n)",
-        "talc (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "What do you think of something like baby shampoo or talcum powder?"
     },
@@ -564,10 +644,20 @@
       ],
       "meaning_vi": "thông thường, bình thường",
       "word_family": [
-        "normal (adj)",
-        "normally (adv)",
-        "normality (n)",
-        "abnormal (adj)"
+        "norm (n.)",
+        "normal (adj.)",
+        "normal (n.)",
+        "normality (n.)",
+        "normalcy (n.)",
+        "normalize (v.)",
+        "normalise (v.)",
+        "normalization (n.)",
+        "normalisation (n.)",
+        "normative (adj.)",
+        "normatively (adv.)",
+        "abnormal (adj.)",
+        "abnormally (adv.)",
+        "abnormality (n.)"
       ],
       "found_in": "passage",
       "context": "I think we should get something they wouldn't normally buy."
@@ -582,9 +672,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "thú nhồi bông, đồ chơi mềm",
-      "word_family": [
-        "soft toy (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "What about a soft toy of some sort?"
     },
@@ -598,7 +686,14 @@
       ],
       "meaning_vi": "loại, thứ, kiểu",
       "word_family": [
-        "sort (n/v)"
+        "sort (v.)",
+        "sorted (adj.)",
+        "unsorted (adj.)",
+        "sorter (n.)",
+        "sorting (n.)",
+        "assort (v.)",
+        "assorted (adj.)",
+        "assortment (n.)"
       ],
       "found_in": "passage",
       "context": "What about a soft toy of some sort?"
@@ -613,10 +708,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "gấu bông",
-      "word_family": [
-        "teddy bear (n)",
-        "teddy (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "What about a teddy bear?"
     },
@@ -630,10 +722,11 @@
       ],
       "meaning_vi": "có lẽ, có thể",
       "word_family": [
-        "probable (adj)",
-        "probably (adv)",
-        "probability (n)",
-        "improbable (adj)"
+        "probable (adj.)",
+        "probability (n.)",
+        "improbable (adj.)",
+        "improbably (adv.)",
+        "improbability (n.)"
       ],
       "found_in": "passage",
       "context": "And I could probably get the chocolates there too."
@@ -648,8 +741,10 @@
       ],
       "meaning_vi": "món quà, quà tặng",
       "word_family": [
-        "gift (n/v)",
-        "gifted (adj)"
+        "gift (v.)",
+        "gifted (adj.)",
+        "giftedness (n.)",
+        "ungifted (adj.)"
       ],
       "found_in": "both",
       "context": "You must remember how much you paid for the gifts."
@@ -665,9 +760,13 @@
       ],
       "meaning_vi": "phần chia, góp chung (trong cụm 'go shares': chia tiền chung)",
       "word_family": [
-        "share (n/v)",
-        "shared (adj)",
-        "shareholder (n)"
+        "share (v.)",
+        "shared (adj.)",
+        "unshared (adj.)",
+        "sharing (n.)",
+        "sharer (n.)",
+        "shareholder (n.)",
+        "shareholding (n.)"
       ],
       "found_in": "passage",
       "context": "So I can pay you back for half, if they're going to be from both of us, I would like to go shares."
@@ -683,9 +782,12 @@
       ],
       "meaning_vi": "sự sinh nở, sự ra đời",
       "word_family": [
-        "birth (n)",
-        "birthday (n)",
-        "birthplace (n)"
+        "birth (v.)",
+        "bear (v.)",
+        "born (adj.)",
+        "unborn (adj.)",
+        "rebirth (n.)",
+        "reborn (adj.)"
       ],
       "found_in": "question",
       "context": "Birth Statistics — (Example) Date of birth: August 10th"
@@ -701,10 +803,10 @@
       ],
       "meaning_vi": "số liệu thống kê",
       "word_family": [
-        "statistic (n)",
-        "statistics (n)",
-        "statistical (adj)",
-        "statistically (adv)"
+        "statistics (n.)",
+        "statistical (adj.)",
+        "statistically (adv.)",
+        "statistician (n.)"
       ],
       "found_in": "question",
       "context": "Birth Statistics"
@@ -720,8 +822,24 @@
       ],
       "meaning_vi": "giới tính",
       "word_family": [
-        "sex (n)",
-        "sexual (adj)"
+        "sex (v.)",
+        "sexual (adj.)",
+        "sexually (adv.)",
+        "sexuality (n.)",
+        "asexual (adj.)",
+        "bisexual (adj.)",
+        "bisexual (n.)",
+        "heterosexual (adj.)",
+        "heterosexual (n.)",
+        "homosexual (adj.)",
+        "homosexual (n.)",
+        "sexism (n.)",
+        "sexist (adj.)",
+        "sexist (n.)",
+        "sexy (adj.)",
+        "sexily (adv.)",
+        "sexiness (n.)",
+        "sexless (adj.)"
       ],
       "found_in": "question",
       "context": "Sex: male"
@@ -737,8 +855,8 @@
       ],
       "meaning_vi": "nam, giống đực",
       "word_family": [
-        "male (adj/n)",
-        "female (adj/n)"
+        "male (n.)",
+        "maleness (n.)"
       ],
       "found_in": "question",
       "context": "Sex: male"
@@ -753,7 +871,7 @@
       ],
       "meaning_vi": "họ (trong họ tên)",
       "word_family": [
-        "surname (n)"
+        "name (n./v.)"
       ],
       "found_in": "question",
       "context": "Surname: Lightfoot"
@@ -769,9 +887,21 @@
       ],
       "meaning_vi": "cân nặng, trọng lượng",
       "word_family": [
-        "weight (n)",
-        "weigh (v)",
-        "weightless (adj)"
+        "weight (v.)",
+        "weighted (adj.)",
+        "unweighted (adj.)",
+        "weighting (n.)",
+        "weighty (adj.)",
+        "weightily (adv.)",
+        "weightiness (n.)",
+        "weightless (adj.)",
+        "weightlessly (adv.)",
+        "weightlessness (n.)",
+        "weigh (v.)",
+        "weighing (n.)",
+        "outweigh (v.)",
+        "overweight (adj.)",
+        "underweight (adj.)"
       ],
       "found_in": "question",
       "context": "Weight: _____ kgs"
@@ -787,10 +917,16 @@
       ],
       "meaning_vi": "chiều dài",
       "word_family": [
-        "length (n)",
-        "long (adj)",
-        "lengthen (v)",
-        "lengthy (adj)"
+        "lengthen (v.)",
+        "lengthy (adj.)",
+        "lengthily (adv.)",
+        "lengthiness (n.)",
+        "lengthways (adv.)",
+        "lengthwise (adv.)",
+        "lengthwise (adj.)",
+        "long (adj.)",
+        "long (adv.)",
+        "longish (adj.)"
       ],
       "found_in": "question",
       "context": "Length: _____ cms"
@@ -805,8 +941,13 @@
       ],
       "meaning_vi": "dán nhãn, ghi chú thích (lên bản đồ/biểu đồ)",
       "word_family": [
-        "label (v/n)",
-        "labelled (adj)"
+        "label (n.)",
+        "labelled (adj.)",
+        "labeled (adj.)",
+        "labelling (n.)",
+        "labeling (n.)",
+        "relabel (v.)",
+        "mislabel (v.)"
       ],
       "found_in": "question",
       "context": "Label the map."
@@ -822,9 +963,9 @@
       ],
       "meaning_vi": "ước lượng, xấp xỉ, khoảng chừng",
       "word_family": [
-        "approximate (adj/v)",
-        "approximately (adv)",
-        "approximation (n)"
+        "approximate (v.)",
+        "approximately (adv.)",
+        "approximation (n.)"
       ],
       "found_in": "question",
       "context": "Approximate prices?"

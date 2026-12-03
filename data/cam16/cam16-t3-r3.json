@@ -10,7 +10,6 @@
     "Science & Space",
     "Agriculture & Food"
   ],
-  "source_url": "",
   "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/3/reading/3",
   "passage_text": [
     "A photoreceptor molecule in plant cells has been found to have a second job as a thermometer after dark - allowing plants to read seasonal temperature changes. Scientists say the discovery could help breed crops that are more resilient to the temperatures expected to result from climate change",
@@ -32,32 +31,88 @@
       "group": "Questions 27–32",
       "instruction": "Do the following statements agree with the information given in Reading Passage 3? (TRUE / FALSE / NOT GIVEN)",
       "items": [
-        { "num": "Q27", "text": "The Cambridge scientists' discovery of the 'thermometer molecule' caused surprise among other scientists.", "answer": "NOT GIVEN" },
-        { "num": "Q28", "text": "The target for agricultural production by 2050 could be missed.", "answer": "TRUE" },
-        { "num": "Q29", "text": "Wheat and rice suffer from a rise in temperatures.", "answer": "TRUE" },
-        { "num": "Q30", "text": "It may be possible to develop crops that require less water.", "answer": "NOT GIVEN" },
-        { "num": "Q31", "text": "Plants grow faster in sunlight than in shade.", "answer": "FALSE" },
-        { "num": "Q32", "text": "Phytochromes change their state at the same speed day and night.", "answer": "FALSE" }
+        {
+          "num": "Q27",
+          "text": "The Cambridge scientists' discovery of the 'thermometer molecule' caused surprise among other scientists.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "num": "Q28",
+          "text": "The target for agricultural production by 2050 could be missed.",
+          "answer": "TRUE"
+        },
+        {
+          "num": "Q29",
+          "text": "Wheat and rice suffer from a rise in temperatures.",
+          "answer": "TRUE"
+        },
+        {
+          "num": "Q30",
+          "text": "It may be possible to develop crops that require less water.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "num": "Q31",
+          "text": "Plants grow faster in sunlight than in shade.",
+          "answer": "FALSE"
+        },
+        {
+          "num": "Q32",
+          "text": "Phytochromes change their state at the same speed day and night.",
+          "answer": "FALSE"
+        }
       ]
     },
     {
       "group": "Questions 33–37",
       "instruction": "Reading Passage 3 has eight sections, A–H. Which section contains the following information? Choose the correct letter, A–H.",
       "items": [
-        { "num": "Q33", "text": "mention of specialists who can make use of the research findings", "answer": "H" },
-        { "num": "Q34", "text": "a reference to a potential benefit of the research findings", "answer": "D" },
-        { "num": "Q35", "text": "scientific support for a traditional saying", "answer": "G" },
-        { "num": "Q36", "text": "a reference to people traditionally making plans based on plant behaviour", "answer": "C" },
-        { "num": "Q37", "text": "a reference to where the research has been reported", "answer": "A" }
+        {
+          "num": "Q33",
+          "text": "mention of specialists who can make use of the research findings",
+          "answer": "H"
+        },
+        {
+          "num": "Q34",
+          "text": "a reference to a potential benefit of the research findings",
+          "answer": "D"
+        },
+        {
+          "num": "Q35",
+          "text": "scientific support for a traditional saying",
+          "answer": "G"
+        },
+        {
+          "num": "Q36",
+          "text": "a reference to people traditionally making plans based on plant behaviour",
+          "answer": "C"
+        },
+        {
+          "num": "Q37",
+          "text": "a reference to where the research has been reported",
+          "answer": "A"
+        }
       ]
     },
     {
       "group": "Questions 38–40",
       "instruction": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
       "items": [
-        { "num": "Q38", "text": "Daffodils are likely to flower early in response to [38] ________ weather.", "answer": "warm (winter)" },
-        { "num": "Q39", "text": "If ash trees come into leaf before oak trees, the weather in [39] ________ will probably be wet.", "answer": "summer" },
-        { "num": "Q40", "text": "The research was carried out using a particular species of [40] ________.", "answer": "mustard plant" }
+        {
+          "num": "Q38",
+          "text": "Daffodils are likely to flower early in response to [38] ________ weather.",
+          "answer": "warm (winter)"
+        },
+        {
+          "num": "Q39",
+          "text": "If ash trees come into leaf before oak trees, the weather in [39] ________ will probably be wet.",
+          "answer": "summer"
+        },
+        {
+          "num": "Q40",
+          "text": "The research was carried out using a particular species of [40] ________.",
+          "answer": "mustard plant"
+        }
       ]
     }
   ],
@@ -67,9 +122,18 @@
       "ipa": "/dɪˈskʌv.ər/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "khám phá, phát hiện",
-      "word_family": ["discovery (n)", "discoverer (n)"],
+      "word_family": [
+        "discoverer (n.)",
+        "discovery (n.)",
+        "discoverable (adj.)",
+        "undiscovered (adj.)",
+        "rediscover (v.)",
+        "rediscovery (n.)"
+      ],
       "found_in": "both",
       "context": "An international team of scientists led by the University of Cambridge has discovered that the 'thermometer' molecule in plants enables them to develop."
     },
@@ -78,9 +142,23 @@
       "ipa": "/dɪˈvel.əp/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Agriculture & Food"],
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
       "meaning_vi": "phát triển, sinh trưởng",
-      "word_family": ["development (n)", "developed (adj)", "developing (adj)"],
+      "word_family": [
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "development (n.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdeveloped (adj.)",
+        "undeveloped (adj.)"
+      ],
       "found_in": "both",
       "context": "The 'thermometer' molecule in plants enables them to develop according to seasonal temperature changes."
     },
@@ -89,9 +167,21 @@
       "ipa": "/dɪˈtekt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "phát hiện, dò tìm",
-      "word_family": ["detection (n)", "detector (n)", "detectable (adj)"],
+      "word_family": [
+        "detectable (adj.)",
+        "undetectable (adj.)",
+        "undetectably (adv.)",
+        "detected (adj.)",
+        "undetected (adj.)",
+        "detection (n.)",
+        "detective (n.)",
+        "detective (adj.)",
+        "detector (n.)"
+      ],
       "found_in": "passage",
       "context": "Molecules called phytochromes - used by plants to detect light during the day - actually change their function in darkness."
     },
@@ -100,9 +190,24 @@
       "ipa": "/ˈfʌŋk.ʃən/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "chức năng, vai trò",
-      "word_family": ["function (v)", "functional (adj)"],
+      "word_family": [
+        "function (v.)",
+        "functional (adj.)",
+        "functionality (n.)",
+        "functionally (adv.)",
+        "functionary (n.)",
+        "functioning (n.)",
+        "functioning (adj.)",
+        "dysfunction (n.)",
+        "dysfunctional (adj.)",
+        "malfunction (n.)",
+        "malfunction (v.)",
+        "nonfunctional (adj.)"
+      ],
       "found_in": "passage",
       "context": "Phytochromes actually change their function in darkness to become cellular temperature gauges."
     },
@@ -111,9 +216,21 @@
       "ipa": "/ˈmeʒ.ər/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "đo lường",
-      "word_family": ["measure (n)", "measurement (n)", "measurable (adj)"],
+      "word_family": [
+        "measure (n.)",
+        "measurement (n.)",
+        "measurable (adj.)",
+        "measurably (adv.)",
+        "immeasurable (adj.)",
+        "immeasurably (adv.)",
+        "measured (adj.)",
+        "unmeasured (adj.)",
+        "measureless (adj.)"
+      ],
       "found_in": "passage",
       "context": "They become cellular temperature gauges that measure the heat of the night."
     },
@@ -122,9 +239,21 @@
       "ipa": "/kəmˈpeər/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "so sánh",
-      "word_family": ["comparison (n)", "comparable (adj)", "comparative (adj)"],
+      "word_family": [
+        "comparison (n.)",
+        "comparable (adj.)",
+        "comparably (adv.)",
+        "comparability (n.)",
+        "incomparable (adj.)",
+        "incomparably (adv.)",
+        "comparative (adj.)",
+        "comparative (n.)",
+        "comparatively (adv.)"
+      ],
       "found_in": "passage",
       "context": "Scientists compare phytochromes to mercury in a thermometer."
     },
@@ -133,9 +262,25 @@
       "ipa": "/prɪˈdɪkt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "dự đoán, dự báo",
-      "word_family": ["prediction (n)", "predictable (adj)", "unpredictable (adj)"],
+      "word_family": [
+        "prediction (n.)",
+        "predictable (adj.)",
+        "unpredictable (adj.)",
+        "predictably (adv.)",
+        "unpredictably (adv.)",
+        "predictability (n.)",
+        "unpredictability (n.)",
+        "predictive (adj.)",
+        "predictively (adv.)",
+        "predictor (n.)",
+        "predicted (adj.)",
+        "unpredicted (adj.)"
+      ],
       "found_in": "passage",
       "context": "Warm winters cause many trees and flowers to bud early, something humans have long used to predict weather and harvest times."
     },
@@ -144,9 +289,18 @@
       "ipa": "/θret/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Agriculture & Food"],
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
       "meaning_vi": "mối đe dọa",
-      "word_family": ["threaten (v)", "threatening (adj)"],
+      "word_family": [
+        "threaten (v.)",
+        "threatened (adj.)",
+        "threatening (adj.)",
+        "threateningly (adv.)",
+        "unthreatened (adj.)"
+      ],
       "found_in": "passage",
       "context": "It is estimated that agricultural yields will need to double by 2050, but climate change is a major threat to achieving this."
     },
@@ -155,9 +309,26 @@
       "ipa": "/ˈsen.sɪ.tɪv/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Agriculture & Food"],
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
       "meaning_vi": "nhạy cảm, dễ bị ảnh hưởng",
-      "word_family": ["sensitivity (n)", "sensitively (adv)"],
+      "word_family": [
+        "sensitively (adv.)",
+        "sensitivity (n.)",
+        "sensitize (v.)",
+        "sensitization (n.)",
+        "desensitize (v.)",
+        "insensitive (adj.)",
+        "insensitively (adv.)",
+        "insensitivity (n.)",
+        "oversensitive (adj.)",
+        "hypersensitive (adj.)",
+        "hypersensitivity (n.)",
+        "sense (n./v.)",
+        "sensory (adj.)"
+      ],
       "found_in": "passage",
       "context": "Key crops such as wheat and rice are sensitive to high temperatures."
     },
@@ -166,9 +337,20 @@
       "ipa": "/kəmˈpiːt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "cạnh tranh",
-      "word_family": ["competition (n)", "competitive (adj)", "competitor (n)"],
+      "word_family": [
+        "competing (adj.)",
+        "competition (n.)",
+        "competitor (n.)",
+        "competitive (adj.)",
+        "competitively (adv.)",
+        "competitiveness (n.)",
+        "uncompetitive (adj.)",
+        "noncompetitive (adj.)"
+      ],
       "found_in": "passage",
       "context": "This is how plants compete to escape each other's shade."
     },
@@ -177,9 +359,16 @@
       "ipa": "/ˈɡrædʒ.u.ə.li/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "dần dần, từ từ",
-      "word_family": ["gradual (adj)"],
+      "word_family": [
+        "gradual (adj.)",
+        "gradualness (n.)",
+        "gradualism (n.)",
+        "gradualist (n.)"
+      ],
       "found_in": "passage",
       "context": "Instead of a rapid deactivation following sundown, the molecules gradually change from their active to inactive state."
     },
@@ -188,9 +377,17 @@
       "ipa": "/ədˈvɑːns/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "bước tiến, sự tiến bộ",
-      "word_family": ["advance (v)", "advanced (adj)", "advancement (n)"],
+      "word_family": [
+        "advance (v.)",
+        "advanced (adj.)",
+        "advancement (n.)",
+        "advancing (adj.)"
+      ],
       "found_in": "passage",
       "context": "Recent advances in plant genetics now mean that scientists are able to rapidly identify the genes controlling these processes."
     },
@@ -199,9 +396,14 @@
       "ipa": "/ˈtrɪɡ.ər/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "kích hoạt, gây ra",
-      "word_family": ["trigger (n)"],
+      "word_family": [
+        "trigger (n.)"
+      ],
       "found_in": "passage",
       "context": "Plant 'thermometer' triggers springtime growth by measuring night-time heat."
     },
@@ -210,9 +412,19 @@
       "ipa": "/ˈmɒl.ɪ.kjuːl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "phân tử",
-      "word_family": ["molecular (adj)"],
+      "word_family": [
+        "molecular (adj.)",
+        "intermolecular (adj.)",
+        "intramolecular (adj.)",
+        "macromolecule (n.)",
+        "macromolecular (adj.)",
+        "biomolecule (n.)",
+        "biomolecular (adj.)"
+      ],
       "found_in": "both",
       "context": "A photoreceptor molecule in plant cells has been found to have a second job as a thermometer after dark."
     },
@@ -221,9 +433,25 @@
       "ipa": "/ˈsiː.zən.əl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "theo mùa",
-      "word_family": ["season (n)", "seasonally (adv)"],
+      "word_family": [
+        "season (n.)",
+        "season (v.)",
+        "seasonally (adv.)",
+        "seasonality (n.)",
+        "unseasonal (adj.)",
+        "unseasonally (adv.)",
+        "seasonable (adj.)",
+        "seasonably (adv.)",
+        "unseasonable (adj.)",
+        "unseasonably (adv.)",
+        "seasoned (adj.)",
+        "unseasoned (adj.)",
+        "seasoning (n.)"
+      ],
       "found_in": "passage",
       "context": "Allowing plants to read seasonal temperature changes."
     },
@@ -232,9 +460,22 @@
       "ipa": "/ɪˈneɪ.bəl/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "cho phép, tạo điều kiện",
-      "word_family": ["enabler (n)", "able (adj)"],
+      "word_family": [
+        "enabler (n.)",
+        "enabling (adj.)",
+        "disable (v.)",
+        "disabled (adj.)",
+        "disability (n.)",
+        "able (adj.)",
+        "ably (adv.)",
+        "ability (n.)",
+        "unable (adj.)",
+        "inability (n.)"
+      ],
       "found_in": "passage",
       "context": "The 'thermometer' molecule in plants enables them to develop according to seasonal temperature changes."
     },
@@ -243,9 +484,16 @@
       "ipa": "/rɪˈviːl/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "tiết lộ, cho thấy",
-      "word_family": ["revelation (n)", "revealing (adj)"],
+      "word_family": [
+        "revelation (n.)",
+        "revealing (adj.)",
+        "revealingly (adv.)",
+        "unrevealed (adj.)"
+      ],
       "found_in": "passage",
       "context": "Researchers have revealed that molecules called phytochromes actually change their function in darkness."
     },
@@ -254,9 +502,15 @@
       "ipa": "/ˈfaɪn.dɪŋ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "phát hiện, kết quả nghiên cứu",
-      "word_family": ["find (v)"],
+      "word_family": [
+        "find (v.)",
+        "find (n.)",
+        "finder (n.)"
+      ],
       "found_in": "both",
       "context": "The new findings, published in the journal Science, show that phytochromes control genetic switches."
     },
@@ -265,9 +519,19 @@
       "ipa": "/dʒəˈnet.ɪk/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "thuộc về di truyền",
-      "word_family": ["gene (n)", "genetics (n)", "genetically (adv)"],
+      "word_family": [
+        "gene (n.)",
+        "genetically (adv.)",
+        "geneticist (n.)",
+        "genetics (n.)",
+        "genome (n.)",
+        "genomic (adj.)",
+        "genomics (n.)"
+      ],
       "found_in": "passage",
       "context": "Phytochromes control genetic switches in response to temperature as well as light."
     },
@@ -276,9 +540,22 @@
       "ipa": "/ˈstɪm.jə.leɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "kích thích, thúc đẩy",
-      "word_family": ["stimulation (n)", "stimulus (n)", "stimulating (adj)"],
+      "word_family": [
+        "stimulant (n.)",
+        "stimulating (adj.)",
+        "stimulatingly (adv.)",
+        "stimulated (adj.)",
+        "stimulation (n.)",
+        "stimulus (n.)",
+        "overstimulate (v.)",
+        "overstimulation (n.)",
+        "unstimulated (adj.)"
+      ],
       "found_in": "passage",
       "context": "The warmer it is, the faster the molecular change - stimulating plant growth."
     },
@@ -287,9 +564,21 @@
       "ipa": "/ˈmek.ə.nɪ.zəm/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "cơ chế",
-      "word_family": ["mechanical (adj)", "mechanistic (adj)"],
+      "word_family": [
+        "mechanic (n.)",
+        "mechanics (n.)",
+        "mechanical (adj.)",
+        "mechanically (adv.)",
+        "mechanistic (adj.)",
+        "mechanise (v.)",
+        "mechanize (v.)",
+        "mechanisation (n.)",
+        "mechanization (n.)"
+      ],
       "found_in": "passage",
       "context": "The latest research pinpoints for the first time a molecular mechanism in plants that reacts to temperature."
     },
@@ -298,9 +587,21 @@
       "ipa": "/ˌʌn.prɪˈdɪk.tə.bəl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "khó lường, không thể dự đoán",
-      "word_family": ["predict (v)", "predictable (adj)", "unpredictability (n)"],
+      "word_family": [
+        "predict (v.)",
+        "prediction (n.)",
+        "predictable (adj.)",
+        "predictably (adv.)",
+        "predictability (n.)",
+        "unpredictability (n.)",
+        "unpredictably (adv.)",
+        "predictor (n.)",
+        "predictive (adj.)"
+      ],
       "found_in": "passage",
       "context": "With weather and temperatures set to become ever more unpredictable due to climate change."
     },
@@ -309,9 +610,21 @@
       "ipa": "/briːd/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Agriculture & Food", "Environment & Nature"],
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
       "meaning_vi": "lai tạo, nhân giống",
-      "word_family": ["breed (n)", "breeding (n)", "breeder (n)"],
+      "word_family": [
+        "breed (n.)",
+        "breeder (n.)",
+        "breeding (n.)",
+        "inbreed (v.)",
+        "inbred (adj.)",
+        "inbreeding (n.)",
+        "interbreed (v.)",
+        "interbreeding (n.)"
+      ],
       "found_in": "passage",
       "context": "Scientists say the discovery could help breed crops that are more resilient to the temperatures expected to result from climate change."
     },
@@ -320,9 +633,21 @@
       "ipa": "/ˈes.tɪ.meɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Agriculture & Food", "Science & Space"],
+      "topics": [
+        "Agriculture & Food",
+        "Science & Space"
+      ],
       "meaning_vi": "ước tính",
-      "word_family": ["estimate (n)", "estimation (n)", "estimated (adj)"],
+      "word_family": [
+        "estimate (n.)",
+        "estimated (adj.)",
+        "estimation (n.)",
+        "estimator (n.)",
+        "overestimate (n./v.)",
+        "overestimation (n.)",
+        "underestimate (n./v.)",
+        "underestimation (n.)"
+      ],
       "found_in": "passage",
       "context": "It is estimated that agricultural yields will need to double by 2050."
     },
@@ -331,9 +656,16 @@
       "ipa": "/ˌæɡ.rɪˈkʌl.tʃər.əl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Agriculture & Food"],
+      "topics": [
+        "Agriculture & Food"
+      ],
       "meaning_vi": "thuộc về nông nghiệp",
-      "word_family": ["agriculture (n)"],
+      "word_family": [
+        "agriculture (n.)",
+        "agriculturally (adv.)",
+        "agriculturalist (n.)",
+        "agriculturist (n.)"
+      ],
       "found_in": "both",
       "context": "It is estimated that agricultural yields will need to double by 2050, but climate change is a major threat to achieving this."
     },
@@ -342,9 +674,20 @@
       "ipa": "/rɪˈstrɪkt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "hạn chế, kìm hãm",
-      "word_family": ["restriction (n)", "restrictive (adj)", "restricted (adj)"],
+      "word_family": [
+        "restriction (n.)",
+        "restrictive (adj.)",
+        "restrictively (adv.)",
+        "restrictiveness (n.)",
+        "restricted (adj.)",
+        "unrestricted (adj.)",
+        "unrestrictedly (adv.)"
+      ],
       "found_in": "passage",
       "context": "In their active state, phytochrome molecules bind themselves to DNA to restrict plant growth."
     },
@@ -353,9 +696,32 @@
       "ipa": "/ˈæk.tɪ.veɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "kích hoạt",
-      "word_family": ["activation (n)", "active (adj)", "inactivate (v)", "deactivation (n)"],
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "activity (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
       "found_in": "passage",
       "context": "During the day, sunlight activates the molecules, slowing down growth."
     },
@@ -364,9 +730,16 @@
       "ipa": "/ˈræp.ɪd/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "nhanh chóng",
-      "word_family": ["rapidly (adv)", "rapidity (n)"],
+      "word_family": [
+        "rapidly (adv.)",
+        "rapidity (n.)",
+        "rapidness (n.)",
+        "rapids (n.)"
+      ],
       "found_in": "passage",
       "context": "Instead of a rapid deactivation following sundown, the molecules gradually change from their active to inactive state."
     },
@@ -375,9 +748,20 @@
       "ipa": "/ɪˈvɒlv/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "tiến hóa, phát triển dần",
-      "word_family": ["evolution (n)", "evolutionary (adj)"],
+      "word_family": [
+        "evolution (n.)",
+        "evolutionary (adj.)",
+        "evolutionarily (adv.)",
+        "evolutionist (n.)",
+        "evolutionism (n.)",
+        "evolving (adj.)",
+        "evolved (adj.)"
+      ],
       "found_in": "passage",
       "context": "Wigge believes phytochrome thermo-sensing evolved at a later stage."
     },
@@ -386,9 +770,25 @@
       "ipa": "/kənˈsɪd.ər.ə.bəl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "đáng kể, lớn",
-      "word_family": ["considerably (adv)"],
+      "word_family": [
+        "consider (v.)",
+        "considerably (adv.)",
+        "inconsiderable (adj.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "consideration (n.)",
+        "considering (prep.)",
+        "considering (conj.)",
+        "considered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
+      ],
       "found_in": "passage",
       "context": "Other species, such as daffodils, have considerable temperature sensitivity."
     },
@@ -397,9 +797,17 @@
       "ipa": "/ˈɪn.dɪ.keɪ.tər/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "chỉ báo, dấu hiệu nhận biết",
-      "word_family": ["indicate (v)", "indication (n)", "indicative (adj)"],
+      "word_family": [
+        "indicate (v.)",
+        "indication (n.)",
+        "indicative (adj.)",
+        "indicatively (adv.)"
+      ],
       "found_in": "passage",
       "context": "Some plants mainly use day length as an indicator of the season."
     },
@@ -408,9 +816,19 @@
       "ipa": "/ˈkɒn.sɪ.kwənt.li/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "do đó, kết quả là",
-      "word_family": ["consequence (n)", "consequent (adj)"],
+      "word_family": [
+        "consequence (n.)",
+        "consequent (adj.)",
+        "consequential (adj.)",
+        "consequentially (adv.)",
+        "inconsequential (adj.)",
+        "inconsequentially (adv.)"
+      ],
       "found_in": "passage",
       "context": "A warmer spring, and consequently a higher likeliness of a hot summer, will result in oak leafing before ash."
     },
@@ -419,9 +837,19 @@
       "ipa": "/ˈɔːl.tər/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "thay đổi, điều chỉnh",
-      "word_family": ["alteration (n)", "unaltered (adj)"],
+      "word_family": [
+        "alteration (n.)",
+        "altered (adj.)",
+        "unaltered (adj.)",
+        "alterable (adj.)",
+        "unalterable (adj.)",
+        "unalterably (adv.)"
+      ],
       "found_in": "passage",
       "context": "Scientists are able to rapidly identify the genes controlling these processes in crop plants, and even alter their activity."
     },
@@ -430,9 +858,26 @@
       "ipa": "/ˈspeʃ.əl.ɪst/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Work & Career"],
+      "topics": [
+        "Science & Space",
+        "Work & Career"
+      ],
       "meaning_vi": "chuyên gia",
-      "word_family": ["specialize (v)", "specialism (n)", "specialized (adj)"],
+      "word_family": [
+        "specialist (adj.)",
+        "special (adj.)",
+        "special (n.)",
+        "specially (adv.)",
+        "specialisation (n.)",
+        "specialise (v.)",
+        "specialised (adj.)",
+        "specialism (n.)",
+        "speciality (n.)",
+        "specialization (n.)",
+        "specialize (v.)",
+        "specialized (adj.)",
+        "specialty (n.)"
+      ],
       "found_in": "question",
       "context": "Mention of specialists who can make use of the research findings."
     },
@@ -441,9 +886,16 @@
       "ipa": "/rɪˈzɪl.jənt/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Agriculture & Food"],
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
       "meaning_vi": "có khả năng chống chịu, bền bỉ",
-      "word_family": ["resilience (n)"],
+      "word_family": [
+        "resilience (n.)",
+        "resiliency (n.)",
+        "resiliently (adv.)"
+      ],
       "found_in": "passage",
       "context": "Discovering the molecules that allow plants to sense temperature has the potential to accelerate the breeding of crops resilient to thermal stress and climate change."
     },
@@ -452,9 +904,18 @@
       "ipa": "/ˈsel.jə.lər/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "thuộc về tế bào",
-      "word_family": ["cell (n)"],
+      "word_family": [
+        "cell (n.)",
+        "cellularity (n.)",
+        "unicellular (adj.)",
+        "multicellular (adj.)",
+        "extracellular (adj.)",
+        "intracellular (adj.)"
+      ],
       "found_in": "passage",
       "context": "Phytochromes actually change their function in darkness to become cellular temperature gauges."
     },
@@ -463,9 +924,14 @@
       "ipa": "/ɡeɪdʒ/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "dụng cụ đo, thước đo",
-      "word_family": ["gauge (v)"],
+      "word_family": [
+        "gauge (v.)"
+      ],
       "found_in": "passage",
       "context": "They become cellular temperature gauges that measure the heat of the night."
     },
@@ -474,9 +940,19 @@
       "ipa": "/dɪkˈteɪt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "quyết định, chi phối",
-      "word_family": ["dictation (n)"],
+      "word_family": [
+        "dictate (n.)",
+        "dictation (n.)",
+        "dictator (n.)",
+        "dictatorial (adj.)",
+        "dictatorially (adv.)",
+        "dictatorship (n.)"
+      ],
       "found_in": "passage",
       "context": "Phytochromes control genetic switches in response to temperature as well as light to dictate plant development."
     },
@@ -485,9 +961,21 @@
       "ipa": "/prəˈpɔː.ʃən.əl/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "tỷ lệ thuận, tương xứng",
-      "word_family": ["proportion (n)", "proportionally (adv)", "disproportionate (adj)"],
+      "word_family": [
+        "proportion (n.)",
+        "proportion (v.)",
+        "proportionally (adv.)",
+        "proportionality (n.)",
+        "proportionate (adj.)",
+        "proportionately (adv.)",
+        "disproportion (n.)",
+        "disproportionate (adj.)",
+        "disproportionately (adv.)"
+      ],
       "found_in": "passage",
       "context": "The pace at which they change is 'directly proportional to temperature', say scientists."
     },
@@ -496,9 +984,21 @@
       "ipa": "/rɪˈspɒn.sɪv/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "phản ứng nhanh nhạy, nhạy bén",
-      "word_family": ["respond (v)", "response (n)", "responsiveness (n)"],
+      "word_family": [
+        "respond (v.)",
+        "response (n.)",
+        "respondent (n.)",
+        "responsively (adv.)",
+        "responsiveness (n.)",
+        "unresponsive (adj.)",
+        "unresponsively (adv.)",
+        "unresponsiveness (n.)"
+      ],
       "found_in": "passage",
       "context": "Farmers and gardeners have known for hundreds of years how responsive plants are to temperature."
     },
@@ -507,9 +1007,15 @@
       "ipa": "/ˈpɪn.pɔɪnt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "xác định chính xác",
-      "word_family": ["pinpoint (adj)"],
+      "word_family": [
+        "pinpoint (n.)",
+        "pinpoint (adj.)",
+        "pinpointed (adj.)"
+      ],
       "found_in": "passage",
       "context": "The latest research pinpoints for the first time a molecular mechanism in plants that reacts to temperature."
     },
@@ -518,9 +1024,18 @@
       "ipa": "/jiːld/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Agriculture & Food"],
+      "topics": [
+        "Agriculture & Food"
+      ],
       "meaning_vi": "năng suất, sản lượng",
-      "word_family": ["yield (v)"],
+      "word_family": [
+        "yield (v.)",
+        "yielding (adj.)",
+        "unyielding (adj.)",
+        "unyieldingly (adv.)",
+        "high-yielding (adj.)",
+        "low-yielding (adj.)"
+      ],
       "found_in": "passage",
       "context": "Thermal stress reduces crop yields by around 10% for every one degree increase in temperature."
     },
@@ -529,9 +1044,22 @@
       "ipa": "/ˈθɜː.məl/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "thuộc về nhiệt",
-      "word_family": ["thermally (adv)"],
+      "word_family": [
+        "thermal (n.)",
+        "thermally (adv.)",
+        "geothermal (adj.)",
+        "hydrothermal (adj.)",
+        "isothermal (adj.)",
+        "thermodynamics (n.)",
+        "thermometer (n.)",
+        "thermostat (n.)",
+        "thermos (n.)"
+      ],
       "found_in": "passage",
       "context": "Thermal stress reduces crop yields by around 10% for every one degree increase in temperature."
     },
@@ -540,9 +1068,17 @@
       "ipa": "/əkˈsel.ə.reɪt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space", "Agriculture & Food"],
+      "topics": [
+        "Science & Space",
+        "Agriculture & Food"
+      ],
       "meaning_vi": "đẩy nhanh, tăng tốc",
-      "word_family": ["acceleration (n)", "accelerator (n)"],
+      "word_family": [
+        "accelerated (adj.)",
+        "accelerating (adj.)",
+        "acceleration (n.)",
+        "accelerator (n.)"
+      ],
       "found_in": "passage",
       "context": "Warm temperatures accelerate dark reversion, so that phytochromes rapidly reach an inactive state."
     },
@@ -551,9 +1087,18 @@
       "ipa": "/baɪnd/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "liên kết, gắn kết",
-      "word_family": ["binding (adj)", "bound (adj)"],
+      "word_family": [
+        "bind (n.)",
+        "binder (n.)",
+        "binding (adj.)",
+        "binding (n.)",
+        "bound (adj.)",
+        "unbound (adj.)"
+      ],
       "found_in": "passage",
       "context": "In their active state, phytochrome molecules bind themselves to DNA to restrict plant growth."
     },
@@ -562,9 +1107,14 @@
       "ipa": "/rɪˈvɜːt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "trở lại trạng thái cũ, quay về",
-      "word_family": ["reversion (n)"],
+      "word_family": [
+        "reversion (n.)",
+        "reversionary (adj.)"
+      ],
       "found_in": "passage",
       "context": "The rate at which phytochromes revert to their inactive state during the night is a direct measure of temperature."
     },
@@ -573,9 +1123,18 @@
       "ipa": "/səˈpres/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "ức chế, kìm nén",
-      "word_family": ["suppression (n)", "suppressor (n)"],
+      "word_family": [
+        "suppression (n.)",
+        "suppressive (adj.)",
+        "suppressor (n.)",
+        "suppressant (n.)",
+        "suppressible (adj.)",
+        "unsuppressed (adj.)"
+      ],
       "found_in": "passage",
       "context": "The molecules spend more time in their active, growth-suppressing state."
     },
@@ -584,9 +1143,15 @@
       "ipa": "/dɪˈtætʃ/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "tách rời, gỡ ra",
-      "word_family": ["detachment (n)", "detached (adj)"],
+      "word_family": [
+        "detachable (adj.)",
+        "detached (adj.)",
+        "detachment (n.)"
+      ],
       "found_in": "passage",
       "context": "Phytochromes rapidly reach an inactive state and detach themselves from the plant's DNA."
     },
@@ -595,9 +1160,14 @@
       "ipa": "/rɪˈzjuːm/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "tiếp tục lại, khôi phục",
-      "word_family": ["resumption (n)"],
+      "word_family": [
+        "resumption (n.)"
+      ],
       "found_in": "passage",
       "context": "Allowing genes to be expressed and plant growth to resume."
     },
@@ -606,9 +1176,17 @@
       "ipa": "/ˈdʒuː.əl/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "kép, hai mặt",
-      "word_family": ["duality (n)"],
+      "word_family": [
+        "duality (n.)",
+        "dually (adv.)",
+        "dualism (n.)",
+        "dualist (n.)",
+        "dualistic (adj.)"
+      ],
       "found_in": "passage",
       "context": "The discovery of the dual role of phytochromes provides the science behind a well-known rhyme."
     },
@@ -617,9 +1195,17 @@
       "ipa": "/kəˈlæb.ə.reɪ.tər/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Work & Career"],
+      "topics": [
+        "Science & Space",
+        "Work & Career"
+      ],
       "meaning_vi": "cộng tác viên, đối tác nghiên cứu",
-      "word_family": ["collaborate (v)", "collaboration (n)", "collaborative (adj)"],
+      "word_family": [
+        "collaborate (v.)",
+        "collaboration (n.)",
+        "collaborative (adj.)",
+        "collaboratively (adv.)"
+      ],
       "found_in": "passage",
       "context": "We have outstanding collaborators nearby who work on more applied aspects of plant biology."
     },
@@ -628,9 +1214,14 @@
       "ipa": "/ˌfəʊ.təʊ.rɪˈsep.tər/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "thụ thể ánh sáng",
-      "word_family": ["receptor (n)", "photosensitive (adj)"],
+      "word_family": [
+        "photoreception (n.)",
+        "photoreceptive (adj.)"
+      ],
       "found_in": "passage",
       "context": "A photoreceptor molecule in plant cells has been found to have a second job as a thermometer after dark."
     },
@@ -639,9 +1230,14 @@
       "ipa": "/kəʊˈɒpt/",
       "pos": "v",
       "cefr": "C2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "tận dụng lại, trưng dụng (một hệ thống có sẵn cho mục đích mới)",
-      "word_family": ["co-option (n)"],
+      "word_family": [
+        "co-optation (n.)",
+        "co-option (n.)"
+      ],
       "found_in": "passage",
       "context": "Wigge believes phytochrome thermo-sensing evolved at a later stage, and co-opted the biological network already used for light-based growth."
     },
@@ -650,9 +1246,14 @@
       "ipa": "/ˌkʌl.mɪˈneɪ.ʃən/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "đỉnh điểm, thành quả tổng kết",
-      "word_family": ["culminate (v)"],
+      "word_family": [
+        "culminate (v.)",
+        "culminating (adj.)"
+      ],
       "found_in": "passage",
       "context": "The new findings are the culmination of twelve years of research involving scientists from Germany, Argentina and the US."
     },
@@ -661,9 +1262,14 @@
       "ipa": "/rɪˈvɜː.ʒən/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "sự đảo ngược, sự quay về trạng thái ban đầu",
-      "word_family": ["revert (v)"],
+      "word_family": [
+        "revert (v.)",
+        "reversionary (adj.)"
+      ],
       "found_in": "passage",
       "context": "Warm temperatures accelerate dark reversion, so that phytochromes rapidly reach an inactive state."
     },
@@ -672,7 +1278,10 @@
       "ipa": "/ˈskæl.pəl/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "dao mổ (nghĩa bóng: công cụ chỉnh sửa gen chính xác)",
       "word_family": [],
       "found_in": "passage",
@@ -684,79 +1293,114 @@
       "question_num": "Q28",
       "in_question": "The target for agricultural production by 2050 could be missed",
       "in_passage": "It is estimated that agricultural yields will need to double by 2050, but climate change is a major threat to achieving this.",
-      "topics": ["Agriculture & Food", "Environment & Nature"]
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q29",
       "in_question": "Wheat and rice suffer from a rise in temperatures",
       "in_passage": "Key crops such as wheat and rice are sensitive to high temperatures. Thermal stress reduces crop yields by around 10% for every one degree increase in temperature",
-      "topics": ["Agriculture & Food", "Environment & Nature"]
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q31",
       "in_question": "Plants grow faster in sunlight than in shade (FALSE)",
       "in_passage": "During the day, sunlight activates the molecules, slowing down growth. If a plant finds itself in shade, phytochromes are quickly inactivated-enabling it to grow faster to find sunlight again.",
-      "topics": ["Environment & Nature", "Science & Space"]
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q32",
       "in_question": "change their state at the same speed day and night — daytime speed (FALSE)",
       "in_passage": "Light-driven changes to phytochrome activity occur very fast, in less than a second",
-      "topics": ["Science & Space"]
+      "topics": [
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q32",
       "in_question": "change their state at the same speed day and night — night-time speed (FALSE)",
       "in_passage": "Instead of a rapid deactivation following sundown, the molecules gradually change from their active to inactive state.",
-      "topics": ["Science & Space"]
+      "topics": [
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q33",
       "in_question": "specialists who can make use of the research findings",
       "in_passage": "we have outstanding collaborators nearby who work on more applied aspects of plant biology, and can help us transfer this new knowledge into the field.",
-      "topics": ["Science & Space", "Agriculture & Food"]
+      "topics": [
+        "Science & Space",
+        "Agriculture & Food"
+      ]
     },
     {
       "question_num": "Q34",
       "in_question": "a potential benefit of the research findings",
       "in_passage": "Discovering the molecules that allow plants to sense temperature has the potential to accelerate the breeding of crops resilient to thermal stress and climate change.",
-      "topics": ["Science & Space", "Agriculture & Food"]
+      "topics": [
+        "Science & Space",
+        "Agriculture & Food"
+      ]
     },
     {
       "question_num": "Q35",
       "in_question": "scientific support for a traditional saying",
       "in_passage": "the discovery of the dual role of phytochromes provides the science behind a well-known rhyme long used to predict the coming season",
-      "topics": ["Science & Space", "Culture, Art & Language"]
+      "topics": [
+        "Science & Space",
+        "Culture, Art & Language"
+      ]
     },
     {
       "question_num": "Q36",
       "in_question": "people traditionally making plans based on plant behaviour",
       "in_passage": "warm winters cause many trees and flowers to bud early, something humans have long used to predict weather and harvest times for the coming year.",
-      "topics": ["Environment & Nature", "Agriculture & Food"]
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ]
     },
     {
       "question_num": "Q37",
       "in_question": "where the research has been reported",
       "in_passage": "The new findings, published in the journal Science",
-      "topics": ["Science & Space", "Media & Communication"]
+      "topics": [
+        "Science & Space",
+        "Media & Communication"
+      ]
     },
     {
       "question_num": "Q38",
       "in_question": "Daffodils are likely to flower early in response to warm (winter) weather",
       "in_passage": "Other species, such as daffodils, have considerable temperature sensitivity, and can flower months in advance during a warm winter.",
-      "topics": ["Environment & Nature"]
+      "topics": [
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q39",
       "in_question": "If ash trees come into leaf before oak trees, the weather in summer will probably be wet",
       "in_passage": "A cold spring will see the opposite. As the British know only too well, a colder summer is likely to be a rain-soaked one.",
-      "topics": ["Environment & Nature"]
+      "topics": [
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q40",
       "in_question": "The research was carried out using a particular species of mustard plant",
       "in_passage": "The work was done in a model system, using a mustard plant called Arabidopsis",
-      "topics": ["Science & Space", "Environment & Nature"]
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ]
     }
   ]
 }

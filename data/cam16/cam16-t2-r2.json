@@ -10,7 +10,6 @@
     "Health & Medicine",
     "Environment & Nature"
   ],
-  "source_url": "",
   "source_url": "https://www.jumpinto.com/ielts/practice/academic/16/2/reading/2",
   "passage_text": [
     "Microbes, most of them bacteria, have populated this planet since long before animal life developed and they will outlive us. Invisible to the naked eye, they are ubiquitous. They inhabit the soil, air, rocks and water and are present within every form of life, from seaweed and coral to dogs and humans. And, as Yong explains in his utterly absorbing and hugely important book, we mess with them at our peril.",
@@ -29,31 +28,83 @@
       "group": "Questions 14–16",
       "instruction": "Choose the correct letter, A, B, C or D.",
       "items": [
-        { "num": "Q14", "text": "What point does the writer make about microbes in the first paragraph? (A) They adapt quickly to their environment. | (B) The risk they pose has been exaggerated. | (C) They are more plentiful in animal life than plant life. | (D) They will continue to exist for longer than the human race.", "answer": "D" },
-        { "num": "Q15", "text": "In the second paragraph, the writer is impressed by the fact that: (A) each species tends to have vastly different microbes. | (B) some parts of the body contain relatively few microbes. | (C) the average individual has more microbial cells than human ones. | (D) scientists have limited understanding of how microbial cells behave.", "answer": "C" },
-        { "num": "Q16", "text": "What is the writer doing in the fifth paragraph? (A) explaining how a discovery was made | (B) comparing scientists' theories about microbes | (C) describing confusion among scientists | (D) giving details of how microbes cause disease", "answer": "A" }
+        {
+          "num": "Q14",
+          "text": "What point does the writer make about microbes in the first paragraph? (A) They adapt quickly to their environment. | (B) The risk they pose has been exaggerated. | (C) They are more plentiful in animal life than plant life. | (D) They will continue to exist for longer than the human race.",
+          "answer": "D"
+        },
+        {
+          "num": "Q15",
+          "text": "In the second paragraph, the writer is impressed by the fact that: (A) each species tends to have vastly different microbes. | (B) some parts of the body contain relatively few microbes. | (C) the average individual has more microbial cells than human ones. | (D) scientists have limited understanding of how microbial cells behave.",
+          "answer": "C"
+        },
+        {
+          "num": "Q16",
+          "text": "What is the writer doing in the fifth paragraph? (A) explaining how a discovery was made | (B) comparing scientists' theories about microbes | (C) describing confusion among scientists | (D) giving details of how microbes cause disease",
+          "answer": "A"
+        }
       ]
     },
     {
       "group": "Questions 17–20",
       "instruction": "Complete the summary using the list of words A–H: (A) solution | (B) partnership | (C) destruction | (D) exaggeration | (E) cleanliness | (F) regulations | (G) illness | (H) nutrition.",
       "items": [
-        { "num": "Q17", "text": "Many have a beneficial effect, and only a relatively small number lead to [17] ________.", "answer": "G (illness)" },
-        { "num": "Q18", "text": "In fact, we should accept that our relationship with microbes is one based on [18] ________.", "answer": "B (partnership)" },
-        { "num": "Q19", "text": "Our poor [19] ________, our overuse of antibiotics, and our excessive focus on cleanliness are upsetting the bacterial balance.", "answer": "H (nutrition)" },
-        { "num": "Q20", "text": "Our excessive focus on [20] ________ may be contributing to the huge increase in allergies and immune system problems.", "answer": "E (cleanliness)" }
+        {
+          "num": "Q17",
+          "text": "Many have a beneficial effect, and only a relatively small number lead to [17] ________.",
+          "answer": "G (illness)"
+        },
+        {
+          "num": "Q18",
+          "text": "In fact, we should accept that our relationship with microbes is one based on [18] ________.",
+          "answer": "B (partnership)"
+        },
+        {
+          "num": "Q19",
+          "text": "Our poor [19] ________, our overuse of antibiotics, and our excessive focus on cleanliness are upsetting the bacterial balance.",
+          "answer": "H (nutrition)"
+        },
+        {
+          "num": "Q20",
+          "text": "Our excessive focus on [20] ________ may be contributing to the huge increase in allergies and immune system problems.",
+          "answer": "E (cleanliness)"
+        }
       ]
     },
     {
       "group": "Questions 21–26",
       "instruction": "Do the following statements agree with the claims of the writer in Reading Passage 2? (YES / NO / NOT GIVEN)",
       "items": [
-        { "num": "Q21", "text": "It is possible that using antibacterial products in the home fails to have the desired effect.", "answer": "YES" },
-        { "num": "Q22", "text": "It is a good idea to ensure that children come into contact with as few bacteria as possible.", "answer": "NO" },
-        { "num": "Q23", "text": "Yong's book contains more case studies than are necessary.", "answer": "NOT GIVEN" },
-        { "num": "Q24", "text": "The case study about bacteria that prevent squid from being attacked may have limited appeal.", "answer": "YES" },
-        { "num": "Q25", "text": "Efforts to control dengue fever have been surprisingly successful.", "answer": "NOT GIVEN" },
-        { "num": "Q26", "text": "Microbes that reduce the risk of infection have already been put inside the walls of some hospital wards.", "answer": "NO" }
+        {
+          "num": "Q21",
+          "text": "It is possible that using antibacterial products in the home fails to have the desired effect.",
+          "answer": "YES"
+        },
+        {
+          "num": "Q22",
+          "text": "It is a good idea to ensure that children come into contact with as few bacteria as possible.",
+          "answer": "NO"
+        },
+        {
+          "num": "Q23",
+          "text": "Yong's book contains more case studies than are necessary.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "num": "Q24",
+          "text": "The case study about bacteria that prevent squid from being attacked may have limited appeal.",
+          "answer": "YES"
+        },
+        {
+          "num": "Q25",
+          "text": "Efforts to control dengue fever have been surprisingly successful.",
+          "answer": "NOT GIVEN"
+        },
+        {
+          "num": "Q26",
+          "text": "Microbes that reduce the risk of infection have already been put inside the walls of some hospital wards.",
+          "answer": "NO"
+        }
       ]
     }
   ],
@@ -63,9 +114,13 @@
       "ipa": "/dɪˈziːz/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "căn bệnh, bệnh tật",
-      "word_family": ["diseased (adj)"],
+      "word_family": [
+        "diseased (adj.)"
+      ],
       "found_in": "both",
       "context": "While fewer than one hundred species of bacteria bring disease, many thousands more play a vital role in maintaining our health."
     },
@@ -74,9 +129,16 @@
       "ipa": "/səˈraʊnd/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "bao quanh, vây quanh",
-      "word_family": ["surrounding (adj)", "surroundings (n)"],
+      "word_family": [
+        "surrounding (adj.)",
+        "surroundings (n.)",
+        "surrounds (n.)"
+      ],
       "found_in": "passage",
       "context": "And, of course, we are surrounded by microbes."
     },
@@ -85,9 +147,22 @@
       "ipa": "/pəˈsweɪd/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "thuyết phục",
-      "word_family": ["persuasion (n)", "persuasive (adj)"],
+      "word_family": [
+        "persuasion (n.)",
+        "persuasive (adj.)",
+        "persuasively (adv.)",
+        "persuasiveness (n.)",
+        "persuadable (adj.)",
+        "persuader (n.)",
+        "unpersuaded (adj.)",
+        "unpersuasive (adj.)",
+        "dissuade (v.)",
+        "dissuasion (n.)"
+      ],
       "found_in": "passage",
       "context": "He takes us into the world of microbes in a bid to persuade us to love them as much as he does."
     },
@@ -96,9 +171,29 @@
       "ipa": "/bɪˈheɪ.vjər/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "hành vi, cách ứng xử",
-      "word_family": ["behave (v)", "behavioural (adj)"],
+      "word_family": [
+        "behave (v.)",
+        "behavior (n.)",
+        "behavioral (adj.)",
+        "behaviorally (adv.)",
+        "behaviorism (n.)",
+        "behaviorist (n.)",
+        "behaviorist (adj.)",
+        "behavioural (adj.)",
+        "behaviourally (adv.)",
+        "behaviourism (n.)",
+        "behaviourist (n.)",
+        "behaviourist (adj.)",
+        "misbehave (v.)",
+        "misbehavior (n.)",
+        "misbehaviour (n.)",
+        "well-behaved (adj.)"
+      ],
       "found_in": "passage",
       "context": "Bacteria aid digestion, regulate our immune systems, eliminate toxins, produce vitamins, and affect our behaviour."
     },
@@ -107,9 +202,23 @@
       "ipa": "/prəˈtekt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Health & Medicine", "Environment & Nature"],
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
       "meaning_vi": "bảo vệ",
-      "word_family": ["protection (n)", "protective (adj)"],
+      "word_family": [
+        "protected (adj.)",
+        "unprotected (adj.)",
+        "protection (n.)",
+        "protectionism (n.)",
+        "protectionist (n.)",
+        "protectionist (adj.)",
+        "protective (adj.)",
+        "protectively (adv.)",
+        "protectiveness (n.)",
+        "protector (n.)"
+      ],
       "found_in": "passage",
       "context": "Early exposure to a diverse range of bacteria may help protect children against allergies later."
     },
@@ -118,9 +227,16 @@
       "ipa": "/əˈtempt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "nỗ lực, sự cố gắng thử làm gì",
-      "word_family": ["attempt (v)"],
+      "word_family": [
+        "attempt (v.)",
+        "attempted (adj.)",
+        "unattempted (adj.)"
+      ],
       "found_in": "passage",
       "context": "In an attempt to stop mosquitoes spreading dengue fever, mosquitoes are being loaded with a bacterium."
     },
@@ -129,9 +245,25 @@
       "ipa": "/ɪnˈfek.ʃən/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "sự nhiễm trùng, bệnh truyền nhiễm",
-      "word_family": ["infect (v)", "infectious (adj)", "infected (adj)"],
+      "word_family": [
+        "infect (v.)",
+        "infected (adj.)",
+        "uninfected (adj.)",
+        "infectious (adj.)",
+        "infectiously (adv.)",
+        "infectiousness (n.)",
+        "infective (adj.)",
+        "disinfect (v.)",
+        "disinfectant (n.)",
+        "disinfectant (adj.)",
+        "disinfection (n.)",
+        "reinfect (v.)",
+        "reinfection (n.)"
+      ],
       "found_in": "both",
       "context": "We could construct buildings with useful microbes built into their walls to fight off infections."
     },
@@ -140,9 +272,16 @@
       "ipa": "/ˈben.ɪ.fɪt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "lợi ích, giá trị mang lại",
-      "word_family": ["benefit (v)", "beneficial (adj)"],
+      "word_family": [
+        "benefit (v.)",
+        "beneficial (adj.)",
+        "beneficially (adv.)",
+        "beneficiary (n.)"
+      ],
       "found_in": "question",
       "context": "New research shows that microbes have numerous benefits for humans."
     },
@@ -151,9 +290,24 @@
       "ipa": "/ɪˈfekt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "tác động, hiệu quả",
-      "word_family": ["effective (adj)", "effectively (adv)"],
+      "word_family": [
+        "effect (v.)",
+        "effective (adj.)",
+        "ineffective (adj.)",
+        "effectively (adv.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
+      ],
       "found_in": "question",
       "context": "It is possible that using antibacterial products in the home fails to have the desired effect."
     },
@@ -162,9 +316,20 @@
       "ipa": "/rɪˈdʒuːs/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "làm giảm, giảm bớt",
-      "word_family": ["reduction (n)", "reduced (adj)"],
+      "word_family": [
+        "reduced (adj.)",
+        "reducible (adj.)",
+        "irreducible (adj.)",
+        "reduction (n.)",
+        "reductive (adj.)",
+        "reductionism (n.)",
+        "reductionist (n.)",
+        "reductionist (adj.)"
+      ],
       "found_in": "question",
       "context": "Microbes aid digestion, remove poisons, produce vitamins and may even help reduce obesity."
     },
@@ -173,9 +338,21 @@
       "ipa": "/prɪˈvent/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Health & Medicine"],
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine"
+      ],
       "meaning_vi": "ngăn chặn, phòng ngừa",
-      "word_family": ["prevention (n)", "preventive (adj)"],
+      "word_family": [
+        "prevention (n.)",
+        "preventable (adj.)",
+        "unpreventable (adj.)",
+        "preventive (adj.)",
+        "preventive (n.)",
+        "preventative (adj.)",
+        "preventative (n.)",
+        "preventively (adv.)"
+      ],
       "found_in": "question",
       "context": "The case study about bacteria that prevent squid from being attacked may have limited appeal."
     },
@@ -184,9 +361,18 @@
       "ipa": "/dɪˈskʌv.ər.i/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "sự phát hiện, khám phá khoa học",
-      "word_family": ["discover (v)"],
+      "word_family": [
+        "discover (v.)",
+        "discoverer (n.)",
+        "discoverable (adj.)",
+        "undiscovered (adj.)",
+        "rediscover (v.)",
+        "rediscovery (n.)"
+      ],
       "found_in": "question",
       "context": "What is the writer doing in the fifth paragraph? Explaining how a discovery was made."
     },
@@ -195,9 +381,27 @@
       "ipa": "/ˈpɒp.jʊ.leɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "cư trú, sinh sống (trên một hành tinh/vùng)",
-      "word_family": ["population (n)", "populated (adj)"],
+      "word_family": [
+        "population (n.)",
+        "populated (adj.)",
+        "unpopulated (adj.)",
+        "populous (adj.)",
+        "populace (n.)",
+        "overpopulate (v.)",
+        "overpopulated (adj.)",
+        "overpopulation (n.)",
+        "underpopulated (adj.)",
+        "depopulate (v.)",
+        "depopulated (adj.)",
+        "depopulation (n.)",
+        "repopulate (v.)",
+        "repopulation (n.)"
+      ],
       "found_in": "passage",
       "context": "Microbes have populated this planet since long before animal life developed and they will outlive us."
     },
@@ -206,9 +410,14 @@
       "ipa": "/ˌaʊtˈlɪv/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "sống lâu hơn, tồn tại lâu hơn ai đó",
-      "word_family": [],
+      "word_family": [
+        "live (v.)"
+      ],
       "found_in": "passage",
       "context": "Microbes have populated this planet since long before animal life developed and they will outlive us."
     },
@@ -217,9 +426,16 @@
       "ipa": "/juːˈbɪk.wɪ.təs/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "có mặt ở khắp mọi nơi, phổ biến khắp chốn",
-      "word_family": ["ubiquity (n)"],
+      "word_family": [
+        "ubiquitously (adv.)",
+        "ubiquity (n.)",
+        "ubiquitousness (n.)"
+      ],
       "found_in": "passage",
       "context": "Invisible to the naked eye, they are ubiquitous."
     },
@@ -228,9 +444,22 @@
       "ipa": "/ɪnˈhæb.ɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "sinh sống, cư ngụ ở",
-      "word_family": ["inhabitant (n)", "habitat (n)"],
+      "word_family": [
+        "inhabitant (n.)",
+        "inhabited (adj.)",
+        "uninhabited (adj.)",
+        "inhabitable (adj.)",
+        "uninhabitable (adj.)",
+        "habitat (n.)",
+        "habitation (n.)",
+        "habitable (adj.)",
+        "cohabit (v.)",
+        "cohabitation (n.)"
+      ],
       "found_in": "passage",
       "context": "They inhabit the soil, air, rocks and water and are present within every form of life."
     },
@@ -239,9 +468,19 @@
       "ipa": "/ˈper.əl/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Health & Medicine", "Environment & Nature"],
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
       "meaning_vi": "nguy hiểm lớn, hiểm họa",
-      "word_family": ["perilous (adj)"],
+      "word_family": [
+        "perilous (adj.)",
+        "perilously (adv.)",
+        "perilousness (n.)",
+        "imperil (v.)",
+        "imperiled (adj.)",
+        "imperilled (adj.)"
+      ],
       "found_in": "passage",
       "context": "As Yong explains in his utterly absorbing and hugely important book, we mess with them at our peril."
     },
@@ -250,9 +489,15 @@
       "ipa": "/ˈspiː.ʃiːz/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "loài (sinh vật)",
-      "word_family": [],
+      "word_family": [
+        "speciation (n.)",
+        "subspecies (n.)"
+      ],
       "found_in": "both",
       "context": "Every species has its own colony of microbes, called a 'microbiome'."
     },
@@ -261,9 +506,25 @@
       "ipa": "/ˈkɒl.ə.ni/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "quần thể (vi sinh vật, động vật sống thành đàn)",
-      "word_family": ["colonize (v)"],
+      "word_family": [
+        "colonial (adj.)",
+        "colonial (n.)",
+        "colonialism (n.)",
+        "colonialist (adj.)",
+        "colonialist (n.)",
+        "colonisation (n.)",
+        "colonise (v.)",
+        "coloniser (n.)",
+        "colonist (n.)",
+        "colonization (n.)",
+        "colonize (v.)",
+        "colonizer (n.)"
+      ],
       "found_in": "passage",
       "context": "Every species has its own colony of microbes, called a 'microbiome'."
     },
@@ -272,9 +533,15 @@
       "ipa": "/dʌb/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Media & Communication", "Science & Space"],
+      "topics": [
+        "Media & Communication",
+        "Science & Space"
+      ],
       "meaning_vi": "đặt biệt danh, gọi tên là",
-      "word_family": [],
+      "word_family": [
+        "dubbed (adj.)",
+        "dubbing (n.)"
+      ],
       "found_in": "passage",
       "context": "Some scientists even suggest we should think of each species and its microbes as a single unit, dubbed a 'holobiont'."
     },
@@ -283,9 +550,16 @@
       "ipa": "/əˈdept/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Work & Career", "Media & Communication"],
+      "topics": [
+        "Work & Career",
+        "Media & Communication"
+      ],
       "meaning_vi": "tài giỏi, điêu luyện, khéo léo",
-      "word_family": ["adeptly (adv)"],
+      "word_family": [
+        "adept (n.)",
+        "adeptly (adv.)",
+        "adeptness (n.)"
+      ],
       "found_in": "passage",
       "context": "Yong, a young British science journalist, is an extraordinarily adept guide."
     },
@@ -294,7 +568,10 @@
       "ipa": "/pəˈnæʃ/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Culture, Art & Language", "Media & Communication"],
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication"
+      ],
       "meaning_vi": "phong thái tự tin, duyên dáng và lôi cuốn",
       "word_family": [],
       "found_in": "passage",
@@ -305,9 +582,17 @@
       "ipa": "/ɪnˈθrɔː.lɪŋ/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Culture, Art & Language", "Media & Communication"],
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication"
+      ],
       "meaning_vi": "mê hoặc, lôi cuốn tuyệt đối",
-      "word_family": ["enthral (v)", "enthralled (adj)"],
+      "word_family": [
+        "enthral (v.)",
+        "enthralled (adj.)",
+        "enthrallingly (adv.)",
+        "enthrallment (n.)"
+      ],
       "found_in": "passage",
       "context": "He explains complex science in terms that are both easy to understand and totally enthralling."
     },
@@ -316,9 +601,14 @@
       "ipa": "/bɪˈzɑːr/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "kỳ lạ, dị thường",
-      "word_family": ["bizarrely (adv)"],
+      "word_family": [
+        "bizarrely (adv.)",
+        "bizarreness (n.)"
+      ],
       "found_in": "passage",
       "context": "He takes us into the world of microbes - a bizarre, alien planet."
     },
@@ -327,9 +617,18 @@
       "ipa": "/ˈpəʊ.tənt/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "mạnh mẽ, có tác động/sức mạnh lớn",
-      "word_family": ["potency (n)"],
+      "word_family": [
+        "potently (adv.)",
+        "potency (n.)",
+        "impotent (adj.)",
+        "impotently (adv.)",
+        "impotence (n.)"
+      ],
       "found_in": "passage",
       "context": "The first man to see these extraordinarily potent creatures was a Dutch lens-maker called Antony van Leeuwenhoek."
     },
@@ -338,9 +637,18 @@
       "ipa": "/ˈmæɡ.nɪ.faɪ/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "phóng đại (qua kính hiển vi)",
-      "word_family": ["magnification (n)"],
+      "word_family": [
+        "magnification (n.)",
+        "magnifier (n.)",
+        "magnifying (adj.)",
+        "magnified (adj.)",
+        "magnitude (n.)"
+      ],
       "found_in": "passage",
       "context": "Using microscopes of his own design that could magnify up to 270 times, he examined a drop of water."
     },
@@ -349,9 +657,18 @@
       "ipa": "/ɪnˈdʒʊər/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "tồn tại dai dẳng, kéo dài qua thời gian",
-      "word_family": ["endurance (n)", "enduring (adj)"],
+      "word_family": [
+        "endurance (n.)",
+        "enduring (adj.)",
+        "enduringly (adv.)",
+        "endurable (adj.)",
+        "unendurable (adj.)",
+        "unendurably (adv.)"
+      ],
       "found_in": "passage",
       "context": "It was Pasteur's 'germ theory' that gave bacteria the poor image that endures today."
     },
@@ -360,9 +677,18 @@
       "ipa": "/pliː/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Media & Communication", "Society & Demographics"],
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
       "meaning_vi": "lời kêu gọi khẩn thiết",
-      "word_family": ["plead (v)"],
+      "word_family": [
+        "plead (v.)",
+        "pleading (n.)",
+        "pleading (adj.)",
+        "pleadingly (adv.)",
+        "pleader (n.)"
+      ],
       "found_in": "passage",
       "context": "Yong's book is in many ways a plea for microbial tolerance."
     },
@@ -371,9 +697,24 @@
       "ipa": "/ˈtɒl.ər.əns/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Society & Demographics", "Health & Medicine"],
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
       "meaning_vi": "sự khoan dung, chấp nhận cởi mở",
-      "word_family": ["tolerate (v)", "tolerant (adj)", "intolerance (n)"],
+      "word_family": [
+        "tolerate (v.)",
+        "tolerable (adj.)",
+        "tolerably (adv.)",
+        "tolerant (adj.)",
+        "tolerantly (adv.)",
+        "toleration (n.)",
+        "intolerance (n.)",
+        "intolerant (adj.)",
+        "intolerantly (adv.)",
+        "intolerable (adj.)",
+        "intolerably (adv.)"
+      ],
       "found_in": "both",
       "context": "Yong's book is in many ways a plea for microbial tolerance."
     },
@@ -382,9 +723,16 @@
       "ipa": "/əkˈnɒl.ɪdʒ/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Media & Communication", "Science & Space"],
+      "topics": [
+        "Media & Communication",
+        "Science & Space"
+      ],
       "meaning_vi": "thừa nhận, công nhận",
-      "word_family": ["acknowledgement (n)"],
+      "word_family": [
+        "acknowledged (adj.)",
+        "unacknowledged (adj.)",
+        "acknowledgement (n.)"
+      ],
       "found_in": "passage",
       "context": "The book also acknowledges that our attitude towards bacteria is not a simple one."
     },
@@ -393,9 +741,17 @@
       "ipa": "/ˈnɜː.tʃər/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Environment & Nature"],
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
       "meaning_vi": "nuôi dưỡng, chăm bẵm cho phát triển",
-      "word_family": ["nurture (n)"],
+      "word_family": [
+        "nurture (n.)",
+        "nurturing (adj.)",
+        "nurturer (n.)",
+        "unnurtured (adj.)"
+      ],
       "found_in": "passage",
       "context": "We are sold yoghurts and drinks that supposedly nurture 'friendly' bacteria."
     },
@@ -404,9 +760,16 @@
       "ipa": "/ˌsɪm.baɪˈɒt.ɪk/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "cộng sinh (cùng tồn tại và tương tác lẫn nhau)",
-      "word_family": ["symbiosis (n)"],
+      "word_family": [
+        "symbiosis (n.)",
+        "symbiotically (adv.)",
+        "symbiont (n.)"
+      ],
       "found_in": "passage",
       "context": "Instead we should realise we have a symbiotic relationship, that can be mutually beneficial or mutually destructive."
     },
@@ -415,9 +778,20 @@
       "ipa": "/dɪˈstrʌk.tɪv/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Health & Medicine"],
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine"
+      ],
       "meaning_vi": "mang tính phá hủy, gây hại",
-      "word_family": ["destroy (v)", "destruction (n)"],
+      "word_family": [
+        "destroy (v.)",
+        "destroyer (n.)",
+        "destruction (n.)",
+        "destructively (adv.)",
+        "destructiveness (n.)",
+        "indestructible (adj.)",
+        "indestructibility (n.)"
+      ],
       "found_in": "both",
       "context": "We have a symbiotic relationship that can be mutually beneficial or mutually destructive."
     },
@@ -426,9 +800,15 @@
       "ipa": "/ʌnˈræv.əl/",
       "pos": "v",
       "cefr": "C2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "làm sáng tỏ, gỡ rối (một cơ chế phức tạp)",
-      "word_family": [],
+      "word_family": [
+        "ravel (v.)",
+        "unravelled (adj.)",
+        "unravelling (n.)"
+      ],
       "found_in": "passage",
       "context": "New research is now unravelling the ways in which bacteria aid digestion and regulate our immune systems."
     },
@@ -437,9 +817,22 @@
       "ipa": "/ˈreɡ.jʊ.leɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "điều hòa, điều tiết",
-      "word_family": ["regulation (n)", "regulatory (adj)"],
+      "word_family": [
+        "regulated (adj.)",
+        "unregulated (adj.)",
+        "regulation (n.)",
+        "regulator (n.)",
+        "regulatory (adj.)",
+        "deregulate (v.)",
+        "deregulation (n.)",
+        "self-regulate (v.)",
+        "self-regulation (n.)"
+      ],
       "found_in": "passage",
       "context": "Bacteria aid digestion, regulate our immune systems, eliminate toxins, and produce vitamins."
     },
@@ -448,9 +841,14 @@
       "ipa": "/ɪˈlɪm.ɪ.neɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "loại bỏ, đào thải hoàn toàn",
-      "word_family": ["elimination (n)"],
+      "word_family": [
+        "elimination (n.)",
+        "eliminator (n.)"
+      ],
       "found_in": "passage",
       "context": "Bacteria regulate our immune systems, eliminate toxins, and combat obesity."
     },
@@ -459,9 +857,28 @@
       "ipa": "/ˈtɒk.sɪn/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Environment & Nature"],
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
       "meaning_vi": "độc tố",
-      "word_family": ["toxic (adj)", "toxicity (n)"],
+      "word_family": [
+        "toxic (adj.)",
+        "nontoxic (adj.)",
+        "toxicity (n.)",
+        "antitoxin (n.)",
+        "toxicology (n.)",
+        "toxicological (adj.)",
+        "toxicologist (n.)",
+        "detox (n.)",
+        "detox (v.)",
+        "detoxify (v.)",
+        "detoxification (n.)",
+        "intoxicate (v.)",
+        "intoxicated (adj.)",
+        "intoxicating (adj.)",
+        "intoxication (n.)"
+      ],
       "found_in": "passage",
       "context": "Bacteria aid digestion, regulate our immune systems, and eliminate toxins."
     },
@@ -470,9 +887,20 @@
       "ipa": "/ˈkɒm.bæt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "chống lại, đẩy lùi (bệnh tật, vấn nạn)",
-      "word_family": ["combat (n)"],
+      "word_family": [
+        "combat (n.)",
+        "combatant (adj.)",
+        "combatant (n.)",
+        "combative (adj.)",
+        "combatively (adv.)",
+        "combativeness (n.)",
+        "non-combatant (adj.)",
+        "non-combatant (n.)"
+      ],
       "found_in": "passage",
       "context": "Bacteria affect our behaviour and even combat obesity."
     },
@@ -481,9 +909,13 @@
       "ipa": "/əʊˈbiː.sə.ti/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "bệnh béo phì",
-      "word_family": ["obese (adj)"],
+      "word_family": [
+        "obese (adj.)"
+      ],
       "found_in": "both",
       "context": "Bacteria affect our behaviour and even combat obesity."
     },
@@ -492,9 +924,20 @@
       "ipa": "/əbˈseʃ.ən/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Society & Demographics"],
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
       "meaning_vi": "nỗi ám ảnh thái quá",
-      "word_family": ["obsess (v)", "obsessive (adj)", "obsessed (adj)"],
+      "word_family": [
+        "obsess (v.)",
+        "obsessed (adj.)",
+        "obsessive (adj.)",
+        "obsessive (n.)",
+        "obsessively (adv.)",
+        "obsessiveness (n.)",
+        "obsessional (adj.)"
+      ],
       "found_in": "passage",
       "context": "Our obsession with hygiene and overuse of antibiotics are disrupting the bacterial balance."
     },
@@ -503,9 +946,17 @@
       "ipa": "/ˈhaɪ.dʒiːn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "vệ sinh cá nhân / giữ gìn sạch sẽ",
-      "word_family": ["hygienic (adj)", "unhygienic (adj)"],
+      "word_family": [
+        "hygienic (adj.)",
+        "unhygienic (adj.)",
+        "hygienically (adv.)",
+        "unhygienically (adv.)",
+        "hygienist (n.)"
+      ],
       "found_in": "passage",
       "context": "Our obsession with hygiene and our overuse of antibiotics are disrupting the bacterial balance."
     },
@@ -514,9 +965,19 @@
       "ipa": "/dɪsˈrʌpt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "làm rối loạn, phá vỡ (sự cân bằng)",
-      "word_family": ["disruption (n)", "disruptive (adj)"],
+      "word_family": [
+        "disruption (n.)",
+        "disruptive (adj.)",
+        "disruptively (adv.)",
+        "disruptiveness (n.)",
+        "disrupter (n.)",
+        "disruptor (n.)"
+      ],
       "found_in": "passage",
       "context": "Our unhealthy, low-fibre diets are disrupting the bacterial balance."
     },
@@ -525,9 +986,14 @@
       "ipa": "/ˈsɔː.rɪŋ/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Business & Economy"],
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy"
+      ],
       "meaning_vi": "tăng vọt, tăng phi mã",
-      "word_family": ["soar (v)"],
+      "word_family": [
+        "soar (v.)"
+      ],
       "found_in": "passage",
       "context": "This may be responsible for soaring rates of allergies and immune problems."
     },
@@ -536,9 +1002,19 @@
       "ipa": "/ekˈses.ɪv/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "quá mức, thái quá",
-      "word_family": ["excess (n)", "excessively (adv)"],
+      "word_family": [
+        "exceed (v.)",
+        "exceeding (adj.)",
+        "exceedingly (adv.)",
+        "excess (n.)",
+        "excess (adj.)",
+        "excessively (adv.)",
+        "excessiveness (n.)"
+      ],
       "found_in": "both",
       "context": "The excessive use of household detergents and antibacterial products destroys helpful microbes."
     },
@@ -547,9 +1023,20 @@
       "ipa": "/ɪkˈspəʊ.ʒər/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Environment & Nature"],
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
       "meaning_vi": "sự tiếp xúc (với vi khuẩn, môi trường)",
-      "word_family": ["expose (v)", "exposed (adj)"],
+      "word_family": [
+        "expose (v.)",
+        "exposed (adj.)",
+        "unexposed (adj.)",
+        "overexpose (v.)",
+        "overexposure (n.)",
+        "underexpose (v.)",
+        "underexposure (n.)"
+      ],
       "found_in": "passage",
       "context": "Keeping a dog as a pet gives children early exposure to a diverse range of bacteria."
     },
@@ -558,9 +1045,19 @@
       "ipa": "/daɪˈvɜːs/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "đa dạng, phong phú",
-      "word_family": ["diversity (n)", "diversify (v)"],
+      "word_family": [
+        "diversity (n.)",
+        "diversify (v.)",
+        "diversification (n.)",
+        "diversely (adv.)",
+        "diversified (adj.)",
+        "biodiversity (n.)"
+      ],
       "found_in": "passage",
       "context": "Keeping a dog gives children early exposure to a diverse range of bacteria."
     },
@@ -569,9 +1066,16 @@
       "ipa": "/hɔːlt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Health & Medicine"],
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine"
+      ],
       "meaning_vi": "ngăn chặn, làm dừng lại",
-      "word_family": ["halt (n)"],
+      "word_family": [
+        "halt (n.)",
+        "halting (adj.)",
+        "haltingly (adv.)"
+      ],
       "found_in": "passage",
       "context": "A fungus wiping out entire populations of frogs can be halted by a rare microbial bacterium."
     },
@@ -580,9 +1084,15 @@
       "ipa": "/ˈpred.ə.tər/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "động vật săn mồi, kẻ săn mồi",
-      "word_family": ["predatory (adj)"],
+      "word_family": [
+        "predation (n.)",
+        "predatory (adj.)",
+        "predate (v.)"
+      ],
       "found_in": "passage",
       "context": "Squid carry luminescent bacteria that protect them against predators."
     },
@@ -591,9 +1101,23 @@
       "ipa": "/dɪsˈteɪst/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Culture, Art & Language"],
+      "topics": [
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "sự ghê tởm, ác cảm, không ưa",
-      "word_family": ["distasteful (adj)"],
+      "word_family": [
+        "distasteful (adj.)",
+        "distastefully (adv.)",
+        "distastefulness (n.)",
+        "taste (n.)",
+        "taste (v.)",
+        "tasteful (adj.)",
+        "tastefully (adv.)",
+        "tasteless (adj.)",
+        "tastelessly (adv.)",
+        "tasty (adj.)",
+        "taster (n.)"
+      ],
       "found_in": "passage",
       "context": "If you can overcome your distaste for some of the investigations, the reasons for Yong's enthusiasm become clear."
     },
@@ -602,9 +1126,19 @@
       "ipa": "/məˈnɪp.jʊ.leɪt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "thao tác, điều khiển, tác động có chủ đích",
-      "word_family": ["manipulation (n)", "manipulative (adj)"],
+      "word_family": [
+        "manipulation (n.)",
+        "manipulative (adj.)",
+        "manipulatively (adv.)",
+        "manipulativeness (n.)",
+        "manipulator (n.)",
+        "manipulable (adj.)"
+      ],
       "found_in": "passage",
       "context": "In the future, our ability to manipulate microbes means we could construct buildings with useful microbes."
     },
@@ -613,9 +1147,15 @@
       "ipa": "/ˌniː.əʊˈneɪ.təl/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "thuộc về trẻ sơ sinh",
-      "word_family": [],
+      "word_family": [
+        "neonate (n.)",
+        "neonatology (n.)",
+        "neonatologist (n.)"
+      ],
       "found_in": "passage",
       "context": "Just imagine a neonatal hospital ward coated in a specially mixed cocktail of microbes."
     },
@@ -624,9 +1164,16 @@
       "ipa": "/ˌmɪsˈliː.dɪŋ/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "gây hiểu nhầm, sai lệch",
-      "word_family": ["mislead (v)"],
+      "word_family": [
+        "mislead (v.)",
+        "misleadingly (adv.)",
+        "lead (v.)",
+        "lead (n.)"
+      ],
       "found_in": "question",
       "context": "Although it is misleading to think of microbes as 'friendly', we should also stop thinking of them as the enemy."
     }
@@ -636,73 +1183,104 @@
       "question_num": "Q14",
       "in_question": "will continue to exist for longer than the human race (Option D)",
       "in_passage": "they will outlive us",
-      "topics": ["Environment & Nature", "Science & Space"]
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q15",
       "in_question": "the average individual has more microbial cells than human ones (Option C)",
       "in_passage": "while the number of human cells in the average person is about 30 trillion, the number of microbial ones is higher - about 39 trillion",
-      "topics": ["Science & Space", "Health & Medicine"]
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q16",
       "in_question": "explaining how a discovery was made (Option A)",
       "in_passage": "Using microscopes of his own design that could magnify up to 270 times, he examined a drop of water from a nearby lake and found it teeming with tiny creatures",
-      "topics": ["Science & Space", "History & Archaeology"]
+      "topics": [
+        "Science & Space",
+        "History & Archaeology"
+      ]
     },
     {
       "question_num": "Q17",
       "in_question": "only a relatively small number lead to illness (G)",
       "in_passage": "while fewer than one hundred species of bacteria bring disease",
-      "topics": ["Health & Medicine"]
+      "topics": [
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q18",
       "in_question": "our relationship with microbes is one based on partnership (B)",
       "in_passage": "we should realise we have a symbiotic relationship",
-      "topics": ["Science & Space", "Health & Medicine"]
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q19",
       "in_question": "Our poor nutrition (H)",
       "in_passage": "our unhealthy, low-fibre diets",
-      "topics": ["Health & Medicine", "Agriculture & Food"]
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food"
+      ]
     },
     {
       "question_num": "Q20",
       "in_question": "excessive focus on cleanliness (E)",
       "in_passage": "Our obsession with hygiene",
-      "topics": ["Health & Medicine"]
+      "topics": [
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q20",
       "in_question": "upsetting the bacterial balance and contributing to the huge increase in allergies",
       "in_passage": "disrupting the bacterial balance and may be responsible for soaring rates of allergies and immune problems",
-      "topics": ["Health & Medicine"]
+      "topics": [
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q21",
       "in_question": "using antibacterial products in the home fails to have the desired effect",
       "in_passage": "the excessive use of household detergents and antibacterial products actually destroys the microbes that normally keep the more dangerous germs at bay",
-      "topics": ["Health & Medicine"]
+      "topics": [
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q22",
       "in_question": "ensure that children come into contact with as few bacteria as possible (NO)",
       "in_passage": "gives children early exposure to a diverse range of bacteria, which may help protect them against allergies later",
-      "topics": ["Health & Medicine"]
+      "topics": [
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q24",
       "in_question": "case study about bacteria that prevent squid from being attacked may have limited appeal",
       "in_passage": "Another is about squid that carry luminescent bacteria that protect them against predators",
-      "topics": ["Environment & Nature", "Science & Space"]
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q26",
       "in_question": "have already been put inside the walls of some hospital wards (NO)",
       "in_passage": "In the future, our ability to manipulate microbes means we could construct buildings with useful microbes built into their walls to fight off infections",
-      "topics": ["Health & Medicine", "Urbanization & Architecture"]
+      "topics": [
+        "Health & Medicine",
+        "Urbanization & Architecture"
+      ]
     }
   ]
 }

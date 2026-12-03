@@ -81,9 +81,17 @@
       "ipa": "/hʌnt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "cuộc tìm kiếm, sự săn lùng",
-      "word_family": ["hunt", "hunter", "hunting"],
+      "word_family": [
+        "hunt (v.)",
+        "hunter (n.)",
+        "hunting (n.)",
+        "hunted (adj.)",
+        "unhunted (adj.)"
+      ],
       "found_in": "question",
       "context": "The hunt for sunken settlements and ancient shipwrecks"
     },
@@ -92,9 +100,15 @@
       "ipa": "/ˈsʌŋkən/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["History & Archaeology", "Environment & Nature"],
+      "topics": [
+        "History & Archaeology",
+        "Environment & Nature"
+      ],
       "meaning_vi": "bị chìm dưới nước",
-      "word_family": ["sink"],
+      "word_family": [
+        "sink (n./v.)",
+        "sinking (adj.)"
+      ],
       "found_in": "both",
       "context": "For a fuller picture, researchers need more sunken settlements."
     },
@@ -103,9 +117,19 @@
       "ipa": "/ˈsetlmənt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["History & Archaeology", "Society & Demographics"],
+      "topics": [
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
       "meaning_vi": "khu định cư",
-      "word_family": ["settle", "settler"],
+      "word_family": [
+        "settle (v.)",
+        "settled (adj.)",
+        "unsettled (adj.)",
+        "settler (n.)",
+        "resettle (v.)",
+        "resettlement (n.)"
+      ],
       "found_in": "both",
       "context": "It's been described as the largest and best preserved prehistoric settlement ever found on the seabed."
     },
@@ -114,9 +138,18 @@
       "ipa": "/ˈʃɪprek/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["History & Archaeology", "Transport & Infrastructure"],
+      "topics": [
+        "History & Archaeology",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "xác tàu đắm",
-      "word_family": ["wreck", "wreckage"],
+      "word_family": [
+        "shipwreck (v.)",
+        "shipwrecked (adj.)",
+        "ship (n./v.)",
+        "wreck (n./v.)",
+        "wreckage (n.)"
+      ],
       "found_in": "both",
       "context": "Underwater research used to require divers to find shipwrecks or artifacts."
     },
@@ -125,9 +158,16 @@
       "ipa": "/ˈlektʃə(r)/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "bài giảng",
-      "word_family": ["lecturer"],
+      "word_family": [
+        "lecture (v.)",
+        "lecturer (n.)",
+        "lecturing (n.)",
+        "lectureship (n.)"
+      ],
       "found_in": "passage",
       "context": "You will hear part of a lecture about a branch of archaeology called Marine Archaeology."
     },
@@ -136,9 +176,19 @@
       "ipa": "/brɑːntʃ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Science & Space"],
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
       "meaning_vi": "nhánh, phân ngành",
-      "word_family": [],
+      "word_family": [
+        "branch (v.)",
+        "branched (adj.)",
+        "unbranched (adj.)",
+        "branching (adj.)",
+        "branching (n.)",
+        "branchless (adj.)"
+      ],
       "found_in": "passage",
       "context": "the branch of archaeology focusing on human interaction with the sea, lakes and rivers."
     },
@@ -147,9 +197,15 @@
       "ipa": "/ˌɑːkiˈɒlədʒi/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "khảo cổ học",
-      "word_family": ["archaeologist", "archaeological"],
+      "word_family": [
+        "archaeological (adj.)",
+        "archaeologist (n.)",
+        "archaeologically (adv.)"
+      ],
       "found_in": "passage",
       "context": "I'm going to talk about marine archaeology, the branch of archaeology focusing on human interaction with the sea."
     },
@@ -158,9 +214,19 @@
       "ipa": "/məˈriːn/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "History & Archaeology"],
+      "topics": [
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
       "meaning_vi": "thuộc về biển, hàng hải",
-      "word_family": ["mariner"],
+      "word_family": [
+        "marine (n.)",
+        "marina (n.)",
+        "mariner (n.)",
+        "maritime (adj.)",
+        "submarine (n.)",
+        "submarine (adj.)"
+      ],
       "found_in": "passage",
       "context": "I'm going to talk about marine archaeology."
     },
@@ -169,9 +235,17 @@
       "ipa": "/ˌɪntərˈækʃn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Society & Demographics", "Environment & Nature"],
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
       "meaning_vi": "sự tương tác",
-      "word_family": ["interact", "interactive"],
+      "word_family": [
+        "interact (v.)",
+        "interactive (adj.)",
+        "interactively (adv.)",
+        "interactivity (n.)"
+      ],
       "found_in": "passage",
       "context": "focusing on human interaction with the sea, lakes and rivers."
     },
@@ -180,7 +254,10 @@
       "ipa": "/ˈkɑːɡəʊ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure", "Business & Economy"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy"
+      ],
       "meaning_vi": "hàng hóa chở trên tàu",
       "word_family": [],
       "found_in": "passage",
@@ -191,9 +268,16 @@
       "ipa": "/ˈʃɪpɪŋ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure", "Business & Economy"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy"
+      ],
       "meaning_vi": "ngành vận tải biển",
-      "word_family": ["ship", "shipment"],
+      "word_family": [
+        "ship (n./v.)",
+        "shipment (n.)",
+        "shipper (n.)"
+      ],
       "found_in": "passage",
       "context": "It's the study of ships, cargoes, shipping facilities, and other physical remains."
     },
@@ -202,9 +286,18 @@
       "ipa": "/fəˈsɪləti/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Urbanization & Architecture"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "cơ sở vật chất, công trình phục vụ",
-      "word_family": ["facilitate"],
+      "word_family": [
+        "facile (adj.)",
+        "facilitate (v.)",
+        "facilitation (n.)",
+        "facilitator (n.)",
+        "facilitative (adj.)"
+      ],
       "found_in": "passage",
       "context": "It's the study of ships, cargoes, shipping facilities, and other physical remains."
     },
@@ -213,9 +306,19 @@
       "ipa": "/ˈfɪzɪkl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["History & Archaeology", "Science & Space"],
+      "topics": [
+        "History & Archaeology",
+        "Science & Space"
+      ],
       "meaning_vi": "thuộc về vật chất, hiện vật",
-      "word_family": ["physically"],
+      "word_family": [
+        "physical (n.)",
+        "physically (adv.)",
+        "physics (n.)",
+        "physicist (n.)",
+        "physique (n.)",
+        "physicality (n.)"
+      ],
       "found_in": "passage",
       "context": "It's the study of ships, cargoes, shipping facilities, and other physical remains."
     },
@@ -224,9 +327,15 @@
       "ipa": "/rɪˈmeɪnz/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "di tích, hài cốt, phần còn sót lại",
-      "word_family": ["remain", "remainder"],
+      "word_family": [
+        "remain (v.)",
+        "remainder (n.)",
+        "remaining (adj.)"
+      ],
       "found_in": "both",
       "context": "Research on the buildings, tools, and the human remains has revealed how the bustling village once functioned."
     },
@@ -235,9 +344,18 @@
       "ipa": "/rɪˈsɜːtʃ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Education & Learning"],
+      "topics": [
+        "Science & Space",
+        "Education & Learning"
+      ],
       "meaning_vi": "nghiên cứu",
-      "word_family": ["researcher"],
+      "word_family": [
+        "research (v.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
       "found_in": "both",
       "context": "Then go on to show how this type of research is being transformed by the use of the latest technology."
     },
@@ -246,9 +364,22 @@
       "ipa": "/trænsˈfɔːm/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "biến đổi hoàn toàn, làm thay đổi",
-      "word_family": ["transformation", "transformative"],
+      "word_family": [
+        "transform (n.)",
+        "transformation (n.)",
+        "transformational (adj.)",
+        "transformative (adj.)",
+        "transformatively (adv.)",
+        "transformer (n.)",
+        "transformable (adj.)",
+        "transformed (adj.)",
+        "transforming (adj.)",
+        "untransformed (adj.)"
+      ],
       "found_in": "passage",
       "context": "how this type of research is being transformed by the use of the latest technology."
     },
@@ -257,9 +388,16 @@
       "ipa": "/kəʊst/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "bờ biển",
-      "word_family": ["coastal", "coastline"],
+      "word_family": [
+        "coast (v.)",
+        "coastal (adj.)",
+        "coaster (n.)",
+        "coastline (n.)"
+      ],
       "found_in": "both",
       "context": "Atlit-Yam was a village on the coast of the eastern Mediterranean."
     },
@@ -268,9 +406,14 @@
       "ipa": "/θraɪv/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["History & Archaeology", "Society & Demographics"],
+      "topics": [
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
       "meaning_vi": "phát triển mạnh mẽ, thịnh vượng",
-      "word_family": ["thriving"],
+      "word_family": [
+        "thriving (adj.)"
+      ],
       "found_in": "both",
       "context": "Which seems to have been thriving until around 7,000 BC."
     },
@@ -279,9 +422,19 @@
       "ipa": "/ˈrezɪdənt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "cư dân",
-      "word_family": ["reside", "residence", "residential"],
+      "word_family": [
+        "resident (adj.)",
+        "reside (v.)",
+        "residence (n.)",
+        "residency (n.)",
+        "residential (adj.)",
+        "non-resident (adj.)",
+        "non-resident (n.)"
+      ],
       "found_in": "passage",
       "context": "the residents kept cattle, caught fish, and stored grain."
     },
@@ -290,9 +443,13 @@
       "ipa": "/ˈkætl/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Agriculture & Food"],
+      "topics": [
+        "Agriculture & Food"
+      ],
       "meaning_vi": "gia súc (trâu, bò)",
-      "word_family": [],
+      "word_family": [
+        "cattleman (n.)"
+      ],
       "found_in": "passage",
       "context": "the residents kept cattle, caught fish, and stored grain."
     },
@@ -301,9 +458,15 @@
       "ipa": "/stɔː(r)/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Agriculture & Food"],
+      "topics": [
+        "Agriculture & Food"
+      ],
       "meaning_vi": "lưu trữ, tích trữ",
-      "word_family": ["storage"],
+      "word_family": [
+        "store (n.)",
+        "storage (n.)",
+        "storable (adj.)"
+      ],
       "found_in": "passage",
       "context": "the residents kept cattle, caught fish, and stored grain."
     },
@@ -312,9 +475,15 @@
       "ipa": "/ɡreɪn/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Agriculture & Food"],
+      "topics": [
+        "Agriculture & Food"
+      ],
       "meaning_vi": "ngũ cốc, hạt",
-      "word_family": [],
+      "word_family": [
+        "grainy (adj.)",
+        "graininess (n.)",
+        "grained (adj.)"
+      ],
       "found_in": "passage",
       "context": "the residents kept cattle, caught fish, and stored grain."
     },
@@ -323,7 +492,10 @@
       "ipa": "/wel/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Urbanization & Architecture"],
+      "topics": [
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "giếng nước",
       "word_family": [],
       "found_in": "passage",
@@ -334,7 +506,10 @@
       "ipa": "/ˈkɔːtjɑːd/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "History & Archaeology"],
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology"
+      ],
       "meaning_vi": "sân trong",
       "word_family": [],
       "found_in": "both",
@@ -345,9 +520,27 @@
       "ipa": "/kənˈstrʌkt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "xây dựng",
-      "word_family": ["construction", "constructive"],
+      "word_family": [
+        "construct (n.)",
+        "construction (n.)",
+        "constructive (adj.)",
+        "constructively (adv.)",
+        "constructiveness (n.)",
+        "unconstructive (adj.)",
+        "constructor (n.)",
+        "constructivism (n.)",
+        "constructivist (adj.)",
+        "constructivist (n.)",
+        "reconstruct (v.)",
+        "reconstruction (n.)",
+        "reconstructive (adj.)",
+        "deconstruct (v.)",
+        "deconstruction (n.)"
+      ],
       "found_in": "passage",
       "context": "Many of their houses were built around a courtyard, and were constructed of stone."
     },
@@ -356,9 +549,23 @@
       "ipa": "/kənˈteɪn/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "chứa đựng, bao gồm",
-      "word_family": ["container", "contents"],
+      "word_family": [
+        "container (n.)",
+        "containerize (v.)",
+        "containerise (v.)",
+        "containerization (n.)",
+        "containerisation (n.)",
+        "containment (n.)",
+        "containable (adj.)",
+        "content (n.)",
+        "contents (n.)",
+        "self-contained (adj.)",
+        "uncontained (adj.)"
+      ],
       "found_in": "passage",
       "context": "The village contained an impressive monument."
     },
@@ -367,9 +574,21 @@
       "ipa": "/ɪmˈpresɪv/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Culture, Art & Language", "History & Archaeology"],
+      "topics": [
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
       "meaning_vi": "ấn tượng",
-      "word_family": ["impress", "impression"],
+      "word_family": [
+        "unimpressive (adj.)",
+        "impressively (adv.)",
+        "impressiveness (n.)",
+        "impress (v.)",
+        "impressed (adj.)",
+        "unimpressed (adj.)",
+        "impression (n.)",
+        "impressionable (adj.)"
+      ],
       "found_in": "passage",
       "context": "The village contained an impressive monument."
     },
@@ -378,9 +597,16 @@
       "ipa": "/ˈmɒnjumənt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["History & Archaeology", "Culture, Art & Language"],
+      "topics": [
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "tượng đài, công trình tưởng niệm",
-      "word_family": ["monumental"],
+      "word_family": [
+        "monumental (adj.)",
+        "monumentally (adv.)",
+        "monumentality (n.)"
+      ],
       "found_in": "passage",
       "context": "The village contained an impressive monument, seven half-tonne stones standing in a semicircle around a spring."
     },
@@ -389,9 +615,17 @@
       "ipa": "/ˈsemisɜːkl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["History & Archaeology", "Urbanization & Architecture"],
+      "topics": [
+        "History & Archaeology",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "hình bán nguyệt, nửa vòng tròn",
-      "word_family": ["semicircular"],
+      "word_family": [
+        "semicircular (adj.)",
+        "circle (n./v.)",
+        "circular (adj.)",
+        "circularity (n.)"
+      ],
       "found_in": "both",
       "context": "seven half-tonne stones standing in a semicircle around a spring"
     },
@@ -400,9 +634,17 @@
       "ipa": "/sprɪŋ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "suối nước ngầm, mạch nước",
-      "word_family": [],
+      "word_family": [
+        "spring (v.)",
+        "springy (adj.)",
+        "springiness (n.)",
+        "springtime (n.)",
+        "offspring (n.)"
+      ],
       "found_in": "both",
       "context": "seven half-tonne stones standing in a semicircle around a spring"
     },
@@ -411,9 +653,20 @@
       "ipa": "/ˌserɪˈməʊniəl/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Culture, Art & Language", "History & Archaeology"],
+      "topics": [
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
       "meaning_vi": "mang tính nghi lễ",
-      "word_family": ["ceremony"],
+      "word_family": [
+        "ceremony (n.)",
+        "ceremonial (n.)",
+        "ceremonially (adv.)",
+        "ceremonious (adj.)",
+        "ceremoniously (adv.)",
+        "unceremonious (adj.)",
+        "unceremoniously (adv.)"
+      ],
       "found_in": "passage",
       "context": "that might have been used for ceremonial purposes."
     },
@@ -422,9 +675,23 @@
       "ipa": "/ˈpɜːpəs/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Culture, Art & Language", "History & Archaeology"],
+      "topics": [
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
       "meaning_vi": "mục đích",
-      "word_family": ["purposeful"],
+      "word_family": [
+        "purpose (v.)",
+        "purposeful (adj.)",
+        "purposefully (adv.)",
+        "purposefulness (n.)",
+        "purposeless (adj.)",
+        "purposelessly (adv.)",
+        "purposelessness (n.)",
+        "purposely (adv.)",
+        "purposive (adj.)",
+        "purposively (adv.)"
+      ],
       "found_in": "passage",
       "context": "that might have been used for ceremonial purposes."
     },
@@ -433,9 +700,20 @@
       "ipa": "/dɪˈstrɔɪ/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "History & Archaeology"],
+      "topics": [
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
       "meaning_vi": "phá hủy",
-      "word_family": ["destruction", "destructive"],
+      "word_family": [
+        "destroyer (n.)",
+        "destruction (n.)",
+        "destructive (adj.)",
+        "destructively (adv.)",
+        "destructiveness (n.)",
+        "indestructible (adj.)",
+        "indestructibility (n.)"
+      ],
       "found_in": "passage",
       "context": "Atlit-Yam may have been destroyed swiftly by a tsunami."
     },
@@ -444,9 +722,20 @@
       "ipa": "/dɪˈstrʌkʃn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "History & Archaeology"],
+      "topics": [
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
       "meaning_vi": "sự phá hủy, sự tàn phá",
-      "word_family": ["destroy", "destructive"],
+      "word_family": [
+        "destroy (v.)",
+        "destroyer (n.)",
+        "destructive (adj.)",
+        "destructively (adv.)",
+        "destructiveness (n.)",
+        "indestructible (adj.)",
+        "indestructibility (n.)"
+      ],
       "found_in": "question",
       "context": "cause of destruction unknown - now under the sea"
     },
@@ -455,9 +744,14 @@
       "ipa": "/ˈswɪftli/",
       "pos": "adv",
       "cefr": "C1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "nhanh chóng, chớp nhoáng",
-      "word_family": ["swift", "swiftness"],
+      "word_family": [
+        "swift (adj.)",
+        "swiftness (n.)"
+      ],
       "found_in": "passage",
       "context": "Atlit-Yam may have been destroyed swiftly by a tsunami."
     },
@@ -466,7 +760,9 @@
       "ipa": "/tsuːˈnɑːmi/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "sóng thần",
       "word_family": [],
       "found_in": "passage",
@@ -477,9 +773,24 @@
       "ipa": "/ˈklaɪmət/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "khí hậu",
-      "word_family": ["climatic"],
+      "word_family": [
+        "climatic (adj.)",
+        "climatically (adv.)",
+        "climatology (n.)",
+        "climatologist (n.)",
+        "climatological (adj.)",
+        "acclimate (v.)",
+        "acclimatize (v.)",
+        "acclimatise (v.)",
+        "acclimatization (n.)",
+        "acclimatisation (n.)",
+        "microclimate (n.)",
+        "clime (n.)"
+      ],
       "found_in": "passage",
       "context": "or climate change may have caused glaciers to melt, and sea levels to rise."
     },
@@ -488,9 +799,17 @@
       "ipa": "/ˈɡlæsiə(r)/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "sông băng",
-      "word_family": ["glacial"],
+      "word_family": [
+        "glacial (adj.)",
+        "glacially (adv.)",
+        "glaciate (v.)",
+        "glaciated (adj.)",
+        "glaciation (n.)"
+      ],
       "found_in": "passage",
       "context": "climate change may have caused glaciers to melt, and sea levels to rise."
     },
@@ -499,9 +818,20 @@
       "ipa": "/melt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "tan chảy",
-      "word_family": ["melting"],
+      "word_family": [
+        "melt (n.)",
+        "melted (adj.)",
+        "unmelted (adj.)",
+        "melting (adj.)",
+        "melting (n.)",
+        "molten (adj.)",
+        "meltdown (n.)",
+        "meltwater (n.)"
+      ],
       "found_in": "passage",
       "context": "climate change may have caused glaciers to melt."
     },
@@ -510,9 +840,17 @@
       "ipa": "/flʌd/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "làm ngập lụt, nhấn chìm",
-      "word_family": ["flooding"],
+      "word_family": [
+        "flood (n.)",
+        "flooded (adj.)",
+        "flooding (n.)",
+        "floodplain (n.)",
+        "floodwater (n.)"
+      ],
       "found_in": "passage",
       "context": "Flooding the village gradually."
     },
@@ -521,9 +859,16 @@
       "ipa": "/ˈɡrædʒuəli/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "dần dần, từ từ",
-      "word_family": ["gradual"],
+      "word_family": [
+        "gradual (adj.)",
+        "gradualness (n.)",
+        "gradualism (n.)",
+        "gradualist (n.)"
+      ],
       "found_in": "passage",
       "context": "Flooding the village gradually."
     },
@@ -532,9 +877,19 @@
       "ipa": "/ˈsɜːfɪs/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "bề mặt",
-      "word_family": ["surface"],
+      "word_family": [
+        "surface (v.)",
+        "resurface (v.)",
+        "subsurface (n.)",
+        "subsurface (adj.)",
+        "superficial (adj.)",
+        "surface-dwelling (adj.)"
+      ],
       "found_in": "passage",
       "context": "it now lies 10 meters below the surface of the Mediterranean."
     },
@@ -543,9 +898,16 @@
       "ipa": "/ˈberi/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["History & Archaeology", "Environment & Nature"],
+      "topics": [
+        "History & Archaeology",
+        "Environment & Nature"
+      ],
       "meaning_vi": "chôn vùi",
-      "word_family": ["burial"],
+      "word_family": [
+        "burial (n.)",
+        "buried (adj.)",
+        "unburied (adj.)"
+      ],
       "found_in": "passage",
       "context": "buried under sand at the bottom of the sea."
     },
@@ -554,9 +916,19 @@
       "ipa": "/prɪˈzɜːv/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "bảo tồn, giữ gìn",
-      "word_family": ["preservation", "preservative"],
+      "word_family": [
+        "preserve (n.)",
+        "preservation (n.)",
+        "preservative (n.)",
+        "preservative (adj.)",
+        "preserved (adj.)",
+        "preserver (n.)",
+        "unpreserved (adj.)"
+      ],
       "found_in": "passage",
       "context": "It's been described as the largest and best preserved prehistoric settlement ever found on the seabed."
     },
@@ -565,9 +937,19 @@
       "ipa": "/ˌpriːhɪˈstɒrɪk/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "thuộc thời tiền sử",
-      "word_family": ["prehistory", "history"],
+      "word_family": [
+        "prehistory (n.)",
+        "prehistorical (adj.)",
+        "history (n.)",
+        "historic (adj.)",
+        "historical (adj.)",
+        "historically (adv.)",
+        "historian (n.)"
+      ],
       "found_in": "both",
       "context": "the largest and best preserved prehistoric settlement ever found on the seabed."
     },
@@ -576,7 +958,10 @@
       "ipa": "/ˈsiːbed/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "History & Archaeology"],
+      "topics": [
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
       "meaning_vi": "đáy biển",
       "word_family": [],
       "found_in": "both",
@@ -587,9 +972,16 @@
       "ipa": "/ˌɑːkiˈɒlədʒɪst/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["History & Archaeology", "Work & Career"],
+      "topics": [
+        "History & Archaeology",
+        "Work & Career"
+      ],
       "meaning_vi": "nhà khảo cổ học",
-      "word_family": ["archaeology", "archaeological"],
+      "word_family": [
+        "archaeology (n.)",
+        "archaeological (adj.)",
+        "archaeologically (adv.)"
+      ],
       "found_in": "passage",
       "context": "For marine archaeologists, Atlit-Yam is a treasure trove."
     },
@@ -598,9 +990,11 @@
       "ipa": "/ˈtreʒə trəʊv/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "kho báu, nguồn tư liệu quý giá",
-      "word_family": ["treasure"],
+      "word_family": [],
       "found_in": "passage",
       "context": "For marine archaeologists, Atlit-Yam is a treasure trove."
     },
@@ -609,9 +1003,15 @@
       "ipa": "/tuːl/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "công cụ, dụng cụ",
-      "word_family": [],
+      "word_family": [
+        "tool (v.)",
+        "tooling (n.)",
+        "retool (v.)"
+      ],
       "found_in": "both",
       "context": "Research on the buildings, tools, and the human remains has revealed how the bustling village once functioned."
     },
@@ -620,9 +1020,26 @@
       "ipa": "/ˈstrʌktʃə(r)/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "History & Archaeology"],
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology"
+      ],
       "meaning_vi": "cấu trúc, công trình xây dựng",
-      "word_family": ["structural"],
+      "word_family": [
+        "structure (v.)",
+        "structural (adj.)",
+        "structurally (adv.)",
+        "structured (adj.)",
+        "unstructured (adj.)",
+        "structuring (n.)",
+        "restructure (v.)",
+        "restructuring (n.)",
+        "infrastructure (n.)",
+        "infrastructural (adj.)",
+        "structuralism (n.)",
+        "structuralist (n.)",
+        "structuralist (adj.)"
+      ],
       "found_in": "question",
       "context": "research carried out into structures, tools and human remains"
     },
@@ -631,9 +1048,17 @@
       "ipa": "/rɪˈviːl/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["History & Archaeology", "Science & Space"],
+      "topics": [
+        "History & Archaeology",
+        "Science & Space"
+      ],
       "meaning_vi": "tiết lộ, hé lộ",
-      "word_family": ["revelation"],
+      "word_family": [
+        "revelation (n.)",
+        "revealing (adj.)",
+        "revealingly (adv.)",
+        "unrevealed (adj.)"
+      ],
       "found_in": "passage",
       "context": "has revealed how the bustling village once functioned."
     },
@@ -642,9 +1067,15 @@
       "ipa": "/ˈbʌslɪŋ/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Society & Demographics", "History & Archaeology"],
+      "topics": [
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
       "meaning_vi": "nhộn nhịp, sầm uất",
-      "word_family": ["bustle"],
+      "word_family": [
+        "bustle (n.)",
+        "bustle (v.)"
+      ],
       "found_in": "passage",
       "context": "how the bustling village once functioned."
     },
@@ -653,9 +1084,25 @@
       "ipa": "/ˈfʌŋkʃn/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Society & Demographics", "History & Archaeology"],
+      "topics": [
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
       "meaning_vi": "vận hành, hoạt động",
-      "word_family": ["functional", "function"],
+      "word_family": [
+        "function (n.)",
+        "functional (adj.)",
+        "functionality (n.)",
+        "functionally (adv.)",
+        "functionary (n.)",
+        "functioning (n.)",
+        "functioning (adj.)",
+        "dysfunction (n.)",
+        "dysfunctional (adj.)",
+        "malfunction (n.)",
+        "malfunction (v.)",
+        "nonfunctional (adj.)"
+      ],
       "found_in": "passage",
       "context": "how the bustling village once functioned."
     },
@@ -664,9 +1111,13 @@
       "ipa": "/dɪˈziːz/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "bệnh tật",
-      "word_family": ["diseased"],
+      "word_family": [
+        "diseased (adj.)"
+      ],
       "found_in": "passage",
       "context": "And even what diseases some of its residents suffered from."
     },
@@ -675,9 +1126,18 @@
       "ipa": "/rɪˈsɜːtʃə(r)/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Work & Career"],
+      "topics": [
+        "Science & Space",
+        "Work & Career"
+      ],
       "meaning_vi": "nhà nghiên cứu",
-      "word_family": ["research"],
+      "word_family": [
+        "research (n.)",
+        "research (v.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
       "found_in": "both",
       "context": "For a fuller picture, researchers need more sunken settlements."
     },
@@ -686,9 +1146,18 @@
       "ipa": "/ˌʌndəˈwɔːtə(r)/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Technology & Innovation"],
+      "topics": [
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "dưới nước",
-      "word_family": [],
+      "word_family": [
+        "underwater (adv.)",
+        "water (n./v.)",
+        "watery (adj.)",
+        "waterless (adj.)",
+        "waterproof (adj.)"
+      ],
       "found_in": "both",
       "context": "Underwater research used to require divers to find shipwrecks or artifacts."
     },
@@ -697,9 +1166,15 @@
       "ipa": "/rɪˈkwaɪə(r)/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Technology & Innovation", "Work & Career"],
+      "topics": [
+        "Technology & Innovation",
+        "Work & Career"
+      ],
       "meaning_vi": "đòi hỏi, yêu cầu",
-      "word_family": ["requirement"],
+      "word_family": [
+        "requirement (n.)",
+        "required (adj.)"
+      ],
       "found_in": "passage",
       "context": "Underwater research used to require divers to find shipwrecks or artifacts."
     },
@@ -708,9 +1183,16 @@
       "ipa": "/ˈdaɪvə(r)/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Work & Career", "Travel, Leisure & Sports"],
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "thợ lặn",
-      "word_family": ["dive", "diving"],
+      "word_family": [
+        "dive (n.)",
+        "dive (v.)",
+        "diving (n.)"
+      ],
       "found_in": "passage",
       "context": "Underwater research used to require divers to find shipwrecks or artifacts."
     },
@@ -719,9 +1201,13 @@
       "ipa": "/ˈɑːtɪfækt/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "hiện vật khảo cổ, đồ tạo tác",
-      "word_family": [],
+      "word_family": [
+        "artefact (n.)"
+      ],
       "found_in": "passage",
       "context": "Underwater research used to require divers to find shipwrecks or artifacts."
     },
@@ -730,9 +1216,14 @@
       "ipa": "/ˈviːəkl/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Technology & Innovation"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "phương tiện giao thông, thiết bị di chuyển",
-      "word_family": ["vehicular"],
+      "word_family": [
+        "vehicular (adj.)"
+      ],
       "found_in": "both",
       "context": "various types of underwater vehicles were developed."
     },
@@ -741,9 +1232,14 @@
       "ipa": "/ɔːˈtɒnəməs/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "tự hành, tự động",
-      "word_family": ["autonomy", "autonomously"],
+      "word_family": [
+        "autonomously (adv.)",
+        "autonomy (n.)"
+      ],
       "found_in": "both",
       "context": "Autonomous underwater vehicles, or AUVs, are used in the oil industry."
     },
@@ -752,9 +1248,23 @@
       "ipa": "/ˈɒpəreɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "vận hành, điều khiển",
-      "word_family": ["operation", "operator", "operational"],
+      "word_family": [
+        "operation (n.)",
+        "operational (adj.)",
+        "operationally (adv.)",
+        "operative (adj.)",
+        "operative (n.)",
+        "operator (n.)",
+        "operable (adj.)",
+        "inoperable (adj.)",
+        "inoperative (adj.)",
+        "post-operative (adj.)",
+        "pre-operative (adj.)"
+      ],
       "found_in": "passage",
       "context": "which means they don't need to be operated by a person."
     },
@@ -763,9 +1273,25 @@
       "ipa": "/ˈɪndəstri/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "ngành công nghiệp",
-      "word_family": ["industrial", "industrialize"],
+      "word_family": [
+        "industrial (adj.)",
+        "industrialist (n.)",
+        "industrialism (n.)",
+        "industrialize (v.)",
+        "industrialise (v.)",
+        "industrialized (adj.)",
+        "industrialised (adj.)",
+        "industrialization (n.)",
+        "industrialisation (n.)",
+        "industrially (adv.)",
+        "industrious (adj.)",
+        "industriously (adv.)",
+        "industriousness (n.)"
+      ],
       "found_in": "both",
       "context": "Autonomous underwater vehicles, or AUVs, are used in the oil industry."
     },
@@ -774,9 +1300,17 @@
       "ipa": "/rɪɡ/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Business & Economy", "Transport & Infrastructure"],
+      "topics": [
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "giàn khoan (dầu khí)",
-      "word_family": [],
+      "word_family": [
+        "rig (v.)",
+        "rigging (n.)",
+        "rigger (n.)",
+        "rigged (adj.)"
+      ],
       "found_in": "passage",
       "context": "Before rigs and pipelines are installed."
     },
@@ -785,9 +1319,16 @@
       "ipa": "/ˈpaɪplaɪn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure", "Business & Economy"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy"
+      ],
       "meaning_vi": "đường ống dẫn (dầu, khí)",
-      "word_family": [],
+      "word_family": [
+        "pipe (n.)",
+        "pipe (v.)",
+        "piping (n.)"
+      ],
       "found_in": "passage",
       "context": "Before rigs and pipelines are installed."
     },
@@ -796,9 +1337,19 @@
       "ipa": "/ɪnˈstɔːl/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Transport & Infrastructure"],
+      "topics": [
+        "Technology & Innovation",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "lắp đặt",
-      "word_family": ["installation"],
+      "word_family": [
+        "installation (n.)",
+        "installer (n.)",
+        "installed (adj.)",
+        "uninstall (v.)",
+        "reinstall (v.)",
+        "reinstallation (n.)"
+      ],
       "found_in": "passage",
       "context": "Before rigs and pipelines are installed."
     },
@@ -807,9 +1358,19 @@
       "ipa": "/ˈnævɪɡeɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure", "Technology & Innovation"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "điều hướng, định hướng di chuyển",
-      "word_family": ["navigation", "navigator"],
+      "word_family": [
+        "navigation (n.)",
+        "navigational (adj.)",
+        "navigator (n.)",
+        "navigable (adj.)",
+        "navigability (n.)",
+        "unnavigable (adj.)"
+      ],
       "found_in": "passage",
       "context": "To navigate, they use sensors such as compasses and sonar."
     },
@@ -818,9 +1379,17 @@
       "ipa": "/ˈsensə(r)/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "cảm biến",
-      "word_family": ["sense", "sensory"],
+      "word_family": [
+        "sensory (adj.)",
+        "sense (n./v.)",
+        "sensation (n.)",
+        "sensitive (adj.)",
+        "sensitivity (n.)"
+      ],
       "found_in": "passage",
       "context": "To navigate, they use sensors such as compasses and sonar."
     },
@@ -829,9 +1398,15 @@
       "ipa": "/ˈkʌmpəs/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure", "Technology & Innovation"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "la bàn",
-      "word_family": [],
+      "word_family": [
+        "encompass (v.)",
+        "encompassing (adj.)"
+      ],
       "found_in": "passage",
       "context": "To navigate, they use sensors such as compasses and sonar."
     },
@@ -840,7 +1415,10 @@
       "ipa": "/ˈsəʊnɑː(r)/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Technology & Innovation", "Science & Space"],
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
       "meaning_vi": "hệ thống định vị bằng sóng âm dưới nước",
       "word_family": [],
       "found_in": "passage",
@@ -851,9 +1429,21 @@
       "ipa": "/ˈrelətɪvli/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "tương đối",
-      "word_family": ["relative"],
+      "word_family": [
+        "relate (v.)",
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relativity (n.)"
+      ],
       "found_in": "both",
       "context": "Until relatively recently, they were very expensive."
     },
@@ -862,9 +1452,17 @@
       "ipa": "/lɔːntʃ/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure", "Technology & Innovation"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "hạ thủy, phóng ra",
-      "word_family": ["launch"],
+      "word_family": [
+        "launch (n.)",
+        "launcher (n.)",
+        "relaunch (v.)",
+        "relaunch (n.)"
+      ],
       "found_in": "passage",
       "context": "they had to be launched from a large vessel with a winch."
     },
@@ -873,7 +1471,10 @@
       "ipa": "/ˈvesl/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Transport & Infrastructure", "History & Archaeology"],
+      "topics": [
+        "Transport & Infrastructure",
+        "History & Archaeology"
+      ],
       "meaning_vi": "tàu lớn, thuyền lớn",
       "word_family": [],
       "found_in": "passage",
@@ -884,9 +1485,14 @@
       "ipa": "/wɪntʃ/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Technology & Innovation", "Transport & Infrastructure"],
+      "topics": [
+        "Technology & Innovation",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "tời, máy trục",
-      "word_family": [],
+      "word_family": [
+        "winch (v.)"
+      ],
       "found_in": "passage",
       "context": "they had to be launched from a large vessel with a winch."
     },
@@ -895,9 +1501,17 @@
       "ipa": "/məˈnuːvə(r)/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Transport & Infrastructure", "Technology & Innovation"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "điều khiển, xoay xở di chuyển",
-      "word_family": ["maneuverable"],
+      "word_family": [
+        "maneuver (n.)",
+        "maneuverable (adj.)",
+        "maneuverability (n.)",
+        "maneuvering (n.)"
+      ],
       "found_in": "passage",
       "context": "But the latest AUVs are much easier to maneuver."
     },
@@ -906,9 +1520,21 @@
       "ipa": "/ʃɔː(r)/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "bờ biển, bờ hồ",
-      "word_family": ["shoreline"],
+      "word_family": [
+        "shore (v.)",
+        "ashore (adv.)",
+        "offshore (adj.)",
+        "offshore (adv.)",
+        "onshore (adj.)",
+        "onshore (adv.)",
+        "seashore (n.)",
+        "shoreline (n.)",
+        "foreshore (n.)"
+      ],
       "found_in": "passage",
       "context": "They can be launched from the shore or a small ship."
     },
@@ -917,9 +1543,18 @@
       "ipa": "/əkˈsesəbl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Science & Space"],
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
       "meaning_vi": "dễ tiếp cận, có thể sử dụng được",
-      "word_family": ["access", "accessibility"],
+      "word_family": [
+        "access (n.)",
+        "access (v.)",
+        "inaccessible (adj.)",
+        "accessibility (n.)",
+        "inaccessibility (n.)"
+      ],
       "found_in": "passage",
       "context": "which makes them more accessible to research teams."
     },
@@ -928,9 +1563,16 @@
       "ipa": "/səˈfɪstɪkeɪtɪd/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "tinh vi, phức tạp, hiện đại",
-      "word_family": ["sophistication"],
+      "word_family": [
+        "sophistication (n.)",
+        "unsophisticated (adj.)",
+        "sophisticate (n.)",
+        "sophisticate (v.)"
+      ],
       "found_in": "both",
       "context": "They are also very sophisticated."
     },
@@ -939,9 +1581,21 @@
       "ipa": "/kəˈmjuːnɪkeɪt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Technology & Innovation"],
+      "topics": [
+        "Media & Communication",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "giao tiếp, truyền thông tin",
-      "word_family": ["communication", "communicative"],
+      "word_family": [
+        "communicable (adj.)",
+        "communication (n.)",
+        "communicative (adj.)",
+        "communicatively (adv.)",
+        "communicator (n.)",
+        "miscommunicate (v.)",
+        "miscommunication (n.)",
+        "uncommunicative (adj.)"
+      ],
       "found_in": "passage",
       "context": "They can communicate with each other."
     },
@@ -950,9 +1604,21 @@
       "ipa": "/kəˌmjuːnɪˈkeɪʃn/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Technology & Innovation"],
+      "topics": [
+        "Media & Communication",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "sự liên lạc, sự truyền thông",
-      "word_family": ["communicate", "communicative"],
+      "word_family": [
+        "communicable (adj.)",
+        "communicate (v.)",
+        "communicative (adj.)",
+        "communicatively (adv.)",
+        "communicator (n.)",
+        "miscommunicate (v.)",
+        "miscommunication (n.)",
+        "uncommunicative (adj.)"
+      ],
       "found_in": "question",
       "context": "light is used for short distance communication, acoustic waves for long distance"
     },
@@ -961,9 +1627,18 @@
       "ipa": "/ɪˈfɪʃnt/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Work & Career"],
+      "topics": [
+        "Technology & Innovation",
+        "Work & Career"
+      ],
       "meaning_vi": "hiệu quả, tối ưu",
-      "word_family": ["efficiency", "efficiently"],
+      "word_family": [
+        "efficiency (n.)",
+        "inefficiency (n.)",
+        "inefficient (adj.)",
+        "efficiently (adv.)",
+        "inefficiently (adv.)"
+      ],
       "found_in": "passage",
       "context": "work out the most efficient way to survey a site."
     },
@@ -972,9 +1647,16 @@
       "ipa": "/səˈveɪ/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["History & Archaeology", "Science & Space"],
+      "topics": [
+        "History & Archaeology",
+        "Science & Space"
+      ],
       "meaning_vi": "khảo sát, đo đạc",
-      "word_family": ["survey", "surveyor"],
+      "word_family": [
+        "survey (n.)",
+        "surveying (n.)",
+        "surveyor (n.)"
+      ],
       "found_in": "passage",
       "context": "work out the most efficient way to survey a site."
     },
@@ -983,9 +1665,18 @@
       "ipa": "/saɪt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "địa điểm, khu di tích",
-      "word_family": [],
+      "word_family": [
+        "site (v.)",
+        "sited (adj.)",
+        "on-site (adj.)",
+        "on-site (adv.)",
+        "off-site (adj.)",
+        "off-site (adv.)"
+      ],
       "found_in": "passage",
       "context": "The site is the final resting place of an ancient Roman ship."
     },
@@ -994,9 +1685,17 @@
       "ipa": "/əˈprəʊtʃ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "phương pháp tiếp cận, cách làm",
-      "word_family": ["approach", "approachable"],
+      "word_family": [
+        "approach (v.)",
+        "approachable (adj.)",
+        "unapproachable (adj.)",
+        "approachability (n.)"
+      ],
       "found_in": "passage",
       "context": "Field tests show the approach can work."
     },
@@ -1005,9 +1704,20 @@
       "ipa": "/ˈtraɪəl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "cuộc thử nghiệm",
-      "word_family": ["try"],
+      "word_family": [
+        "trial (v.)",
+        "try (v.)",
+        "try (n.)",
+        "trying (adj.)",
+        "tried (adj.)",
+        "retrial (n.)",
+        "mistrial (n.)"
+      ],
       "found_in": "passage",
       "context": "in a trial in 2015 three AUVs searched for wrecks at Marzamemi."
     },
@@ -1016,9 +1726,20 @@
       "ipa": "/rek/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["History & Archaeology", "Transport & Infrastructure"],
+      "topics": [
+        "History & Archaeology",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "xác tàu đắm",
-      "word_family": ["shipwreck", "wreckage"],
+      "word_family": [
+        "wreck (v.)",
+        "wreckage (n.)",
+        "wrecked (adj.)",
+        "wrecker (n.)",
+        "shipwreck (n.)",
+        "shipwreck (v.)",
+        "shipwrecked (adj.)"
+      ],
       "found_in": "both",
       "context": "three AUVs searched for wrecks at Marzamemi, off the coast of Sicily."
     },
@@ -1027,9 +1748,14 @@
       "ipa": "/ˈeɪnʃənt/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "cổ đại",
-      "word_family": [],
+      "word_family": [
+        "anciently (adv.)",
+        "antiquity (n.)"
+      ],
       "found_in": "both",
       "context": "The site is the final resting place of an ancient Roman ship."
     },
@@ -1038,9 +1764,20 @@
       "ipa": "/sɪŋk/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "History & Archaeology"],
+      "topics": [
+        "Transport & Infrastructure",
+        "History & Archaeology"
+      ],
       "meaning_vi": "chìm",
-      "word_family": ["sunken"],
+      "word_family": [
+        "sink (n.)",
+        "sinkable (adj.)",
+        "unsinkable (adj.)",
+        "sinking (n.)",
+        "sinking (adj.)",
+        "sunken (adj.)",
+        "sinker (n.)"
+      ],
       "found_in": "passage",
       "context": "an ancient Roman ship, which sank in the 6th century AD."
     },
@@ -1049,9 +1786,14 @@
       "ipa": "/ˈferi/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "chuyên chở qua lại bằng tàu/phà",
-      "word_family": ["ferry"],
+      "word_family": [
+        "ferry (n.)",
+        "ferryman (n.)"
+      ],
       "found_in": "passage",
       "context": "While ferrying prefabricated marble elements for the construction of an early church."
     },
@@ -1060,9 +1802,17 @@
       "ipa": "/ˌpriːˈfæbrɪkeɪtɪd/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Urbanization & Architecture", "History & Archaeology"],
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology"
+      ],
       "meaning_vi": "đúc sẵn, chế tạo sẵn",
-      "word_family": ["fabricate", "fabrication"],
+      "word_family": [
+        "prefabricate (v.)",
+        "prefabrication (n.)",
+        "prefab (n.)",
+        "prefab (adj.)"
+      ],
       "found_in": "passage",
       "context": "While ferrying prefabricated marble elements for the construction of an early church."
     },
@@ -1071,9 +1821,16 @@
       "ipa": "/ˈmɑːbl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "History & Archaeology"],
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology"
+      ],
       "meaning_vi": "đá cẩm thạch",
-      "word_family": [],
+      "word_family": [
+        "marble (v.)",
+        "marbled (adj.)",
+        "marbling (n.)"
+      ],
       "found_in": "both",
       "context": "While ferrying prefabricated marble elements for the construction of an early church."
     },
@@ -1082,9 +1839,15 @@
       "ipa": "/ˈelɪmənt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "bộ phận, cấu kiện, yếu tố",
-      "word_family": ["elementary"],
+      "word_family": [
+        "elemental (adj.)",
+        "elementally (adv.)",
+        "elementary (adj.)"
+      ],
       "found_in": "both",
       "context": "While ferrying prefabricated marble elements for the construction of an early church."
     },
@@ -1093,9 +1856,16 @@
       "ipa": "/ˌɑːkɪˈtektʃərəl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "History & Archaeology"],
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology"
+      ],
       "meaning_vi": "thuộc về kiến trúc",
-      "word_family": ["architecture", "architect"],
+      "word_family": [
+        "architecture (n.)",
+        "architect (n.)",
+        "architecturally (adv.)"
+      ],
       "found_in": "question",
       "context": "found ancient Roman ships carrying architectural elements made of marble"
     },
@@ -1104,9 +1874,27 @@
       "ipa": "/kənˈstrʌkʃn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "việc xây dựng",
-      "word_family": ["construct", "constructive"],
+      "word_family": [
+        "construct (v.)",
+        "construct (n.)",
+        "constructive (adj.)",
+        "constructively (adv.)",
+        "constructiveness (n.)",
+        "unconstructive (adj.)",
+        "constructor (n.)",
+        "constructivism (n.)",
+        "constructivist (adj.)",
+        "constructivist (n.)",
+        "reconstruct (v.)",
+        "reconstruction (n.)",
+        "reconstructive (adj.)",
+        "deconstruct (v.)",
+        "deconstruction (n.)"
+      ],
       "found_in": "passage",
       "context": "for the construction of an early church."
     },
@@ -1115,9 +1903,20 @@
       "ipa": "/mæp/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "lập bản đồ",
-      "word_family": ["map", "mapping"],
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
       "found_in": "passage",
       "context": "the AUVs mapped the area in detail."
     },
@@ -1126,9 +1925,15 @@
       "ipa": "/ˈkɒləm/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "History & Archaeology"],
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology"
+      ],
       "meaning_vi": "cột trụ",
-      "word_family": [],
+      "word_family": [
+        "columnar (adj.)",
+        "columnist (n.)"
+      ],
       "found_in": "passage",
       "context": "Finding other ships carrying columns of the same material."
     },
@@ -1137,9 +1942,22 @@
       "ipa": "/məˈtɪəriəl/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "vật liệu, chất liệu",
-      "word_family": [],
+      "word_family": [
+        "material (adj.)",
+        "materially (adv.)",
+        "immaterial (adj.)",
+        "materialise (v.)",
+        "materialize (v.)",
+        "materialisation (n.)",
+        "materialization (n.)",
+        "materialism (n.)",
+        "materialist (n.)",
+        "materialistic (adj.)"
+      ],
       "found_in": "passage",
       "context": "Finding other ships carrying columns of the same material."
     },
@@ -1148,9 +1966,16 @@
       "ipa": "/ɪˌlektrəʊmæɡˈnetɪk/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "điện từ",
-      "word_family": ["electromagnetism"],
+      "word_family": [
+        "electromagnetism (n.)",
+        "electromagnet (n.)",
+        "electromagnetically (adv.)"
+      ],
       "found_in": "passage",
       "context": "Wi-Fi networks on land use electromagnetic waves."
     },
@@ -1159,9 +1984,18 @@
       "ipa": "/weɪv/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "sóng (âm thanh, điện từ)",
-      "word_family": [],
+      "word_family": [
+        "wave (v.)",
+        "wavy (adj.)",
+        "waviness (n.)",
+        "wavelike (adj.)",
+        "waving (n.)"
+      ],
       "found_in": "both",
       "context": "while acoustic waves are used to communicate over long distances."
     },
@@ -1170,9 +2004,14 @@
       "ipa": "/ˈkɒmpleks/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "phức tạp",
-      "word_family": ["complexity"],
+      "word_family": [
+        "complex (n.)",
+        "complexity (n.)"
+      ],
       "found_in": "passage",
       "context": "Instead, a more complex mix of technologies is required."
     },
@@ -1181,9 +2020,16 @@
       "ipa": "/əˈkuːstɪk/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "thuộc về âm học, âm thanh",
-      "word_family": ["acoustics"],
+      "word_family": [
+        "acoustical (adj.)",
+        "acoustically (adv.)",
+        "acoustics (n.)"
+      ],
       "found_in": "both",
       "context": "while acoustic waves are used to communicate over long distances."
     },
@@ -1192,9 +2038,22 @@
       "ipa": "/kriˈeɪtɪv/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "sáng tạo",
-      "word_family": ["create", "creation", "creativity"],
+      "word_family": [
+        "creative (n.)",
+        "create (v.)",
+        "creation (n.)",
+        "creatively (adv.)",
+        "creativity (n.)",
+        "creativeness (n.)",
+        "creator (n.)",
+        "creature (n.)",
+        "uncreative (adj.)",
+        "uncreatively (adv.)"
+      ],
       "found_in": "passage",
       "context": "But more creative solutions are also being developed."
     },
@@ -1203,9 +2062,20 @@
       "ipa": "/ˌɒfˈləʊd/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "chuyển tải, truyền bớt (dữ liệu)",
-      "word_family": ["load"],
+      "word_family": [
+        "load (n.)",
+        "load (v.)",
+        "loader (n.)",
+        "loading (n.)",
+        "unload (v.)",
+        "reload (v.)",
+        "overload (n.)",
+        "overload (v.)"
+      ],
       "found_in": "passage",
       "context": "where an AUV working on the seabed offloads data to a second AUV."
     },
@@ -1214,9 +2084,19 @@
       "ipa": "/ˈsɜːfɪs/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Technology & Innovation", "Transport & Infrastructure"],
+      "topics": [
+        "Technology & Innovation",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "nổi lên mặt nước",
-      "word_family": ["surface"],
+      "word_family": [
+        "surface (n.)",
+        "resurface (v.)",
+        "subsurface (n.)",
+        "subsurface (adj.)",
+        "superficial (adj.)",
+        "surface-dwelling (adj.)"
+      ],
       "found_in": "passage",
       "context": "which then surfaces and beams the data home to the research team using a satellite."
     },
@@ -1225,9 +2105,16 @@
       "ipa": "/biːm/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Technology & Innovation", "Media & Communication"],
+      "topics": [
+        "Technology & Innovation",
+        "Media & Communication"
+      ],
       "meaning_vi": "phát sóng, truyền tín hiệu",
-      "word_family": ["beam"],
+      "word_family": [
+        "beam (n.)",
+        "beaming (adj.)",
+        "beamingly (adv.)"
+      ],
       "found_in": "passage",
       "context": "which then surfaces and beams the data home to the research team using a satellite."
     },
@@ -1236,7 +2123,10 @@
       "ipa": "/ˈsætəlaɪt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "vệ tinh",
       "word_family": [],
       "found_in": "both",
@@ -1247,9 +2137,22 @@
       "ipa": "/ɪˈneɪbl/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "cho phép, giúp có thể làm gì",
-      "word_family": ["able", "ability"],
+      "word_family": [
+        "enabler (n.)",
+        "enabling (adj.)",
+        "disable (v.)",
+        "disabled (adj.)",
+        "disability (n.)",
+        "able (adj.)",
+        "ably (adv.)",
+        "ability (n.)",
+        "unable (adj.)",
+        "inability (n.)"
+      ],
       "found_in": "passage",
       "context": "There's also a system that enables AUVs to share information from seabed scans and other data."
     },
@@ -1258,9 +2161,18 @@
       "ipa": "/skæn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "bản quét, hình ảnh quét",
-      "word_family": ["scan", "scanner"],
+      "word_family": [
+        "scan (v.)",
+        "scanner (n.)",
+        "scanning (n.)",
+        "scannable (adj.)",
+        "rescan (v.)",
+        "rescan (n.)"
+      ],
       "found_in": "passage",
       "context": "a system that enables AUVs to share information from seabed scans and other data."
     },
@@ -1269,9 +2181,16 @@
       "ipa": "/ɪnˈtriːɡɪŋ/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["History & Archaeology", "Science & Space"],
+      "topics": [
+        "History & Archaeology",
+        "Science & Space"
+      ],
       "meaning_vi": "hấp dẫn, khơi gợi sự tò mò",
-      "word_family": ["intrigue"],
+      "word_family": [
+        "intrigue (n./v.)",
+        "intrigued (adj.)",
+        "intriguingly (adv.)"
+      ],
       "found_in": "passage",
       "context": "if an AUV surveying the seabed finds an intriguing object."
     },
@@ -1280,9 +2199,18 @@
       "ipa": "/kəʊˈɔːdɪnət/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "tọa độ",
-      "word_family": ["coordinate", "coordination"],
+      "word_family": [
+        "coordinate (v.)",
+        "coordination (n.)",
+        "coordinator (n.)",
+        "coordinated (adj.)",
+        "uncoordinated (adj.)"
+      ],
       "found_in": "passage",
       "context": "it can share the coordinates of the object, that is its position with a nearby AUV."
     },
@@ -1291,9 +2219,14 @@
       "ipa": "/suːˈpɪəriə(r)/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "vượt trội, tốt hơn hẳn",
-      "word_family": ["superiority"],
+      "word_family": [
+        "superior (n.)",
+        "superiority (n.)"
+      ],
       "found_in": "passage",
       "context": "a nearby AUV that carries superior cameras."
     },
@@ -1302,9 +2235,16 @@
       "ipa": "/ɪnˈspekʃn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "History & Archaeology"],
+      "topics": [
+        "Science & Space",
+        "History & Archaeology"
+      ],
       "meaning_vi": "sự kiểm tra, sự xem xét kỹ lưỡng",
-      "word_family": ["inspect", "inspector"],
+      "word_family": [
+        "inspect (v.)",
+        "inspector (n.)",
+        "inspectorate (n.)"
+      ],
       "found_in": "passage",
       "context": "And arrange for that AUV to make a closer inspection of the object."
     },
@@ -1313,9 +2253,16 @@
       "ipa": "/pəˈtenʃl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Science & Space"],
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
       "meaning_vi": "tiềm năng",
-      "word_family": ["potentially"],
+      "word_family": [
+        "potential (adj.)",
+        "potentially (adv.)",
+        "potentiality (n.)"
+      ],
       "found_in": "passage",
       "context": "Marine archaeologists are excited about the huge potential of these AUVs for their discipline."
     },
@@ -1324,9 +2271,24 @@
       "ipa": "/ˈdɪsəplɪn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Education & Learning", "Science & Space"],
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
       "meaning_vi": "ngành học, lĩnh vực nghiên cứu",
-      "word_family": ["disciplinary"],
+      "word_family": [
+        "discipline (v.)",
+        "disciplinary (adj.)",
+        "disciplinarian (n.)",
+        "disciplined (adj.)",
+        "undisciplined (adj.)",
+        "indiscipline (n.)",
+        "interdisciplinary (adj.)",
+        "multidisciplinary (adj.)",
+        "subdiscipline (n.)",
+        "self-discipline (n.)",
+        "self-disciplined (adj.)"
+      ],
       "found_in": "passage",
       "context": "the huge potential of these AUVs for their discipline."
     },
@@ -1335,9 +2297,16 @@
       "ipa": "/dɪˈplɔɪ/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "triển khai, đưa vào sử dụng",
-      "word_family": ["deployment"],
+      "word_family": [
+        "deployment (n.)",
+        "deployable (adj.)",
+        "redeploy (v.)",
+        "redeployment (n.)"
+      ],
       "found_in": "passage",
       "context": "One site where they're going to be deployed is the Gulf of Baratti."
     },
@@ -1346,9 +2315,21 @@
       "ipa": "/ˈmedɪkl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "thuộc về y tế, y học",
-      "word_family": ["medicine", "medication"],
+      "word_family": [
+        "medical (n.)",
+        "medically (adv.)",
+        "medic (n.)",
+        "medicine (n.)",
+        "medicinal (adj.)",
+        "medicinally (adv.)",
+        "medicate (v.)",
+        "medication (n.)",
+        "paramedic (n.)"
+      ],
       "found_in": "both",
       "context": "When it sank, it was carrying medical goods in wooden or tin receptacles."
     },
@@ -1357,9 +2338,15 @@
       "ipa": "/səˈplaɪ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Business & Economy"],
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy"
+      ],
       "meaning_vi": "vật tư, nguồn cung cấp",
-      "word_family": ["supply", "supplier"],
+      "word_family": [
+        "supply (v.)",
+        "supplier (n.)"
+      ],
       "found_in": "question",
       "context": "one carrying medical supplies"
     },
@@ -1368,9 +2355,15 @@
       "ipa": "/tɪn/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "thiếc",
-      "word_family": [],
+      "word_family": [
+        "tin (v.)",
+        "tinned (adj.)",
+        "tinny (adj.)"
+      ],
       "found_in": "passage",
       "context": "it was carrying medical goods in wooden or tin receptacles."
     },
@@ -1379,7 +2372,9 @@
       "ipa": "/rɪˈseptəkl/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "vật chứa, đồ đựng",
       "word_family": [],
       "found_in": "passage",
@@ -1390,9 +2385,16 @@
       "ipa": "/ˈɪnsaɪt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["History & Archaeology", "Science & Space"],
+      "topics": [
+        "History & Archaeology",
+        "Science & Space"
+      ],
       "meaning_vi": "cái nhìn sâu sắc, sự hiểu biết rõ",
-      "word_family": ["insightful"],
+      "word_family": [
+        "insightful (adj.)",
+        "insightfully (adv.)",
+        "insightfulness (n.)"
+      ],
       "found_in": "passage",
       "context": "Its cargo gives us insight into the treatments available all those years ago."
     },
@@ -1401,9 +2403,22 @@
       "ipa": "/ˈtriːtmənt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "phương pháp điều trị",
-      "word_family": ["treat"],
+      "word_family": [
+        "treat (v.)",
+        "treat (n.)",
+        "treatable (adj.)",
+        "untreatable (adj.)",
+        "treated (adj.)",
+        "untreated (adj.)",
+        "mistreat (v.)",
+        "mistreatment (n.)",
+        "maltreat (v.)",
+        "maltreatment (n.)"
+      ],
       "found_in": "passage",
       "context": "Its cargo gives us insight into the treatments available all those years ago."
     },
@@ -1412,7 +2427,9 @@
       "ipa": "/ˈtæblət/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "viên thuốc nén",
       "word_family": [],
       "found_in": "both",
@@ -1423,9 +2440,22 @@
       "ipa": "/dɪˈzɒlv/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "hòa tan",
-      "word_family": ["dissolution"],
+      "word_family": [
+        "dissolution (n.)",
+        "dissolvable (adj.)",
+        "dissolved (adj.)",
+        "soluble (adj.)",
+        "insoluble (adj.)",
+        "solubility (n.)",
+        "solution (n.)",
+        "solvent (n.)",
+        "solvent (adj.)"
+      ],
       "found_in": "passage",
       "context": "tablets that are thought to have been dissolved to form a cleansing liquid for the eyes."
     },
@@ -1434,9 +2464,19 @@
       "ipa": "/ˈklenzɪŋ/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "làm sạch, tẩy rửa",
-      "word_family": ["cleanse", "cleanser"],
+      "word_family": [
+        "cleansing (n.)",
+        "cleanse (v.)",
+        "cleanser (n.)",
+        "clean (adj.)",
+        "clean (v.)",
+        "cleaner (n.)",
+        "cleanliness (n.)"
+      ],
       "found_in": "passage",
       "context": "dissolved to form a cleansing liquid for the eyes."
     },
@@ -1445,9 +2485,26 @@
       "ipa": "/ˈlɪkwɪd/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "chất lỏng",
-      "word_family": [],
+      "word_family": [
+        "liquid (adj.)",
+        "liquefy (v.)",
+        "liquefaction (n.)",
+        "liquidity (n.)",
+        "illiquid (adj.)",
+        "illiquidity (n.)",
+        "liquidate (v.)",
+        "liquidation (n.)",
+        "liquidator (n.)",
+        "liquidize (v.)",
+        "liquidise (v.)",
+        "liquidizer (n.)",
+        "liquidiser (n.)"
+      ],
       "found_in": "passage",
       "context": "dissolved to form a cleansing liquid for the eyes."
     },
@@ -1456,9 +2513,14 @@
       "ipa": "/ˌterəˈkɒtə/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["History & Archaeology", "Culture, Art & Language"],
+      "topics": [
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "đất nung",
-      "word_family": [],
+      "word_family": [
+        "terracotta (adj.)"
+      ],
       "found_in": "passage",
       "context": "Some held huge pots made of terracotta."
     },
@@ -1467,9 +2529,17 @@
       "ipa": "/trænˈspɔːt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "vận chuyển",
-      "word_family": ["transportation", "transport"],
+      "word_family": [
+        "transport (n.)",
+        "transportation (n.)",
+        "transporter (n.)",
+        "transportable (adj.)",
+        "transportability (n.)"
+      ],
       "found_in": "passage",
       "context": "Some were used for transporting cargoes of olive oil."
     },
@@ -1478,9 +2548,21 @@
       "ipa": "/kənˈteɪnə(r)/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "History & Archaeology"],
+      "topics": [
+        "Transport & Infrastructure",
+        "History & Archaeology"
+      ],
       "meaning_vi": "vật chứa, thùng chứa",
-      "word_family": ["contain"],
+      "word_family": [
+        "contain (v.)",
+        "containerize (v.)",
+        "containerise (v.)",
+        "containerization (n.)",
+        "containerisation (n.)",
+        "containment (n.)",
+        "content (n.)",
+        "contents (n.)"
+      ],
       "found_in": "both",
       "context": "In many cases, it's only these containers that remain."
     },
@@ -1489,9 +2571,15 @@
       "ipa": "/rɪˈmeɪn/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "còn lại, tồn tại",
-      "word_family": ["remains", "remainder"],
+      "word_family": [
+        "remainder (n.)",
+        "remaining (adj.)",
+        "remains (n.)"
+      ],
       "found_in": "passage",
       "context": "In many cases, it's only these containers that remain."
     },
@@ -1500,9 +2588,17 @@
       "ipa": "/sɪlt/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Environment & Nature", "History & Archaeology"],
+      "topics": [
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
       "meaning_vi": "bùn, phù sa",
-      "word_family": ["silty"],
+      "word_family": [
+        "silt (v.)",
+        "siltation (n.)",
+        "silty (adj.)",
+        "silting (n.)"
+      ],
       "found_in": "passage",
       "context": "while the wooden ships have been buried under silt on the seabed."
     },
@@ -1511,9 +2607,19 @@
       "ipa": "/trəˈdɪʃənl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "truyền thống, kiểu cũ",
-      "word_family": ["tradition", "traditionally"],
+      "word_family": [
+        "tradition (n.)",
+        "traditionally (adv.)",
+        "traditionalist (n.)",
+        "traditionalist (adj.)",
+        "traditionalism (n.)",
+        "untraditional (adj.)",
+        "nontraditional (adj.)"
+      ],
       "found_in": "question",
       "context": "TRADITIONAL AUTONOMOUS UNDERWATER VEHICLES (AUVs)"
     },
@@ -1522,9 +2628,20 @@
       "ipa": "/ˈpɪəriəd/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "thời kỳ, giai đoạn",
-      "word_family": ["periodic"],
+      "word_family": [
+        "periodic (adj.)",
+        "periodical (adj.)",
+        "periodical (n.)",
+        "periodically (adv.)",
+        "periodicity (n.)",
+        "aperiodic (adj.)",
+        "periodize (v.)",
+        "periodization (n.)"
+      ],
       "found_in": "question",
       "context": "biggest settlement from the prehistoric period found on the seabed"
     }
@@ -1533,7 +2650,9 @@
     {
       "phrase": "talk about",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "nói về, bàn luận về",
       "found_in": "passage",
       "context": "In today's class, I'm going to talk about marine archaeology."
@@ -1541,7 +2660,10 @@
     {
       "phrase": "focus on",
       "cefr": "B1",
-      "topics": ["Education & Learning", "History & Archaeology"],
+      "topics": [
+        "Education & Learning",
+        "History & Archaeology"
+      ],
       "meaning_vi": "tập trung vào",
       "found_in": "passage",
       "context": "the branch of archaeology focusing on human interaction with the sea, lakes and rivers."
@@ -1549,7 +2671,9 @@
     {
       "phrase": "go on",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "tiếp tục (chuyển sang ý tiếp theo)",
       "found_in": "passage",
       "context": "Then go on to show how this type of research is being transformed by the use of the latest technology."
@@ -1557,7 +2681,9 @@
     {
       "phrase": "suffer from",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "mắc phải, chịu đựng (bệnh tật)",
       "found_in": "passage",
       "context": "And even what diseases some of its residents suffered from."
@@ -1565,7 +2691,10 @@
     {
       "phrase": "work out",
       "cefr": "B1",
-      "topics": ["Technology & Innovation", "Science & Space"],
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
       "meaning_vi": "tính toán, tìm ra cách giải quyết",
       "found_in": "passage",
       "context": "And for example, work out the most efficient way to survey a site, or to find particular objects on the seabed."
@@ -1573,7 +2702,9 @@
     {
       "phrase": "search for",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "tìm kiếm",
       "found_in": "passage",
       "context": "For example, in a trial in 2015 three AUVs searched for wrecks at Marzamemi, off the coast of Sicily."
@@ -1581,7 +2712,9 @@
     {
       "phrase": "arrange for",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "sắp xếp để ai/cái gì làm việc gì",
       "found_in": "passage",
       "context": "And arrange for that AUV to make a closer inspection of the object."
@@ -1589,7 +2722,10 @@
     {
       "phrase": "go down",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure", "History & Archaeology"],
+      "topics": [
+        "Transport & Infrastructure",
+        "History & Archaeology"
+      ],
       "meaning_vi": "chìm xuống (tàu thuyền)",
       "found_in": "passage",
       "context": "Other Roman ships went down nearby, taking their cargoes with them."
@@ -1597,7 +2733,10 @@
     {
       "phrase": "carry out",
       "cefr": "B2",
-      "topics": ["Science & Space", "History & Archaeology"],
+      "topics": [
+        "Science & Space",
+        "History & Archaeology"
+      ],
       "meaning_vi": "tiến hành, thực hiện (nghiên cứu)",
       "found_in": "question",
       "context": "research carried out into structures, tools and human remains"
@@ -1605,7 +2744,10 @@
     {
       "phrase": "find out",
       "cefr": "B1",
-      "topics": ["History & Archaeology", "Science & Space"],
+      "topics": [
+        "History & Archaeology",
+        "Science & Space"
+      ],
       "meaning_vi": "tìm hiểu, khám phá ra",
       "found_in": "question",
       "context": "to find out more about wrecks of ancient Roman ships"
@@ -1616,61 +2758,87 @@
       "question_num": "Q31",
       "in_question": "had a semicircle of large stones round a spring",
       "in_passage": "seven half-tonne stones standing in a semicircle around a spring",
-      "topics": ["History & Archaeology"]
+      "topics": [
+        "History & Archaeology"
+      ]
     },
     {
       "question_num": "Q32",
       "in_question": "research carried out into structures, tools and human remains",
       "in_passage": "Research on the buildings, tools, and the human remains",
-      "topics": ["History & Archaeology"]
+      "topics": [
+        "History & Archaeology"
+      ]
     },
     {
       "question_num": "Q33",
       "in_question": "used in the oil industry, e.g. to make maps",
       "in_passage": "Autonomous underwater vehicles, or AUVs, are used in the oil industry, for instance, to create maps of the seabed.",
-      "topics": ["Technology & Innovation", "Business & Economy"]
+      "topics": [
+        "Technology & Innovation",
+        "Business & Economy"
+      ]
     },
     {
       "question_num": "Q34",
       "in_question": "problems: they were expensive and heavy",
       "in_passage": "Until relatively recently, they were very expensive, and so heavy that they had to be launched from a large vessel with a winch.",
-      "topics": ["Technology & Innovation"]
+      "topics": [
+        "Technology & Innovation"
+      ]
     },
     {
       "question_num": "Q35",
       "in_question": "Marzamemi, Sicily: found ancient Roman ships carrying architectural elements made of marble",
       "in_passage": "While ferrying prefabricated marble elements for the construction of an early church, the AUVs mapped the area in detail.",
-      "topics": ["History & Archaeology", "Urbanization & Architecture"]
+      "topics": [
+        "History & Archaeology",
+        "Urbanization & Architecture"
+      ]
     },
     {
       "question_num": "Q36",
       "in_question": "light is used for short distance communication, acoustic waves for long distance",
       "in_passage": "For short distances, AUVs can share data using light, while acoustic waves are used to communicate over long distances.",
-      "topics": ["Technology & Innovation", "Science & Space"]
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q37",
       "in_question": "AUV can send data to another AUV that has better camera | cameras, for example",
       "in_passage": "it can share the coordinates of the object, that is its position with a nearby AUV that carries superior cameras.",
-      "topics": ["Technology & Innovation"]
+      "topics": [
+        "Technology & Innovation"
+      ]
     },
     {
       "question_num": "Q38",
       "in_question": "one carrying medical supplies",
       "in_passage": "When it sank, it was carrying medical goods in wooden or tin receptacles.",
-      "topics": ["History & Archaeology", "Health & Medicine"]
+      "topics": [
+        "History & Archaeology",
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q39",
       "in_question": "tablets may have been used for cleaning the eyes",
       "in_passage": "Including tablets that are thought to have been dissolved to form a cleansing liquid for the eyes.",
-      "topics": ["Health & Medicine", "History & Archaeology"]
+      "topics": [
+        "Health & Medicine",
+        "History & Archaeology"
+      ]
     },
     {
       "question_num": "Q40",
       "in_question": "others carrying containers of olive oil or wine",
       "in_passage": "Some were used for transporting cargoes of olive oil.And others held wine.",
-      "topics": ["History & Archaeology", "Agriculture & Food"]
+      "topics": [
+        "History & Archaeology",
+        "Agriculture & Food"
+      ]
     }
   ]
 }

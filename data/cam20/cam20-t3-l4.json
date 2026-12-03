@@ -87,8 +87,10 @@
       ],
       "meaning_vi": "giảng viên đại học",
       "word_family": [
-        "lecture (n/v)",
-        "lecturing (n)"
+        "lecture (n.)",
+        "lecture (v.)",
+        "lecturing (n.)",
+        "lectureship (n.)"
       ],
       "found_in": "passage",
       "context": "You will hear a design and technology lecturer talking about inclusive design."
@@ -103,8 +105,15 @@
       ],
       "meaning_vi": "tương đối, khá",
       "word_family": [
-        "relative (adj/n)",
-        "relativity (n)"
+        "relate (v.)",
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relativity (n.)"
       ],
       "found_in": "passage",
       "context": "It's only relatively recently that designers have become aware of the need to be inclusive when designing products."
@@ -120,8 +129,12 @@
       ],
       "meaning_vi": "nhận thức được, có ý thức về",
       "word_family": [
-        "awareness (n)",
-        "unaware (adj)"
+        "awareness (n.)",
+        "unaware (adj.)",
+        "unawares (adv.)",
+        "unawareness (n.)",
+        "self-aware (adj.)",
+        "self-awareness (n.)"
       ],
       "found_in": "passage",
       "context": "designers have become aware of the need to be inclusive when designing products"
@@ -137,10 +150,14 @@
       ],
       "meaning_vi": "bao trùm, hòa nhập, dành cho mọi đối tượng",
       "word_family": [
-        "include (v)",
-        "inclusion (n)",
-        "inclusivity (n)",
-        "non-inclusive (adj)"
+        "include (v.)",
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
       ],
       "found_in": "both",
       "context": "Inclusive design is often linked with universal design, although they are not quite the same thing."
@@ -156,7 +173,8 @@
       ],
       "meaning_vi": "vượt qua, trải rộng khắp",
       "word_family": [
-        "span (n)"
+        "span (n.)",
+        "spanner (n.)"
       ],
       "found_in": "passage",
       "context": "Well, it simply means designing products that span economic, social and cultural barriers."
@@ -172,10 +190,16 @@
       ],
       "meaning_vi": "thuộc về kinh tế",
       "word_family": [
-        "economy (n)",
-        "economics (n)",
-        "economical (adj)",
-        "economist (n)"
+        "economy (n.)",
+        "economical (adj.)",
+        "uneconomical (adj.)",
+        "uneconomic (adj.)",
+        "economically (adv.)",
+        "uneconomically (adv.)",
+        "economics (n.)",
+        "economist (n.)",
+        "economize (v.)",
+        "economise (v.)"
       ],
       "found_in": "passage",
       "context": "it simply means designing products that span economic, social and cultural barriers."
@@ -189,9 +213,7 @@
         "Society & Demographics"
       ],
       "meaning_vi": "rào cản, trở ngại",
-      "word_family": [
-        "barricade (n/v)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "it simply means designing products that span economic, social and cultural barriers."
     },
@@ -206,9 +228,11 @@
       ],
       "meaning_vi": "có thể tiếp cận được, dễ sử dụng",
       "word_family": [
-        "access (n/v)",
-        "accessibility (n)",
-        "inaccessible (adj)"
+        "access (n.)",
+        "access (v.)",
+        "inaccessible (adj.)",
+        "accessibility (n.)",
+        "inaccessibility (n.)"
       ],
       "found_in": "passage",
       "context": "It means making sure products are accessible."
@@ -223,9 +247,17 @@
       ],
       "meaning_vi": "sự điều chỉnh, sự thích nghi",
       "word_family": [
-        "adapt (v)",
-        "adaptable (adj)",
-        "adaptive (adj)"
+        "adapt (v.)",
+        "adaptability (n.)",
+        "adaptable (adj.)",
+        "adapted (adj.)",
+        "adaptedness (n.)",
+        "adapter (n.)",
+        "adaptive (adj.)",
+        "adaptively (adv.)",
+        "unadapted (adj.)",
+        "maladaptive (adj.)",
+        "maladaptation (n.)"
       ],
       "found_in": "both",
       "context": "So that as many different types of people as possible can use them without any type of adaptation having to be made to the original design."
@@ -241,9 +273,10 @@
       ],
       "meaning_vi": "phổ quát, dành cho tất cả mọi người",
       "word_family": [
-        "universally (adv)",
-        "universality (n)",
-        "universe (n)"
+        "universe (n.)",
+        "universality (n.)",
+        "universally (adv.)",
+        "universalize (v.)"
       ],
       "found_in": "both",
       "context": "Universal design aims to make products that work for everyone."
@@ -259,8 +292,8 @@
       ],
       "meaning_vi": "thuộc về nhận thức, tư duy",
       "word_family": [
-        "cognition (n)",
-        "cognitively (adv)"
+        "cognition (n.)",
+        "cognitively (adv.)"
       ],
       "found_in": "both",
       "context": "And that includes considering the needs of people who have cognitive difficulties, which can present quite a challenge."
@@ -276,9 +309,13 @@
       ],
       "meaning_vi": "thách thức, thử thách",
       "word_family": [
-        "challenge (v)",
-        "challenging (adj)",
-        "challenger (n)"
+        "challenge (v.)",
+        "challenger (n.)",
+        "challenging (adj.)",
+        "challengingly (adv.)",
+        "unchallenged (adj.)",
+        "unchallenging (adj.)",
+        "challenged (adj.)"
       ],
       "found_in": "passage",
       "context": "And that includes considering the needs of people who have cognitive difficulties, which can present quite a challenge."
@@ -293,8 +330,10 @@
       ],
       "meaning_vi": "nơi làm việc",
       "word_family": [
-        "work (n/v)",
-        "worker (n)"
+        "work (n.)",
+        "work (v.)",
+        "worker (n.)",
+        "place (n.)"
       ],
       "found_in": "both",
       "context": "In workplaces, it is common to see desks which can be adjusted to suit people of different heights, or for wheelchair users."
@@ -310,8 +349,15 @@
       ],
       "meaning_vi": "điều chỉnh",
       "word_family": [
-        "adjustable (adj)",
-        "adjustment (n)"
+        "adjustable (adj.)",
+        "adjusted (adj.)",
+        "adjuster (n.)",
+        "adjustment (n.)",
+        "maladjusted (adj.)",
+        "maladjustment (n.)",
+        "readjust (v.)",
+        "readjustment (n.)",
+        "unadjusted (adj.)"
       ],
       "found_in": "passage",
       "context": "In workplaces, it is common to see desks which can be adjusted to suit people of different heights, or for wheelchair users."
@@ -327,8 +373,15 @@
       ],
       "meaning_vi": "có thể điều chỉnh được",
       "word_family": [
-        "adjust (v)",
-        "adjustment (n)"
+        "adjust (v.)",
+        "adjusted (adj.)",
+        "adjuster (n.)",
+        "adjustment (n.)",
+        "maladjusted (adj.)",
+        "maladjustment (n.)",
+        "readjust (v.)",
+        "readjustment (n.)",
+        "unadjusted (adj.)"
       ],
       "found_in": "question",
       "context": "Desks which are adjustable, avoiding back or neck problems"
@@ -344,9 +397,15 @@
       ],
       "meaning_vi": "phù hợp với, thích hợp với",
       "word_family": [
-        "suitable (adj)",
-        "unsuitable (adj)",
-        "suitability (n)"
+        "suit (n.)",
+        "suitable (adj.)",
+        "unsuitable (adj.)",
+        "suitably (adv.)",
+        "unsuitably (adv.)",
+        "suitability (n.)",
+        "unsuitability (n.)",
+        "suited (adj.)",
+        "unsuited (adj.)"
       ],
       "found_in": "passage",
       "context": "desks which can be adjusted to suit people of different heights, or for wheelchair users."
@@ -362,7 +421,7 @@
       ],
       "meaning_vi": "xe lăn",
       "word_family": [
-        "wheelchair-friendly (adj)"
+        "wheelchair-friendly (adj.)"
       ],
       "found_in": "passage",
       "context": "desks which can be adjusted to suit people of different heights, or for wheelchair users."
@@ -377,8 +436,12 @@
       ],
       "meaning_vi": "chịu đựng, mắc phải (bệnh, vấn đề)",
       "word_family": [
-        "suffering (n)",
-        "sufferer (n)"
+        "sufferer (n.)",
+        "suffering (n.)",
+        "suffering (adj.)",
+        "insufferable (adj.)",
+        "insufferably (adv.)",
+        "sufferance (n.)"
       ],
       "found_in": "passage",
       "context": "is one reason why office workers often suffer from back or neck problems."
@@ -393,8 +456,11 @@
       ],
       "meaning_vi": "vô số, không đếm xuể",
       "word_family": [
-        "count (v/n)",
-        "countable (adj)"
+        "count (n.)",
+        "count (v.)",
+        "countable (adj.)",
+        "uncountable (adj.)",
+        "counter (n.)"
       ],
       "found_in": "passage",
       "context": "You'll find another example in the public toilets of countless hotels, airports and offices."
@@ -409,7 +475,12 @@
         "Technology & Innovation"
       ],
       "meaning_vi": "vòi nước",
-      "word_family": [],
+      "word_family": [
+        "tap (v.)",
+        "tapper (n.)",
+        "tapping (n.)",
+        "untapped (adj.)"
+      ],
       "found_in": "both",
       "context": "Taps that you activate by sensor require no pressing or twisting movements."
     },
@@ -423,9 +494,26 @@
       ],
       "meaning_vi": "kích hoạt, làm hoạt động",
       "word_family": [
-        "activation (n)",
-        "active (adj)",
-        "deactivate (v)"
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "activity (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
       ],
       "found_in": "passage",
       "context": "Taps that you activate by sensor require no pressing or twisting movements."
@@ -440,9 +528,11 @@
       ],
       "meaning_vi": "cảm biến",
       "word_family": [
-        "sense (n/v)",
-        "sensory (adj)",
-        "sensitive (adj)"
+        "sensory (adj.)",
+        "sense (n./v.)",
+        "sensation (n.)",
+        "sensitive (adj.)",
+        "sensitivity (n.)"
       ],
       "found_in": "passage",
       "context": "Taps that you activate by sensor require no pressing or twisting movements."
@@ -458,8 +548,8 @@
       ],
       "meaning_vi": "đòi hỏi, yêu cầu",
       "word_family": [
-        "requirement (n)",
-        "required (adj)"
+        "requirement (n.)",
+        "required (adj.)"
       ],
       "found_in": "passage",
       "context": "Taps that you activate by sensor require no pressing or twisting movements."
@@ -474,8 +564,17 @@
       ],
       "meaning_vi": "ấn, nhấn",
       "word_family": [
-        "pressure (n)",
-        "pressing (adj/n)"
+        "press (n.)",
+        "pressing (adj.)",
+        "pressing (n.)",
+        "pressingly (adv.)",
+        "pressed (adj.)",
+        "pressure (n.)",
+        "pressure (v.)",
+        "pressurise (v.)",
+        "pressurize (v.)",
+        "pressurization (n.)",
+        "pressurisation (n.)"
       ],
       "found_in": "passage",
       "context": "Taps that you activate by sensor require no pressing or twisting movements."
@@ -490,9 +589,12 @@
       ],
       "meaning_vi": "vặn, xoay",
       "word_family": [
-        "twist (n)",
-        "twisting (adj)",
-        "twisted (adj)"
+        "twist (n.)",
+        "twisted (adj.)",
+        "twisting (adj.)",
+        "twister (n.)",
+        "twisty (adj.)",
+        "untwist (v.)"
       ],
       "found_in": "passage",
       "context": "Taps that you activate by sensor require no pressing or twisting movements."
@@ -507,8 +609,18 @@
       ],
       "meaning_vi": "chuyển động, cử động",
       "word_family": [
-        "move (v/n)",
-        "movable (adj)"
+        "move (v.)",
+        "move (n.)",
+        "movable (adj.)",
+        "moveable (adj.)",
+        "immovable (adj.)",
+        "immovably (adv.)",
+        "moving (adj.)",
+        "movingly (adv.)",
+        "moved (adj.)",
+        "unmoved (adj.)",
+        "unmoving (adj.)",
+        "mover (n.)"
       ],
       "found_in": "passage",
       "context": "Taps that you activate by sensor require no pressing or twisting movements."
@@ -523,9 +635,11 @@
       ],
       "meaning_vi": "hợp vệ sinh, sạch sẽ",
       "word_family": [
-        "hygiene (n)",
-        "unhygienic (adj)",
-        "hygienically (adv)"
+        "hygiene (n.)",
+        "unhygienic (adj.)",
+        "hygienically (adv.)",
+        "unhygienically (adv.)",
+        "hygienist (n.)"
       ],
       "found_in": "passage",
       "context": "These are not only more hygienic, they're also easier for people with dexterity or mobility issues."
@@ -540,8 +654,10 @@
       ],
       "meaning_vi": "sự khéo léo (của bàn tay)",
       "word_family": [
-        "dexterous (adj)",
-        "dexterously (adv)"
+        "dexterous (adj.)",
+        "dexterously (adv.)",
+        "dextrous (adj.)",
+        "ambidextrous (adj.)"
       ],
       "found_in": "passage",
       "context": "they're also easier for people with dexterity or mobility issues."
@@ -557,9 +673,18 @@
       ],
       "meaning_vi": "khả năng di chuyển, sự linh hoạt",
       "word_family": [
-        "mobile (adj)",
-        "immobile (adj)",
-        "immobility (n)"
+        "mobile (adj.)",
+        "mobile (n.)",
+        "mobilize (v.)",
+        "mobilise (v.)",
+        "mobilization (n.)",
+        "mobilisation (n.)",
+        "immobile (adj.)",
+        "immobility (n.)",
+        "immobilize (v.)",
+        "immobilise (v.)",
+        "immobilization (n.)",
+        "immobilisation (n.)"
       ],
       "found_in": "passage",
       "context": "they're also easier for people with dexterity or mobility issues."
@@ -575,7 +700,11 @@
       ],
       "meaning_vi": "vấn đề",
       "word_family": [
-        "issue (v)"
+        "issue (v.)",
+        "issuance (n.)",
+        "issuer (n.)",
+        "reissue (v.)",
+        "reissue (n.)"
       ],
       "found_in": "passage",
       "context": "they're also easier for people with dexterity or mobility issues."
@@ -591,9 +720,16 @@
       ],
       "meaning_vi": "chỉ trích, phê bình",
       "word_family": [
-        "criticism (n)",
-        "critic (n)",
-        "critical (adj)"
+        "critic (n.)",
+        "critical (adj.)",
+        "critically (adv.)",
+        "criticality (n.)",
+        "uncritical (adj.)",
+        "uncritically (adv.)",
+        "criticism (n.)",
+        "criticise (v.)",
+        "critique (n.)",
+        "critique (v.)"
       ],
       "found_in": "passage",
       "context": "The tech industry has been criticized in the past for focusing too much on young consumers, but this is changing."
@@ -608,9 +744,14 @@
       ],
       "meaning_vi": "người tiêu dùng",
       "word_family": [
-        "consume (v)",
-        "consumption (n)",
-        "consumerism (n)"
+        "consume (v.)",
+        "consumerism (n.)",
+        "consumerist (adj.)",
+        "consumption (n.)",
+        "consumable (adj.)",
+        "consumable (n.)",
+        "consuming (adj.)",
+        "all-consuming (adj.)"
       ],
       "found_in": "passage",
       "context": "The tech industry has been criticized in the past for focusing too much on young consumers, but this is changing."
@@ -625,7 +766,11 @@
       ],
       "meaning_vi": "cao tuổi, lớn tuổi (the elderly: người cao tuổi)",
       "word_family": [
-        "elder (n/adj)"
+        "elderly (n.)",
+        "elder (adj.)",
+        "elder (n.)",
+        "eldest (adj.)",
+        "eldest (n.)"
       ],
       "found_in": "both",
       "context": "Many products are now designed with the elderly in mind."
@@ -640,9 +785,23 @@
       ],
       "meaning_vi": "thị lực, tầm nhìn",
       "word_family": [
-        "visual (adj)",
-        "visually (adv)",
-        "visible (adj)"
+        "visionary (adj.)",
+        "visionary (n.)",
+        "visual (adj.)",
+        "visual (n.)",
+        "visually (adv.)",
+        "visualise (v.)",
+        "visualize (v.)",
+        "visualisation (n.)",
+        "visualization (n.)",
+        "envisage (v.)",
+        "envision (v.)",
+        "visible (adj.)",
+        "visibly (adv.)",
+        "visibility (n.)",
+        "invisible (adj.)",
+        "invisibly (adv.)",
+        "invisibility (n.)"
       ],
       "found_in": "passage",
       "context": "For example, it's well known that vision declines with age, and that we also become worse at distinguishing between similar colors."
@@ -657,8 +816,9 @@
       ],
       "meaning_vi": "suy giảm, giảm sút",
       "word_family": [
-        "decline (n)",
-        "declining (adj)"
+        "decline (n.)",
+        "declining (adj.)",
+        "declination (n.)"
       ],
       "found_in": "passage",
       "context": "For example, it's well known that vision declines with age"
@@ -674,9 +834,20 @@
       ],
       "meaning_vi": "phân biệt",
       "word_family": [
-        "distinguishable (adj)",
-        "distinction (n)",
-        "distinctive (adj)"
+        "distinguishable (adj.)",
+        "indistinguishable (adj.)",
+        "distinguished (adj.)",
+        "undistinguished (adj.)",
+        "distinguishing (adj.)",
+        "distinct (adj.)",
+        "distinctly (adv.)",
+        "distinctness (n.)",
+        "distinction (n.)",
+        "distinctive (adj.)",
+        "distinctively (adv.)",
+        "distinctiveness (n.)",
+        "indistinct (adj.)",
+        "indistinctly (adv.)"
       ],
       "found_in": "passage",
       "context": "we also become worse at distinguishing between similar colors."
@@ -692,8 +863,14 @@
       ],
       "meaning_vi": "sắc thái (màu sắc)",
       "word_family": [
-        "shade (v)",
-        "shady (adj)"
+        "shade (v.)",
+        "shaded (adj.)",
+        "unshaded (adj.)",
+        "shady (adj.)",
+        "shadily (adv.)",
+        "shadiness (n.)",
+        "shading (n.)",
+        "shadeless (adj.)"
       ],
       "found_in": "passage",
       "context": "In particular shades of blue, which is why software designers rarely create interfaces with this color."
@@ -708,8 +885,12 @@
       ],
       "meaning_vi": "hiếm khi",
       "word_family": [
-        "rare (adj)",
-        "rarity (n)"
+        "rare (adj.)",
+        "rarity (n.)",
+        "rareness (n.)",
+        "rarefy (v.)",
+        "rarefied (adj.)",
+        "rarefaction (n.)"
       ],
       "found_in": "passage",
       "context": "which is why software designers rarely create interfaces with this color."
@@ -724,7 +905,8 @@
       ],
       "meaning_vi": "giao diện (phần mềm, thiết bị)",
       "word_family": [
-        "interface (v)"
+        "interface (v.)",
+        "interfacing (n.)"
       ],
       "found_in": "both",
       "context": "which is why software designers rarely create interfaces with this color."
@@ -739,7 +921,20 @@
       ],
       "meaning_vi": "thuộc về vận động (kỹ năng vận động)",
       "word_family": [
-        "motor (n)"
+        "motor (n.)",
+        "motor (v.)",
+        "motorist (n.)",
+        "motoring (n.)",
+        "motorize (v.)",
+        "motorise (v.)",
+        "motorized (adj.)",
+        "motorised (adj.)",
+        "motorization (n.)",
+        "motorisation (n.)",
+        "motorway (n.)",
+        "motorbike (n.)",
+        "motorcycle (n.)",
+        "motorcyclist (n.)"
       ],
       "found_in": "passage",
       "context": "Motor skills also decline with age."
@@ -753,7 +948,11 @@
         "Society & Demographics"
       ],
       "meaning_vi": "hằng ngày, thường nhật",
-      "word_family": [],
+      "word_family": [
+        "day (n.)",
+        "daily (adj./adv.)",
+        "everydayness (n.)"
+      ],
       "found_in": "passage",
       "context": "And some people have difficulty doing everyday things, like picking up a cup or opening a door."
     },
@@ -768,8 +967,19 @@
       ],
       "meaning_vi": "ảnh hưởng đến, tác động đến",
       "word_family": [
-        "affected (adj)",
-        "unaffected (adj)"
+        "affect (n.)",
+        "affected (adj.)",
+        "unaffected (adj.)",
+        "affectedly (adv.)",
+        "affecting (adj.)",
+        "affectingly (adv.)",
+        "affection (n.)",
+        "affectionate (adj.)",
+        "affectionately (adv.)",
+        "affective (adj.)",
+        "affectively (adv.)",
+        "disaffected (adj.)",
+        "disaffection (n.)"
       ],
       "found_in": "passage",
       "context": "This can also affect their ability to use a mouse or keyboard."
@@ -784,8 +994,12 @@
       ],
       "meaning_vi": "thông thường, thường lệ",
       "word_family": [
-        "routine (n)",
-        "routinely (adv)"
+        "routine (n.)",
+        "routinely (adv.)",
+        "routinize (v.)",
+        "routinise (v.)",
+        "routinization (n.)",
+        "routinisation (n.)"
       ],
       "found_in": "passage",
       "context": "So voice access is now a routine way of making commands."
@@ -800,8 +1014,11 @@
       ],
       "meaning_vi": "lệnh (máy tính), mệnh lệnh",
       "word_family": [
-        "command (v)",
-        "commander (n)"
+        "command (v.)",
+        "commander (n.)",
+        "commanding (adj.)",
+        "commandingly (adv.)",
+        "commandment (n.)"
       ],
       "found_in": "both",
       "context": "So voice access is now a routine way of making commands."
@@ -817,8 +1034,14 @@
       ],
       "meaning_vi": "không bao trùm, thiếu tính hòa nhập",
       "word_family": [
-        "inclusive (adj)",
-        "inclusion (n)"
+        "include (v.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "included (adj.)",
+        "including (prep.)"
       ],
       "found_in": "both",
       "context": "It's worth looking at the problems non-inclusive designs cause when not enough consideration is given to a range of users."
@@ -833,9 +1056,19 @@
       ],
       "meaning_vi": "sự cân nhắc, sự quan tâm xem xét",
       "word_family": [
-        "consider (v)",
-        "considerate (adj)",
-        "considerable (adj)"
+        "consider (v.)",
+        "considerable (adj.)",
+        "considerably (adv.)",
+        "inconsiderable (adj.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "considering (prep.)",
+        "considering (conj.)",
+        "considered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
       ],
       "found_in": "passage",
       "context": "when not enough consideration is given to a range of users, as it can have a serious impact on people's lives."
@@ -850,7 +1083,9 @@
       ],
       "meaning_vi": "phạm vi, nhiều loại đa dạng",
       "word_family": [
-        "range (v)"
+        "range (v.)",
+        "ranger (n.)",
+        "ranging (adj.)"
       ],
       "found_in": "both",
       "context": "when not enough consideration is given to a range of users"
@@ -865,8 +1100,9 @@
       ],
       "meaning_vi": "tác động, ảnh hưởng",
       "word_family": [
-        "impact (v)",
-        "impactful (adj)"
+        "impact (v.)",
+        "impacted (adj.)",
+        "impactful (adj.)"
       ],
       "found_in": "both",
       "context": "as it can have a serious impact on people's lives."
@@ -882,9 +1118,11 @@
       ],
       "meaning_vi": "quyền tiếp cận, sự tiếp cận",
       "word_family": [
-        "access (v)",
-        "accessible (adj)",
-        "accessibility (n)"
+        "access (v.)",
+        "accessible (adj.)",
+        "inaccessible (adj.)",
+        "accessibility (n.)",
+        "inaccessibility (n.)"
       ],
       "found_in": "both",
       "context": "Access is one obvious example, because it has such a huge impact on disabled people's independence."
@@ -899,7 +1137,9 @@
       ],
       "meaning_vi": "rõ ràng, hiển nhiên",
       "word_family": [
-        "obviously (adv)"
+        "obviously (adv.)",
+        "obviousness (n.)",
+        "unobvious (adj.)"
       ],
       "found_in": "passage",
       "context": "Access is one obvious example, because it has such a huge impact on disabled people's independence."
@@ -915,8 +1155,17 @@
       ],
       "meaning_vi": "khuyết tật",
       "word_family": [
-        "disability (n)",
-        "disable (v)"
+        "able (adj.)",
+        "ably (adv.)",
+        "unable (adj.)",
+        "ability (n.)",
+        "inability (n.)",
+        "disability (n.)",
+        "enable (v.)",
+        "enabler (n.)",
+        "enabling (adj.)",
+        "disable (v.)",
+        "disabling (adj.)"
       ],
       "found_in": "both",
       "context": "because it has such a huge impact on disabled people's independence."
@@ -931,9 +1180,17 @@
       ],
       "meaning_vi": "sự độc lập, tự chủ",
       "word_family": [
-        "independent (adj)",
-        "independently (adv)",
-        "depend (v)"
+        "depend (v.)",
+        "dependence (n.)",
+        "dependency (n.)",
+        "dependent (adj.)",
+        "dependent (n.)",
+        "dependable (adj.)",
+        "dependably (adv.)",
+        "dependability (n.)",
+        "independent (adj.)",
+        "independent (n.)",
+        "independently (adv.)"
       ],
       "found_in": "both",
       "context": "because it has such a huge impact on disabled people's independence."
@@ -949,7 +1206,8 @@
       ],
       "meaning_vi": "thân thiện với người đi xe lăn",
       "word_family": [
-        "wheelchair (n)"
+        "wheelchair (n.)",
+        "friendly (adj.)"
       ],
       "found_in": "passage",
       "context": "Not being able to access public transport because buses or trains are not wheelchair-friendly means many disabled people can't go out."
@@ -965,9 +1223,12 @@
       ],
       "meaning_vi": "một cách khó hiểu, không thể giải thích được",
       "word_family": [
-        "inexplicable (adj)",
-        "explicable (adj)",
-        "explain (v)"
+        "explain (v.)",
+        "explanation (n.)",
+        "explanatory (adj.)",
+        "explicable (adj.)",
+        "inexplicable (adj.)",
+        "inexplicability (n.)"
       ],
       "found_in": "passage",
       "context": "Safety is another issue, inexplicably, most cars are still crash tested using a dummy based on an average sized male."
@@ -982,8 +1243,8 @@
       ],
       "meaning_vi": "va chạm, tai nạn (xe)",
       "word_family": [
-        "crash (v)",
-        "crash-test (v)"
+        "crash (v.)",
+        "crashing (adj.)"
       ],
       "found_in": "passage",
       "context": "most cars are still crash tested using a dummy based on an average sized male."
@@ -998,7 +1259,9 @@
         "Technology & Innovation"
       ],
       "meaning_vi": "hình nộm thử nghiệm (va chạm)",
-      "word_family": [],
+      "word_family": [
+        "dummy (adj.)"
+      ],
       "found_in": "passage",
       "context": "most cars are still crash tested using a dummy based on an average sized male."
     },
@@ -1012,7 +1275,9 @@
       ],
       "meaning_vi": "trung bình",
       "word_family": [
-        "average (n/v)"
+        "average (n.)",
+        "average (v.)",
+        "averagely (adv.)"
       ],
       "found_in": "passage",
       "context": "most cars are still crash tested using a dummy based on an average sized male."
@@ -1028,8 +1293,10 @@
       ],
       "meaning_vi": "hệ lụy, tác động tiềm ẩn",
       "word_family": [
-        "imply (v)",
-        "implicit (adj)"
+        "implicate (v.)",
+        "imply (v.)",
+        "implicit (adj.)",
+        "implicitly (adv.)"
       ],
       "found_in": "passage",
       "context": "This has safety implications for all women, particularly those who are pregnant."
@@ -1045,7 +1312,7 @@
       ],
       "meaning_vi": "mang thai",
       "word_family": [
-        "pregnancy (n)"
+        "pregnancy (n.)"
       ],
       "found_in": "both",
       "context": "This has safety implications for all women, particularly those who are pregnant."
@@ -1060,9 +1327,17 @@
       ],
       "meaning_vi": "điều chỉnh cho phù hợp, thích nghi",
       "word_family": [
-        "adaptation (n)",
-        "adaptable (adj)",
-        "adaptive (adj)"
+        "adaptability (n.)",
+        "adaptable (adj.)",
+        "adaptation (n.)",
+        "adapted (adj.)",
+        "adaptedness (n.)",
+        "adapter (n.)",
+        "adaptive (adj.)",
+        "adaptively (adv.)",
+        "unadapted (adj.)",
+        "maladaptive (adj.)",
+        "maladaptation (n.)"
       ],
       "found_in": "passage",
       "context": "as the seat belts worn by the dummy are not adapted to accommodate them."
@@ -1078,8 +1353,10 @@
       ],
       "meaning_vi": "đáp ứng nhu cầu, phù hợp cho",
       "word_family": [
-        "accommodation (n)",
-        "accommodating (adj)"
+        "accommodating (adj.)",
+        "unaccommodating (adj.)",
+        "accommodation (n.)",
+        "accommodative (adj.)"
       ],
       "found_in": "passage",
       "context": "as the seat belts worn by the dummy are not adapted to accommodate them."
@@ -1094,8 +1371,19 @@
       ],
       "meaning_vi": "đáng kể, nhiều",
       "word_family": [
-        "considerable (adj)",
-        "consider (v)"
+        "consider (v.)",
+        "considerable (adj.)",
+        "inconsiderable (adj.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "consideration (n.)",
+        "considering (prep.)",
+        "considering (conj.)",
+        "considered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
       ],
       "found_in": "passage",
       "context": "Over the past 100 years, workplaces in the UK have on the whole become considerably safer."
@@ -1111,10 +1399,16 @@
       ],
       "meaning_vi": "người sử dụng lao động, chủ doanh nghiệp",
       "word_family": [
-        "employ (v)",
-        "employee (n)",
-        "employment (n)",
-        "unemployment (n)"
+        "employ (v.)",
+        "employ (n.)",
+        "employee (n.)",
+        "employment (n.)",
+        "employable (adj.)",
+        "employability (n.)",
+        "unemployable (adj.)",
+        "employed (adj.)",
+        "unemployed (adj.)",
+        "unemployment (n.)"
       ],
       "found_in": "passage",
       "context": "Employers are legally required to provide well maintained personal protective equipment or PPE."
@@ -1130,9 +1424,21 @@
       ],
       "meaning_vi": "về mặt pháp lý, theo luật định",
       "word_family": [
-        "legal (adj)",
-        "illegal (adj)",
-        "legality (n)"
+        "legal (adj.)",
+        "legality (n.)",
+        "legalize (v.)",
+        "legalise (v.)",
+        "legalization (n.)",
+        "legalisation (n.)",
+        "legalism (n.)",
+        "legalistic (adj.)",
+        "legalistically (adv.)",
+        "illegal (adj.)",
+        "illegally (adv.)",
+        "illegality (n.)",
+        "paralegal (n.)",
+        "paralegal (adj.)",
+        "extralegal (adj.)"
       ],
       "found_in": "passage",
       "context": "Employers are legally required to provide well maintained personal protective equipment or PPE."
@@ -1146,10 +1452,7 @@
         "Work & Career"
       ],
       "meaning_vi": "được bảo trì tốt",
-      "word_family": [
-        "maintain (v)",
-        "maintenance (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "Employers are legally required to provide well maintained personal protective equipment or PPE."
     },
@@ -1164,9 +1467,13 @@
       ],
       "meaning_vi": "mang tính bảo vệ, bảo hộ",
       "word_family": [
-        "protect (v)",
-        "protection (n)",
-        "protector (n)"
+        "protect (v.)",
+        "protected (adj.)",
+        "unprotected (adj.)",
+        "protection (n.)",
+        "protectively (adv.)",
+        "protectiveness (n.)",
+        "protector (n.)"
       ],
       "found_in": "passage",
       "context": "Employers are legally required to provide well maintained personal protective equipment or PPE."
@@ -1182,8 +1489,10 @@
       ],
       "meaning_vi": "trang thiết bị",
       "word_family": [
-        "equip (v)",
-        "equipped (adj)"
+        "equip (v.)",
+        "equipped (adj.)",
+        "unequipped (adj.)",
+        "well-equipped (adj.)"
       ],
       "found_in": "passage",
       "context": "Employers are legally required to provide well maintained personal protective equipment or PPE."
@@ -1212,8 +1521,11 @@
       ],
       "meaning_vi": "tuân thủ (quy định, luật pháp)",
       "word_family": [
-        "compliance (n)",
-        "compliant (adj)"
+        "compliance (n.)",
+        "compliant (adj.)",
+        "compliantly (adv.)",
+        "non-compliance (n.)",
+        "non-compliant (adj.)"
       ],
       "found_in": "passage",
       "context": "all they need to do to comply with this legal requirement is to buy jackets for example designed for a small man."
@@ -1228,9 +1540,21 @@
       ],
       "meaning_vi": "hợp pháp, thuộc về pháp lý",
       "word_family": [
-        "legally (adv)",
-        "illegal (adj)",
-        "legality (n)"
+        "legality (n.)",
+        "legally (adv.)",
+        "legalize (v.)",
+        "legalise (v.)",
+        "legalization (n.)",
+        "legalisation (n.)",
+        "legalism (n.)",
+        "legalistic (adj.)",
+        "legalistically (adv.)",
+        "illegal (adj.)",
+        "illegally (adv.)",
+        "illegality (n.)",
+        "paralegal (n.)",
+        "paralegal (adj.)",
+        "extralegal (adj.)"
       ],
       "found_in": "passage",
       "context": "all they need to do to comply with this legal requirement is to buy jackets"
@@ -1246,8 +1570,8 @@
       ],
       "meaning_vi": "yêu cầu, điều kiện bắt buộc",
       "word_family": [
-        "require (v)",
-        "required (adj)"
+        "require (v.)",
+        "required (adj.)"
       ],
       "found_in": "passage",
       "context": "all they need to do to comply with this legal requirement is to buy jackets"
@@ -1262,7 +1586,13 @@
       ],
       "meaning_vi": "không vừa vặn (quần áo, trang bị)",
       "word_family": [
-        "fit (v/adj/n)"
+        "fit (v.)",
+        "fit (adj.)",
+        "fit (n.)",
+        "fitting (adj.)",
+        "fitting (n.)",
+        "fittingly (adv.)",
+        "ill (adj.)"
       ],
       "found_in": "passage",
       "context": "Ill-fitting PPE such as hi-vis jackets vests and body armor can put women at risk."
@@ -1277,7 +1607,11 @@
       ],
       "meaning_vi": "phản quang, dễ nhận thấy (đồ bảo hộ)",
       "word_family": [
-        "high-visibility (adj)"
+        "visible (adj.)",
+        "visibly (adv.)",
+        "visibility (n.)",
+        "invisible (adj.)",
+        "invisibility (n.)"
       ],
       "found_in": "passage",
       "context": "Ill-fitting PPE such as hi-vis jackets vests and body armor can put women at risk."
@@ -1291,7 +1625,11 @@
         "Work & Career"
       ],
       "meaning_vi": "áo gile, áo khoác không tay (bảo hộ)",
-      "word_family": [],
+      "word_family": [
+        "vest (v.)",
+        "vested (adj.)",
+        "vestment (n.)"
+      ],
       "found_in": "passage",
       "context": "Ill-fitting PPE such as hi-vis jackets vests and body armor can put women at risk."
     },
@@ -1306,7 +1644,9 @@
       ],
       "meaning_vi": "áo giáp, giáp bảo vệ",
       "word_family": [
-        "armored (adj)"
+        "armor (v.)",
+        "armored (adj.)",
+        "armory (n.)"
       ],
       "found_in": "passage",
       "context": "Ill-fitting PPE such as hi-vis jackets vests and body armor can put women at risk."
@@ -1335,7 +1675,9 @@
       ],
       "meaning_vi": "tình huống khẩn cấp",
       "word_family": [
-        "emergent (adj)"
+        "emergent (adj.)",
+        "emerge (v.)",
+        "emergence (n.)"
       ],
       "found_in": "both",
       "context": "And that this problem was worst in the emergency services, particularly the police."
@@ -1351,9 +1693,16 @@
       ],
       "meaning_vi": "sự thoải mái, tiện nghi",
       "word_family": [
-        "comfortable (adj)",
-        "uncomfortable (adj)",
-        "comfort (v)"
+        "comfort (v.)",
+        "comfortable (adj.)",
+        "comfortably (adv.)",
+        "comforting (adj.)",
+        "comfortingly (adv.)",
+        "comfortless (adj.)",
+        "discomfort (n.)",
+        "discomfort (v.)",
+        "uncomfortable (adj.)",
+        "uncomfortably (adv.)"
       ],
       "found_in": "both",
       "context": "Another problem is related to comfort at work."
@@ -1382,9 +1731,13 @@
       ],
       "meaning_vi": "quấn, bọc, choàng",
       "word_family": [
-        "wrapper (n)",
-        "wrapping (n)",
-        "unwrap (v)"
+        "wrap (n.)",
+        "wrapper (n.)",
+        "wrapping (n.)",
+        "wrapped (adj.)",
+        "unwrap (v.)",
+        "unwrapped (adj.)",
+        "rewrap (v.)"
       ],
       "found_in": "passage",
       "context": "A very common scenario in offices in summertime is to see women wrapped in blankets or wearing sweaters"
@@ -1398,7 +1751,9 @@
         "Work & Career"
       ],
       "meaning_vi": "cái chăn, mền",
-      "word_family": [],
+      "word_family": [
+        "blanket (v.)"
+      ],
       "found_in": "passage",
       "context": "to see women wrapped in blankets or wearing sweaters while the air conditioning is on high."
     },
@@ -1413,8 +1768,8 @@
       ],
       "meaning_vi": "hệ thống điều hòa không khí",
       "word_family": [
-        "air conditioner (n)",
-        "air-conditioned (adj)"
+        "air conditioner (n.)",
+        "air-conditioned (adj.)"
       ],
       "found_in": "passage",
       "context": "while the air conditioning is on high."
@@ -1428,7 +1783,11 @@
         "Society & Demographics"
       ],
       "meaning_vi": "trong khi đó",
-      "word_family": [],
+      "word_family": [
+        "meanwhile (n.)",
+        "meantime (n.)",
+        "meantime (adv.)"
+      ],
       "found_in": "passage",
       "context": "Meanwhile the men are in shorts and t-shirts."
     },
@@ -1443,8 +1802,11 @@
       ],
       "meaning_vi": "thuộc về trao đổi chất",
       "word_family": [
-        "metabolism (n)",
-        "metabolize (v)"
+        "metabolism (n.)",
+        "metabolise (v.)",
+        "metabolize (v.)",
+        "metabolite (n.)",
+        "metabolically (adv.)"
       ],
       "found_in": "passage",
       "context": "This is due to differences in metabolic rates for men and women."
@@ -1460,8 +1822,14 @@
       ],
       "meaning_vi": "tốc độ, tỷ lệ",
       "word_family": [
-        "rate (v)",
-        "rating (n)"
+        "rate (v.)",
+        "rating (n.)",
+        "rated (adj.)",
+        "unrated (adj.)",
+        "overrate (v.)",
+        "overrated (adj.)",
+        "underrate (v.)",
+        "underrated (adj.)"
       ],
       "found_in": "passage",
       "context": "This is due to differences in metabolic rates for men and women."
@@ -1477,9 +1845,15 @@
       ],
       "meaning_vi": "tiêu chuẩn, thông thường",
       "word_family": [
-        "standard (n)",
-        "standardize (v)",
-        "standardization (n)"
+        "standard (n.)",
+        "standardise (v.)",
+        "standardize (v.)",
+        "standardisation (n.)",
+        "standardization (n.)",
+        "standardised (adj.)",
+        "standardized (adj.)",
+        "substandard (adj.)",
+        "nonstandard (adj.)"
       ],
       "found_in": "passage",
       "context": "There is a standard setting for air conditioning to be at a temperature of 21 degrees."
@@ -1494,7 +1868,8 @@
       ],
       "meaning_vi": "mức cài đặt, thiết lập",
       "word_family": [
-        "set (v)"
+        "setting (adj.)",
+        "set (adj./n./v.)"
       ],
       "found_in": "passage",
       "context": "There is a standard setting for air conditioning to be at a temperature of 21 degrees."
@@ -1510,9 +1885,16 @@
       ],
       "meaning_vi": "tuyển dụng, thuê làm việc",
       "word_family": [
-        "employer (n)",
-        "employee (n)",
-        "employment (n)"
+        "employ (n.)",
+        "employee (n.)",
+        "employer (n.)",
+        "employment (n.)",
+        "employable (adj.)",
+        "employability (n.)",
+        "unemployable (adj.)",
+        "employed (adj.)",
+        "unemployed (adj.)",
+        "unemployment (n.)"
       ],
       "found_in": "passage",
       "context": "This means that many offices which mainly employ women are wasting energy by having the air conditioning set too high."
@@ -1527,8 +1909,16 @@
       ],
       "meaning_vi": "lãng phí",
       "word_family": [
-        "waste (n)",
-        "wasteful (adj)"
+        "waste (n.)",
+        "waste (adj.)",
+        "wastage (n.)",
+        "wasted (adj.)",
+        "unwasted (adj.)",
+        "wasteful (adj.)",
+        "wastefully (adv.)",
+        "wastefulness (n.)",
+        "wasting (adj.)",
+        "waster (n.)"
       ],
       "found_in": "passage",
       "context": "many offices which mainly employ women are wasting energy by having the air conditioning set too high."
@@ -1543,8 +1933,12 @@
       ],
       "meaning_vi": "hậu quả, kết quả",
       "word_family": [
-        "consequent (adj)",
-        "consequently (adv)"
+        "consequent (adj.)",
+        "consequently (adv.)",
+        "consequential (adj.)",
+        "consequentially (adv.)",
+        "inconsequential (adj.)",
+        "inconsequentially (adv.)"
       ],
       "found_in": "passage",
       "context": "there are serious consequences for designs which don't consider the needs of all users."
@@ -1559,8 +1953,19 @@
       ],
       "meaning_vi": "định nghĩa",
       "word_family": [
-        "define (v)",
-        "definite (adj)"
+        "define (v.)",
+        "definable (adj.)",
+        "defined (adj.)",
+        "undefined (adj.)",
+        "defining (adj.)",
+        "definite (adj.)",
+        "indefinite (adj.)",
+        "definitely (adv.)",
+        "indefinitely (adv.)",
+        "definitive (adj.)",
+        "definitively (adv.)",
+        "redefine (v.)",
+        "redefinition (n.)"
       ],
       "found_in": "question",
       "context": "Definition — Designing products that can be accessed by a diverse range of people without the need for any adaptation."
@@ -1575,8 +1980,12 @@
       ],
       "meaning_vi": "đa dạng",
       "word_family": [
-        "diversity (n)",
-        "diversify (v)"
+        "diversity (n.)",
+        "diversify (v.)",
+        "diversification (n.)",
+        "diversely (adv.)",
+        "diversified (adj.)",
+        "biodiversity (n.)"
       ],
       "found_in": "question",
       "context": "Designing products that can be accessed by a diverse range of people without the need for any adaptation."
@@ -1592,8 +2001,8 @@
       ],
       "meaning_vi": "đáp ứng nhu cầu, phục vụ",
       "word_family": [
-        "catering (n)",
-        "caterer (n)"
+        "caterer (n.)",
+        "catering (n.)"
       ],
       "found_in": "question",
       "context": "Not the same as universal design: that is design for everyone, including catering for people with cognitive problems."
@@ -1609,9 +2018,12 @@
       ],
       "meaning_vi": "tránh, né tránh",
       "word_family": [
-        "avoidance (n)",
-        "avoidable (adj)",
-        "unavoidable (adj)"
+        "avoidance (n.)",
+        "avoidable (adj.)",
+        "unavoidable (adj.)",
+        "unavoidably (adv.)",
+        "avoidably (adv.)",
+        "avoidability (n.)"
       ],
       "found_in": "question",
       "context": "Desks which are adjustable, avoiding back or neck problems"
@@ -1627,8 +2039,12 @@
       ],
       "meaning_vi": "hỗ trợ, giúp đỡ",
       "word_family": [
-        "assistance (n)",
-        "assistant (n)"
+        "assist (n.)",
+        "assistance (n.)",
+        "assistant (n.)",
+        "assistant (adj.)",
+        "assisted (adj.)",
+        "unassisted (adj.)"
       ],
       "found_in": "question",
       "context": "Examples of inclusive design (To assist the elderly) — designers avoid using blue in interfaces"
@@ -1644,8 +2060,10 @@
       ],
       "meaning_vi": "có vấn đề, gây khó khăn",
       "word_family": [
-        "problem (n)",
-        "problematically (adv)"
+        "problematical (adj.)",
+        "problematically (adv.)",
+        "problem (n.)",
+        "unproblematic (adj.)"
       ],
       "found_in": "question",
       "context": "Seatbelts are especially problematic for pregnant women."
@@ -1660,9 +2078,15 @@
       ],
       "meaning_vi": "không phù hợp",
       "word_family": [
-        "suitable (adj)",
-        "suit (v)",
-        "suitability (n)"
+        "suit (v.)",
+        "suit (n.)",
+        "suitable (adj.)",
+        "suitably (adv.)",
+        "suitability (n.)",
+        "unsuitably (adv.)",
+        "unsuitability (n.)",
+        "suited (adj.)",
+        "unsuited (adj.)"
       ],
       "found_in": "question",
       "context": "PPE jackets are often unsuitable because of the size of women's shoulders."
@@ -1678,8 +2102,17 @@
       ],
       "meaning_vi": "sĩ quan, nhân viên cảnh sát",
       "word_family": [
-        "office (n)",
-        "official (adj/n)"
+        "office (n.)",
+        "official (adj.)",
+        "official (n.)",
+        "officially (adv.)",
+        "unofficial (adj.)",
+        "unofficially (adv.)",
+        "officialdom (n.)",
+        "officiate (v.)",
+        "officious (adj.)",
+        "officiously (adv.)",
+        "officiousness (n.)"
       ],
       "found_in": "question",
       "context": "PPE for female police officers dealing with emergencies is the worst."

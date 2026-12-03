@@ -5,12 +5,11 @@
   "skill": "listening",
   "part": "Part 1",
   "title": "Advice on Surfing Holidays",
-  "source_url": "",
+  "source_url": "https://www.jumpinto.com/ielts/practice/academic/17/3/listening/1",
   "topics": [
     "Travel, Leisure & Sports",
     "Environment & Nature"
   ],
-  "source_url": "https://www.jumpinto.com/ielts/practice/academic/17/3/listening/1",
   "passage_text": [
     "ANNOUNCER:Part 1, you will hear a man called Jack giving advice to a friend about surfing holidays.First, you have some time to look at questions 1 to 6.Now listen carefully and answer questions 1 to 6.",
     "WOMAN:Jack, I'm thinking of taking the kids to the seaside on a surfing holiday this summer, and I wanted to ask your advice, as I know you're such an expert.",
@@ -117,9 +116,26 @@
       "ipa": "/ədˈvaɪs/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Travel, Leisure & Sports"],
+      "topics": [
+        "Media & Communication",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "lời khuyên, sự tư vấn",
-      "word_family": ["advise (v)", "advisable (adj)", "adviser (n)"],
+      "word_family": [
+        "advise (v.)",
+        "advisable (adj.)",
+        "inadvisable (adj.)",
+        "advisability (n.)",
+        "inadvisability (n.)",
+        "advised (adj.)",
+        "unadvised (adj.)",
+        "ill-advised (adj.)",
+        "advisedly (adv.)",
+        "adviser (n.)",
+        "advisor (n.)",
+        "advisory (adj.)",
+        "advisory (n.)"
+      ],
       "found_in": "both",
       "context": "I wanted to ask your advice, as I know you're such an expert."
     },
@@ -128,9 +144,15 @@
       "ipa": "/ˈsɜːfɪŋ/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "môn lướt sóng",
-      "word_family": ["surf (v/n)", "surfer (n)", "surfboard (n)"],
+      "word_family": [
+        "surf (n./v.)",
+        "surfboard (n.)",
+        "surfer (n.)"
+      ],
       "found_in": "both",
       "context": "I'm thinking of taking the kids to the seaside on a surfing holiday this summer"
     },
@@ -139,7 +161,10 @@
       "ipa": "/ˈsiːsaɪd/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Environment & Nature"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Environment & Nature"
+      ],
       "meaning_vi": "bờ biển, vùng ven biển (nơi nghỉ dưỡng)",
       "word_family": [],
       "found_in": "passage",
@@ -150,9 +175,19 @@
       "ipa": "/ˈekspɜːt/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Work & Career", "Education & Learning"],
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
       "meaning_vi": "chuyên gia, người thành thạo",
-      "word_family": ["expert (adj)", "expertise (n)", "expertly (adv)"],
+      "word_family": [
+        "expert (adj.)",
+        "expertise (n.)",
+        "expertly (adv.)",
+        "expertness (n.)",
+        "inexpert (adj.)",
+        "inexpertly (adv.)"
+      ],
       "found_in": "passage",
       "context": "I wanted to ask your advice, as I know you're such an expert."
     },
@@ -161,9 +196,15 @@
       "ipa": "/ˈθʌrəli/",
       "pos": "adverb",
       "cefr": "B2",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "hoàn toàn, hết lòng, kỹ lưỡng",
-      "word_family": ["thorough (adj)", "thoroughness (n)"],
+      "word_family": [
+        "thorough (adj.)",
+        "thoroughness (n.)",
+        "thoroughgoing (adj.)"
+      ],
       "found_in": "passage",
       "context": "I'd thoroughly recommend it."
     },
@@ -172,9 +213,17 @@
       "ipa": "/ˌrekəˈmend/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Travel, Leisure & Sports"],
+      "topics": [
+        "Media & Communication",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "gợi ý, giới thiệu, khuyên dùng",
-      "word_family": ["recommendation (n)", "recommended (adj)"],
+      "word_family": [
+        "recommendation (n.)",
+        "recommended (adj.)",
+        "unrecommended (adj.)",
+        "recommendable (adj.)"
+      ],
       "found_in": "both",
       "context": "I'd thoroughly recommend it."
     },
@@ -183,9 +232,22 @@
       "ipa": "/əˈbɪləti/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Education & Learning"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Education & Learning"
+      ],
       "meaning_vi": "khả năng, năng lực, trình độ",
-      "word_family": ["able (adj)", "unable (adj)", "enable (v)"],
+      "word_family": [
+        "able (adj.)",
+        "unable (adj.)",
+        "ably (adv.)",
+        "inability (n.)",
+        "disability (n.)",
+        "disable (v.)",
+        "disabled (adj.)",
+        "enable (v.)",
+        "enablement (n.)"
+      ],
       "found_in": "passage",
       "context": "The thing about surfing is that it's great for all ages and all abilities."
     },
@@ -194,9 +256,19 @@
       "ipa": "/ˈfɪzɪkli/",
       "pos": "adverb",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Travel, Leisure & Sports"],
+      "topics": [
+        "Health & Medicine",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "về mặt thể chất, thể lực",
-      "word_family": ["physical (adj)"],
+      "word_family": [
+        "physical (adj.)",
+        "physical (n.)",
+        "physics (n.)",
+        "physicist (n.)",
+        "physique (n.)",
+        "physicality (n.)"
+      ],
       "found_in": "passage",
       "context": "But it's quite physically demanding, isn't it?"
     },
@@ -205,9 +277,17 @@
       "ipa": "/dɪˈmɑːndɪŋ/",
       "pos": "adjective",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Travel, Leisure & Sports"],
+      "topics": [
+        "Health & Medicine",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "đòi hỏi cao, tốn nhiều sức lực hoặc công sức",
-      "word_family": ["demand (v/n)"],
+      "word_family": [
+        "demand (n.)",
+        "demand (v.)",
+        "undemanding (adj.)",
+        "in-demand (adj.)"
+      ],
       "found_in": "passage",
       "context": "But it's quite physically demanding, isn't it?"
     },
@@ -216,9 +296,16 @@
       "ipa": "/ˈprɪti/",
       "pos": "adverb",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "khá là, tương đối",
-      "word_family": [],
+      "word_family": [
+        "pretty (adj.)",
+        "pretty (v.)",
+        "prettily (adv.)",
+        "prettiness (n.)"
+      ],
       "found_in": "passage",
       "context": "I've heard you need to be pretty fit."
     },
@@ -227,9 +314,30 @@
       "ipa": "/fɪt/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Health & Medicine", "Travel, Leisure & Sports"],
+      "topics": [
+        "Health & Medicine",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "khỏe mạnh, có thể lực tốt, cân đối",
-      "word_family": ["fitness (n)", "unfit (adj)"],
+      "word_family": [
+        "fit (v.)",
+        "fit (n.)",
+        "fitness (n.)",
+        "fitly (adv.)",
+        "fitting (adj.)",
+        "fitting (n.)",
+        "fittingly (adv.)",
+        "fitted (adj.)",
+        "fitter (n.)",
+        "unfit (adj.)",
+        "unfitness (n.)",
+        "befit (v.)",
+        "befitting (adj.)",
+        "misfit (n.)",
+        "outfit (n.)",
+        "outfit (v.)",
+        "retrofit (v.)"
+      ],
       "found_in": "both",
       "context": "I've heard you need to be pretty fit."
     },
@@ -238,9 +346,17 @@
       "ipa": "/ˈsɜːtnli/",
       "pos": "adverb",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "chắc chắn, nhất định",
-      "word_family": ["certain (adj)", "certainty (n)", "uncertain (adj)"],
+      "word_family": [
+        "certain (adj.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
       "found_in": "passage",
       "context": "Yes, you'll certainly learn more quickly, and won't tire as easily."
     },
@@ -249,9 +365,25 @@
       "ipa": "/ˈtaɪə(r)/",
       "pos": "verb",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Travel, Leisure & Sports"],
+      "topics": [
+        "Health & Medicine",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "trở nên mệt mỏi, thấm mệt",
-      "word_family": ["tired (adj)", "tiring (adj)", "tiredness (n)"],
+      "word_family": [
+        "tired (adj.)",
+        "tiredly (adv.)",
+        "tiredness (n.)",
+        "tiring (adj.)",
+        "tireless (adj.)",
+        "tirelessly (adv.)",
+        "tirelessness (n.)",
+        "tiresome (adj.)",
+        "tiresomely (adv.)",
+        "tiresomeness (n.)",
+        "untiring (adj.)",
+        "untiringly (adv.)"
+      ],
       "found_in": "passage",
       "context": "Yes, you'll certainly learn more quickly, and won't tire as easily."
     },
@@ -260,9 +392,20 @@
       "ipa": "/ˈiːzəli/",
       "pos": "adverb",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "một cách dễ dàng",
-      "word_family": ["easy (adj)", "ease (n/v)"],
+      "word_family": [
+        "ease (n.)",
+        "ease (v.)",
+        "easy (adj.)",
+        "easiness (n.)",
+        "unease (n.)",
+        "uneasy (adj.)",
+        "uneasily (adv.)",
+        "uneasiness (n.)"
+      ],
       "found_in": "passage",
       "context": "and won't tire as easily."
     },
@@ -271,9 +414,25 @@
       "ipa": "/ˈrɪəlaɪz/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "nhận ra, nhận thức được",
-      "word_family": ["realization (n)"],
+      "word_family": [
+        "real (adj.)",
+        "really (adv.)",
+        "realizable (adj.)",
+        "unrealizable (adj.)",
+        "realization (n.)",
+        "realized (adj.)",
+        "unrealized (adj.)",
+        "realism (n.)",
+        "realist (n.)",
+        "realistic (adj.)",
+        "unrealistic (adj.)",
+        "realistically (adv.)",
+        "reality (n.)"
+      ],
       "found_in": "passage",
       "context": "Yes, there's some great surfing there, which people don't always realize."
     },
@@ -282,9 +441,25 @@
       "ipa": "/ləʊˈkeɪʃn/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Urbanization & Architecture"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "địa điểm, vị trí",
-      "word_family": ["locate (v)", "located (adj)", "relocate (v)"],
+      "word_family": [
+        "locational (adj.)",
+        "locate (v.)",
+        "located (adj.)",
+        "unlocated (adj.)",
+        "locator (n.)",
+        "relocate (v.)",
+        "relocation (n.)",
+        "local (adj.)",
+        "local (n.)",
+        "locale (n.)",
+        "locality (n.)",
+        "locally (adv.)"
+      ],
       "found_in": "both",
       "context": "And which locations would you recommend?"
     },
@@ -293,9 +468,17 @@
       "ipa": "/siːm/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "dường như, có vẻ như",
-      "word_family": ["seemingly (adv)"],
+      "word_family": [
+        "seeming (adj.)",
+        "seemingly (adv.)",
+        "seemly (adj.)",
+        "unseemly (adj.)",
+        "unseemliness (n.)"
+      ],
       "found_in": "passage",
       "context": "There seem to be quite a few."
     },
@@ -304,9 +487,31 @@
       "ipa": "/ləʊd/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "rất nhiều, hàng đống (thường dùng số nhiều: loads)",
-      "word_family": ["load (v)", "loaded (adj)"],
+      "word_family": [
+        "load (v.)",
+        "loaded (adj.)",
+        "unloaded (adj.)",
+        "loader (n.)",
+        "loading (n.)",
+        "overload (v.)",
+        "overload (n.)",
+        "overloaded (adj.)",
+        "unload (v.)",
+        "unloader (n.)",
+        "upload (v.)",
+        "upload (n.)",
+        "download (v.)",
+        "download (n.)",
+        "downloadable (adj.)",
+        "reload (v.)",
+        "reload (n.)",
+        "reloadable (adj.)",
+        "offload (v.)"
+      ],
       "found_in": "passage",
       "context": "Yes, there are loads."
     },
@@ -315,7 +520,10 @@
       "ipa": "/ˈkaʊnti/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Travel, Leisure & Sports", "Society & Demographics"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
       "meaning_vi": "hạt, quận (đơn vị hành chính ở Anh, Ireland, Mỹ)",
       "word_family": [],
       "found_in": "both",
@@ -326,9 +534,14 @@
       "ipa": "/ˈsevrəl/",
       "pos": "determiner",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "một vài, nhiều",
-      "word_family": [],
+      "word_family": [
+        "several (adj.)",
+        "severally (adv.)"
+      ],
       "found_in": "passage",
       "context": "There are several great places to surf there."
     },
@@ -337,9 +550,16 @@
       "ipa": "/sɜːf/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "lướt sóng",
-      "word_family": ["surfing (n)", "surfer (n)", "surfboard (n)"],
+      "word_family": [
+        "surf (n.)",
+        "surfboard (n.)",
+        "surfer (n.)",
+        "surfing (n.)"
+      ],
       "found_in": "passage",
       "context": "There are several great places to surf there."
     },
@@ -348,9 +568,18 @@
       "ipa": "/weɪv/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Travel, Leisure & Sports"],
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "con sóng, sóng biển",
-      "word_family": ["wavy (adj)"],
+      "word_family": [
+        "wave (v.)",
+        "wavy (adj.)",
+        "waviness (n.)",
+        "wavelike (adj.)",
+        "waving (n.)"
+      ],
       "found_in": "passage",
       "context": "My kids love it there, the waves aren't too challenging"
     },
@@ -359,9 +588,19 @@
       "ipa": "/ˈtʃælɪndʒɪŋ/",
       "pos": "adjective",
       "cefr": "B2",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "đầy thử thách, khó khăn",
-      "word_family": ["challenge (n/v)", "challenger (n)"],
+      "word_family": [
+        "challenge (n.)",
+        "challenge (v.)",
+        "challenger (n.)",
+        "challengingly (adv.)",
+        "unchallenged (adj.)",
+        "unchallenging (adj.)",
+        "challenged (adj.)"
+      ],
       "found_in": "passage",
       "context": "the waves aren't too challenging, and the town is very lively."
     },
@@ -370,9 +609,22 @@
       "ipa": "/ˈlaɪvli/",
       "pos": "adjective",
       "cefr": "B2",
-      "topics": ["Travel, Leisure & Sports", "Urbanization & Architecture"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "sôi động, nhộn nhịp, náo nhiệt",
-      "word_family": ["liveliness (n)"],
+      "word_family": [
+        "liveliness (n.)",
+        "liven (v.)",
+        "live (v.)",
+        "live (adj.)",
+        "alive (adj.)",
+        "life (n.)",
+        "livelihood (n.)",
+        "living (n.)",
+        "living (adj.)"
+      ],
       "found_in": "passage",
       "context": "the waves aren't too challenging, and the town is very lively."
     },
@@ -381,9 +633,21 @@
       "ipa": "/ˈbeɪsɪk/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "cơ bản, đơn sơ, tối thiểu",
-      "word_family": ["basically (adv)", "basis (n)"],
+      "word_family": [
+        "basic (n.)",
+        "base (n.)",
+        "base (v.)",
+        "based (adj.)",
+        "baseless (adj.)",
+        "basement (n.)",
+        "basically (adv.)",
+        "basics (n.)",
+        "basis (n.)"
+      ],
       "found_in": "passage",
       "context": "And there are also a few basic hostels and camp sites."
     },
@@ -392,9 +656,14 @@
       "ipa": "/ˈhɒstl/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "nhà nghỉ bình dân, ký túc xá du lịch",
-      "word_family": [],
+      "word_family": [
+        "hosteller (n.)",
+        "hostelling (n.)"
+      ],
       "found_in": "passage",
       "context": "And there are also a few basic hostels and camp sites."
     },
@@ -403,9 +672,11 @@
       "ipa": "/ˈkæmpsaɪt/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "khu cắm trại",
-      "word_family": ["camp (n/v)", "camping (n)", "camper (n)"],
+      "word_family": [],
       "found_in": "passage",
       "context": "And there are also a few basic hostels and camp sites."
     },
@@ -414,9 +685,16 @@
       "ipa": "/ˈeksələnt/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Education & Learning"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Education & Learning"
+      ],
       "meaning_vi": "xuất sắc, tuyệt vời",
-      "word_family": ["excellence (n)", "excellently (adv)"],
+      "word_family": [
+        "excel (v.)",
+        "excellence (n.)",
+        "excellently (adv.)"
+      ],
       "found_in": "passage",
       "context": "It's great if you need lessons, as the surf schools are excellent."
     },
@@ -425,9 +703,11 @@
       "ipa": "/ˌwel ˈnəʊn/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "nổi tiếng, được nhiều người biết đến",
-      "word_family": ["know (v)", "known (adj)"],
+      "word_family": [],
       "found_in": "passage",
       "context": "Like those well-known cliffs, I've forgotten the name of them."
     },
@@ -436,7 +716,10 @@
       "ipa": "/klɪf/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Travel, Leisure & Sports"],
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "vách đá (ven biển)",
       "word_family": [],
       "found_in": "both",
@@ -447,9 +730,19 @@
       "ipa": "/kæmp/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Education & Learning"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Education & Learning"
+      ],
       "meaning_vi": "trại (hè, huấn luyện), khu trại",
-      "word_family": ["camp (v)", "camping (n)", "campsite (n)"],
+      "word_family": [
+        "camp (v.)",
+        "camper (n.)",
+        "camping (n.)",
+        "encamp (v.)",
+        "encampment (n.)",
+        "decamp (v.)"
+      ],
       "found_in": "both",
       "context": "I put the kids into the surf camp they run during the summer for 10 to 16 year olds."
     },
@@ -458,9 +751,25 @@
       "ipa": "/rʌn/",
       "pos": "verb",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Travel, Leisure & Sports"],
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "tổ chức, vận hành, điều hành (khóa học, trại hè)",
-      "word_family": ["runner (n)", "running (n)"],
+      "word_family": [
+        "run (n.)",
+        "runner (n.)",
+        "running (n.)",
+        "running (adj.)",
+        "running (adv.)",
+        "runny (adj.)",
+        "runnable (adj.)",
+        "rerun (v.)",
+        "rerun (n.)",
+        "outrun (v.)",
+        "overrun (v.)",
+        "overrun (n.)"
+      ],
       "found_in": "passage",
       "context": "I put the kids into the surf camp they run during the summer for 10 to 16 year olds."
     },
@@ -469,9 +778,22 @@
       "ipa": "/ɪˈmædʒɪn/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "tưởng tượng, hình dung",
-      "word_family": ["imagination (n)", "imaginative (adj)", "imaginary (adj)"],
+      "word_family": [
+        "imagination (n.)",
+        "imaginative (adj.)",
+        "unimaginative (adj.)",
+        "imaginatively (adv.)",
+        "imaginary (adj.)",
+        "imaginable (adj.)",
+        "unimaginable (adj.)",
+        "unimaginably (adv.)",
+        "image (n.)",
+        "imagery (n.)"
+      ],
       "found_in": "passage",
       "context": "I can imagine."
     },
@@ -480,9 +802,19 @@
       "ipa": "/rent/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Business & Economy"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
       "meaning_vi": "thuê (thuyền, thiết bị, nhà ở)",
-      "word_family": ["rent (n)", "rental (n/adj)"],
+      "word_family": [
+        "rent (n.)",
+        "rental (n.)",
+        "rental (adj.)",
+        "renter (n.)",
+        "rented (adj.)",
+        "unrented (adj.)"
+      ],
       "found_in": "passage",
       "context": "One thing we did while the kids were surfing was to rent some kayaks"
     },
@@ -491,9 +823,15 @@
       "ipa": "/ˈkaɪæk/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "thuyền kayak",
-      "word_family": ["kayaking (n)"],
+      "word_family": [
+        "kayak (v.)",
+        "kayaker (n.)",
+        "kayaking (n.)"
+      ],
       "found_in": "both",
       "context": "One thing we did while the kids were surfing was to rent some kayaks to have a look around the bay"
     },
@@ -502,7 +840,10 @@
       "ipa": "/beɪ/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Travel, Leisure & Sports"],
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "vịnh biển",
       "word_family": [],
       "found_in": "both",
@@ -513,9 +854,19 @@
       "ipa": "/ˌnɪəˈbaɪ/",
       "pos": "adverb",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "ở gần đó, lân cận",
-      "word_family": ["nearby (adj)"],
+      "word_family": [
+        "nearby (adj.)",
+        "near (adj.)",
+        "near (adv.)",
+        "near (prep.)",
+        "near (v.)",
+        "nearly (adv.)",
+        "nearness (n.)"
+      ],
       "found_in": "both",
       "context": "to have a look around the bay, which is nearby."
     },
@@ -524,9 +875,21 @@
       "ipa": "/ˈpræktɪkli/",
       "pos": "adverb",
       "cefr": "B2",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "hầu như, gần như",
-      "word_family": ["practical (adj)", "practice (n)"],
+      "word_family": [
+        "practical (adj.)",
+        "impractical (adj.)",
+        "practicality (n.)",
+        "impracticality (n.)",
+        "impractically (adv.)",
+        "practice (n.)",
+        "practice (v.)",
+        "practise (v.)",
+        "practitioner (n.)"
+      ],
       "found_in": "passage",
       "context": "the only time I went to Ireland, it rained practically every day."
     },
@@ -535,9 +898,16 @@
       "ipa": "/əˈpiːl/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "sức hấp dẫn, sự lôi cuốn",
-      "word_family": ["appeal (v)", "appealing (adj)", "unappealing (adj)"],
+      "word_family": [
+        "appeal (v.)",
+        "appealing (adj.)",
+        "unappealing (adj.)",
+        "appealingly (adv.)"
+      ],
       "found_in": "passage",
       "context": "It doesn't have the same appeal somehow."
     },
@@ -546,7 +916,9 @@
       "ipa": "/ˈsʌmhaʊ/",
       "pos": "adverb",
       "cefr": "B2",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "chẳng hiểu sao, bằng cách nào đó",
       "word_family": [],
       "found_in": "passage",
@@ -557,9 +929,18 @@
       "ipa": "/ˈkʌpl/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "vài, cặp (a couple of: một vài)",
-      "word_family": [],
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
       "found_in": "passage",
       "context": "the weather's been fine the last couple of years when I've been there"
     },
@@ -568,9 +949,16 @@
       "ipa": "/ˈæktʃuəli/",
       "pos": "adverb",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "thực ra, trên thực tế",
-      "word_family": ["actual (adj)"],
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
       "found_in": "passage",
       "context": "but actually it tends to rain more in August than in the spring or autumn."
     },
@@ -579,9 +967,13 @@
       "ipa": "/tend/",
       "pos": "verb",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "có xu hướng, thường hay",
-      "word_family": ["tendency (n)"],
+      "word_family": [
+        "tendency (n.)"
+      ],
       "found_in": "passage",
       "context": "actually it tends to rain more in August than in the spring or autumn."
     },
@@ -590,9 +982,16 @@
       "ipa": "/ˈævərɪdʒ/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "trung bình",
-      "word_family": ["average (n/v)"],
+      "word_family": [
+        "average (n.)",
+        "average (v.)",
+        "averagely (adv.)"
+      ],
       "found_in": "both",
       "context": "The average temperature is about 19 degrees"
     },
@@ -601,7 +1000,10 @@
       "ipa": "/ˈtemprətʃə(r)/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "nhiệt độ",
       "word_family": [],
       "found_in": "both",
@@ -612,9 +1014,14 @@
       "ipa": "/dɪˈɡriː/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "độ (đơn vị đo nhiệt độ)",
-      "word_family": [],
+      "word_family": [
+        "degreed (adj.)"
+      ],
       "found_in": "both",
       "context": "The average temperature is about 19 degrees, and it usually doesn't go above 25 degrees."
     },
@@ -623,9 +1030,18 @@
       "ipa": "/kɒst/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Travel, Leisure & Sports"],
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "chi phí, giá cả",
-      "word_family": ["cost (v)", "costly (adj)"],
+      "word_family": [
+        "cost (v.)",
+        "costly (adj.)",
+        "costliness (n.)",
+        "costless (adj.)",
+        "costing (n.)"
+      ],
       "found_in": "both",
       "context": "the only cost is the hire of equipment."
     },
@@ -634,9 +1050,19 @@
       "ipa": "/ˈhaɪə(r)/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Travel, Leisure & Sports"],
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "việc thuê, sự cho thuê (dụng cụ, xe cộ)",
-      "word_family": ["hire (v)"],
+      "word_family": [
+        "hire (v.)",
+        "hirer (n.)",
+        "hiring (n.)",
+        "hired (adj.)",
+        "hirable (adj.)",
+        "rehire (v.)"
+      ],
       "found_in": "passage",
       "context": "the only cost is the hire of equipment."
     },
@@ -645,9 +1071,19 @@
       "ipa": "/ˈhaɪə(r)/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Travel, Leisure & Sports"],
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "thuê (dụng cụ, thiết bị)",
-      "word_family": ["hire (n)"],
+      "word_family": [
+        "hire (n.)",
+        "hirer (n.)",
+        "hiring (n.)",
+        "hired (adj.)",
+        "hirable (adj.)",
+        "rehire (v.)"
+      ],
       "found_in": "both",
       "context": "but you can save about €40 if you hire by the week."
     },
@@ -656,9 +1092,16 @@
       "ipa": "/ɪˈkwɪpmənt/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "trang thiết bị, dụng cụ",
-      "word_family": ["equip (v)", "equipped (adj)"],
+      "word_family": [
+        "equip (v.)",
+        "equipped (adj.)",
+        "unequipped (adj.)",
+        "well-equipped (adj.)"
+      ],
       "found_in": "both",
       "context": "the only cost is the hire of equipment."
     },
@@ -667,9 +1110,22 @@
       "ipa": "/ɪkˈspekt/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Travel, Leisure & Sports"],
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "dự kiến, lường trước",
-      "word_family": ["expectation (n)", "expected (adj)", "unexpected (adj)"],
+      "word_family": [
+        "expectation (n.)",
+        "expectancy (n.)",
+        "expectant (adj.)",
+        "expectantly (adv.)",
+        "expected (adj.)",
+        "expectedly (adv.)",
+        "unexpected (adj.)",
+        "unexpectedly (adv.)",
+        "unexpectedness (n.)"
+      ],
       "found_in": "passage",
       "context": "You can expect to pay a daily rate of about €30"
     },
@@ -678,9 +1134,16 @@
       "ipa": "/ˈdeɪli/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Travel, Leisure & Sports"],
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "hằng ngày, theo ngày",
-      "word_family": ["day (n)", "daily (adv)"],
+      "word_family": [
+        "daily (adv.)",
+        "daily (n.)",
+        "day (n.)"
+      ],
       "found_in": "passage",
       "context": "You can expect to pay a daily rate of about €30"
     },
@@ -689,9 +1152,20 @@
       "ipa": "/reɪt/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "mức giá, cước phí",
-      "word_family": ["rate (v)", "rating (n)"],
+      "word_family": [
+        "rate (v.)",
+        "rating (n.)",
+        "rated (adj.)",
+        "unrated (adj.)",
+        "overrate (v.)",
+        "overrated (adj.)",
+        "underrate (v.)",
+        "underrated (adj.)"
+      ],
       "found_in": "passage",
       "context": "You can expect to pay a daily rate of about €30 for the hire of a wetsuit and board"
     },
@@ -700,7 +1174,9 @@
       "ipa": "/ˈwetsuːt/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "đồ lặn, bộ đồ giữ nhiệt khi lướt sóng/bơi lặn",
       "word_family": [],
       "found_in": "both",
@@ -711,9 +1187,17 @@
       "ipa": "/bɔːd/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "ván (lướt sóng)",
-      "word_family": ["surfboard (n)"],
+      "word_family": [
+        "board (v.)",
+        "boarder (n.)",
+        "boarding (n.)",
+        "onboard (adj.)",
+        "onboard (adv.)"
+      ],
       "found_in": "passage",
       "context": "for the hire of a wetsuit and board"
     },
@@ -722,9 +1206,22 @@
       "ipa": "/seɪv/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "tiết kiệm (tiền bạc)",
-      "word_family": ["saving (n)", "savings (n)"],
+      "word_family": [
+        "save (n.)",
+        "saver (n.)",
+        "saving (n.)",
+        "saving (adj.)",
+        "savings (n.)",
+        "saviour (n.)",
+        "savior (n.)",
+        "savable (adj.)",
+        "saveable (adj.)",
+        "unsaved (adj.)"
+      ],
       "found_in": "passage",
       "context": "but you can save about €40 if you hire by the week."
     },
@@ -733,9 +1230,15 @@
       "ipa": "/ˈkwɒləti/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Travel, Leisure & Sports"],
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "chất lượng",
-      "word_family": [],
+      "word_family": [
+        "qualitative (adj.)",
+        "qualitatively (adv.)"
+      ],
       "found_in": "both",
       "context": "it's important to make sure you get good quality wetsuits."
     },
@@ -744,9 +1247,15 @@
       "ipa": "/buːt/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "giày bốt, ủng (đi lướt sóng giữ ấm chân)",
-      "word_family": [],
+      "word_family": [
+        "boot (v.)",
+        "reboot (v.)",
+        "reboot (n.)"
+      ],
       "found_in": "both",
       "context": "and make sure you also get boots.They keep your feet warm"
     },
@@ -755,9 +1264,17 @@
       "ipa": "/lɑːst/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "kéo dài (trong một khoảng thời gian)",
-      "word_family": ["lasting (adj)"],
+      "word_family": [
+        "lasting (adj.)",
+        "lastingly (adv.)",
+        "everlasting (adj.)",
+        "everlastingly (adv.)",
+        "outlast (v.)"
+      ],
       "found_in": "question",
       "context": "Surf camp lasts for one week"
     },
@@ -766,9 +1283,16 @@
       "ipa": "/ɪkˈsplɔː(r)/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "khám phá, thám hiểm",
-      "word_family": ["exploration (n)", "explorer (n)", "exploratory (adj)"],
+      "word_family": [
+        "exploration (n.)",
+        "exploratory (adj.)",
+        "explorer (n.)",
+        "unexplored (adj.)"
+      ],
       "found_in": "question",
       "context": "Can also explore the local bay by kayak"
     },
@@ -777,9 +1301,30 @@
       "ipa": "/ˈləʊkl/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Society & Demographics"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
       "meaning_vi": "địa phương, ở khu vực đó",
-      "word_family": ["locally (adv)", "locality (n)", "local (n)"],
+      "word_family": [
+        "local (n.)",
+        "locale (n.)",
+        "localise (v.)",
+        "localize (v.)",
+        "localisation (n.)",
+        "localization (n.)",
+        "localised (adj.)",
+        "localized (adj.)",
+        "locality (n.)",
+        "locally (adv.)",
+        "locate (v.)",
+        "located (adj.)",
+        "location (n.)",
+        "locational (adj.)",
+        "locator (n.)",
+        "relocate (v.)",
+        "relocation (n.)"
+      ],
       "found_in": "question",
       "context": "Can also explore the local bay by kayak"
     },
@@ -788,9 +1333,16 @@
       "ipa": "/əˈprɒksɪmətli/",
       "pos": "adverb",
       "cefr": "B2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "xấp xỉ, khoảng chừng (viết tắt: approx.)",
-      "word_family": ["approximate (adj/v)", "approximation (n)"],
+      "word_family": [
+        "approximate (adj.)",
+        "approximate (v.)",
+        "approximation (n.)"
+      ],
       "found_in": "question",
       "context": "Average temperature in summer: approx. 19 degrees"
     },
@@ -799,9 +1351,15 @@
       "ipa": "/ˈsɜːfbɔːd/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "ván lướt sóng",
-      "word_family": ["surf (v/n)", "surfing (n)"],
+      "word_family": [
+        "surf (n./v.)",
+        "surfer (n.)",
+        "surfing (n.)"
+      ],
       "found_in": "question",
       "context": "Wetsuit and surfboard: 30 euros per day"
     },
@@ -810,9 +1368,24 @@
       "ipa": "/ədˈvaɪzəbl/",
       "pos": "adjective",
       "cefr": "C1",
-      "topics": ["Travel, Leisure & Sports", "Media & Communication"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Media & Communication"
+      ],
       "meaning_vi": "nên làm, được khuyến khích, hợp lý",
-      "word_family": ["advise (v)", "advice (n)", "inadvisable (adj)"],
+      "word_family": [
+        "advice (n.)",
+        "advise (v.)",
+        "inadvisable (adj.)",
+        "advisability (n.)",
+        "inadvisability (n.)",
+        "advised (adj.)",
+        "advisedly (adv.)",
+        "adviser (n.)",
+        "advisor (n.)",
+        "advisory (adj.)",
+        "advisory (n.)"
+      ],
       "found_in": "question",
       "context": "Also advisable to hire boots for warmth"
     },
@@ -821,9 +1394,19 @@
       "ipa": "/wɔːmθ/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Health & Medicine"],
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine"
+      ],
       "meaning_vi": "sự ấm áp, hơi ấm",
-      "word_family": ["warm (adj/v)", "warmly (adv)"],
+      "word_family": [
+        "warm (adj.)",
+        "warm (v.)",
+        "warmly (adv.)",
+        "warming (n.)",
+        "warming (adj.)",
+        "warmer (n.)"
+      ],
       "found_in": "question",
       "context": "Also advisable to hire boots for warmth"
     }
@@ -832,7 +1415,10 @@
     {
       "phrase": "think of",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Media & Communication"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Media & Communication"
+      ],
       "meaning_vi": "cân nhắc, có ý định (làm gì)",
       "found_in": "passage",
       "context": "Jack, I'm thinking of taking the kids to the seaside on a surfing holiday this summer"
@@ -840,7 +1426,10 @@
     {
       "phrase": "look up",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Education & Learning"],
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ],
       "meaning_vi": "tra cứu, tìm kiếm thông tin",
       "found_in": "passage",
       "context": "Oh, don't worry, I can look them up."
@@ -848,7 +1437,10 @@
     {
       "phrase": "put into",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Education & Learning"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Education & Learning"
+      ],
       "meaning_vi": "đưa vào, đăng ký cho ai tham gia (trại hè, khóa học)",
       "found_in": "passage",
       "context": "I put the kids into the surf camp they run during the summer for 10 to 16 year olds."
@@ -856,7 +1448,10 @@
     {
       "phrase": "tire out",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Travel, Leisure & Sports"],
+      "topics": [
+        "Health & Medicine",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "làm cho kiệt sức, mệt nhoài",
       "found_in": "passage",
       "context": "They were so tired out after that."
@@ -864,7 +1459,9 @@
     {
       "phrase": "look around",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports"],
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "đi tham quan, ngắm nghía xung quanh",
       "found_in": "passage",
       "context": "One thing we did while the kids were surfing was to rent some kayaks to have a look around the bay, which is nearby."
@@ -872,7 +1469,10 @@
     {
       "phrase": "go above",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "vượt quá, tăng lên trên (một mức độ/nhiệt độ)",
       "found_in": "passage",
       "context": "The average temperature is about 19 degrees, and it usually doesn't go above 25 degrees."
@@ -883,61 +1483,86 @@
       "question_num": "Q1",
       "in_question": "Recommends surfing for family holidays in the summer",
       "in_passage": "I'd thoroughly recommend it.I think it's the kind of holiday all the family can enjoy together.",
-      "topics": ["Travel, Leisure & Sports"]
+      "topics": [
+        "Travel, Leisure & Sports"
+      ]
     },
     {
       "question_num": "Q2",
       "in_question": "Need to be quite fit",
       "in_passage": "But it's quite physically demanding, isn't it?I've heard you need to be pretty fit.",
-      "topics": ["Travel, Leisure & Sports", "Health & Medicine"]
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ]
     },
     {
       "question_num": "Q3",
       "in_question": "Lahinch has some good quality hotels and surf schools",
       "in_passage": "Yes, some very nice ones.And there are also a few basic hostels and camp sites.It's great if you need lessons, as the surf schools are excellent.",
-      "topics": ["Travel, Leisure & Sports"]
+      "topics": [
+        "Travel, Leisure & Sports"
+      ]
     },
     {
       "question_num": "Q4",
       "in_question": "Good surf school at Carrowniskey beach",
       "in_passage": "There's a good surf school at Carrowniskey beach.",
-      "topics": ["Travel, Leisure & Sports"]
+      "topics": [
+        "Travel, Leisure & Sports"
+      ]
     },
     {
       "question_num": "Q5",
       "in_question": "Surf camp lasts for one week",
       "in_passage": "3 hours every day for a week.",
-      "topics": ["Travel, Leisure & Sports"]
+      "topics": [
+        "Travel, Leisure & Sports"
+      ]
     },
     {
       "question_num": "Q6",
       "in_question": "Can also explore the local bay by kayak",
       "in_passage": "One thing we did while the kids were surfing was to rent some kayaks to have a look around the bay, which is nearby.",
-      "topics": ["Travel, Leisure & Sports", "Environment & Nature"]
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q7",
       "in_question": "Best month to go: September",
       "in_passage": "September's my favorite month, because the water is warmer then.",
-      "topics": ["Travel, Leisure & Sports", "Environment & Nature"]
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q8",
       "in_question": "Average temperature in summer: approx. 19 degrees",
       "in_passage": "The average temperature is about 19 degrees, and it usually doesn't go above 25 degrees.",
-      "topics": ["Environment & Nature", "Travel, Leisure & Sports"]
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ]
     },
     {
       "question_num": "Q9",
       "in_question": "Wetsuit and surfboard: 30 euros per day",
       "in_passage": "You can expect to pay a daily rate of about €30 for the hire of a wetsuit and board",
-      "topics": ["Travel, Leisure & Sports", "Business & Economy"]
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ]
     },
     {
       "question_num": "Q10",
       "in_question": "Also advisable to hire boots for warmth",
       "in_passage": "and make sure you also get boots.They keep your feet warm, and it's easier to surf with them on too.",
-      "topics": ["Travel, Leisure & Sports"]
+      "topics": [
+        "Travel, Leisure & Sports"
+      ]
     }
   ]
 }

@@ -12,7 +12,6 @@
     "Health & Medicine",
     "Law, Crime & Governance"
   ],
-  "source_url": "",
   "source_url": "https://www.jumpinto.com/ielts/practice/academic/19/4/reading/2",
   "passage_text": [
     "Bacteria from the ocean floor can beat superbugs and cancer. But habitats are at risk from the hunger for marine minerals",
@@ -115,7 +114,10 @@
       "ipa": "/ˌdiːpˈsiː/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "ở biển sâu, dưới đáy đại dương",
       "word_family": [],
       "found_in": "both",
@@ -126,9 +128,18 @@
       "ipa": "/ˈmaɪ.nɪŋ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Environment & Nature"],
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature"
+      ],
       "meaning_vi": "hoạt động khai thác mỏ, khai khoáng",
-      "word_family": ["mine (n/v)", "miner (n)"],
+      "word_family": [
+        "mine (n.)",
+        "mine (v.)",
+        "miner (n.)",
+        "mineral (n.)",
+        "mineral (adj.)"
+      ],
       "found_in": "both",
       "context": "Mining corporations argue that deep-sea exploration could help diversify the supply of metals."
     },
@@ -137,9 +148,16 @@
       "ipa": "/bækˈtɪə.ri.ə/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "vi khuẩn",
-      "word_family": ["bacterium (n)", "bacterial (adj)"],
+      "word_family": [
+        "bacterium (n.)",
+        "bacterial (adj.)",
+        "antibacterial (adj.)"
+      ],
       "found_in": "passage",
       "context": "Bacteria from the ocean floor can beat superbugs and cancer."
     },
@@ -148,9 +166,14 @@
       "ipa": "/ˈsuː.pə.bʌɡ/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "siêu vi khuẩn (kháng thuốc kháng sinh)",
-      "word_family": [],
+      "word_family": [
+        "bug (n.)"
+      ],
       "found_in": "passage",
       "context": "It could be a breakthrough in the fight against antibiotic-resistant superbugs."
     },
@@ -159,9 +182,16 @@
       "ipa": "/ˈkæn.sər/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "bệnh ung thư",
-      "word_family": ["cancerous (adj)"],
+      "word_family": [
+        "cancerous (adj.)",
+        "precancerous (adj.)",
+        "noncancerous (adj.)",
+        "anticancer (adj.)"
+      ],
       "found_in": "passage",
       "context": "Bacteria from the ocean floor can beat superbugs and cancer."
     },
@@ -170,9 +200,23 @@
       "ipa": "/ˈhæb.ɪ.tæt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "môi trường sống tự nhiên",
-      "word_family": ["inhabit (v)", "inhabitant (n)"],
+      "word_family": [
+        "habitable (adj.)",
+        "habitability (n.)",
+        "habitation (n.)",
+        "inhabit (v.)",
+        "inhabitable (adj.)",
+        "uninhabitable (adj.)",
+        "inhabited (adj.)",
+        "uninhabited (adj.)",
+        "inhabitant (n.)",
+        "cohabit (v.)",
+        "cohabitation (n.)"
+      ],
       "found_in": "both",
       "context": "But habitats are at risk from the hunger for marine minerals."
     },
@@ -181,9 +225,20 @@
       "ipa": "/rɪsk/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Business & Economy"],
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy"
+      ],
       "meaning_vi": "rủi ro, nguy cơ",
-      "word_family": ["risk (v)", "risky (adj)"],
+      "word_family": [
+        "risk (v.)",
+        "risky (adj.)",
+        "riskily (adv.)",
+        "riskiness (n.)",
+        "high-risk (adj.)",
+        "low-risk (adj.)",
+        "risk-free (adj.)"
+      ],
       "found_in": "passage",
       "context": "But habitats are at risk from the hunger for marine minerals."
     },
@@ -192,9 +247,17 @@
       "ipa": "/ˈhʌŋ.ɡər/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Society & Demographics"],
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics"
+      ],
       "meaning_vi": "cơn khát, nhu cầu mãnh liệt (nghĩa bóng)",
-      "word_family": ["hungry (adj)"],
+      "word_family": [
+        "hunger (v.)",
+        "hungry (adj.)",
+        "hungrily (adv.)",
+        "hungriness (n.)"
+      ],
       "found_in": "passage",
       "context": "But habitats are at risk from the hunger for marine minerals."
     },
@@ -203,9 +266,19 @@
       "ipa": "/məˈriːn/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "thuộc về biển, đại dương",
-      "word_family": [],
+      "word_family": [
+        "marine (n.)",
+        "marina (n.)",
+        "mariner (n.)",
+        "maritime (adj.)",
+        "submarine (n.)",
+        "submarine (adj.)"
+      ],
       "found_in": "both",
       "context": "We're looking at the bioactive potential of marine resources."
     },
@@ -214,9 +287,23 @@
       "ipa": "/ˈmɪn.ər.əl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "khoáng sản, khoáng chất",
-      "word_family": ["mineral-rich (adj)"],
+      "word_family": [
+        "mineral (adj.)",
+        "mineralize (v.)",
+        "mineralise (v.)",
+        "mineralization (n.)",
+        "mineralisation (n.)",
+        "mineralogy (n.)",
+        "mineralogical (adj.)",
+        "mineralogist (n.)",
+        "mine (n.)",
+        "mine (v.)"
+      ],
       "found_in": "both",
       "context": "Fear such potential will be lost in the rush to exploit the deep sea's equally rich metal and mineral resources."
     },
@@ -225,9 +312,17 @@
       "ipa": "/ˈmaɪ.krəʊb/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "vi sinh vật",
-      "word_family": ["microbial (adj)", "microbiologist (n)"],
+      "word_family": [
+        "microbial (adj.)",
+        "microbiology (n.)",
+        "microbiological (adj.)",
+        "microbiologist (n.)"
+      ],
       "found_in": "passage",
       "context": "Professor Mat Upton found that a microbe from a deep-sea sponge was killing pathogenic bugs."
     },
@@ -236,9 +331,17 @@
       "ipa": "/spʌndʒ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "hải miên, bọt biển (sinh vật biển)",
-      "word_family": ["spongy (adj)"],
+      "word_family": [
+        "sponge (v.)",
+        "sponger (n.)",
+        "spongy (adj.)",
+        "sponginess (n.)"
+      ],
       "found_in": "passage",
       "context": "A microbe from a deep-sea sponge was killing pathogenic bugs in his laboratory."
     },
@@ -247,9 +350,17 @@
       "ipa": "/ˌpæθ.əˈdʒen.ɪk/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "gây bệnh",
-      "word_family": ["pathogen (n)"],
+      "word_family": [
+        "pathogen (n.)",
+        "pathogenicity (n.)",
+        "non-pathogenic (adj.)",
+        "pathogenesis (n.)"
+      ],
       "found_in": "passage",
       "context": "A microbe from a deep-sea sponge was killing pathogenic bugs in his laboratory."
     },
@@ -258,9 +369,19 @@
       "ipa": "/bʌɡ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "vi khuẩn, mầm bệnh",
-      "word_family": ["superbug (n)"],
+      "word_family": [
+        "bug (v.)",
+        "buggy (adj.)",
+        "debug (v.)",
+        "debugger (n.)",
+        "debugging (n.)",
+        "superbug (n.)"
+      ],
       "found_in": "passage",
       "context": "A microbe from a deep-sea sponge was killing pathogenic bugs in his laboratory."
     },
@@ -269,9 +390,14 @@
       "ipa": "/ləˈbɒr.ə.tər.i/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "phòng thí nghiệm",
-      "word_family": [],
+      "word_family": [
+        "lab (n.)",
+        "lab-based (adj.)"
+      ],
       "found_in": "passage",
       "context": "A microbe from a deep-sea sponge was killing pathogenic bugs in his laboratory."
     },
@@ -280,9 +406,25 @@
       "ipa": "/ˈrɪə.laɪz/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "nhận ra, nhận thức được",
-      "word_family": ["realisation (n)"],
+      "word_family": [
+        "real (adj.)",
+        "really (adv.)",
+        "realisable (adj.)",
+        "unrealisable (adj.)",
+        "realisation (n.)",
+        "realised (adj.)",
+        "unrealised (adj.)",
+        "realism (n.)",
+        "realist (n.)",
+        "realistic (adj.)",
+        "unrealistic (adj.)",
+        "realistically (adv.)",
+        "reality (n.)"
+      ],
       "found_in": "passage",
       "context": "He realised it could be a breakthrough in the fight against antibiotic-resistant superbugs."
     },
@@ -291,9 +433,16 @@
       "ipa": "/ˈbreɪk.θruː/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "bước đột phá",
-      "word_family": [],
+      "word_family": [
+        "break through (v.)",
+        "break (n.)",
+        "break (v.)"
+      ],
       "found_in": "passage",
       "context": "He realised it could be a breakthrough in the fight against antibiotic-resistant superbugs."
     },
@@ -302,9 +451,15 @@
       "ipa": "/ˌæn.ti.baɪˈɒt.ɪk/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "thuốc kháng sinh",
-      "word_family": ["antibiotic-resistant (adj)"],
+      "word_family": [
+        "antibiotic (adj.)",
+        "antibiotic-resistant (adj.)"
+      ],
       "found_in": "passage",
       "context": "Further tests confirmed that an antibiotic from the sponge bacteria was previously unknown to science."
     },
@@ -313,9 +468,18 @@
       "ipa": "/ˌæn.ti.baɪˌɒt.ɪk rɪˈzɪs.tənt/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Health & Medicine", "Science & Space"],
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
       "meaning_vi": "kháng thuốc kháng sinh",
-      "word_family": ["resistance (n)", "resistant (adj)"],
+      "word_family": [
+        "antibiotic (n.)",
+        "antibiotic (adj.)",
+        "resist (v.)",
+        "resistance (n.)",
+        "resistant (adj.)"
+      ],
       "found_in": "passage",
       "context": "It could be a breakthrough in the fight against antibiotic-resistant superbugs."
     },
@@ -324,9 +488,18 @@
       "ipa": "/rɪˈspɒn.sə.bəl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Society & Demographics", "Health & Medicine"],
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
       "meaning_vi": "gây ra, chịu trách nhiệm cho",
-      "word_family": ["responsibility (n)"],
+      "word_family": [
+        "responsibility (n.)",
+        "irresponsibility (n.)",
+        "irresponsible (adj.)",
+        "responsibly (adv.)",
+        "irresponsibly (adv.)"
+      ],
       "found_in": "passage",
       "context": "Antibiotic-resistant superbugs, which are responsible for thousands of deaths a year in the UK alone."
     },
@@ -335,9 +508,18 @@
       "ipa": "/kənˈfɜːm/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "xác nhận, khẳng định",
-      "word_family": ["confirmation (n)", "confirmed (adj)"],
+      "word_family": [
+        "confirmation (n.)",
+        "confirmed (adj.)",
+        "unconfirmed (adj.)",
+        "confirmatory (adj.)",
+        "reconfirm (v.)",
+        "reconfirmation (n.)"
+      ],
       "found_in": "passage",
       "context": "Further tests confirmed that an antibiotic from the sponge bacteria was previously unknown to science."
     },
@@ -346,7 +528,10 @@
       "ipa": "/trɒf/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "rãnh sâu dưới đáy biển, máng biển",
       "word_family": [],
       "found_in": "passage",
@@ -357,9 +542,13 @@
       "ipa": "/ˈpriː.vi.əs.li/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "trước đây",
-      "word_family": ["previous (adj)"],
+      "word_family": [
+        "previous (adj.)"
+      ],
       "found_in": "passage",
       "context": "An antibiotic from the sponge bacteria was previously unknown to science."
     },
@@ -368,9 +557,25 @@
       "ipa": "/ʌnˈnəʊn/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "chưa được biết đến, chưa xác định",
-      "word_family": ["know (v)", "knowledge (n)"],
+      "word_family": [
+        "unknown (n.)",
+        "know (v.)",
+        "known (adj.)",
+        "knowing (adj.)",
+        "knowingly (adv.)",
+        "unknowing (adj.)",
+        "unknowingly (adv.)",
+        "knowledge (n.)",
+        "knowledgeable (adj.)",
+        "knowledgeably (adv.)",
+        "well-known (adj.)",
+        "knowable (adj.)",
+        "unknowable (adj.)"
+      ],
       "found_in": "passage",
       "context": "Arguing there are potentially massive and unknown ramifications for the environment."
     },
@@ -379,9 +584,15 @@
       "ipa": "/buːst/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space", "Business & Economy"],
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
       "meaning_vi": "thúc đẩy, tăng cường",
-      "word_family": ["boost (n)"],
+      "word_family": [
+        "boost (n.)",
+        "booster (n.)"
+      ],
       "found_in": "passage",
       "context": "Boosting its potential as a life-saving medicine."
     },
@@ -390,9 +601,16 @@
       "ipa": "/pəˈten.ʃəl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Business & Economy"],
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
       "meaning_vi": "tiềm năng, khả năng",
-      "word_family": ["potentially (adv)", "potential (adj)"],
+      "word_family": [
+        "potential (adj.)",
+        "potentially (adv.)",
+        "potentiality (n.)"
+      ],
       "found_in": "passage",
       "context": "Boosting its potential as a life-saving medicine."
     },
@@ -401,9 +619,14 @@
       "ipa": "/ˈlaɪfˌseɪ.vɪŋ/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "cứu sống, cứu mạng",
-      "word_family": [],
+      "word_family": [
+        "lifesaver (n.)",
+        "lifesaving (n.)"
+      ],
       "found_in": "passage",
       "context": "Boosting its potential as a life-saving medicine."
     },
@@ -412,9 +635,14 @@
       "ipa": "/welθ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Business & Economy"],
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy"
+      ],
       "meaning_vi": "sự phong phú, kho tàng dồi dào",
-      "word_family": ["wealthy (adj)"],
+      "word_family": [
+        "wealthy (adj.)"
+      ],
       "found_in": "passage",
       "context": "Scientists who view the deep ocean and its wealth of unique and undocumented species as a prospecting ground."
     },
@@ -423,9 +651,15 @@
       "ipa": "/juːˈniːk/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "độc đáo, duy nhất",
-      "word_family": ["uniquely (adv)", "uniqueness (n)"],
+      "word_family": [
+        "uniquely (adv.)",
+        "uniqueness (n.)"
+      ],
       "found_in": "passage",
       "context": "Its wealth of unique and undocumented species."
     },
@@ -434,9 +668,18 @@
       "ipa": "/ʌnˈdɒk.jʊ.men.tɪd/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "chưa được ghi chép, chưa được khoa học thống kê",
-      "word_family": ["document (v/n)", "documentation (n)"],
+      "word_family": [
+        "document (n./v.)",
+        "documentary (adj.)",
+        "documentary (n.)",
+        "documentation (n.)",
+        "documented (adj.)"
+      ],
       "found_in": "passage",
       "context": "Its wealth of unique and undocumented species as a prospecting ground for new medicines."
     },
@@ -445,9 +688,15 @@
       "ipa": "/ˈspiː.ʃiːz/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "loài (sinh vật)",
-      "word_family": [],
+      "word_family": [
+        "speciation (n.)",
+        "subspecies (n.)"
+      ],
       "found_in": "passage",
       "context": "Oceanographers using remotely operated vehicles have spotted many new species."
     },
@@ -456,9 +705,18 @@
       "ipa": "/ˈprɒs.pek.tɪŋ/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Science & Space", "Business & Economy"],
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
       "meaning_vi": "sự thăm dò, tìm kiếm (tài nguyên, dược chất)",
-      "word_family": ["prospect (v/n)", "prospector (n)"],
+      "word_family": [
+        "prospect (n.)",
+        "prospect (v.)",
+        "prospective (adj.)",
+        "prospectively (adv.)",
+        "prospector (n.)"
+      ],
       "found_in": "passage",
       "context": "View the deep ocean as a prospecting ground for new medicines."
     },
@@ -467,9 +725,20 @@
       "ipa": "/fɪər/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "lo ngại, lo sợ",
-      "word_family": ["fear (n)", "fearful (adj)"],
+      "word_family": [
+        "fear (n.)",
+        "fearful (adj.)",
+        "fearfully (adv.)",
+        "fearfulness (n.)",
+        "fearless (adj.)",
+        "fearlessly (adv.)",
+        "fearlessness (n.)",
+        "fearsome (adj.)"
+      ],
       "found_in": "passage",
       "context": "Fear such potential will be lost in the rush to exploit the deep sea's equally rich metal and mineral resources."
     },
@@ -478,9 +747,17 @@
       "ipa": "/rʌʃ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Society & Demographics"],
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics"
+      ],
       "meaning_vi": "cuộc đổ xô, làn sóng vội vã",
-      "word_family": ["rush (v)"],
+      "word_family": [
+        "rush (v.)",
+        "rushed (adj.)",
+        "unrushed (adj.)",
+        "rushing (adj.)"
+      ],
       "found_in": "passage",
       "context": "Such potential will be lost in the rush to exploit the deep sea's equally rich metal and mineral resources."
     },
@@ -489,9 +766,20 @@
       "ipa": "/ɪkˈsplɔɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Environment & Nature"],
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature"
+      ],
       "meaning_vi": "khai thác, tận dụng",
-      "word_family": ["exploitation (n)", "exploitative (adj)"],
+      "word_family": [
+        "exploit (n.)",
+        "exploitation (n.)",
+        "exploitative (adj.)",
+        "exploitatively (adv.)",
+        "exploiter (n.)",
+        "exploitable (adj.)",
+        "unexploited (adj.)"
+      ],
       "found_in": "passage",
       "context": "This could be a better way of exploiting the economic potential of the deep sea."
     },
@@ -500,9 +788,18 @@
       "ipa": "/ˈiː.kwə.li/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "ngang bằng, không kém phần",
-      "word_family": ["equal (adj)", "equality (n)"],
+      "word_family": [
+        "equal (adj./n./v.)",
+        "equality (n.)",
+        "inequality (n.)",
+        "unequal (adj.)",
+        "unequally (adv.)",
+        "equalize (v.)"
+      ],
       "found_in": "passage",
       "context": "Exploit the deep sea's equally rich metal and mineral resources."
     },
@@ -511,9 +808,18 @@
       "ipa": "/ˈmet.əl/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Business & Economy"],
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
       "meaning_vi": "kim loại",
-      "word_family": ["metallic (adj)"],
+      "word_family": [
+        "metallic (adj.)",
+        "non-metallic (adj.)",
+        "metallurgy (n.)",
+        "metallurgical (adj.)",
+        "metallurgist (n.)"
+      ],
       "found_in": "passage",
       "context": "The deep sea contains more nickel, cobalt and rare earth metals than all land reserves combined."
     },
@@ -522,9 +828,18 @@
       "ipa": "/rɪˈzɔːs/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Business & Economy"],
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy"
+      ],
       "meaning_vi": "tài nguyên, nguồn lực",
-      "word_family": ["resourceful (adj)"],
+      "word_family": [
+        "resource (v.)",
+        "resourceful (adj.)",
+        "resourcefully (adv.)",
+        "resourcefulness (n.)",
+        "resourcing (n.)"
+      ],
       "found_in": "both",
       "context": "Instead of continually looking at the fast depleting land resources of the planet."
     },
@@ -533,9 +848,14 @@
       "ipa": "/ˌbaɪ.əʊˈæk.tɪv/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Science & Space", "Health & Medicine"],
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
       "meaning_vi": "có hoạt tính sinh học",
-      "word_family": ["bioactivity (n)"],
+      "word_family": [
+        "bioactivity (n.)"
+      ],
       "found_in": "passage",
       "context": "We're looking at the bioactive potential of marine resources."
     },
@@ -544,9 +864,18 @@
       "ipa": "/ˌmaɪ.krəʊ.baɪˈɒl.ə.dʒɪst/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Work & Career"],
+      "topics": [
+        "Science & Space",
+        "Work & Career"
+      ],
       "meaning_vi": "nhà vi sinh vật học",
-      "word_family": ["microbiology (n)", "microbe (n)"],
+      "word_family": [
+        "microbiology (n.)",
+        "microbiological (adj.)",
+        "microbiologically (adv.)",
+        "microbe (n.)",
+        "microbial (adj.)"
+      ],
       "found_in": "passage",
       "context": "Says Upton, a medical microbiologist at the University of Plymouth."
     },
@@ -555,9 +884,18 @@
       "ipa": "/ɜːdʒ/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Media & Communication", "Law, Crime & Governance"],
+      "topics": [
+        "Media & Communication",
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "kêu gọi, hối thúc",
-      "word_family": ["urgent (adj)", "urgency (n)"],
+      "word_family": [
+        "urge (n.)",
+        "urgent (adj.)",
+        "urgently (adv.)",
+        "urgency (n.)",
+        "urging (n.)"
+      ],
       "found_in": "passage",
       "context": "He is among many scientists urging a halt to deep-sea mining."
     },
@@ -566,9 +904,16 @@
       "ipa": "/hɔːlt/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Law, Crime & Governance", "Business & Economy"],
+      "topics": [
+        "Law, Crime & Governance",
+        "Business & Economy"
+      ],
       "meaning_vi": "sự tạm dừng, sự đình chỉ",
-      "word_family": ["halt (v)"],
+      "word_family": [
+        "halt (v.)",
+        "halting (adj.)",
+        "haltingly (adv.)"
+      ],
       "found_in": "passage",
       "context": "He is among many scientists urging a halt to deep-sea mining."
     },
@@ -577,9 +922,20 @@
       "ipa": "/səˌsteɪ.nəˈbɪl.ə.ti/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Business & Economy"],
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy"
+      ],
       "meaning_vi": "tính bền vững",
-      "word_family": ["sustain (v)", "sustainable (adj)", "sustainably (adv)"],
+      "word_family": [
+        "sustain (v.)",
+        "sustainable (adj.)",
+        "sustainably (adv.)",
+        "unsustainable (adj.)",
+        "unsustainably (adv.)",
+        "sustained (adj.)",
+        "sustenance (n.)"
+      ],
       "found_in": "passage",
       "context": "In sustainability terms, this could be a better way of exploiting the economic potential of the deep sea."
     },
@@ -588,9 +944,22 @@
       "ipa": "/ˌek.əˈnɒm.ɪk/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "thuộc về kinh tế",
-      "word_family": ["economy (n)", "economics (n)", "economically (adv)"],
+      "word_family": [
+        "economy (n.)",
+        "economical (adj.)",
+        "uneconomical (adj.)",
+        "uneconomic (adj.)",
+        "economically (adv.)",
+        "uneconomically (adv.)",
+        "economics (n.)",
+        "economist (n.)",
+        "economize (v.)",
+        "economise (v.)"
+      ],
       "found_in": "passage",
       "context": "A better way of exploiting the economic potential of the deep sea."
     },
@@ -599,9 +968,20 @@
       "ipa": "/ˈɑːɡ.juː/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Education & Learning"],
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ],
       "meaning_vi": "lập luận, cho rằng",
-      "word_family": ["argument (n)"],
+      "word_family": [
+        "argument (n.)",
+        "arguable (adj.)",
+        "arguably (adv.)",
+        "argumentative (adj.)",
+        "argumentatively (adv.)",
+        "unarguable (adj.)",
+        "unarguably (adv.)"
+      ],
       "found_in": "passage",
       "context": "Mining corporations argue that deep-sea exploration could help diversify the supply of metals."
     },
@@ -610,9 +990,17 @@
       "ipa": "/ˌəʊ.ʃənˈɒɡ.rə.fər/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Work & Career"],
+      "topics": [
+        "Science & Space",
+        "Work & Career"
+      ],
       "meaning_vi": "nhà hải dương học",
-      "word_family": ["oceanography (n)", "oceanographic (adj)"],
+      "word_family": [
+        "ocean (n.)",
+        "oceanic (adj.)",
+        "oceanography (n.)",
+        "oceanographic (adj.)"
+      ],
       "found_in": "passage",
       "context": "Oceanographers using remotely operated vehicles have spotted many new species."
     },
@@ -621,9 +1009,14 @@
       "ipa": "/rɪˈməʊt.li/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "từ xa",
-      "word_family": ["remote (adj)"],
+      "word_family": [
+        "remote (adj.)",
+        "remoteness (n.)"
+      ],
       "found_in": "passage",
       "context": "Oceanographers using remotely operated vehicles have spotted many new species."
     },
@@ -632,9 +1025,24 @@
       "ipa": "/ˈɒp.ər.eɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Work & Career"],
+      "topics": [
+        "Technology & Innovation",
+        "Work & Career"
+      ],
       "meaning_vi": "vận hành, điều khiển",
-      "word_family": ["operation (n)", "operator (n)", "operational (adj)"],
+      "word_family": [
+        "operation (n.)",
+        "operational (adj.)",
+        "operationally (adv.)",
+        "operative (adj.)",
+        "operative (n.)",
+        "operator (n.)",
+        "operable (adj.)",
+        "inoperable (adj.)",
+        "inoperative (adj.)",
+        "post-operative (adj.)",
+        "pre-operative (adj.)"
+      ],
       "found_in": "passage",
       "context": "Oceanographers using remotely operated vehicles have spotted many new species."
     },
@@ -643,9 +1051,14 @@
       "ipa": "/ˈvɪə.kəl/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Technology & Innovation"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "phương tiện, thiết bị di chuyển",
-      "word_family": [],
+      "word_family": [
+        "vehicular (adj.)"
+      ],
       "found_in": "passage",
       "context": "Oceanographers using remotely operated vehicles have spotted many new species."
     },
@@ -654,9 +1067,21 @@
       "ipa": "/spɒt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "phát hiện ra, nhìn thấy",
-      "word_family": ["spot (n)"],
+      "word_family": [
+        "spot (n.)",
+        "spotless (adj.)",
+        "spotlessly (adv.)",
+        "spotlessness (n.)",
+        "spotted (adj.)",
+        "spotty (adj.)",
+        "spottiness (n.)",
+        "spotter (n.)"
+      ],
       "found_in": "passage",
       "context": "Oceanographers using remotely operated vehicles have spotted many new species."
     },
@@ -665,9 +1090,18 @@
       "ipa": "/reər/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "quý hiếm, hiếm gặp",
-      "word_family": ["rarely (adv)", "rarity (n)"],
+      "word_family": [
+        "rarely (adv.)",
+        "rarity (n.)",
+        "rareness (n.)",
+        "rarefy (v.)",
+        "rarefied (adj.)",
+        "rarefaction (n.)"
+      ],
       "found_in": "passage",
       "context": "A rare \"Dumbo\" octopus, found 3,000 metres under the Pacific Ocean."
     },
@@ -676,7 +1110,9 @@
       "ipa": "/ˈɒk.tə.pəs/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "bạch tuộc",
       "word_family": [],
       "found_in": "passage",
@@ -687,9 +1123,17 @@
       "ipa": "/kəʊst/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Travel, Leisure & Sports"],
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "bờ biển",
-      "word_family": ["coastal (adj)"],
+      "word_family": [
+        "coast (v.)",
+        "coastal (adj.)",
+        "coaster (n.)",
+        "coastline (n.)"
+      ],
       "found_in": "passage",
       "context": "Found 3,000 metres under the Pacific Ocean, off the coast of California."
     },
@@ -698,9 +1142,21 @@
       "ipa": "/ˈes.tɪ.meɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space", "Business & Economy"],
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
       "meaning_vi": "ước tính, ước lượng",
-      "word_family": ["estimate (n)", "estimation (n)"],
+      "word_family": [
+        "estimate (n.)",
+        "estimated (adj.)",
+        "estimation (n.)",
+        "estimator (n.)",
+        "overestimate (n./v.)",
+        "overestimation (n.)",
+        "underestimate (n./v.)",
+        "underestimation (n.)"
+      ],
       "found_in": "both",
       "context": "Upton estimates it could take up to a decade for a newly discovered antibiotic to become a medicine."
     },
@@ -709,9 +1165,13 @@
       "ipa": "/ˈdek.eɪd/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "thập kỷ (10 năm)",
-      "word_family": [],
+      "word_family": [
+        "decadal (adj.)"
+      ],
       "found_in": "passage",
       "context": "It could take up to a decade for a newly discovered antibiotic to become a medicine."
     },
@@ -720,9 +1180,21 @@
       "ipa": "/kəˈmɜː.ʃəl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "thuộc về thương mại",
-      "word_family": ["commerce (n)", "commercialise (v)"],
+      "word_family": [
+        "commercial (n.)",
+        "commerce (n.)",
+        "commercialisation (n.)",
+        "commercialise (v.)",
+        "commercialism (n.)",
+        "commercialization (n.)",
+        "commercialize (v.)",
+        "commercially (adv.)",
+        "non-commercial (adj.)"
+      ],
       "found_in": "passage",
       "context": "The race towards commercial mining in the ocean abyss has already begun."
     },
@@ -731,9 +1203,14 @@
       "ipa": "/əˈbɪs/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "vực thẳm (đại dương)",
-      "word_family": ["abyssal (adj)"],
+      "word_family": [
+        "abyssal (adj.)"
+      ],
       "found_in": "passage",
       "context": "The race towards commercial mining in the ocean abyss has already begun."
     },
@@ -742,9 +1219,23 @@
       "ipa": "/kənˈteɪn/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "chứa đựng, bao gồm",
-      "word_family": ["container (n)", "content (n)"],
+      "word_family": [
+        "container (n.)",
+        "containerize (v.)",
+        "containerise (v.)",
+        "containerization (n.)",
+        "containerisation (n.)",
+        "containment (n.)",
+        "containable (adj.)",
+        "content (n.)",
+        "contents (n.)",
+        "self-contained (adj.)",
+        "uncontained (adj.)"
+      ],
       "found_in": "both",
       "context": "The deep sea contains more nickel, cobalt and rare earth metals than all land reserves combined."
     },
@@ -753,7 +1244,10 @@
       "ipa": "/ˈnɪk.əl/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Business & Economy"],
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
       "meaning_vi": "niken (kim loại)",
       "word_family": [],
       "found_in": "passage",
@@ -764,7 +1258,10 @@
       "ipa": "/ˈkəʊ.bɒlt/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "coban (kim loại dùng trong pin)",
       "word_family": [],
       "found_in": "passage",
@@ -775,9 +1272,20 @@
       "ipa": "/rɪˈzɜːv/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Business & Economy"],
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy"
+      ],
       "meaning_vi": "trữ lượng (tài nguyên)",
-      "word_family": ["reserve (v)"],
+      "word_family": [
+        "reserve (v.)",
+        "reservation (n.)",
+        "reserved (adj.)",
+        "reservedly (adv.)",
+        "unreserved (adj.)",
+        "unreservedly (adv.)",
+        "reservist (n.)"
+      ],
       "found_in": "both",
       "context": "The deep sea contains more nickel, cobalt and rare earth metals than all land reserves combined."
     },
@@ -786,9 +1294,16 @@
       "ipa": "/kəmˈbaɪn/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "kết hợp, cộng lại",
-      "word_family": ["combination (n)", "combined (adj)"],
+      "word_family": [
+        "combination (n.)",
+        "combinatorial (adj.)",
+        "combine (n.)",
+        "combined (adj.)"
+      ],
       "found_in": "passage",
       "context": "More nickel, cobalt and rare earth metals than all land reserves combined."
     },
@@ -797,9 +1312,17 @@
       "ipa": "/ˌdʒi.əˈlɒdʒ.ɪ.kəl/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "thuộc về địa chất",
-      "word_family": ["geology (n)", "geologist (n)"],
+      "word_family": [
+        "geologic (adj.)",
+        "geologically (adv.)",
+        "geologist (n.)",
+        "geology (n.)"
+      ],
       "found_in": "passage",
       "context": "According to the US Geological Survey."
     },
@@ -808,9 +1331,15 @@
       "ipa": "/ˈsɜː.veɪ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "cuộc khảo sát, cơ quan khảo sát",
-      "word_family": ["survey (v)", "surveyor (n)"],
+      "word_family": [
+        "survey (v.)",
+        "surveying (n.)",
+        "surveyor (n.)"
+      ],
       "found_in": "passage",
       "context": "According to the US Geological Survey."
     },
@@ -819,9 +1348,21 @@
       "ipa": "/ˌkɔː.pərˈeɪ.ʃən/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "tập đoàn, công ty lớn",
-      "word_family": ["corporate (adj)"],
+      "word_family": [
+        "corporate (adj.)",
+        "corporately (adv.)",
+        "corporatism (n.)",
+        "corporatist (adj.)",
+        "corporatist (n.)",
+        "incorporate (v.)",
+        "incorporated (adj.)",
+        "unincorporated (adj.)",
+        "incorporation (n.)"
+      ],
       "found_in": "both",
       "context": "Mining corporations argue that deep-sea exploration could help diversify the supply of metals."
     },
@@ -830,9 +1371,17 @@
       "ipa": "/ˌek.spləˈreɪ.ʃən/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "sự thăm dò, sự thám hiểm",
-      "word_family": ["explore (v)", "explorer (n)", "exploratory (adj)"],
+      "word_family": [
+        "explore (v.)",
+        "exploratory (adj.)",
+        "explorer (n.)",
+        "unexplored (adj.)"
+      ],
       "found_in": "both",
       "context": "Deep-sea exploration could help diversify the supply of metals."
     },
@@ -841,9 +1390,18 @@
       "ipa": "/daɪˈvɜː.sɪ.faɪ/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "đa dạng hóa",
-      "word_family": ["diverse (adj)", "diversity (n)", "diversification (n)"],
+      "word_family": [
+        "diverse (adj.)",
+        "diversity (n.)",
+        "diversification (n.)",
+        "diversely (adv.)",
+        "diversified (adj.)",
+        "biodiversity (n.)"
+      ],
       "found_in": "passage",
       "context": "Deep-sea exploration could help diversify the supply of metals."
     },
@@ -852,9 +1410,14 @@
       "ipa": "/səˈplaɪ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "nguồn cung",
-      "word_family": ["supply (v)", "supplier (n)"],
+      "word_family": [
+        "supply (v.)",
+        "supplier (n.)"
+      ],
       "found_in": "passage",
       "context": "Deep-sea exploration could help diversify the supply of metals."
     },
@@ -863,9 +1426,17 @@
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "nhu cầu (thị trường)",
-      "word_family": ["demand (v)", "demanding (adj)"],
+      "word_family": [
+        "demand (v.)",
+        "demanding (adj.)",
+        "undemanding (adj.)",
+        "in-demand (adj.)",
+        "on-demand (adj.)"
+      ],
       "found_in": "passage",
       "context": "Demand for resources such as copper, aluminium, cobalt for electric car batteries is soaring."
     },
@@ -874,9 +1445,15 @@
       "ipa": "/ˈkɒp.ər/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Business & Economy"],
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
       "meaning_vi": "đồng (kim loại)",
-      "word_family": [],
+      "word_family": [
+        "copper (adj.)",
+        "coppery (adj.)"
+      ],
       "found_in": "passage",
       "context": "Demand for resources such as copper, aluminium, cobalt for electric car batteries."
     },
@@ -885,9 +1462,14 @@
       "ipa": "/ˌæl.jʊˈmɪn.i.əm/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Business & Economy"],
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
       "meaning_vi": "nhôm (kim loại)",
-      "word_family": [],
+      "word_family": [
+        "aluminum (n.)"
+      ],
       "found_in": "passage",
       "context": "Demand for resources such as copper, aluminium, cobalt for electric car batteries."
     },
@@ -896,7 +1478,10 @@
       "ipa": "/ˈbæt.ər.i/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Technology & Innovation", "Transport & Infrastructure"],
+      "topics": [
+        "Technology & Innovation",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "pin, ắc quy",
       "word_family": [],
       "found_in": "passage",
@@ -907,9 +1492,30 @@
       "ipa": "/ˈpaʊ.ər/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "cung cấp năng lượng cho, vận hành",
-      "word_family": ["power (n)", "powerful (adj)"],
+      "word_family": [
+        "power (n.)",
+        "powerful (adj.)",
+        "powerfully (adv.)",
+        "powerfulness (n.)",
+        "powerless (adj.)",
+        "powerlessly (adv.)",
+        "powerlessness (n.)",
+        "powered (adj.)",
+        "unpowered (adj.)",
+        "empower (v.)",
+        "empowering (adj.)",
+        "empowered (adj.)",
+        "empowerment (n.)",
+        "disempower (v.)",
+        "disempowerment (n.)",
+        "overpower (v.)",
+        "overpowering (adj.)",
+        "overpoweringly (adv.)"
+      ],
       "found_in": "passage",
       "context": "Other metals to power technology and smartphones."
     },
@@ -918,9 +1524,13 @@
       "ipa": "/sɔːr/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "tăng vọt, tăng mạnh",
-      "word_family": ["soaring (adj)"],
+      "word_family": [
+        "soaring (adj.)"
+      ],
       "found_in": "passage",
       "context": "Demand for resources such as copper, aluminium, cobalt for electric car batteries is soaring."
     },
@@ -929,9 +1539,19 @@
       "ipa": "/jiːld/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Business & Economy", "Science & Space"],
+      "topics": [
+        "Business & Economy",
+        "Science & Space"
+      ],
       "meaning_vi": "mang lại, tạo ra (sản lượng/quặng)",
-      "word_family": ["yield (n)"],
+      "word_family": [
+        "yield (n.)",
+        "yielding (adj.)",
+        "unyielding (adj.)",
+        "unyieldingly (adv.)",
+        "high-yielding (adj.)",
+        "low-yielding (adj.)"
+      ],
       "found_in": "passage",
       "context": "Deep-sea mining could yield far superior ore to land mining with little, if any, waste."
     },
@@ -940,9 +1560,15 @@
       "ipa": "/suːˈpɪə.ri.ər/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Business & Economy", "Technology & Innovation"],
+      "topics": [
+        "Business & Economy",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "vượt trội, chất lượng cao hơn",
-      "word_family": ["superiority (n)"],
+      "word_family": [
+        "superior (n.)",
+        "superiority (n.)"
+      ],
       "found_in": "both",
       "context": "Deep-sea mining could yield far superior ore to land mining."
     },
@@ -951,7 +1577,10 @@
       "ipa": "/ɔːr/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Business & Economy"],
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
       "meaning_vi": "quặng (chứa kim loại)",
       "word_family": [],
       "found_in": "passage",
@@ -962,9 +1591,23 @@
       "ipa": "/weɪst/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Business & Economy"],
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy"
+      ],
       "meaning_vi": "chất thải, rác thải",
-      "word_family": ["waste (v)", "wasteful (adj)"],
+      "word_family": [
+        "waste (v.)",
+        "waste (adj.)",
+        "wastage (n.)",
+        "wasted (adj.)",
+        "unwasted (adj.)",
+        "wasteful (adj.)",
+        "wastefully (adv.)",
+        "wastefulness (n.)",
+        "wasting (adj.)",
+        "waster (n.)"
+      ],
       "found_in": "both",
       "context": "Yield far superior ore to land mining with little, if any, waste."
     },
@@ -973,9 +1616,20 @@
       "ipa": "/ˈmeθ.əd/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Technology & Innovation"],
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "phương pháp",
-      "word_family": ["methodology (n)", "methodical (adj)"],
+      "word_family": [
+        "methodical (adj.)",
+        "methodically (adv.)",
+        "unmethodical (adj.)",
+        "methodology (n.)",
+        "methodological (adj.)",
+        "methodologically (adv.)",
+        "methodologist (n.)"
+      ],
       "found_in": "both",
       "context": "Different methods of extraction exist."
     },
@@ -984,9 +1638,17 @@
       "ipa": "/ɪkˈstræk.ʃən/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Technology & Innovation", "Business & Economy"],
+      "topics": [
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
       "meaning_vi": "sự khai thác, sự chiết xuất",
-      "word_family": ["extract (v/n)"],
+      "word_family": [
+        "extract (n./v.)",
+        "extractor (n.)",
+        "extractive (adj.)",
+        "extractable (adj.)"
+      ],
       "found_in": "both",
       "context": "Extraction methods would produce large sediment plumes."
     },
@@ -995,9 +1657,28 @@
       "ipa": "/ɪɡˈzɪst/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "tồn tại",
-      "word_family": ["existence (n)", "existing (adj)"],
+      "word_family": [
+        "existence (n.)",
+        "existent (adj.)",
+        "existing (adj.)",
+        "non-existent (adj.)",
+        "non-existence (n.)",
+        "existential (adj.)",
+        "existentially (adv.)",
+        "existentialism (n.)",
+        "existentialist (n.)",
+        "existentialist (adj.)",
+        "coexist (v.)",
+        "coexistence (n.)",
+        "coexistent (adj.)",
+        "pre-exist (v.)",
+        "pre-existence (n.)",
+        "pre-existing (adj.)"
+      ],
       "found_in": "passage",
       "context": "Different methods of extraction exist."
     },
@@ -1006,9 +1687,15 @@
       "ipa": "/ɪnˈvɒlv/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "bao gồm, liên quan đến",
-      "word_family": ["involvement (n)", "involved (adj)"],
+      "word_family": [
+        "involved (adj.)",
+        "uninvolved (adj.)",
+        "involvement (n.)"
+      ],
       "found_in": "both",
       "context": "Most involve employing some form of converted machinery."
     },
@@ -1017,9 +1704,23 @@
       "ipa": "/ɪmˈplɔɪ/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Work & Career"],
+      "topics": [
+        "Technology & Innovation",
+        "Work & Career"
+      ],
       "meaning_vi": "sử dụng, áp dụng (công nghệ/máy móc)",
-      "word_family": ["employment (n)", "employer (n)", "employee (n)"],
+      "word_family": [
+        "employ (n.)",
+        "employee (n.)",
+        "employer (n.)",
+        "employment (n.)",
+        "employable (adj.)",
+        "employability (n.)",
+        "unemployable (adj.)",
+        "employed (adj.)",
+        "unemployed (adj.)",
+        "unemployment (n.)"
+      ],
       "found_in": "passage",
       "context": "Most involve employing some form of converted machinery previously used in terrestrial mining."
     },
@@ -1028,9 +1729,24 @@
       "ipa": "/kənˈvɜːt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "chuyển đổi, cải tiến để phù hợp mục đích mới",
-      "word_family": ["conversion (n)", "converted (adj)"],
+      "word_family": [
+        "convert (n.)",
+        "conversion (n.)",
+        "converter (n.)",
+        "convertor (n.)",
+        "convertible (adj.)",
+        "convertible (n.)",
+        "convertibility (n.)",
+        "inconvertible (adj.)",
+        "converted (adj.)",
+        "unconverted (adj.)",
+        "reconvert (v.)",
+        "reconversion (n.)"
+      ],
       "found_in": "passage",
       "context": "Employing some form of converted machinery previously used in terrestrial mining."
     },
@@ -1039,9 +1755,23 @@
       "ipa": "/məˈʃiː.nər.i/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Business & Economy"],
+      "topics": [
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
       "meaning_vi": "máy móc, thiết bị cơ giới",
-      "word_family": ["machine (n)"],
+      "word_family": [
+        "machine (n.)",
+        "machine (v.)",
+        "machinist (n.)",
+        "machining (n.)",
+        "mechanic (n.)",
+        "mechanical (adj.)",
+        "mechanically (adv.)",
+        "mechanism (n.)",
+        "mechanize (v.)",
+        "mechanization (n.)"
+      ],
       "found_in": "both",
       "context": "Employing some form of converted machinery previously used in terrestrial mining."
     },
@@ -1050,9 +1780,15 @@
       "ipa": "/təˈres.tri.əl/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "trên cạn, trên đất liền",
-      "word_family": [],
+      "word_family": [
+        "extraterrestrial (adj.)",
+        "extraterrestrial (n.)"
+      ],
       "found_in": "passage",
       "context": "Converted machinery previously used in terrestrial mining to excavate materials from the sea floor."
     },
@@ -1061,9 +1797,17 @@
       "ipa": "/ˈek.skə.veɪt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Technology & Innovation", "History & Archaeology"],
+      "topics": [
+        "Technology & Innovation",
+        "History & Archaeology"
+      ],
       "meaning_vi": "đào bới, khai quật, nạo vét",
-      "word_family": ["excavation (n)", "excavator (n)"],
+      "word_family": [
+        "excavation (n.)",
+        "excavator (n.)",
+        "excavated (adj.)",
+        "unexcavated (adj.)"
+      ],
       "found_in": "passage",
       "context": "To excavate materials from the sea floor, at depths of up to 6,000 metres."
     },
@@ -1072,9 +1816,23 @@
       "ipa": "/məˈtɪə.ri.əl/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Technology & Innovation"],
+      "topics": [
+        "Business & Economy",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "vật liệu, nguyên liệu",
-      "word_family": [],
+      "word_family": [
+        "material (adj.)",
+        "materially (adv.)",
+        "immaterial (adj.)",
+        "materialise (v.)",
+        "materialize (v.)",
+        "materialisation (n.)",
+        "materialization (n.)",
+        "materialism (n.)",
+        "materialist (n.)",
+        "materialistic (adj.)"
+      ],
       "found_in": "both",
       "context": "To excavate materials from the sea floor."
     },
@@ -1083,9 +1841,19 @@
       "ipa": "/depθ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "độ sâu",
-      "word_family": ["deep (adj)", "deepen (v)", "deeply (adv)"],
+      "word_family": [
+        "deep (adj.)",
+        "deep (adv.)",
+        "deep (n.)",
+        "deepen (v.)",
+        "deeply (adv.)",
+        "deepness (n.)"
+      ],
       "found_in": "passage",
       "context": "To excavate materials from the sea floor, at depths of up to 6,000 metres."
     },
@@ -1094,7 +1862,10 @@
       "ipa": "/ˈslʌr.i/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Technology & Innovation", "Science & Space"],
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
       "meaning_vi": "bùn khoáng, hỗn hợp nước và đá vụn",
       "word_family": [],
       "found_in": "both",
@@ -1105,9 +1876,18 @@
       "ipa": "/ˈsɒl.ɪd/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "rắn, thể rắn",
-      "word_family": ["solidify (v)", "solid (n)"],
+      "word_family": [
+        "solid (n.)",
+        "solidly (adv.)",
+        "solidity (n.)",
+        "solidness (n.)",
+        "solidify (v.)",
+        "solidification (n.)"
+      ],
       "found_in": "passage",
       "context": "A seawater slurry, containing rock and other solid particles."
     },
@@ -1116,9 +1896,14 @@
       "ipa": "/ˈpɑː.tɪ.kəl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "hạt, phân tử nhỏ",
-      "word_family": [],
+      "word_family": [
+        "particulate (adj.)",
+        "particulate (n.)"
+      ],
       "found_in": "passage",
       "context": "A seawater slurry, containing rock and other solid particles."
     },
@@ -1127,9 +1912,20 @@
       "ipa": "/trænsˈfɜːr/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure", "Technology & Innovation"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "chuyển sang, vận chuyển sang",
-      "word_family": ["transfer (n)"],
+      "word_family": [
+        "transfer (n.)",
+        "transferable (adj.)",
+        "nontransferable (adj.)",
+        "transferability (n.)",
+        "transference (n.)",
+        "transferee (n.)",
+        "transferor (n.)"
+      ],
       "found_in": "passage",
       "context": "The slurry is then \"de-watered\" and transferred to another vessel for shipping."
     },
@@ -1138,7 +1934,9 @@
       "ipa": "/ˈves.əl/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "tàu thuyền lớn",
       "word_family": [],
       "found_in": "passage",
@@ -1149,9 +1947,16 @@
       "ipa": "/ˈʃɪp.ɪŋ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure", "Business & Economy"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy"
+      ],
       "meaning_vi": "việc vận tải biển, giao hàng bằng đường biển",
-      "word_family": ["ship (n/v)", "shipment (n)"],
+      "word_family": [
+        "ship (n./v.)",
+        "shipment (n.)",
+        "shipper (n.)"
+      ],
       "found_in": "passage",
       "context": "Transferred to another vessel for shipping."
     },
@@ -1160,9 +1965,18 @@
       "ipa": "/ɪkˈstrækt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Science & Space"],
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
       "meaning_vi": "tách ra, chiết xuất, khai thác",
-      "word_family": ["extraction (n)", "extract (n)"],
+      "word_family": [
+        "extract (n.)",
+        "extraction (n.)",
+        "extractor (n.)",
+        "extractive (adj.)",
+        "extractable (adj.)"
+      ],
       "found_in": "both",
       "context": "Extracted seawater is pumped back down and discharged close to the sea floor."
     },
@@ -1171,9 +1985,16 @@
       "ipa": "/pʌmp/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "bơm",
-      "word_family": ["pump (n)"],
+      "word_family": [
+        "pump (n.)",
+        "pumper (n.)",
+        "pumping (n.)",
+        "pumping (adj.)"
+      ],
       "found_in": "passage",
       "context": "Extracted seawater is pumped back down and discharged close to the sea floor."
     },
@@ -1182,9 +2003,22 @@
       "ipa": "/dɪsˈtʃɑːdʒ/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Technology & Innovation"],
+      "topics": [
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "xả thải, thải ra",
-      "word_family": ["discharge (n)"],
+      "word_family": [
+        "discharge (n.)",
+        "charge (n.)",
+        "charge (v.)",
+        "chargeable (adj.)",
+        "charger (n.)",
+        "recharge (v.)",
+        "recharge (n.)",
+        "rechargeable (adj.)",
+        "uncharged (adj.)"
+      ],
       "found_in": "passage",
       "context": "Extracted seawater is pumped back down and discharged close to the sea floor."
     },
@@ -1193,9 +2027,16 @@
       "ipa": "/ɪnˌvaɪ.rənˈmen.təl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "thuộc về môi trường",
-      "word_family": ["environment (n)", "environmentally (adv)", "environmentalist (n)"],
+      "word_family": [
+        "environment (n.)",
+        "environmentally (adv.)",
+        "environmentalism (n.)",
+        "environmentalist (n.)"
+      ],
       "found_in": "passage",
       "context": "Environmental and legal groups have urged caution."
     },
@@ -1204,9 +2045,27 @@
       "ipa": "/ˈliː.ɡəl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Law, Crime & Governance"],
+      "topics": [
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "thuộc về pháp lý, pháp luật",
-      "word_family": ["legally (adv)", "illegal (adj)"],
+      "word_family": [
+        "legality (n.)",
+        "legally (adv.)",
+        "legalize (v.)",
+        "legalise (v.)",
+        "legalization (n.)",
+        "legalisation (n.)",
+        "legalism (n.)",
+        "legalistic (adj.)",
+        "legalistically (adv.)",
+        "illegal (adj.)",
+        "illegally (adv.)",
+        "illegality (n.)",
+        "paralegal (n.)",
+        "paralegal (adj.)",
+        "extralegal (adj.)"
+      ],
       "found_in": "passage",
       "context": "Environmental and legal groups have urged caution."
     },
@@ -1215,9 +2074,22 @@
       "ipa": "/ˈkɔː.ʃən/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Law, Crime & Governance", "Environment & Nature"],
+      "topics": [
+        "Law, Crime & Governance",
+        "Environment & Nature"
+      ],
       "meaning_vi": "sự thận trọng, cảnh giác",
-      "word_family": ["cautious (adj)", "cautiously (adv)", "caution (v)"],
+      "word_family": [
+        "caution (v.)",
+        "cautious (adj.)",
+        "cautiously (adv.)",
+        "cautiousness (n.)",
+        "cautionary (adj.)",
+        "precaution (n.)",
+        "precautionary (adj.)",
+        "incautious (adj.)",
+        "incautiously (adv.)"
+      ],
       "found_in": "both",
       "context": "But environmental and legal groups have urged caution."
     },
@@ -1226,9 +2098,16 @@
       "ipa": "/pəˈten.ʃəl.i/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "có khả năng, tiềm ẩn",
-      "word_family": ["potential (n/adj)"],
+      "word_family": [
+        "potential (adj.)",
+        "potential (n.)",
+        "potentiality (n.)"
+      ],
       "found_in": "passage",
       "context": "Arguing there are potentially massive and unknown ramifications for the environment."
     },
@@ -1237,9 +2116,18 @@
       "ipa": "/ˈmæs.ɪv/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Society & Demographics"],
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
       "meaning_vi": "to lớn, nghiêm trọng, khổng lồ",
-      "word_family": ["massively (adv)"],
+      "word_family": [
+        "mass (n.)",
+        "mass (adj.)",
+        "mass (v.)",
+        "massively (adv.)",
+        "massiveness (n.)"
+      ],
       "found_in": "passage",
       "context": "There are potentially massive and unknown ramifications for the environment."
     },
@@ -1248,9 +2136,14 @@
       "ipa": "/ˌræm.ɪ.fɪˈkeɪ.ʃən/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Law, Crime & Governance", "Environment & Nature"],
+      "topics": [
+        "Law, Crime & Governance",
+        "Environment & Nature"
+      ],
       "meaning_vi": "hệ lụy, hậu quả phức tạp (thường dùng số nhiều)",
-      "word_family": [],
+      "word_family": [
+        "ramify (v.)"
+      ],
       "found_in": "passage",
       "context": "There are potentially massive and unknown ramifications for the environment and for nearby communities."
     },
@@ -1259,9 +2152,20 @@
       "ipa": "/ˌnɪəˈbaɪ/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Society & Demographics", "Urbanization & Architecture"],
+      "topics": [
+        "Society & Demographics",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "lân cận, ở gần đó",
-      "word_family": [],
+      "word_family": [
+        "nearby (adv.)",
+        "near (adj.)",
+        "near (adv.)",
+        "near (prep.)",
+        "near (v.)",
+        "nearly (adv.)",
+        "nearness (n.)"
+      ],
       "found_in": "passage",
       "context": "Ramifications for the environment and for nearby communities."
     },
@@ -1270,9 +2174,16 @@
       "ipa": "/kəˈmjuː.nə.ti/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "cộng đồng",
-      "word_family": [],
+      "word_family": [
+        "communal (adj.)",
+        "communally (adv.)",
+        "commune (n.)",
+        "commune (v.)"
+      ],
       "found_in": "passage",
       "context": "Ramifications for the environment and for nearby communities."
     },
@@ -1281,9 +2192,21 @@
       "ipa": "/ˈɡləʊ.bəl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Society & Demographics", "Environment & Nature"],
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
       "meaning_vi": "toàn cầu",
-      "word_family": ["globe (n)", "globally (adv)", "globalisation (n)"],
+      "word_family": [
+        "globe (n.)",
+        "globally (adv.)",
+        "globalize (v.)",
+        "globalise (v.)",
+        "globalization (n.)",
+        "globalisation (n.)",
+        "globalized (adj.)",
+        "globalised (adj.)"
+      ],
       "found_in": "passage",
       "context": "The global regulatory framework is not yet drafted."
     },
@@ -1292,9 +2215,19 @@
       "ipa": "/ˈreɡ.jə.lə.tər.i/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Law, Crime & Governance"],
+      "topics": [
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "thuộc về quy định, quản lý pháp lý",
-      "word_family": ["regulate (v)", "regulation (n)", "regulator (n)"],
+      "word_family": [
+        "regulate (v.)",
+        "regulated (adj.)",
+        "unregulated (adj.)",
+        "regulation (n.)",
+        "regulator (n.)",
+        "deregulate (v.)",
+        "deregulation (n.)"
+      ],
       "found_in": "passage",
       "context": "The global regulatory framework is not yet drafted."
     },
@@ -1303,9 +2236,16 @@
       "ipa": "/ˈfreɪm.wɜːk/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Law, Crime & Governance", "Business & Economy"],
+      "topics": [
+        "Law, Crime & Governance",
+        "Business & Economy"
+      ],
       "meaning_vi": "khuôn khổ, khung pháp lý",
-      "word_family": [],
+      "word_family": [
+        "frame (n.)",
+        "frame (v.)",
+        "framing (n.)"
+      ],
       "found_in": "passage",
       "context": "The global regulatory framework is not yet drafted."
     },
@@ -1314,9 +2254,19 @@
       "ipa": "/drɑːft/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Law, Crime & Governance"],
+      "topics": [
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "soạn thảo (văn bản, luật)",
-      "word_family": ["draft (n)"],
+      "word_family": [
+        "draft (n.)",
+        "drafter (n.)",
+        "draftsman (n.)",
+        "draftsmanship (n.)",
+        "drafty (adj.)",
+        "redraft (n.)",
+        "redraft (v.)"
+      ],
       "found_in": "passage",
       "context": "The global regulatory framework is not yet drafted."
     },
@@ -1325,7 +2275,9 @@
       "ipa": "/dɪˈspaɪt/",
       "pos": "prep",
       "cefr": "B1",
-      "topics": ["Culture, Art & Language"],
+      "topics": [
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "mặc dù, bất chấp",
       "word_family": [],
       "found_in": "passage",
@@ -1336,7 +2288,10 @@
       "ipa": "/əˈraɪz/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["History & Archaeology", "Society & Demographics"],
+      "topics": [
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
       "meaning_vi": "nảy sinh, xuất hiện",
       "word_family": [],
       "found_in": "passage",
@@ -1347,9 +2302,16 @@
       "ipa": "/ˈsen.tʃər.i/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["History & Archaeology"],
+      "topics": [
+        "History & Archaeology"
+      ],
       "meaning_vi": "thế kỷ",
-      "word_family": [],
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
       "found_in": "passage",
       "context": "Despite arising in the last half century."
     },
@@ -1358,9 +2320,15 @@
       "ipa": "/ˈfiː.tʃər/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "đặc điểm, nét đặc trưng",
-      "word_family": ["feature (v)"],
+      "word_family": [
+        "feature (v.)",
+        "featured (adj.)",
+        "featureless (adj.)"
+      ],
       "found_in": "passage",
       "context": "Shares many features with past resource scrambles."
     },
@@ -1369,9 +2337,18 @@
       "ipa": "/ˈskræm.bəl/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Business & Economy", "History & Archaeology"],
+      "topics": [
+        "Business & Economy",
+        "History & Archaeology"
+      ],
       "meaning_vi": "cuộc tranh giành, cuộc chạy đua hỗn loạn (tài nguyên)",
-      "word_family": ["scramble (v)"],
+      "word_family": [
+        "scramble (v.)",
+        "scrambler (n.)",
+        "scrambled (adj.)",
+        "unscramble (v.)",
+        "unscrambled (adj.)"
+      ],
       "found_in": "passage",
       "context": "Shares many features with past resource scrambles."
     },
@@ -1380,9 +2357,19 @@
       "ipa": "/ˌdɪs.rɪˈɡɑːd/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Society & Demographics", "Law, Crime & Governance"],
+      "topics": [
+        "Society & Demographics",
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "sự coi thường, phớt lờ",
-      "word_family": ["disregard (v)"],
+      "word_family": [
+        "disregard (v.)",
+        "regard (v.)",
+        "regard (n.)",
+        "regarding (prep.)",
+        "regardless (adj.)",
+        "regardless (adv.)"
+      ],
       "found_in": "passage",
       "context": "Including a general disregard for environmental and social impacts."
     },
@@ -1391,9 +2378,16 @@
       "ipa": "/ˈɪm.pækt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Society & Demographics"],
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
       "meaning_vi": "tác động, ảnh hưởng",
-      "word_family": ["impact (v)", "impactful (adj)"],
+      "word_family": [
+        "impact (v.)",
+        "impacted (adj.)",
+        "impactful (adj.)"
+      ],
       "found_in": "both",
       "context": "Including a general disregard for environmental and social impacts."
     },
@@ -1402,9 +2396,18 @@
       "ipa": "/ˌmɑː.dʒɪ.nə.laɪˈzeɪ.ʃən/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Society & Demographics", "Law, Crime & Governance"],
+      "topics": [
+        "Society & Demographics",
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "sự gạt ra bên lề xã hội",
-      "word_family": ["marginalise (v)", "marginal (adj)"],
+      "word_family": [
+        "margin (n.)",
+        "marginal (adj.)",
+        "marginally (adv.)",
+        "marginalise (v.)",
+        "marginalised (adj.)"
+      ],
       "found_in": "passage",
       "context": "And the marginalisation of indigenous peoples and their rights."
     },
@@ -1413,9 +2416,16 @@
       "ipa": "/ɪnˈdɪdʒ.ɪ.nəs/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Society & Demographics", "Culture, Art & Language"],
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "bản địa",
-      "word_family": [],
+      "word_family": [
+        "indigenously (adv.)",
+        "indigenousness (n.)",
+        "indigeneity (n.)"
+      ],
       "found_in": "passage",
       "context": "The marginalisation of indigenous peoples and their rights."
     },
@@ -1424,9 +2434,23 @@
       "ipa": "/raɪt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Law, Crime & Governance", "Society & Demographics"],
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics"
+      ],
       "meaning_vi": "quyền lợi, quyền con người",
-      "word_family": [],
+      "word_family": [
+        "right (adj.)",
+        "right (adv.)",
+        "right (v.)",
+        "rightful (adj.)",
+        "rightfully (adv.)",
+        "rightly (adv.)",
+        "rightness (n.)",
+        "righteous (adj.)",
+        "righteously (adv.)",
+        "righteousness (n.)"
+      ],
       "found_in": "passage",
       "context": "The marginalisation of indigenous peoples and their rights."
     },
@@ -1435,9 +2459,20 @@
       "ipa": "/ˈɔː.θər/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Education & Learning"],
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ],
       "meaning_vi": "tác giả",
-      "word_family": ["authorship (n)"],
+      "word_family": [
+        "author (v.)",
+        "authorial (adj.)",
+        "authorship (n.)",
+        "co-author (n.)",
+        "co-author (v.)",
+        "coauthor (n.)",
+        "coauthor (v.)"
+      ],
       "found_in": "passage",
       "context": "The authors say that knowledge of the deep seabed remains extremely limited."
     },
@@ -1446,7 +2481,10 @@
       "ipa": "/ˈsiː.bed/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "đáy biển",
       "word_family": [],
       "found_in": "both",
@@ -1457,9 +2495,15 @@
       "ipa": "/rɪˈmeɪn/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "vẫn còn, duy trì ở trạng thái",
-      "word_family": ["remaining (adj)", "remains (n)"],
+      "word_family": [
+        "remainder (n.)",
+        "remaining (adj.)",
+        "remains (n.)"
+      ],
       "found_in": "passage",
       "context": "Knowledge of the deep seabed remains extremely limited."
     },
@@ -1468,9 +2512,18 @@
       "ipa": "/ɪkˈstriːm.li/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["Culture, Art & Language"],
+      "topics": [
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "cực kỳ, vô cùng",
-      "word_family": ["extreme (adj/n)"],
+      "word_family": [
+        "extreme (adj.)",
+        "extreme (n.)",
+        "extremism (n.)",
+        "extremist (n.)",
+        "extremist (adj.)",
+        "extremity (n.)"
+      ],
       "found_in": "passage",
       "context": "Knowledge of the deep seabed remains extremely limited."
     },
@@ -1479,9 +2532,22 @@
       "ipa": "/ˈlɪm.ɪ.tɪd/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space", "Business & Economy"],
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
       "meaning_vi": "hạn chế, có giới hạn",
-      "word_family": ["limit (n/v)", "limitation (n)"],
+      "word_family": [
+        "limit (n.)",
+        "limit (v.)",
+        "limitation (n.)",
+        "unlimited (adj.)",
+        "limitless (adj.)",
+        "limitlessly (adv.)",
+        "limitlessness (n.)",
+        "limiting (adj.)",
+        "limiter (n.)"
+      ],
       "found_in": "passage",
       "context": "Knowledge of the deep seabed remains extremely limited."
     },
@@ -1490,9 +2556,19 @@
       "ipa": "/mæp/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "lập bản đồ",
-      "word_family": ["map (n)", "mapping (n)"],
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
       "found_in": "passage",
       "context": "The surface of the Moon, Mars and even Venus have all been mapped and studied in much greater detail."
     },
@@ -1501,9 +2577,17 @@
       "ipa": "/rɪˈmɑːk/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "nhận xét, bình luận",
-      "word_family": ["remark (n)", "remarkable (adj)"],
+      "word_family": [
+        "remark (n.)",
+        "remarkable (adj.)",
+        "remarkably (adv.)",
+        "unremarkable (adj.)",
+        "unremarkably (adv.)"
+      ],
       "found_in": "passage",
       "context": "Leading marine scientists to commonly remark that, with respect to the deep sea, 'We don't yet know what we need to know'."
     },
@@ -1512,9 +2596,18 @@
       "ipa": "/ˌsaɪ.ənˈtɪf.ɪk/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "thuộc về khoa học",
-      "word_family": ["science (n)", "scientist (n)", "scientifically (adv)"],
+      "word_family": [
+        "science (n.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)",
+        "scientist (n.)"
+      ],
       "found_in": "passage",
       "context": "Scientific research has suggested the deep seabed and hydrothermal vents have crucial impacts."
     },
@@ -1523,9 +2616,18 @@
       "ipa": "/rɪˈsɜːtʃ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Education & Learning"],
+      "topics": [
+        "Science & Space",
+        "Education & Learning"
+      ],
       "meaning_vi": "nghiên cứu",
-      "word_family": ["research (v)", "researcher (n)"],
+      "word_family": [
+        "research (v.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
       "found_in": "passage",
       "context": "Scientific research - including a recent paper in Marine Policy journal - has suggested..."
     },
@@ -1534,9 +2636,15 @@
       "ipa": "/ˈriː.sənt/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "gần đây",
-      "word_family": ["recently (adv)"],
+      "word_family": [
+        "recently (adv.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
       "found_in": "passage",
       "context": "Including a recent paper in Marine Policy journal."
     },
@@ -1545,9 +2653,17 @@
       "ipa": "/ˈdʒɜː.nəl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Media & Communication"],
+      "topics": [
+        "Science & Space",
+        "Media & Communication"
+      ],
       "meaning_vi": "tạp chí chuyên ngành, tập san khoa học",
-      "word_family": ["journalism (n)", "journalist (n)"],
+      "word_family": [
+        "journalism (n.)",
+        "journalist (n.)",
+        "journalistic (adj.)",
+        "journalistically (adv.)"
+      ],
       "found_in": "passage",
       "context": "Including a recent paper in Marine Policy journal."
     },
@@ -1556,9 +2672,15 @@
       "ipa": "/ˌhaɪ.drəʊˈθɜː.məl/",
       "pos": "adj",
       "cefr": "C2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "thủy nhiệt (nước nóng sâu dưới lòng đất/biển)",
-      "word_family": [],
+      "word_family": [
+        "thermal (adj.)",
+        "thermally (adv.)"
+      ],
       "found_in": "passage",
       "context": "Hydrothermal vents, which are created when seawater meets volcanic magma."
     },
@@ -1567,9 +2689,19 @@
       "ipa": "/vent/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "miệng phun, lỗ thông (thủy nhiệt dưới đáy biển)",
-      "word_family": ["vent (v)", "ventilation (n)"],
+      "word_family": [
+        "vent (v.)",
+        "ventilate (v.)",
+        "ventilation (n.)",
+        "ventilator (n.)",
+        "ventilated (adj.)",
+        "unventilated (adj.)"
+      ],
       "found_in": "passage",
       "context": "The mineral-rich vents and their surrounds are also home to many well-known animals."
     },
@@ -1578,9 +2710,21 @@
       "ipa": "/vɒlˈkæn.ɪk/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "thuộc về núi lửa",
-      "word_family": ["volcano (n)"],
+      "word_family": [
+        "volcano (n.)",
+        "volcanism (n.)",
+        "volcanology (n.)",
+        "volcanologist (n.)",
+        "volcanological (adj.)",
+        "volcanically (adv.)",
+        "vulcanology (n.)",
+        "vulcanologist (n.)"
+      ],
       "found_in": "passage",
       "context": "Hydrothermal vents, which are created when seawater meets volcanic magma."
     },
@@ -1589,9 +2733,14 @@
       "ipa": "/ˈmæɡ.mə/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "macma (đá nóng chảy trong lòng đất)",
-      "word_family": [],
+      "word_family": [
+        "magmatic (adj.)"
+      ],
       "found_in": "passage",
       "context": "Created when seawater meets volcanic magma."
     },
@@ -1600,9 +2749,14 @@
       "ipa": "/ˈkruː.ʃəl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "cực kỳ quan trọng, thiết yếu",
-      "word_family": ["crucially (adv)"],
+      "word_family": [
+        "crucially (adv.)"
+      ],
       "found_in": "passage",
       "context": "Have crucial impacts upon biodiversity and the global climate."
     },
@@ -1611,9 +2765,16 @@
       "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "đa dạng sinh học",
-      "word_family": [],
+      "word_family": [
+        "biodiverse (adj.)",
+        "diverse (adj.)",
+        "diversity (n.)"
+      ],
       "found_in": "passage",
       "context": "Have crucial impacts upon biodiversity and the global climate."
     },
@@ -1622,9 +2783,24 @@
       "ipa": "/ˈklaɪ.mət/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "khí hậu",
-      "word_family": ["climatic (adj)"],
+      "word_family": [
+        "climatic (adj.)",
+        "climatically (adv.)",
+        "climatology (n.)",
+        "climatologist (n.)",
+        "climatological (adj.)",
+        "acclimate (v.)",
+        "acclimatize (v.)",
+        "acclimatise (v.)",
+        "acclimatization (n.)",
+        "acclimatisation (n.)",
+        "microclimate (n.)",
+        "clime (n.)"
+      ],
       "found_in": "passage",
       "context": "Have crucial impacts upon biodiversity and the global climate."
     },
@@ -1633,9 +2809,16 @@
       "ipa": "/ˌmɪn.ər.əlˈrɪtʃ/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "giàu khoáng chất",
-      "word_family": ["mineral (n)"],
+      "word_family": [
+        "mineral (n.)",
+        "mineral (adj.)",
+        "rich (adj.)"
+      ],
       "found_in": "passage",
       "context": "The mineral-rich vents and their surrounds are also home to many well-known animals."
     },
@@ -1644,9 +2827,15 @@
       "ipa": "/səˈraʊndz/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "khu vực xung quanh, vùng lân cận",
-      "word_family": ["surround (v)", "surrounding (adj)", "surroundings (n)"],
+      "word_family": [
+        "surround (v.)",
+        "surrounding (adj.)",
+        "surroundings (n.)"
+      ],
       "found_in": "passage",
       "context": "The mineral-rich vents and their surrounds are also home to many well-known animals."
     },
@@ -1655,9 +2844,14 @@
       "ipa": "/krʌsˈteɪ.ʃən/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "động vật giáp xác (tôm, cua...)",
-      "word_family": [],
+      "word_family": [
+        "crustacean (adj.)"
+      ],
       "found_in": "passage",
       "context": "Home to many well-known animals including crustaceans, tubeworms, clams, slugs, anemones and fish."
     },
@@ -1666,7 +2860,10 @@
       "ipa": "/ˈtjuːb.wɜːm/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "giun ống (sinh vật sống gần miệng phun thủy nhiệt)",
       "word_family": [],
       "found_in": "passage",
@@ -1677,7 +2874,10 @@
       "ipa": "/klæm/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Agriculture & Food"],
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
       "meaning_vi": "con ngao, con nghêu",
       "word_family": [],
       "found_in": "passage",
@@ -1688,9 +2888,17 @@
       "ipa": "/slʌɡ/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "sên biển, động vật thân mềm không vỏ",
-      "word_family": [],
+      "word_family": [
+        "slug (v.)",
+        "slugger (n.)",
+        "sluggish (adj.)",
+        "sluggishly (adv.)",
+        "sluggishness (n.)"
+      ],
       "found_in": "passage",
       "context": "Including crustaceans, tubeworms, clams, slugs, anemones and fish."
     },
@@ -1699,7 +2907,10 @@
       "ipa": "/əˈnem.ə.ni/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "hải quỳ",
       "word_family": [],
       "found_in": "passage",
@@ -1710,9 +2921,16 @@
       "ipa": "/ɪnˈkriː.sɪŋ.li/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "ngày càng",
-      "word_family": ["increase (v/n)", "increasing (adj)"],
+      "word_family": [
+        "increase (v.)",
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)"
+      ],
       "found_in": "passage",
       "context": "It is becoming increasingly clear that deep-sea mining poses a grave threat."
     },
@@ -1721,9 +2939,18 @@
       "ipa": "/pəʊz/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Society & Demographics"],
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
       "meaning_vi": "đặt ra, gây ra (mối đe dọa/vấn đề)",
-      "word_family": [],
+      "word_family": [
+        "pose (n.)",
+        "poser (n.)",
+        "poseur (n.)",
+        "posed (adj.)",
+        "unposed (adj.)"
+      ],
       "found_in": "passage",
       "context": "Deep-sea mining poses a grave threat to these vital seabed functions."
     },
@@ -1732,9 +2959,19 @@
       "ipa": "/ɡreɪv/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Law, Crime & Governance"],
+      "topics": [
+        "Environment & Nature",
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "nghiêm trọng, trầm trọng",
-      "word_family": ["gravely (adv)", "gravity (n)"],
+      "word_family": [
+        "grave (n.)",
+        "gravely (adv.)",
+        "graveness (n.)",
+        "gravity (n.)",
+        "gravestone (n.)",
+        "graveyard (n.)"
+      ],
       "found_in": "passage",
       "context": "Deep-sea mining poses a grave threat to these vital seabed functions."
     },
@@ -1743,9 +2980,18 @@
       "ipa": "/θret/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Law, Crime & Governance"],
+      "topics": [
+        "Environment & Nature",
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "mối đe dọa",
-      "word_family": ["threaten (v)", "threatening (adj)"],
+      "word_family": [
+        "threaten (v.)",
+        "threatened (adj.)",
+        "threatening (adj.)",
+        "threateningly (adv.)",
+        "unthreatened (adj.)"
+      ],
       "found_in": "passage",
       "context": "Deep-sea mining poses a grave threat to these vital seabed functions."
     },
@@ -1754,9 +3000,23 @@
       "ipa": "/ˈvaɪ.təl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "sống còn, thiết yếu",
-      "word_family": ["vitally (adv)", "vitality (n)"],
+      "word_family": [
+        "vitality (n.)",
+        "vitally (adv.)",
+        "vitalise (v.)",
+        "vitalize (v.)",
+        "revitalise (v.)",
+        "revitalize (v.)",
+        "revitalisation (n.)",
+        "revitalization (n.)",
+        "devitalise (v.)",
+        "devitalize (v.)"
+      ],
       "found_in": "passage",
       "context": "Poses a grave threat to these vital seabed functions."
     },
@@ -1765,9 +3025,25 @@
       "ipa": "/ˈfʌŋk.ʃən/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "chức năng",
-      "word_family": ["function (v)", "functional (adj)"],
+      "word_family": [
+        "function (v.)",
+        "functional (adj.)",
+        "functionality (n.)",
+        "functionally (adv.)",
+        "functionary (n.)",
+        "functioning (n.)",
+        "functioning (adj.)",
+        "dysfunction (n.)",
+        "dysfunctional (adj.)",
+        "malfunction (n.)",
+        "malfunction (v.)",
+        "nonfunctional (adj.)"
+      ],
       "found_in": "passage",
       "context": "Poses a grave threat to these vital seabed functions."
     },
@@ -1776,9 +3052,15 @@
       "ipa": "/ˈsed.ɪ.mənt/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "trầm tích, cặn lắng",
-      "word_family": ["sedimentary (adj)"],
+      "word_family": [
+        "sedimentary (adj.)",
+        "sedimentation (n.)"
+      ],
       "found_in": "passage",
       "context": "Extraction methods would produce large sediment plumes."
     },
@@ -1787,9 +3069,16 @@
       "ipa": "/pluːm/",
       "pos": "n",
       "cefr": "C2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "đám mây bụi/cặn lơ lửng (lan tỏa trong nước hoặc không khí)",
-      "word_family": [],
+      "word_family": [
+        "plume (v.)",
+        "plumed (adj.)",
+        "plumage (n.)"
+      ],
       "found_in": "passage",
       "context": "Extraction methods would produce large sediment plumes."
     },
@@ -1798,9 +3087,21 @@
       "ipa": "/sɪɡˈnɪf.ɪ.kənt.li/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "một cách đáng kể",
-      "word_family": ["significant (adj)", "significance (n)"],
+      "word_family": [
+        "significance (n.)",
+        "significant (adj.)",
+        "insignificance (n.)",
+        "insignificant (adj.)",
+        "insignificantly (adv.)",
+        "signify (v.)",
+        "signification (n.)",
+        "sign (n.)",
+        "sign (v.)"
+      ],
       "found_in": "passage",
       "context": "Significantly disturbing seafloor environments."
     },
@@ -1809,9 +3110,17 @@
       "ipa": "/dɪˈstɜːb/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "làm xáo trộn, gây nhiễu loạn",
-      "word_family": ["disturbance (n)", "disturbing (adj)"],
+      "word_family": [
+        "disturbance (n.)",
+        "disturbed (adj.)",
+        "disturbing (adj.)",
+        "disturbingly (adv.)",
+        "undisturbed (adj.)"
+      ],
       "found_in": "passage",
       "context": "Significantly disturbing seafloor environments."
     },
@@ -1820,7 +3129,10 @@
       "ipa": "/ˈsiː.flɔːr/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "đáy biển, nền đáy đại dương",
       "word_family": [],
       "found_in": "passage",
@@ -1831,9 +3143,16 @@
       "ipa": "/ˌəʊ.ʃənˈɒɡ.rə.fi/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "hải dương học",
-      "word_family": ["oceanographer (n)", "oceanographic (adj)"],
+      "word_family": [
+        "ocean (n.)",
+        "oceanic (adj.)",
+        "oceanographer (n.)",
+        "oceanographic (adj.)"
+      ],
       "found_in": "passage",
       "context": "Says Dr Jon Copley of the National Oceanography Centre, Southampton."
     },
@@ -1842,9 +3161,25 @@
       "ipa": "/ˈɒk.jʊ.paɪ/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "chiếm (diện tích, không gian)",
-      "word_family": ["occupation (n)"],
+      "word_family": [
+        "occupancy (n.)",
+        "occupant (n.)",
+        "occupier (n.)",
+        "occupation (n.)",
+        "occupational (adj.)",
+        "occupationally (adv.)",
+        "occupied (adj.)",
+        "unoccupied (adj.)",
+        "reoccupy (v.)",
+        "preoccupy (v.)",
+        "preoccupied (adj.)",
+        "preoccupation (n.)"
+      ],
       "found_in": "passage",
       "context": "The oceans occupy around 70% of the planet and are relatively unexplored."
     },
@@ -1853,9 +3188,21 @@
       "ipa": "/ˈrel.ə.tɪv.li/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "tương đối",
-      "word_family": ["relative (adj)"],
+      "word_family": [
+        "relate (v.)",
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relativity (n.)"
+      ],
       "found_in": "passage",
       "context": "The oceans occupy around 70% of the planet and are relatively unexplored."
     },
@@ -1864,9 +3211,18 @@
       "ipa": "/ˌʌn.ɪkˈsplɔːd/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "chưa được khám phá, chưa được thăm dò",
-      "word_family": ["explore (v)", "exploration (n)"],
+      "word_family": [
+        "explore (v.)",
+        "exploration (n.)",
+        "exploratory (adj.)",
+        "explorer (n.)",
+        "explored (adj.)"
+      ],
       "found_in": "passage",
       "context": "The oceans occupy around 70% of the planet and are relatively unexplored."
     },
@@ -1875,9 +3231,22 @@
       "ipa": "/ɪɡˈzek.jʊ.tɪv/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Work & Career"],
+      "topics": [
+        "Business & Economy",
+        "Work & Career"
+      ],
       "meaning_vi": "giám đốc điều hành, người quản lý cấp cao",
-      "word_family": ["execute (v)", "executive (adj)"],
+      "word_family": [
+        "executive (adj.)",
+        "execute (v.)",
+        "execution (n.)",
+        "executioner (n.)",
+        "non-executive (adj.)",
+        "non-executive (n.)",
+        "executable (adj.)",
+        "executable (n.)",
+        "executor (n.)"
+      ],
       "found_in": "passage",
       "context": "Says Mike Johnston, chief executive of Nautilus, a Canadian underwater exploration company."
     },
@@ -1886,9 +3255,18 @@
       "ipa": "/ˌʌn.dəˈwɔː.tər/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "dưới nước, dưới lòng biển",
-      "word_family": [],
+      "word_family": [
+        "underwater (adv.)",
+        "water (n./v.)",
+        "watery (adj.)",
+        "waterless (adj.)",
+        "waterproof (adj.)"
+      ],
       "found_in": "both",
       "context": "A Canadian underwater exploration company."
     },
@@ -1897,9 +3275,16 @@
       "ipa": "/ʌnˈtæpt/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Business & Economy", "Environment & Nature"],
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature"
+      ],
       "meaning_vi": "chưa được khai thác (tiềm năng/tài nguyên)",
-      "word_family": ["tap (v)"],
+      "word_family": [
+        "tap (v.)",
+        "tap (n.)",
+        "tapped (adj.)"
+      ],
       "found_in": "passage",
       "context": "It makes sense to explore this untapped potential in an environmentally sustainable way."
     },
@@ -1908,9 +3293,16 @@
       "ipa": "/ɪnˌvaɪ.rənˈmen.təl.i/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "về mặt môi trường",
-      "word_family": ["environment (n)", "environmental (adj)"],
+      "word_family": [
+        "environment (n.)",
+        "environmental (adj.)",
+        "environmentalism (n.)",
+        "environmentalist (n.)"
+      ],
       "found_in": "passage",
       "context": "Explore this untapped potential in an environmentally sustainable way."
     },
@@ -1919,9 +3311,20 @@
       "ipa": "/səˈsteɪ.nə.bəl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Business & Economy"],
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy"
+      ],
       "meaning_vi": "bền vững",
-      "word_family": ["sustain (v)", "sustainability (n)", "unsustainable (adj)"],
+      "word_family": [
+        "sustain (v.)",
+        "sustainability (n.)",
+        "sustainably (adv.)",
+        "unsustainable (adj.)",
+        "unsustainably (adv.)",
+        "sustained (adj.)",
+        "sustenance (n.)"
+      ],
       "found_in": "passage",
       "context": "Explore this untapped potential in an environmentally sustainable way."
     },
@@ -1930,9 +3333,25 @@
       "ipa": "/kənˈtɪn.ju.ə.li/",
       "pos": "adv",
       "cefr": "C1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "liên tục, không ngừng",
-      "word_family": ["continual (adj)", "continue (v)"],
+      "word_family": [
+        "continual (adj.)",
+        "continue (v.)",
+        "continued (adj.)",
+        "continuing (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuous (adj.)",
+        "continuously (adv.)",
+        "continuum (n.)",
+        "discontinue (v.)",
+        "discontinuation (n.)",
+        "discontinuity (n.)",
+        "discontinuous (adj.)"
+      ],
       "found_in": "passage",
       "context": "Instead of continually looking at the fast depleting land resources of the planet."
     },
@@ -1941,9 +3360,16 @@
       "ipa": "/dɪˈpliːt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Business & Economy"],
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy"
+      ],
       "meaning_vi": "làm cạn kiệt, suy giảm",
-      "word_family": ["depletion (n)", "depleted (adj)"],
+      "word_family": [
+        "depleted (adj.)",
+        "undepleted (adj.)",
+        "depletion (n.)"
+      ],
       "found_in": "passage",
       "context": "Instead of continually looking at the fast depleting land resources of the planet."
     },
@@ -1952,9 +3378,33 @@
       "ipa": "/səˈsaɪ.ə.ti/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "xã hội",
-      "word_family": ["social (adj)", "societal (adj)"],
+      "word_family": [
+        "societal (adj.)",
+        "societally (adv.)",
+        "social (adj.)",
+        "social (n.)",
+        "socially (adv.)",
+        "socialize (v.)",
+        "socialise (v.)",
+        "socialization (n.)",
+        "socialisation (n.)",
+        "sociable (adj.)",
+        "sociability (n.)",
+        "unsociable (adj.)",
+        "unsocial (adj.)",
+        "antisocial (adj.)",
+        "asocial (adj.)",
+        "socialism (n.)",
+        "socialist (n.)",
+        "socialist (adj.)",
+        "sociology (n.)",
+        "sociologist (n.)",
+        "sociological (adj.)"
+      ],
       "found_in": "passage",
       "context": "To meet society's rising needs."
     },
@@ -1963,9 +3413,15 @@
       "ipa": "/ˈdʒaɪ.ənt/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "khổng lồ",
-      "word_family": ["giant (n)"],
+      "word_family": [
+        "giant (n.)",
+        "gigantic (adj.)",
+        "gigantically (adv.)"
+      ],
       "found_in": "passage",
       "context": "Those leading the global rush to place giant mining machines thousands of metres below the sea surface."
     },
@@ -1974,9 +3430,23 @@
       "ipa": "/ˈkrɪt.ɪk/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Media & Communication", "Society & Demographics"],
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
       "meaning_vi": "người chỉ trích, nhà phê bình",
-      "word_family": ["criticise (v)", "criticism (n)", "critical (adj)"],
+      "word_family": [
+        "critical (adj.)",
+        "critically (adv.)",
+        "criticality (n.)",
+        "uncritical (adj.)",
+        "uncritically (adv.)",
+        "criticism (n.)",
+        "criticize (v.)",
+        "criticise (v.)",
+        "critique (n.)",
+        "critique (v.)"
+      ],
       "found_in": "passage",
       "context": "But critics say exotic and little-known ecosystems in the deep oceans could be destroyed."
     },
@@ -1985,9 +3455,17 @@
       "ipa": "/ɪɡˈzɒt.ɪk/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Travel, Leisure & Sports"],
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "kỳ lạ, độc đáo, ngoại lai",
-      "word_family": [],
+      "word_family": [
+        "exotic (n.)",
+        "exotically (adv.)",
+        "exoticism (n.)",
+        "exoticize (v.)"
+      ],
       "found_in": "passage",
       "context": "Critics say exotic and little-known ecosystems in the deep oceans could be destroyed."
     },
@@ -1996,7 +3474,10 @@
       "ipa": "/ˌlɪt.əlˈnəʊn/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "ít được biết đến",
       "word_family": [],
       "found_in": "passage",
@@ -2007,7 +3488,10 @@
       "ipa": "/ˈiː.kəʊˌsɪs.təm/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "hệ sinh thái",
       "word_family": [],
       "found_in": "passage",
@@ -2018,9 +3502,19 @@
       "ipa": "/dɪˈstrɔɪ/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "phá hủy, tàn phá",
-      "word_family": ["destruction (n)", "destructive (adj)"],
+      "word_family": [
+        "destroyer (n.)",
+        "destruction (n.)",
+        "destructive (adj.)",
+        "destructively (adv.)",
+        "destructiveness (n.)",
+        "indestructible (adj.)",
+        "indestructibility (n.)"
+      ],
       "found_in": "passage",
       "context": "Exotic and little-known ecosystems in the deep oceans could be destroyed and must be protected."
     },
@@ -2029,9 +3523,23 @@
       "ipa": "/prəˈtekt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Law, Crime & Governance"],
+      "topics": [
+        "Environment & Nature",
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "bảo vệ",
-      "word_family": ["protection (n)", "protective (adj)"],
+      "word_family": [
+        "protected (adj.)",
+        "unprotected (adj.)",
+        "protection (n.)",
+        "protectionism (n.)",
+        "protectionist (n.)",
+        "protectionist (adj.)",
+        "protective (adj.)",
+        "protectively (adv.)",
+        "protectiveness (n.)",
+        "protector (n.)"
+      ],
       "found_in": "passage",
       "context": "Active vents must be off-limits for mining to protect the new knowledge and biotechnology spin-offs."
     },
@@ -2040,9 +3548,14 @@
       "ipa": "/əˈsɒlt/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Law, Crime & Governance"],
+      "topics": [
+        "Environment & Nature",
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "cuộc tấn công, sự tàn phá dữ dội",
-      "word_family": ["assault (v)"],
+      "word_family": [
+        "assault (v.)"
+      ],
       "found_in": "passage",
       "context": "Mining will be the greatest assault on deep-sea ecosystems ever inflicted by humans."
     },
@@ -2051,9 +3564,14 @@
       "ipa": "/ɪnˈflɪkt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Law, Crime & Governance"],
+      "topics": [
+        "Environment & Nature",
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "gây ra (tổn hại, đau đớn)",
-      "word_family": ["infliction (n)"],
+      "word_family": [
+        "infliction (n.)"
+      ],
       "found_in": "passage",
       "context": "The greatest assault on deep-sea ecosystems ever inflicted by humans."
     },
@@ -2062,9 +3580,19 @@
       "ipa": "/ˈek.spɜːt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Work & Career", "Science & Space"],
+      "topics": [
+        "Work & Career",
+        "Science & Space"
+      ],
       "meaning_vi": "chuyên gia",
-      "word_family": ["expertise (n)", "expert (adj)"],
+      "word_family": [
+        "expert (adj.)",
+        "expertise (n.)",
+        "expertly (adv.)",
+        "expertness (n.)",
+        "inexpert (adj.)",
+        "inexpertly (adv.)"
+      ],
       "found_in": "both",
       "context": "According to hydrothermal vent expert Verena Tunnicliffe."
     },
@@ -2073,9 +3601,33 @@
       "ipa": "/ˈæk.tɪv/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "đang hoạt động",
-      "word_family": ["activity (n)", "actively (adv)"],
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "activity (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
       "found_in": "passage",
       "context": "She argues that active vents must be off-limits for mining."
     },
@@ -2084,7 +3636,10 @@
       "ipa": "/ˌɒfˈlɪm.ɪts/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Law, Crime & Governance", "Environment & Nature"],
+      "topics": [
+        "Law, Crime & Governance",
+        "Environment & Nature"
+      ],
       "meaning_vi": "bị cấm xâm phạm, ngoài vùng được phép",
       "word_family": [],
       "found_in": "passage",
@@ -2095,9 +3650,15 @@
       "ipa": "/ˌbaɪ.əʊ.tekˈnɒl.ə.dʒi/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Technology & Innovation", "Science & Space"],
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
       "meaning_vi": "công nghệ sinh học",
-      "word_family": ["biotechnological (adj)"],
+      "word_family": [
+        "biotechnological (adj.)",
+        "biotechnologist (n.)"
+      ],
       "found_in": "passage",
       "context": "To protect the new knowledge and biotechnology spin-offs they can deliver."
     },
@@ -2106,9 +3667,16 @@
       "ipa": "/ˈspɪn.ɒf/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Technology & Innovation", "Business & Economy"],
+      "topics": [
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
       "meaning_vi": "sản phẩm phụ, ứng dụng phái sinh có giá trị",
-      "word_family": [],
+      "word_family": [
+        "spin-off (adj.)",
+        "spin (n.)",
+        "spin (v.)"
+      ],
       "found_in": "passage",
       "context": "To protect the new knowledge and biotechnology spin-offs they can deliver."
     },
@@ -2117,9 +3685,21 @@
       "ipa": "/dɪˈlɪv.ər/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Science & Space"],
+      "topics": [
+        "Business & Economy",
+        "Science & Space"
+      ],
       "meaning_vi": "mang lại, đem đến (kết quả/giá trị)",
-      "word_family": ["delivery (n)"],
+      "word_family": [
+        "deliverable (adj.)",
+        "deliverable (n.)",
+        "deliverance (n.)",
+        "deliverer (n.)",
+        "delivery (n.)",
+        "undelivered (adj.)",
+        "redeliver (v.)",
+        "redelivery (n.)"
+      ],
       "found_in": "passage",
       "context": "The new knowledge and biotechnology spin-offs they can deliver."
     },
@@ -2128,9 +3708,14 @@
       "ipa": "/strɪkt/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Law, Crime & Governance"],
+      "topics": [
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "nghiêm ngặt, chặt chẽ",
-      "word_family": ["strictly (adv)", "strictness (n)"],
+      "word_family": [
+        "strictly (adv.)",
+        "strictness (n.)"
+      ],
       "found_in": "passage",
       "context": "And that strict controls must be in place elsewhere."
     },
@@ -2139,9 +3724,22 @@
       "ipa": "/kənˈtrəʊl/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Law, Crime & Governance"],
+      "topics": [
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "biện pháp kiểm soát, quy định kiểm soát",
-      "word_family": ["control (v)", "controlled (adj)"],
+      "word_family": [
+        "control (v.)",
+        "controllable (adj.)",
+        "uncontrollable (adj.)",
+        "uncontrollably (adv.)",
+        "controlled (adj.)",
+        "uncontrolled (adj.)",
+        "controlling (adj.)",
+        "controller (n.)",
+        "self-control (n.)",
+        "self-controlled (adj.)"
+      ],
       "found_in": "passage",
       "context": "And that strict controls must be in place elsewhere."
     },
@@ -2150,9 +3748,20 @@
       "ipa": "/ˈref.ər.əns/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Media & Communication", "Education & Learning"],
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ],
       "meaning_vi": "sự đề cập, nhắc đến",
-      "word_family": ["refer (v)"],
+      "word_family": [
+        "reference (v.)",
+        "refer (v.)",
+        "referral (n.)",
+        "referee (n.)",
+        "referee (v.)",
+        "referent (n.)",
+        "referential (adj.)"
+      ],
       "found_in": "question",
       "context": "Reference to the rapidly increasing need for one raw material in the transport industry."
     },
@@ -2161,9 +3770,17 @@
       "ipa": "/ˈræp.ɪd.li/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Society & Demographics"],
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics"
+      ],
       "meaning_vi": "một cách nhanh chóng",
-      "word_family": ["rapid (adj)", "rapidity (n)"],
+      "word_family": [
+        "rapid (adj.)",
+        "rapidity (n.)",
+        "rapidness (n.)",
+        "rapids (n.)"
+      ],
       "found_in": "question",
       "context": "Reference to the rapidly increasing need for one raw material in the transport industry."
     },
@@ -2172,9 +3789,13 @@
       "ipa": "/rɔː/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "thô, chưa qua chế biến (nguyên liệu)",
-      "word_family": [],
+      "word_family": [
+        "rawness (n.)"
+      ],
       "found_in": "question",
       "context": "Reference to the rapidly increasing need for one raw material in the transport industry."
     },
@@ -2183,9 +3804,26 @@
       "ipa": "/ˈɪn.də.stri/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Transport & Infrastructure"],
+      "topics": [
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "ngành công nghiệp",
-      "word_family": ["industrial (adj)", "industrialise (v)"],
+      "word_family": [
+        "industrial (adj.)",
+        "industrialist (n.)",
+        "industrialism (n.)",
+        "industrialize (v.)",
+        "industrialise (v.)",
+        "industrialized (adj.)",
+        "industrialised (adj.)",
+        "industrialization (n.)",
+        "industrialisation (n.)",
+        "industrially (adv.)",
+        "industrious (adj.)",
+        "industriously (adv.)",
+        "industriousness (n.)"
+      ],
       "found_in": "question",
       "context": "One raw material in the transport industry."
     },
@@ -2194,9 +3832,18 @@
       "ipa": "/rʌf/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "ước chừng, sơ bộ, không chính xác tuyệt đối",
-      "word_family": ["roughly (adv)"],
+      "word_family": [
+        "rough (n.)",
+        "rough (v.)",
+        "rough (adv.)",
+        "roughly (adv.)",
+        "roughness (n.)",
+        "roughen (v.)"
+      ],
       "found_in": "question",
       "context": "A rough estimate of the area of the Earth covered by the oceans."
     },
@@ -2205,9 +3852,18 @@
       "ipa": "/pəˈtɪk.jʊ.lər/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "cụ thể, đặc biệt",
-      "word_family": ["particularly (adv)"],
+      "word_family": [
+        "particular (n.)",
+        "particulars (n.)",
+        "particularity (n.)",
+        "particularize (v.)",
+        "particularization (n.)",
+        "particularly (adv.)"
+      ],
       "found_in": "question",
       "context": "How a particular underwater habitat, where minerals and organisms co-exist, is formed."
     },
@@ -2216,9 +3872,19 @@
       "ipa": "/ˈɔː.ɡən.ɪ.zəm/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "sinh vật, cơ thể sống",
-      "word_family": ["organic (adj)"],
+      "word_family": [
+        "organ (n.)",
+        "organic (adj.)",
+        "organically (adv.)",
+        "inorganic (adj.)",
+        "inorganically (adv.)",
+        "microorganism (n.)"
+      ],
       "found_in": "question",
       "context": "How a particular underwater habitat, where minerals and organisms co-exist, is formed."
     },
@@ -2227,9 +3893,18 @@
       "ipa": "/ˌkəʊ.ɪɡˈzɪst/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Society & Demographics"],
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
       "meaning_vi": "cùng tồn tại, chung sống",
-      "word_family": ["co-existence (n)"],
+      "word_family": [
+        "co-existence (n.)",
+        "co-existent (adj.)",
+        "exist (v.)",
+        "existence (n.)",
+        "existent (adj.)"
+      ],
       "found_in": "question",
       "context": "Where minerals and organisms co-exist."
     },
@@ -2238,9 +3913,16 @@
       "ipa": "/ˈhev.ɪ.li/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Environment & Nature"],
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature"
+      ],
       "meaning_vi": "với mức độ lớn, dày đặc, nặng nề",
-      "word_family": ["heavy (adj)"],
+      "word_family": [
+        "heavy (adj.)",
+        "heavy (n.)",
+        "heaviness (n.)"
+      ],
       "found_in": "question",
       "context": "A move away from the exploration of heavily mined reserves on land is a good idea."
     },
@@ -2249,9 +3931,17 @@
       "ipa": "/ˈneɡ.ə.tɪv/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "tiêu cực",
-      "word_family": ["negatively (adv)", "negativity (n)"],
+      "word_family": [
+        "negative (n.)",
+        "negate (v.)",
+        "negation (n.)",
+        "negatively (adv.)",
+        "negativity (n.)"
+      ],
       "found_in": "question",
       "context": "The negative effects of undersea exploration on local areas and their inhabitants are being ignored."
     },
@@ -2260,9 +3950,15 @@
       "ipa": "/ˌʌn.dəˈsiː/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "dưới đáy biển, dưới lòng đại dương",
-      "word_family": [],
+      "word_family": [
+        "sea (n.)",
+        "undersea (adv.)"
+      ],
       "found_in": "question",
       "context": "The negative effects of undersea exploration on local areas and their inhabitants are being ignored."
     },
@@ -2271,9 +3967,23 @@
       "ipa": "/ɪnˈhæb.ɪ.tənt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Society & Demographics", "Environment & Nature"],
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
       "meaning_vi": "cư dân, sinh vật cư trú",
-      "word_family": ["inhabit (v)", "habitat (n)"],
+      "word_family": [
+        "inhabit (v.)",
+        "inhabited (adj.)",
+        "uninhabited (adj.)",
+        "inhabitable (adj.)",
+        "uninhabitable (adj.)",
+        "habitat (n.)",
+        "habitation (n.)",
+        "habitable (adj.)",
+        "cohabit (v.)",
+        "cohabitation (n.)"
+      ],
       "found_in": "question",
       "context": "The negative effects of undersea exploration on local areas and their inhabitants are being ignored."
     },
@@ -2282,9 +3992,15 @@
       "ipa": "/ɪɡˈnɔːr/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "phớt lờ, bỏ qua",
-      "word_family": ["ignorance (n)", "ignorant (adj)"],
+      "word_family": [
+        "ignorance (n.)",
+        "ignorant (adj.)",
+        "ignorantly (adv.)"
+      ],
       "found_in": "question",
       "context": "Local areas and their inhabitants are being ignored."
     },
@@ -2293,9 +4009,19 @@
       "ipa": "/ˌwɜːθˈwaɪl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Society & Demographics"],
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics"
+      ],
       "meaning_vi": "đáng giá, xứng đáng công sức",
-      "word_family": ["worth (adj/n)"],
+      "word_family": [
+        "worth (n.)",
+        "worth (adj.)",
+        "worthy (adj.)",
+        "unworthy (adj.)",
+        "worthless (adj.)",
+        "worthlessness (n.)"
+      ],
       "found_in": "question",
       "context": "There are more worthwhile things to extract from the sea than minerals."
     },
@@ -2304,9 +4030,19 @@
       "ipa": "/dɪˈstrʌk.tɪv/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "có tính phá hủy, tàn phá",
-      "word_family": ["destroy (v)", "destruction (n)"],
+      "word_family": [
+        "destroy (v.)",
+        "destroyer (n.)",
+        "destruction (n.)",
+        "destructively (adv.)",
+        "destructiveness (n.)",
+        "indestructible (adj.)",
+        "indestructibility (n.)"
+      ],
       "found_in": "question",
       "context": "No other form of human exploration will have such a destructive impact on marine life as deep-sea mining."
     },
@@ -2315,9 +4051,13 @@
       "ipa": "/bɪˈniːθ/",
       "pos": "prep",
       "cefr": "B2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "ở bên dưới",
-      "word_family": [],
+      "word_family": [
+        "beneath (adv.)"
+      ],
       "found_in": "question",
       "context": "More is known about outer space than about what lies beneath the oceans."
     },
@@ -2326,9 +4066,23 @@
       "ipa": "/əˈdæpt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Technology & Innovation"],
+      "topics": [
+        "Technology & Innovation"
+      ],
       "meaning_vi": "điều chỉnh, cải biến cho phù hợp",
-      "word_family": ["adaptation (n)", "adaptable (adj)"],
+      "word_family": [
+        "adaptability (n.)",
+        "adaptable (adj.)",
+        "adaptation (n.)",
+        "adapted (adj.)",
+        "adaptedness (n.)",
+        "adapter (n.)",
+        "adaptive (adj.)",
+        "adaptively (adv.)",
+        "unadapted (adj.)",
+        "maladaptive (adj.)",
+        "maladaptation (n.)"
+      ],
       "found_in": "question",
       "context": "The extraction is often done by adapting the machinery that has already been used to work on land."
     },
@@ -2337,9 +4091,17 @@
       "ipa": "/ˌek.skəˈveɪ.ʃən/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Technology & Innovation", "History & Archaeology"],
+      "topics": [
+        "Technology & Innovation",
+        "History & Archaeology"
+      ],
       "meaning_vi": "việc đào bới, khai quật, nạo vét",
-      "word_family": ["excavate (v)", "excavator (n)"],
+      "word_family": [
+        "excavate (v.)",
+        "excavator (n.)",
+        "excavated (adj.)",
+        "unexcavated (adj.)"
+      ],
       "found_in": "question",
       "context": "The method of excavation involves removing the seawater from the slurry."
     },
@@ -2348,9 +4110,18 @@
       "ipa": "/kənˈsɜːnd/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Society & Demographics", "Environment & Nature"],
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
       "meaning_vi": "lo ngại, quan ngại",
-      "word_family": ["concern (n/v)", "concerning (adj)"],
+      "word_family": [
+        "concern (n./v.)",
+        "concernedly (adv.)",
+        "unconcerned (adj.)",
+        "concerning (adj.)",
+        "concerning (prep.)"
+      ],
       "found_in": "question",
       "context": "However, concerned groups strongly believe that caution is necessary."
     },
@@ -2359,9 +4130,17 @@
       "ipa": "/ˈnes.ə.sər.i/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Law, Crime & Governance"],
+      "topics": [
+        "Law, Crime & Governance"
+      ],
       "meaning_vi": "cần thiết",
-      "word_family": ["necessarily (adv)", "necessity (n)"],
+      "word_family": [
+        "necessarily (adv.)",
+        "necessitate (v.)",
+        "necessity (n.)",
+        "unnecessary (adj.)",
+        "unnecessarily (adv.)"
+      ],
       "found_in": "question",
       "context": "Concerned groups strongly believe that caution is necessary."
     },
@@ -2370,9 +4149,20 @@
       "ipa": "/ˌʌn.aɪˈden.tɪ.faɪd/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Science & Space"],
+      "topics": [
+        "Science & Space"
+      ],
       "meaning_vi": "chưa được xác định, chưa nhận diện được",
-      "word_family": ["identify (v)", "identification (n)"],
+      "word_family": [
+        "identify (v.)",
+        "identifiable (adj.)",
+        "unidentifiable (adj.)",
+        "identification (n.)",
+        "identified (adj.)",
+        "identity (n.)",
+        "misidentify (v.)",
+        "misidentification (n.)"
+      ],
       "found_in": "question",
       "context": "Due to the possible number of unidentified consequences."
     },
@@ -2381,9 +4171,19 @@
       "ipa": "/ˈkɒn.sɪ.kwəns/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Society & Demographics"],
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
       "meaning_vi": "hậu quả, kết quả",
-      "word_family": ["consequently (adv)", "consequential (adj)"],
+      "word_family": [
+        "consequent (adj.)",
+        "consequently (adv.)",
+        "consequential (adj.)",
+        "consequentially (adv.)",
+        "inconsequential (adj.)",
+        "inconsequentially (adv.)"
+      ],
       "found_in": "question",
       "context": "Due to the possible number of unidentified consequences."
     }
@@ -2393,79 +4193,122 @@
       "question_num": "Q14",
       "in_question": "reference to the rapidly increasing need for one raw material in the transport industry",
       "in_passage": "demand for resources such as copper, aluminium, cobalt for electric car batteries and other metals to power technology and smartphones, is soaring.",
-      "topics": ["Business & Economy", "Transport & Infrastructure", "Technology & Innovation"]
+      "topics": [
+        "Business & Economy",
+        "Transport & Infrastructure",
+        "Technology & Innovation"
+      ]
     },
     {
       "question_num": "Q15",
       "in_question": "a rough estimate of the area of the Earth covered by the oceans",
       "in_passage": "The oceans occupy around 70% of the planet",
-      "topics": ["Environment & Nature", "Science & Space"]
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q16",
       "in_question": "how a particular underwater habitat, where minerals and organisms co-exist, is formed",
       "in_passage": "hydrothermal vents, which are created when seawater meets volcanic magma, have crucial impacts upon biodiversity and the global climate. The mineral-rich vents and their surrounds are also home to many well-known animals including crustaceans, tubeworms, clams, slugs, anemones and fish.",
-      "topics": ["Environment & Nature", "Science & Space"]
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q17",
       "in_question": "reference to the fact that the countries of the world have yet to agree on rules for the exploration of the seabed",
       "in_passage": "the global regulatory framework is not yet drafted.",
-      "topics": ["Law, Crime & Governance", "Environment & Nature"]
+      "topics": [
+        "Law, Crime & Governance",
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q18",
       "in_question": "A move away from the exploration of heavily mined reserves on land is a good idea (Mike Johnston)",
       "in_passage": "It makes sense to explore this untapped potential in an environmentally sustainable way, instead of continually looking at the fast depleting land resources of the planet to meet society's rising needs.",
-      "topics": ["Environment & Nature", "Business & Economy"]
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy"
+      ]
     },
     {
       "question_num": "Q19",
       "in_question": "The negative effects of undersea exploration on local areas and their inhabitants are being ignored (Julie Hunter, Julian Aguon and Pradeep Singh)",
       "in_passage": "including a general disregard for environmental and social impacts, and the marginalisation of indigenous peoples and their rights",
-      "topics": ["Environment & Nature", "Society & Demographics", "Law, Crime & Governance"]
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics",
+        "Law, Crime & Governance"
+      ]
     },
     {
       "question_num": "Q20",
       "in_question": "There are more worthwhile things to extract from the sea than minerals (Professor Mat Upton)",
       "in_passage": "\"We're looking at the bioactive potential of marine resources, to see if there are any more medicines or drugs down there before we destroy it for ever,\" says Upton, a medical microbiologist at the University of Plymouth. He is among many scientists urging a halt to deep-sea mining, asking for time to weigh up the pros and cons. \"In sustainability terms, this could be a better way of exploiting the economic potential of the deep sea,\" he argues.",
-      "topics": ["Health & Medicine", "Environment & Nature", "Science & Space"]
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q21",
       "in_question": "No other form of human exploration will have such a destructive impact on marine life as deep-sea mining (Verena Tunnicliffe)",
       "in_passage": "Mining will be the greatest assault on deep-sea ecosystems ever inflicted by humans,",
-      "topics": ["Environment & Nature", "Science & Space"]
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q22",
       "in_question": "More is known about outer space than about what lies beneath the oceans (Julie Hunter, Julian Aguon and Pradeep Singh)",
       "in_passage": "The authors say that knowledge of the deep seabed remains extremely limited. \"The surface of the Moon, Mars and even Venus have all been mapped and studied in much greater detail",
-      "topics": ["Science & Space", "Environment & Nature"]
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ]
     },
     {
       "question_num": "Q23",
       "in_question": "There is one marine life habitat where experts agree mining should not take place (Dr Jon Copley)",
       "in_passage": "\"On deep sea vents, scientists are clear,\" says Dr Jon Copley of the National Oceanography Centre, Southampton: \"we don't want mining on them.\"",
-      "topics": ["Environment & Nature", "Science & Space"]
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ]
     },
     {
       "question_num": "Q24",
       "in_question": "mineral resources lying under the sea may be superior to those found in the earth; removed without producing much waste",
       "in_passage": "They say that deep-sea mining could yield far superior ore to land mining with little, if any, waste.",
-      "topics": ["Business & Economy", "Environment & Nature", "Technology & Innovation"]
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ]
     },
     {
       "question_num": "Q25",
       "in_question": "The extraction is often done by adapting the machinery that has already been used to work on land",
       "in_passage": "most involve employing some form of converted machinery previously used in terrestrial mining to excavate materials from the sea floor",
-      "topics": ["Technology & Innovation", "Business & Economy"]
+      "topics": [
+        "Technology & Innovation",
+        "Business & Economy"
+      ]
     },
     {
       "question_num": "Q26",
       "in_question": "concerned groups strongly believe that caution is necessary due to the possible number of unidentified consequences",
       "in_passage": "But environmental and legal groups have urged caution, arguing there are potentially massive and unknown ramifications for the environment and for nearby communities",
-      "topics": ["Environment & Nature", "Law, Crime & Governance"]
+      "topics": [
+        "Environment & Nature",
+        "Law, Crime & Governance"
+      ]
     }
   ]
 }

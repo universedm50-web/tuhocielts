@@ -152,8 +152,13 @@
       ],
       "meaning_vi": "nhà ở, chỗ ở",
       "word_family": [
-        "house (n., v.)",
-        "household (n.)"
+        "house (n.)",
+        "house (v.)",
+        "household (n.)",
+        "household (adj.)",
+        "householder (n.)",
+        "rehouse (v.)",
+        "unhoused (adj.)"
       ],
       "found_in": "passage",
       "context": "you will hear a student talking to a housing officer about living with a homestay family."
@@ -169,7 +174,16 @@
       "meaning_vi": "nhân viên phụ trách, viên chức",
       "word_family": [
         "office (n.)",
-        "official (adj., n.)"
+        "official (adj.)",
+        "official (n.)",
+        "officially (adv.)",
+        "unofficial (adj.)",
+        "unofficially (adv.)",
+        "officialdom (n.)",
+        "officiate (v.)",
+        "officious (adj.)",
+        "officiously (adv.)",
+        "officiousness (n.)"
       ],
       "found_in": "passage",
       "context": "you will hear a student talking to a housing officer about living with a homestay family."
@@ -185,7 +199,11 @@
       "meaning_vi": "sự sắp xếp, thỏa thuận",
       "word_family": [
         "arrange (v.)",
-        "arranged (adj.)"
+        "arranged (adj.)",
+        "rearrange (v.)",
+        "rearrangement (n.)",
+        "prearrange (v.)",
+        "prearrangement (n.)"
       ],
       "found_in": "passage",
       "context": "Keiko's Homestay Arrangement"
@@ -200,6 +218,7 @@
       ],
       "meaning_vi": "dịp, trường hợp",
       "word_family": [
+        "occasion (v.)",
         "occasional (adj.)",
         "occasionally (adv.)"
       ],
@@ -216,9 +235,15 @@
       ],
       "meaning_vi": "liên quan đến",
       "word_family": [
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
         "relation (n.)",
         "relationship (n.)",
-        "related (adj.)"
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
       ],
       "found_in": "passage",
       "context": "On this occasion only, the conversation relating to this will be played first."
@@ -233,8 +258,9 @@
       ],
       "meaning_vi": "thông tin chi tiết",
       "word_family": [
+        "detail (v.)",
         "detailed (adj.)",
-        "detail (v.)"
+        "detailing (n.)"
       ],
       "found_in": "passage",
       "context": "OK, so let me get some details."
@@ -248,7 +274,9 @@
         "Society & Demographics"
       ],
       "meaning_vi": "họ (trong tên người)",
-      "word_family": [],
+      "word_family": [
+        "name (n./v.)"
+      ],
       "found_in": "both",
       "context": "The student's surname is Yuichini."
     },
@@ -262,7 +290,10 @@
       ],
       "meaning_vi": "bản ghi âm",
       "word_family": [
-        "record (v., n.)",
+        "record (n./v.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
         "recorder (n.)"
       ],
       "found_in": "passage",
@@ -278,7 +309,8 @@
       ],
       "meaning_vi": "nữ giới, phái nữ",
       "word_family": [
-        "female (n.)"
+        "female (n.)",
+        "femaleness (n.)"
       ],
       "found_in": "both",
       "context": "And you're female, and your nationality?"
@@ -294,7 +326,18 @@
       "meaning_vi": "quốc tịch",
       "word_family": [
         "nation (n.)",
-        "national (adj.)"
+        "national (adj.)",
+        "national (n.)",
+        "nationally (adv.)",
+        "nationalism (n.)",
+        "nationalist (n.)",
+        "nationalist (adj.)",
+        "nationalistic (adj.)",
+        "nationalize (v.)",
+        "nationalization (n.)",
+        "international (adj.)",
+        "internationally (adv.)",
+        "multinational (adj.)"
       ],
       "found_in": "both",
       "context": "And you're female, and your nationality?"
@@ -323,6 +366,7 @@
       ],
       "meaning_vi": "trường cao đẳng, ký túc xá đại học",
       "word_family": [
+        "collegian (n.)",
         "collegiate (adj.)"
       ],
       "found_in": "both",
@@ -338,8 +382,16 @@
       ],
       "meaning_vi": "hiện tại",
       "word_family": [
+        "present (n.)",
+        "present (v.)",
         "presence (n.)",
-        "presently (adv.)"
+        "presently (adv.)",
+        "presentable (adj.)",
+        "presentably (adv.)",
+        "unpresentable (adj.)",
+        "presentation (n.)",
+        "presentational (adj.)",
+        "presenter (n.)"
       ],
       "found_in": "question",
       "context": "Present address: Room 21C, Willow College"
@@ -354,9 +406,16 @@
       ],
       "meaning_vi": "độ dài, thời lượng",
       "word_family": [
-        "long (adj.)",
         "lengthen (v.)",
-        "lengthy (adj.)"
+        "lengthy (adj.)",
+        "lengthily (adv.)",
+        "lengthiness (n.)",
+        "lengthways (adv.)",
+        "lengthwise (adv.)",
+        "lengthwise (adj.)",
+        "long (adj.)",
+        "long (adv.)",
+        "longish (adj.)"
       ],
       "found_in": "question",
       "context": "Length of homestay: approx"
@@ -371,7 +430,8 @@
       ],
       "meaning_vi": "xấp xỉ, khoảng chừng",
       "word_family": [
-        "approximate (adj., v.)",
+        "approximate (adj.)",
+        "approximate (v.)",
         "approximation (n.)"
       ],
       "found_in": "question",
@@ -387,7 +447,11 @@
       ],
       "meaning_vi": "đăng ký nhập học, ghi danh",
       "word_family": [
-        "enrolment (n.)"
+        "enrolment (n.)",
+        "enroll (v.)",
+        "enrollment (n.)",
+        "enrolled (adj.)",
+        "enrollee (n.)"
       ],
       "found_in": "both",
       "context": "And what course are you enrolled in?"
@@ -402,8 +466,10 @@
       ],
       "meaning_vi": "nâng cao, trình độ cao",
       "word_family": [
-        "advance (v., n.)",
-        "advancement (n.)"
+        "advance (n.)",
+        "advance (v.)",
+        "advancement (n.)",
+        "advancing (adj.)"
       ],
       "found_in": "passage",
       "context": "Well, I've enrolled for 20 weeks in the advanced English studies, because I need help with my writing"
@@ -418,8 +484,13 @@
       ],
       "meaning_vi": "ngành học, chương trình học",
       "word_family": [
-        "study (v., n.)",
-        "student (n.)"
+        "study (n.)",
+        "study (v.)",
+        "student (n.)",
+        "studious (adj.)",
+        "studiously (adv.)",
+        "studiousness (n.)",
+        "studied (adj.)"
       ],
       "found_in": "passage",
       "context": "Well, I've enrolled for 20 weeks in the advanced English studies"
@@ -434,7 +505,13 @@
       ],
       "meaning_vi": "gần như, sắp sửa",
       "word_family": [
-        "near (adj., adv.)"
+        "near (adj.)",
+        "near (adv.)",
+        "near (prep.)",
+        "near (v.)",
+        "nearby (adj.)",
+        "nearby (adv.)",
+        "nearness (n.)"
       ],
       "found_in": "passage",
       "context": "and I'm nearly at the end of my first 5 week course."
@@ -451,7 +528,10 @@
       "word_family": [
         "prefer (v.)",
         "preferable (adj.)",
-        "preferential (adj.)"
+        "preferably (adv.)",
+        "preferential (adj.)",
+        "preferentially (adv.)",
+        "preferred (adj.)"
       ],
       "found_in": "both",
       "context": "Do you have any preference for a family with children or without children?"
@@ -467,7 +547,11 @@
       "meaning_vi": "thích hơn, ưu tiên hơn",
       "word_family": [
         "preference (n.)",
-        "preferable (adj.)"
+        "preferable (adj.)",
+        "preferably (adv.)",
+        "preferential (adj.)",
+        "preferentially (adv.)",
+        "preferred (adj.)"
       ],
       "found_in": "both",
       "context": "I prefer, I mean, I like young children, but I'd like to be with older people."
@@ -482,6 +566,7 @@
       ],
       "meaning_vi": "người lớn, người trưởng thành",
       "word_family": [
+        "adult (adj.)",
         "adulthood (n.)"
       ],
       "found_in": "passage",
@@ -498,7 +583,8 @@
       ],
       "meaning_vi": "bác sĩ thú y",
       "word_family": [
-        "veterinary (adj.)"
+        "veterinary (adj.)",
+        "vet (n.)"
       ],
       "found_in": "passage",
       "context": "I am a veterinarian, so that's fine."
@@ -514,7 +600,11 @@
       "meaning_vi": "sự phản đối, sự không đồng ý",
       "word_family": [
         "object (v.)",
-        "objectionable (adj.)"
+        "object (n.)",
+        "objectionable (adj.)",
+        "objectionably (adv.)",
+        "unobjectionable (adj.)",
+        "objector (n.)"
       ],
       "found_in": "question",
       "context": "no objection to"
@@ -530,8 +620,10 @@
       ],
       "meaning_vi": "người ăn chay",
       "word_family": [
+        "vegetarian (adj.)",
         "vegetarianism (n.)",
-        "vegetarian (adj.)"
+        "vegetable (n.)",
+        "vegetation (n.)"
       ],
       "found_in": "passage",
       "context": "Are you a vegetarian, or do you have any special food requirements?"
@@ -576,7 +668,12 @@
       ],
       "meaning_vi": "đặc biệt là, nhất là",
       "word_family": [
-        "particular (adj.)"
+        "particular (adj.)",
+        "particular (n.)",
+        "particulars (n.)",
+        "particularity (n.)",
+        "particularize (v.)",
+        "particularization (n.)"
       ],
       "found_in": "question",
       "context": "What does the student particularly like to eat?"
@@ -619,8 +716,18 @@
       ],
       "meaning_vi": "vị trí, địa điểm",
       "word_family": [
+        "locational (adj.)",
         "locate (v.)",
-        "local (adj.)"
+        "located (adj.)",
+        "unlocated (adj.)",
+        "locator (n.)",
+        "relocate (v.)",
+        "relocation (n.)",
+        "local (adj.)",
+        "local (n.)",
+        "locale (n.)",
+        "locality (n.)",
+        "locally (adv.)"
       ],
       "found_in": "passage",
       "context": "Name, age, uh, now the location."
@@ -635,9 +742,15 @@
       ],
       "meaning_vi": "quen thuộc, am hiểu",
       "word_family": [
+        "familiar (n.)",
         "familiarity (n.)",
         "familiarize (v.)",
-        "unfamiliar (adj.)"
+        "familiarise (v.)",
+        "familiarization (n.)",
+        "familiarisation (n.)",
+        "familiarly (adv.)",
+        "unfamiliar (adj.)",
+        "unfamiliarity (n.)"
       ],
       "found_in": "passage",
       "context": "Are you familiar with the public transport system?"
@@ -666,7 +779,15 @@
       "meaning_vi": "hệ thống",
       "word_family": [
         "systematic (adj.)",
-        "systematically (adv.)"
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
       ],
       "found_in": "passage",
       "context": "Are you familiar with the public transport system?"
@@ -693,7 +814,11 @@
         "Transport & Infrastructure"
       ],
       "meaning_vi": "phương thức, loại hình",
-      "word_family": [],
+      "word_family": [
+        "modal (adj.)",
+        "modal (n.)",
+        "modality (n.)"
+      ],
       "found_in": "question",
       "context": "What mode of transport does the student prefer?"
     },
@@ -707,8 +832,11 @@
       ],
       "meaning_vi": "giao thông, vận tải",
       "word_family": [
+        "transport (v.)",
         "transportation (n.)",
-        "transport (v.)"
+        "transporter (n.)",
+        "transportable (adj.)",
+        "transportability (n.)"
       ],
       "found_in": "both",
       "context": "What mode of transport does the student prefer?"
@@ -724,7 +852,12 @@
       "meaning_vi": "hồ sơ, dữ liệu lưu trữ",
       "word_family": [
         "record (v.)",
-        "recording (n.)"
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
+        "recorder (n.)",
+        "recording (n.)",
+        "record-breaking (adj.)"
       ],
       "found_in": "passage",
       "context": "I'll check my records, and I'll give you details this afternoon."
@@ -740,8 +873,19 @@
       "meaning_vi": "niềm vui, sự hân hạnh",
       "word_family": [
         "please (v.)",
+        "pleased (adj.)",
+        "pleasing (adj.)",
+        "pleasingly (adv.)",
+        "pleasurable (adj.)",
+        "pleasurably (adv.)",
         "pleasant (adj.)",
-        "pleased (adj.)"
+        "unpleasant (adj.)",
+        "pleasantly (adv.)",
+        "unpleasantly (adv.)",
+        "pleasantness (n.)",
+        "displease (v.)",
+        "displeased (adj.)",
+        "displeasure (n.)"
       ],
       "found_in": "passage",
       "context": "It's a pleasure."
@@ -759,7 +903,11 @@
       "word_family": [
         "apply (v.)",
         "applicant (n.)",
-        "applicable (adj.)"
+        "appliance (n.)",
+        "applicable (adj.)",
+        "inapplicable (adj.)",
+        "applicability (n.)",
+        "applied (adj.)"
       ],
       "found_in": "question",
       "context": "HOMESTAY APPLICATION"
@@ -774,7 +922,9 @@
       ],
       "meaning_vi": "phần, mục",
       "word_family": [
-        "sectional (adj.)"
+        "section (v.)",
+        "sectional (adj.)",
+        "subsection (n.)"
       ],
       "found_in": "passage",
       "context": "That is the end of section 1."
@@ -790,7 +940,9 @@
       "meaning_vi": "cuộc hội thoại",
       "word_family": [
         "converse (v.)",
-        "conversational (adj.)"
+        "conversational (adj.)",
+        "conversationally (adv.)",
+        "conversationalist (n.)"
       ],
       "found_in": "passage",
       "context": "Before you hear the rest of the conversation, you have some time to look at questions 7 to 10."
@@ -804,7 +956,15 @@
         "Transport & Infrastructure"
       ],
       "meaning_vi": "bắt (tàu, xe)",
-      "word_family": [],
+      "word_family": [
+        "catch (n.)",
+        "catcher (n.)",
+        "catching (adj.)",
+        "catchy (adj.)",
+        "catchiness (n.)",
+        "catchable (adj.)",
+        "uncatchable (adj.)"
+      ],
       "found_in": "passage",
       "context": "I like catching the train."
     },
@@ -819,11 +979,10 @@
       ],
       "meaning_vi": "sự đi trước (trong cụm in advance: trước)",
       "word_family": [
-        "advance (n/v)",
-        "advanced (adj)",
-        "advancement (n)",
-        "advance (v)",
-        "advance (n)"
+        "advance (v.)",
+        "advanced (adj.)",
+        "advancement (n.)",
+        "advancing (adj.)"
       ],
       "found_in": "passage",
       "context": "STUDENT:Well, I've enrolled for 20 weeks in the advanced English studies, because I need help with my writing, and I'm nearly at the end of my first 5 week course."
@@ -838,11 +997,11 @@
       ],
       "meaning_vi": "đăng ký nhập học, ghi danh",
       "word_family": [
-        "enroll (v)",
-        "enrollment (n)",
-        "enrollment",
-        "enrolment",
-        "enrolled"
+        "enrollment (n.)",
+        "enrol (v.)",
+        "enrolment (n.)",
+        "enrolled (adj.)",
+        "enrollee (n.)"
       ],
       "found_in": "both",
       "context": "OFFICER:And what course are you enrolled in?"
@@ -857,10 +1016,17 @@
       ],
       "meaning_vi": "có ý định, định làm gì",
       "word_family": [
-        "meaning (n)",
-        "meaningful (adj)",
-        "meaning",
-        "meaningful"
+        "mean (n.)",
+        "mean (adj.)",
+        "meaning (n.)",
+        "meaningful (adj.)",
+        "meaningfully (adv.)",
+        "meaningless (adj.)",
+        "meaninglessly (adv.)",
+        "meaninglessness (n.)",
+        "meanness (n.)",
+        "meanly (adv.)",
+        "means (n.)"
       ],
       "found_in": "passage",
       "context": "STUDENT:I prefer, I mean, I like young children, but I'd like to be with older people.You know, adults, someone around my age."
@@ -876,11 +1042,12 @@
       ],
       "meaning_vi": "việc lập kế hoạch",
       "word_family": [
-        "plan (n)",
-        "plan (v)",
-        "planning (n)",
-        "planner (n)",
-        "plan"
+        "plan (n.)",
+        "plan (v.)",
+        "planner (n.)",
+        "planned (adj.)",
+        "unplanned (adj.)",
+        "replan (v.)"
       ],
       "found_in": "passage",
       "context": "And how long are you planning on staying with homestay?"
@@ -896,11 +1063,13 @@
       ],
       "meaning_vi": "công chúng",
       "word_family": [
-        "public (n/adj)",
-        "publicly (adv)",
-        "publicity (n)",
-        "public (adj)",
-        "public"
+        "public (adj.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicity (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
       ],
       "found_in": "passage",
       "context": "OFFICER:All right, let's see.Name, age, uh, now the location.Are you familiar with the public transport system?"
@@ -915,9 +1084,12 @@
       ],
       "meaning_vi": "đánh vần",
       "word_family": [
-        "spell (v)",
-        "spelling (n)",
-        "spelling"
+        "spell (n.)",
+        "spelling (n.)",
+        "speller (n.)",
+        "misspell (v.)",
+        "misspelling (n.)",
+        "spellbound (adj.)"
       ],
       "found_in": "passage",
       "context": "OFFICER:Could you spell your family name for me?"
@@ -932,8 +1104,7 @@
       ],
       "meaning_vi": "cây liễu",
       "word_family": [
-        "willow (n)",
-        "willowy (adj)"
+        "willowy (adj.)"
       ],
       "found_in": "passage",
       "context": "STUDENT:Willow College, um, room 21C."

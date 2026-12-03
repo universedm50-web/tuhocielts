@@ -5,13 +5,12 @@
   "skill": "listening",
   "part": "Part 1",
   "title": "Transport Survey",
-  "source_url": "",
+  "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/1/listening/1",
   "topics": [
     "Transport & Infrastructure",
     "Urbanization & Architecture",
     "Environment & Nature"
   ],
-  "source_url": "https://www.jumpinto.com/ielts/practice/academic/18/1/listening/1",
   "passage_text": [
     "ANNOUNCER:Part 1, you will hear an interview with a woman who is doing a survey on transport.First, you have some time to look at questions 1 to 5.Now listen carefully and answer questions 1 to 5.",
     "MAN:Excuse me, would you mind if I asked you some questions?We're doing a survey on transport.",
@@ -123,9 +122,17 @@
       "ipa": "/ˈtrænspɔːt/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "giao thông, phương tiện đi lại",
-      "word_family": ["transportation (n)", "transport (v)", "transporter (n)"],
+      "word_family": [
+        "transport (v.)",
+        "transportation (n.)",
+        "transporter (n.)",
+        "transportable (adj.)",
+        "transportability (n.)"
+      ],
       "found_in": "both",
       "context": "We're doing a survey on transport."
     },
@@ -134,9 +141,16 @@
       "ipa": "/ˈsɜːveɪ/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Society & Demographics", "Transport & Infrastructure"],
+      "topics": [
+        "Society & Demographics",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "cuộc khảo sát, điều tra",
-      "word_family": ["survey (v)", "surveyor (n)"],
+      "word_family": [
+        "survey (v.)",
+        "surveying (n.)",
+        "surveyor (n.)"
+      ],
       "found_in": "both",
       "context": "you will hear an interview with a woman who is doing a survey on transport."
     },
@@ -145,9 +159,16 @@
       "ipa": "/ˈɪntəvjuː/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Society & Demographics"],
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
       "meaning_vi": "cuộc phỏng vấn",
-      "word_family": ["interview (v)", "interviewer (n)", "interviewee (n)"],
+      "word_family": [
+        "interview (v.)",
+        "interviewee (n.)",
+        "interviewer (n.)"
+      ],
       "found_in": "passage",
       "context": "Part 1, you will hear an interview with a woman who is doing a survey on transport."
     },
@@ -156,9 +177,25 @@
       "ipa": "/maɪnd/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Society & Demographics"],
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
       "meaning_vi": "phiền, ngại (dùng trong câu yêu cầu lịch sự)",
-      "word_family": ["mindful (adj)", "mindless (adj)"],
+      "word_family": [
+        "mind (n.)",
+        "mindful (adj.)",
+        "mindfully (adv.)",
+        "mindfulness (n.)",
+        "mindless (adj.)",
+        "mindlessly (adv.)",
+        "mindlessness (n.)",
+        "minder (n.)",
+        "mindset (n.)",
+        "remind (v.)",
+        "reminder (n.)",
+        "unmindful (adj.)"
+      ],
       "found_in": "passage",
       "context": "Excuse me, would you mind if I asked you some questions?"
     },
@@ -167,9 +204,18 @@
       "ipa": "/bɜːθ/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "sự ra đời, ngày sinh",
-      "word_family": ["birthday (n)", "birthplace (n)"],
+      "word_family": [
+        "birth (v.)",
+        "bear (v.)",
+        "born (adj.)",
+        "unborn (adj.)",
+        "rebirth (n.)",
+        "reborn (adj.)"
+      ],
       "found_in": "both",
       "context": "And could I have your date of birth?"
     },
@@ -178,9 +224,16 @@
       "ipa": "/ˈæktʃuəli/",
       "pos": "adverb",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "thực ra, trên thực tế",
-      "word_family": ["actual (adj)"],
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
       "found_in": "passage",
       "context": "Just the year will do, actually."
     },
@@ -189,9 +242,12 @@
       "ipa": "/ˈpəʊstkəʊd/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture", "Society & Demographics"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
       "meaning_vi": "mã bưu chính",
-      "word_family": ["postal (adj)", "post (n)"],
+      "word_family": [],
       "found_in": "both",
       "context": "So, next your post code please."
     },
@@ -200,9 +256,13 @@
       "ipa": "/ðəʊ/",
       "pos": "adverb",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "tuy nhiên, dù vậy (đặt ở cuối câu)",
-      "word_family": ["although (conj)"],
+      "word_family": [
+        "although (conj.)"
+      ],
       "found_in": "passage",
       "context": "Wells isn't far from there, though."
     },
@@ -211,9 +271,14 @@
       "ipa": "/ˈeəriə/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture", "Society & Demographics"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
       "meaning_vi": "khu vực, vùng",
-      "word_family": [],
+      "word_family": [
+        "areal (adj.)"
+      ],
       "found_in": "passage",
       "context": "I really like that area.My grandmother lived there when I was a kid."
     },
@@ -222,9 +287,20 @@
       "ipa": "/ˈpʌblɪk/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Society & Demographics"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Society & Demographics"
+      ],
       "meaning_vi": "công cộng, dành cho đại chúng",
-      "word_family": ["public (n)", "publicly (adv)", "publicity (n)"],
+      "word_family": [
+        "public (n.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicity (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
+      ],
       "found_in": "passage",
       "context": "Did you use public transport?"
     },
@@ -233,9 +309,24 @@
       "ipa": "/ˈriːzn/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Society & Demographics", "Media & Communication"],
+      "topics": [
+        "Society & Demographics",
+        "Media & Communication"
+      ],
       "meaning_vi": "lý do, nguyên nhân",
-      "word_family": ["reasonable (adj)", "reasonably (adv)", "reasoning (n)"],
+      "word_family": [
+        "reason (v.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
       "found_in": "both",
       "context": "And what was the reason for your trip today?"
     },
@@ -244,9 +335,16 @@
       "ipa": "/trɪp/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Transport & Infrastructure"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "chuyến đi (ngắn)",
-      "word_family": ["trip (v)"],
+      "word_family": [
+        "trip (v.)",
+        "tripper (n.)",
+        "tripping (adj.)"
+      ],
       "found_in": "both",
       "context": "And what was the reason for your trip today?"
     },
@@ -255,9 +353,15 @@
       "ipa": "/meɪn/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "chính, chủ yếu",
-      "word_family": ["mainly (adv)"],
+      "word_family": [
+        "main (n.)",
+        "mainly (adv.)",
+        "mains (n.)"
+      ],
       "found_in": "passage",
       "context": "but the main reason I came here was to go to the dentist."
     },
@@ -266,9 +370,14 @@
       "ipa": "/ˈdentɪst/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "nha sĩ, phòng khám nha khoa",
-      "word_family": ["dental (adj)", "dentistry (n)"],
+      "word_family": [
+        "dental (adj.)",
+        "dentistry (n.)"
+      ],
       "found_in": "passage",
       "context": "the main reason I came here was to go to the dentist."
     },
@@ -277,9 +386,14 @@
       "ipa": "/ˈsɪəriəs/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "nghiêm trọng, đáng lo ngại",
-      "word_family": ["seriously (adv)", "seriousness (n)"],
+      "word_family": [
+        "seriously (adv.)",
+        "seriousness (n.)"
+      ],
       "found_in": "passage",
       "context": "That's not much fun.Hope it was nothing serious."
     },
@@ -288,9 +402,15 @@
       "ipa": "/ˈtʃek ʌp/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "buổi khám sức khỏe định kỳ, kiểm tra tổng quát",
-      "word_family": ["check (v)", "check (n)"],
+      "word_family": [
+        "check (n.)",
+        "check (v.)",
+        "checkup (n.)"
+      ],
       "found_in": "passage",
       "context": "No, it was just a check-up.It's fine."
     },
@@ -299,9 +419,26 @@
       "ipa": "/ˈnɔːməli/",
       "pos": "adverb",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "thông thường, bình thường",
-      "word_family": ["normal (adj)", "normality (n)", "normalize (v)"],
+      "word_family": [
+        "norm (n.)",
+        "normal (adj.)",
+        "normal (n.)",
+        "normality (n.)",
+        "normalcy (n.)",
+        "normalize (v.)",
+        "normalise (v.)",
+        "normalization (n.)",
+        "normalisation (n.)",
+        "normative (adj.)",
+        "normatively (adv.)",
+        "abnormal (adj.)",
+        "abnormally (adv.)",
+        "abnormality (n.)"
+      ],
       "found_in": "passage",
       "context": "Do you normally travel by bus into the city center?"
     },
@@ -310,9 +447,23 @@
       "ipa": "/ˈeɪdʒɪz/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "rất lâu, từ lâu lắm rồi (lối nói thân mật)",
-      "word_family": ["age (n)", "aged (adj)"],
+      "word_family": [
+        "age (n.)",
+        "age (v.)",
+        "aged (adj.)",
+        "ageing (adj.)",
+        "ageing (n.)",
+        "aging (adj.)",
+        "aging (n.)",
+        "ageless (adj.)",
+        "ageism (n.)",
+        "ageist (adj.)",
+        "ageist (n.)"
+      ],
       "found_in": "passage",
       "context": "Yes, I stopped driving ages ago, because parking was so difficult to find, and it cost so much."
     },
@@ -321,9 +472,16 @@
       "ipa": "/ˈpɑːkɪŋ/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Urbanization & Architecture"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "việc đỗ xe, chỗ đỗ xe",
-      "word_family": ["park (v)", "park (n)"],
+      "word_family": [
+        "park (n.)",
+        "park (v.)",
+        "parked (adj.)"
+      ],
       "found_in": "passage",
       "context": "because parking was so difficult to find, and it cost so much."
     },
@@ -332,9 +490,19 @@
       "ipa": "/kənˈviːniənt/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Society & Demographics"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Society & Demographics"
+      ],
       "meaning_vi": "tiện lợi, thuận tiện",
-      "word_family": ["convenience (n)", "conveniently (adv)", "inconvenient (adj)"],
+      "word_family": [
+        "convenience (n.)",
+        "conveniently (adv.)",
+        "inconvenience (n.)",
+        "inconvenience (v.)",
+        "inconvenient (adj.)",
+        "inconveniently (adv.)"
+      ],
       "found_in": "passage",
       "context": "The bus is much more convenient too. It only takes about 30 minutes."
     },
@@ -343,9 +511,14 @@
       "ipa": "/ˈdʒɜːni/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Travel, Leisure & Sports"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "hành trình, chuyến đi",
-      "word_family": ["journey (v)"],
+      "word_family": [
+        "journey (v.)"
+      ],
       "found_in": "both",
       "context": "So where did you start your journey?"
     },
@@ -354,9 +527,26 @@
       "ipa": "/ˈsætɪsfaɪd/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Transport & Infrastructure"],
+      "topics": [
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "hài lòng, thỏa mãn",
-      "word_family": ["satisfy (v)", "satisfaction (n)", "satisfactory (adj)", "dissatisfied (adj)"],
+      "word_family": [
+        "satisfy (v.)",
+        "satisfaction (n.)",
+        "dissatisfaction (n.)",
+        "dissatisfy (v.)",
+        "unsatisfied (adj.)",
+        "dissatisfied (adj.)",
+        "satisfying (adj.)",
+        "satisfyingly (adv.)",
+        "unsatisfying (adj.)",
+        "satisfactory (adj.)",
+        "unsatisfactory (adj.)",
+        "satisfactorily (adv.)",
+        "unsatisfactorily (adv.)"
+      ],
       "found_in": "passage",
       "context": "And how satisfied with the service are you?"
     },
@@ -365,9 +555,23 @@
       "ipa": "/ˈsɜːvɪs/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Business & Economy"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy"
+      ],
       "meaning_vi": "dịch vụ",
-      "word_family": ["serve (v)", "servant (n)"],
+      "word_family": [
+        "service (v.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "serviceable (adj.)",
+        "unserviceable (adj.)",
+        "servicing (n.)",
+        "serving (n.)",
+        "serving (adj.)",
+        "disservice (n.)"
+      ],
       "found_in": "both",
       "context": "And how satisfied with the service are you?"
     },
@@ -376,9 +580,19 @@
       "ipa": "/kəmˈpleɪnt/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Media & Communication"],
+      "topics": [
+        "Business & Economy",
+        "Media & Communication"
+      ],
       "meaning_vi": "lời phàn nàn, khiếu nại",
-      "word_family": ["complain (v)", "complainant (n)"],
+      "word_family": [
+        "complain (v.)",
+        "complainant (n.)",
+        "complaining (adj.)",
+        "complainingly (adv.)",
+        "uncomplaining (adj.)",
+        "uncomplainingly (adv.)"
+      ],
       "found_in": "both",
       "context": "Do you have any complaints?"
     },
@@ -387,9 +601,16 @@
       "ipa": "/əˈnɔɪɪŋ/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "gây khó chịu, phiền toái",
-      "word_family": ["annoy (v)", "annoyed (adj)", "annoyance (n)"],
+      "word_family": [
+        "annoy (v.)",
+        "annoyance (n.)",
+        "annoyed (adj.)",
+        "annoyingly (adv.)"
+      ],
       "found_in": "passage",
       "context": "Yes, I understand that's annoying."
     },
@@ -398,9 +619,16 @@
       "ipa": "/ˈtaɪmteɪbl/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "lịch trình, giờ chạy (xe buýt, tàu)",
-      "word_family": ["timetable (v)"],
+      "word_family": [
+        "timetable (v.)",
+        "timetabling (n.)",
+        "time (n.)",
+        "table (n.)"
+      ],
       "found_in": "passage",
       "context": "And what about the timetable?Do you have any comments about that?"
     },
@@ -409,9 +637,16 @@
       "ipa": "/ˈkɒment/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "nhận xét, bình luận, ý kiến đóng góp",
-      "word_family": ["comment (v)", "commentary (n)", "commentator (n)"],
+      "word_family": [
+        "comment (v.)",
+        "commentary (n.)",
+        "commentate (v.)",
+        "commentator (n.)"
+      ],
       "found_in": "passage",
       "context": "Do you have any comments about that?"
     },
@@ -420,9 +655,16 @@
       "ipa": "/səˈpəʊz/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "cho rằng, nghĩ rằng",
-      "word_family": ["supposed (adj)", "supposedly (adv)", "supposition (n)"],
+      "word_family": [
+        "supposed (adj.)",
+        "supposedly (adv.)",
+        "supposition (n.)",
+        "suppositional (adj.)"
+      ],
       "found_in": "passage",
       "context": "Hmm, I suppose I mainly use the bus during the day"
     },
@@ -431,9 +673,14 @@
       "ipa": "/ˈmeɪnli/",
       "pos": "adverb",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "chủ yếu, phần lớn",
-      "word_family": ["main (adj)"],
+      "word_family": [
+        "main (adj.)",
+        "main (n.)"
+      ],
       "found_in": "passage",
       "context": "Hmm, I suppose I mainly use the bus during the day"
     },
@@ -442,7 +689,9 @@
       "ipa": "/ˈenitaɪm/",
       "pos": "adverb",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "bất cứ khi nào",
       "word_family": [],
       "found_in": "passage",
@@ -453,9 +702,22 @@
       "ipa": "/ˈnəʊtɪs/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "nhận thấy, để ý thấy",
-      "word_family": ["notice (n)", "noticeable (adj)", "noticeably (adv)"],
+      "word_family": [
+        "notice (n.)",
+        "noticeable (adj.)",
+        "noticeably (adv.)",
+        "unnoticeable (adj.)",
+        "unnoticeably (adv.)",
+        "unnoticed (adj.)",
+        "noticeboard (n.)",
+        "notify (v.)",
+        "notification (n.)",
+        "notifiable (adj.)"
+      ],
       "found_in": "passage",
       "context": "I've noticed you have to wait a long time for a bus."
     },
@@ -464,9 +726,19 @@
       "ipa": "/rent/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Transport & Infrastructure"],
+      "topics": [
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "thuê (xe đạp, nhà cửa...)",
-      "word_family": ["rent (n)", "rental (n)", "rental (adj)"],
+      "word_family": [
+        "rent (n.)",
+        "rental (n.)",
+        "rental (adj.)",
+        "renter (n.)",
+        "rented (adj.)",
+        "unrented (adj.)"
+      ],
       "found_in": "passage",
       "context": "What about the city bikes you can rent?"
     },
@@ -475,9 +747,15 @@
       "ipa": "/kiːn/",
       "pos": "adjective",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Society & Demographics"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
       "meaning_vi": "thích thú, ham mê",
-      "word_family": ["keenly (adv)", "keenness (n)"],
+      "word_family": [
+        "keenly (adv.)",
+        "keenness (n.)"
+      ],
       "found_in": "passage",
       "context": "No, I'm not keen on cycling there because of all the pollution."
     },
@@ -486,9 +764,27 @@
       "ipa": "/ˈsaɪklɪŋ/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Travel, Leisure & Sports"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "việc đi xe đạp",
-      "word_family": ["cycle (v)", "cycle (n)", "cyclist (n)"],
+      "word_family": [
+        "cycle (n./v.)",
+        "cyclic (adj.)",
+        "cyclical (adj.)",
+        "cyclically (adv.)",
+        "cyclist (n.)",
+        "bicycle (n.)",
+        "bicycle (v.)",
+        "bicyclist (n.)",
+        "tricycle (n.)",
+        "unicycle (n.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "recycled (adj.)",
+        "recycling (n.)"
+      ],
       "found_in": "passage",
       "context": "No, I'm not keen on cycling there because of all the pollution."
     },
@@ -497,9 +793,19 @@
       "ipa": "/pəˈluːʃn/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Urbanization & Architecture"],
+      "topics": [
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "sự ô nhiễm",
-      "word_family": ["pollute (v)", "pollutant (n)", "polluted (adj)"],
+      "word_family": [
+        "pollute (v.)",
+        "pollutant (n.)",
+        "polluter (n.)",
+        "polluted (adj.)",
+        "unpolluted (adj.)",
+        "polluting (adj.)"
+      ],
       "found_in": "passage",
       "context": "No, I'm not keen on cycling there because of all the pollution."
     },
@@ -508,9 +814,15 @@
       "ipa": "/ˈstɔːrɪdʒ/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "không gian lưu trữ, chỗ cất đồ",
-      "word_family": ["store (v)", "store (n)"],
+      "word_family": [
+        "store (v.)",
+        "store (n.)",
+        "storable (adj.)"
+      ],
       "found_in": "passage",
       "context": "And it doesn't have any storage, so we'd have to leave it in the hall outside the flat."
     },
@@ -519,9 +831,11 @@
       "ipa": "/hɔːl/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "hành lang, sảnh lối vào (trong tòa nhà căn hộ)",
-      "word_family": ["hallway (n)"],
+      "word_family": [],
       "found_in": "passage",
       "context": "so we'd have to leave it in the hall outside the flat."
     },
@@ -530,9 +844,18 @@
       "ipa": "/ˈfriːkwənsi/",
       "pos": "noun",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "tần suất, mức độ thường xuyên",
-      "word_family": ["frequent (adj)", "frequently (adv)", "infrequent (adj)"],
+      "word_family": [
+        "frequent (adj.)",
+        "frequent (v.)",
+        "frequently (adv.)",
+        "infrequent (adj.)",
+        "infrequently (adv.)",
+        "infrequency (n.)"
+      ],
       "found_in": "question",
       "context": "Complaints about bus service: frequency of buses in the _____"
     },
@@ -541,9 +864,18 @@
       "ipa": "/dɪsˈlaɪk/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "không thích, ghét",
-      "word_family": ["dislike (n)", "like (v)"],
+      "word_family": [
+        "dislike (n.)",
+        "like (v.)",
+        "like (n.)",
+        "liking (n.)",
+        "likeable (adj.)",
+        "unlikeable (adj.)"
+      ],
       "found_in": "question",
       "context": "Dislikes travelling by bike in the city centre because of the _____"
     },
@@ -552,9 +884,21 @@
       "ipa": "/əʊn/",
       "pos": "verb",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Society & Demographics"],
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics"
+      ],
       "meaning_vi": "sở hữu, làm chủ",
-      "word_family": ["owner (n)", "ownership (n)"],
+      "word_family": [
+        "own (adj.)",
+        "owner (n.)",
+        "ownership (n.)",
+        "disown (v.)",
+        "co-own (v.)",
+        "co-owner (n.)",
+        "co-ownership (n.)",
+        "unowned (adj.)"
+      ],
       "found_in": "question",
       "context": "Doesn't own a bike because of a lack of _____"
     },
@@ -563,9 +907,15 @@
       "ipa": "/læk/",
       "pos": "noun",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture", "Society & Demographics"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
       "meaning_vi": "sự thiếu hụt, tình trạng không có đủ",
-      "word_family": ["lack (v)", "lacking (adj)"],
+      "word_family": [
+        "lack (v.)",
+        "lacking (adj.)"
+      ],
       "found_in": "question",
       "context": "Doesn't own a bike because of a lack of _____"
     }
@@ -574,7 +924,10 @@
     {
       "phrase": "do a survey",
       "cefr": "B1",
-      "topics": ["Society & Demographics", "Transport & Infrastructure"],
+      "topics": [
+        "Society & Demographics",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "thực hiện một cuộc khảo sát",
       "found_in": "passage",
       "context": "We're doing a survey on transport."
@@ -582,7 +935,9 @@
     {
       "phrase": "date of birth",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "ngày tháng năm sinh",
       "found_in": "passage",
       "context": "And could I have your date of birth?"
@@ -590,7 +945,10 @@
     {
       "phrase": "public transport",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Urbanization & Architecture"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "phương tiện giao thông công cộng",
       "found_in": "passage",
       "context": "Did you use public transport?"
@@ -598,7 +956,9 @@
     {
       "phrase": "main reason",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "lý do chính, nguyên nhân chủ yếu",
       "found_in": "passage",
       "context": "but the main reason I came here was to go to the dentist."
@@ -606,7 +966,9 @@
     {
       "phrase": "nothing serious",
       "cefr": "B1",
-      "topics": ["Health & Medicine"],
+      "topics": [
+        "Health & Medicine"
+      ],
       "meaning_vi": "không có gì nghiêm trọng",
       "found_in": "passage",
       "context": "That's not much fun.Hope it was nothing serious."
@@ -614,7 +976,10 @@
     {
       "phrase": "city centre",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture", "Transport & Infrastructure"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "trung tâm thành phố",
       "found_in": "both",
       "context": "Do you normally travel by bus into the city center?"
@@ -622,7 +987,9 @@
     {
       "phrase": "ages ago",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "từ rất lâu rồi",
       "found_in": "passage",
       "context": "Yes, I stopped driving ages ago, because parking was so difficult to find, and it cost so much."
@@ -630,7 +997,10 @@
     {
       "phrase": "start a journey",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Travel, Leisure & Sports"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
       "meaning_vi": "bắt đầu hành trình, xuất phát",
       "found_in": "passage",
       "context": "So where did you start your journey?"
@@ -638,7 +1008,10 @@
     {
       "phrase": "satisfied with",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Transport & Infrastructure"],
+      "topics": [
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "hài lòng với (dịch vụ, chất lượng...)",
       "found_in": "passage",
       "context": "And how satisfied with the service are you?"
@@ -646,7 +1019,10 @@
     {
       "phrase": "have a complaint",
       "cefr": "B1",
-      "topics": ["Business & Economy", "Media & Communication"],
+      "topics": [
+        "Business & Economy",
+        "Media & Communication"
+      ],
       "meaning_vi": "có điều phàn nàn, có khiếu nại",
       "found_in": "passage",
       "context": "Do you have any complaints?"
@@ -654,7 +1030,9 @@
     {
       "phrase": "on time",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "đúng giờ",
       "found_in": "passage",
       "context": "Well, as I said, it's very convenient and quick when it's on time."
@@ -662,7 +1040,9 @@
     {
       "phrase": "have comments about",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "có ý kiến nhận xét về điều gì",
       "found_in": "passage",
       "context": "And what about the timetable?Do you have any comments about that?"
@@ -670,7 +1050,9 @@
     {
       "phrase": "at the moment",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "hiện tại, vào lúc này",
       "found_in": "passage",
       "context": "I don't actually have one at the moment."
@@ -678,7 +1060,10 @@
     {
       "phrase": "keen on",
       "cefr": "B1",
-      "topics": ["Travel, Leisure & Sports", "Society & Demographics"],
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
       "meaning_vi": "thích, hứng thú với (làm việc gì)",
       "found_in": "passage",
       "context": "No, I'm not keen on cycling there because of all the pollution."
@@ -686,7 +1071,9 @@
     {
       "phrase": "bus service",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "dịch vụ xe buýt",
       "found_in": "question",
       "context": "Complaints about bus service: bus today was _____"
@@ -694,7 +1081,9 @@
     {
       "phrase": "frequency of buses",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "tần suất hoạt động của xe buýt",
       "found_in": "question",
       "context": "Complaints about bus service: frequency of buses in the _____"
@@ -702,7 +1091,10 @@
     {
       "phrase": "a lack of",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture", "Society & Demographics"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
       "meaning_vi": "sự thiếu hụt cái gì",
       "found_in": "question",
       "context": "Doesn't own a bike because of a lack of _____"
@@ -712,7 +1104,9 @@
     {
       "phrase": "look at",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "xem xét, nhìn vào",
       "found_in": "passage",
       "context": "First, you have some time to look at questions 1 to 5."
@@ -720,7 +1114,9 @@
     {
       "phrase": "get on",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "lên xe (xe buýt, tàu hỏa...)",
       "found_in": "question",
       "context": "Got on bus at _____ Street"
@@ -728,7 +1124,9 @@
     {
       "phrase": "wait for",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "chờ đợi (xe buýt, ai đó...)",
       "found_in": "passage",
       "context": "I've noticed you have to wait a long time for a bus."
@@ -736,7 +1134,9 @@
     {
       "phrase": "ask about",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "hỏi thăm, hỏi thông tin về điều gì",
       "found_in": "passage",
       "context": "So now, I'd like to ask you about your car use."
@@ -744,7 +1144,10 @@
     {
       "phrase": "get to",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Work & Career"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Work & Career"
+      ],
       "meaning_vi": "đi đến, tới được (nơi làm việc, điểm đến)",
       "found_in": "passage",
       "context": "It would be good to use it to get to work."
@@ -755,61 +1158,87 @@
       "question_num": "Q1",
       "in_question": "Postcode: [DW307YZ]",
       "in_passage": "It's DW307YZ.",
-      "topics": ["Urbanization & Architecture", "Society & Demographics"]
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ]
     },
     {
       "question_num": "Q2",
       "in_question": "Date of bus journey: [24th April]",
       "in_passage": "OK, and that was today.It's the 24th of April, isn't it?",
-      "topics": ["Transport & Infrastructure"]
+      "topics": [
+        "Transport & Infrastructure"
+      ]
     },
     {
       "question_num": "Q3",
       "in_question": "Reason for trip: shopping and visit to the [dentist]",
       "in_passage": "Yes, I did some shopping, but the main reason I came here was to go to the dentist.",
-      "topics": ["Health & Medicine", "Transport & Infrastructure"]
+      "topics": [
+        "Health & Medicine",
+        "Transport & Infrastructure"
+      ]
     },
     {
       "question_num": "Q4",
       "in_question": "Travelled by bus because cost of [parking] too high",
       "in_passage": "because parking was so difficult to find, and it cost so much.",
-      "topics": ["Transport & Infrastructure", "Business & Economy"]
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy"
+      ]
     },
     {
       "question_num": "Q5",
       "in_question": "Got on bus at [Claxby] Street",
       "in_passage": "At the bus stop on Claxby Street.",
-      "topics": ["Transport & Infrastructure"]
+      "topics": [
+        "Transport & Infrastructure"
+      ]
     },
     {
       "question_num": "Q6",
       "in_question": "Complaints about bus service: bus today was [late]",
       "in_passage": "But this morning it was late, only about 10 minutes, but still.",
-      "topics": ["Transport & Infrastructure"]
+      "topics": [
+        "Transport & Infrastructure"
+      ]
     },
     {
       "question_num": "Q7",
       "in_question": "frequency of buses in the [evening]",
       "in_passage": "anytime I've been in town in the evening.Uh. For dinner or at the cinema.I've noticed you have to wait a long time for a bus.Uh. There aren't that many.",
-      "topics": ["Transport & Infrastructure"]
+      "topics": [
+        "Transport & Infrastructure"
+      ]
     },
     {
       "question_num": "Q8",
       "in_question": "Goes to the [supermarket] by car",
       "in_passage": "Mainly just to go to the supermarket.",
-      "topics": ["Transport & Infrastructure", "Agriculture & Food"]
+      "topics": [
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ]
     },
     {
       "question_num": "Q9",
       "in_question": "Dislikes travelling by bike in the city centre because of the [pollution]",
       "in_passage": "No, I'm not keen on cycling there because of all the pollution.",
-      "topics": ["Environment & Nature", "Transport & Infrastructure"]
+      "topics": [
+        "Environment & Nature",
+        "Transport & Infrastructure"
+      ]
     },
     {
       "question_num": "Q10",
       "in_question": "Doesn't own a bike because of a lack of [storage]",
       "in_passage": "And it doesn't have any storage, so we'd have to leave it in the hall outside the flat.",
-      "topics": ["Urbanization & Architecture", "Transport & Infrastructure"]
+      "topics": [
+        "Urbanization & Architecture",
+        "Transport & Infrastructure"
+      ]
     }
   ]
 }

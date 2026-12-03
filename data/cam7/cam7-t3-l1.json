@@ -147,9 +147,16 @@
       ],
       "meaning_vi": "cố vấn, người tư vấn",
       "word_family": [
-        "advise (v.)",
         "advice (n.)",
-        "advisory (adj.)"
+        "advise (v.)",
+        "advisable (adj.)",
+        "inadvisable (adj.)",
+        "advisability (n.)",
+        "advised (adj.)",
+        "advisedly (adv.)",
+        "adviser (n.)",
+        "advisory (adj.)",
+        "advisory (n.)"
       ],
       "found_in": "passage",
       "context": "Section 1, you will hear a conversation between a student and a job advisor."
@@ -164,6 +171,7 @@
       ],
       "meaning_vi": "dịp, trường hợp",
       "word_family": [
+        "occasion (v.)",
         "occasional (adj.)",
         "occasionally (adv.)"
       ],
@@ -180,9 +188,15 @@
       ],
       "meaning_vi": "liên quan đến",
       "word_family": [
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
         "relation (n.)",
         "relationship (n.)",
-        "relative (adj.)"
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
       ],
       "found_in": "passage",
       "context": "On this occasion only, the conversation relating to this will be played first."
@@ -199,7 +213,9 @@
       "word_family": [
         "certain (adj.)",
         "certainty (n.)",
-        "uncertain (adj.)"
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
       ],
       "found_in": "passage",
       "context": "It certainly is.How can I help you?"
@@ -214,7 +230,8 @@
       ],
       "meaning_vi": "bán thời gian",
       "word_family": [
-        "full-time (adj.)"
+        "part-time (adv.)",
+        "part-timer (n.)"
       ],
       "found_in": "both",
       "context": "A part-time job.Do you have anything available at the moment?"
@@ -229,8 +246,11 @@
       ],
       "meaning_vi": "có sẵn, còn trống",
       "word_family": [
+        "avail (v.)",
+        "avail (n.)",
         "availability (n.)",
-        "unavailable (adj.)"
+        "unavailable (adj.)",
+        "unavailability (n.)"
       ],
       "found_in": "both",
       "context": "Do you have anything available at the moment?"
@@ -245,8 +265,12 @@
       ],
       "meaning_vi": "đã đăng ký chính thức",
       "word_family": [
+        "register (n.)",
         "register (v.)",
-        "registration (n.)"
+        "unregistered (adj.)",
+        "registrar (n.)",
+        "registration (n.)",
+        "registry (n.)"
       ],
       "found_in": "passage",
       "context": "Are you a registered student?"
@@ -262,8 +286,16 @@
       ],
       "meaning_vi": "dịch vụ",
       "word_family": [
-        "serve (v.)",
-        "servant (n.)"
+        "service (v.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "serviceable (adj.)",
+        "unserviceable (adj.)",
+        "servicing (n.)",
+        "serving (n.)",
+        "serving (adj.)",
+        "disservice (n.)"
       ],
       "found_in": "passage",
       "context": "I'm afraid this service is only available to full-time students."
@@ -279,7 +311,7 @@
       ],
       "meaning_vi": "toàn thời gian, chính quy",
       "word_family": [
-        "part-time (adj.)"
+        "full-timer (n.)"
       ],
       "found_in": "passage",
       "context": "I'm afraid this service is only available to full-time students."
@@ -293,7 +325,9 @@
         "Education & Learning"
       ],
       "meaning_vi": "bằng cấp đại học",
-      "word_family": [],
+      "word_family": [
+        "degreed (adj.)"
+      ],
       "found_in": "passage",
       "context": "I'm doing a degree in business studies."
     },
@@ -308,7 +342,10 @@
       "meaning_vi": "vị trí công việc",
       "word_family": [
         "position (v.)",
-        "positional (adj.)"
+        "positional (adj.)",
+        "positioning (n.)",
+        "reposition (v.)",
+        "repositioning (n.)"
       ],
       "found_in": "both",
       "context": "Right, well, let's just have a look at what positions are available at the moment."
@@ -323,8 +360,15 @@
       ],
       "meaning_vi": "quầy lễ tân",
       "word_family": [
+        "receive (v.)",
+        "receipt (n.)",
+        "receiver (n.)",
         "receptionist (n.)",
-        "receive (v.)"
+        "receptive (adj.)",
+        "receptively (adv.)",
+        "receptiveness (n.)",
+        "receptivity (n.)",
+        "recipient (n.)"
       ],
       "found_in": "passage",
       "context": "There's a job working at the reception desk at the Sports Center for three evenings a week."
@@ -339,7 +383,10 @@
       ],
       "meaning_vi": "nhân viên lễ tân",
       "word_family": [
-        "reception (n.)"
+        "receive (v.)",
+        "reception (n.)",
+        "receptive (adj.)",
+        "recipient (n.)"
       ],
       "found_in": "question",
       "context": "Position Available: Receptionist | Where: in the ___ | Problem: evening lectures"
@@ -354,9 +401,11 @@
       ],
       "meaning_vi": "không may là, tiếc là",
       "word_family": [
-        "unfortunate (adj.)",
+        "fortune (n.)",
         "fortunate (adj.)",
-        "fortune (n.)"
+        "fortunately (adv.)",
+        "unfortunate (adj.)",
+        "misfortune (n.)"
       ],
       "found_in": "passage",
       "context": "That sounds like fun, but unfortunately I have evening lectures, so that's not possible I'm afraid."
@@ -371,8 +420,10 @@
       ],
       "meaning_vi": "bài giảng đại học",
       "word_family": [
+        "lecture (v.)",
         "lecturer (n.)",
-        "lecture (v.)"
+        "lecturing (n.)",
+        "lectureship (n.)"
       ],
       "found_in": "both",
       "context": "That sounds like fun, but unfortunately I have evening lectures, so that's not possible I'm afraid."
@@ -387,8 +438,20 @@
       ],
       "meaning_vi": "nhân viên vệ sinh, người dọn dẹp",
       "word_family": [
+        "clean (adj.)",
         "clean (v.)",
-        "cleaning (n.)"
+        "clean (adv.)",
+        "cleanly (adv.)",
+        "cleanly (adj.)",
+        "cleanliness (n.)",
+        "cleanness (n.)",
+        "cleaning (n.)",
+        "cleanse (v.)",
+        "cleanser (n.)",
+        "cleansing (adj.)",
+        "cleansing (n.)",
+        "unclean (adj.)",
+        "uncleanness (n.)"
       ],
       "found_in": "passage",
       "context": "There's a position for a cleaner.At the childcare center."
@@ -405,7 +468,8 @@
       "meaning_vi": "chăm sóc trẻ em",
       "word_family": [
         "child (n.)",
-        "care (n.)"
+        "care (n./v.)",
+        "caring (adj.)"
       ],
       "found_in": "both",
       "context": "There's a position for a cleaner.At the childcare center."
@@ -420,8 +484,10 @@
       ],
       "meaning_vi": "hấp dẫn, thu hút",
       "word_family": [
+        "appeal (n.)",
         "appealing (adj.)",
-        "appeal (n.)"
+        "unappealing (adj.)",
+        "appealingly (adv.)"
       ],
       "found_in": "passage",
       "context": "But you'd need to be there at 6:00 am.Does that appeal?"
@@ -436,7 +502,10 @@
       ],
       "meaning_vi": "thuộc công việc văn phòng, hành chính",
       "word_family": [
-        "clerk (n.)"
+        "clerk (n.)",
+        "clerk (v.)",
+        "clerically (adv.)",
+        "cleric (n.)"
       ],
       "found_in": "both",
       "context": "Clerical assistant required, I think it mostly involves putting the books back on the shelves."
@@ -452,7 +521,11 @@
       "meaning_vi": "trợ lý, nhân viên phụ giúp",
       "word_family": [
         "assist (v.)",
-        "assistance (n.)"
+        "assist (n.)",
+        "assistance (n.)",
+        "assistant (adj.)",
+        "assisted (adj.)",
+        "unassisted (adj.)"
       ],
       "found_in": "both",
       "context": "Clerical assistant required, I think it mostly involves putting the books back on the shelves."
@@ -483,7 +556,8 @@
       ],
       "meaning_vi": "chủ yếu, phần lớn",
       "word_family": [
-        "most (det.)"
+        "most (adj.)",
+        "most (adv.)"
       ],
       "found_in": "passage",
       "context": "Clerical assistant required, I think it mostly involves putting the books back on the shelves."
@@ -498,8 +572,9 @@
       ],
       "meaning_vi": "bao gồm, liên quan đến",
       "word_family": [
-        "involvement (n.)",
-        "involved (adj.)"
+        "involved (adj.)",
+        "uninvolved (adj.)",
+        "involvement (n.)"
       ],
       "found_in": "passage",
       "context": "Clerical assistant required, I think it mostly involves putting the books back on the shelves."
@@ -514,7 +589,9 @@
       ],
       "meaning_vi": "kệ sách, giá sách",
       "word_family": [
-        "shelving (n.)"
+        "shelve (v.)",
+        "shelving (n.)",
+        "bookshelf (n.)"
       ],
       "found_in": "passage",
       "context": "Clerical assistant required, I think it mostly involves putting the books back on the shelves."
@@ -529,9 +606,17 @@
       ],
       "meaning_vi": "xoay xở được, sắp xếp được",
       "word_family": [
+        "manageable (adj.)",
+        "unmanageable (adj.)",
+        "manageably (adv.)",
+        "unmanageably (adv.)",
+        "manageability (n.)",
         "management (n.)",
         "manager (n.)",
-        "manageable (adj.)"
+        "managerial (adj.)",
+        "managing (adj.)",
+        "mismanage (v.)",
+        "mismanagement (n.)"
       ],
       "found_in": "passage",
       "context": "No, I can't manage that because of the lectures."
@@ -546,8 +631,9 @@
       ],
       "meaning_vi": "thông tin chi tiết",
       "word_family": [
+        "detail (v.)",
         "detailed (adj.)",
-        "detail (v.)"
+        "detailing (n.)"
       ],
       "found_in": "both",
       "context": "Look, I'll just get a few details from you anyway, and then we can check through the list and see what comes up."
@@ -563,8 +649,25 @@
       "meaning_vi": "cá nhân",
       "word_family": [
         "person (n.)",
+        "persona (n.)",
         "personality (n.)",
-        "personally (adv.)"
+        "personalize (v.)",
+        "personalise (v.)",
+        "personalization (n.)",
+        "personalisation (n.)",
+        "personalized (adj.)",
+        "personalised (adj.)",
+        "personally (adv.)",
+        "personify (v.)",
+        "personification (n.)",
+        "impersonal (adj.)",
+        "impersonally (adv.)",
+        "impersonality (n.)",
+        "impersonate (v.)",
+        "impersonation (n.)",
+        "impersonator (n.)",
+        "interpersonal (adj.)",
+        "personnel (n.)"
       ],
       "found_in": "passage",
       "context": "We'll fill in the personal details on this application form first, if that's OK."
@@ -581,7 +684,11 @@
       "word_family": [
         "apply (v.)",
         "applicant (n.)",
-        "applicable (adj.)"
+        "appliance (n.)",
+        "applicable (adj.)",
+        "inapplicable (adj.)",
+        "applicability (n.)",
+        "applied (adj.)"
       ],
       "found_in": "passage",
       "context": "We'll fill in the personal details on this application form first, if that's OK."
@@ -598,8 +705,12 @@
       "meaning_vi": "nơi cư trú, ký túc xá (halls of residence)",
       "word_family": [
         "reside (v.)",
+        "residency (n.)",
         "resident (n.)",
-        "residential (adj.)"
+        "resident (adj.)",
+        "residential (adj.)",
+        "non-resident (adj.)",
+        "non-resident (n.)"
       ],
       "found_in": "passage",
       "context": "I'm in one of the halls of residence for postgraduate students, you know International House."
@@ -614,8 +725,12 @@
       ],
       "meaning_vi": "sau đại học",
       "word_family": [
+        "postgraduate (n.)",
+        "graduate (v.)",
         "graduate (n.)",
-        "undergraduate (n.)"
+        "graduation (n.)",
+        "undergraduate (n.)",
+        "undergraduate (adj.)"
       ],
       "found_in": "passage",
       "context": "I'm in one of the halls of residence for postgraduate students, you know International House."
@@ -631,7 +746,13 @@
       "meaning_vi": "kỹ năng",
       "word_family": [
         "skilled (adj.)",
-        "skilful (adj.)"
+        "unskilled (adj.)",
+        "skilful (adj.)",
+        "skilfully (adv.)",
+        "skilfulness (n.)",
+        "unskilful (adj.)",
+        "skillful (adj.)",
+        "skillfully (adv.)"
       ],
       "found_in": "both",
       "context": "Do you have any other skills?Typing, languages, that sort of thing?"
@@ -648,7 +769,10 @@
       "meaning_vi": "kỹ năng đánh máy",
       "word_family": [
         "type (v.)",
-        "typist (n.)"
+        "type (n.)",
+        "typist (n.)",
+        "typewriter (n.)",
+        "typewritten (adj.)"
       ],
       "found_in": "passage",
       "context": "Typing, languages, that sort of thing?"
@@ -663,8 +787,10 @@
       ],
       "meaning_vi": "thuộc về hành chính, quản trị",
       "word_family": [
+        "admin (n.)",
         "administer (v.)",
         "administration (n.)",
+        "administratively (adv.)",
         "administrator (n.)"
       ],
       "found_in": "passage",
@@ -682,8 +808,14 @@
       "meaning_vi": "câu hỏi, yêu cầu cung cấp thông tin",
       "word_family": [
         "inquire (v.)",
+        "inquirer (n.)",
+        "inquiring (adj.)",
+        "inquiringly (adv.)",
         "enquire (v.)",
-        "enquiry (n.)"
+        "enquiry (n.)",
+        "inquisitive (adj.)",
+        "inquisitively (adv.)",
+        "inquisitiveness (n.)"
       ],
       "found_in": "both",
       "context": "It says here that you'll be required to deal with student inquiries and answer the phone."
@@ -698,7 +830,11 @@
       ],
       "meaning_vi": "xử lý, đảm đương",
       "word_family": [
-        "handling (n.)"
+        "handle (n.)",
+        "handler (n.)",
+        "handling (n.)",
+        "mishandle (v.)",
+        "mishandling (n.)"
       ],
       "found_in": "passage",
       "context": "Oh, I'm sure I can handle all that without a problem."
@@ -713,7 +849,12 @@
       ],
       "meaning_vi": "sắp xếp, bố trí",
       "word_family": [
-        "arrangement (n.)"
+        "arrangement (n.)",
+        "arranged (adj.)",
+        "rearrange (v.)",
+        "rearrangement (n.)",
+        "prearrange (v.)",
+        "prearrangement (n.)"
       ],
       "found_in": "passage",
       "context": "Well, would you like me to arrange an interview for you?"
@@ -728,9 +869,9 @@
       ],
       "meaning_vi": "cuộc phỏng vấn",
       "word_family": [
-        "interviewer (n.)",
+        "interview (v.)",
         "interviewee (n.)",
-        "interview (v.)"
+        "interviewer (n.)"
       ],
       "found_in": "both",
       "context": "Well, would you like me to arrange an interview for you?"
@@ -745,7 +886,12 @@
       ],
       "meaning_vi": "nhiệm vụ, bổn phận công việc",
       "word_family": [
-        "dutiful (adj.)"
+        "dutiful (adj.)",
+        "dutifully (adv.)",
+        "dutifulness (n.)",
+        "undutiful (adj.)",
+        "undutifully (adv.)",
+        "dutiable (adj.)"
       ],
       "found_in": "question",
       "context": "Duties: Respond to enquiries and ___"
@@ -761,8 +907,13 @@
       "meaning_vi": "phản hồi, trả lời",
       "word_family": [
         "response (n.)",
+        "respondent (n.)",
+        "respondent (adj.)",
         "responsive (adj.)",
-        "respondent (n.)"
+        "unresponsive (adj.)",
+        "responsively (adv.)",
+        "responsiveness (n.)",
+        "unresponsiveness (n.)"
       ],
       "found_in": "question",
       "context": "Duties: Respond to enquiries and ___"
@@ -776,7 +927,9 @@
         "Education & Learning"
       ],
       "meaning_vi": "khóa học, chương trình học",
-      "word_family": [],
+      "word_family": [
+        "course (v.)"
+      ],
       "found_in": "question",
       "context": "Student is in the ___ year of the course."
     },
@@ -790,7 +943,10 @@
       ],
       "meaning_vi": "bản ghi âm",
       "word_family": [
-        "record (v.)",
+        "record (n./v.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
         "recorder (n.)"
       ],
       "found_in": "passage",
@@ -806,7 +962,10 @@
       ],
       "meaning_vi": "thực ra, thực sự",
       "word_family": [
-        "actual (adj.)"
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
       ],
       "found_in": "passage",
       "context": "Well, actually, I'm looking for a job."
@@ -821,9 +980,11 @@
       ],
       "meaning_vi": "có thể, khả thi",
       "word_family": [
+        "possibly (adv.)",
         "possibility (n.)",
         "impossible (adj.)",
-        "possibly (adv.)"
+        "impossibly (adv.)",
+        "impossibility (n.)"
       ],
       "found_in": "passage",
       "context": "That sounds like fun, but unfortunately I have evening lectures, so that's not possible I'm afraid."
@@ -838,9 +999,17 @@
       ],
       "meaning_vi": "quốc tế",
       "word_family": [
+        "international (n.)",
+        "internationally (adv.)",
+        "internationalize (v.)",
+        "internationalise (v.)",
+        "internationalization (n.)",
+        "internationalisation (n.)",
+        "internationalism (n.)",
+        "internationalist (n.)",
         "nation (n.)",
         "national (adj.)",
-        "internationally (adv.)"
+        "nationality (n.)"
       ],
       "found_in": "both",
       "context": "I'm in one of the halls of residence for postgraduate students, you know International House."
@@ -856,7 +1025,7 @@
       ],
       "meaning_vi": "e rằng, rất tiếc (dùng lịch sự)",
       "word_family": [
-        "afraid (adj)"
+        "unafraid (adj.)"
       ],
       "found_in": "passage",
       "context": "Yes.Are you a registered student?I'm afraid this service is only available to full-time students."
@@ -872,8 +1041,7 @@
       ],
       "meaning_vi": "chủ thể hành động, tác nhân",
       "word_family": [
-        "agency (n)",
-        "agency"
+        "agency (n.)"
       ],
       "found_in": "passage",
       "context": "AGENT:Good morning."
@@ -902,10 +1070,15 @@
       ],
       "meaning_vi": "sự hỏi thăm, yêu cầu thông tin",
       "word_family": [
-        "enquire",
-        "enquiring",
-        "inquiry",
-        "enquire (v)"
+        "enquire (v.)",
+        "enquiring (adj.)",
+        "enquiringly (adv.)",
+        "enquirer (n.)",
+        "inquire (v.)",
+        "inquiry (n.)",
+        "inquiring (adj.)",
+        "inquiringly (adv.)",
+        "inquirer (n.)"
       ],
       "found_in": "question",
       "context": "Duties: Respond to enquiries and ___"
@@ -921,11 +1094,28 @@
       ],
       "meaning_vi": "hình thành, tạo nên",
       "word_family": [
-        "form (n)",
-        "formation (n)",
-        "form (v)",
-        "formation",
-        "formative"
+        "form (n.)",
+        "formable (adj.)",
+        "formability (n.)",
+        "formal (adj.)",
+        "formality (n.)",
+        "formally (adv.)",
+        "informal (adj.)",
+        "informality (n.)",
+        "informally (adv.)",
+        "formalize (v.)",
+        "formalise (v.)",
+        "formalization (n.)",
+        "formalisation (n.)",
+        "format (n.)",
+        "format (v.)",
+        "formation (n.)",
+        "formative (adj.)",
+        "formless (adj.)",
+        "formed (adj.)",
+        "unformed (adj.)",
+        "well-formed (adj.)",
+        "malformed (adj.)"
       ],
       "found_in": "passage",
       "context": "AGENT:We'll fill in the personal details on this application form first, if that's OK."
@@ -953,7 +1143,8 @@
       ],
       "meaning_vi": "hoa bia",
       "word_family": [
-        "hop (n)"
+        "hop (v.)",
+        "hopper (n.)"
       ],
       "found_in": "passage",
       "context": "I was hoping to have Saturdays free, but I need the work, so, uh huh, can you tell me what the job involves?"
@@ -969,11 +1160,17 @@
       ],
       "meaning_vi": "sở thích, mối quan tâm",
       "word_family": [
-        "interest (n)",
-        "interest (v)",
-        "interesting (adj)",
-        "interested (adj)",
-        "interested"
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
       ],
       "found_in": "passage",
       "context": "STUDENT:Hmm, that sounds interesting."
@@ -989,7 +1186,9 @@
       ],
       "meaning_vi": "sức mạnh, uy lực",
       "word_family": [
-        "mighty (adj)"
+        "mighty (adj.)",
+        "mightily (adv.)",
+        "mightiness (n.)"
       ],
       "found_in": "passage",
       "context": "AGENT:Hmm, well, there was a position going in the computer lab for 3 days a week that might be OK.Ah, here it is.No, it's in the library, not the lab.Uh."
@@ -1005,11 +1204,14 @@
       ],
       "meaning_vi": "đăng ký",
       "word_family": [
-        "register (v/n)",
-        "registration (n)",
-        "registered (adj)",
-        "register (n)",
-        "registration"
+        "register (n.)",
+        "registered (adj.)",
+        "unregistered (adj.)",
+        "registrar (n.)",
+        "registration (n.)",
+        "registry (n.)",
+        "deregister (v.)",
+        "deregistration (n.)"
       ],
       "found_in": "passage",
       "context": "Yes.Are you a registered student?I'm afraid this service is only available to full-time students."
@@ -1025,7 +1227,14 @@
       ],
       "meaning_vi": "loại, kiểu, hạng",
       "word_family": [
-        "sort (v)"
+        "sort (v.)",
+        "sorted (adj.)",
+        "unsorted (adj.)",
+        "sorter (n.)",
+        "sorting (n.)",
+        "assort (v.)",
+        "assorted (adj.)",
+        "assortment (n.)"
       ],
       "found_in": "passage",
       "context": "AGENT:Do you have any other skills?Typing, languages, that sort of thing?"

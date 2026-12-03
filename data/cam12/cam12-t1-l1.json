@@ -125,8 +125,15 @@
       ],
       "meaning_vi": "hỏi thăm, hỏi thông tin",
       "word_family": [
-        "inquiry (n)",
-        "inquiring (adj)"
+        "inquiry (n.)",
+        "inquirer (n.)",
+        "inquiring (adj.)",
+        "inquiringly (adv.)",
+        "enquire (v.)",
+        "enquiry (n.)",
+        "inquisitive (adj.)",
+        "inquisitively (adv.)",
+        "inquisitiveness (n.)"
       ],
       "found_in": "passage",
       "context": "You will hear a man inquiring in a tourist center about activities suitable for families."
@@ -141,10 +148,15 @@
       ],
       "meaning_vi": "phù hợp, thích hợp",
       "word_family": [
-        "suit (v)",
-        "suitability (n)",
-        "unsuitable (adj)",
-        "suitably (adv)"
+        "suit (v.)",
+        "suit (n.)",
+        "unsuitable (adj.)",
+        "suitably (adv.)",
+        "unsuitably (adv.)",
+        "suitability (n.)",
+        "unsuitability (n.)",
+        "suited (adj.)",
+        "unsuited (adj.)"
       ],
       "found_in": "both",
       "context": "I'd like to find out if you have any excursions suitable for families."
@@ -159,8 +171,9 @@
       ],
       "meaning_vi": "dịp, lần",
       "word_family": [
-        "occasional (adj)",
-        "occasionally (adv)"
+        "occasion (v.)",
+        "occasional (adj.)",
+        "occasionally (adv.)"
       ],
       "found_in": "passage",
       "context": "On this occasion only, the conversation relating to this will be played first."
@@ -175,9 +188,15 @@
       ],
       "meaning_vi": "liên quan đến",
       "word_family": [
-        "relation (n)",
-        "related (adj)",
-        "relationship (n)"
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
       ],
       "found_in": "passage",
       "context": "On this occasion only, the conversation relating to this will be played first."
@@ -192,7 +211,7 @@
       ],
       "meaning_vi": "chuyến tham quan, chuyến du ngoạn ngắn ngày",
       "word_family": [
-        "excursionist (n)"
+        "excursionist (n.)"
       ],
       "found_in": "both",
       "context": "I'd like to find out if you have any excursions suitable for families."
@@ -208,8 +227,10 @@
       ],
       "meaning_vi": "chuyến du ngoạn bằng tàu thủy",
       "word_family": [
-        "cruise (v)",
-        "cruiser (n)"
+        "cruise (v.)",
+        "cruiser (n.)",
+        "cruising (n.)",
+        "cruising (adj.)"
       ],
       "found_in": "both",
       "context": "How about taking your family for a cruise?"
@@ -224,10 +245,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "tàu hơi nước",
-      "word_family": [
-        "steam (n)",
-        "steamer (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "We have a steamship that takes passengers out several times a day."
     },
@@ -241,7 +259,11 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "hành khách",
-      "word_family": [],
+      "word_family": [
+        "pass (n.)",
+        "pass (v.)",
+        "passage (n.)"
+      ],
       "found_in": "passage",
       "context": "We have a steamship that takes passengers out several times a day."
     },
@@ -268,8 +290,11 @@
       ],
       "meaning_vi": "bản ghi âm",
       "word_family": [
-        "record (v)",
-        "recorder (n)"
+        "record (n./v.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
+        "recorder (n.)"
       ],
       "found_in": "passage",
       "context": "You should answer the questions as you listen, because you will not hear the recording a second time."
@@ -284,8 +309,14 @@
       ],
       "meaning_vi": "cho rằng, giả định",
       "word_family": [
-        "assumption (n)",
-        "assumed (adj)"
+        "assumption (n.)",
+        "assumed (adj.)",
+        "assuming (conj.)",
+        "assuming (adj.)",
+        "unassuming (adj.)",
+        "unassumingly (adv.)",
+        "assumable (adj.)",
+        "reassume (v.)"
       ],
       "found_in": "passage",
       "context": "OK, and I assume there's a cafe or something on board?"
@@ -300,9 +331,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "trên tàu, trên máy bay",
-      "word_family": [
-        "board (v)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "OK, and I assume there's a cafe or something on board?"
     },
@@ -316,9 +345,21 @@
       ],
       "meaning_vi": "nhiều, đa dạng, khác nhau",
       "word_family": [
-        "vary (v)",
-        "variety (n)",
-        "varied (adj)"
+        "variously (adv.)",
+        "vary (v.)",
+        "variable (adj.)",
+        "variable (n.)",
+        "variability (n.)",
+        "variably (adv.)",
+        "invariable (adj.)",
+        "invariably (adv.)",
+        "variant (n.)",
+        "variant (adj.)",
+        "variation (n.)",
+        "varied (adj.)",
+        "unvaried (adj.)",
+        "variety (n.)",
+        "varying (adj.)"
       ],
       "found_in": "passage",
       "context": "Well, there are various things you can do once you've crossed the lake to make a day of it."
@@ -361,9 +402,9 @@
       ],
       "meaning_vi": "chuyến đi bộ/cưỡi ngựa đường dài khám phá",
       "word_family": [
-        "trek (v)",
-        "trekking (n)",
-        "trekker (n)"
+        "trek (v.)",
+        "trekker (n.)",
+        "trekking (n.)"
       ],
       "found_in": "passage",
       "context": "Well, there's also a 40-minute trek round the farm on a horse, if he wants."
@@ -378,8 +419,17 @@
       ],
       "meaning_vi": "xoay xở, làm được",
       "word_family": [
-        "manageable (adj)",
-        "management (n)"
+        "manageable (adj.)",
+        "unmanageable (adj.)",
+        "manageably (adv.)",
+        "unmanageably (adv.)",
+        "manageability (n.)",
+        "management (n.)",
+        "manager (n.)",
+        "managerial (adj.)",
+        "managing (adj.)",
+        "mismanage (v.)",
+        "mismanagement (n.)"
       ],
       "found_in": "passage",
       "context": "Do you think he'd manage it?He hasn't done that before."
@@ -394,9 +444,14 @@
       ],
       "meaning_vi": "hoàn toàn, tuyệt đối",
       "word_family": [
-        "completely (adv)",
-        "complete (v)",
-        "completion (n)"
+        "complete (v.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
       ],
       "found_in": "passage",
       "context": "Sure, it's suitable for complete beginners."
@@ -412,8 +467,8 @@
       ],
       "meaning_vi": "người mới bắt đầu",
       "word_family": [
-        "begin (v)",
-        "beginning (n)"
+        "begin (v.)",
+        "beginning (n.)"
       ],
       "found_in": "passage",
       "context": "Sure, it's suitable for complete beginners."
@@ -428,8 +483,11 @@
       ],
       "meaning_vi": "được chào đón, được phép tự do làm gì",
       "word_family": [
-        "welcome (v)",
-        "welcoming (adj)"
+        "welcome (v.)",
+        "welcome (n.)",
+        "welcoming (adj.)",
+        "unwelcoming (adj.)",
+        "unwelcome (adj.)"
       ],
       "found_in": "passage",
       "context": "And again visitors are welcome to explore the farm on their own, as long as they take care to close gates and so on."
@@ -445,9 +503,10 @@
       ],
       "meaning_vi": "khám phá, thám hiểm",
       "word_family": [
-        "exploration (n)",
-        "explorer (n)",
-        "exploratory (adj)"
+        "exploration (n.)",
+        "exploratory (adj.)",
+        "explorer (n.)",
+        "unexplored (adj.)"
       ],
       "found_in": "both",
       "context": "And again visitors are welcome to explore the farm on their own, as long as they take care to close gates and so on."
@@ -487,10 +546,7 @@
         "Environment & Nature"
       ],
       "meaning_vi": "cẩn thận, chú ý",
-      "word_family": [
-        "careful (adj)",
-        "carefully (adv)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "as long as they take care to close gates and so on."
     },
@@ -504,7 +560,8 @@
       ],
       "meaning_vi": "thuộc về",
       "word_family": [
-        "belongings (n)"
+        "belonging (n.)",
+        "belongings (n.)"
       ],
       "found_in": "passage",
       "context": "There are some very beautiful gardens along the side of the lake, which also belong to the farm."
@@ -533,9 +590,14 @@
       ],
       "meaning_vi": "bao gồm",
       "word_family": [
-        "inclusion (n)",
-        "inclusive (adj)",
-        "including (prep)"
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
       ],
       "found_in": "both",
       "context": "You can, and it's very good, though it's not included in the basic cost."
@@ -550,8 +612,15 @@
       ],
       "meaning_vi": "cơ bản, tối thiểu",
       "word_family": [
-        "basically (adv)",
-        "basis (n)"
+        "basic (n.)",
+        "base (n.)",
+        "base (v.)",
+        "based (adj.)",
+        "baseless (adj.)",
+        "basement (n.)",
+        "basically (adv.)",
+        "basics (n.)",
+        "basis (n.)"
       ],
       "found_in": "passage",
       "context": "You can, and it's very good, though it's not included in the basic cost."
@@ -566,8 +635,11 @@
       ],
       "meaning_vi": "chi phí, giá cả",
       "word_family": [
-        "cost (v)",
-        "costly (adj)"
+        "cost (v.)",
+        "costly (adj.)",
+        "costliness (n.)",
+        "costless (adj.)",
+        "costing (n.)"
       ],
       "found_in": "both",
       "context": "You can, and it's very good, though it's not included in the basic cost."
@@ -582,8 +654,20 @@
       ],
       "meaning_vi": "môn/hoạt động đạp xe",
       "word_family": [
-        "cycle (v)",
-        "cyclist (n)"
+        "cycle (n./v.)",
+        "cyclic (adj.)",
+        "cyclical (adj.)",
+        "cyclically (adv.)",
+        "cyclist (n.)",
+        "bicycle (n.)",
+        "bicycle (v.)",
+        "bicyclist (n.)",
+        "tricycle (n.)",
+        "unicycle (n.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "recycled (adj.)",
+        "recycling (n.)"
       ],
       "found_in": "both",
       "context": "Well, what you can do is take a bike over on the ship, and then go on a cycling trip."
@@ -598,7 +682,12 @@
         "Environment & Nature"
       ],
       "meaning_vi": "đường mòn, lối đi xuyên tự nhiên",
-      "word_family": [],
+      "word_family": [
+        "trail (v.)",
+        "trailer (n.)",
+        "trailing (adj.)",
+        "trailing (n.)"
+      ],
       "found_in": "passage",
       "context": "There's a trail there called the Back Road."
     },
@@ -613,8 +702,9 @@
       ],
       "meaning_vi": "phong cảnh, cảnh quan thiên nhiên",
       "word_family": [
-        "scenic (adj)",
-        "scene (n)"
+        "scene (n.)",
+        "scenic (adj.)",
+        "scenically (adv.)"
       ],
       "found_in": "passage",
       "context": "You could easily spend three or four hours exploring it, and the scenery's wonderful."
@@ -629,8 +719,20 @@
       ],
       "meaning_vi": "phí, khoản tiền phải trả",
       "word_family": [
-        "charge (v)",
-        "chargeable (adj)"
+        "charge (v.)",
+        "chargeable (adj.)",
+        "charged (adj.)",
+        "uncharged (adj.)",
+        "charger (n.)",
+        "discharge (n.)",
+        "discharge (v.)",
+        "recharge (n.)",
+        "recharge (v.)",
+        "rechargeable (adj.)",
+        "overcharge (v.)",
+        "overcharge (n.)",
+        "undercharge (v.)",
+        "undercharge (n.)"
       ],
       "found_in": "passage",
       "context": "They'll give you a map when you get your ticket for the cruise, there's no extra charge."
@@ -644,7 +746,12 @@
         "Media & Communication"
       ],
       "meaning_vi": "xét về mặt, về phương diện",
-      "word_family": [],
+      "word_family": [
+        "term (n.)",
+        "term (v.)",
+        "terminology (n.)",
+        "terminological (adj.)"
+      ],
       "found_in": "passage",
       "context": "What's the trail like in terms of difficulty?"
     },
@@ -658,7 +765,7 @@
       ],
       "meaning_vi": "độ khó, sự khó khăn",
       "word_family": [
-        "difficult (adj)"
+        "difficult (adj.)"
       ],
       "found_in": "passage",
       "context": "What's the trail like in terms of difficulty?"
@@ -673,9 +780,13 @@
       ],
       "meaning_vi": "đầy thử thách, khó khăn",
       "word_family": [
-        "challenge (n)",
-        "challenge (v)",
-        "challenger (n)"
+        "challenge (n.)",
+        "challenge (v.)",
+        "challenger (n.)",
+        "challengingly (adv.)",
+        "unchallenged (adj.)",
+        "unchallenging (adj.)",
+        "challenged (adj.)"
       ],
       "found_in": "passage",
       "context": "Quite challenging in places, it wouldn't be suitable for your 7 year old, it needs someone who's got a bit more experience."
@@ -691,9 +802,11 @@
       ],
       "meaning_vi": "kinh nghiệm, trải nghiệm",
       "word_family": [
-        "experienced (adj)",
-        "inexperienced (adj)",
-        "experience (v)"
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
       ],
       "found_in": "both",
       "context": "Quite challenging in places, it wouldn't be suitable for your 7 year old, it needs someone who's got a bit more experience."
@@ -709,8 +822,12 @@
       ],
       "meaning_vi": "thuê",
       "word_family": [
-        "rent (n)",
-        "rental (n)"
+        "rent (n.)",
+        "rental (n.)",
+        "rental (adj.)",
+        "renter (n.)",
+        "rented (adj.)",
+        "unrented (adj.)"
       ],
       "found_in": "passage",
       "context": "Is there somewhere we could rent them?"
@@ -738,7 +855,15 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "nhà ga, bến tàu/sân bay",
-      "word_family": [],
+      "word_family": [
+        "terminal (adj.)",
+        "terminally (adv.)",
+        "terminate (v.)",
+        "termination (n.)",
+        "terminus (n.)",
+        "interminable (adj.)",
+        "interminably (adv.)"
+      ],
       "found_in": "both",
       "context": "It's just by the cruise ship terminal."
     },
@@ -753,8 +878,9 @@
       ],
       "meaning_vi": "bộ dụng cụ sửa chữa",
       "word_family": [
-        "repair (v)",
-        "repair (n)"
+        "repair (n.)",
+        "repair (v.)",
+        "kit (n.)"
       ],
       "found_in": "both",
       "context": "You'd also need to pick up a repair kit for the bike from there to take along with you, and you'd need to take along a snack and some water."
@@ -769,7 +895,8 @@
       ],
       "meaning_vi": "đồ ăn nhẹ",
       "word_family": [
-        "snack (v)"
+        "snack (v.)",
+        "snacking (n.)"
       ],
       "found_in": "passage",
       "context": "and you'd need to take along a snack and some water."
@@ -784,7 +911,9 @@
         "Transport & Infrastructure"
       ],
       "meaning_vi": "mũ bảo hiểm",
-      "word_family": [],
+      "word_family": [
+        "helmeted (adj.)"
+      ],
       "found_in": "both",
       "context": "And I assume I can rent a helmet from the bike place."
     },
@@ -798,8 +927,18 @@
       ],
       "meaning_vi": "chắc chắn, nhất định",
       "word_family": [
-        "definite (adj)",
-        "indefinite (adj)"
+        "define (v.)",
+        "definable (adj.)",
+        "defined (adj.)",
+        "undefined (adj.)",
+        "defining (adj.)",
+        "definite (adj.)",
+        "indefinite (adj.)",
+        "indefinitely (adv.)",
+        "definiteness (n.)",
+        "definition (n.)",
+        "definitive (adj.)",
+        "definitively (adv.)"
       ],
       "found_in": "passage",
       "context": "Sure, you should definitely get that."
@@ -813,11 +952,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "được chuẩn bị kỹ lưỡng",
-      "word_family": [
-        "prepare (v)",
-        "preparation (n)",
-        "prepared (adj)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "It's a great ride, but you want to be well prepared, because it's very remote."
     },
@@ -832,8 +967,8 @@
       ],
       "meaning_vi": "xa xôi, hẻo lánh",
       "word_family": [
-        "remotely (adv)",
-        "remoteness (n)"
+        "remotely (adv.)",
+        "remoteness (n.)"
       ],
       "found_in": "passage",
       "context": "It's a great ride, but you want to be well prepared, because it's very remote."
@@ -860,7 +995,10 @@
         "Business & Economy"
       ],
       "meaning_vi": "tổng cộng, tính chung lại",
-      "word_family": [],
+      "word_family": [
+        "together (adv.)",
+        "togetherness (n.)"
+      ],
       "found_in": "passage",
       "context": "That's 117 dollars, and an adult and a child for the cruise only, so that's $214 altogether."
     },
@@ -874,7 +1012,9 @@
         "Business & Economy"
       ],
       "meaning_vi": "tiền vé, giá vé (đi tàu xe)",
-      "word_family": [],
+      "word_family": [
+        "fare (v.)"
+      ],
       "found_in": "passage",
       "context": "Then I'm afraid it's $267, because she has to pay the adult fare, which is $75, instead of the child fare, which is $22 sorry about that."
     },
@@ -888,8 +1028,9 @@
       ],
       "meaning_vi": "bao quanh, vây quanh",
       "word_family": [
-        "surrounding (adj)",
-        "surroundings (n)"
+        "surrounding (adj.)",
+        "surroundings (n.)",
+        "surrounds (n.)"
       ],
       "found_in": "question",
       "context": "Can take photos of the ___ that surround the lake"
@@ -905,8 +1046,11 @@
       ],
       "meaning_vi": "cho ăn",
       "word_family": [
-        "feed (n)",
-        "feeding (n)"
+        "feed (n.)",
+        "feeder (n.)",
+        "feeding (n.)",
+        "feedback (n.)",
+        "food (n.)"
       ],
       "found_in": "question",
       "context": "Children can help feed the sheep"
@@ -922,8 +1066,11 @@
       ],
       "meaning_vi": "có sẵn, sẵn có",
       "word_family": [
-        "availability (n)",
-        "unavailable (adj)"
+        "avail (v.)",
+        "avail (n.)",
+        "availability (n.)",
+        "unavailable (adj.)",
+        "unavailability (n.)"
       ],
       "found_in": "question",
       "context": "___ is available at extra cost"
@@ -939,8 +1086,20 @@
       ],
       "meaning_vi": "người đi xe đạp",
       "word_family": [
-        "cycle (v)",
-        "cycling (n)"
+        "cycle (n./v.)",
+        "cyclic (adj.)",
+        "cyclical (adj.)",
+        "cyclically (adv.)",
+        "cycling (n.)",
+        "bicycle (n.)",
+        "bicycle (v.)",
+        "bicyclist (n.)",
+        "tricycle (n.)",
+        "unicycle (n.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "recycled (adj.)",
+        "recycling (n.)"
       ],
       "found_in": "question",
       "context": "Only suitable for cyclists who have some ___"
@@ -956,8 +1115,13 @@
       ],
       "meaning_vi": "cung cấp",
       "word_family": [
-        "provider (n)",
-        "provision (n)"
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
       ],
       "found_in": "question",
       "context": "A ___ is provided"
@@ -973,7 +1137,12 @@
       ],
       "meaning_vi": "thuê (xe cộ, thiết bị)",
       "word_family": [
-        "hire (n)"
+        "hire (n.)",
+        "hirer (n.)",
+        "hiring (n.)",
+        "hired (adj.)",
+        "hirable (adj.)",
+        "rehire (v.)"
       ],
       "found_in": "question",
       "context": "Bikes can be hired from ___ (near the Cruise Ship Terminal)"
@@ -989,7 +1158,10 @@
       ],
       "meaning_vi": "chỗ ở, nơi lưu trú",
       "word_family": [
-        "accommodate (v)"
+        "accommodate (v.)",
+        "accommodating (adj.)",
+        "unaccommodating (adj.)",
+        "accommodative (adj.)"
       ],
       "found_in": "question",
       "context": "There are no ___ or accommodation in the area"
@@ -1004,8 +1176,10 @@
       ],
       "meaning_vi": "tổng cộng, toàn bộ",
       "word_family": [
-        "total (n)",
-        "totally (adv)"
+        "total (n.)",
+        "total (v.)",
+        "totality (n.)",
+        "totally (adv.)"
       ],
       "found_in": "question",
       "context": "Total cost for whole family of cruise and farm visit: $___"

@@ -143,8 +143,14 @@
       "meaning_vi": "bảo hiểm",
       "word_family": [
         "insure (v.)",
+        "insured (adj.)",
+        "insured (n.)",
+        "uninsured (adj.)",
         "insurer (n.)",
-        "insured (adj.)"
+        "insurable (adj.)",
+        "uninsurable (adj.)",
+        "reinsure (v.)",
+        "reinsurance (n.)"
       ],
       "found_in": "both",
       "context": "I'd like to ask about insurance for my car."
@@ -160,7 +166,15 @@
       ],
       "meaning_vi": "sự hỏi thăm, yêu cầu thông tin",
       "word_family": [
-        "enquire (v.)"
+        "enquire (v.)",
+        "enquiring (adj.)",
+        "enquiringly (adv.)",
+        "enquirer (n.)",
+        "inquire (v.)",
+        "inquiry (n.)",
+        "inquiring (adj.)",
+        "inquiringly (adv.)",
+        "inquirer (n.)"
       ],
       "found_in": "question",
       "context": "Insurance Enquiry for a Car"
@@ -176,8 +190,14 @@
       ],
       "meaning_vi": "người đại diện",
       "word_family": [
+        "representative (adj.)",
         "represent (v.)",
-        "representation (n.)"
+        "representation (n.)",
+        "representational (adj.)",
+        "rep (n.)",
+        "unrepresentative (adj.)",
+        "misrepresent (v.)",
+        "misrepresentation (n.)"
       ],
       "found_in": "passage",
       "context": "you will hear a telephone conversation between a customer and a representative of an insurance company."
@@ -192,8 +212,20 @@
       ],
       "meaning_vi": "xe cơ giới, động cơ",
       "word_family": [
+        "motor (adj.)",
+        "motor (v.)",
         "motorist (n.)",
-        "motorway (n.)"
+        "motoring (n.)",
+        "motorize (v.)",
+        "motorise (v.)",
+        "motorized (adj.)",
+        "motorised (adj.)",
+        "motorization (n.)",
+        "motorisation (n.)",
+        "motorway (n.)",
+        "motorbike (n.)",
+        "motorcycle (n.)",
+        "motorcyclist (n.)"
       ],
       "found_in": "passage",
       "context": "Hello, motor insurance department."
@@ -209,7 +241,9 @@
       ],
       "meaning_vi": "phòng ban, bộ phận",
       "word_family": [
-        "departmental (adj.)"
+        "departmental (adj.)",
+        "departmentally (adv.)",
+        "departmentalize (v.)"
       ],
       "found_in": "passage",
       "context": "Hello, motor insurance department."
@@ -224,7 +258,9 @@
       ],
       "meaning_vi": "chi tiết, thông tin cụ thể",
       "word_family": [
-        "detailed (adj.)"
+        "detail (v.)",
+        "detailed (adj.)",
+        "detailing (n.)"
       ],
       "found_in": "both",
       "context": "I'll just take a few details."
@@ -239,6 +275,7 @@
       ],
       "meaning_vi": "dịp, lần",
       "word_family": [
+        "occasion (v.)",
         "occasional (adj.)",
         "occasionally (adv.)"
       ],
@@ -256,8 +293,14 @@
       "meaning_vi": "liên quan đến",
       "word_family": [
         "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
         "relation (n.)",
-        "relationship (n.)"
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
       ],
       "found_in": "passage",
       "context": "the conversation relating to this will be played first."
@@ -273,7 +316,10 @@
       ],
       "meaning_vi": "bản ghi âm",
       "word_family": [
-        "record (v.)",
+        "record (n./v.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
         "recorder (n.)"
       ],
       "found_in": "passage",
@@ -302,8 +348,18 @@
       ],
       "meaning_vi": "nghề nghiệp",
       "word_family": [
+        "occupy (v.)",
+        "occupancy (n.)",
+        "occupant (n.)",
+        "occupier (n.)",
         "occupational (adj.)",
-        "occupy (v.)"
+        "occupationally (adv.)",
+        "occupied (adj.)",
+        "unoccupied (adj.)",
+        "reoccupy (v.)",
+        "preoccupy (v.)",
+        "preoccupied (adj.)",
+        "preoccupation (n.)"
       ],
       "found_in": "both",
       "context": "And could I ask what your occupation is?"
@@ -337,7 +393,10 @@
       "meaning_vi": "động cơ",
       "word_family": [
         "engineer (n.)",
-        "engineering (n.)"
+        "engineer (v.)",
+        "engineering (n.)",
+        "engineered (adj.)",
+        "re-engineer (v.)"
       ],
       "found_in": "both",
       "context": "What size is the engine?"
@@ -353,7 +412,11 @@
       ],
       "meaning_vi": "nhãn hiệu, hãng sản xuất (xe)",
       "word_family": [
-        "maker (n.)"
+        "make (v.)",
+        "maker (n.)",
+        "making (n.)",
+        "remake (v.)",
+        "remake (n.)"
       ],
       "found_in": "passage",
       "context": "And the make and model?"
@@ -368,7 +431,21 @@
         "Transport & Infrastructure"
       ],
       "meaning_vi": "mẫu mã, dòng xe",
-      "word_family": [],
+      "word_family": [
+        "model (v.)",
+        "model (adj.)",
+        "modeled (adj.)",
+        "modelled (adj.)",
+        "modeling (n.)",
+        "modelling (n.)",
+        "modeler (n.)",
+        "modeller (n.)",
+        "remodel (v.)",
+        "remodeled (adj.)",
+        "remodelled (adj.)",
+        "remodeling (n.)",
+        "remodelling (n.)"
+      ],
       "found_in": "both",
       "context": "Could you spell the model name please?"
     },
@@ -384,6 +461,9 @@
       "meaning_vi": "nhà sản xuất",
       "word_family": [
         "manufacture (v.)",
+        "manufacture (n.)",
+        "manufacturable (adj.)",
+        "manufactured (adj.)",
         "manufacturing (n.)"
       ],
       "found_in": "question",
@@ -400,7 +480,14 @@
       "meaning_vi": "cho rằng, đoán rằng",
       "word_family": [
         "presumably (adv.)",
-        "presumption (n.)"
+        "presumable (adj.)",
+        "presumption (n.)",
+        "presumptive (adj.)",
+        "presumptively (adv.)",
+        "presumptuous (adj.)",
+        "presumptuously (adv.)",
+        "presumptuousness (n.)",
+        "presumed (adj.)"
       ],
       "found_in": "passage",
       "context": "I presume you've had a previous insurer."
@@ -431,7 +518,12 @@
       "meaning_vi": "công ty bảo hiểm, bên bảo hiểm",
       "word_family": [
         "insure (v.)",
-        "insurance (n.)"
+        "insurance (n.)",
+        "insured (adj.)",
+        "insured (n.)",
+        "uninsured (adj.)",
+        "insurable (adj.)",
+        "uninsurable (adj.)"
       ],
       "found_in": "passage",
       "context": "I presume you've had a previous insurer."
@@ -448,7 +540,17 @@
       "meaning_vi": "yêu cầu bồi thường bảo hiểm",
       "word_family": [
         "claim (v.)",
-        "claimant (n.)"
+        "claimant (n.)",
+        "claimer (n.)",
+        "unclaimed (adj.)",
+        "claimable (adj.)",
+        "disclaim (v.)",
+        "disclaimer (n.)",
+        "reclaim (v.)",
+        "reclamation (n.)",
+        "proclaim (v.)",
+        "proclamation (n.)",
+        "counterclaim (n./v.)"
       ],
       "found_in": "both",
       "context": "And have you made any insurance claims in the last five years?"
@@ -463,7 +565,12 @@
       ],
       "meaning_vi": "ăn cắp, đánh cắp",
       "word_family": [
-        "stolen (adj.)"
+        "steal (n.)",
+        "stealing (n.)",
+        "stolen (adj.)",
+        "stealth (n.)",
+        "stealthy (adj.)",
+        "stealthily (adv.)"
       ],
       "found_in": "passage",
       "context": "It was stolen, but..."
@@ -478,7 +585,15 @@
       ],
       "meaning_vi": "ngắn gọn, vắn tắt",
       "word_family": [
-        "briefly (adv.)"
+        "brief (v.)",
+        "brief (n.)",
+        "briefly (adv.)",
+        "briefness (n.)",
+        "brevity (n.)",
+        "briefing (n.)",
+        "debrief (v.)",
+        "debrief (n.)",
+        "debriefing (n.)"
       ],
       "found_in": "question",
       "context": "If yes, give brief details: Car was _____ in 1999"
@@ -494,7 +609,14 @@
       ],
       "meaning_vi": "được ghi tên, có tên (trong hợp đồng)",
       "word_family": [
-        "name (v.)"
+        "name (n.)",
+        "name (v.)",
+        "namely (adv.)",
+        "nameless (adj.)",
+        "namelessly (adv.)",
+        "unnamed (adj.)",
+        "rename (v.)",
+        "misname (v.)"
       ],
       "found_in": "passage",
       "context": "And will there be any other named drivers?"
@@ -508,7 +630,9 @@
         "Society & Demographics"
       ],
       "meaning_vi": "họ (trong tên người)",
-      "word_family": [],
+      "word_family": [
+        "name (n./v.)"
+      ],
       "found_in": "passage",
       "context": "Could you spell the surname please?"
     },
@@ -523,7 +647,14 @@
       "meaning_vi": "mối quan hệ",
       "word_family": [
         "relate (v.)",
-        "relative (n.)"
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
       ],
       "found_in": "both",
       "context": "And what relationship is he to you?"
@@ -551,7 +682,8 @@
       ],
       "meaning_vi": "chủ yếu",
       "word_family": [
-        "main (adj.)"
+        "main (adj.)",
+        "main (n.)"
       ],
       "found_in": "passage",
       "context": "Well, um mainly for social use."
@@ -567,8 +699,32 @@
       ],
       "meaning_vi": "mang tính xã giao, giải trí cá nhân",
       "word_family": [
+        "social (n.)",
         "socially (adv.)",
-        "society (n.)"
+        "socialize (v.)",
+        "socialise (v.)",
+        "socialization (n.)",
+        "socialisation (n.)",
+        "socialism (n.)",
+        "socialist (n.)",
+        "socialist (adj.)",
+        "socialistic (adj.)",
+        "socialite (n.)",
+        "sociable (adj.)",
+        "sociability (n.)",
+        "sociably (adv.)",
+        "unsociable (adj.)",
+        "unsocial (adj.)",
+        "antisocial (adj.)",
+        "antisocially (adv.)",
+        "asocial (adj.)",
+        "society (n.)",
+        "societal (adj.)",
+        "societally (adv.)",
+        "sociology (n.)",
+        "sociologist (n.)",
+        "sociological (adj.)",
+        "sociologically (adv.)"
       ],
       "found_in": "both",
       "context": "Well, um mainly for social use."
@@ -583,7 +739,13 @@
       ],
       "meaning_vi": "cuối cùng",
       "word_family": [
-        "final (adj.)"
+        "final (adj.)",
+        "final (n.)",
+        "finality (n.)",
+        "finalize (v.)",
+        "finalise (v.)",
+        "finalization (n.)",
+        "finalist (n.)"
       ],
       "found_in": "passage",
       "context": "And finally, when would you like to start the insurance?"
@@ -599,7 +761,14 @@
       "meaning_vi": "báo giá",
       "word_family": [
         "quote (v.)",
-        "quotation (n.)"
+        "quotation (n.)",
+        "quotable (adj.)",
+        "unquotable (adj.)",
+        "quoted (adj.)",
+        "unquoted (adj.)",
+        "misquote (v.)",
+        "misquote (n.)",
+        "misquotation (n.)"
       ],
       "found_in": "passage",
       "context": "I'm getting a couple of quotes coming up on the computer now"
@@ -627,6 +796,7 @@
       ],
       "meaning_vi": "hàng năm",
       "word_family": [
+        "annual (n.)",
         "annually (adv.)"
       ],
       "found_in": "question",
@@ -643,7 +813,9 @@
       "meaning_vi": "được đề xuất, được khuyên dùng",
       "word_family": [
         "recommend (v.)",
-        "recommendation (n.)"
+        "recommendation (n.)",
+        "recommendable (adj.)",
+        "unrecommended (adj.)"
       ],
       "found_in": "question",
       "context": "Recommended Insurance arrangement — Name of company: _____"
@@ -658,7 +830,12 @@
       ],
       "meaning_vi": "sự sắp xếp, gói thỏa thuận",
       "word_family": [
-        "arrange (v.)"
+        "arrange (v.)",
+        "arranged (adj.)",
+        "rearrange (v.)",
+        "rearrangement (n.)",
+        "prearrange (v.)",
+        "prearrangement (n.)"
       ],
       "found_in": "question",
       "context": "Recommended Insurance arrangement — Name of company: _____"
@@ -673,7 +850,10 @@
       ],
       "meaning_vi": "liên hệ, liên lạc",
       "word_family": [
-        "contact (v.)"
+        "contact (v.)",
+        "contactable (adj.)",
+        "contactless (adj.)",
+        "non-contact (adj.)"
       ],
       "found_in": "question",
       "context": "Contact number: 730453"
@@ -687,7 +867,11 @@
         "Education & Learning"
       ],
       "meaning_vi": "phần, mục",
-      "word_family": [],
+      "word_family": [
+        "section (v.)",
+        "sectional (adj.)",
+        "subsection (n.)"
+      ],
       "found_in": "passage",
       "context": "That is the end of section 1."
     },
@@ -700,7 +884,17 @@
         "Education & Learning"
       ],
       "meaning_vi": "chỗ trống (trên biểu mẫu)",
-      "word_family": [],
+      "word_family": [
+        "space (v.)",
+        "spacing (n.)",
+        "spacer (n.)",
+        "spacious (adj.)",
+        "spaciously (adv.)",
+        "spaciousness (n.)",
+        "spatial (adj.)",
+        "spatially (adv.)",
+        "spatiality (n.)"
+      ],
       "found_in": "passage",
       "context": "The customer's name is Patrick Jones, so Patrick Jones has been written in the space."
     },
@@ -714,7 +908,12 @@
       ],
       "meaning_vi": "đánh vần",
       "word_family": [
-        "spelling (n.)"
+        "spell (n.)",
+        "spelling (n.)",
+        "speller (n.)",
+        "misspell (v.)",
+        "misspelling (n.)",
+        "spellbound (adj.)"
       ],
       "found_in": "passage",
       "context": "Could you spell the model name please?"
@@ -729,7 +928,11 @@
       ],
       "meaning_vi": "lúc này, khoảnh khắc",
       "word_family": [
-        "momentary (adj.)"
+        "momentary (adj.)",
+        "momentarily (adv.)",
+        "momentous (adj.)",
+        "momentously (adv.)",
+        "momentousness (n.)"
       ],
       "found_in": "passage",
       "context": "That's all we need to know at the moment."
@@ -744,8 +947,14 @@
       ],
       "meaning_vi": "thấp hơn",
       "word_family": [
+        "lower (v.)",
         "low (adj.)",
-        "lower (v.)"
+        "low (adv.)",
+        "low (n.)",
+        "lowness (n.)",
+        "lowly (adj.)",
+        "lowliness (n.)",
+        "lowering (adj.)"
       ],
       "found_in": "passage",
       "context": "it's quite a bit lower than I've been paying up to now."
@@ -774,7 +983,9 @@
       "meaning_vi": "cuộc hội thoại",
       "word_family": [
         "converse (v.)",
-        "conversational (adj.)"
+        "conversational (adj.)",
+        "conversationally (adv.)",
+        "conversationalist (n.)"
       ],
       "found_in": "passage",
       "context": "Before you hear the rest of the conversation, you have some time to look at questions 6 to 10."
@@ -789,10 +1000,7 @@
         "Business & Economy"
       ],
       "meaning_vi": "trước (về thời gian)",
-      "word_family": [
-        "ahead (adv)",
-        "ahead"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "WOMAN:Great, so would you like me to go ahead with that?"
     },
@@ -807,11 +1015,13 @@
       ],
       "meaning_vi": "dãy, hàng, cụm (máy móc, thiết bị)",
       "word_family": [
-        "bank (n)",
-        "riverbank (n)",
-        "embankment (n)",
-        "riverbank",
-        "embankment"
+        "bank (v.)",
+        "banker (n.)",
+        "banking (n.)",
+        "bankable (adj.)",
+        "unbankable (adj.)",
+        "embank (v.)",
+        "embankment (n.)"
       ],
       "found_in": "passage",
       "context": "MAN:It's 27 Bank Road."
@@ -826,7 +1036,9 @@
       ],
       "meaning_vi": "cá rằng, chắc chắn rằng",
       "word_family": [
-        "bet (n)"
+        "bet (n.)",
+        "betting (n.)",
+        "bettor (n.)"
       ],
       "found_in": "passage",
       "context": "WOMAN:Right.Mr Jones, I'm getting a couple of quotes coming up on the computer now, and best bet looks like being with a company called Red Flag."
@@ -841,10 +1053,11 @@
       ],
       "meaning_vi": "chi phí, giá cả",
       "word_family": [
-        "cost",
-        "costly",
-        "cost (v)",
-        "costly (adj)"
+        "cost (v.)",
+        "costly (adj.)",
+        "costliness (n.)",
+        "costless (adj.)",
+        "costing (n.)"
       ],
       "found_in": "question",
       "context": "Annual cost: $ _____"
@@ -860,11 +1073,12 @@
       ],
       "meaning_vi": "động lực thúc đẩy, yếu tố chi phối",
       "word_family": [
-        "drive (v)",
-        "drive (n)",
-        "drive",
-        "driving",
-        "driven (adj)"
+        "drive (n.)",
+        "drive (v.)",
+        "driven (adj.)",
+        "driverless (adj.)",
+        "driving (adj.)",
+        "driving (n.)"
       ],
       "found_in": "both",
       "context": "WOMAN:And will there be any other named drivers?"
@@ -880,9 +1094,16 @@
       ],
       "meaning_vi": "đáng mến, dễ thương",
       "word_family": [
-        "love (n)",
-        "lovely (adj)",
-        "loveliness"
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
       ],
       "found_in": "passage",
       "context": "WOMAN:Lovely.I presume you've had a previous insurer."
@@ -898,11 +1119,10 @@
       ],
       "meaning_vi": "giới thiệu, đề xuất",
       "word_family": [
-        "recommendation (n)",
-        "recommended (adj)",
-        "recommend (v)",
-        "recommendation",
-        "recommended"
+        "recommendation (n.)",
+        "recommended (adj.)",
+        "unrecommended (adj.)",
+        "recommendable (adj.)"
       ],
       "found_in": "question",
       "context": "Recommended Insurance arrangement — Name of company: _____"
@@ -917,10 +1137,11 @@
       ],
       "meaning_vi": "có vẻ như, dường như",
       "word_family": [
-        "seem (v)",
-        "seemingly (adv)",
-        "seeming",
-        "seemingly"
+        "seeming (adj.)",
+        "seemingly (adv.)",
+        "seemly (adj.)",
+        "unseemly (adj.)",
+        "unseemliness (n.)"
       ],
       "found_in": "passage",
       "context": "MAN:Oh, well, that seems OK.Ha, it's quite a bit lower than I've been paying up to now."

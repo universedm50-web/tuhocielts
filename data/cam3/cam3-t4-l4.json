@@ -107,9 +107,16 @@
       "ipa": "/ˈlektʃərər/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "giảng viên đại học",
-      "word_family": ["lecture", "lecturing"],
+      "word_family": [
+        "lecture (n.)",
+        "lecture (v.)",
+        "lecturing (n.)",
+        "lectureship (n.)"
+      ],
       "found_in": "passage",
       "context": "You will hear a talk given by a university lecturer about the impact of environmental noise on a proposed building site."
     },
@@ -118,9 +125,16 @@
       "ipa": "/ˈɪmpækt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Urbanization & Architecture"],
+      "topics": [
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "tác động, ảnh hưởng",
-      "word_family": ["impactful"],
+      "word_family": [
+        "impact (v.)",
+        "impacted (adj.)",
+        "impactful (adj.)"
+      ],
       "found_in": "passage",
       "context": "You will hear a talk given by a university lecturer about the impact of environmental noise on a proposed building site."
     },
@@ -129,9 +143,16 @@
       "ipa": "/ɪnˌvaɪrənˈmentl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "thuộc về môi trường",
-      "word_family": ["environment", "environmentalist", "environmentally"],
+      "word_family": [
+        "environment (n.)",
+        "environmentally (adv.)",
+        "environmentalism (n.)",
+        "environmentalist (n.)"
+      ],
       "found_in": "passage",
       "context": "I'm Paula Bundell, and I am giving you the lectures on environmental noise this term."
     },
@@ -140,9 +161,17 @@
       "ipa": "/prəˈpəʊzd/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "được đề xuất, dự kiến",
-      "word_family": ["propose", "proposal"],
+      "word_family": [
+        "propose (v.)",
+        "proposal (n.)",
+        "proposer (n.)",
+        "proponent (n.)",
+        "proposition (n.)"
+      ],
       "found_in": "passage",
       "context": "I understand that you are all familiar with the proposed development site at Manchester Park."
     },
@@ -151,9 +180,18 @@
       "ipa": "/saɪt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "khu đất, địa điểm xây dựng",
-      "word_family": ["onsite", "offsite"],
+      "word_family": [
+        "site (v.)",
+        "sited (adj.)",
+        "on-site (adj.)",
+        "on-site (adv.)",
+        "off-site (adj.)",
+        "off-site (adv.)"
+      ],
       "found_in": "both",
       "context": "This site is not as bad as some I have researched in the past."
     },
@@ -162,9 +200,18 @@
       "ipa": "/tɜːm/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "học kỳ",
-      "word_family": ["midterm"],
+      "word_family": [
+        "term (v.)",
+        "termly (adj.)",
+        "termly (adv.)",
+        "terminology (n.)",
+        "terminological (adj.)",
+        "terminologically (adv.)"
+      ],
       "found_in": "passage",
       "context": "I'm Paula Bundell, and I am giving you the lectures on environmental noise this term."
     },
@@ -173,9 +220,24 @@
       "ipa": "/ɪˈfekt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "ảnh hưởng, tác động",
-      "word_family": ["effective", "effectively", "effectiveness", "ineffective"],
+      "word_family": [
+        "effect (v.)",
+        "effective (adj.)",
+        "ineffective (adj.)",
+        "effectively (adv.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
+      ],
       "found_in": "passage",
       "context": "Today, we're going to look into the effects of noise on a planned housing estate."
     },
@@ -184,9 +246,18 @@
       "ipa": "/plænd/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "được quy hoạch, có kế hoạch",
-      "word_family": ["plan", "planner", "planning", "unplanned"],
+      "word_family": [
+        "plan (n.)",
+        "plan (v.)",
+        "planner (n.)",
+        "planning (n.)",
+        "unplanned (adj.)",
+        "replan (v.)"
+      ],
       "found_in": "passage",
       "context": "Today, we're going to look into the effects of noise on a planned housing estate."
     },
@@ -195,9 +266,20 @@
       "ipa": "/ˈhaʊzɪŋ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "Society & Demographics"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
       "meaning_vi": "nhà ở, khu dân cư",
-      "word_family": ["house", "household"],
+      "word_family": [
+        "house (n.)",
+        "house (v.)",
+        "household (n.)",
+        "household (adj.)",
+        "householder (n.)",
+        "rehouse (v.)",
+        "unhoused (adj.)"
+      ],
       "found_in": "passage",
       "context": "As you all know, the normal noise threshold for private housing is 55 decibels."
     },
@@ -206,9 +288,11 @@
       "ipa": "/ɪˈsteɪt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "khu nhà ở, khu bất động sản",
-      "word_family": ["real estate"],
+      "word_family": [],
       "found_in": "passage",
       "context": "Today, we're going to look into the effects of noise on a planned housing estate."
     },
@@ -217,9 +301,18 @@
       "ipa": "/pəˈtɪkjələli/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "đặc biệt là, nhất là",
-      "word_family": ["particular"],
+      "word_family": [
+        "particular (adj.)",
+        "particular (n.)",
+        "particulars (n.)",
+        "particularity (n.)",
+        "particularize (v.)",
+        "particularization (n.)"
+      ],
       "found_in": "passage",
       "context": "In a particularly difficult part of the new Manchester Park area."
     },
@@ -228,9 +321,18 @@
       "ipa": "/rɪˈsɜːtʃ/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Education & Learning", "Science & Space"],
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
       "meaning_vi": "nghiên cứu",
-      "word_family": ["researcher"],
+      "word_family": [
+        "research (n.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
       "found_in": "passage",
       "context": "This site is not as bad as some I have researched in the past."
     },
@@ -239,9 +341,21 @@
       "ipa": "/ədˈvɑːntɪdʒ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "lợi thế, ưu điểm",
-      "word_family": ["advantageous", "disadvantage"],
+      "word_family": [
+        "advantage (v.)",
+        "advantaged (adj.)",
+        "advantageous (adj.)",
+        "advantageously (adv.)",
+        "disadvantage (n.)",
+        "disadvantage (v.)",
+        "disadvantaged (adj.)",
+        "disadvantageous (adj.)",
+        "disadvantageously (adv.)"
+      ],
       "found_in": "passage",
       "context": "And this is a great advantage to the site."
     },
@@ -250,7 +364,9 @@
       "ipa": "/ˈhaɪweɪ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "đường cao tốc, xa lộ",
       "word_family": [],
       "found_in": "passage",
@@ -261,7 +377,9 @@
       "ipa": "/ˈsʌmwɒt/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "phần nào, ở mức độ nào đó",
       "word_family": [],
       "found_in": "passage",
@@ -272,9 +390,21 @@
       "ipa": "/rɪˈdjuːs/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature", "Transport & Infrastructure"],
+      "topics": [
+        "Environment & Nature",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "giảm, cắt giảm",
-      "word_family": ["reduction", "reduced"],
+      "word_family": [
+        "reduced (adj.)",
+        "reducible (adj.)",
+        "irreducible (adj.)",
+        "reduction (n.)",
+        "reductive (adj.)",
+        "reductionism (n.)",
+        "reductionist (n.)",
+        "reductionist (adj.)"
+      ],
       "found_in": "both",
       "context": "The only noise after dark is from the highway, and the traffic is somewhat reduced between 7:30 pm and 5:30 am."
     },
@@ -283,9 +413,26 @@
       "ipa": "/əˈfekt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Society & Demographics"],
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
       "meaning_vi": "ảnh hưởng đến, tác động đến",
-      "word_family": ["affected", "unaffected"],
+      "word_family": [
+        "affect (n.)",
+        "affected (adj.)",
+        "unaffected (adj.)",
+        "affectedly (adv.)",
+        "affecting (adj.)",
+        "affectingly (adv.)",
+        "affection (n.)",
+        "affectionate (adj.)",
+        "affectionately (adv.)",
+        "affective (adj.)",
+        "affectively (adv.)",
+        "disaffected (adj.)",
+        "disaffection (n.)"
+      ],
       "found_in": "passage",
       "context": "so the people most affected by the noise will be I expect housewives."
     },
@@ -294,9 +441,21 @@
       "ipa": "/ɪkˈspekt/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "cho rằng, dự đoán",
-      "word_family": ["expectation", "expected", "unexpected"],
+      "word_family": [
+        "expectation (n.)",
+        "expectancy (n.)",
+        "expectant (adj.)",
+        "expectantly (adv.)",
+        "expected (adj.)",
+        "expectedly (adv.)",
+        "unexpected (adj.)",
+        "unexpectedly (adv.)",
+        "unexpectedness (n.)"
+      ],
       "found_in": "passage",
       "context": "so the people most affected by the noise will be I expect housewives."
     },
@@ -305,9 +464,14 @@
       "ipa": "/ˈhaʊswaɪf/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Society & Demographics"],
+      "topics": [
+        "Society & Demographics"
+      ],
       "meaning_vi": "nội trợ",
-      "word_family": ["housework"],
+      "word_family": [
+        "house (n.)",
+        "housewifely (adj.)"
+      ],
       "found_in": "both",
       "context": "so the people most affected by the noise will be I expect housewives."
     },
@@ -316,9 +480,14 @@
       "ipa": "/əˈbeɪt/",
       "pos": "v",
       "cefr": "C2",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "dịu đi, giảm bớt (tiếng ồn, cường độ)",
-      "word_family": ["abatement", "unabated"],
+      "word_family": [
+        "abatement (n.)",
+        "unabated (adj.)"
+      ],
       "found_in": "passage",
       "context": "The noise will have abated to a fairly large extent."
     },
@@ -327,9 +496,17 @@
       "ipa": "/ˈfeəli/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "khá, tương đối",
-      "word_family": ["fair", "fairness"],
+      "word_family": [
+        "fair (adj.)",
+        "fairness (n.)",
+        "unfair (adj.)",
+        "unfairly (adv.)",
+        "unfairness (n.)"
+      ],
       "found_in": "passage",
       "context": "The noise will have abated to a fairly large extent."
     },
@@ -338,9 +515,21 @@
       "ipa": "/ɪkˈstent/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Transport & Infrastructure"],
+      "topics": [
+        "Environment & Nature",
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "mức độ, phạm vi",
-      "word_family": ["extend", "extensive"],
+      "word_family": [
+        "extend (v.)",
+        "extendable (adj.)",
+        "extensible (adj.)",
+        "extended (adj.)",
+        "extension (n.)",
+        "extensive (adj.)",
+        "extensively (adv.)",
+        "extensiveness (n.)"
+      ],
       "found_in": "passage",
       "context": "The noise will have abated to a fairly large extent."
     },
@@ -349,9 +538,17 @@
       "ipa": "/ˈsɜːtnli/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "chắc chắn, rõ ràng",
-      "word_family": ["certain", "certainty", "uncertain"],
+      "word_family": [
+        "certain (adj.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
       "found_in": "passage",
       "context": "The weekends are still a problem of course, but the traffic is certainly reduced on Saturdays to a large extent."
     },
@@ -360,9 +557,17 @@
       "ipa": "/ˌmɒdɪfɪˈkeɪʃn/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "sự sửa đổi, điều chỉnh thiết kế",
-      "word_family": ["modify", "modified"],
+      "word_family": [
+        "modify (v.)",
+        "modified (adj.)",
+        "unmodified (adj.)",
+        "modifiable (adj.)",
+        "modifier (n.)"
+      ],
       "found_in": "passage",
       "context": "Of course, modifications to houses will be necessary at a site like this, and they come at a significant cost to the developer and home buyer."
     },
@@ -371,9 +576,17 @@
       "ipa": "/ˈnesəsəri/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "cần thiết",
-      "word_family": ["necessity", "necessarily", "unnecessary"],
+      "word_family": [
+        "necessarily (adv.)",
+        "necessitate (v.)",
+        "necessity (n.)",
+        "unnecessary (adj.)",
+        "unnecessarily (adv.)"
+      ],
       "found_in": "passage",
       "context": "Of course, modifications to houses will be necessary at a site like this."
     },
@@ -382,9 +595,22 @@
       "ipa": "/sɪɡˈnɪfɪkənt/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Business & Economy", "Urbanization & Architecture"],
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "đáng kể, lớn",
-      "word_family": ["significance", "significantly", "insignificant"],
+      "word_family": [
+        "significance (n.)",
+        "significantly (adv.)",
+        "insignificance (n.)",
+        "insignificant (adj.)",
+        "insignificantly (adv.)",
+        "signify (v.)",
+        "signification (n.)",
+        "sign (n.)",
+        "sign (v.)"
+      ],
       "found_in": "passage",
       "context": "and they come at a significant cost to the developer and home buyer."
     },
@@ -393,9 +619,20 @@
       "ipa": "/dɪˈveləpər/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "Business & Economy"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Business & Economy"
+      ],
       "meaning_vi": "nhà phát triển bất động sản, chủ đầu tư",
-      "word_family": ["develop", "development"],
+      "word_family": [
+        "develop (v.)",
+        "developed (adj.)",
+        "developing (adj.)",
+        "development (n.)",
+        "developmental (adj.)",
+        "redevelop (v.)",
+        "redevelopment (n.)"
+      ],
       "found_in": "passage",
       "context": "and they come at a significant cost to the developer and home buyer."
     },
@@ -404,9 +641,13 @@
       "ipa": "/ˈaʊtlaɪn/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "phác thảo, nêu khái quát",
-      "word_family": [],
+      "word_family": [
+        "outline (n.)"
+      ],
       "found_in": "passage",
       "context": "The modifications I'm about to outline will add about $25,000 to the price of a newly built house."
     },
@@ -415,9 +656,20 @@
       "ipa": "/ˈnjuːli/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "mới (được xây dựng)",
-      "word_family": ["new", "renew"],
+      "word_family": [
+        "new (adj.)",
+        "newness (n.)",
+        "renew (v.)",
+        "renewable (adj.)",
+        "non-renewable (adj.)",
+        "renewal (n.)",
+        "renewed (adj.)",
+        "anew (adv.)"
+      ],
       "found_in": "passage",
       "context": "The modifications I'm about to outline will add about $25,000 to the price of a newly built house."
     },
@@ -426,9 +678,21 @@
       "ipa": "/dɪˈzaɪərəbl/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "đáng sống, được ưa chuộng",
-      "word_family": ["desire", "desirability", "undesirable"],
+      "word_family": [
+        "desire (n.)",
+        "desire (v.)",
+        "desirability (n.)",
+        "desirably (adv.)",
+        "undesirable (adj.)",
+        "undesirably (adv.)",
+        "undesirability (n.)",
+        "desired (adj.)",
+        "desirous (adj.)"
+      ],
       "found_in": "passage",
       "context": "That will still mean a cheaper house than in a less noisy and more desirable area."
     },
@@ -437,7 +701,9 @@
       "ipa": "/ˈbækɡraʊnd/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "thông tin nền, bối cảnh",
       "word_family": [],
       "found_in": "passage",
@@ -448,7 +714,9 @@
       "ipa": "/əˈstreɪ/",
       "pos": "adv",
       "cefr": "C2",
-      "topics": ["Culture, Art & Language"],
+      "topics": [
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "lạc hướng, thừa thãi (trong cụm 'not go astray': rất hữu ích)",
       "word_family": [],
       "found_in": "passage",
@@ -459,9 +727,21 @@
       "ipa": "/fəˈmɪliər/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "quen thuộc, biết rõ",
-      "word_family": ["familiarity", "familiarize", "unfamiliar"],
+      "word_family": [
+        "familiar (n.)",
+        "familiarity (n.)",
+        "familiarize (v.)",
+        "familiarise (v.)",
+        "familiarization (n.)",
+        "familiarisation (n.)",
+        "familiarly (adv.)",
+        "unfamiliar (adj.)",
+        "unfamiliarity (n.)"
+      ],
       "found_in": "passage",
       "context": "I understand that you are all familiar with the proposed development site at Manchester Park."
     },
@@ -470,9 +750,21 @@
       "ipa": "/dɪˈveləpmənt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "dự án phát triển (nhà ở, đô thị)",
-      "word_family": ["develop", "developer", "developmental"],
+      "word_family": [
+        "develop (v.)",
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdevelopment (n.)"
+      ],
       "found_in": "passage",
       "context": "I have come to the conclusion that this development should go ahead."
     },
@@ -481,9 +773,22 @@
       "ipa": "/ˈiːstən/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "ở phía đông",
-      "word_family": ["east", "eastward"],
+      "word_family": [
+        "east (n.)",
+        "east (adj.)",
+        "east (adv.)",
+        "easterner (n.)",
+        "easternmost (adj.)",
+        "easterly (adj.)",
+        "easterly (adv.)",
+        "eastward (adj.)",
+        "eastward (adv.)",
+        "eastwards (adv.)"
+      ],
       "found_in": "passage",
       "context": "It's a particularly difficult one in terms of noise, with the highway along the eastern perimeter, and the Blacktown airport not 3 km away to the north."
     },
@@ -492,7 +797,9 @@
       "ipa": "/pəˈrɪmɪtər/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "chu vi, ranh giới bên ngoài",
       "word_family": [],
       "found_in": "passage",
@@ -503,9 +810,14 @@
       "ipa": "/ˌəʊvəˈhed/",
       "pos": "adv",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure"],
+      "topics": [
+        "Transport & Infrastructure"
+      ],
       "meaning_vi": "ở phía trên đầu, trên không",
-      "word_family": [],
+      "word_family": [
+        "overhead (n.)",
+        "overhead (adj.)"
+      ],
       "found_in": "passage",
       "context": "with heavy traffic noise as well as the noise from the light planes overhead."
     },
@@ -514,7 +826,10 @@
       "ipa": "/ˈθreʃhəʊld/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Urbanization & Architecture"],
+      "topics": [
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "ngưỡng, mức giới hạn",
       "word_family": [],
       "found_in": "passage",
@@ -525,9 +840,19 @@
       "ipa": "/ˈpraɪvət/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "tư nhân, riêng tư",
-      "word_family": ["privacy", "privately"],
+      "word_family": [
+        "private (n.)",
+        "privacy (n.)",
+        "privately (adv.)",
+        "privatise (v.)",
+        "privatize (v.)",
+        "privatisation (n.)",
+        "privatization (n.)"
+      ],
       "found_in": "passage",
       "context": "As you all know, the normal noise threshold for private housing is 55 decibels."
     },
@@ -536,7 +861,10 @@
       "ipa": "/ˈdesɪbel/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Environment & Nature", "Science & Space"],
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
       "meaning_vi": "đề-xi-ben (đơn vị đo cường độ âm thanh)",
       "word_family": [],
       "found_in": "both",
@@ -547,9 +875,21 @@
       "ipa": "/ˈlevl/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "mức độ, cường độ",
-      "word_family": [],
+      "word_family": [
+        "level (adj.)",
+        "level (v.)",
+        "leveler (n.)",
+        "leveller (n.)",
+        "leveling (n.)",
+        "levelling (n.)",
+        "levelly (adv.)",
+        "multilevel (adj.)",
+        "multi-level (adj.)"
+      ],
       "found_in": "both",
       "context": "At this site, the levels have been recorded as high as 67 decibels."
     },
@@ -558,9 +898,20 @@
       "ipa": "/rɪˈkɔːd/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Science & Space", "Environment & Nature"],
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
       "meaning_vi": "ghi nhận, đo được",
-      "word_family": ["recording", "recorder"],
+      "word_family": [
+        "record (n.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
+        "recorder (n.)",
+        "recording (n.)",
+        "record-breaking (adj.)"
+      ],
       "found_in": "passage",
       "context": "At this site, the levels have been recorded as high as 67 decibels."
     },
@@ -569,9 +920,27 @@
       "ipa": "/kənˈstrʌkʃn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "việc xây dựng, cấu tạo",
-      "word_family": ["construct", "constructive", "reconstruct"],
+      "word_family": [
+        "construct (v.)",
+        "construct (n.)",
+        "constructive (adj.)",
+        "constructively (adv.)",
+        "constructiveness (n.)",
+        "unconstructive (adj.)",
+        "constructor (n.)",
+        "constructivism (n.)",
+        "constructivist (adj.)",
+        "constructivist (n.)",
+        "reconstruct (v.)",
+        "reconstruction (n.)",
+        "reconstructive (adj.)",
+        "deconstruct (v.)",
+        "deconstruction (n.)"
+      ],
       "found_in": "both",
       "context": "The construction of the houses has to be somewhat modified from houses in most areas."
     },
@@ -580,9 +949,17 @@
       "ipa": "/ˈmɒdɪfaɪ/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "sửa đổi, điều chỉnh",
-      "word_family": ["modification", "modified"],
+      "word_family": [
+        "modification (n.)",
+        "modified (adj.)",
+        "unmodified (adj.)",
+        "modifiable (adj.)",
+        "modifier (n.)"
+      ],
       "found_in": "both",
       "context": "The construction of the houses has to be somewhat modified from houses in most areas."
     },
@@ -591,9 +968,27 @@
       "ipa": "/ˈspeʃəlaɪzd/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "Technology & Innovation"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "chuyên dụng, đặc biệt",
-      "word_family": ["specialize", "specialist", "specialization"],
+      "word_family": [
+        "special (adj.)",
+        "special (n.)",
+        "specially (adv.)",
+        "specialisation (n.)",
+        "specialise (v.)",
+        "specialised (adj.)",
+        "specialist (n.)",
+        "specialist (adj.)",
+        "specialism (n.)",
+        "speciality (n.)",
+        "specialization (n.)",
+        "specialize (v.)",
+        "specialty (n.)",
+        "unspecialized (adj.)"
+      ],
       "found_in": "passage",
       "context": "In the houses on the highway, and in the noisiest areas of this site, there will be a need for specialized double glazing."
     },
@@ -602,9 +997,13 @@
       "ipa": "/ˌdʌbl ˈɡleɪzɪŋ/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "cửa kính hai lớp (cách âm, cách nhiệt)",
-      "word_family": ["double-glazed", "glaze"],
+      "word_family": [
+        "double-glazed (adj.)"
+      ],
       "found_in": "both",
       "context": "Specialized double glazing requires a larger air gap between the inner and outer glass than normal double glazing."
     },
@@ -613,9 +1012,16 @@
       "ipa": "/əˈkuːstɪk/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture", "Science & Space"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Science & Space"
+      ],
       "meaning_vi": "thuộc về âm học, cách âm",
-      "word_family": ["acoustics", "acoustically"],
+      "word_family": [
+        "acoustical (adj.)",
+        "acoustically (adv.)",
+        "acoustics (n.)"
+      ],
       "found_in": "both",
       "context": "And special acoustic seals will have to be fitted to the doors."
     },
@@ -624,9 +1030,19 @@
       "ipa": "/siːl/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "gioăng bịt kín, lớp đệm kín",
-      "word_family": ["sealed", "sealant"],
+      "word_family": [
+        "seal (v.)",
+        "sealant (n.)",
+        "sealed (adj.)",
+        "unsealed (adj.)",
+        "reseal (v.)",
+        "resealable (adj.)",
+        "unseal (v.)"
+      ],
       "found_in": "both",
       "context": "And special acoustic seals will have to be fitted to the doors."
     },
@@ -635,9 +1051,29 @@
       "ipa": "/fɪt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "lắp đặt, gắn vào",
-      "word_family": ["fitting", "fitted"],
+      "word_family": [
+        "fit (n.)",
+        "fit (adj.)",
+        "fitness (n.)",
+        "fitly (adv.)",
+        "fitting (adj.)",
+        "fitting (n.)",
+        "fittingly (adv.)",
+        "fitted (adj.)",
+        "fitter (n.)",
+        "unfit (adj.)",
+        "unfitness (n.)",
+        "befit (v.)",
+        "befitting (adj.)",
+        "misfit (n.)",
+        "outfit (n.)",
+        "outfit (v.)",
+        "retrofit (v.)"
+      ],
       "found_in": "both",
       "context": "And special acoustic seals will have to be fitted to the doors."
     },
@@ -646,9 +1082,20 @@
       "ipa": "/ɪkˈstɪəriər/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "bên ngoài, ngoại thất",
-      "word_family": ["interior"],
+      "word_family": [
+        "exterior (n.)",
+        "external (adj.)",
+        "externally (adv.)",
+        "externality (n.)",
+        "externalize (v.)",
+        "externalise (v.)",
+        "externalization (n.)",
+        "externalisation (n.)"
+      ],
       "found_in": "passage",
       "context": "All exterior doors in this especially noisy pocket will have to be solid core wood doors with hinges."
     },
@@ -657,9 +1104,20 @@
       "ipa": "/ɪˈspeʃəli/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "đặc biệt là",
-      "word_family": ["especial"],
+      "word_family": [
+        "especial (adj.)",
+        "special (adj.)",
+        "special (n.)",
+        "specialist (adj./n.)",
+        "specialize (v.)",
+        "specialization (n.)",
+        "specialty (n.)",
+        "specially (adv.)"
+      ],
       "found_in": "passage",
       "context": "All exterior doors in this especially noisy pocket will have to be solid core wood doors with hinges."
     },
@@ -668,9 +1126,14 @@
       "ipa": "/ˈpɒkɪt/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "khu vực nhỏ, vùng cục bộ",
-      "word_family": [],
+      "word_family": [
+        "pocket (v.)",
+        "pocketful (n.)"
+      ],
       "found_in": "passage",
       "context": "All exterior doors in this especially noisy pocket will have to be solid core wood doors with hinges."
     },
@@ -679,9 +1142,18 @@
       "ipa": "/ˈsɒlɪd/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "đặc, chắc chắn",
-      "word_family": ["solidify", "solidity"],
+      "word_family": [
+        "solid (n.)",
+        "solidly (adv.)",
+        "solidity (n.)",
+        "solidness (n.)",
+        "solidify (v.)",
+        "solidification (n.)"
+      ],
       "found_in": "passage",
       "context": "All exterior doors in this especially noisy pocket will have to be solid core wood doors with hinges."
     },
@@ -690,9 +1162,15 @@
       "ipa": "/kɔːr/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "lõi, phần nhân bên trong",
-      "word_family": [],
+      "word_family": [
+        "core (adj.)",
+        "core (v.)",
+        "corer (n.)"
+      ],
       "found_in": "passage",
       "context": "All exterior doors in this especially noisy pocket will have to be solid core wood doors with hinges."
     },
@@ -701,9 +1179,15 @@
       "ipa": "/hɪndʒ/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "bản lề cửa",
-      "word_family": ["hinged"],
+      "word_family": [
+        "hinge (v.)",
+        "hinged (adj.)",
+        "unhinged (adj.)"
+      ],
       "found_in": "passage",
       "context": "All exterior doors in this especially noisy pocket will have to be solid core wood doors with hinges."
     },
@@ -712,9 +1196,14 @@
       "ipa": "/əˈdʒeɪsnt/",
       "pos": "adj",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "liền kề, sát bên",
-      "word_family": ["adjacency"],
+      "word_family": [
+        "adjacency (n.)",
+        "adjacently (adv.)"
+      ],
       "found_in": "passage",
       "context": "Every house built on this site, uh, not just those adjacent to the highway or nearest to the airport, will require high density insulation materials in the roof."
     },
@@ -723,9 +1212,14 @@
       "ipa": "/rɪˈkwaɪər/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "yêu cầu, đòi hỏi",
-      "word_family": ["requirement", "required"],
+      "word_family": [
+        "requirement (n.)",
+        "required (adj.)"
+      ],
       "found_in": "passage",
       "context": "All ceilings will require double thickness plasterboard to be used in the construction."
     },
@@ -734,9 +1228,16 @@
       "ipa": "/ˈdensəti/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture", "Science & Space"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Science & Space"
+      ],
       "meaning_vi": "mật độ, tỷ trọng",
-      "word_family": ["dense", "densely"],
+      "word_family": [
+        "dense (adj.)",
+        "densely (adv.)",
+        "denseness (n.)"
+      ],
       "found_in": "passage",
       "context": "will require high density insulation materials in the roof."
     },
@@ -745,9 +1246,17 @@
       "ipa": "/ˌɪnsjuˈleɪʃn/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "vật liệu cách âm, cách nhiệt",
-      "word_family": ["insulate", "insulated", "insulator"],
+      "word_family": [
+        "insulate (v.)",
+        "insulator (n.)",
+        "insulated (adj.)",
+        "uninsulated (adj.)",
+        "insulating (adj.)"
+      ],
       "found_in": "passage",
       "context": "will require high density insulation materials in the roof."
     },
@@ -756,9 +1265,22 @@
       "ipa": "/məˈtɪəriəl/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "vật liệu",
-      "word_family": [],
+      "word_family": [
+        "material (adj.)",
+        "materially (adv.)",
+        "immaterial (adj.)",
+        "materialise (v.)",
+        "materialize (v.)",
+        "materialisation (n.)",
+        "materialization (n.)",
+        "materialism (n.)",
+        "materialist (n.)",
+        "materialistic (adj.)"
+      ],
       "found_in": "passage",
       "context": "will require high density insulation materials in the roof."
     },
@@ -767,9 +1289,17 @@
       "ipa": "/ˈɪnsjuleɪt/",
       "pos": "v",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "cách âm, cách nhiệt",
-      "word_family": ["insulation", "insulated", "insulator"],
+      "word_family": [
+        "insulation (n.)",
+        "insulator (n.)",
+        "insulated (adj.)",
+        "uninsulated (adj.)",
+        "insulating (adj.)"
+      ],
       "found_in": "passage",
       "context": "Not only will all the roofs need insulating, the exterior walls will be required to be double brick."
     },
@@ -778,9 +1308,16 @@
       "ipa": "/brɪk/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "gạch xây dựng",
-      "word_family": ["brickwork", "bricklayer"],
+      "word_family": [
+        "brick (v.)",
+        "bricklayer (n.)",
+        "bricklaying (n.)",
+        "brickwork (n.)"
+      ],
       "found_in": "passage",
       "context": "Not only will all the roofs need insulating, the exterior walls will be required to be double brick."
     },
@@ -789,7 +1326,9 @@
       "ipa": "/ˈsiːlɪŋ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "trần nhà",
       "word_family": [],
       "found_in": "both",
@@ -800,9 +1339,19 @@
       "ipa": "/ˈθɪknəs/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "độ dày",
-      "word_family": ["thick", "thicken", "thickly"],
+      "word_family": [
+        "thick (adj.)",
+        "thick (adv.)",
+        "thick (n.)",
+        "thicken (v.)",
+        "thickener (n.)",
+        "thickening (n.)",
+        "thickly (adv.)"
+      ],
       "found_in": "both",
       "context": "The thickness of the glass is also a factor, 8 millimeters on the outside, and 6 on the inside pane."
     },
@@ -811,9 +1360,14 @@
       "ipa": "/ˈplɑːstəbɔːd/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "tấm thạch cao",
-      "word_family": ["plaster"],
+      "word_family": [
+        "plaster (n.)",
+        "plaster (v.)"
+      ],
       "found_in": "both",
       "context": "All ceilings will require double thickness plasterboard to be used in the construction."
     },
@@ -822,9 +1376,24 @@
       "ipa": "/məˈkænɪkl/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Technology & Innovation", "Urbanization & Architecture"],
+      "topics": [
+        "Technology & Innovation",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "cơ khí, chạy bằng máy",
-      "word_family": ["mechanic", "mechanism", "mechanically"],
+      "word_family": [
+        "mechanic (n.)",
+        "mechanics (n.)",
+        "mechanically (adv.)",
+        "mechanism (n.)",
+        "mechanistic (adj.)",
+        "mechanise (v.)",
+        "mechanize (v.)",
+        "mechanisation (n.)",
+        "mechanization (n.)",
+        "mechanised (adj.)",
+        "mechanized (adj.)"
+      ],
       "found_in": "both",
       "context": "In the noisiest areas, mechanical ventilation will have to be installed in the exterior walls."
     },
@@ -833,9 +1402,18 @@
       "ipa": "/ˌventɪˈleɪʃn/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "hệ thống thông gió",
-      "word_family": ["ventilate", "ventilator"],
+      "word_family": [
+        "ventilate (v.)",
+        "ventilator (n.)",
+        "ventilated (adj.)",
+        "unventilated (adj.)",
+        "vent (n.)",
+        "vent (v.)"
+      ],
       "found_in": "both",
       "context": "In the noisiest areas, mechanical ventilation will have to be installed in the exterior walls."
     },
@@ -844,9 +1422,19 @@
       "ipa": "/ɪnˈstɔːl/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "Technology & Innovation"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "lắp đặt",
-      "word_family": ["installation", "installer"],
+      "word_family": [
+        "installation (n.)",
+        "installer (n.)",
+        "installed (adj.)",
+        "uninstall (v.)",
+        "reinstall (v.)",
+        "reinstallation (n.)"
+      ],
       "found_in": "passage",
       "context": "In the noisiest areas, mechanical ventilation will have to be installed in the exterior walls."
     },
@@ -855,9 +1443,19 @@
       "ipa": "/siːld/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "được đóng kín, bịt kín",
-      "word_family": ["seal", "unsealed"],
+      "word_family": [
+        "seal (n.)",
+        "seal (v.)",
+        "sealant (n.)",
+        "unsealed (adj.)",
+        "reseal (v.)",
+        "resealable (adj.)",
+        "unseal (v.)"
+      ],
       "found_in": "passage",
       "context": "In those areas with sealed windows, it will be necessary to fit fans with absorbers to cut out the noise in those particular houses."
     },
@@ -866,9 +1464,23 @@
       "ipa": "/əbˈzɔːbər/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture", "Technology & Innovation"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "bộ phận hấp thụ (âm thanh), bộ tiêu âm",
-      "word_family": ["absorb", "absorption", "absorbent"],
+      "word_family": [
+        "absorb (v.)",
+        "absorbed (adj.)",
+        "absorbing (adj.)",
+        "absorbent (adj.)",
+        "absorbent (n.)",
+        "absorption (n.)",
+        "absorptive (adj.)",
+        "unabsorbed (adj.)",
+        "reabsorb (v.)",
+        "reabsorption (n.)"
+      ],
       "found_in": "passage",
       "context": "it will be necessary to fit fans with absorbers to cut out the noise in those particular houses."
     },
@@ -877,9 +1489,18 @@
       "ipa": "/pəˈtɪkjələr/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "cụ thể, đặc biệt",
-      "word_family": ["particularly"],
+      "word_family": [
+        "particular (n.)",
+        "particulars (n.)",
+        "particularity (n.)",
+        "particularize (v.)",
+        "particularization (n.)",
+        "particularly (adv.)"
+      ],
       "found_in": "passage",
       "context": "to cut out the noise in those particular houses."
     },
@@ -888,9 +1509,15 @@
       "ipa": "/ˈeə kəndɪʃənɪŋ/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture", "Technology & Innovation"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "điều hòa không khí",
-      "word_family": ["air conditioner", "air-conditioned"],
+      "word_family": [
+        "air conditioner (n.)",
+        "air-conditioned (adj.)"
+      ],
       "found_in": "both",
       "context": "Air conditioning units could also be fitted in the ceilings of such houses, but this is substantially more expensive than fans, and may not be needed on this site."
     },
@@ -899,9 +1526,21 @@
       "ipa": "/ˈjuːnɪt/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture", "Technology & Innovation"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
       "meaning_vi": "bộ phận, thiết bị, máy",
-      "word_family": [],
+      "word_family": [
+        "unite (v.)",
+        "united (adj.)",
+        "unity (n.)",
+        "union (n.)",
+        "unify (v.)",
+        "unification (n.)",
+        "unitary (adj.)",
+        "subunit (n.)"
+      ],
       "found_in": "passage",
       "context": "Air conditioning units could also be fitted in the ceilings of such houses."
     },
@@ -910,9 +1549,20 @@
       "ipa": "/səbˈstænʃəli/",
       "pos": "adv",
       "cefr": "C1",
-      "topics": ["Business & Economy"],
+      "topics": [
+        "Business & Economy"
+      ],
       "meaning_vi": "đáng kể, nhiều hơn hẳn",
-      "word_family": ["substantial"],
+      "word_family": [
+        "substance (n.)",
+        "substantial (adj.)",
+        "insubstantial (adj.)",
+        "insubstantially (adv.)",
+        "substantiate (v.)",
+        "unsubstantiated (adj.)",
+        "substantiation (n.)",
+        "substantive (adj.)"
+      ],
       "found_in": "passage",
       "context": "but this is substantially more expensive than fans, and may not be needed on this site."
     },
@@ -921,9 +1571,16 @@
       "ipa": "/ˈmenʃn/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Media & Communication"],
+      "topics": [
+        "Media & Communication"
+      ],
       "meaning_vi": "đề cập đến, nhắc tới",
-      "word_family": [],
+      "word_family": [
+        "mention (n.)",
+        "mentionable (adj.)",
+        "unmentionable (adj.)",
+        "unmentioned (adj.)"
+      ],
       "found_in": "passage",
       "context": "Coming back now to the double glazing I mentioned before."
     },
@@ -932,7 +1589,9 @@
       "ipa": "/ɡæp/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "khoảng hở, khe hở",
       "word_family": [],
       "found_in": "passage",
@@ -943,9 +1602,18 @@
       "ipa": "/ˈɪnər/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "bên trong",
-      "word_family": ["inside", "outer"],
+      "word_family": [
+        "innermost (adj.)",
+        "inmost (adj.)",
+        "inward (adj.)",
+        "inward (adv.)",
+        "inwards (adv.)",
+        "inwardly (adv.)"
+      ],
       "found_in": "passage",
       "context": "Specialized double glazing requires a larger air gap between the inner and outer glass than normal double glazing."
     },
@@ -954,9 +1622,21 @@
       "ipa": "/ˈaʊtər/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "bên ngoài",
-      "word_family": ["outside", "inner"],
+      "word_family": [
+        "out (adv.)",
+        "out (adj.)",
+        "out (prep.)",
+        "outermost (adj.)",
+        "outside (n.)",
+        "outside (adj.)",
+        "outside (adv.)",
+        "outside (prep.)",
+        "outsider (n.)"
+      ],
       "found_in": "passage",
       "context": "Specialized double glazing requires a larger air gap between the inner and outer glass than normal double glazing."
     },
@@ -965,9 +1645,20 @@
       "ipa": "/ˈfæktər/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "Science & Space"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Science & Space"
+      ],
       "meaning_vi": "yếu tố, nhân tố",
-      "word_family": [],
+      "word_family": [
+        "factor (v.)",
+        "factorial (adj.)",
+        "factorial (n.)",
+        "factorize (v.)",
+        "factorise (v.)",
+        "factorization (n.)",
+        "factorisation (n.)"
+      ],
       "found_in": "passage",
       "context": "The thickness of the glass is also a factor, 8 millimeters on the outside, and 6 on the inside pane."
     },
@@ -976,9 +1667,15 @@
       "ipa": "/ˈmɪlimiːtər/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Science & Space", "Urbanization & Architecture"],
+      "topics": [
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "mi-li-mét",
-      "word_family": ["centimeter", "meter"],
+      "word_family": [
+        "meter (n.)",
+        "metric (adj.)"
+      ],
       "found_in": "passage",
       "context": "The thickness of the glass is also a factor, 8 millimeters on the outside, and 6 on the inside pane."
     },
@@ -987,7 +1684,9 @@
       "ipa": "/peɪn/",
       "pos": "n",
       "cefr": "C1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "ô kính, tấm kính cửa sổ",
       "word_family": [],
       "found_in": "passage",
@@ -998,9 +1697,18 @@
       "ipa": "/ɪˈsenʃl/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "thiết yếu, bắt buộc",
-      "word_family": ["essentially", "non-essential"],
+      "word_family": [
+        "essential (n.)",
+        "essence (n.)",
+        "essentially (adv.)",
+        "inessential (adj.)",
+        "non-essential (adj.)",
+        "non-essential (n.)"
+      ],
       "found_in": "passage",
       "context": "It's essential that the glass be thicker on the outside than on the inside, and that the gap between the panes of glass be a minimum of 7 cm."
     },
@@ -1009,9 +1717,23 @@
       "ipa": "/ˈmɪnɪməm/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture", "Science & Space"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Science & Space"
+      ],
       "meaning_vi": "mức tối thiểu",
-      "word_family": ["minimize", "minimal", "maximum"],
+      "word_family": [
+        "minimum (adj.)",
+        "minimal (adj.)",
+        "minimally (adv.)",
+        "minimalism (n.)",
+        "minimalist (adj.)",
+        "minimalist (n.)",
+        "minimize (v.)",
+        "minimise (v.)",
+        "minimization (n.)",
+        "minimisation (n.)"
+      ],
       "found_in": "passage",
       "context": "and that the gap between the panes of glass be a minimum of 7 cm."
     },
@@ -1020,9 +1742,15 @@
       "ipa": "/ˈɒbviəsli/",
       "pos": "adv",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "rõ ràng, hiển nhiên",
-      "word_family": ["obvious"],
+      "word_family": [
+        "obvious (adj.)",
+        "obviousness (n.)",
+        "unobvious (adj.)"
+      ],
       "found_in": "passage",
       "context": "Obviously, the noise factor will have to be taken into consideration with the layout of the houses."
     },
@@ -1031,9 +1759,25 @@
       "ipa": "/kənˌsɪdəˈreɪʃn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "sự cân nhắc, xem xét",
-      "word_family": ["consider", "considerable", "considerate"],
+      "word_family": [
+        "consider (v.)",
+        "considerable (adj.)",
+        "considerably (adv.)",
+        "inconsiderable (adj.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "considering (prep.)",
+        "considering (conj.)",
+        "considered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
+      ],
       "found_in": "passage",
       "context": "Obviously, the noise factor will have to be taken into consideration with the layout of the houses."
     },
@@ -1042,7 +1786,9 @@
       "ipa": "/ˈleɪaʊt/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "bố cục, cách bố trí mặt bằng",
       "word_family": [],
       "found_in": "both",
@@ -1053,9 +1799,21 @@
       "ipa": "/dɪˈzaɪn/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "thiết kế",
-      "word_family": ["designer"],
+      "word_family": [
+        "design (n.)",
+        "designed (adj.)",
+        "designer (n.)",
+        "designing (adj.)",
+        "redesign (n.)",
+        "redesign (v.)",
+        "redesigned (adj.)",
+        "well-designed (adj.)",
+        "undesigned (adj.)"
+      ],
       "found_in": "passage",
       "context": "Living areas will have to be designed at the back of the houses, away from the highway."
     },
@@ -1064,9 +1822,20 @@
       "ipa": "/ˈleɪər/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "lớp, tầng vật liệu",
-      "word_family": ["layered"],
+      "word_family": [
+        "layer (v.)",
+        "layered (adj.)",
+        "layering (n.)",
+        "multilayer (adj.)",
+        "multilayered (adj.)",
+        "delayer (v.)",
+        "delayering (n.)",
+        "lay (v.)"
+      ],
       "found_in": "passage",
       "context": "two layers of plasterboard will be needed for the interior bedroom walls."
     },
@@ -1075,9 +1844,16 @@
       "ipa": "/ɪnˈtɪəriər/",
       "pos": "adj",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "bên trong, nội thất",
-      "word_family": ["exterior"],
+      "word_family": [
+        "interior (n.)",
+        "interiorise (v.)",
+        "interiorize (v.)",
+        "interiority (n.)"
+      ],
       "found_in": "passage",
       "context": "two layers of plasterboard will be needed for the interior bedroom walls."
     },
@@ -1086,9 +1862,27 @@
       "ipa": "/kənˈstrʌkt/",
       "pos": "v",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "xây dựng, thi công",
-      "word_family": ["construction", "constructive", "reconstruct"],
+      "word_family": [
+        "construct (n.)",
+        "construction (n.)",
+        "constructive (adj.)",
+        "constructively (adv.)",
+        "constructiveness (n.)",
+        "unconstructive (adj.)",
+        "constructor (n.)",
+        "constructivism (n.)",
+        "constructivist (adj.)",
+        "constructivist (n.)",
+        "reconstruct (v.)",
+        "reconstruction (n.)",
+        "reconstructive (adj.)",
+        "deconstruct (v.)",
+        "deconstruction (n.)"
+      ],
       "found_in": "passage",
       "context": "Those rooms constructed at the front of the houses should be garages, laundries, kitchens, bathrooms, and dining rooms."
     },
@@ -1097,9 +1891,18 @@
       "ipa": "/ˈlɔːndri/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "phòng giặt ủi",
-      "word_family": [],
+      "word_family": [
+        "launder (v.)",
+        "laundering (n.)",
+        "launderer (n.)",
+        "laundered (adj.)",
+        "unlaundered (adj.)",
+        "launderette (n.)"
+      ],
       "found_in": "passage",
       "context": "Those rooms constructed at the front of the houses should be garages, laundries, kitchens, bathrooms, and dining rooms."
     },
@@ -1108,9 +1911,19 @@
       "ipa": "/kənˈkluːʒn/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Education & Learning"],
+      "topics": [
+        "Education & Learning"
+      ],
       "meaning_vi": "kết luận",
-      "word_family": ["conclude", "conclusive", "inconclusive"],
+      "word_family": [
+        "conclude (v.)",
+        "concluding (adj.)",
+        "conclusive (adj.)",
+        "conclusively (adv.)",
+        "conclusiveness (n.)",
+        "inconclusive (adj.)",
+        "inconclusively (adv.)"
+      ],
       "found_in": "passage",
       "context": "I have come to the conclusion that this development should go ahead."
     },
@@ -1119,9 +1932,27 @@
       "ipa": "/ˈveəriəs/",
       "pos": "adj",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "đa dạng, nhiều loại khác nhau",
-      "word_family": ["vary", "variety", "variation"],
+      "word_family": [
+        "variously (adv.)",
+        "vary (v.)",
+        "variable (adj.)",
+        "variable (n.)",
+        "variability (n.)",
+        "variably (adv.)",
+        "invariable (adj.)",
+        "invariably (adv.)",
+        "variant (n.)",
+        "variant (adj.)",
+        "variation (n.)",
+        "varied (adj.)",
+        "unvaried (adj.)",
+        "variety (n.)",
+        "varying (adj.)"
+      ],
       "found_in": "passage",
       "context": "But with various acoustic modifications, according to the position of the block in relation to the highway and intersection."
     },
@@ -1130,9 +1961,16 @@
       "ipa": "/əˈkɔːdɪŋ tuː/",
       "pos": "prep",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "tùy theo, căn cứ theo",
-      "word_family": ["accordingly"],
+      "word_family": [
+        "accord (n.)",
+        "accord (v.)",
+        "accordance (n.)",
+        "accordingly (adv.)"
+      ],
       "found_in": "passage",
       "context": "according to the position of the block in relation to the highway and intersection."
     },
@@ -1141,9 +1979,17 @@
       "ipa": "/pəˈzɪʃn/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "vị trí",
-      "word_family": ["positional", "reposition"],
+      "word_family": [
+        "position (v.)",
+        "positional (adj.)",
+        "positioning (n.)",
+        "reposition (v.)",
+        "repositioning (n.)"
+      ],
       "found_in": "passage",
       "context": "according to the position of the block in relation to the highway and intersection."
     },
@@ -1152,9 +1998,18 @@
       "ipa": "/blɒk/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "lô đất, khu nhà",
-      "word_family": [],
+      "word_family": [
+        "block (v.)",
+        "blockage (n.)",
+        "blocked (adj.)",
+        "unblocked (adj.)",
+        "blocking (n.)",
+        "unblock (v.)"
+      ],
       "found_in": "passage",
       "context": "according to the position of the block in relation to the highway and intersection."
     },
@@ -1163,9 +2018,21 @@
       "ipa": "/rɪˈleɪʃn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Urbanization & Architecture"],
+      "topics": [
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "mối tương quan, vị trí tương đối",
-      "word_family": ["relate", "related", "relationship", "relative"],
+      "word_family": [
+        "relate (v.)",
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
+      ],
       "found_in": "passage",
       "context": "according to the position of the block in relation to the highway and intersection."
     },
@@ -1174,9 +2041,17 @@
       "ipa": "/ˌɪntəˈsekʃn/",
       "pos": "n",
       "cefr": "B2",
-      "topics": ["Transport & Infrastructure", "Urbanization & Architecture"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "ngã tư, giao lộ",
-      "word_family": ["intersect"],
+      "word_family": [
+        "intersect (v.)",
+        "intersecting (adj.)",
+        "intersectional (adj.)",
+        "intersectionality (n.)"
+      ],
       "found_in": "passage",
       "context": "according to the position of the block in relation to the highway and intersection."
     },
@@ -1185,9 +2060,15 @@
       "ipa": "/dɪˈvaɪs/",
       "pos": "n",
       "cefr": "B1",
-      "topics": ["Technology & Innovation", "Urbanization & Architecture"],
+      "topics": [
+        "Technology & Innovation",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "thiết bị, dụng cụ",
-      "word_family": [],
+      "word_family": [
+        "devise (v.)",
+        "deviser (n.)"
+      ],
       "found_in": "question",
       "context": "Complete the sentence showing where devices used in reducing noise could be fitted in the houses."
     },
@@ -1196,9 +2077,15 @@
       "ipa": "/riːtʃ/",
       "pos": "v",
       "cefr": "B1",
-      "topics": ["Environment & Nature"],
+      "topics": [
+        "Environment & Nature"
+      ],
       "meaning_vi": "đạt tới, lên tới (mức độ)",
-      "word_family": [],
+      "word_family": [
+        "reach (n.)",
+        "reachable (adj.)",
+        "unreachable (adj.)"
+      ],
       "found_in": "question",
       "context": "The noise levels at the site can reach"
     }
@@ -1207,7 +2094,10 @@
     {
       "phrase": "look into",
       "cefr": "B2",
-      "topics": ["Education & Learning", "Urbanization & Architecture"],
+      "topics": [
+        "Education & Learning",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "xem xét, tìm hiểu, nghiên cứu kỹ",
       "found_in": "passage",
       "context": "Today, we're going to look into the effects of noise on a planned housing estate."
@@ -1215,7 +2105,10 @@
     {
       "phrase": "arrive back",
       "cefr": "B1",
-      "topics": ["Transport & Infrastructure", "Society & Demographics"],
+      "topics": [
+        "Transport & Infrastructure",
+        "Society & Demographics"
+      ],
       "meaning_vi": "quay trở về, về tới nhà",
       "found_in": "passage",
       "context": "By the time most of the students and workers have arrived back home in the evening during the week."
@@ -1223,7 +2116,9 @@
     {
       "phrase": "go astray",
       "cefr": "C2",
-      "topics": ["Culture, Art & Language"],
+      "topics": [
+        "Culture, Art & Language"
+      ],
       "meaning_vi": "đi lạc hướng, trở nên thừa thãi (dùng phủ định 'not go astray': rất có ích)",
       "found_in": "passage",
       "context": "A bit of background would not go astray."
@@ -1231,7 +2126,10 @@
     {
       "phrase": "cut out",
       "cefr": "B2",
-      "topics": ["Environment & Nature", "Urbanization & Architecture"],
+      "topics": [
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
       "meaning_vi": "chặn lại, loại bỏ hoàn toàn (tiếng ồn)",
       "found_in": "passage",
       "context": "In those areas with sealed windows, it will be necessary to fit fans with absorbers to cut out the noise in those particular houses."
@@ -1239,7 +2137,10 @@
     {
       "phrase": "come back to",
       "cefr": "B1",
-      "topics": ["Media & Communication", "Education & Learning"],
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ],
       "meaning_vi": "quay trở lại (một chủ đề đã đề cập trước đó)",
       "found_in": "passage",
       "context": "Coming back now to the double glazing I mentioned before."
@@ -1247,7 +2148,10 @@
     {
       "phrase": "go ahead",
       "cefr": "B1",
-      "topics": ["Urbanization & Architecture", "Business & Economy"],
+      "topics": [
+        "Urbanization & Architecture",
+        "Business & Economy"
+      ],
       "meaning_vi": "được tiến hành, triển khai",
       "found_in": "passage",
       "context": "I have come to the conclusion that this development should go ahead."
@@ -1258,61 +2162,87 @@
       "question_num": "Q31",
       "in_question": "Between what times is the road traffic lightest?",
       "in_passage": "the traffic is somewhat reduced between 7:30 pm and 5:30 am",
-      "topics": ["Transport & Infrastructure", "Urbanization & Architecture"]
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture"
+      ]
     },
     {
       "question_num": "Q32",
       "in_question": "Who will notice the noise most?",
       "in_passage": "so the people most affected by the noise will be I expect housewives.",
-      "topics": ["Urbanization & Architecture", "Society & Demographics"]
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ]
     },
     {
       "question_num": "Q33",
       "in_question": "Which day of the week has the least traffic?",
       "in_passage": "but the traffic is certainly reduced on Saturdays to a large extent.And even more so on Sundays.",
-      "topics": ["Transport & Infrastructure", "Urbanization & Architecture"]
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture"
+      ]
     },
     {
       "question_num": "Q34",
       "in_question": "What will be the extra cost of modifying houses?",
       "in_passage": "The modifications I'm about to outline will add about $25,000 to the price of a newly built house.",
-      "topics": ["Urbanization & Architecture", "Business & Economy"]
+      "topics": [
+        "Urbanization & Architecture",
+        "Business & Economy"
+      ]
     },
     {
       "question_num": "Q35",
       "in_question": "The noise levels at the site can reach 67 decibels.",
       "in_passage": "At this site, the levels have been recorded as high as 67 decibels.",
-      "topics": ["Environment & Nature", "Urbanization & Architecture"]
+      "topics": [
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ]
     },
     {
       "question_num": "Q36",
       "in_question": "double thickness plaster board -> ceilings",
       "in_passage": "All ceilings will require double thickness plasterboard to be used in the construction.",
-      "topics": ["Urbanization & Architecture"]
+      "topics": [
+        "Urbanization & Architecture"
+      ]
     },
     {
       "question_num": "Q37",
       "in_question": "mechanical ventilation -> walls",
       "in_passage": "In the noisiest areas, mechanical ventilation will have to be installed in the exterior walls.",
-      "topics": ["Urbanization & Architecture"]
+      "topics": [
+        "Urbanization & Architecture"
+      ]
     },
     {
       "question_num": "Q38",
       "in_question": "air conditioning -> ceilings",
       "in_passage": "Air conditioning units could also be fitted in the ceilings of such houses",
-      "topics": ["Urbanization & Architecture"]
+      "topics": [
+        "Urbanization & Architecture"
+      ]
     },
     {
       "question_num": "Q39",
       "in_question": "Which is the correct construction for acoustic double glazing?",
       "in_passage": "The thickness of the glass is also a factor, 8 millimeters on the outside, and 6 on the inside pane.It's essential that the glass be thicker on the outside than on the inside, and that the gap between the panes of glass be a minimum of 7 cm.",
-      "topics": ["Urbanization & Architecture", "Technology & Innovation"]
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ]
     },
     {
       "question_num": "Q40",
       "in_question": "What is the best layout for the houses?",
       "in_passage": "Bedrooms and living rooms will have to be built towards the back, and for those houses closest to the highway, two layers of plasterboard will be needed for the interior bedroom walls.Those rooms constructed at the front of the houses should be garages, laundries, kitchens, bathrooms, and dining rooms.",
-      "topics": ["Urbanization & Architecture"]
+      "topics": [
+        "Urbanization & Architecture"
+      ]
     }
   ]
 }

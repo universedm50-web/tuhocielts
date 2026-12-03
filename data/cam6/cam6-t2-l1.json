@@ -138,9 +138,11 @@
       ],
       "meaning_vi": "đi cùng, hộ tống",
       "word_family": [
-        "accompaniment",
-        "accompanied",
-        "accompanying"
+        "accompanied (adj.)",
+        "unaccompanied (adj.)",
+        "accompanying (adj.)",
+        "accompaniment (n.)",
+        "accompanist (n.)"
       ],
       "found_in": "both",
       "context": "though we do ask that children below 8 years of age are accompanied by an adult."
@@ -156,7 +158,8 @@
       ],
       "meaning_vi": "người lớn, người trưởng thành",
       "word_family": [
-        "adulthood"
+        "adult (adj.)",
+        "adulthood (n.)"
       ],
       "found_in": "both",
       "context": "Adults must accompany children under 8"
@@ -172,10 +175,17 @@
       ],
       "meaning_vi": "khuyên, khuyến nghị",
       "word_family": [
-        "advice",
-        "adviser",
-        "advisable",
-        "advisory"
+        "advice (n.)",
+        "advisable (adj.)",
+        "inadvisable (adj.)",
+        "advisability (n.)",
+        "inadvisability (n.)",
+        "advised (adj.)",
+        "advisedly (adv.)",
+        "adviser (n.)",
+        "advisor (n.)",
+        "advisory (adj.)",
+        "advisory (n.)"
       ],
       "found_in": "question",
       "context": "Children advised to wear:"
@@ -191,8 +201,11 @@
       ],
       "meaning_vi": "có sẵn, sẵn có",
       "word_family": [
-        "availability",
-        "unavailable"
+        "avail (v.)",
+        "avail (n.)",
+        "availability (n.)",
+        "unavailable (adj.)",
+        "unavailability (n.)"
       ],
       "found_in": "passage",
       "context": "OK, and one more question, is parking available nearby?"
@@ -206,7 +219,9 @@
         "Society & Demographics"
       ],
       "meaning_vi": "dưới (mức, độ tuổi)",
-      "word_family": [],
+      "word_family": [
+        "below (adv.)"
+      ],
       "found_in": "passage",
       "context": "children below 8 years of age are accompanied by an adult."
     },
@@ -221,7 +236,9 @@
       ],
       "meaning_vi": "lựa chọn tốt nhất, phương án khả dĩ nhất (trong cụm 'your best bet')",
       "word_family": [
-        "betting"
+        "bet (v.)",
+        "betting (n.)",
+        "bettor (n.)"
       ],
       "found_in": "passage",
       "context": "Your best bet is to leave your car at the back of the library"
@@ -237,8 +254,19 @@
       ],
       "meaning_vi": "đặt chỗ, đăng ký trước",
       "word_family": [
-        "booking",
-        "booked"
+        "book (n.)",
+        "bookable (adj.)",
+        "booked (adj.)",
+        "unbooked (adj.)",
+        "booking (n.)",
+        "booklet (n.)",
+        "bookish (adj.)",
+        "bookishly (adv.)",
+        "bookishness (n.)",
+        "rebook (v.)",
+        "overbook (v.)",
+        "overbooked (adj.)",
+        "overbooking (n.)"
       ],
       "found_in": "both",
       "context": "you really should book by calling the education department here."
@@ -267,7 +295,12 @@
         "Urbanization & Architecture"
       ],
       "meaning_vi": "nút bấm",
-      "word_family": [],
+      "word_family": [
+        "button (v.)",
+        "buttoned (adj.)",
+        "unbutton (v.)",
+        "unbuttoned (adj.)"
+      ],
       "found_in": "both",
       "context": "so you need to press the green button for someone to let you in."
     },
@@ -281,7 +314,10 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "lâu đài",
-      "word_family": [],
+      "word_family": [
+        "castle (v.)",
+        "castellated (adj.)"
+      ],
       "found_in": "both",
       "context": "On Saturday the 16th, there's Building Castles."
     },
@@ -296,7 +332,9 @@
       ],
       "meaning_vi": "hang động lớn",
       "word_family": [
-        "cavernous"
+        "cavernous (adj.)",
+        "cavernously (adv.)",
+        "cave (n.)"
       ],
       "found_in": "passage",
       "context": "This is where they make scenes with fishes, underground caverns, and so on."
@@ -311,9 +349,11 @@
       ],
       "meaning_vi": "chắc chắn, nhất định",
       "word_family": [
-        "certain",
-        "certainty",
-        "uncertain"
+        "certain (adj.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
       ],
       "found_in": "passage",
       "context": "We'll certainly try to find some for you."
@@ -328,9 +368,17 @@
       ],
       "meaning_vi": "một cách rõ ràng",
       "word_family": [
-        "clear",
-        "clarity",
-        "clarify"
+        "clear (adj.)",
+        "clear (v.)",
+        "clear (adv.)",
+        "clearness (n.)",
+        "clearance (n.)",
+        "clearing (n.)",
+        "clarify (v.)",
+        "clarification (n.)",
+        "clarity (n.)",
+        "unclear (adj.)",
+        "unclearly (adv.)"
       ],
       "found_in": "passage",
       "context": "but don't worry, it's all clearly labeled."
@@ -346,9 +394,15 @@
       ],
       "meaning_vi": "nghề thủ công, đồ thủ công",
       "word_family": [
-        "craftsman",
-        "craftsmanship",
-        "handicraft"
+        "craft (v.)",
+        "crafty (adj.)",
+        "craftily (adv.)",
+        "craftiness (n.)",
+        "craftsman (n.)",
+        "craftswoman (n.)",
+        "craftsperson (n.)",
+        "craftsmanship (n.)",
+        "crafted (adj.)"
       ],
       "found_in": "both",
       "context": "Do you mean the art and craft workshops?"
@@ -363,9 +417,15 @@
       ],
       "meaning_vi": "đồ trang trí, sự trang trí",
       "word_family": [
-        "decorate",
-        "decorative",
-        "decorator"
+        "decor (n.)",
+        "decorate (v.)",
+        "decorated (adj.)",
+        "undecorated (adj.)",
+        "decorative (adj.)",
+        "decoratively (adv.)",
+        "decorator (n.)",
+        "redecorate (v.)",
+        "redecoration (n.)"
       ],
       "found_in": "passage",
       "context": "which the children might be able to use in the models, you know as decoration?"
@@ -381,7 +441,9 @@
       ],
       "meaning_vi": "phòng ban, bộ phận, khoa",
       "word_family": [
-        "departmental"
+        "departmental (adj.)",
+        "departmentally (adv.)",
+        "departmentalize (v.)"
       ],
       "found_in": "both",
       "context": "you really should book by calling the education department here."
@@ -396,7 +458,10 @@
         "Urbanization & Architecture"
       ],
       "meaning_vi": "thiết bị",
-      "word_family": [],
+      "word_family": [
+        "devise (v.)",
+        "deviser (n.)"
+      ],
       "found_in": "question",
       "context": "Security device: must push the green button to open door"
     },
@@ -410,9 +475,27 @@
       ],
       "meaning_vi": "trực tiếp",
       "word_family": [
-        "directly",
-        "direction",
-        "indirect"
+        "direct (adv.)",
+        "direct (v.)",
+        "directed (adj.)",
+        "direction (n.)",
+        "directional (adj.)",
+        "directive (n.)",
+        "directive (adj.)",
+        "directly (adv.)",
+        "directness (n.)",
+        "director (n.)",
+        "directorate (n.)",
+        "directorial (adj.)",
+        "directorship (n.)",
+        "directory (n.)",
+        "indirect (adj.)",
+        "indirectly (adv.)",
+        "indirectness (n.)",
+        "misdirect (v.)",
+        "misdirection (n.)",
+        "redirect (v.)",
+        "redirection (n.)"
       ],
       "found_in": "passage",
       "context": "But for future reference, I'll give you the direct number."
@@ -427,10 +510,15 @@
       ],
       "meaning_vi": "giáo dục",
       "word_family": [
-        "educate",
-        "educational",
-        "educator",
-        "educated"
+        "educate (v.)",
+        "educated (adj.)",
+        "uneducated (adj.)",
+        "educational (adj.)",
+        "educationally (adv.)",
+        "educationalist (n.)",
+        "educationist (n.)",
+        "educative (adj.)",
+        "educator (n.)"
       ],
       "found_in": "both",
       "context": "you really should book by calling the education department here."
@@ -445,8 +533,11 @@
       ],
       "meaning_vi": "lối vào, cổng vào",
       "word_family": [
-        "enter",
-        "entry"
+        "enter (v.)",
+        "entrant (n.)",
+        "entry (n.)",
+        "re-enter (v.)",
+        "re-entry (n.)"
       ],
       "found_in": "passage",
       "context": "And I do need to tell you that there's a security entrance"
@@ -461,9 +552,15 @@
       ],
       "meaning_vi": "chính xác, đúng vậy",
       "word_family": [
-        "exact",
-        "exactness",
-        "inexact"
+        "exact (adj.)",
+        "exact (v.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
       ],
       "found_in": "passage",
       "context": "Not exactly, they're nearby."
@@ -478,8 +575,12 @@
       ],
       "meaning_vi": "tiếp theo, sau đó",
       "word_family": [
-        "follow",
-        "follower"
+        "following (n.)",
+        "following (prep.)",
+        "follow (v.)",
+        "follower (n.)",
+        "follow-up (n.)",
+        "follow-up (adj.)"
       ],
       "found_in": "passage",
       "context": "Then the following week, that'll be the 23rd, won't it?"
@@ -493,7 +594,9 @@
         "Media & Communication"
       ],
       "meaning_vi": "vân vân, tiếp tục (trong cụm 'and so forth')",
-      "word_family": [],
+      "word_family": [
+        "forthcoming (adj.)"
+      ],
       "found_in": "passage",
       "context": "The children do painting and make models and so forth."
     },
@@ -508,7 +611,11 @@
       ],
       "meaning_vi": "keo dán, hồ dán",
       "word_family": [
-        "glued"
+        "glue (v.)",
+        "glued (adj.)",
+        "gluey (adj.)",
+        "unglue (v.)",
+        "unglued (adj.)"
       ],
       "found_in": "passage",
       "context": "This involves quite a bit of glue, so just make sure the kids are in old clothes."
@@ -524,8 +631,11 @@
       ],
       "meaning_vi": "tổ chức (sự kiện, buổi hội thảo)",
       "word_family": [
-        "holder",
-        "holding"
+        "hold (n.)",
+        "holder (n.)",
+        "holding (n.)",
+        "uphold (v.)",
+        "withhold (v.)"
       ],
       "found_in": "both",
       "context": "And are they held in the main museum?"
@@ -554,8 +664,9 @@
       ],
       "meaning_vi": "liên quan đến, bao gồm, đòi hỏi",
       "word_family": [
-        "involvement",
-        "involved"
+        "involved (adj.)",
+        "uninvolved (adj.)",
+        "involvement (n.)"
       ],
       "found_in": "passage",
       "context": "This involves quite a bit of glue, so just make sure the kids are in old clothes."
@@ -571,9 +682,13 @@
       ],
       "meaning_vi": "dán nhãn, ghi chú rõ ràng",
       "word_family": [
-        "label",
-        "labelled",
-        "labelling"
+        "label (n.)",
+        "labelled (adj.)",
+        "labeled (adj.)",
+        "labelling (n.)",
+        "labeling (n.)",
+        "relabel (v.)",
+        "mislabel (v.)"
       ],
       "found_in": "passage",
       "context": "Don't press the red button please, but don't worry, it's all clearly labeled."
@@ -588,8 +703,10 @@
       ],
       "meaning_vi": "có khả năng, dễ xảy ra",
       "word_family": [
-        "likelihood",
-        "unlikely"
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)"
       ],
       "found_in": "passage",
       "context": "Is that likely to get very dirty?"
@@ -605,9 +722,23 @@
       ],
       "meaning_vi": "địa phương",
       "word_family": [
-        "locally",
-        "locality",
-        "localise"
+        "local (n.)",
+        "locale (n.)",
+        "localise (v.)",
+        "localize (v.)",
+        "localisation (n.)",
+        "localization (n.)",
+        "localised (adj.)",
+        "localized (adj.)",
+        "locality (n.)",
+        "locally (adv.)",
+        "locate (v.)",
+        "located (adj.)",
+        "location (n.)",
+        "locational (adj.)",
+        "locator (n.)",
+        "relocate (v.)",
+        "relocation (n.)"
       ],
       "found_in": "passage",
       "context": "you will hear a woman calling a local museum about children's art and craft workshops."
@@ -622,7 +753,10 @@
       ],
       "meaning_vi": "đề cập, nhắc đến",
       "word_family": [
-        "mention"
+        "mention (n.)",
+        "mentionable (adj.)",
+        "unmentionable (adj.)",
+        "unmentioned (adj.)"
       ],
       "found_in": "passage",
       "context": "Yes, a friend of a friend mentioned them."
@@ -638,7 +772,19 @@
       ],
       "meaning_vi": "mô hình",
       "word_family": [
-        "modelling"
+        "model (v.)",
+        "model (adj.)",
+        "modeled (adj.)",
+        "modelled (adj.)",
+        "modeling (n.)",
+        "modelling (n.)",
+        "modeler (n.)",
+        "modeller (n.)",
+        "remodel (v.)",
+        "remodeled (adj.)",
+        "remodelled (adj.)",
+        "remodeling (n.)",
+        "remodelling (n.)"
       ],
       "found_in": "passage",
       "context": "The children do painting and make models and so forth."
@@ -654,7 +800,9 @@
       ],
       "meaning_vi": "bẩn, lấm lem",
       "word_family": [
-        "muck"
+        "muck (n.)",
+        "muck (v.)",
+        "muckiness (n.)"
       ],
       "found_in": "passage",
       "context": "I know, ones I don't mind getting mucky."
@@ -669,7 +817,15 @@
         "Transport & Infrastructure"
       ],
       "meaning_vi": "gần đó, ở gần đây",
-      "word_family": [],
+      "word_family": [
+        "nearby (adj.)",
+        "near (adj.)",
+        "near (adv.)",
+        "near (prep.)",
+        "near (v.)",
+        "nearly (adv.)",
+        "nearness (n.)"
+      ],
       "found_in": "passage",
       "context": "Not exactly, they're nearby."
     },
@@ -683,8 +839,9 @@
       ],
       "meaning_vi": "dịp, lần",
       "word_family": [
-        "occasional",
-        "occasionally"
+        "occasion (v.)",
+        "occasional (adj.)",
+        "occasionally (adv.)"
       ],
       "found_in": "passage",
       "context": "On this occasion only, the conversation relating to this will be played first."
@@ -700,9 +857,17 @@
       ],
       "meaning_vi": "tổ chức, sắp xếp",
       "word_family": [
-        "organisation",
-        "organiser",
-        "organised"
+        "organisation (n.)",
+        "organisational (adj.)",
+        "organisationally (adv.)",
+        "organised (adj.)",
+        "organiser (n.)",
+        "disorganise (v.)",
+        "disorganisation (n.)",
+        "disorganised (adj.)",
+        "unorganised (adj.)",
+        "reorganise (v.)",
+        "reorganisation (n.)"
       ],
       "found_in": "both",
       "context": "The workshops are organized every Saturday, so Saturday has been written in the space."
@@ -718,7 +883,9 @@
       ],
       "meaning_vi": "chỗ đỗ xe, việc đỗ xe",
       "word_family": [
-        "park"
+        "park (n.)",
+        "park (v.)",
+        "parked (adj.)"
       ],
       "found_in": "passage",
       "context": "OK, and one more question, is parking available nearby?"
@@ -733,7 +900,9 @@
       ],
       "meaning_vi": "xu (đơn vị tiền tệ Anh, số nhiều của penny)",
       "word_family": [
-        "penny"
+        "penny (n.)",
+        "penniless (adj.)",
+        "pennilessness (n.)"
       ],
       "found_in": "passage",
       "context": "It's £2.50 a child, with 80 pence off for two or more children from the same family."
@@ -748,7 +917,11 @@
       ],
       "meaning_vi": "rất nhiều, dồi dào",
       "word_family": [
-        "plentiful"
+        "plenty (n.)",
+        "plenty (adv.)",
+        "plentiful (adj.)",
+        "plentifully (adv.)",
+        "plentifulness (n.)"
       ],
       "found_in": "passage",
       "context": "on a Saturday morning, there are plenty of spaces there."
@@ -763,7 +936,17 @@
       ],
       "meaning_vi": "ấn, nhấn (nút)",
       "word_family": [
-        "pressure"
+        "press (n.)",
+        "pressing (adj.)",
+        "pressing (n.)",
+        "pressingly (adv.)",
+        "pressed (adj.)",
+        "pressure (n.)",
+        "pressure (v.)",
+        "pressurise (v.)",
+        "pressurize (v.)",
+        "pressurization (n.)",
+        "pressurisation (n.)"
       ],
       "found_in": "passage",
       "context": "so you need to press the green button for someone to let you in."
@@ -779,9 +962,14 @@
       ],
       "meaning_vi": "hợp lý, phải chăng (giá cả)",
       "word_family": [
-        "reasonably",
-        "reason",
-        "unreasonable"
+        "reason (n./v.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)"
       ],
       "found_in": "passage",
       "context": "Well, I think you'll find them very reasonable."
@@ -797,8 +985,10 @@
       ],
       "meaning_vi": "khuyên dùng, đề xuất, gợi ý",
       "word_family": [
-        "recommendation",
-        "recommended"
+        "recommendation (n.)",
+        "recommended (adj.)",
+        "unrecommended (adj.)",
+        "recommendable (adj.)"
       ],
       "found_in": "passage",
       "context": "Not really, so we don't recommend any special clothes for that one."
@@ -814,8 +1004,11 @@
       ],
       "meaning_vi": "bản ghi âm",
       "word_family": [
-        "record",
-        "recorder"
+        "record (n./v.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
+        "recorder (n.)"
       ],
       "found_in": "passage",
       "context": "because you will not hear the recording a second time."
@@ -831,8 +1024,13 @@
       ],
       "meaning_vi": "sự tham khảo, tra cứu",
       "word_family": [
-        "refer",
-        "referee"
+        "reference (v.)",
+        "refer (v.)",
+        "referral (n.)",
+        "referee (n.)",
+        "referee (v.)",
+        "referent (n.)",
+        "referential (adj.)"
       ],
       "found_in": "passage",
       "context": "But for future reference, I'll give you the direct number."
@@ -848,10 +1046,15 @@
       ],
       "meaning_vi": "liên quan đến",
       "word_family": [
-        "relation",
-        "relationship",
-        "related",
-        "relative"
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
       ],
       "found_in": "passage",
       "context": "On this occasion only, the conversation relating to this will be played first."
@@ -865,7 +1068,13 @@
         "Media & Communication"
       ],
       "meaning_vi": "gọi điện thoại",
-      "word_family": [],
+      "word_family": [
+        "ring (n.)",
+        "ringing (n.)",
+        "ringing (adj.)",
+        "ringer (n.)",
+        "ringed (adj.)"
+      ],
       "found_in": "passage",
       "context": "Should I have rung them instead of the main museum number?"
     },
@@ -880,7 +1089,18 @@
       ],
       "meaning_vi": "diễn ra, hoạt động (định kỳ)",
       "word_family": [
-        "running"
+        "run (n.)",
+        "runner (n.)",
+        "running (n.)",
+        "running (adj.)",
+        "running (adv.)",
+        "runny (adj.)",
+        "runnable (adj.)",
+        "rerun (v.)",
+        "rerun (n.)",
+        "outrun (v.)",
+        "overrun (v.)",
+        "overrun (n.)"
       ],
       "found_in": "passage",
       "context": "First of all, as you probably know, they run every Saturday."
@@ -895,8 +1115,9 @@
       ],
       "meaning_vi": "cảnh, khung cảnh, tiểu cảnh",
       "word_family": [
-        "scenery",
-        "scenic"
+        "scenery (n.)",
+        "scenic (adj.)",
+        "scenically (adv.)"
       ],
       "found_in": "passage",
       "context": "This is where they make scenes with fishes, underground caverns, and so on."
@@ -912,9 +1133,14 @@
       ],
       "meaning_vi": "an ninh, bảo mật",
       "word_family": [
-        "secure",
-        "securely",
-        "insecure"
+        "secure (adj.)",
+        "secure (v.)",
+        "securely (adv.)",
+        "insecure (adj.)",
+        "insecurely (adv.)",
+        "insecurity (n.)",
+        "secured (adj.)",
+        "unsecured (adj.)"
       ],
       "found_in": "both",
       "context": "And I do need to tell you that there's a security entrance"
@@ -929,7 +1155,9 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "buổi học, buổi sinh hoạt, phiên",
-      "word_family": [],
+      "word_family": [
+        "sessional (adj.)"
+      ],
       "found_in": "passage",
       "context": "The sessions sound really good, and I'll certainly book up for the next two."
     },
@@ -943,7 +1171,9 @@
       ],
       "meaning_vi": "sáng bóng, lấp lánh",
       "word_family": [
-        "shine"
+        "shine (n./v.)",
+        "shining (adj.)",
+        "shininess (n.)"
       ],
       "found_in": "passage",
       "context": "you know, it's shiny, it looks like water, that would be great."
@@ -958,7 +1188,10 @@
       ],
       "meaning_vi": "màu bạc, bằng bạc",
       "word_family": [
-        "silvery"
+        "silver (n.)",
+        "silver (v.)",
+        "silvery (adj.)",
+        "silvered (adj.)"
       ],
       "found_in": "both",
       "context": "But if you could search out some silver paper to bring along to use in the sessions"
@@ -974,7 +1207,15 @@
       ],
       "meaning_vi": "chỗ trống, chỗ đỗ xe",
       "word_family": [
-        "spacious"
+        "space (v.)",
+        "spacing (n.)",
+        "spacer (n.)",
+        "spacious (adj.)",
+        "spaciously (adv.)",
+        "spaciousness (n.)",
+        "spatial (adj.)",
+        "spatially (adv.)",
+        "spatiality (n.)"
       ],
       "found_in": "passage",
       "context": "on a Saturday morning, there are plenty of spaces there."
@@ -989,7 +1230,10 @@
       ],
       "meaning_vi": "vết bắn, giọt bắn (sơn, nước)",
       "word_family": [
-        "splash"
+        "splash (v.)",
+        "splashed (adj.)",
+        "splashy (adj.)",
+        "splashing (n.)"
       ],
       "found_in": "passage",
       "context": "Is that likely to get very dirty?Lots of paint splashes?"
@@ -1004,7 +1248,8 @@
       ],
       "meaning_vi": "mặc dù, tuy nhiên",
       "word_family": [
-        "although"
+        "though (adv.)",
+        "although (conj.)"
       ],
       "found_in": "passage",
       "context": "though we do ask that children below 8 years of age are accompanied by an adult."
@@ -1018,7 +1263,16 @@
         "Environment & Nature"
       ],
       "meaning_vi": "dưới lòng đất, ngầm",
-      "word_family": [],
+      "word_family": [
+        "underground (n.)",
+        "underground (adv.)",
+        "ground (n./v.)",
+        "grounded (adj.)",
+        "grounding (n.)",
+        "groundless (adj.)",
+        "overground (adj.)",
+        "overground (adv.)"
+      ],
       "found_in": "passage",
       "context": "This is where they make scenes with fishes, underground caverns, and so on."
     },
@@ -1032,7 +1286,10 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "dưới đáy biển, dưới mặt biển",
-      "word_family": [],
+      "word_family": [
+        "sea (n.)",
+        "undersea (adv.)"
+      ],
       "found_in": "both",
       "context": "On that day, it's what we call Undersea Worlds."
     },
@@ -1046,7 +1303,10 @@
       ],
       "meaning_vi": "trở lên (về tuổi tác, số lượng)",
       "word_family": [
-        "upward"
+        "upward (adj.)",
+        "upward (adv.)",
+        "upwardly (adv.)",
+        "up (adv.)"
       ],
       "found_in": "passage",
       "context": "Well, all ages from 5 upwards are welcome"
@@ -1061,7 +1321,12 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "buổi thực hành, hội thảo chuyên đề",
-      "word_family": [],
+      "word_family": [
+        "work (n.)",
+        "work (v.)",
+        "worker (n.)",
+        "shop (n.)"
+      ],
       "found_in": "both",
       "context": "I'm interested in the children's workshops, and I'd like a little more information please."
     }

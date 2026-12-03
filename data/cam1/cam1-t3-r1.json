@@ -111,9 +111,7 @@
         "Technology & Innovation"
       ],
       "meaning_vi": "kho ngữ liệu, tập hợp văn bản/lời nói dùng để nghiên cứu ngôn ngữ",
-      "word_family": [
-        "corpora (n.pl.)"
-      ],
+      "word_family": [],
       "found_in": "both",
       "context": "This has been the basis - along with an existing written corpus - for the Language Activator dictionary."
     },
@@ -129,7 +127,9 @@
       "meaning_vi": "biên soạn, thu thập và tổng hợp",
       "word_family": [
         "compilation (n.)",
-        "compiler (n.)"
+        "compiler (n.)",
+        "compiled (adj.)",
+        "recompile (v.)"
       ],
       "found_in": "passage",
       "context": "The compiling of dictionaries has been historically the provenance of studious professorial types."
@@ -145,8 +145,12 @@
       "meaning_vi": "về mặt lịch sử, trong lịch sử",
       "word_family": [
         "history (n.)",
+        "historian (n.)",
+        "historic (adj.)",
         "historical (adj.)",
-        "historian (n.)"
+        "prehistory (n.)",
+        "prehistoric (adj.)",
+        "historicity (n.)"
       ],
       "found_in": "passage",
       "context": "The compiling of dictionaries has been historically the provenance of studious professorial types."
@@ -175,8 +179,12 @@
       ],
       "meaning_vi": "chăm học, miệt mài nghiên cứu",
       "word_family": [
-        "study (v./n.)",
-        "studiously (adv.)"
+        "study (n.)",
+        "study (v.)",
+        "student (n.)",
+        "studiously (adv.)",
+        "studiousness (n.)",
+        "studied (adj.)"
       ],
       "found_in": "passage",
       "context": "The compiling of dictionaries has been historically the provenance of studious professorial types."
@@ -224,7 +232,20 @@
       "meaning_vi": "dày cộm, nặng ký, có trọng lượng",
       "word_family": [
         "weight (n.)",
-        "weigh (v.)"
+        "weight (v.)",
+        "weighted (adj.)",
+        "unweighted (adj.)",
+        "weighting (n.)",
+        "weightily (adv.)",
+        "weightiness (n.)",
+        "weightless (adj.)",
+        "weightlessly (adv.)",
+        "weightlessness (n.)",
+        "weigh (v.)",
+        "weighing (n.)",
+        "outweigh (v.)",
+        "overweight (adj.)",
+        "underweight (adj.)"
       ],
       "found_in": "passage",
       "context": "who love to pore over weighty tomes and make pronouncements on the finer nuances of meaning."
@@ -255,7 +276,10 @@
       "meaning_vi": "tuyên bố chính thức, lời phán quyết",
       "word_family": [
         "pronounce (v.)",
-        "pronounced (adj.)"
+        "pronounced (adj.)",
+        "pronunciation (n.)",
+        "pronounceable (adj.)",
+        "unpronounceable (adj.)"
       ],
       "found_in": "passage",
       "context": "who love to pore over weighty tomes and make pronouncements on the finer nuances of meaning."
@@ -270,7 +294,8 @@
       ],
       "meaning_vi": "sắc thái tinh tế",
       "word_family": [
-        "nuanced (adj.)"
+        "nuanced (adj.)",
+        "unnuanced (adj.)"
       ],
       "found_in": "passage",
       "context": "who love to pore over weighty tomes and make pronouncements on the finer nuances of meaning."
@@ -299,8 +324,18 @@
       ],
       "meaning_vi": "chắc chắn, nhất định",
       "word_family": [
+        "define (v.)",
+        "definable (adj.)",
+        "defined (adj.)",
+        "undefined (adj.)",
+        "defining (adj.)",
         "definite (adj.)",
-        "define (v.)"
+        "indefinite (adj.)",
+        "indefinitely (adv.)",
+        "definiteness (n.)",
+        "definition (n.)",
+        "definitive (adj.)",
+        "definitively (adv.)"
       ],
       "found_in": "passage",
       "context": "They were probably good at crosswords and definitely knew a lot of words, but the image was always rather dry and dusty."
@@ -315,7 +350,13 @@
       ],
       "meaning_vi": "bụi bặm, cũ kỹ, khô khan",
       "word_family": [
-        "dust (n./v.)"
+        "dust (n.)",
+        "dust (v.)",
+        "duster (n.)",
+        "dusting (n.)",
+        "dustily (adv.)",
+        "dustiness (n.)",
+        "dustless (adj.)"
       ],
       "found_in": "passage",
       "context": "They were probably good at crosswords and definitely knew a lot of words, but the image was always rather dry and dusty."
@@ -331,7 +372,9 @@
       "meaning_vi": "cách mạng hóa, làm thay đổi hoàn toàn",
       "word_family": [
         "revolution (n.)",
-        "revolutionary (adj.)"
+        "revolutionary (adj.)",
+        "revolutionary (n.)",
+        "revolutionist (n.)"
       ],
       "found_in": "passage",
       "context": "The latest technology, and simple technology at that, is revolutionising the content of dictionaries and the way they are put together."
@@ -347,7 +390,19 @@
       ],
       "meaning_vi": "nội dung",
       "word_family": [
-        "contents (n.)"
+        "content (adj.)",
+        "content (v.)",
+        "contented (adj.)",
+        "contentedly (adv.)",
+        "contentment (n.)",
+        "discontent (n.)",
+        "discontent (v.)",
+        "discontented (adj.)",
+        "discontentment (n.)",
+        "contents (n.)",
+        "contain (v.)",
+        "container (n.)",
+        "containment (n.)"
       ],
       "found_in": "both",
       "context": "The latest technology, and simple technology at that, is revolutionising the content of dictionaries and the way they are put together."
@@ -365,7 +420,10 @@
       "word_family": [
         "publish (v.)",
         "publication (n.)",
-        "publishing (n.)"
+        "published (adj.)",
+        "unpublished (adj.)",
+        "publishing (n.)",
+        "republish (v.)"
       ],
       "found_in": "passage",
       "context": "For the first time, dictionary publishers are incorporating real, spoken English into their data."
@@ -381,6 +439,8 @@
       ],
       "meaning_vi": "kết hợp, đưa vào, tích hợp",
       "word_family": [
+        "incorporated (adj.)",
+        "unincorporated (adj.)",
         "incorporation (n.)"
       ],
       "found_in": "passage",
@@ -397,7 +457,7 @@
       ],
       "meaning_vi": "dữ liệu",
       "word_family": [
-        "database (n.)"
+        "datum (n.)"
       ],
       "found_in": "both",
       "context": "For the first time, dictionary publishers are incorporating real, spoken English into their data."
@@ -413,8 +473,17 @@
       ],
       "meaning_vi": "nhà từ điển học, người biên soạn từ điển",
       "word_family": [
+        "lexicon (n.)",
+        "lexical (adj.)",
+        "lexically (adv.)",
         "lexicography (n.)",
-        "lexicographical (adj.)"
+        "lexicographical (adj.)",
+        "lexicographic (adj.)",
+        "lexicographically (adv.)",
+        "lexicology (n.)",
+        "lexicologist (n.)",
+        "lexicological (adj.)",
+        "lexis (n.)"
       ],
       "found_in": "passage",
       "context": "It gives lexicographers (people who write dictionaries) access to a more vibrant, up-to-date vernacular language."
@@ -430,8 +499,11 @@
       ],
       "meaning_vi": "quyền tiếp cận, sự truy cập",
       "word_family": [
+        "access (v.)",
         "accessible (adj.)",
-        "accessibility (n.)"
+        "inaccessible (adj.)",
+        "accessibility (n.)",
+        "inaccessibility (n.)"
       ],
       "found_in": "passage",
       "context": "It gives lexicographers (people who write dictionaries) access to a more vibrant, up-to-date vernacular language."
@@ -447,7 +519,12 @@
       "meaning_vi": "sống động, đầy sức sống",
       "word_family": [
         "vibrancy (n.)",
-        "vibrantly (adv.)"
+        "vibrantly (adv.)",
+        "vibrate (v.)",
+        "vibration (n.)",
+        "vibrational (adj.)",
+        "vibrator (n.)",
+        "vibratory (adj.)"
       ],
       "found_in": "passage",
       "context": "It gives lexicographers (people who write dictionaries) access to a more vibrant, up-to-date vernacular language."
@@ -463,7 +540,7 @@
       ],
       "meaning_vi": "cập nhật, hiện đại, mới nhất",
       "word_family": [
-        "update (v./n.)"
+        "up to date (phr.)"
       ],
       "found_in": "passage",
       "context": "It gives lexicographers (people who write dictionaries) access to a more vibrant, up-to-date vernacular language."
@@ -477,7 +554,10 @@
         "Culture, Art & Language"
       ],
       "meaning_vi": "thông tục, ngôn ngữ bản địa/đời thường",
-      "word_family": [],
+      "word_family": [
+        "vernacular (n.)",
+        "vernacularly (adv.)"
+      ],
       "found_in": "passage",
       "context": "It gives lexicographers (people who write dictionaries) access to a more vibrant, up-to-date vernacular language."
     },
@@ -491,8 +571,14 @@
       ],
       "meaning_vi": "tình nguyện viên",
       "word_family": [
+        "volunteer (v.)",
+        "volunteering (n.)",
         "voluntary (adj.)",
-        "voluntarily (adv.)"
+        "voluntarily (adv.)",
+        "voluntariness (n.)",
+        "involuntary (adj.)",
+        "involuntarily (adv.)",
+        "involuntariness (n.)"
       ],
       "found_in": "passage",
       "context": "In one project, 150 volunteers each agreed to discreetly tie a Walkman recorder to their waist and leave it running for anything up to two weeks."
@@ -508,7 +594,12 @@
       "meaning_vi": "một cách kín đáo, thận trọng",
       "word_family": [
         "discreet (adj.)",
-        "discretion (n.)"
+        "discreetness (n.)",
+        "discretion (n.)",
+        "discretionary (adj.)",
+        "indiscreet (adj.)",
+        "indiscreetly (adv.)",
+        "indiscretion (n.)"
       ],
       "found_in": "passage",
       "context": "In one project, 150 volunteers each agreed to discreetly tie a Walkman recorder to their waist and leave it running for anything up to two weeks."
@@ -524,7 +615,10 @@
       ],
       "meaning_vi": "máy ghi âm",
       "word_family": [
-        "record (v./n.)",
+        "record (n./v.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
         "recording (n.)"
       ],
       "found_in": "passage",
@@ -540,7 +634,7 @@
       ],
       "meaning_vi": "vòng eo, thắt lưng",
       "word_family": [
-        "waistline (n.)"
+        "waisted (adj.)"
       ],
       "found_in": "passage",
       "context": "In one project, 150 volunteers each agreed to discreetly tie a Walkman recorder to their waist."
@@ -555,9 +649,16 @@
       ],
       "meaning_vi": "chiều dài, độ dài",
       "word_family": [
-        "long (adj.)",
         "lengthen (v.)",
-        "lengthy (adj.)"
+        "lengthy (adj.)",
+        "lengthily (adv.)",
+        "lengthiness (n.)",
+        "lengthways (adv.)",
+        "lengthwise (adv.)",
+        "lengthwise (adj.)",
+        "long (adj.)",
+        "long (adv.)",
+        "longish (adj.)"
       ],
       "found_in": "passage",
       "context": "When the data was collected, the length of tapes was 35 times the depth of the Atlantic Ocean."
@@ -574,8 +675,11 @@
       "meaning_vi": "độ sâu, chiều sâu",
       "word_family": [
         "deep (adj.)",
+        "deep (adv.)",
+        "deep (n.)",
         "deepen (v.)",
-        "deeply (adv.)"
+        "deeply (adv.)",
+        "deepness (n.)"
       ],
       "found_in": "passage",
       "context": "When the data was collected, the length of tapes was 35 times the depth of the Atlantic Ocean."
@@ -591,8 +695,17 @@
       ],
       "meaning_vi": "thuộc về âm thanh",
       "word_family": [
+        "audio (n.)",
         "audible (adj.)",
-        "audience (n.)"
+        "inaudible (adj.)",
+        "audibly (adv.)",
+        "audibility (n.)",
+        "audience (n.)",
+        "auditorium (n.)",
+        "auditory (adj.)",
+        "audiovisual (adj.)",
+        "audio-visual (adj.)",
+        "audiobook (n.)"
       ],
       "found_in": "passage",
       "context": "Teams of audio typists transcribed the tapes to produce a computerised database of ten million words."
@@ -608,7 +721,9 @@
       "meaning_vi": "nhân viên đánh máy",
       "word_family": [
         "type (v.)",
-        "typing (n.)"
+        "type (n.)",
+        "typing (n.)",
+        "typewriter (n.)"
       ],
       "found_in": "passage",
       "context": "Teams of audio typists transcribed the tapes to produce a computerised database of ten million words."
@@ -624,8 +739,9 @@
       ],
       "meaning_vi": "chép lại, phiên âm từ bản ghi âm sang văn bản",
       "word_family": [
+        "transcript (n.)",
         "transcription (n.)",
-        "transcript (n.)"
+        "transcriber (n.)"
       ],
       "found_in": "passage",
       "context": "Teams of audio typists transcribed the tapes to produce a computerised database of ten million words."
@@ -642,7 +758,11 @@
       "word_family": [
         "computer (n.)",
         "computerise (v.)",
-        "computerisation (n.)"
+        "computerisation (n.)",
+        "compute (v.)",
+        "computation (n.)",
+        "computational (adj.)",
+        "computing (n.)"
       ],
       "found_in": "passage",
       "context": "Teams of audio typists transcribed the tapes to produce a computerised database of ten million words."
@@ -656,9 +776,7 @@
         "Technology & Innovation"
       ],
       "meaning_vi": "cơ sở dữ liệu",
-      "word_family": [
-        "data (n.)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "Teams of audio typists transcribed the tapes to produce a computerised database of ten million words."
     },
@@ -673,8 +791,15 @@
       ],
       "meaning_vi": "nền tảng, cơ sở",
       "word_family": [
-        "base (n./v.)",
-        "basic (adj.)"
+        "base (n.)",
+        "base (v.)",
+        "based (adj.)",
+        "baseless (adj.)",
+        "basement (n.)",
+        "basic (adj.)",
+        "basic (n.)",
+        "basically (adv.)",
+        "basics (n.)"
       ],
       "found_in": "passage",
       "context": "This has been the basis - along with an existing written corpus - for the Language Activator dictionary."
@@ -690,7 +815,21 @@
       "meaning_vi": "hiện có, đang tồn tại",
       "word_family": [
         "exist (v.)",
-        "existence (n.)"
+        "existence (n.)",
+        "existent (adj.)",
+        "non-existent (adj.)",
+        "non-existence (n.)",
+        "existential (adj.)",
+        "existentially (adv.)",
+        "existentialism (n.)",
+        "existentialist (n.)",
+        "existentialist (adj.)",
+        "coexist (v.)",
+        "coexistence (n.)",
+        "coexistent (adj.)",
+        "pre-exist (v.)",
+        "pre-existence (n.)",
+        "pre-existing (adj.)"
       ],
       "found_in": "passage",
       "context": "This has been the basis - along with an existing written corpus - for the Language Activator dictionary."
@@ -705,8 +844,10 @@
       ],
       "meaning_vi": "trình độ cao, nâng cao",
       "word_family": [
-        "advance (v./n.)",
-        "advancement (n.)"
+        "advance (n.)",
+        "advance (v.)",
+        "advancement (n.)",
+        "advancing (adj.)"
       ],
       "found_in": "passage",
       "context": "It shows advanced foreign learners of English how the language is really used."
@@ -722,8 +863,14 @@
       "meaning_vi": "có liên quan",
       "word_family": [
         "relate (v.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
         "relation (n.)",
-        "relationship (n.)"
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
       ],
       "found_in": "passage",
       "context": "In the dictionary, key words such as \"eat\" are followed by related phrases such as \"wolf down\" or \"be a picky eater\"."
@@ -738,8 +885,13 @@
       ],
       "meaning_vi": "cụm từ",
       "word_family": [
+        "phrase (v.)",
+        "phrasal (adj.)",
         "phrasing (n.)",
-        "paraphrase (v./n.)"
+        "phraseology (n.)",
+        "rephrase (v.)",
+        "paraphrase (n.)",
+        "paraphrase (v.)"
       ],
       "found_in": "both",
       "context": "In the dictionary, key words such as \"eat\" are followed by related phrases such as \"wolf down\" or \"be a picky eater\"."
@@ -755,7 +907,11 @@
       ],
       "meaning_vi": "kén chọn, khó tính (trong ăn uống)",
       "word_family": [
-        "pick (v.)"
+        "pick (v.)",
+        "pick (n.)",
+        "picker (n.)",
+        "pickiness (n.)",
+        "pickily (adv.)"
       ],
       "found_in": "passage",
       "context": "In the dictionary, key words such as \"eat\" are followed by related phrases such as \"wolf down\" or \"be a picky eater\"."
@@ -772,7 +928,14 @@
       "meaning_vi": "thích hợp, phù hợp",
       "word_family": [
         "appropriately (adv.)",
-        "inappropriate (adj.)"
+        "appropriateness (n.)",
+        "inappropriate (adj.)",
+        "inappropriately (adv.)",
+        "inappropriateness (n.)",
+        "appropriate (v.)",
+        "appropriation (n.)",
+        "misappropriate (v.)",
+        "misappropriation (n.)"
       ],
       "found_in": "both",
       "context": "allowing the student to choose the appropriate phrase."
@@ -788,7 +951,11 @@
       ],
       "meaning_vi": "nghiên cứu",
       "word_family": [
-        "researcher (n.)"
+        "research (v.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
       ],
       "found_in": "both",
       "context": "\"This kind of research would be impossible without computers,\" said Delia Summers, a director of dictionaries."
@@ -804,9 +971,20 @@
       ],
       "meaning_vi": "giám đốc",
       "word_family": [
-        "direct (v./adj.)",
+        "direct (adj.)",
+        "direct (adv.)",
+        "direct (v.)",
+        "directed (adj.)",
         "direction (n.)",
-        "directory (n.)"
+        "directional (adj.)",
+        "directive (n.)",
+        "directly (adv.)",
+        "directness (n.)",
+        "directorate (n.)",
+        "directorial (adj.)",
+        "directorship (n.)",
+        "directory (n.)",
+        "codirector (n.)"
       ],
       "found_in": "passage",
       "context": "\"This kind of research would be impossible without computers,\" said Delia Summers, a director of dictionaries."
@@ -821,8 +999,16 @@
       ],
       "meaning_vi": "biến đổi, thay đổi hoàn toàn",
       "word_family": [
+        "transform (n.)",
         "transformation (n.)",
-        "transformative (adj.)"
+        "transformational (adj.)",
+        "transformative (adj.)",
+        "transformatively (adv.)",
+        "transformer (n.)",
+        "transformable (adj.)",
+        "transformed (adj.)",
+        "transforming (adj.)",
+        "untransformed (adj.)"
       ],
       "found_in": "passage",
       "context": "\"It has transformed the way lexicographers work.\""
@@ -838,8 +1024,13 @@
       ],
       "meaning_vi": "theo trực giác, bằng cảm tính",
       "word_family": [
+        "intuit (v.)",
         "intuition (n.)",
-        "intuitive (adj.)"
+        "intuitive (adj.)",
+        "intuitiveness (n.)",
+        "counterintuitive (adj.)",
+        "counterintuitively (adv.)",
+        "unintuitive (adj.)"
       ],
       "found_in": "passage",
       "context": "If you look at the word 'like', you may intuitively think that the first and most frequent meaning is the verb."
@@ -854,8 +1045,12 @@
       ],
       "meaning_vi": "thường xuyên, hay gặp",
       "word_family": [
+        "frequent (v.)",
+        "frequency (n.)",
         "frequently (adv.)",
-        "frequency (n.)"
+        "infrequent (adj.)",
+        "infrequently (adv.)",
+        "infrequency (n.)"
       ],
       "found_in": "passage",
       "context": "If you look at the word 'like', you may intuitively think that the first and most frequent meaning is the verb."
@@ -871,7 +1066,8 @@
       ],
       "meaning_vi": "giới từ",
       "word_family": [
-        "prepositional (adj.)"
+        "prepositional (adj.)",
+        "prepositionally (adv.)"
       ],
       "found_in": "passage",
       "context": "It is the preposition, as in 'she walked like a duck'."
@@ -886,8 +1082,16 @@
       ],
       "meaning_vi": "thiết yếu, sống còn, cực kỳ quan trọng",
       "word_family": [
+        "vitality (n.)",
         "vitally (adv.)",
-        "vitality (n.)"
+        "vitalise (v.)",
+        "vitalize (v.)",
+        "revitalise (v.)",
+        "revitalize (v.)",
+        "revitalisation (n.)",
+        "revitalization (n.)",
+        "devitalise (v.)",
+        "devitalize (v.)"
       ],
       "found_in": "passage",
       "context": "The sifting out process is as vital as ever."
@@ -903,7 +1107,11 @@
       "meaning_vi": "một cách thường xuyên",
       "word_family": [
         "frequent (adj.)",
-        "frequency (n.)"
+        "frequent (v.)",
+        "frequency (n.)",
+        "infrequent (adj.)",
+        "infrequently (adv.)",
+        "infrequency (n.)"
       ],
       "found_in": "both",
       "context": "But the database does allow lexicographers to search for a word and find out how frequently it is used."
@@ -919,7 +1127,11 @@
       ],
       "meaning_vi": "nhà nghiên cứu",
       "word_family": [
-        "research (n./v.)"
+        "research (n.)",
+        "research (v.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
       ],
       "found_in": "passage",
       "context": "Researchers have found that written English works in a very different way to spoken English."
@@ -934,7 +1146,11 @@
       ],
       "meaning_vi": "theo nghĩa đen",
       "word_family": [
-        "literal (adj.)"
+        "literal (adj.)",
+        "literalness (n.)",
+        "literalism (n.)",
+        "literalist (n.)",
+        "nonliteral (adj.)"
       ],
       "found_in": "passage",
       "context": "The phrase \"say what you like\" literally means \"feel free to say anything you want\"."
@@ -950,8 +1166,19 @@
       "meaning_vi": "thực tế",
       "word_family": [
         "real (adj.)",
+        "really (adv.)",
+        "realism (n.)",
+        "realist (n.)",
         "realistic (adj.)",
-        "realise (v.)"
+        "unrealistic (adj.)",
+        "realistically (adv.)",
+        "unrealistically (adv.)",
+        "realize (v.)",
+        "realise (v.)",
+        "realization (n.)",
+        "realisation (n.)",
+        "unreality (n.)",
+        "unreal (adj.)"
       ],
       "found_in": "passage",
       "context": "but in reality it is used, evidence shows, by someone to prevent the other person voicing disagreement."
@@ -967,8 +1194,11 @@
       ],
       "meaning_vi": "bằng chứng, chứng cứ",
       "word_family": [
+        "evidence (v.)",
         "evident (adj.)",
-        "evidently (adv.)"
+        "evidently (adv.)",
+        "evidential (adj.)",
+        "evidentiary (adj.)"
       ],
       "found_in": "passage",
       "context": "but in reality it is used, evidence shows, by someone to prevent the other person voicing disagreement."
@@ -984,7 +1214,13 @@
       "meaning_vi": "ngăn chặn, ngăn cản",
       "word_family": [
         "prevention (n.)",
-        "preventive (adj.)"
+        "preventable (adj.)",
+        "unpreventable (adj.)",
+        "preventive (adj.)",
+        "preventive (n.)",
+        "preventative (adj.)",
+        "preventative (n.)",
+        "preventively (adv.)"
       ],
       "found_in": "passage",
       "context": "but in reality it is used, evidence shows, by someone to prevent the other person voicing disagreement."
@@ -999,7 +1235,19 @@
       ],
       "meaning_vi": "bày tỏ, lên tiếng",
       "word_family": [
-        "vocal (adj.)"
+        "voice (n.)",
+        "voiced (adj.)",
+        "unvoiced (adj.)",
+        "voiceless (adj.)",
+        "voicelessly (adv.)",
+        "voicelessness (n.)",
+        "voicing (n.)",
+        "vocal (adj.)",
+        "vocal (n.)",
+        "vocally (adv.)",
+        "vocalist (n.)",
+        "vocalize (v.)",
+        "vocalization (n.)"
       ],
       "found_in": "passage",
       "context": "but in reality it is used, evidence shows, by someone to prevent the other person voicing disagreement."
@@ -1015,9 +1263,13 @@
       ],
       "meaning_vi": "sự bất đồng, ý kiến trái ngược",
       "word_family": [
-        "disagree (v.)",
         "agree (v.)",
-        "agreement (n.)"
+        "disagree (v.)",
+        "agreement (n.)",
+        "agreeable (adj.)",
+        "agreeably (adv.)",
+        "disagreeable (adj.)",
+        "disagreeably (adv.)"
       ],
       "found_in": "passage",
       "context": "but in reality it is used, evidence shows, by someone to prevent the other person voicing disagreement."
@@ -1034,8 +1286,14 @@
       "meaning_vi": "sự hỏi thăm, câu hỏi, cuộc điều tra",
       "word_family": [
         "enquire (v.)",
+        "enquiring (adj.)",
+        "enquiringly (adv.)",
+        "enquirer (n.)",
         "inquire (v.)",
-        "inquiry (n.)"
+        "inquiry (n.)",
+        "inquiring (adj.)",
+        "inquiringly (adv.)",
+        "inquirer (n.)"
       ],
       "found_in": "passage",
       "context": "It has nothing to do with enquiry, but it's one of the most frequent English phrases which has never been in a language learner's dictionary before."
@@ -1053,7 +1311,12 @@
       "word_family": [
         "invent (v.)",
         "invention (n.)",
-        "inventor (n.)"
+        "inventively (adv.)",
+        "inventiveness (n.)",
+        "inventor (n.)",
+        "reinvent (v.)",
+        "reinvention (n.)",
+        "uninventive (adj.)"
       ],
       "found_in": "passage",
       "context": "The Spoken Corpus computer shows how inventive and humorous people are when they are using language by twisting familiar phrases for effect."
@@ -1068,8 +1331,13 @@
       ],
       "meaning_vi": "hài hước, dí dỏm",
       "word_family": [
+        "humor (n.)",
         "humour (n.)",
-        "humorously (adv.)"
+        "humorously (adv.)",
+        "humorousness (n.)",
+        "humorless (adj.)",
+        "humourless (adj.)",
+        "humorist (n.)"
       ],
       "found_in": "passage",
       "context": "The Spoken Corpus computer shows how inventive and humorous people are when they are using language by twisting familiar phrases for effect."
@@ -1084,7 +1352,12 @@
       ],
       "meaning_vi": "bẻ cong, biến tấu (ngôn từ/ý nghĩa)",
       "word_family": [
-        "twisted (adj.)"
+        "twist (n.)",
+        "twisted (adj.)",
+        "twisting (adj.)",
+        "twister (n.)",
+        "twisty (adj.)",
+        "untwist (v.)"
       ],
       "found_in": "passage",
       "context": "The Spoken Corpus computer shows how inventive and humorous people are when they are using language by twisting familiar phrases for effect."
@@ -1099,9 +1372,15 @@
       ],
       "meaning_vi": "quen thuộc",
       "word_family": [
+        "familiar (n.)",
         "familiarity (n.)",
+        "familiarize (v.)",
         "familiarise (v.)",
-        "unfamiliar (adj.)"
+        "familiarization (n.)",
+        "familiarisation (n.)",
+        "familiarly (adv.)",
+        "unfamiliar (adj.)",
+        "unfamiliarity (n.)"
       ],
       "found_in": "passage",
       "context": "The Spoken Corpus computer shows how inventive and humorous people are when they are using language by twisting familiar phrases for effect."
@@ -1117,8 +1396,17 @@
       ],
       "meaning_vi": "hiệu ứng, tác động, ấn tượng",
       "word_family": [
+        "effect (v.)",
         "effective (adj.)",
-        "effectively (adv.)"
+        "ineffective (adj.)",
+        "effectively (adv.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
       ],
       "found_in": "passage",
       "context": "The Spoken Corpus computer shows how inventive and humorous people are when they are using language by twisting familiar phrases for effect."
@@ -1135,7 +1423,9 @@
       "meaning_vi": "tiết lộ, cho thấy rõ",
       "word_family": [
         "revelation (n.)",
-        "revealing (adj.)"
+        "revealing (adj.)",
+        "revealingly (adv.)",
+        "unrevealed (adj.)"
       ],
       "found_in": "passage",
       "context": "It also reveals the power of the pauses and noises we use to play for time, convey emotion, doubt and irony."
@@ -1167,7 +1457,10 @@
       ],
       "meaning_vi": "truyền tải, biểu đạt",
       "word_family": [
-        "conveyance (n.)"
+        "conveyance (n.)",
+        "conveyor (n.)",
+        "conveyer (n.)",
+        "conveyancing (n.)"
       ],
       "found_in": "passage",
       "context": "It also reveals the power of the pauses and noises we use to play for time, convey emotion, doubt and irony."
@@ -1184,7 +1477,12 @@
       "meaning_vi": "cảm xúc",
       "word_family": [
         "emotional (adj.)",
-        "emotionally (adv.)"
+        "emotionally (adv.)",
+        "unemotional (adj.)",
+        "unemotionally (adv.)",
+        "emotionless (adj.)",
+        "emotive (adj.)",
+        "emotively (adv.)"
       ],
       "found_in": "passage",
       "context": "It also reveals the power of the pauses and noises we use to play for time, convey emotion, doubt and irony."
@@ -1199,8 +1497,15 @@
       ],
       "meaning_vi": "sự nghi ngờ, hoài nghi",
       "word_family": [
+        "doubt (v.)",
         "doubtful (adj.)",
-        "undoubtedly (adv.)"
+        "doubtfully (adv.)",
+        "doubtfulness (n.)",
+        "doubtless (adj.)",
+        "doubtless (adv.)",
+        "undoubted (adj.)",
+        "undoubtedly (adv.)",
+        "doubter (n.)"
       ],
       "found_in": "passage",
       "context": "It also reveals the power of the pauses and noises we use to play for time, convey emotion, doubt and irony."
@@ -1217,7 +1522,10 @@
       "meaning_vi": "sự mỉa mai, châm biếm",
       "word_family": [
         "ironic (adj.)",
-        "ironically (adv.)"
+        "ironical (adj.)",
+        "ironically (adv.)",
+        "unironic (adj.)",
+        "unironically (adv.)"
       ],
       "found_in": "passage",
       "context": "It also reveals the power of the pauses and noises we use to play for time, convey emotion, doubt and irony."
@@ -1233,7 +1541,9 @@
       ],
       "meaning_vi": "hưởng lợi, có lợi từ",
       "word_family": [
+        "benefit (n.)",
         "beneficial (adj.)",
+        "beneficially (adv.)",
         "beneficiary (n.)"
       ],
       "found_in": "passage",
@@ -1252,7 +1562,9 @@
       "word_family": [
         "accuracy (n.)",
         "accurately (adv.)",
-        "inaccurate (adj.)"
+        "inaccuracy (n.)",
+        "inaccurate (adj.)",
+        "inaccurately (adv.)"
       ],
       "found_in": "both",
       "context": "\"They allow dictionaries to be more accurate and give a feel for how language is being used.\""
@@ -1268,8 +1580,15 @@
       ],
       "meaning_vi": "sáng kiến, dự án khởi xướng",
       "word_family": [
+        "initial (adj.)",
+        "initial (n.)",
+        "initial (v.)",
+        "initially (adv.)",
         "initiate (v.)",
-        "initial (adj.)"
+        "initiate (n.)",
+        "initiation (n.)",
+        "initiator (n.)",
+        "uninitiated (adj.)"
       ],
       "found_in": "passage",
       "context": "The Spoken Corpus is part of the larger British National Corpus, an initiative carried out by several groups."
@@ -1286,6 +1605,7 @@
       "meaning_vi": "tham gia vào, có liên quan đến",
       "word_family": [
         "involve (v.)",
+        "uninvolved (adj.)",
         "involvement (n.)"
       ],
       "found_in": "passage",
@@ -1302,9 +1622,14 @@
       ],
       "meaning_vi": "sự sản xuất, xuất bản",
       "word_family": [
-        "produce (v.)",
+        "produce (n./v.)",
+        "producer (n.)",
         "product (n.)",
-        "productive (adj.)"
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
       ],
       "found_in": "passage",
       "context": "an initiative carried out by several groups involved in the production of language learning materials."
@@ -1319,7 +1644,16 @@
       ],
       "meaning_vi": "tài liệu, học liệu",
       "word_family": [
-        "materialise (v.)"
+        "material (adj.)",
+        "materially (adv.)",
+        "immaterial (adj.)",
+        "materialise (v.)",
+        "materialize (v.)",
+        "materialisation (n.)",
+        "materialization (n.)",
+        "materialism (n.)",
+        "materialist (n.)",
+        "materialistic (adj.)"
       ],
       "found_in": "passage",
       "context": "an initiative carried out by several groups involved in the production of language learning materials."
@@ -1335,8 +1669,14 @@
       "meaning_vi": "phù hợp, thích hợp",
       "word_family": [
         "suit (v.)",
+        "suit (n.)",
+        "unsuitable (adj.)",
+        "suitably (adv.)",
+        "unsuitably (adv.)",
         "suitability (n.)",
-        "unsuitable (adj.)"
+        "unsuitability (n.)",
+        "suited (adj.)",
+        "unsuited (adj.)"
       ],
       "found_in": "question",
       "context": "Choose the most suitable heading for each paragraph from the list of headings below."
@@ -1352,7 +1692,10 @@
       ],
       "meaning_vi": "tiêu đề, đề mục",
       "word_family": [
-        "head (n./v.)"
+        "head (n.)",
+        "head (v.)",
+        "header (n.)",
+        "subheading (n.)"
       ],
       "found_in": "question",
       "context": "Choose the most suitable heading for each paragraph from the list of headings below."
@@ -1368,8 +1711,13 @@
       ],
       "meaning_vi": "phương pháp",
       "word_family": [
+        "methodical (adj.)",
+        "methodically (adv.)",
+        "unmethodical (adj.)",
         "methodology (n.)",
-        "methodical (adj.)"
+        "methodological (adj.)",
+        "methodologically (adv.)",
+        "methodologist (n.)"
       ],
       "found_in": "question",
       "context": "New method of research"
@@ -1385,8 +1733,14 @@
       ],
       "meaning_vi": "phi ngôn ngữ, không dùng lời nói",
       "word_family": [
+        "verb (n.)",
         "verbal (adj.)",
-        "verbally (adv.)"
+        "verbally (adv.)",
+        "verbalize (v.)",
+        "verbalise (v.)",
+        "verbalization (n.)",
+        "verbalisation (n.)",
+        "non-verbally (adv.)"
       ],
       "found_in": "question",
       "context": "Non-verbal content"
@@ -1403,7 +1757,12 @@
       "meaning_vi": "truyền thống",
       "word_family": [
         "tradition (n.)",
-        "traditionally (adv.)"
+        "traditionally (adv.)",
+        "traditionalist (n.)",
+        "traditionalist (adj.)",
+        "traditionalism (n.)",
+        "untraditional (adj.)",
+        "nontraditional (adj.)"
       ],
       "found_in": "question",
       "context": "Traditional lexicographical methods"
@@ -1418,8 +1777,17 @@
       ],
       "meaning_vi": "thuộc về từ điển học, biên soạn từ điển",
       "word_family": [
+        "lexicon (n.)",
+        "lexical (adj.)",
+        "lexically (adv.)",
         "lexicography (n.)",
-        "lexicographer (n.)"
+        "lexicographer (n.)",
+        "lexicographic (adj.)",
+        "lexicographically (adv.)",
+        "lexicology (n.)",
+        "lexicologist (n.)",
+        "lexicological (adj.)",
+        "lexis (n.)"
       ],
       "found_in": "question",
       "context": "Traditional lexicographical methods"
@@ -1435,8 +1803,13 @@
       ],
       "meaning_vi": "mang tính hợp tác, cùng phối hợp",
       "word_family": [
+        "cooperative (n.)",
         "cooperate (v.)",
-        "cooperation (n.)"
+        "cooperation (n.)",
+        "cooperatively (adv.)",
+        "uncooperative (adj.)",
+        "uncooperatively (adv.)",
+        "non-cooperation (n.)"
       ],
       "found_in": "question",
       "context": "A cooperative research project"
@@ -1453,7 +1826,11 @@
       "meaning_vi": "tần suất, mức độ thường xuyên",
       "word_family": [
         "frequent (adj.)",
-        "frequently (adv.)"
+        "frequent (v.)",
+        "frequently (adv.)",
+        "infrequent (adj.)",
+        "infrequently (adv.)",
+        "infrequency (n.)"
       ],
       "found_in": "question",
       "context": "Accurate word frequency counts"
@@ -1470,7 +1847,15 @@
       "word_family": [
         "count (v.)",
         "countable (adj.)",
-        "counter (n.)"
+        "uncountable (adj.)",
+        "countably (adv.)",
+        "uncountably (adv.)",
+        "counter (n.)",
+        "countless (adj.)",
+        "recount (v.)",
+        "recount (n.)",
+        "miscount (v.)",
+        "miscount (n.)"
       ],
       "found_in": "question",
       "context": "Accurate word frequency counts"
@@ -1485,8 +1870,13 @@
       ],
       "meaning_vi": "thay thế, khác",
       "word_family": [
-        "alternatively (adv.)",
-        "alternate (v./adj.)"
+        "alternative (n.)",
+        "alternate (adj.)",
+        "alternate (v.)",
+        "alternately (adv.)",
+        "alternation (n.)",
+        "alternating (adj.)",
+        "alternatively (adv.)"
       ],
       "found_in": "question",
       "context": "Alternative expressions provided"
@@ -1503,7 +1893,21 @@
       "meaning_vi": "cách diễn đạt, thành ngữ",
       "word_family": [
         "express (v.)",
-        "expressive (adj.)"
+        "express (adj.)",
+        "express (n.)",
+        "express (adv.)",
+        "expressive (adj.)",
+        "expressively (adv.)",
+        "expressiveness (n.)",
+        "expressionless (adj.)",
+        "expressionism (n.)",
+        "expressionist (n.)",
+        "expressionist (adj.)",
+        "expressible (adj.)",
+        "inexpressible (adj.)",
+        "inexpressibly (adv.)",
+        "expressly (adv.)",
+        "unexpressed (adj.)"
       ],
       "found_in": "question",
       "context": "Alternative expressions provided"
@@ -1519,7 +1923,9 @@
       ],
       "meaning_vi": "sơ đồ, biểu đồ",
       "word_family": [
-        "diagrammatic (adj.)"
+        "diagram (v.)",
+        "diagrammatic (adj.)",
+        "diagrammatically (adv.)"
       ],
       "found_in": "question",
       "context": "The diagram below illustrates the information provided in paragraphs B-F of Reading Passage 1."
@@ -1535,8 +1941,10 @@
       ],
       "meaning_vi": "minh họa, làm rõ",
       "word_family": [
+        "illustrated (adj.)",
         "illustration (n.)",
-        "illustrative (adj.)"
+        "illustrative (adj.)",
+        "illustrator (n.)"
       ],
       "found_in": "question",
       "context": "The diagram below illustrates the information provided in paragraphs B-F of Reading Passage 1."
@@ -1551,8 +1959,13 @@
       ],
       "meaning_vi": "cung cấp",
       "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
         "provision (n.)",
-        "provider (n.)"
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
       ],
       "found_in": "question",
       "context": "The diagram below illustrates the information provided in paragraphs B-F of Reading Passage 1."
@@ -1568,7 +1981,12 @@
       "meaning_vi": "nhãn, chú thích",
       "word_family": [
         "label (v.)",
-        "labelling (n.)"
+        "labelled (adj.)",
+        "labeled (adj.)",
+        "labelling (n.)",
+        "labeling (n.)",
+        "relabel (v.)",
+        "mislabel (v.)"
       ],
       "found_in": "question",
       "context": "Complete the labels on the diagram with an appropriate word or words."
@@ -1584,7 +2002,10 @@
       ],
       "meaning_vi": "sự miêu tả, khắc họa, biểu đạt",
       "word_family": [
-        "portray (v.)"
+        "portray (v.)",
+        "portrait (n.)",
+        "portraiture (n.)",
+        "portraitist (n.)"
       ],
       "found_in": "question",
       "context": "The portrayal of feelings through _____"
@@ -1599,6 +2020,8 @@
       ],
       "meaning_vi": "hiện tại, hiện hành",
       "word_family": [
+        "current (n.)",
+        "currency (n.)",
         "currently (adv.)"
       ],
       "found_in": "question",
@@ -1615,7 +2038,9 @@
       "meaning_vi": "thông báo, công bố",
       "word_family": [
         "announcement (n.)",
-        "announcer (n.)"
+        "announcer (n.)",
+        "announced (adj.)",
+        "unannounced (adj.)"
       ],
       "found_in": "question",
       "context": "To announce a new approach to dictionary writing."
@@ -1632,7 +2057,9 @@
       "meaning_vi": "cách tiếp cận, phương pháp",
       "word_family": [
         "approach (v.)",
-        "approachable (adj.)"
+        "approachable (adj.)",
+        "unapproachable (adj.)",
+        "approachability (n.)"
       ],
       "found_in": "question",
       "context": "To announce a new approach to dictionary writing."
@@ -1650,7 +2077,10 @@
       "word_family": [
         "progress (n.)",
         "progression (n.)",
-        "progressive (adj.)"
+        "progressive (adj.)",
+        "progressive (n.)",
+        "progressively (adv.)",
+        "progressiveness (n.)"
       ],
       "found_in": "question",
       "context": "To show how dictionaries have progressed over the years."
@@ -1666,8 +2096,14 @@
       "meaning_vi": "so sánh",
       "word_family": [
         "comparison (n.)",
+        "comparable (adj.)",
+        "comparably (adv.)",
+        "comparability (n.)",
+        "incomparable (adj.)",
+        "incomparably (adv.)",
         "comparative (adj.)",
-        "comparable (adj.)"
+        "comparative (n.)",
+        "comparatively (adv.)"
       ],
       "found_in": "question",
       "context": "To compare the content of different dictionaries."

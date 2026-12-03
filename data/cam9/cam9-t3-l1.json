@@ -157,10 +157,12 @@
       ],
       "meaning_vi": "bổ sung, thêm vào",
       "word_family": [
-        "add (v)",
-        "addition (n)",
-        "additional (adj)",
-        "additionally (adv)"
+        "add (v.)",
+        "added (adj.)",
+        "addition (n.)",
+        "additionally (adv.)",
+        "additive (n.)",
+        "additive (adj.)"
       ],
       "found_in": "question",
       "context": "Additional benefit allows a ___ to travel to resort"
@@ -175,9 +177,12 @@
       ],
       "meaning_vi": "cho phép, cấp cho (khoản chi trả)",
       "word_family": [
-        "allow (v)",
-        "allowance (n)",
-        "allowable (adj)"
+        "allowance (n.)",
+        "allowable (adj.)",
+        "allowably (adv.)",
+        "allowed (adj.)",
+        "unallowed (adj.)",
+        "disallow (v.)"
       ],
       "found_in": "both",
       "context": "Now, if you go to hospital, we allow 600 pounds."
@@ -192,8 +197,7 @@
       ],
       "meaning_vi": "số tiền, số lượng",
       "word_family": [
-        "amount (n)",
-        "amount (v)"
+        "amount (v.)"
       ],
       "found_in": "both",
       "context": "Each person has to pay that amount, and there must be at least two in an apartment."
@@ -208,9 +212,7 @@
         "Urbanization & Architecture"
       ],
       "meaning_vi": "căn hộ",
-      "word_family": [
-        "apartment (n)"
-      ],
+      "word_family": [],
       "found_in": "both",
       "context": "she's recommended some apartments in Arilas."
     },
@@ -224,9 +226,12 @@
       ],
       "meaning_vi": "trợ lý, phó (giám đốc/quản lý)",
       "word_family": [
-        "assist (v)",
-        "assistance (n)",
-        "assistant (n)"
+        "assist (v.)",
+        "assist (n.)",
+        "assistance (n.)",
+        "assistant (adj.)",
+        "assisted (adj.)",
+        "unassisted (adj.)"
       ],
       "found_in": "both",
       "context": "I'm the Assistant Manager here."
@@ -241,9 +246,15 @@
       ],
       "meaning_vi": "điểm thu hút, sức hấp dẫn",
       "word_family": [
-        "attract (v)",
-        "attraction (n)",
-        "attractive (adj)"
+        "attract (v.)",
+        "attractive (adj.)",
+        "attractively (adv.)",
+        "attractiveness (n.)",
+        "unattractive (adj.)",
+        "unattractively (adv.)",
+        "unattractiveness (n.)",
+        "attractor (n.)",
+        "attracted (adj.)"
       ],
       "found_in": "passage",
       "context": "The main attraction is the large swimming pool with salt water."
@@ -259,9 +270,11 @@
       ],
       "meaning_vi": "có sẵn, còn trống",
       "word_family": [
-        "available (adj)",
-        "availability (n)",
-        "unavailable (adj)"
+        "avail (v.)",
+        "avail (n.)",
+        "availability (n.)",
+        "unavailable (adj.)",
+        "unavailability (n.)"
       ],
       "found_in": "passage",
       "context": "Well, we've got a lovely studio flat available at that time."
@@ -276,9 +289,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "ban công",
-      "word_family": [
-        "balcony (n)"
-      ],
+      "word_family": [],
       "found_in": "both",
       "context": "It's an older style house with Greek paintings in every room, and a balcony outside."
     },
@@ -293,8 +304,8 @@
       ],
       "meaning_vi": "tiệc nướng ngoài trời, bếp nướng",
       "word_family": [
-        "barbecue (n)",
-        "barbecue (v)"
+        "barbecue (v.)",
+        "barbecued (adj.)"
       ],
       "found_in": "passage",
       "context": "Yes, each room has its own sun terrace, and there are shared barbecue facilities."
@@ -310,8 +321,8 @@
       ],
       "meaning_vi": "đồ đạc cá nhân, hành lý",
       "word_family": [
-        "belong (v)",
-        "belongings (n)"
+        "belong (v.)",
+        "belonging (n.)"
       ],
       "found_in": "both",
       "context": "we're particularly generous about loss of personal belongings up to £3,000"
@@ -326,9 +337,10 @@
       ],
       "meaning_vi": "quyền lợi, lợi ích (bảo hiểm)",
       "word_family": [
-        "benefit (n)",
-        "benefit (v)",
-        "beneficial (adj)"
+        "benefit (v.)",
+        "beneficial (adj.)",
+        "beneficially (adv.)",
+        "beneficiary (n.)"
       ],
       "found_in": "both",
       "context": "Well, the one I've got has benefits, and then the maximum amount you can claim."
@@ -343,9 +355,7 @@
         "Media & Communication"
       ],
       "meaning_vi": "tờ gấp quảng cáo, cuốn giới thiệu",
-      "word_family": [
-        "brochure (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "Well, why don't I send you a brochure with full details, Ms...?"
     },
@@ -359,9 +369,12 @@
       ],
       "meaning_vi": "ngân sách",
       "word_family": [
-        "budget (n)",
-        "budget (v)",
-        "budgetary (adj)"
+        "budget (v.)",
+        "budget (adj.)",
+        "budgetary (adj.)",
+        "budgeting (n.)",
+        "budgeted (adj.)",
+        "unbudgeted (adj.)"
       ],
       "found_in": "passage",
       "context": "Oh, I don't think that would be within our budget unfortunately."
@@ -377,8 +390,8 @@
       ],
       "meaning_vi": "hủy bỏ",
       "word_family": [
-        "cancel (v)",
-        "cancellation (n)"
+        "cancellation (n.)",
+        "cancelled (adj.)"
       ],
       "found_in": "passage",
       "context": "If the holiday's canceled on the policy I've got, you can claim £8,000."
@@ -394,8 +407,8 @@
       ],
       "meaning_vi": "sự hủy bỏ (chuyến đi/đặt chỗ)",
       "word_family": [
-        "cancel (v)",
-        "cancellation (n)"
+        "cancel (v.)",
+        "cancelled (adj.)"
       ],
       "found_in": "both",
       "context": "Well, the first thing is cancellation."
@@ -411,9 +424,18 @@
       ],
       "meaning_vi": "yêu cầu bồi thường (bảo hiểm)",
       "word_family": [
-        "claim (v)",
-        "claim (n)",
-        "claimant (n)"
+        "claim (n.)",
+        "claimant (n.)",
+        "claimer (n.)",
+        "unclaimed (adj.)",
+        "claimable (adj.)",
+        "disclaim (v.)",
+        "disclaimer (n.)",
+        "reclaim (v.)",
+        "reclamation (n.)",
+        "proclaim (v.)",
+        "proclamation (n.)",
+        "counterclaim (n./v.)"
       ],
       "found_in": "passage",
       "context": "and then the maximum amount you can claim."
@@ -428,9 +450,10 @@
       ],
       "meaning_vi": "cuộc trò chuyện, hội thoại",
       "word_family": [
-        "converse (v)",
-        "conversation (n)",
-        "conversational (adj)"
+        "converse (v.)",
+        "conversational (adj.)",
+        "conversationally (adv.)",
+        "conversationalist (n.)"
       ],
       "found_in": "passage",
       "context": "You will hear a telephone conversation between a travel company employee and a customer."
@@ -445,9 +468,13 @@
       ],
       "meaning_vi": "mức bảo hiểm, sự bảo vệ tài chính",
       "word_family": [
-        "cover (v)",
-        "cover (n)",
-        "coverage (n)"
+        "cover (v.)",
+        "coverage (n.)",
+        "covered (adj.)",
+        "uncovered (adj.)",
+        "covering (n.)",
+        "covering (adj.)",
+        "uncover (v.)"
       ],
       "found_in": "passage",
       "context": "It's still sensible to have good cover."
@@ -463,8 +490,9 @@
       ],
       "meaning_vi": "sự khởi hành",
       "word_family": [
-        "depart (v)",
-        "departure (n)"
+        "depart (v.)",
+        "departed (adj.)",
+        "departing (adj.)"
       ],
       "found_in": "both",
       "context": "Don't you have missed departure?"
@@ -479,9 +507,20 @@
       ],
       "meaning_vi": "phụ thuộc vào, tùy thuộc vào",
       "word_family": [
-        "depend (v)",
-        "dependent (adj)",
-        "dependence (n)"
+        "dependable (adj.)",
+        "dependably (adv.)",
+        "dependability (n.)",
+        "dependence (n.)",
+        "dependency (n.)",
+        "dependent (adj.)",
+        "dependent (n.)",
+        "dependant (n.)",
+        "independence (n.)",
+        "independent (adj.)",
+        "independent (n.)",
+        "independently (adv.)",
+        "interdependence (n.)",
+        "interdependent (adj.)"
       ],
       "found_in": "both",
       "context": "We pay up to £1,000 for that, depending on the reason"
@@ -496,8 +535,9 @@
       ],
       "meaning_vi": "chi tiết, thông tin cụ thể",
       "word_family": [
-        "detail (n)",
-        "detailed (adj)"
+        "detail (v.)",
+        "detailed (adj.)",
+        "detailing (n.)"
       ],
       "found_in": "passage",
       "context": "why don't I send you a brochure with full details, Ms...?"
@@ -512,9 +552,27 @@
       ],
       "meaning_vi": "trực tiếp (đường dây điện thoại)",
       "word_family": [
-        "direct (adj)",
-        "directly (adv)",
-        "direction (n)"
+        "direct (adv.)",
+        "direct (v.)",
+        "directed (adj.)",
+        "direction (n.)",
+        "directional (adj.)",
+        "directive (n.)",
+        "directive (adj.)",
+        "directly (adv.)",
+        "directness (n.)",
+        "director (n.)",
+        "directorate (n.)",
+        "directorial (adj.)",
+        "directorship (n.)",
+        "directory (n.)",
+        "indirect (adj.)",
+        "indirectly (adv.)",
+        "indirectness (n.)",
+        "misdirect (v.)",
+        "misdirection (n.)",
+        "redirect (v.)",
+        "redirection (n.)"
       ],
       "found_in": "both",
       "context": "I've given you my direct line."
@@ -530,7 +588,7 @@
       ],
       "meaning_vi": "vũ trường, câu lạc bộ nhạc disco",
       "word_family": [
-        "disco (n)"
+        "discotheque (n.)"
       ],
       "found_in": "both",
       "context": "There's a disco in the area too."
@@ -545,10 +603,16 @@
       ],
       "meaning_vi": "nhân viên",
       "word_family": [
-        "employ (v)",
-        "employee (n)",
-        "employer (n)",
-        "employment (n)"
+        "employ (v.)",
+        "employ (n.)",
+        "employer (n.)",
+        "employment (n.)",
+        "employable (adj.)",
+        "employability (n.)",
+        "unemployable (adj.)",
+        "employed (adj.)",
+        "unemployed (adj.)",
+        "unemployment (n.)"
       ],
       "found_in": "passage",
       "context": "You will hear a telephone conversation between a travel company employee and a customer."
@@ -564,9 +628,15 @@
       ],
       "meaning_vi": "tràn đầy năng lượng, cần nhiều sức lực",
       "word_family": [
-        "energy (n)",
-        "energetic (adj)",
-        "energetically (adv)"
+        "energy (n.)",
+        "energetically (adv.)",
+        "energize (v.)",
+        "energise (v.)",
+        "energizing (adj.)",
+        "energising (adj.)",
+        "energized (adj.)",
+        "energizer (n.)",
+        "energiser (n.)"
       ],
       "found_in": "passage",
       "context": "only around half a kilometer to some shops, so you don't have to be too energetic."
@@ -582,9 +652,11 @@
       ],
       "meaning_vi": "sự giải trí, chương trình giải trí",
       "word_family": [
-        "entertain (v)",
-        "entertainment (n)",
-        "entertaining (adj)"
+        "entertain (v.)",
+        "entertainer (n.)",
+        "entertaining (adj.)",
+        "entertainingly (adv.)",
+        "unentertaining (adj.)"
       ],
       "found_in": "both",
       "context": "I'm sure you'd enjoy the entertainment program there too, with Greek dancing in the restaurant."
@@ -600,9 +672,11 @@
       ],
       "meaning_vi": "trang bị",
       "word_family": [
-        "equip (v)",
-        "equipment (n)",
-        "well-equipped (adj)"
+        "equipment (n.)",
+        "equipped (adj.)",
+        "unequipped (adj.)",
+        "well-equipped (adj.)",
+        "ill-equipped (adj.)"
       ],
       "found_in": "passage",
       "context": "Yes, it is rather well equipped."
@@ -617,8 +691,15 @@
       ],
       "meaning_vi": "chính xác",
       "word_family": [
-        "exact (adj)",
-        "exactly (adv)"
+        "exact (v.)",
+        "exactly (adv.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
       ],
       "found_in": "passage",
       "context": "it's around 260 pounds - no 275 pounds to be exact."
@@ -634,8 +715,11 @@
       ],
       "meaning_vi": "cơ sở vật chất, tiện nghi",
       "word_family": [
-        "facility (n)",
-        "facilitate (v)"
+        "facile (adj.)",
+        "facilitate (v.)",
+        "facilitation (n.)",
+        "facilitator (n.)",
+        "facilitative (adj.)"
       ],
       "found_in": "both",
       "context": "Yes, each room has its own sun terrace, and there are shared barbecue facilities."
@@ -650,8 +734,9 @@
       ],
       "meaning_vi": "đặc điểm nổi bật, tính năng",
       "word_family": [
-        "feature (n)",
-        "feature (v)"
+        "feature (v.)",
+        "featured (adj.)",
+        "featureless (adj.)"
       ],
       "found_in": "passage",
       "context": "Yes, in fact that's very popular, and it has some special features."
@@ -666,9 +751,10 @@
       ],
       "meaning_vi": "hào phóng, rộng rãi (mức bồi thường cao)",
       "word_family": [
-        "generous (adj)",
-        "generously (adv)",
-        "generosity (n)"
+        "generosity (n.)",
+        "generously (adv.)",
+        "ungenerous (adj.)",
+        "ungenerously (adv.)"
       ],
       "found_in": "passage",
       "context": "and we're particularly generous about loss of personal belongings up to £3,000"
@@ -683,10 +769,17 @@
       ],
       "meaning_vi": "hữu ích, tận tình giúp đỡ",
       "word_family": [
-        "help (v)",
-        "help (n)",
-        "helpful (adj)",
-        "unhelpful (adj)"
+        "help (v.)",
+        "help (n.)",
+        "helper (n.)",
+        "helpfully (adv.)",
+        "helpfulness (n.)",
+        "unhelpful (adj.)",
+        "unhelpfully (adv.)",
+        "unhelpfulness (n.)",
+        "helpless (adj.)",
+        "helplessly (adv.)",
+        "helplessness (n.)"
       ],
       "found_in": "passage",
       "context": "You've really been helpful."
@@ -701,9 +794,10 @@
       ],
       "meaning_vi": "cải thiện, làm tốt hơn",
       "word_family": [
-        "improve (v)",
-        "improvement (n)",
-        "improved (adj)"
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
       ],
       "found_in": "passage",
       "context": "We can improve on that, Ms Nash."
@@ -719,9 +813,15 @@
       ],
       "meaning_vi": "bảo hiểm",
       "word_family": [
-        "insure (v)",
-        "insurance (n)",
-        "insurer (n)"
+        "insure (v.)",
+        "insured (adj.)",
+        "insured (n.)",
+        "uninsured (adj.)",
+        "insurer (n.)",
+        "insurable (adj.)",
+        "uninsurable (adj.)",
+        "reinsure (v.)",
+        "reinsurance (n.)"
       ],
       "found_in": "both",
       "context": "If you've got a minute, could I just check a couple of points about insurance?"
@@ -736,9 +836,15 @@
       ],
       "meaning_vi": "mua bảo hiểm cho",
       "word_family": [
-        "insure (v)",
-        "insurance (n)",
-        "insured (adj)"
+        "insurance (n.)",
+        "insured (adj.)",
+        "insured (n.)",
+        "uninsured (adj.)",
+        "insurer (n.)",
+        "insurable (adj.)",
+        "uninsurable (adj.)",
+        "reinsure (v.)",
+        "reinsurance (n.)"
       ],
       "found_in": "passage",
       "context": "Not unless you insure it separately."
@@ -753,8 +859,12 @@
       ],
       "meaning_vi": "món đồ, vật dụng",
       "word_family": [
-        "item (n)",
-        "itemize (v)"
+        "itemise (v.)",
+        "itemize (v.)",
+        "itemised (adj.)",
+        "itemized (adj.)",
+        "itemisation (n.)",
+        "itemization (n.)"
       ],
       "found_in": "both",
       "context": "not more than £500 for a single item."
@@ -770,7 +880,9 @@
       ],
       "meaning_vi": "ghi chú nhanh, viết vội",
       "word_family": [
-        "jot (v)"
+        "jot (n.)",
+        "jotter (n.)",
+        "jotting (n.)"
       ],
       "found_in": "passage",
       "context": "I'm just jotting down some notes."
@@ -785,9 +897,8 @@
       ],
       "meaning_vi": "hào hứng, thích thú",
       "word_family": [
-        "keen (adj)",
-        "keenly (adv)",
-        "keenness (n)"
+        "keenly (adv.)",
+        "keenness (n.)"
       ],
       "found_in": "passage",
       "context": "Any kite-surfing? My friend's quite keen."
@@ -802,8 +913,8 @@
       ],
       "meaning_vi": "môn lướt ván diều",
       "word_family": [
-        "kite-surfing (n)",
-        "kite-surfer (n)"
+        "kite-surf (v.)",
+        "kite-surfer (n.)"
       ],
       "found_in": "passage",
       "context": "Any kite-surfing? My friend's quite keen."
@@ -818,9 +929,10 @@
       ],
       "meaning_vi": "sự mất mát, thất lạc",
       "word_family": [
-        "lose (v)",
-        "loss (n)",
-        "lost (adj)"
+        "lose (v.)",
+        "loser (n.)",
+        "losing (adj.)",
+        "lost (adj.)"
       ],
       "found_in": "passage",
       "context": "we're particularly generous about loss of personal belongings up to £3,000"
@@ -835,9 +947,13 @@
       ],
       "meaning_vi": "tối đa",
       "word_family": [
-        "maximum (adj)",
-        "maximum (n)",
-        "maximize (v)"
+        "maximum (n.)",
+        "maximal (adj.)",
+        "maximally (adv.)",
+        "maximise (v.)",
+        "maximize (v.)",
+        "maximisation (n.)",
+        "maximization (n.)"
       ],
       "found_in": "both",
       "context": "and then the maximum amount you can claim."
@@ -852,8 +968,10 @@
       ],
       "meaning_vi": "đề cập đến, nhắc đến",
       "word_family": [
-        "mention (v)",
-        "mention (n)"
+        "mention (n.)",
+        "mentionable (adj.)",
+        "unmentionable (adj.)",
+        "unmentioned (adj.)"
       ],
       "found_in": "passage",
       "context": "Now the second one she mentioned was called Blue Bay."
@@ -869,8 +987,12 @@
       ],
       "meaning_vi": "sườn núi",
       "word_family": [
-        "mountain (n)",
-        "mountainside (n)"
+        "mountain (n.)",
+        "mountainous (adj.)",
+        "mountaineer (n.)",
+        "mountaineering (n.)",
+        "mountaintop (n.)",
+        "side (n.)"
       ],
       "found_in": "passage",
       "context": "They're on a mountainside."
@@ -885,9 +1007,9 @@
       ],
       "meaning_vi": "dịp, lần",
       "word_family": [
-        "occasion (n)",
-        "occasional (adj)",
-        "occasionally (adv)"
+        "occasion (v.)",
+        "occasional (adj.)",
+        "occasionally (adv.)"
       ],
       "found_in": "passage",
       "context": "On this occasion only, the conversation relating to this will be played first."
@@ -903,7 +1025,8 @@
       ],
       "meaning_vi": "nhìn ra, hướng ra (cảnh quan)",
       "word_family": [
-        "overlook (v)"
+        "overlook (n.)",
+        "overlooked (adj.)"
       ],
       "found_in": "question",
       "context": "Other Information: overlooking ___, near a supermarket and a disco"
@@ -918,8 +1041,12 @@
       ],
       "meaning_vi": "đặc biệt là",
       "word_family": [
-        "particular (adj)",
-        "particularly (adv)"
+        "particular (adj.)",
+        "particular (n.)",
+        "particulars (n.)",
+        "particularity (n.)",
+        "particularize (v.)",
+        "particularization (n.)"
       ],
       "found_in": "passage",
       "context": "and we're particularly generous about loss of personal belongings"
@@ -934,9 +1061,26 @@
       ],
       "meaning_vi": "cá nhân, riêng tư",
       "word_family": [
-        "person (n)",
-        "personal (adj)",
-        "personally (adv)"
+        "person (n.)",
+        "persona (n.)",
+        "personality (n.)",
+        "personalize (v.)",
+        "personalise (v.)",
+        "personalization (n.)",
+        "personalisation (n.)",
+        "personalized (adj.)",
+        "personalised (adj.)",
+        "personally (adv.)",
+        "personify (v.)",
+        "personification (n.)",
+        "impersonal (adj.)",
+        "impersonally (adv.)",
+        "impersonality (n.)",
+        "impersonate (v.)",
+        "impersonation (n.)",
+        "impersonator (n.)",
+        "interpersonal (adj.)",
+        "personnel (n.)"
       ],
       "found_in": "both",
       "context": "loss of personal belongings up to £3,000"
@@ -951,8 +1095,11 @@
       ],
       "meaning_vi": "rất nhiều, dư dả",
       "word_family": [
-        "plenty (pron)",
-        "plentiful (adj)"
+        "plenty (n.)",
+        "plenty (adv.)",
+        "plentiful (adj.)",
+        "plentifully (adv.)",
+        "plentifulness (n.)"
       ],
       "found_in": "passage",
       "context": "We've got plenty here when you come."
@@ -968,7 +1115,8 @@
       ],
       "meaning_vi": "hợp đồng bảo hiểm, chính sách",
       "word_family": [
-        "policy (n)"
+        "policymaker (n.)",
+        "policymaking (n.)"
       ],
       "found_in": "passage",
       "context": "I got one policy through the post, but I'd like to see if yours is better."
@@ -984,8 +1132,13 @@
       ],
       "meaning_vi": "chương trình",
       "word_family": [
-        "programme (n)",
-        "program (n)"
+        "programme (v.)",
+        "program (n./v.)",
+        "programmer (n.)",
+        "programming (n.)",
+        "programmable (adj.)",
+        "programmatic (adj.)",
+        "programmatically (adv.)"
       ],
       "found_in": "both",
       "context": "I'm sure you'd enjoy the entertainment program there too, with Greek dancing in the restaurant."
@@ -1001,9 +1154,13 @@
       ],
       "meaning_vi": "cung cấp",
       "word_family": [
-        "provide (v)",
-        "provider (n)",
-        "provision (n)"
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
       ],
       "found_in": "passage",
       "context": "It also provides water sports."
@@ -1017,9 +1174,7 @@
         "Media & Communication"
       ],
       "meaning_vi": "khá là, tương đối",
-      "word_family": [
-        "rather (adv)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "Yes, it is rather well equipped."
     },
@@ -1033,10 +1188,14 @@
       ],
       "meaning_vi": "hợp lý, phải chăng (giá cả)",
       "word_family": [
-        "reason (n)",
-        "reasonable (adj)",
-        "reasonably (adv)",
-        "unreasonable (adj)"
+        "reason (n./v.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)"
       ],
       "found_in": "passage",
       "context": "That sounds very reasonable."
@@ -1052,8 +1211,10 @@
       ],
       "meaning_vi": "giới thiệu, khuyên dùng",
       "word_family": [
-        "recommend (v)",
-        "recommendation (n)"
+        "recommendation (n.)",
+        "recommended (adj.)",
+        "unrecommended (adj.)",
+        "recommendable (adj.)"
       ],
       "found_in": "passage",
       "context": "she's recommended some apartments in Arilas."
@@ -1069,8 +1230,11 @@
       ],
       "meaning_vi": "bản ghi âm",
       "word_family": [
-        "record (v)",
-        "recording (n)"
+        "record (n./v.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
+        "recorder (n.)"
       ],
       "found_in": "passage",
       "context": "because you will not hear the recording a second time."
@@ -1085,10 +1249,15 @@
       ],
       "meaning_vi": "liên quan đến",
       "word_family": [
-        "relate (v)",
-        "related (adj)",
-        "relation (n)",
-        "relationship (n)"
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
       ],
       "found_in": "passage",
       "context": "the conversation relating to this will be played first."
@@ -1103,9 +1272,15 @@
       ],
       "meaning_vi": "người thân, họ hàng",
       "word_family": [
-        "relative (n)",
-        "relate (v)",
-        "relation (n)"
+        "relative (adj.)",
+        "relate (v.)",
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relationship (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
       ],
       "found_in": "both",
       "context": "And we also allow a relative to travel to your holiday resort."
@@ -1121,9 +1296,14 @@
       ],
       "meaning_vi": "người đại diện",
       "word_family": [
-        "represent (v)",
-        "representative (n)",
-        "representation (n)"
+        "representative (adj.)",
+        "represent (v.)",
+        "representation (n.)",
+        "representational (adj.)",
+        "rep (n.)",
+        "unrepresentative (adj.)",
+        "misrepresent (v.)",
+        "misrepresentation (n.)"
       ],
       "found_in": "passage",
       "context": "My policy just says their representative will help you."
@@ -1138,7 +1318,7 @@
       ],
       "meaning_vi": "khu nghỉ dưỡng",
       "word_family": [
-        "resort (n)"
+        "resort (v.)"
       ],
       "found_in": "both",
       "context": "And we also allow a relative to travel to your holiday resort."
@@ -1153,9 +1333,7 @@
         "Media & Communication"
       ],
       "meaning_vi": "vệ tinh (truyền hình vệ tinh)",
-      "word_family": [
-        "satellite (n)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "There's also satellite TV in the apartments."
     },
@@ -1169,7 +1347,9 @@
       ],
       "meaning_vi": "phần, mục",
       "word_family": [
-        "section (n)"
+        "section (v.)",
+        "sectional (adj.)",
+        "subsection (n.)"
       ],
       "found_in": "passage",
       "context": "That is the end of section 1."
@@ -1184,9 +1364,13 @@
       ],
       "meaning_vi": "hợp lý, khôn ngoan, sáng suốt",
       "word_family": [
-        "sense (n)",
-        "sensible (adj)",
-        "sensibly (adv)"
+        "sense (n./v.)",
+        "sensibly (adv.)",
+        "sensibility (n.)",
+        "insensible (adj.)",
+        "insensibly (adv.)",
+        "insensibility (n.)",
+        "senseless (adj.)"
       ],
       "found_in": "passage",
       "context": "It's still sensible to have good cover."
@@ -1201,10 +1385,13 @@
       ],
       "meaning_vi": "riêng biệt, riêng rẽ",
       "word_family": [
-        "separate (adj)",
-        "separate (v)",
-        "separately (adv)",
-        "separation (n)"
+        "separate (adj./v.)",
+        "separated (adj.)",
+        "separateness (n.)",
+        "separation (n.)",
+        "separable (adj.)",
+        "inseparable (adj.)",
+        "inseparably (adv.)"
       ],
       "found_in": "passage",
       "context": "Not unless you insure it separately."
@@ -1220,8 +1407,11 @@
       ],
       "meaning_vi": "dùng chung, chia sẻ chung",
       "word_family": [
-        "share (v)",
-        "shared (adj)"
+        "share (n./v.)",
+        "unshared (adj.)",
+        "sharing (n.)",
+        "shareholder (n.)",
+        "shareholding (n.)"
       ],
       "found_in": "passage",
       "context": "and there are shared barbecue facilities."
@@ -1236,8 +1426,10 @@
       ],
       "meaning_vi": "đơn lẻ, từng món một",
       "word_family": [
-        "single (adj)",
-        "singly (adv)"
+        "single (v.)",
+        "single (n.)",
+        "singly (adv.)",
+        "singleness (n.)"
       ],
       "found_in": "passage",
       "context": "but not more than £500 for a single item."
@@ -1252,9 +1444,7 @@
         "Travel, Leisure & Sports"
       ],
       "meaning_vi": "căn hộ một phòng (studio)",
-      "word_family": [
-        "studio (n)"
-      ],
+      "word_family": [],
       "found_in": "both",
       "context": "Well, we've got a lovely studio flat available at that time."
     },
@@ -1269,7 +1459,8 @@
       ],
       "meaning_vi": "tổng đài điện thoại",
       "word_family": [
-        "switchboard (n)"
+        "switch (n./v.)",
+        "board (n.)"
       ],
       "found_in": "passage",
       "context": "That's the main switchboard.I've given you my direct line."
@@ -1285,8 +1476,9 @@
       ],
       "meaning_vi": "sân hiên, sân thượng",
       "word_family": [
-        "terrace (n)",
-        "terraced (adj)"
+        "terrace (v.)",
+        "terraced (adj.)",
+        "terracing (n.)"
       ],
       "found_in": "both",
       "context": "Yes, each room has its own sun terrace, and there are shared barbecue facilities."
@@ -1301,10 +1493,11 @@
       ],
       "meaning_vi": "không may là, đáng tiếc là",
       "word_family": [
-        "fortune (n)",
-        "fortunate (adj)",
-        "unfortunate (adj)",
-        "unfortunately (adv)"
+        "fortune (n.)",
+        "fortunate (adj.)",
+        "fortunately (adv.)",
+        "unfortunate (adj.)",
+        "misfortune (n.)"
       ],
       "found_in": "passage",
       "context": "Oh, I don't think that would be within our budget unfortunately."
@@ -1318,9 +1511,7 @@
         "Media & Communication"
       ],
       "meaning_vi": "trừ khi",
-      "word_family": [
-        "unless (conj)"
-      ],
+      "word_family": [],
       "found_in": "passage",
       "context": "Not unless you insure it separately."
     },
@@ -1335,9 +1526,18 @@
       ],
       "meaning_vi": "tầm nhìn, quang cảnh",
       "word_family": [
-        "view (n)",
-        "view (v)",
-        "viewer (n)"
+        "view (v.)",
+        "viewer (n.)",
+        "viewing (n.)",
+        "viewpoint (n.)",
+        "viewable (adj.)",
+        "viewless (adj.)",
+        "review (n.)",
+        "review (v.)",
+        "reviewer (n.)",
+        "preview (n.)",
+        "preview (v.)",
+        "overview (n.)"
       ],
       "found_in": "passage",
       "context": "Sounds nice.What are the views like?"
@@ -1352,8 +1552,9 @@
       ],
       "meaning_vi": "môn lướt ván nước",
       "word_family": [
-        "water skiing (n)",
-        "water-ski (v)"
+        "water-ski (v.)",
+        "water-ski (n.)",
+        "water-skier (n.)"
       ],
       "found_in": "passage",
       "context": "There are facilities for water skiing."

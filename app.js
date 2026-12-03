@@ -86,6 +86,13 @@
     readerFocusQuery: '',
     showQuestionAnswers: true,
     speechAccent: localStorage.getItem('ielts_kb_accent') || 'en-GB',
+    // Listening audio player state
+    audio: {
+      passageId: null,
+      activeSyncIdx: -1,
+      loopSentence: false,
+      autoScroll: true,
+    },
     // Modal state
     modalPassageId: null,
   };
@@ -147,6 +154,9 @@
               question_num: normalizeQNumClient(item.question_num),
             }))
           : [];
+        p.audio = typeof full.audio === 'string' ? full.audio : '';
+        p.audio_duration = Number(full.audio_duration) || 0;
+        p.audio_sync = Array.isArray(full.audio_sync) ? full.audio_sync : [];
         p._fullLoaded = true;
         return p;
       })
@@ -1693,6 +1703,7 @@
         <button type="button" class="part-card ${isDone ? 'is-done' : ''}" data-open-passage="${escapeHtml(p.id)}">
           <div class="part-card-top">
             <span class="part-label">${escapeHtml(p.part)}</span>
+            ${p.has_audio ? '<span class="part-audio-badge">🔊 Audio</span>' : ''}
             ${isDone ? '<span class="part-done-badge">✓ Đã hoàn thành</span>' : ''}
           </div>
           <div class="part-title">${escapeHtml(p.title)}</div>
@@ -1839,6 +1850,272 @@
     return { html, matchedFocus };
   }
 
+  function formatAudioTime(sec) {
+    if (!Number.isFinite(sec) || sec < 0) return '0:00';
+    const total = Math.floor(sec);
+    const m = Math.floor(total / 60);
+    const s = total % 60;
+    return `${m}:${s < 10 ? '0' : ''}${s}`;
+  }
+
+  function buildSyncedParagraphHtml(para, paraIdx, paraSegments, passage, focusQuery) {
+    let matchedFocus = false;
+    let html = '';
+    let cursor = 0;
+
+    // Optional leading speaker label (e.g. "PHIL:", "ANNOUNCER:")
+    const speakerMatch = para.match(/^([A-Z][A-Z0-9 .'-]{0,28}:)\s*/);
+    if (speakerMatch) {
+      html += `<span class="transcript-speaker">${escapeHtml(speakerMatch[1])}</span>`;
+      cursor = speakerMatch[0].length;
+    }
+
+    for (const seg of paraSegments) {
+      const [syncIdx, cs, ce, st, en] = seg;
+      if (cs > cursor) {
+        const gap = para.slice(cursor, cs);
+        html += escapeHtml(gap);
+      }
+      const sliceStart = Math.max(cs, cursor);
+      const sentText = para.slice(sliceStart, ce);
+      const res = buildPassageHighlightHtml(sentText, passage, focusQuery);
+      if (res.matchedFocus) matchedFocus = true;
+      const isPlaying = state.audio.passageId === passage.id && state.audio.activeSyncIdx === syncIdx;
+      html += `<span class="sync-sent ${isPlaying ? 'is-playing' : ''}" data-sync-idx="${syncIdx}" data-start="${st}" data-end="${en}" title="Bấm để nghe câu này (${formatAudioTime(st)})">${res.html}</span>`;
+      cursor = ce;
+    }
+
+    if (cursor < para.length) {
+      const tail = para.slice(cursor);
+      const res = buildPassageHighlightHtml(tail, passage, focusQuery);
+      if (res.matchedFocus) matchedFocus = true;
+      html += res.html;
+    }
+
+    return { html, matchedFocus };
+  }
+
+  function stopListeningAudio() {
+    const audioEl = document.getElementById('listening-audio-el');
+    if (audioEl && !audioEl.paused) {
+      audioEl.pause();
+    }
+    const playBtn = document.getElementById('audio-btn-play');
+    if (playBtn) playBtn.textContent = '▶';
+  }
+
+  function updateActiveSyncSentence(newIdx, shouldScroll = false) {
+    if (state.audio.activeSyncIdx === newIdx) return;
+    const readerBody = document.getElementById('passage-reader-body');
+    if (readerBody && state.audio.activeSyncIdx >= 0) {
+      const prevEl = readerBody.querySelector(`.sync-sent[data-sync-idx="${state.audio.activeSyncIdx}"]`);
+      if (prevEl) prevEl.classList.remove('is-playing');
+    }
+    state.audio.activeSyncIdx = newIdx;
+    if (readerBody && newIdx >= 0) {
+      const curEl = readerBody.querySelector(`.sync-sent[data-sync-idx="${newIdx}"]`);
+      if (curEl) {
+        curEl.classList.add('is-playing');
+        if (shouldScroll && state.audio.autoScroll) {
+          curEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+    }
+  }
+
+  function findSyncIndexAtTime(audioSync, t) {
+    if (!Array.isArray(audioSync) || audioSync.length === 0) return -1;
+    // Binary search for the sentence covering timestamp t
+    let lo = 0;
+    let hi = audioSync.length - 1;
+    let candidate = -1;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      const st = audioSync[mid][3];
+      const en = audioSync[mid][4];
+      if (t >= st && t <= en + 0.15) {
+        return mid;
+      }
+      if (t < st) {
+        hi = mid - 1;
+      } else {
+        candidate = mid;
+        lo = mid + 1;
+      }
+    }
+    // If within small gap right after candidate, keep candidate only if still close
+    if (candidate >= 0 && t <= audioSync[candidate][4] + 0.35) {
+      return candidate;
+    }
+    return -1;
+  }
+
+  function syncListeningAudioBar(passage) {
+    const bar = document.getElementById('listening-audio-bar');
+    const audioEl = document.getElementById('listening-audio-el');
+    const playBtn = document.getElementById('audio-btn-play');
+    const timeEl = document.getElementById('audio-time-display');
+    const seekBar = document.getElementById('audio-seek-bar');
+    const speedSel = document.getElementById('audio-speed-select');
+    if (!bar || !audioEl) return;
+
+    const hasAudio = Boolean(passage && passage.audio);
+    bar.classList.toggle('hidden', !hasAudio);
+
+    if (!hasAudio) {
+      stopListeningAudio();
+      state.audio.passageId = null;
+      state.audio.activeSyncIdx = -1;
+      return;
+    }
+
+    if (state.audio.passageId !== passage.id) {
+      stopListeningAudio();
+      state.audio.passageId = passage.id;
+      state.audio.activeSyncIdx = -1;
+      audioEl.src = `./${passage.audio}`;
+      audioEl.playbackRate = Number(speedSel ? speedSel.value : 1) || 1;
+      audioEl.load();
+      if (seekBar) seekBar.value = '0';
+      if (timeEl) timeEl.textContent = `0:00 / ${formatAudioTime(passage.audio_duration || 0)}`;
+      if (playBtn) playBtn.textContent = '▶';
+    }
+  }
+
+  function playSyncedSentence(syncIdx) {
+    const p = state.passagesById.get(state.selectedPassageId);
+    const audioEl = document.getElementById('listening-audio-el');
+    if (!p || !audioEl || !Array.isArray(p.audio_sync) || !p.audio_sync[syncIdx]) return;
+
+    const [, , , st] = p.audio_sync[syncIdx];
+    const targetTime = Math.max(0, Number(st) || 0);
+
+    const seekAndPlay = () => {
+      try {
+        audioEl.currentTime = targetTime;
+      } catch (_) {}
+      updateActiveSyncSentence(syncIdx, false);
+      audioEl.play().catch(() => {});
+    };
+
+    if (audioEl.readyState >= 1) {
+      seekAndPlay();
+    } else {
+      audioEl.addEventListener('loadedmetadata', seekAndPlay, { once: true });
+      audioEl.load();
+    }
+  }
+
+  function setupListeningAudioPlayer() {
+    const audioEl = document.getElementById('listening-audio-el');
+    const playBtn = document.getElementById('audio-btn-play');
+    const backBtn = document.getElementById('audio-btn-back');
+    const fwdBtn = document.getElementById('audio-btn-fwd');
+    const seekBar = document.getElementById('audio-seek-bar');
+    const timeEl = document.getElementById('audio-time-display');
+    const speedSel = document.getElementById('audio-speed-select');
+    const loopBtn = document.getElementById('audio-btn-loop');
+    const scrollBtn = document.getElementById('audio-btn-autoscroll');
+    if (!audioEl) return;
+
+    let isSeeking = false;
+
+    const refreshTimeUI = () => {
+      const dur = Number.isFinite(audioEl.duration) && audioEl.duration > 0
+        ? audioEl.duration
+        : (state.passagesById.get(state.audio.passageId)?.audio_duration || 0);
+      const cur = audioEl.currentTime || 0;
+      if (timeEl) timeEl.textContent = `${formatAudioTime(cur)} / ${formatAudioTime(dur)}`;
+      if (seekBar && !isSeeking && dur > 0) {
+        seekBar.max = String(dur);
+        seekBar.value = String(cur);
+      }
+    };
+
+    playBtn?.addEventListener('click', () => {
+      if (audioEl.paused) {
+        audioEl.play().catch(() => {});
+      } else {
+        audioEl.pause();
+      }
+    });
+
+    backBtn?.addEventListener('click', () => {
+      audioEl.currentTime = Math.max(0, (audioEl.currentTime || 0) - 5);
+      refreshTimeUI();
+    });
+
+    fwdBtn?.addEventListener('click', () => {
+      const dur = Number.isFinite(audioEl.duration) ? audioEl.duration : 99999;
+      audioEl.currentTime = Math.min(dur, (audioEl.currentTime || 0) + 5);
+      refreshTimeUI();
+    });
+
+    seekBar?.addEventListener('input', () => {
+      isSeeking = true;
+      const val = Number(seekBar.value) || 0;
+      const dur = Number.isFinite(audioEl.duration) ? audioEl.duration : 0;
+      if (timeEl) timeEl.textContent = `${formatAudioTime(val)} / ${formatAudioTime(dur)}`;
+    });
+
+    seekBar?.addEventListener('change', () => {
+      audioEl.currentTime = Number(seekBar.value) || 0;
+      isSeeking = false;
+      refreshTimeUI();
+    });
+
+    speedSel?.addEventListener('change', () => {
+      audioEl.playbackRate = Number(speedSel.value) || 1;
+    });
+
+    loopBtn?.addEventListener('click', () => {
+      state.audio.loopSentence = !state.audio.loopSentence;
+      loopBtn.classList.toggle('is-active', state.audio.loopSentence);
+    });
+
+    scrollBtn?.addEventListener('click', () => {
+      state.audio.autoScroll = !state.audio.autoScroll;
+      scrollBtn.classList.toggle('is-active', state.audio.autoScroll);
+    });
+
+    audioEl.addEventListener('play', () => {
+      if (playBtn) playBtn.textContent = '⏸';
+    });
+
+    audioEl.addEventListener('pause', () => {
+      if (playBtn) playBtn.textContent = '▶';
+    });
+
+    audioEl.addEventListener('ended', () => {
+      if (playBtn) playBtn.textContent = '▶';
+      updateActiveSyncSentence(-1, false);
+    });
+
+    audioEl.addEventListener('loadedmetadata', refreshTimeUI);
+
+    audioEl.addEventListener('timeupdate', () => {
+      refreshTimeUI();
+      const p = state.passagesById.get(state.audio.passageId);
+      if (!p || !Array.isArray(p.audio_sync) || p.audio_sync.length === 0) return;
+
+      const cur = audioEl.currentTime || 0;
+
+      // Single-sentence loop mode (Shadowing)
+      if (state.audio.loopSentence && state.audio.activeSyncIdx >= 0) {
+        const activeSeg = p.audio_sync[state.audio.activeSyncIdx];
+        if (activeSeg && cur >= activeSeg[4] + 0.12) {
+          audioEl.currentTime = activeSeg[3];
+          return;
+        }
+      }
+
+      const idx = findSyncIndexAtTime(p.audio_sync, cur);
+      if (idx !== state.audio.activeSyncIdx) {
+        updateActiveSyncSentence(idx, !audioEl.paused);
+      }
+    });
+  }
+
   function renderPassageReader(passage) {
     const workspace = document.getElementById('passage-workspace');
     const readerPane = document.getElementById('passage-reader-pane');
@@ -1850,7 +2127,10 @@
 
     const paragraphs = Array.isArray(passage.passage_text) ? passage.passage_text : [];
     const hasText = paragraphs.length > 0;
-    const renderKey = `${passage.id}|${hasText ? 1 : 0}|${state.showReaderPane ? 1 : 0}|${state.highlightReaderVocab ? 1 : 0}|${state.readerFocusQuery}`;
+    const hasAudioSync = Boolean(passage.audio && Array.isArray(passage.audio_sync) && passage.audio_sync.length > 0);
+    syncListeningAudioBar(passage);
+
+    const renderKey = `${passage.id}|${hasText ? 1 : 0}|${hasAudioSync ? 1 : 0}|${state.showReaderPane ? 1 : 0}|${state.highlightReaderVocab ? 1 : 0}|${state.readerFocusQuery}`;
     if (state.lastReaderKey === renderKey && readerBody.childElementCount > 0) {
       return;
     }
@@ -1879,14 +2159,24 @@
     readerPane.classList.remove('hidden');
     toggleLabel.textContent = isListening ? '🎧 Ẩn transcript' : '📖 Ẩn bài đọc';
 
+    // Group audio_sync tuples by paragraph index if available
+    const syncByPara = new Map();
+    if (hasAudioSync) {
+      passage.audio_sync.forEach((row, syncIdx) => {
+        const pIdx = row[0];
+        if (!syncByPara.has(pIdx)) syncByPara.set(pIdx, []);
+        syncByPara.get(pIdx).push([syncIdx, row[1], row[2], row[3], row[4]]);
+      });
+    }
+
     let anyMatched = false;
     const paraHtml = paragraphs
       .map((para, idx) => {
-        const { html, matchedFocus } = buildPassageHighlightHtml(
-          para,
-          passage,
-          state.readerFocusQuery
-        );
+        const paraSegs = syncByPara.get(idx);
+        const { html, matchedFocus } =
+          hasAudioSync && paraSegs && paraSegs.length > 0
+            ? buildSyncedParagraphHtml(para, idx, paraSegs, passage, state.readerFocusQuery)
+            : buildPassageHighlightHtml(para, passage, state.readerFocusQuery);
         if (matchedFocus) anyMatched = true;
         return `
           <div class="reader-para ${matchedFocus ? 'is-focused' : ''}" data-para-index="${idx}" ${
@@ -3015,6 +3305,13 @@
         return;
       }
 
+      const syncSentEl = e.target.closest('.sync-sent[data-sync-idx]');
+      if (syncSentEl) {
+        e.stopPropagation();
+        playSyncedSentence(Number(syncSentEl.dataset.syncIdx));
+        return;
+      }
+
       const clearLocateEl = e.target.closest('[data-clear-locate], .reader-focus-mark');
       if (clearLocateEl) {
         clearLocateInPassage();
@@ -3575,6 +3872,7 @@
       populatePassageFilters();
       populateFrequencyFilter();
       populateParaphraseFilters();
+      setupListeningAudioPlayer();
       loadingEl.classList.add('hidden');
       renderAll();
 

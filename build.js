@@ -170,7 +170,13 @@ function clusterItemsBySense(rawItems) {
 function uniqueMerge(arrA = [], arrB = []) {
   const seen = new Set();
   const result = [];
-  for (const item of [...arrA, ...arrB]) {
+  const toList = (val) =>
+    Array.isArray(val)
+      ? val
+      : typeof val === 'string' && val.trim()
+        ? val.split(/[,;]+(?![^()]*\))/).map((s) => s.trim()).filter(Boolean)
+        : [];
+  for (const item of [...toList(arrA), ...toList(arrB)]) {
     if (typeof item !== 'string') continue;
     const trimmed = item.trim();
     if (!trimmed) continue;
@@ -312,6 +318,7 @@ function buildDatabase() {
       title: p.title,
       topics: uniqueMerge([], p.topics),
       source_url: p.source_url || '',
+      has_audio: Boolean(p.audio),
       file: p._relFile || `data/cam${p.book}/${p.id}.json`,
       passage_text: Array.isArray(p.passage_text)
         ? p.passage_text
@@ -455,7 +462,7 @@ function buildDatabase() {
   // Lightweight passage index for db.json; full passage JSON is lazy-loaded on demand from p.file
   const passageSummaries = passages.map((p, idx) => {
     passageIdToIdx.set(p.id, idx);
-    return {
+    const summary = {
       id: p.id,
       book: p.book,
       test: p.test,
@@ -467,6 +474,8 @@ function buildDatabase() {
       file: p.file,
       counts: p.counts,
     };
+    if (p.has_audio) summary.has_audio = 1;
+    return summary;
   });
 
   // Compact tuple format (v2): append optional key only when multi-sense (key !== word.toLowerCase())
