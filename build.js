@@ -626,20 +626,54 @@ function runQualityAudit(db) {
     }
   }
 
-  // 4. Cross-passage shared vocab check
+  // 4. Cross-passage shared vocab check (pre-indexed for O(1) single-word lookup)
   if (db.passages.length > 1) {
     const missedByPassage = new Map();
+    const passageIndex = db.passages.map((p) => {
+      const txt = (p.passage_text || []).join(' ').toLowerCase();
+      const wordSet = new Set(txt.match(/[a-z0-9]+/g) || []);
+      return { id: p.id, txt, wordSet };
+    });
+
     for (const v of db.vocab) {
       const existingPids = new Set(v.occurrences.map((o) => o.passage_id));
-      const escaped = v.word.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      const regex = new RegExp(`\\b${escaped}(?:s|es|ed|ing|d)?\\b`, 'i');
+      const lowerWord = v.word.toLowerCase();
+      const isSimpleWord = /^[a-z0-9]+$/.test(lowerWord);
 
-      for (const p of db.passages) {
-        if (existingPids.has(p.id)) continue;
-        const txt = (p.passage_text || []).join(' ');
-        if (txt && regex.test(txt)) {
-          if (!missedByPassage.has(p.id)) missedByPassage.set(p.id, []);
-          missedByPassage.get(p.id).push(v.word);
+      if (isSimpleWord) {
+        const wForms = [
+          lowerWord,
+          `${lowerWord}s`,
+          `${lowerWord}es`,
+          `${lowerWord}ed`,
+          `${lowerWord}ing`,
+          `${lowerWord}d`,
+        ];
+        for (let i = 0; i < passageIndex.length; i++) {
+          const pi = passageIndex[i];
+          if (existingPids.has(pi.id) || !pi.txt) continue;
+          let found = false;
+          for (let f = 0; f < wForms.length; f++) {
+            if (pi.wordSet.has(wForms[f])) {
+              found = true;
+              break;
+            }
+          }
+          if (found) {
+            if (!missedByPassage.has(pi.id)) missedByPassage.set(pi.id, []);
+            missedByPassage.get(pi.id).push(v.word);
+          }
+        }
+      } else {
+        const escaped = lowerWord.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const regex = new RegExp(`\\b${escaped}(?:s|es|ed|ing|d)?\\b`);
+        for (let i = 0; i < passageIndex.length; i++) {
+          const pi = passageIndex[i];
+          if (existingPids.has(pi.id) || !pi.txt) continue;
+          if (regex.test(pi.txt)) {
+            if (!missedByPassage.has(pi.id)) missedByPassage.set(pi.id, []);
+            missedByPassage.get(pi.id).push(v.word);
+          }
         }
       }
     }

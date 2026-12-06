@@ -19,6 +19,8 @@ const TYPES = {
   '.json': 'application/json; charset=utf-8',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
   '.mp3': 'audio/mpeg',
@@ -29,13 +31,20 @@ const TYPES = {
 };
 const COMPRESSIBLE = new Set(['.html', '.js', '.css', '.json', '.svg']);
 const STREAMABLE = new Set(['.mp3', '.m4a', '.ogg', '.wav', '.webm']);
+const LONG_CACHE_EXTS = new Set(['.png', '.jpg', '.jpeg', '.webp', '.svg', '.ico']);
+const MAX_CACHE_ENTRIES = 200;
 
-// filePath -> { mtimeMs, size, etag, raw, gzip, br }
+// Bounded LRU cache: filePath -> { mtimeMs, size, etag, raw, gzip, br }
 const cache = new Map();
 
 function loadEntry(filePath, stat) {
   const hit = cache.get(filePath);
-  if (hit && hit.mtimeMs === stat.mtimeMs && hit.size === stat.size) return hit;
+  if (hit && hit.mtimeMs === stat.mtimeMs && hit.size === stat.size) {
+    // Refresh LRU position
+    cache.delete(filePath);
+    cache.set(filePath, hit);
+    return hit;
+  }
   const raw = fs.readFileSync(filePath);
   const entry = {
     mtimeMs: stat.mtimeMs,
@@ -45,6 +54,10 @@ function loadEntry(filePath, stat) {
     gzip: null,
     br: null,
   };
+  if (cache.size >= MAX_CACHE_ENTRIES) {
+    const oldestKey = cache.keys().next().value;
+    if (oldestKey) cache.delete(oldestKey);
+  }
   cache.set(filePath, entry);
   return entry;
 }
@@ -54,7 +67,7 @@ function compressed(entry, kind) {
     if (kind === 'br') {
       entry.br = zlib.brotliCompressSync(entry.raw, {
         params: {
-          [zlib.constants.BROTLI_PARAM_QUALITY]: entry.raw.length > 4 * 1024 * 1024 ? 5 : 9,
+          [zlib.constants.BROTLI_PARAM_QUALITY]: entry.raw.length > 256 * 1024 ? 5 : 7,
           [zlib.constants.BROTLI_PARAM_SIZE_HINT]: entry.raw.length,
         },
       });
@@ -63,6 +76,31 @@ function compressed(entry, kind) {
     }
   }
   return entry[kind];
+}
+
+function prewarmCoreAssets() {
+  const coreFiles = [
+    'index.html',
+    'styles.css',
+    'app.js',
+    path.join('data', 'db.json'),
+    path.join('data', 'vocab-extra.json'),
+  ];
+  let idx = 0;
+  const step = () => {
+    if (idx >= coreFiles.length) return;
+    const fp = path.join(ROOT, coreFiles[idx++]);
+    fs.stat(fp, (err, stat) => {
+      if (!err && stat.isFile()) {
+        try {
+          const entry = loadEntry(fp, stat);
+          if (entry.raw.length > 1024) compressed(entry, 'br');
+        } catch (_) {}
+      }
+      setImmediate(step);
+    });
+  };
+  setImmediate(step);
 }
 
 function sendJson(res, status, obj) {
@@ -219,8 +257,8 @@ http
 
       const headers = {
         'Content-Type': TYPES[ext] || 'application/octet-stream',
-        // Luôn hỏi lại bằng ETag: file không đổi -> 304 (gần như tức thì), file mới -> tải bản mới ngay
-        'Cache-Control': 'no-cache',
+        // Ảnh tĩnh cache 1 ngày; code/data hỏi lại qua ETag -> 304 tức thì khi không đổi
+        'Cache-Control': LONG_CACHE_EXTS.has(ext) ? 'public, max-age=86400' : 'no-cache',
         ETag: entry.etag,
         Vary: 'Accept-Encoding',
       };
@@ -243,10 +281,11 @@ http
       }
       headers['Content-Length'] = body.length;
       res.writeHead(200, headers);
-      res.end(body);
+      res.end(req.method === 'HEAD' ? undefined : body);
     });
   })
   .listen(PORT, () => {
     console.log(`Website dang chay tai: http://localhost:${PORT}`);
     console.log('Nhan Ctrl + C de tat.');
+    prewarmCoreAssets();
   });

@@ -5424,3 +5424,22 @@ mark.guided-ev-mark {
   box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.25) !important;
   transition: box-shadow 0.3s ease;
 }
+
+/* =========================================================
+   PERFORMANCE: CONTENT-VISIBILITY FOR LONG LISTS
+   ========================================================= */
+.entry-card,
+.bm-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 210px;
+}
+
+.book-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 150px;
+}
+
+.para-table tbody tr {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 56px;
+}

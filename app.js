@@ -24,6 +24,9 @@
   const TOTAL_CAMBRIDGE_BOOKS = 21;
   const PARTS_PER_BOOK = 28; // 4 tests * (3 Reading + 4 Listening)
   const CEFR_RANK = { B1: 1, B2: 2, C1: 3, C2: 4 };
+  const EN_COLLATOR = new Intl.Collator('en', { sensitivity: 'base' });
+  const TOPIC_BIT = new Map(FIXED_TOPICS.map((t, i) => [t, 1 << i]));
+  const NON_ASCII_RE = /[^\x00-\x7f]/;
 
   function compareByCefrThenAlpha(a, b) {
     const rankA = CEFR_RANK[String(a.cefr || 'B2').toUpperCase()] || 99;
@@ -31,14 +34,15 @@
     if (rankA !== rankB) return rankA - rankB;
     const nameA = a.word || a.phrase || '';
     const nameB = b.word || b.phrase || '';
-    return nameA.localeCompare(nameB, 'en', { sensitivity: 'base' });
+    return EN_COLLATOR.compare(nameA, nameB);
   }
 
   const state = {
     db: null,
     allEntries: [], // merged vocab + phrasal verbs for Screen 1
     entriesByKey: new Map(), // O(1) lookup by `${type}|${key}`
-    passageEntryKeyMap: new Map(), // O(1) lookup `${type}|${passage_id}|${termLower}` -> sense key
+    passageEntryKeyMap: new Map(), // O(1) lookup `${type}|${passage_id}|${termLower}` -> sense key (multi-sense only)
+    occContextCache: new Map(), // cached passage context strings for modal without mutating pooled occ objects
     topicCounts: new Map(), // precomputed once at startup
     passagesById: new Map(),
     passagePromises: new Map(), // lazy-load cache for full passage JSON
@@ -207,7 +211,9 @@
   // =========================================================
 
   function normalizeText(str) {
-    return String(str || '')
+    const s = String(str || '');
+    if (!NON_ASCII_RE.test(s)) return s.toLowerCase().trim();
+    return s
       .toLowerCase()
       .normalize('NFD')
       .replace(/[\u0300-\u036f]/g, '')
@@ -1274,6 +1280,10 @@
 
     const hasPassageFilter =
       state.camFilter !== 'all' || state.testFilter !== 'all' || state.partFilter !== 'all';
+    const camNum = state.camFilter !== 'all' ? Number(state.camFilter) : 0;
+    const testNum = state.testFilter !== 'all' ? Number(state.testFilter) : 0;
+    const partTarget = state.partFilter;
+    const topicBit = state.topicFilter !== 'all' ? (TOPIC_BIT.get(state.topicFilter) || 0) : 0;
     const minFreq =
       !ignoreFreq && state.freqFilter.startsWith('gte') ? Number(state.freqFilter.slice(3)) : 0;
 
@@ -1282,8 +1292,12 @@
 
     for (let i = 0; i < state.allEntries.length; i++) {
       const entry = state.allEntries[i];
-      if (state.topicFilter !== 'all' && !(entry.topics || []).includes(state.topicFilter)) {
-        continue;
+      if (state.topicFilter !== 'all') {
+        if (topicBit && entry._topicMask !== undefined) {
+          if ((entry._topicMask & topicBit) === 0) continue;
+        } else if (!(entry.topics || []).includes(state.topicFilter)) {
+          continue;
+        }
       }
       if (state.typeFilter !== 'all' && entry.type !== state.typeFilter) {
         continue;
@@ -1296,15 +1310,16 @@
         let hasMatch = false;
         for (let j = 0; j < occs.length; j++) {
           const occ = occs[j];
-          if (state.camFilter !== 'all' && String(occ.book) !== String(state.camFilter)) {
+          if (camNum && occ.book !== camNum) {
             continue;
           }
-          if (state.testFilter !== 'all' && String(occ.test) !== String(state.testFilter)) {
+          if (testNum && occ.test !== testNum) {
             continue;
           }
-          if (state.partFilter !== 'all') {
-            const occPartKey = `${String(occ.skill || '').toLowerCase()}|${String(occ.part || '').toLowerCase()}`;
-            if (occPartKey !== state.partFilter) continue;
+          if (partTarget !== 'all') {
+            const occPartKey =
+              occ._partKey || `${String(occ.skill || '').toLowerCase()}|${String(occ.part || '').toLowerCase()}`;
+            if (occPartKey !== partTarget) continue;
           }
           hasMatch = true;
           break;
@@ -1343,8 +1358,27 @@
 
   const VOCAB_CHUNK_SIZE = 48;
 
+  function getVocabExtra(key) {
+    const store = state.vocabExtra;
+    if (!store) return null;
+    const raw = store[key] || store[String(key || '').split('#')[0]];
+    if (!raw) return null;
+    if (Array.isArray(raw)) {
+      return {
+        patterns: raw[0] || null,
+        collocations: raw[1] || null,
+        syn: raw[2] || null,
+        ant: raw[3] || null,
+        breakdown: raw[4] || '',
+        example_en: raw[5] || '',
+        example_vi: raw[6] || '',
+      };
+    }
+    return raw;
+  }
+
   function renderVocabExtraHtml(key, compact = true) {
-    const extra = state.vocabExtra && (state.vocabExtra[key] || state.vocabExtra[String(key || '').split('#')[0]]);
+    const extra = getVocabExtra(key);
     if (!extra) return '';
     const rows = [];
     const blockCls = compact ? 'entry-extra-block' : 'srs-extra-block';
@@ -1427,7 +1461,7 @@
       .join('');
 
     return `
-      <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}">
+      <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}" data-card-type="${escapeHtml(entry.type)}" data-card-key="${escapeHtml(entry.key)}">
         <div class="entry-top">
           <div class="entry-head-left">
             <div class="entry-title-row">
@@ -1557,7 +1591,7 @@
     gridEl.innerHTML = '';
     state.vocabRender.items = filtered;
     state.vocabRender.rendered = 0;
-    if (typeof IntersectionObserver !== 'undefined') {
+    if (!state.vocabRender.observer && typeof IntersectionObserver !== 'undefined') {
       state.vocabRender.observer = new IntersectionObserver(
         (entries) => {
           if (entries.some((e) => e.isIntersecting)) {
@@ -1600,8 +1634,12 @@
       <span>Bài: <strong>${escapeHtml(occ.title)}</strong></span>
     `;
     const ctxEl = document.getElementById('modal-context-text');
-    if (occ.context) {
-      ctxEl.innerHTML = highlightTermInContext(occ.context, term);
+    const ctxCacheKey = `${entry.type}|${entry.key}|${occ.passage_id}`;
+    const cachedCtx = occ.context || state.occContextCache.get(ctxCacheKey);
+    if (cachedCtx !== undefined && cachedCtx !== '') {
+      ctxEl.innerHTML = highlightTermInContext(cachedCtx, term);
+    } else if (cachedCtx === '') {
+      ctxEl.textContent = 'Không có câu ngữ cảnh.';
     } else {
       // db.json không chứa context để nhẹ: lấy từ file bài (đã prefetch/cached)
       ctxEl.textContent = 'Đang tải ngữ cảnh...';
@@ -1617,9 +1655,10 @@
         const hit =
           matches.find((it) => String(it.meaning_vi || '').toLowerCase().trim() === targetMeaning) ||
           matches[0];
-        occ.context = hit ? hit.context || '' : '';
-        ctxEl.innerHTML = occ.context
-          ? highlightTermInContext(occ.context, term)
+        const ctxVal = hit ? hit.context || '' : '';
+        state.occContextCache.set(ctxCacheKey, ctxVal);
+        ctxEl.innerHTML = ctxVal
+          ? highlightTermInContext(ctxVal, term)
           : 'Không có câu ngữ cảnh.';
       });
     }
@@ -5764,7 +5803,7 @@
     const mode = state.srs.mode;
     const nextGoodDays = SRS_INTERVAL_DAYS[Math.min(item.reps || 0, SRS_INTERVAL_DAYS.length - 1)];
 
-    const extra = (state.vocabExtra && state.vocabExtra[e.key]) || null;
+    const extra = getVocabExtra(e.key);
     const savedNote = (state.progress.vocabNotes && state.progress.vocabNotes[item.fullKey]) || '';
     const renderContextBox = (innerHtml, allowSpeak = true) => `
       <div class="srs-context-box">
@@ -7933,6 +7972,26 @@
     }));
     const passagesById = new Map(passages.map((p) => [p.id, p]));
 
+    // Pool immutable occurrence descriptors (588 * 3 instead of ~100,000 fresh objects)
+    const occPool = new Array(passages.length * 3);
+    for (let i = 0; i < passages.length; i++) {
+      const meta = passages[i];
+      const partKey = `${String(meta.skill || '').toLowerCase()}|${String(meta.part || '').toLowerCase()}`;
+      for (let f = 0; f < 3; f++) {
+        occPool[i * 3 + f] = {
+          passage_id: meta.id,
+          found_in: foundInDict[f],
+          book: meta.book,
+          test: meta.test,
+          skill: meta.skill,
+          part: meta.part,
+          title: meta.title,
+          _partKey: partKey,
+        };
+      }
+    }
+    const EMPTY_OCC = { passage_id: '', found_in: 'passage', _partKey: '|' };
+
     const decodeOccs = (rawOccs) => {
       const len = rawOccs ? rawOccs.length : 0;
       const out = new Array(len);
@@ -7940,21 +7999,26 @@
         const entry = rawOccs[i];
         const isArr = Array.isArray(entry);
         const pIdx = isArr ? entry[0] : entry;
-        const fCode = isArr ? entry[1] : 0;
-        const meta = passages[pIdx];
-        out[i] = meta
-          ? {
-              passage_id: meta.id,
-              found_in: foundInDict[fCode] || 'passage',
-              book: meta.book,
-              test: meta.test,
-              skill: meta.skill,
-              part: meta.part,
-              title: meta.title,
-            }
-          : { passage_id: '', found_in: 'passage' };
+        const fCode = isArr ? (entry[1] || 0) : 0;
+        out[i] = occPool[pIdx * 3 + fCode] || EMPTY_OCC;
       }
       return out;
+    };
+
+    const decodeTopicsAndMask = (rawTopics) => {
+      const len = rawTopics ? rawTopics.length : 0;
+      const topics = [];
+      let mask = 0;
+      for (let i = 0; i < len; i++) {
+        const ti = rawTopics[i];
+        const name = topicDict[ti];
+        if (name) {
+          topics.push(name);
+          const bit = TOPIC_BIT.get(name);
+          if (bit) mask |= bit;
+        }
+      }
+      return { topics, mask };
     };
 
     const rawVocab = rawDb.vocab || [];
@@ -7962,6 +8026,7 @@
     for (let i = 0; i < rawVocab.length; i++) {
       const r = rawVocab[i];
       const word = r[0];
+      const tm = decodeTopicsAndMask(r[4]);
       vocab[i] = {
         key: r[8] || word.toLowerCase(),
         type: 'vocab',
@@ -7969,7 +8034,8 @@
         ipa: r[1] || '',
         pos: r[2] || '',
         cefr: cefrDict[r[3]] || 'B2',
-        topics: (r[4] || []).map((ti) => topicDict[ti]).filter(Boolean),
+        topics: tm.topics,
+        _topicMask: tm.mask,
         meaning_vi: r[5] || '',
         word_family: r[6] || [],
         occurrences: decodeOccs(r[7]),
@@ -7981,12 +8047,14 @@
     for (let i = 0; i < rawPv.length; i++) {
       const r = rawPv[i];
       const phrase = r[0];
+      const tm = decodeTopicsAndMask(r[2]);
       phrasal_verbs[i] = {
         key: r[5] || phrase.toLowerCase(),
         type: 'phrasal_verb',
         phrase,
         cefr: cefrDict[r[1]] || 'B1',
-        topics: (r[2] || []).map((ti) => topicDict[ti]).filter(Boolean),
+        topics: tm.topics,
+        _topicMask: tm.mask,
         meaning_vi: r[3] || '',
         occurrences: decodeOccs(r[4]),
       };
@@ -8032,9 +8100,11 @@
 
       state.entriesByKey = new Map(state.allEntries.map((e) => [`${e.type}|${e.key}`, e]));
       state.passageEntryKeyMap = new Map();
+      // Only index secondary senses (e.key !== termLower); primary senses fall back to `base` in O(1)
       for (let i = 0; i < state.allEntries.length; i++) {
         const e = state.allEntries[i];
         const termLower = (e.word || e.phrase || '').toLowerCase().trim();
+        if (e.key === termLower) continue;
         const occs = e.occurrences || [];
         for (let j = 0; j < occs.length; j++) {
           const mapKey = `${e.type}|${occs[j].passage_id}|${termLower}`;
@@ -8068,18 +8138,33 @@
       // Auto-sync progress from Node server / VPS across all devices
       syncPullFromServer({ silent: true });
 
-      // Optional central Collocations / Synonyms / Breakdown dictionary
+      // Optional central Collocations / Synonyms / Breakdown dictionary (v2 compact or v1 object)
       fetch('./data/vocab-extra.json')
         .then((r) => (r.ok ? r.json() : null))
-        .then((extra) => {
+        .then((rawExtra) => {
+          const extra = rawExtra && rawExtra.v === 2 && rawExtra.d ? rawExtra.d : rawExtra;
           if (extra && typeof extra === 'object') {
             state.vocabExtra = extra;
-            state.dirtyScreens.topics = true;
             state.dirtyScreens.cambridge = true;
             state.dirtyScreens.bookmarks = true;
-            if (state.activeScreen === 'topics') renderVocabGrid();
-            else if (state.activeScreen === 'cambridge' && state.selectedPassageId) renderPassageDetail();
-            else if (state.activeScreen === 'bookmarks' && state.reviewSubTab === 'vocab_srs') renderSrsVocabPanel();
+            if (state.activeScreen === 'topics') {
+              // Smoothly patch only currently rendered cards in-place (no full grid nuke / scroll jump)
+              const cards = document.querySelectorAll('#vocab-grid .entry-card[data-card-type="vocab"]');
+              for (let i = 0; i < cards.length; i++) {
+                const card = cards[i];
+                if (card.querySelector('.entry-extra-block')) continue;
+                const key = card.getAttribute('data-card-key');
+                const html = renderVocabExtraHtml(key, true);
+                if (html) {
+                  const anchor = card.querySelector('.entry-meta-toggles');
+                  if (anchor) anchor.insertAdjacentHTML('beforebegin', html);
+                }
+              }
+            } else {
+              state.dirtyScreens.topics = true;
+              if (state.activeScreen === 'cambridge' && state.selectedPassageId) renderPassageDetail();
+              else if (state.activeScreen === 'bookmarks' && state.reviewSubTab === 'vocab_srs') renderSrsVocabPanel();
+            }
           }
         })
         .catch(() => {});
