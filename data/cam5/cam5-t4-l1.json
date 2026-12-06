@@ -2268,5 +2268,67 @@
       375.7
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR NUMBERS</strong> for each answer.</p></div><div><div><div><span><span>HOST</span><span> </span><span>FAMILY</span><span> </span><span>APPLICANT</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Jenny Chan\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Present</span><span> </span><span>address</span><span>: </span><span>Sea</span><span> </span><span>View</span><span> </span><span>Guest</span><span> </span><span>House</span><span>,</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><div><span><span>Daytime</span><span> </span><span>phone</span><span> </span><span>number</span><span>: </span><span>2237676</span></span></div><ul><li><span><span>[</span><span>N</span><span>.</span><span>B</span><span>. </span><span>Best</span><span> </span><span>time</span><span> </span><span>to</span><span> </span><span>contact</span><span> </span><span>is</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>am</span><span>]</span></span></li></ul></div><div><span><span>Age</span><span>: </span><span>19</span></span></div><div><span><span>Intended</span><span> </span><span>length</span><span> </span><span>of</span><span> </span><span>stay</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Occupation</span><span> </span><span>while</span><span> </span><span>in</span><span> </span><span>UK</span><span>: </span><span>student</span></span></div><div><span><span>General</span><span> </span><span>level</span><span> </span><span>of</span><span> </span><span>English</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Preferred</span><span> </span><span>location</span><span>: </span><span>in</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Special</span><span> </span><span>diet</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><div><span><span>Other</span><span> </span><span>requirements</span><span>:</span></span></div><ul><li><span><span>own</span><span> </span><span>facilities</span></span></li><li><span><span>own</span><span> </span><span>television</span></span></li><li><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>to</span><span> </span><span>be</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><span><span>Maximum</span><span> </span><span>price</span><span>: £</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>a</span><span> </span><span>week</span></span></div><div><span><span>Preferred</span><span> </span><span>starting</span><span> </span><span>date</span><span>:</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR NUMBERS</strong> for each answer.</p></div><div><div><div><span><span>HOST</span><span> </span><span>FAMILY</span><span> </span><span>APPLICANT</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Jenny Chan\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Present</span><span> </span><span>address</span><span>: </span><span>Sea</span><span> </span><span>View</span><span> </span><span>Guest</span><span> </span><span>House</span><span>,</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><div><span><span>Daytime</span><span> </span><span>phone</span><span> </span><span>number</span><span>: </span><span>2237676</span></span></div><ul><li><span><span>[</span><span>N</span><span>.</span><span>B</span><span>. </span><span>Best</span><span> </span><span>time</span><span> </span><span>to</span><span> </span><span>contact</span><span> </span><span>is</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>am</span><span>]</span></span></li></ul></div><div><span><span>Age</span><span>: </span><span>19</span></span></div><div><span><span>Intended</span><span> </span><span>length</span><span> </span><span>of</span><span> </span><span>stay</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Occupation</span><span> </span><span>while</span><span> </span><span>in</span><span> </span><span>UK</span><span>: </span><span>student</span></span></div><div><span><span>General</span><span> </span><span>level</span><span> </span><span>of</span><span> </span><span>English</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Preferred</span><span> </span><span>location</span><span>: </span><span>in</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Special</span><span> </span><span>diet</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><div><span><span>Other</span><span> </span><span>requirements</span><span>:</span></span></div><ul><li><span><span>own</span><span> </span><span>facilities</span></span></li><li><span><span>own</span><span> </span><span>television</span></span></li><li><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>to</span><span> </span><span>be</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><span><span>Maximum</span><span> </span><span>price</span><span>: £</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>a</span><span> </span><span>week</span></span></div><div><span><span>Preferred</span><span> </span><span>starting</span><span> </span><span>date</span><span>:</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Sea View Guest House, 14 Hill Road."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "I suppose between 9 and let me see, half past, before I leave for the college."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "I'm planning on staying a year, but at the moment, I'm definitely here for 4 months only."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "So, I suppose it's intermediate."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Ummm, well, I'm studying right in the center, but I'd really like to live in the northwest."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Well, I'm nearly a vegetarian, not quite."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "And I'd also like the house to have a real garden, rather than just a yard."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Well, I'm really serious about improving my English, so I'd prefer to be the only guest, if that's possible."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "I was thinking in terms of about 60 to 80 pounds a week, but I'd go up to 100 if it was something special."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Let me see, it's the 10th today, so if we go for the Monday, it's the 23rd of March."
+    }
+  ]
 }

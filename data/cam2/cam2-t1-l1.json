@@ -1890,5 +1890,73 @@
       305.62
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN ONE WORD OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>VIDEO</span><span> </span><span>LIBRARY</span><span> </span><span>APPLICATION</span><span> </span><span>FORM</span></span></div><div><div><span><em> (Example) </em><span><span>Surname</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Jones\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>First</span><span> </span><span>names</span><span>: </span><span>Louise</span><span> </span><span>Cynthia</span></span></div><div><span><span>Address</span><span>: </span><span>Apartment</span><span> </span><span>1</span><span>,</span><span>72</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>Street</span><span>, </span><span>Highbridge</span></span></div><div><span><span>Post</span><span> </span><span>code</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><strong><span><span>Telephone</span><span>:</span></span></strong><ul><li><span><span>9835</span><span> </span><span>6712</span><span> (</span><span>home</span><span>)</span></span></li><li><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>(</span><span>work</span><span>)</span></span></li></ul></div><div><span><span>Driver</span><span>'</span><span>s</span><span> </span><span>licence</span><span> </span><span>number</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>: </span><span>Day</span><span>: </span><span>25th</span><span> </span><span>Month</span><span>:</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>Year</span><span>: </span><span>1977</span></span></div></div></div></div></div></div><div><div><strong>Questions 6-8</strong></div><div><div><p>Choose <strong>THREE</strong> letters, <strong>A-F</strong>.</p></div><div><div><div><span><span>6-8</span></span><span><span>What</span><span> </span><span>types</span><span> </span><span>of</span><span> </span><span>films</span><span> </span><span>does</span><span> </span><span>Louise</span><span> </span><span>like</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>Action</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>Comedies</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>Musicals</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>Romance</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>Westerns</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>F.</span><span><span><span>Wildlife</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 9 and 10</strong></div><div><div><p>Answer the questions below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><div><span><span>How</span><span> </span><span>much</span><span> </span><span>does</span><span> </span><span>it</span><span> </span><span>cost</span><span> </span><span>to</span><span> </span><span>join</span><span> </span><span>the</span><span> </span><span>library</span><span>?</span></span></div><div><span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div></div><div><div><span><span>When</span><span> </span><span>will</span><span> </span><span>Louise</span><span>'</span><span>s</span><span> </span><span>card</span><span> </span><span>be</span><span> </span><span>ready</span><span>?</span></span></div><div><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN ONE WORD OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>VIDEO</span><span> </span><span>LIBRARY</span><span> </span><span>APPLICATION</span><span> </span><span>FORM</span></span></div><div><div><span><em> (Example) </em><span><span>Surname</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Jones\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>First</span><span> </span><span>names</span><span>: </span><span>Louise</span><span> </span><span>Cynthia</span></span></div><div><span><span>Address</span><span>: </span><span>Apartment</span><span> </span><span>1</span><span>,</span><span>72</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>Street</span><span>, </span><span>Highbridge</span></span></div><div><span><span>Post</span><span> </span><span>code</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><strong><span><span>Telephone</span><span>:</span></span></strong><ul><li><span><span>9835</span><span> </span><span>6712</span><span> (</span><span>home</span><span>)</span></span></li><li><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>(</span><span>work</span><span>)</span></span></li></ul></div><div><span><span>Driver</span><span>'</span><span>s</span><span> </span><span>licence</span><span> </span><span>number</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>: </span><span>Day</span><span>: </span><span>25th</span><span> </span><span>Month</span><span>:</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>Year</span><span>: </span><span>1977</span></span></div></div></div></div></div></div><div><div><strong>Questions 6-8</strong></div><div><div><p>Choose <strong>THREE</strong> letters, <strong>A-F</strong>.</p></div><div><div><div><span><span>6-8</span></span><span><span>What</span><span> </span><span>types</span><span> </span><span>of</span><span> </span><span>films</span><span> </span><span>does</span><span> </span><span>Louise</span><span> </span><span>like</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>Action</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>Comedies</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>Musicals</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>Romance</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>Westerns</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>F.</span><span><span><span>Wildlife</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 9 and 10</strong></div><div><div><p>Answer the questions below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><div><span><span>How</span><span> </span><span>much</span><span> </span><span>does</span><span> </span><span>it</span><span> </span><span>cost</span><span> </span><span>to</span><span> </span><span>join</span><span> </span><span>the</span><span> </span><span>library</span><span>?</span></span></div><div><span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div></div><div><div><span><span>When</span><span> </span><span>will</span><span> </span><span>Louise</span><span>'</span><span>s</span><span> </span><span>card</span><span> </span><span>be</span><span> </span><span>ready</span><span>?</span></span></div><div><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Apartment 1, 72 Black Street, Highbridge."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "OK, so the postcode is 2 0 8 5 right?"
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Home is 98356712, and work is 94561309."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "2020BD."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "25 July 1977."
+    },
+    {
+      "q": [
+        "Q6",
+        "Q7",
+        "Q8"
+      ],
+      "text": "Well, I love anything that makes me laugh."
+    },
+    {
+      "q": [
+        "Q6",
+        "Q7",
+        "Q8"
+      ],
+      "text": "But I'm a real softy, so anything with a bit of a love story is good for me."
+    },
+    {
+      "q": [
+        "Q6",
+        "Q7",
+        "Q8"
+      ],
+      "text": "I'm completely taken by documentaries of the great outdoors."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Oh, and I nearly forgot the membership fee, $25 refundable if you leave the library for any reason."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "You can borrow videos now if you like, but your card won't be ready until next week."
+    }
+  ]
 }

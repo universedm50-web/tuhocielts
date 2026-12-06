@@ -2227,5 +2227,67 @@
       367
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Accommodation</span><span> </span><span>Form</span><span> - </span><span>Student</span><span> </span><span>Information</span></span></div><div><div><span><em> (Example) </em><span><span>Type</span><span> </span><span>of</span><span> </span><span>accommodation</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"hall\" type=\"text\" value=\"\"></span><span>of</span><span> </span><span>residence</span></span></span></div><div><span><span>Name</span><span>: </span><span>Anu</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Country</span><span> </span><span>of</span><span> </span><span>origin</span><span>: </span><span>India</span></span></div><div><span><span>Course</span><span> </span><span>of</span><span> </span><span>study</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Number</span><span> </span><span>of</span><span> </span><span>years</span><span> </span><span>planned</span><span> </span><span>in</span><span> </span><span>hall</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Preferred</span><span> </span><span>catering</span><span> </span><span>arrangement</span><span>: </span><span>half</span><span> </span><span>board</span></span></div><div><span><span>Special</span><span> </span><span>dietary</span><span> </span><span>requirements</span><span>: </span><span>no</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>red</span><span>)</span></span></div><div><span><span>Preferred</span><span> </span><span>room</span><span> </span><span>type</span><span>: </span><span>a</span><span> </span><span>single</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>Interests</span><span>: </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>badminton</span></span></div><div><div><span><span>Priorities</span><span> </span><span>in</span><span> </span><span>choice</span><span> </span><span>of</span><span> </span><span>hall</span><span>:</span></span></div><ul><li><span><span>to</span><span> </span><span>be</span><span> </span><span>with</span><span> </span><span>other</span><span> </span><span>students</span><span> </span><span>who</span><span> </span><span>are</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>to</span><span> </span><span>live</span><span> </span><span>outside</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>to</span><span> </span><span>have</span><span> </span><span>a</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>area</span><span> </span><span>for</span><span> </span><span>socialising</span></span></li></ul></div><div><span><span>Contact</span><span> </span><span>phone</span><span> </span><span>number</span><span>: </span><span>667549</span></span></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Accommodation</span><span> </span><span>Form</span><span> - </span><span>Student</span><span> </span><span>Information</span></span></div><div><div><span><em> (Example) </em><span><span>Type</span><span> </span><span>of</span><span> </span><span>accommodation</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"hall\" type=\"text\" value=\"\"></span><span>of</span><span> </span><span>residence</span></span></span></div><div><span><span>Name</span><span>: </span><span>Anu</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Country</span><span> </span><span>of</span><span> </span><span>origin</span><span>: </span><span>India</span></span></div><div><span><span>Course</span><span> </span><span>of</span><span> </span><span>study</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Number</span><span> </span><span>of</span><span> </span><span>years</span><span> </span><span>planned</span><span> </span><span>in</span><span> </span><span>hall</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Preferred</span><span> </span><span>catering</span><span> </span><span>arrangement</span><span>: </span><span>half</span><span> </span><span>board</span></span></div><div><span><span>Special</span><span> </span><span>dietary</span><span> </span><span>requirements</span><span>: </span><span>no</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>red</span><span>)</span></span></div><div><span><span>Preferred</span><span> </span><span>room</span><span> </span><span>type</span><span>: </span><span>a</span><span> </span><span>single</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>Interests</span><span>: </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>badminton</span></span></div><div><div><span><span>Priorities</span><span> </span><span>in</span><span> </span><span>choice</span><span> </span><span>of</span><span> </span><span>hall</span><span>:</span></span></div><ul><li><span><span>to</span><span> </span><span>be</span><span> </span><span>with</span><span> </span><span>other</span><span> </span><span>students</span><span> </span><span>who</span><span> </span><span>are</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>to</span><span> </span><span>live</span><span> </span><span>outside</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>to</span><span> </span><span>have</span><span> </span><span>a</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>area</span><span> </span><span>for</span><span> </span><span>socialising</span></span></li></ul></div><div><span><span>Contact</span><span> </span><span>phone</span><span> </span><span>number</span><span>: </span><span>667549</span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Yes, ANU BHATT."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "March 31st, 1972."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "I'm doing a course in nursing."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "But I'd only like to stay in hall for two."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Yes, I don't take red meat."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Well, actually my grant is quite generous, and I think the bedsit sounds the best option."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Ummm. Well, I love the theater."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Well, the first thing is I'd prefer a hall where there are other mature students, if possible."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Uh. And I'd prefer to be out of town."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Well, I would like somewhere with a shared area, a TV room for example, or something like that."
+    }
+  ]
 }

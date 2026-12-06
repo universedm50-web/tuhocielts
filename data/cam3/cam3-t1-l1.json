@@ -2034,5 +2034,85 @@
       366.58
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>WORDS AND/OR NUMBERS</strong> for each answer.</p></div><div><div><div><div><span><em> (Example) </em><span><span>Name</span><span> </span><span>of</span><span> </span><span>agent</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Flagstone\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Areas</span><span> </span><span>dealt</span><span> </span><span>with</span><span>:</span></span></strong><ul><li><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>north</span><span> </span><span>suburbs</span></span></li></ul></div><div><strong><span><span>Rent</span><span>:</span></span></strong><ul><li><span><span>from</span><span> £</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>to</span><span> £</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>a</span><span> </span><span>month</span></span></li></ul></div><div><strong><span><span>Depends</span><span> </span><span>on</span><span>:</span></span></strong><ul><li><span><span>the</span><span> </span><span>area</span></span></li><li><span><span>availability</span><span> </span><span>of</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>garage</span></span></li></ul></div><div><strong><span><span>Properties</span><span> </span><span>available</span><span>:</span></span></strong><ul><li><span><span>West</span><span> </span><span>Park</span><span> </span><span>Road</span></span></li><li><span><span>rent</span><span>  £</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>a</span><span> </span><span>month</span></span></li><li><span><span>including</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Tithe</span><span> </span><span>Road</span></span></li><li><span><span>rent</span><span> £</span><span>380</span><span> </span><span>a</span><span> </span><span>month</span></span></li><li><span><span>including</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>rental</span></span></li></ul></div><div><strong><span><span>Viewing</span><span> </span><span>arrangements</span><span>:</span></span></strong><ul><li><span><span>meet</span><span> </span><span>at</span><span> </span><span>office</span><span> </span><span>on</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>at</span><span> </span><span>5</span><span>.</span><span>00</span><span> </span><span>pm</span></span></li></ul></div><div><strong><span><span>Need</span><span>:</span></span></strong><ul><li><span><span>letter</span><span> </span><span>from</span><span> </span><span>bank</span></span></li><li><span><span>reference</span><span> </span><span>from</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><strong><span><span>Must</span><span>:</span></span></strong><ul><li><span><span>give</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>notice</span><span> </span><span>of</span><span> </span><span>moving</span><span> </span><span>in</span></span></li><li><span><span>give</span><span> </span><span>deposit</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li><li><span><span>pay</span><span> </span><span>for</span><span> </span><span>contract</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>WORDS AND/OR NUMBERS</strong> for each answer.</p></div><div><div><div><div><span><em> (Example) </em><span><span>Name</span><span> </span><span>of</span><span> </span><span>agent</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Flagstone\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Areas</span><span> </span><span>dealt</span><span> </span><span>with</span><span>:</span></span></strong><ul><li><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>north</span><span> </span><span>suburbs</span></span></li></ul></div><div><strong><span><span>Rent</span><span>:</span></span></strong><ul><li><span><span>from</span><span> £</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>to</span><span> £</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>a</span><span> </span><span>month</span></span></li></ul></div><div><strong><span><span>Depends</span><span> </span><span>on</span><span>:</span></span></strong><ul><li><span><span>the</span><span> </span><span>area</span></span></li><li><span><span>availability</span><span> </span><span>of</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>garage</span></span></li></ul></div><div><strong><span><span>Properties</span><span> </span><span>available</span><span>:</span></span></strong><ul><li><span><span>West</span><span> </span><span>Park</span><span> </span><span>Road</span></span></li><li><span><span>rent</span><span>  £</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>a</span><span> </span><span>month</span></span></li><li><span><span>including</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Tithe</span><span> </span><span>Road</span></span></li><li><span><span>rent</span><span> £</span><span>380</span><span> </span><span>a</span><span> </span><span>month</span></span></li><li><span><span>including</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>rental</span></span></li></ul></div><div><strong><span><span>Viewing</span><span> </span><span>arrangements</span><span>:</span></span></strong><ul><li><span><span>meet</span><span> </span><span>at</span><span> </span><span>office</span><span> </span><span>on</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>at</span><span> </span><span>5</span><span>.</span><span>00</span><span> </span><span>pm</span></span></li></ul></div><div><strong><span><span>Need</span><span>:</span></span></strong><ul><li><span><span>letter</span><span> </span><span>from</span><span> </span><span>bank</span></span></li><li><span><span>reference</span><span> </span><span>from</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><strong><span><span>Must</span><span>:</span></span></strong><ul><li><span><span>give</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>notice</span><span> </span><span>of</span><span> </span><span>moving</span><span> </span><span>in</span></span></li><li><span><span>give</span><span> </span><span>deposit</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li><li><span><span>pay</span><span> </span><span>for</span><span> </span><span>contract</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Just to let you know that our main areas, uh, the main areas we deal with are the city center itself."
+    },
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "And the north suburbs."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "It really ranges from 250 pounds per month."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "To about 500 pounds, depending on a number of different factors."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Well, obviously the quality of the area, and then whether there's a garden."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "OK, well there's one on West Park Road, which is £325 a month."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Well, that one just includes the water bill."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "No, I'm afraid not, but it does include the telephone rental."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "How about Wednesday afternoon?"
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "5:00 it is."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "And then a reference letter from your employer."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "And then we would need you to give two weeks' notice of moving in."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "That's one month's rent, whatever the amount is."
+    }
+  ]
 }

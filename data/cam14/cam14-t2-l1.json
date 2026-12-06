@@ -2198,5 +2198,67 @@
       378.69
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>TOTAL</span><span> </span><span>HEALTH</span><span> </span><span>CLINIC</span></span></div><div><div><strong><span><span>PATIENT</span><span> </span><span>DETAILS</span></span></strong></div><div><strong><span><span>Personal</span><span> </span><span>information</span></span></strong><ul><li><span><em> (Example) </em><span><span>Name</span><span>: </span><span>Julie</span><span> </span><span>Anne</span><span><input disabled=\"disabled\" placeholder=\"Garcia\" type=\"text\" value=\"\"></span></span></span></li><li><span><span>Contact</span><span> </span><span>phone</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>, </span><span>1992</span></span></li><li><span><span>Occupation</span><span>: </span><span>works</span><span> </span><span>as</span><span> </span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Insurance</span><span> </span><span>company</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>Life</span><span> </span><span>Insurance</span></span></li></ul></div><div><strong><span><span>Details</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>problem</span></span></strong><ul><li><span><span>Type</span><span> </span><span>of</span><span> </span><span>problem</span><span>: </span><span>pain</span><span> </span><span>in</span><span> </span><span>her</span><span> </span><span>left</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>When</span><span> </span><span>it</span><span> </span><span>began</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>ago</span></span></li><li><span><span>Action</span><span> </span><span>already</span><span> </span><span>taken</span><span>: </span><span>has</span><span> </span><span>taken</span><span> </span><span>painkillers</span><span> </span><span>and</span><span> </span><span>applied</span><span> </span><span>ice</span></span></li></ul></div><div><strong><span><span>Other</span><span> </span><span>information</span></span></strong><ul><li><div><span><span>Sports</span><span> </span><span>played</span></span></div><ul><li><span><span>belongs</span><span> </span><span>to</span><span> </span><span>a</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>club</span></span></li><li><span><span>goes</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>regularly</span></span></li></ul></li><li><div><span><span>Medical</span><span> </span><span>history</span></span></div><ul><li><span><span>injured</span><span> </span><span>her</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>last</span><span> </span><span>year</span></span></li><li><span><span>no</span><span> </span><span>allergies</span></span></li><li><span><span>no</span><span> </span><span>regular</span><span> </span><span>medication</span><span> </span><span>apart</span><span> </span><span>from</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>TOTAL</span><span> </span><span>HEALTH</span><span> </span><span>CLINIC</span></span></div><div><div><strong><span><span>PATIENT</span><span> </span><span>DETAILS</span></span></strong></div><div><strong><span><span>Personal</span><span> </span><span>information</span></span></strong><ul><li><span><em> (Example) </em><span><span>Name</span><span>: </span><span>Julie</span><span> </span><span>Anne</span><span><input disabled=\"disabled\" placeholder=\"Garcia\" type=\"text\" value=\"\"></span></span></span></li><li><span><span>Contact</span><span> </span><span>phone</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>, </span><span>1992</span></span></li><li><span><span>Occupation</span><span>: </span><span>works</span><span> </span><span>as</span><span> </span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Insurance</span><span> </span><span>company</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>Life</span><span> </span><span>Insurance</span></span></li></ul></div><div><strong><span><span>Details</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>problem</span></span></strong><ul><li><span><span>Type</span><span> </span><span>of</span><span> </span><span>problem</span><span>: </span><span>pain</span><span> </span><span>in</span><span> </span><span>her</span><span> </span><span>left</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>When</span><span> </span><span>it</span><span> </span><span>began</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>ago</span></span></li><li><span><span>Action</span><span> </span><span>already</span><span> </span><span>taken</span><span>: </span><span>has</span><span> </span><span>taken</span><span> </span><span>painkillers</span><span> </span><span>and</span><span> </span><span>applied</span><span> </span><span>ice</span></span></li></ul></div><div><strong><span><span>Other</span><span> </span><span>information</span></span></strong><ul><li><div><span><span>Sports</span><span> </span><span>played</span></span></div><ul><li><span><span>belongs</span><span> </span><span>to</span><span> </span><span>a</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>club</span></span></li><li><span><span>goes</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>regularly</span></span></li></ul></li><li><div><span><span>Medical</span><span> </span><span>history</span></span></div><ul><li><span><span>injured</span><span> </span><span>her</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>last</span><span> </span><span>year</span></span></li><li><span><span>no</span><span> </span><span>allergies</span></span></li><li><span><span>no</span><span> </span><span>regular</span><span> </span><span>medication</span><span> </span><span>apart</span><span> </span><span>from</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's 2194429785."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "October 10th, 1992."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "I started off as a waitress there a few years ago, and I'm a manager now."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "It's Cawley Life Insurance, that's CAWLEY."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Well, I've been getting a pain in my knee, the left one, not very serious at first, but it's gotten worse."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "It's been worse for the last couple of days, but it's 3 weeks since I first noticed it."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Yes, I play a lot of tennis."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "But usually just when I'm on vacation, but normally I go running a few times a week, maybe 3 or 4 times."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "I did have an accident last year when I slipped and hurt my shoulder, but that's better now."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Well, I take vitamins, but that's all."
+    }
+  ]
 }

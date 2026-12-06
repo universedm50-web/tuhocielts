@@ -2321,5 +2321,73 @@
       427.5
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Flanders</span><span> </span><span>Conference</span><span> </span><span>Hotel</span></span></div><div><div><span><em> (Example) </em><span><span>Customer</span><span> </span><span>Services</span><span> </span><span>Manager</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Angela\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Date</span><span> </span><span>available</span></span></strong><ul><li><span><span>weekend</span><span> </span><span>beginning</span><span> </span><span>February</span><span> </span><span>4th</span></span></li></ul></div><div><strong><span><span>Conference</span><span> </span><span>facilities</span></span></strong><ul><li><span><span>the</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>room</span><span> </span><span>for</span><span> </span><span>talks</span><span> (</span><span>projector</span><span> </span><span>and</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>available</span><span>)</span></span></li><li><span><span>area</span><span> </span><span>for</span><span> </span><span>coffee</span><span> </span><span>and</span><span> </span><span>an</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>free</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>throughout</span></span></li><li><span><span>a</span><span> </span><span>standard</span><span> </span><span>buffet</span><span> </span><span>lunch</span><span> </span><span>costs</span><span> $</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>per</span><span> </span><span>head</span></span></li></ul></div><div><strong><span><span>Accommodation</span></span></strong><ul><li><span><span>Rooms</span><span> </span><span>will</span><span> </span><span>cost</span><span> $</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>including</span><span> </span><span>breakfast</span><span>.</span></span></li></ul></div><div><strong><span><span>Other</span><span> </span><span>facilities</span></span></strong><ul><li><span><span>The</span><span> </span><span>hotel</span><span> </span><span>also</span><span> </span><span>has</span><span> </span><span>a</span><span> </span><span>spa</span><span> </span><span>and</span><span> </span><span>rooftop</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>.</span></span></li><li><span><span>There</span><span>'</span><span>s</span><span> </span><span>a</span><span> </span><span>free</span><span> </span><span>shuttle</span><span> </span><span>service</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>.</span></span></li></ul></div><div><strong><span><span>Location</span></span></strong><ul><li><span><span>Wilby</span><span> </span><span>Street</span><span> (</span><span>quite</span><span> </span><span>near</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>)</span></span></li><li><span><span>near</span><span> </span><span>to</span><span> </span><span>restaurants</span><span> </span><span>and</span><span> </span><span>many</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Flanders</span><span> </span><span>Conference</span><span> </span><span>Hotel</span></span></div><div><div><span><em> (Example) </em><span><span>Customer</span><span> </span><span>Services</span><span> </span><span>Manager</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Angela\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Date</span><span> </span><span>available</span></span></strong><ul><li><span><span>weekend</span><span> </span><span>beginning</span><span> </span><span>February</span><span> </span><span>4th</span></span></li></ul></div><div><strong><span><span>Conference</span><span> </span><span>facilities</span></span></strong><ul><li><span><span>the</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>room</span><span> </span><span>for</span><span> </span><span>talks</span><span> (</span><span>projector</span><span> </span><span>and</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>available</span><span>)</span></span></li><li><span><span>area</span><span> </span><span>for</span><span> </span><span>coffee</span><span> </span><span>and</span><span> </span><span>an</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>free</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>throughout</span></span></li><li><span><span>a</span><span> </span><span>standard</span><span> </span><span>buffet</span><span> </span><span>lunch</span><span> </span><span>costs</span><span> $</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>per</span><span> </span><span>head</span></span></li></ul></div><div><strong><span><span>Accommodation</span></span></strong><ul><li><span><span>Rooms</span><span> </span><span>will</span><span> </span><span>cost</span><span> $</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>including</span><span> </span><span>breakfast</span><span>.</span></span></li></ul></div><div><strong><span><span>Other</span><span> </span><span>facilities</span></span></strong><ul><li><span><span>The</span><span> </span><span>hotel</span><span> </span><span>also</span><span> </span><span>has</span><span> </span><span>a</span><span> </span><span>spa</span><span> </span><span>and</span><span> </span><span>rooftop</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>.</span></span></li><li><span><span>There</span><span>'</span><span>s</span><span> </span><span>a</span><span> </span><span>free</span><span> </span><span>shuttle</span><span> </span><span>service</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>.</span></span></li></ul></div><div><strong><span><span>Location</span></span></strong><ul><li><span><span>Wilby</span><span> </span><span>Street</span><span> (</span><span>quite</span><span> </span><span>near</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>)</span></span></li><li><span><span>near</span><span> </span><span>to</span><span> </span><span>restaurants</span><span> </span><span>and</span><span> </span><span>many</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Tesla, that's spelled TESLA."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Yes, that'll be all set up ready for you."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "And there'll be one that members of the audience can use too, for questions if necessary."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "And we'd like to have an exhibition of our products and services there as well, so that'll need to be quite a big space."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "That's free and available throughout the hotel."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "That's $45 per person, or you can have the special for $25 more."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "So we can offer you rooms at $135."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "And there's a pool up on the roof for the use of guests."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Yes, it's about 12 km from the airport, but there's a complimentary shuttle bus for guests, and it's only about 10 minutes' walk from the Central Railway station."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Uh. That's quite a small street, and it's not very far from the sea."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Then, if they want to make a night of it, they can go on to one of the clubs in the area."
+    }
+  ]
 }

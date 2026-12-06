@@ -1913,5 +1913,67 @@
       171.29
     ]
   ],
-  "questions_html": "<div><strong>Questions 11-20</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS OR A NUMBER</strong> for each answer.</p></div><div><div><div><div><strong><span><span>There</span><span> </span><span>are</span><span> </span><span>many</span><span> </span><span>kinds</span><span> </span><span>of</span><span> </span><span>bicycles</span><span> </span><span>available</span><span>:</span></span></strong><ul><li><span><span>racing</span></span></li><li><span><span>touring</span></span></li><li><span><span><span><span>11</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q11\"></span></span></li><li><span><span>ordinary</span></span></li></ul></div><div><span><span>They</span><span> </span><span>vary</span><span> </span><span>in</span><span> </span><span>price</span><span> </span><span>and</span><span><span><span>12</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q12\"></span><span>.</span></span></div><div><span><span>Prices</span><span> </span><span>range</span><span> </span><span>from</span><span> $</span><span>50</span><span>.</span><span>00</span><span> </span><span>to</span><span> $</span><span><span><span>13</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q13\"></span><span>.</span></span></div><div><span><span>Single</span><span> </span><span>speed</span><span> </span><span>cycles</span><span> </span><span>are</span><span> </span><span>suitable</span><span> </span><span>for</span><span><span><span>14</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q14\"></span><span>.</span></span></div><div><span><span>Three</span><span> </span><span>speed</span><span> </span><span>cycles</span><span> </span><span>are</span><span> </span><span>suitable</span><span> </span><span>for</span><span><span><span>15</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q15\"></span><span>.</span></span></div><div><span><span>Five</span><span> </span><span>and</span><span> </span><span>ten</span><span> </span><span>speed</span><span> </span><span>cycles</span><span> </span><span>are</span><span> </span><span>suitable</span><span> </span><span>for</span><span> </span><span>longer</span><span> </span><span>distances</span><span>, </span><span>hills</span><span> </span><span>and</span><span><span><span>16</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q16\"></span><span>.</span></span></div><div><span><span>Ten</span><span> </span><span>speed</span><span> </span><span>bikes</span><span> </span><span>are</span><span> </span><span>better</span><span> </span><span>because</span><span> </span><span>they</span><span> </span><span>are</span><span><span><span>17</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q17\"></span><span>price</span><span> </span><span>but</span><span><span><span>18</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q18\"></span><span>.</span></span></div><div><span><span>Buying</span><span> </span><span>a</span><span> </span><span>cycle</span><span> </span><span>is</span><span> </span><span>like</span><span><span><span>19</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q19\"></span><span>.</span></span></div><div><span><span>The</span><span> </span><span>size</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>bicycle</span><span> </span><span>is</span><span> </span><span>determined</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>size</span><span> </span><span>of</span><span> </span><span>the</span><span><span><span>20</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q20\"></span><span>.</span></span></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 11-20</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS OR A NUMBER</strong> for each answer.</p></div><div><div><div><div><strong><span><span>There</span><span> </span><span>are</span><span> </span><span>many</span><span> </span><span>kinds</span><span> </span><span>of</span><span> </span><span>bicycles</span><span> </span><span>available</span><span>:</span></span></strong><ul><li><span><span>racing</span></span></li><li><span><span>touring</span></span></li><li><span><span><span><span>11</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q11\"></span></span></li><li><span><span>ordinary</span></span></li></ul></div><div><span><span>They</span><span> </span><span>vary</span><span> </span><span>in</span><span> </span><span>price</span><span> </span><span>and</span><span><span><span>12</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q12\"></span><span>.</span></span></div><div><span><span>Prices</span><span> </span><span>range</span><span> </span><span>from</span><span> $</span><span>50</span><span>.</span><span>00</span><span> </span><span>to</span><span> $</span><span><span><span>13</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q13\"></span><span>.</span></span></div><div><span><span>Single</span><span> </span><span>speed</span><span> </span><span>cycles</span><span> </span><span>are</span><span> </span><span>suitable</span><span> </span><span>for</span><span><span><span>14</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q14\"></span><span>.</span></span></div><div><span><span>Three</span><span> </span><span>speed</span><span> </span><span>cycles</span><span> </span><span>are</span><span> </span><span>suitable</span><span> </span><span>for</span><span><span><span>15</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q15\"></span><span>.</span></span></div><div><span><span>Five</span><span> </span><span>and</span><span> </span><span>ten</span><span> </span><span>speed</span><span> </span><span>cycles</span><span> </span><span>are</span><span> </span><span>suitable</span><span> </span><span>for</span><span> </span><span>longer</span><span> </span><span>distances</span><span>, </span><span>hills</span><span> </span><span>and</span><span><span><span>16</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q16\"></span><span>.</span></span></div><div><span><span>Ten</span><span> </span><span>speed</span><span> </span><span>bikes</span><span> </span><span>are</span><span> </span><span>better</span><span> </span><span>because</span><span> </span><span>they</span><span> </span><span>are</span><span><span><span>17</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q17\"></span><span>price</span><span> </span><span>but</span><span><span><span>18</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q18\"></span><span>.</span></span></div><div><span><span>Buying</span><span> </span><span>a</span><span> </span><span>cycle</span><span> </span><span>is</span><span> </span><span>like</span><span><span><span>19</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q19\"></span><span>.</span></span></div><div><span><span>The</span><span> </span><span>size</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>bicycle</span><span> </span><span>is</span><span> </span><span>determined</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>size</span><span> </span><span>of</span><span> </span><span>the</span><span><span><span>20</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q20\"></span><span>.</span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q11"
+      ],
+      "text": "There are racing bikes, touring bikes, mountain bikes, or just plain ordinary bikes for riding round town."
+    },
+    {
+      "q": [
+        "Q12"
+      ],
+      "text": "They vary enormously in two basic ways, price and quality."
+    },
+    {
+      "q": [
+        "Q13"
+      ],
+      "text": "However, in broad terms, you can spend anything from $50 to $2,000 on a bike."
+    },
+    {
+      "q": [
+        "Q14"
+      ],
+      "text": "Single speed cycles, that is bikes with no gears, are really only suited to short casual rides."
+    },
+    {
+      "q": [
+        "Q15"
+      ],
+      "text": "3 speed cycles on the other hand are all that is really necessary for most town riding, going to the shops and things like that."
+    },
+    {
+      "q": [
+        "Q16"
+      ],
+      "text": "5 and 10 speed bicycles are best suited to riding over long distances or hilly terrain, and to serious touring."
+    },
+    {
+      "q": [
+        "Q17"
+      ],
+      "text": "So I would tend to recommend the 10 speed bike as the price is similar."
+    },
+    {
+      "q": [
+        "Q18"
+      ],
+      "text": "However, you'll be getting better quality components."
+    },
+    {
+      "q": [
+        "Q19"
+      ],
+      "text": "Buying a cycle is like buying clothes, first of all you find the right size, and then you try it on to see if it fits."
+    },
+    {
+      "q": [
+        "Q20"
+      ],
+      "text": "Contrary to what you might imagine, the size of the cycle is not determined by the size of the wheels - except in children's cycles - but by the size of the frame."
+    }
+  ]
 }

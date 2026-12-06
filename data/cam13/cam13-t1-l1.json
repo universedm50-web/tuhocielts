@@ -2075,5 +2075,85 @@
       347.78
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>COOKERY</span><span> </span><span>CLASSES</span></span></div></caption><tbody><tr><th><span><span>Cookery</span><span> </span><span>Class</span></span></th><th><span><span>Focus</span></span></th><th><span><span>Other</span><span> </span><span>Information</span></span></th></tr><tr><td><span><em> (Example) </em><span><span>The</span><span> </span><span>Food</span><span><input disabled=\"disabled\" placeholder=\"Studio\" type=\"text\" value=\"\"></span></span></span></td><td><span><span>how</span><span> </span><span>to</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>and</span><span> </span><span>cook</span><span> </span><span>with</span><span> </span><span>seasonal</span><span> </span><span>products</span></span></td><td><ul><li><span><span>small</span><span> </span><span>classes</span></span></li><li><span><span>also</span><span> </span><span>offers</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>classes</span></span></li><li><span><span>clients</span><span> </span><span>who</span><span> </span><span>return</span><span> </span><span>get</span><span> </span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>discount</span></span></li></ul></td></tr><tr><td><span><span>Bond</span><span>'</span><span>s</span><span> </span><span>Cookery</span><span> </span><span>School</span></span></td><td><span><span>food</span><span> </span><span>that</span><span> </span><span>is</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></td><td><ul><li><span><span>includes</span><span> </span><span>recipes</span><span> </span><span>to</span><span> </span><span>strengthen</span><span> </span><span>your</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>they</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>free</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>every</span><span> </span><span>Thursday</span></span></li></ul></td></tr><tr><td><span><span>The</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>Centre</span></span></td><td><span><span>mainly</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>food</span></span></td><td><ul><li><span><span>located</span><span> </span><span>near</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>a</span><span> </span><span>special</span><span> </span><span>course</span><span> </span><span>in</span><span> </span><span>skills</span><span> </span><span>with</span><span> </span><span>a</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>sometimes</span><span> </span><span>available</span></span></li></ul></td></tr></tbody></table></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>COOKERY</span><span> </span><span>CLASSES</span></span></div></caption><tbody><tr><th><span><span>Cookery</span><span> </span><span>Class</span></span></th><th><span><span>Focus</span></span></th><th><span><span>Other</span><span> </span><span>Information</span></span></th></tr><tr><td><span><em> (Example) </em><span><span>The</span><span> </span><span>Food</span><span><input disabled=\"disabled\" placeholder=\"Studio\" type=\"text\" value=\"\"></span></span></span></td><td><span><span>how</span><span> </span><span>to</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>and</span><span> </span><span>cook</span><span> </span><span>with</span><span> </span><span>seasonal</span><span> </span><span>products</span></span></td><td><ul><li><span><span>small</span><span> </span><span>classes</span></span></li><li><span><span>also</span><span> </span><span>offers</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>classes</span></span></li><li><span><span>clients</span><span> </span><span>who</span><span> </span><span>return</span><span> </span><span>get</span><span> </span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>discount</span></span></li></ul></td></tr><tr><td><span><span>Bond</span><span>'</span><span>s</span><span> </span><span>Cookery</span><span> </span><span>School</span></span></td><td><span><span>food</span><span> </span><span>that</span><span> </span><span>is</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></td><td><ul><li><span><span>includes</span><span> </span><span>recipes</span><span> </span><span>to</span><span> </span><span>strengthen</span><span> </span><span>your</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>they</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>free</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>every</span><span> </span><span>Thursday</span></span></li></ul></td></tr><tr><td><span><span>The</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>Centre</span></span></td><td><span><span>mainly</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>food</span></span></td><td><ul><li><span><span>located</span><span> </span><span>near</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>a</span><span> </span><span>special</span><span> </span><span>course</span><span> </span><span>in</span><span> </span><span>skills</span><span> </span><span>with</span><span> </span><span>a</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>sometimes</span><span> </span><span>available</span></span></li></ul></td></tr></tbody></table></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "OK, they focus on seasonal products, and as well as teaching you how to cook them, they also show you how to choose them."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "And could I get a private lesson there?"
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Yes, they do offer those."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "where they offer a discount of 20 percent, if you return for a further class."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "They concentrate on teaching you to prepare healthy food, and they have quite a lot of specialist staff."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "It's more to do with recipes that look at specific needs, like including ingredients that will help build up your bones and make them stronger, that sort of thing."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "And if you want to know more about them, every Thursday evening they have a lecture at the school."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "It's called The Arretsa Center."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "That's spelled ARRETSA."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "They do a bit of meat and fish cookery, but they mostly specialize in vegetarian dishes."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Is it just by the market?"
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "That's right."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "And they also offer a special two-hour course in how to use a knife."
+    }
+  ]
 }

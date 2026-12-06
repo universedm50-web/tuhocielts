@@ -2279,5 +2279,67 @@
       351.01
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-4</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR NUMBERS</strong> for each answer.</p></div><div><div><div><span><span>Accommodation</span><span> </span><span>Request</span><span> </span><span>Form</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Sara Lim\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Age</span><span>: </span><span>23</span></span></div><div><span><span>Length</span><span> </span><span>of</span><span> </span><span>time</span><span> </span><span>in</span><span> </span><span>Australia</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Present</span><span> </span><span>address</span><span>: </span><span>Flat</span><span> </span><span>1</span><span>, </span><span>539</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Road</span><span>, </span><span>Canterbury</span><span> </span><span>2036</span></span></div><div><span><span>Present</span><span> </span><span>course</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>English</span></span></div><div><span><span>Accommodation</span><span> </span><span>required</span><span> </span><span>from</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>, </span><span>7th</span><span> </span><span>September</span></span></div></div></div></div></div></div><div><div><strong>Questions 5-7</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>5</span></span><span><span>Sara</span><span> </span><span>requires</span><span> </span><span>a</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>single</span><span> </span><span>room</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>twin</span><span> </span><span>room</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>triple</span><span> </span><span>room</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>6</span></span><span><span>She</span><span> </span><span>would</span><span> </span><span>prefer</span><span> </span><span>to</span><span> </span><span>live</span><span> </span><span>with</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>family</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>single</span><span> </span><span>person</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>couple</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>7</span></span><span><span>She</span><span> </span><span>would</span><span> </span><span>like</span><span> </span><span>to</span><span> </span><span>live</span><span> </span><span>in</span><span> </span><span>a</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>flat</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>house</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>studio</span><span> </span><span>apartment</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 8-10</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>NO MORE THAN ONE WORD</strong> for each answer.</p></div><div><div><div><span><span>8</span></span><span><span>The</span><span><input placeholder=\"8\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>will</span><span> </span><span>be</span><span> $</span><span>320</span><span>.</span></span></div><div><span><span>9</span></span><span><span>She</span><span> </span><span>needs</span><span> </span><span>to</span><span> </span><span>pay</span><span> </span><span>the</span><span> </span><span>rent</span><span> </span><span>by</span><span> </span><span>cash</span><span> </span><span>or</span><span> </span><span>cheque</span><span> </span><span>on</span><span> </span><span>a</span><span><input placeholder=\"9\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>basis</span><span>.</span></span></div><div><span><span>10</span></span><span><span>She</span><span> </span><span>needs</span><span> </span><span>to</span><span> </span><span>pay</span><span> </span><span>her</span><span> </span><span>part</span><span> </span><span>of</span><span> </span><span>the</span><span><input placeholder=\"10\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>bill</span><span>.</span></span></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-4</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR NUMBERS</strong> for each answer.</p></div><div><div><div><span><span>Accommodation</span><span> </span><span>Request</span><span> </span><span>Form</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Sara Lim\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Age</span><span>: </span><span>23</span></span></div><div><span><span>Length</span><span> </span><span>of</span><span> </span><span>time</span><span> </span><span>in</span><span> </span><span>Australia</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Present</span><span> </span><span>address</span><span>: </span><span>Flat</span><span> </span><span>1</span><span>, </span><span>539</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Road</span><span>, </span><span>Canterbury</span><span> </span><span>2036</span></span></div><div><span><span>Present</span><span> </span><span>course</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>English</span></span></div><div><span><span>Accommodation</span><span> </span><span>required</span><span> </span><span>from</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>, </span><span>7th</span><span> </span><span>September</span></span></div></div></div></div></div></div><div><div><strong>Questions 5-7</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>5</span></span><span><span>Sara</span><span> </span><span>requires</span><span> </span><span>a</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>single</span><span> </span><span>room</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>twin</span><span> </span><span>room</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>triple</span><span> </span><span>room</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>6</span></span><span><span>She</span><span> </span><span>would</span><span> </span><span>prefer</span><span> </span><span>to</span><span> </span><span>live</span><span> </span><span>with</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>family</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>single</span><span> </span><span>person</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>couple</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>7</span></span><span><span>She</span><span> </span><span>would</span><span> </span><span>like</span><span> </span><span>to</span><span> </span><span>live</span><span> </span><span>in</span><span> </span><span>a</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>flat</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>house</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>studio</span><span> </span><span>apartment</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 8-10</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>NO MORE THAN ONE WORD</strong> for each answer.</p></div><div><div><div><span><span>8</span></span><span><span>The</span><span><input placeholder=\"8\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>will</span><span> </span><span>be</span><span> $</span><span>320</span><span>.</span></span></div><div><span><span>9</span></span><span><span>She</span><span> </span><span>needs</span><span> </span><span>to</span><span> </span><span>pay</span><span> </span><span>the</span><span> </span><span>rent</span><span> </span><span>by</span><span> </span><span>cash</span><span> </span><span>or</span><span> </span><span>cheque</span><span> </span><span>on</span><span> </span><span>a</span><span><input placeholder=\"9\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>basis</span><span>.</span></span></div><div><span><span>10</span></span><span><span>She</span><span> </span><span>needs</span><span> </span><span>to</span><span> </span><span>pay</span><span> </span><span>her</span><span> </span><span>part</span><span> </span><span>of</span><span> </span><span>the</span><span><input placeholder=\"10\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>bill</span><span>.</span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "A year in Adelaide and 6 months in Sydney."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Uh. Flat 1539, Forest Road, Canterbury."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "I was studying general English in Adelaide, and now I'm doing academic English, because I'm trying to get into medicine next year."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "My cousin arrives on Friday morning, so I'd better be out on Thursday."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Can I share a room with someone else?"
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Do you have any women living alone, retired women?"
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "I'm not used to a big house with a garden, swimming pool, pets and all that."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "You'll have to pay me $320 as a deposit."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "You'll need to pay monthly to me by cash or cheque, I don't mind."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "You don't need to pay for gas, electricity or water, but you will need to pay your proportion of the phone bill."
+    }
+  ]
 }

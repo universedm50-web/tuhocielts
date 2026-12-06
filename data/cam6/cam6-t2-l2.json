@@ -1976,5 +1976,73 @@
       293.72
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 11-14</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><span><span>TRAIN</span><span> </span><span>INFORMATION</span></span></div><div><div><span><span>11</span></span><span><span>Local</span><span> </span><span>services</span><span> </span><span>depart</span><span> </span><span>from</span><span><input placeholder=\"11\" type=\"text\" value=\"\" data-q=\"Q11\"></span><span>railway</span><span> </span><span>station</span><span>.</span></span></div><div><span><span>12</span></span><span><span>National</span><span> </span><span>services</span><span> </span><span>depart</span><span> </span><span>from</span><span> </span><span>the</span><span><input placeholder=\"12\" type=\"text\" value=\"\" data-q=\"Q12\"></span><span>railway</span><span> </span><span>station</span><span>.</span></span></div><div><span><span>13</span></span><span><span>Trains</span><span> </span><span>for</span><span> </span><span>London</span><span> </span><span>depart</span><span> </span><span>every</span><span><input placeholder=\"13\" type=\"text\" value=\"\" data-q=\"Q13\"></span><span>each</span><span> </span><span>day</span><span> </span><span>during</span><span> </span><span>the</span><span> </span><span>week</span><span>.</span></span></div><div><span><span>14</span></span><span><span>The</span><span> </span><span>price</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>first</span><span> </span><span>class</span><span> </span><span>ticket</span><span> </span><span>includes</span><span><input placeholder=\"14\" type=\"text\" value=\"\" data-q=\"Q14\"></span><span>.</span></span></div></div></div></div></div><div><div><strong>Questions 15-17</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Type</span><span> </span><span>of</span><span> </span><span>ticket</span></span></th><th><span><span>Details</span></span></th></tr><tr><td><span><span>Standard</span><span> </span><span>open</span></span></td><td><span><span>no</span><span> </span><span>restrictions</span></span></td></tr><tr><td><span><span>Supersave</span></span></td><td><span><span>travel</span><span> </span><span>after</span><span> </span><span>8</span><span>.</span><span>45</span></span></td></tr><tr><td><span><span>Special</span></span></td><td><span><span>travel</span><span> </span><span>after</span><span><span><span>15</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q15\"></span><span>and</span><span> </span><span>at</span><span> </span><span>weekends</span></span></td></tr><tr><td><span><span><span><span>16</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q16\"></span></span></td><td><span><span>buy</span><span> </span><span>at</span><span> </span><span>least</span><span> </span><span>six</span><span> </span><span>days</span><span> </span><span>ahead</span><span> </span><span>limited</span><span> </span><span>numbers</span><span><span><span>17</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q17\"></span><span>essential</span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 18-20</strong></div><div><div><p>Choose <strong>THREE</strong> letters, <strong>A-G</strong>.</p></div><div><div><div><span><span>18-20</span></span><span><span>Which</span><span> </span><span>THREE</span><span> </span><span>attractions</span><span> </span><span>can</span><span> </span><span>you</span><span> </span><span>visit</span><span> </span><span>at</span><span> </span><span>present</span><span> </span><span>by</span><span> </span><span>train</span><span> </span><span>from</span><span> </span><span>Trebirch</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>a</span><span> </span><span>science</span><span> </span><span>museum</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>a</span><span> </span><span>theme</span><span> </span><span>park</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>a</span><span> </span><span>climbing</span><span> </span><span>wall</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>a</span><span> </span><span>mining</span><span> </span><span>museum</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>an</span><span> </span><span>aquarium</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>F.</span><span><span><span>a</span><span> </span><span>castle</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>G.</span><span><span><span>a</span><span> </span><span>zoo</span></span></span></span></div></div></div></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 11-14</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><span><span>TRAIN</span><span> </span><span>INFORMATION</span></span></div><div><div><span><span>11</span></span><span><span>Local</span><span> </span><span>services</span><span> </span><span>depart</span><span> </span><span>from</span><span><input placeholder=\"11\" type=\"text\" value=\"\" data-q=\"Q11\"></span><span>railway</span><span> </span><span>station</span><span>.</span></span></div><div><span><span>12</span></span><span><span>National</span><span> </span><span>services</span><span> </span><span>depart</span><span> </span><span>from</span><span> </span><span>the</span><span><input placeholder=\"12\" type=\"text\" value=\"\" data-q=\"Q12\"></span><span>railway</span><span> </span><span>station</span><span>.</span></span></div><div><span><span>13</span></span><span><span>Trains</span><span> </span><span>for</span><span> </span><span>London</span><span> </span><span>depart</span><span> </span><span>every</span><span><input placeholder=\"13\" type=\"text\" value=\"\" data-q=\"Q13\"></span><span>each</span><span> </span><span>day</span><span> </span><span>during</span><span> </span><span>the</span><span> </span><span>week</span><span>.</span></span></div><div><span><span>14</span></span><span><span>The</span><span> </span><span>price</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>first</span><span> </span><span>class</span><span> </span><span>ticket</span><span> </span><span>includes</span><span><input placeholder=\"14\" type=\"text\" value=\"\" data-q=\"Q14\"></span><span>.</span></span></div></div></div></div></div><div><div><strong>Questions 15-17</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Type</span><span> </span><span>of</span><span> </span><span>ticket</span></span></th><th><span><span>Details</span></span></th></tr><tr><td><span><span>Standard</span><span> </span><span>open</span></span></td><td><span><span>no</span><span> </span><span>restrictions</span></span></td></tr><tr><td><span><span>Supersave</span></span></td><td><span><span>travel</span><span> </span><span>after</span><span> </span><span>8</span><span>.</span><span>45</span></span></td></tr><tr><td><span><span>Special</span></span></td><td><span><span>travel</span><span> </span><span>after</span><span><span><span>15</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q15\"></span><span>and</span><span> </span><span>at</span><span> </span><span>weekends</span></span></td></tr><tr><td><span><span><span><span>16</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q16\"></span></span></td><td><span><span>buy</span><span> </span><span>at</span><span> </span><span>least</span><span> </span><span>six</span><span> </span><span>days</span><span> </span><span>ahead</span><span> </span><span>limited</span><span> </span><span>numbers</span><span><span><span>17</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q17\"></span><span>essential</span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 18-20</strong></div><div><div><p>Choose <strong>THREE</strong> letters, <strong>A-G</strong>.</p></div><div><div><div><span><span>18-20</span></span><span><span>Which</span><span> </span><span>THREE</span><span> </span><span>attractions</span><span> </span><span>can</span><span> </span><span>you</span><span> </span><span>visit</span><span> </span><span>at</span><span> </span><span>present</span><span> </span><span>by</span><span> </span><span>train</span><span> </span><span>from</span><span> </span><span>Trebirch</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>a</span><span> </span><span>science</span><span> </span><span>museum</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>a</span><span> </span><span>theme</span><span> </span><span>park</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>a</span><span> </span><span>climbing</span><span> </span><span>wall</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>a</span><span> </span><span>mining</span><span> </span><span>museum</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>an</span><span> </span><span>aquarium</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>F.</span><span><span><span>a</span><span> </span><span>castle</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>G.</span><span><span><span>a</span><span> </span><span>zoo</span></span></span></span></div></div></div></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q11"
+      ],
+      "text": "King Street is for local commuter lines and regional services."
+    },
+    {
+      "q": [
+        "Q12"
+      ],
+      "text": "Then you need to go to Central Station."
+    },
+    {
+      "q": [
+        "Q13"
+      ],
+      "text": "They leave Trebirch every half hour on weekdays, and every hour at weekends."
+    },
+    {
+      "q": [
+        "Q14"
+      ],
+      "text": "You've got a choice of 1st and 2nd class, and there's a buffet car, though refreshments are included in the cost of a first class ticket."
+    },
+    {
+      "q": [
+        "Q15"
+      ],
+      "text": "Then that is the Special ticket, which is valid for travel after 10:15. The Special tickets are also valid for travel at weekends."
+    },
+    {
+      "q": [
+        "Q16"
+      ],
+      "text": "Uh. The cheapest tickets are called Advance, and you have to buy them at least 6 days ahead."
+    },
+    {
+      "q": [
+        "Q17"
+      ],
+      "text": "Only a certain number are available, and you have to make seat reservations for these."
+    },
+    {
+      "q": [
+        "Q18",
+        "Q19",
+        "Q20"
+      ],
+      "text": "Um. There's the Merthyr Mining Museum, which is only half an hour from Trebirch by train. Your children will find it just as fascinating as any theme park, and they can ride in the original miners' lifts and on the coal trains."
+    },
+    {
+      "q": [
+        "Q18",
+        "Q19",
+        "Q20"
+      ],
+      "text": "Where you can visit the docks or spend a great day out with the children in the zoo, which is set in the Parkland that used to surround the old castle."
+    },
+    {
+      "q": [
+        "Q18",
+        "Q19",
+        "Q20"
+      ],
+      "text": "Uh. Alternatively, you can be in Birmingham in only an hour and a half, where there's lots to see and do, including the new and internationally acclaimed climbing wall."
+    }
+  ]
 }

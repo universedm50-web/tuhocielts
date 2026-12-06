@@ -3019,5 +3019,73 @@
       519.86
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Apartments</span></span></th><th><span><span>Facilities</span></span></th><th><span><span>Other</span><span> </span><span>Information</span></span></th><th><span><span>Cost</span></span></th></tr><tr><td><span><span>Rose</span><span> </span><span>Garden</span><span> </span><span>Apartments</span></span></td><td><span><span>studio</span><span> </span><span>flat</span></span></td><td><span><em> (Example) </em><span><span>entertainment</span><span> </span><span>programme</span><span>: </span><span>Greek</span><span><input disabled=\"disabled\" placeholder=\"dancing\" type=\"text\" value=\"\"></span></span></span></td><td><span><span>£</span><span>219</span></span></td></tr><tr><td><span><span>Blue</span><span> </span><span>Bay</span><span> </span><span>Apartments</span></span></td><td><span><span>large</span><span> </span><span>salt-water</span><span> </span><span>swimming</span><span> </span><span>pool</span></span></td><td><ul><li><span><span>just</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>metres</span><span> </span><span>from</span><span> </span><span>beach</span></span></li><li><span><span>near</span><span> </span><span>shops</span></span></li></ul></td><td><span><span>£</span><span>275</span></span></td></tr><tr><td><span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Apartments</span></span></td><td><span><span>terrace</span></span></td><td><span><span>water</span><span> </span><span>sports</span></span></td><td><span><span>£</span><span>490</span></span></td></tr><tr><td><span><span>The</span><span> </span><span>Grand</span></span></td><td><ul><li><span><span>Greek</span><span> </span><span>paintings</span></span></li><li><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></td><td><ul><li><span><span>overlooking</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>near</span><span> </span><span>a</span><span> </span><span>supermarket</span><span> </span><span>and</span><span> </span><span>a</span><span> </span><span>disco</span></span></li></ul></td><td><span><span>£</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>GREEK</span><span> </span><span>ISLAND</span><span> </span><span>HOLIDAYS</span></span></div></caption><tbody><tr><th><span><span>Insurance</span><span> </span><span>Benefits</span></span></th><th><span><span>Maximum</span><span> </span><span>Amount</span></span></th></tr><tr><td><span><span>Cancellation</span></span></td><td><span><span>£</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td></tr><tr><td><span><span>Hospital</span></span></td><td><span><span>£</span><span>600</span><span>. </span><span>Additional</span><span> </span><span>benefit</span><span> </span><span>allows</span><span> </span><span>a</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>to</span><span> </span><span>travel</span><span> </span><span>to</span><span> </span><span>resort</span></span></td></tr><tr><td><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>departure</span></span></td><td><span><span>Up</span><span> </span><span>to</span><span> £</span><span>1000</span><span>. </span><span>Depends</span><span> </span><span>on</span><span> </span><span>reason</span></span></td></tr><tr><td><span><span>Personal</span><span> </span><span>belongings</span></span></td><td><span><span>Up</span><span> </span><span>to</span><span> £</span><span>3000</span><span>; £</span><span>500</span><span> </span><span>for</span><span> </span><span>one</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Name</span><span> </span><span>of</span><span> </span><span>Assistant</span><span> </span><span>Manager</span><span>: </span><span>Ben</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></td></tr><tr><td colspan=\"2\"><div><span><span>Direct</span><span> </span><span>phone</span><span> </span><span>line</span><span>: </span><span>081260</span><span> </span><span>543216</span></span></div></td></tr></tbody></table></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Apartments</span></span></th><th><span><span>Facilities</span></span></th><th><span><span>Other</span><span> </span><span>Information</span></span></th><th><span><span>Cost</span></span></th></tr><tr><td><span><span>Rose</span><span> </span><span>Garden</span><span> </span><span>Apartments</span></span></td><td><span><span>studio</span><span> </span><span>flat</span></span></td><td><span><em> (Example) </em><span><span>entertainment</span><span> </span><span>programme</span><span>: </span><span>Greek</span><span><input disabled=\"disabled\" placeholder=\"dancing\" type=\"text\" value=\"\"></span></span></span></td><td><span><span>£</span><span>219</span></span></td></tr><tr><td><span><span>Blue</span><span> </span><span>Bay</span><span> </span><span>Apartments</span></span></td><td><span><span>large</span><span> </span><span>salt-water</span><span> </span><span>swimming</span><span> </span><span>pool</span></span></td><td><ul><li><span><span>just</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>metres</span><span> </span><span>from</span><span> </span><span>beach</span></span></li><li><span><span>near</span><span> </span><span>shops</span></span></li></ul></td><td><span><span>£</span><span>275</span></span></td></tr><tr><td><span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Apartments</span></span></td><td><span><span>terrace</span></span></td><td><span><span>water</span><span> </span><span>sports</span></span></td><td><span><span>£</span><span>490</span></span></td></tr><tr><td><span><span>The</span><span> </span><span>Grand</span></span></td><td><ul><li><span><span>Greek</span><span> </span><span>paintings</span></span></li><li><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></td><td><ul><li><span><span>overlooking</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>near</span><span> </span><span>a</span><span> </span><span>supermarket</span><span> </span><span>and</span><span> </span><span>a</span><span> </span><span>disco</span></span></li></ul></td><td><span><span>£</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>GREEK</span><span> </span><span>ISLAND</span><span> </span><span>HOLIDAYS</span></span></div></caption><tbody><tr><th><span><span>Insurance</span><span> </span><span>Benefits</span></span></th><th><span><span>Maximum</span><span> </span><span>Amount</span></span></th></tr><tr><td><span><span>Cancellation</span></span></td><td><span><span>£</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td></tr><tr><td><span><span>Hospital</span></span></td><td><span><span>£</span><span>600</span><span>. </span><span>Additional</span><span> </span><span>benefit</span><span> </span><span>allows</span><span> </span><span>a</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>to</span><span> </span><span>travel</span><span> </span><span>to</span><span> </span><span>resort</span></span></td></tr><tr><td><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>departure</span></span></td><td><span><span>Up</span><span> </span><span>to</span><span> £</span><span>1000</span><span>. </span><span>Depends</span><span> </span><span>on</span><span> </span><span>reason</span></span></td></tr><tr><td><span><span>Personal</span><span> </span><span>belongings</span></span></td><td><span><span>Up</span><span> </span><span>to</span><span> £</span><span>3000</span><span>; £</span><span>500</span><span> </span><span>for</span><span> </span><span>one</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Name</span><span> </span><span>of</span><span> </span><span>Assistant</span><span> </span><span>Manager</span><span>: </span><span>Ben</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></td></tr><tr><td colspan=\"2\"><div><span><span>Direct</span><span> </span><span>phone</span><span> </span><span>line</span><span>: </span><span>081260</span><span> </span><span>543216</span></span></div></td></tr></tbody></table></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "And it isn't far from the beach either, only 300 meters, and only around half a kilometer to some shops, so you don't have to be too energetic."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "I think you meant the Sunshade Apartments."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "It's an older style house with Greek paintings in every room, and a balcony outside."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Well, there are forests all round, and they hide a supermarket just down the road."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "319 pounds at that time."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "For Greek Island Holidays, our maximum is £10,000."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "And we also allow a relative to travel to your holiday resort."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Don't you have missed departure?"
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "We pay up to £1,000 for that, depending on the reason, and we're particularly generous about loss of personal belongings up to £3,000 but not more than £500 for a single item."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Ben Ludlow."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "That's LUDLOW."
+    }
+  ]
 }

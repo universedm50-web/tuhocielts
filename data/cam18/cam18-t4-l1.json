@@ -2399,5 +2399,85 @@
       345.91
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Job</span><span> </span><span>details</span><span> </span><span>from</span><span> </span><span>employment</span><span> </span><span>agency</span></span></div><div><div><span><span>Role</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><strong><span><span>Location</span></span></strong><ul><li><span><span>Fordham</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Centre</span></span></li><li><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>Road</span><span>, </span><span>Fordham</span></span></li></ul></div><div><strong><span><span>Work</span><span> </span><span>involves</span></span></strong><ul><li><span><span>dealing</span><span> </span><span>with</span><span> </span><span>enquiries</span></span></li><li><span><span>making</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>and</span><span> </span><span>reorganising</span><span> </span><span>them</span></span></li><li><span><span>maintaining</span><span> </span><span>the</span><span> </span><span>internal</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>general</span><span> </span><span>administration</span></span></li></ul></div><div><strong><span><span>Requirements</span></span></strong><ul><li><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>(</span><span>essential</span><span>)</span></span></li><li><span><span>a</span><span> </span><span>calm</span><span> </span><span>and</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>manner</span></span></li><li><span><span>good</span><span> </span><span>IT</span><span> </span><span>skills</span></span></li></ul></div><div><strong><span><span>Other</span><span> </span><span>information</span></span></strong><ul><li><span><span>a</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>job</span><span> - </span><span>further</span><span> </span><span>opportunities</span><span> </span><span>may</span><span> </span><span>be</span><span> </span><span>available</span></span></li><li><span><span>hours</span><span>: </span><span>7</span><span>.</span><span>45</span><span> </span><span>a</span><span>.</span><span>m</span><span>. </span><span>to</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>p</span><span>.</span><span>m</span><span>. </span><span>Monday</span><span> </span><span>to</span><span> </span><span>Friday</span></span></li><li><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>available</span><span> </span><span>onsite</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Job</span><span> </span><span>details</span><span> </span><span>from</span><span> </span><span>employment</span><span> </span><span>agency</span></span></div><div><div><span><span>Role</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><strong><span><span>Location</span></span></strong><ul><li><span><span>Fordham</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Centre</span></span></li><li><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>Road</span><span>, </span><span>Fordham</span></span></li></ul></div><div><strong><span><span>Work</span><span> </span><span>involves</span></span></strong><ul><li><span><span>dealing</span><span> </span><span>with</span><span> </span><span>enquiries</span></span></li><li><span><span>making</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>and</span><span> </span><span>reorganising</span><span> </span><span>them</span></span></li><li><span><span>maintaining</span><span> </span><span>the</span><span> </span><span>internal</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>general</span><span> </span><span>administration</span></span></li></ul></div><div><strong><span><span>Requirements</span></span></strong><ul><li><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>(</span><span>essential</span><span>)</span></span></li><li><span><span>a</span><span> </span><span>calm</span><span> </span><span>and</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>manner</span></span></li><li><span><span>good</span><span> </span><span>IT</span><span> </span><span>skills</span></span></li></ul></div><div><strong><span><span>Other</span><span> </span><span>information</span></span></strong><ul><li><span><span>a</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>job</span><span> - </span><span>further</span><span> </span><span>opportunities</span><span> </span><span>may</span><span> </span><span>be</span><span> </span><span>available</span></span></li><li><span><span>hours</span><span>: </span><span>7</span><span>.</span><span>45</span><span> </span><span>a</span><span>.</span><span>m</span><span>. </span><span>to</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>p</span><span>.</span><span>m</span><span>. </span><span>Monday</span><span> </span><span>to</span><span> </span><span>Friday</span></span></li><li><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>available</span><span> </span><span>onsite</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "OK, so this is a position for a receptionist."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Well, this job's in Fordham, so not too far away for you, and it's at the medical center there."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "It's quite near the station on Chastons Road."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Chastons Road."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "That's CHASTONS."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "And you'd also be involved in making appointments, whether face to face or on the phone, and rescheduling them if necessary."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "And another of your duties would be keeping the center's database up-to-date."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Now, when the details came in, I immediately thought of you, because one thing they do require is someone with experience."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "And stay calm, and at the same time, be confident when interacting with the public."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "It's temporary."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "One fifteen."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Is there parking available for staff at the center?"
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Yes, there is."
+    }
+  ]
 }

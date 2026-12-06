@@ -2450,5 +2450,67 @@
       355.21
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Holiday</span><span> </span><span>rental</span></span></div><div><div><span><span>Owners</span><span>' </span><span>names</span><span>: </span><span>Jack</span><span> </span><span>Fitzgerald</span><span> </span><span>and</span><span> </span><span>Shirley</span><span> </span><span>Fitzgerald</span></span></div><div><strong><span><span>Granary</span><span> </span><span>Cottage</span></span></strong><ul><li><span><span>available</span><span> </span><span>for</span><span> </span><span>week</span><span> </span><span>beginning</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>May</span></span></li><li><span><span>cost</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>week</span><span>: £</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><strong><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>Cottage</span></span></strong><ul><li><span><span>cost</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>week</span><span>: £</span><span>480</span></span></li><li><span><span>building</span><span> </span><span>was</span><span> </span><span>originally</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>walk</span><span> </span><span>through</span><span> </span><span>doors</span><span> </span><span>from</span><span> </span><span>living</span><span> </span><span>room</span><span> </span><span>into</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>several</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>spaces</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>front</span></span></li><li><span><span>bathroom</span><span> </span><span>has</span><span> </span><span>a</span><span> </span><span>shower</span></span></li><li><span><span>central</span><span> </span><span>heating</span><span> </span><span>and</span><span> </span><span>stove</span><span> </span><span>that</span><span> </span><span>burns</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>views</span><span> </span><span>of</span><span> </span><span>old</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>from</span><span> </span><span>living</span><span> </span><span>room</span></span></li><li><span><span>view</span><span> </span><span>of</span><span> </span><span>hilltop</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>from</span><span> </span><span>the</span><span> </span><span>bedroom</span></span></li></ul></div><div><strong><span><span>Payment</span></span></strong><ul><li><span><span>deposit</span><span>: £</span><span>144</span></span></li><li><span><span>deadline</span><span> </span><span>for</span><span> </span><span>final</span><span> </span><span>payment</span><span>: </span><span>end</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Holiday</span><span> </span><span>rental</span></span></div><div><div><span><span>Owners</span><span>' </span><span>names</span><span>: </span><span>Jack</span><span> </span><span>Fitzgerald</span><span> </span><span>and</span><span> </span><span>Shirley</span><span> </span><span>Fitzgerald</span></span></div><div><strong><span><span>Granary</span><span> </span><span>Cottage</span></span></strong><ul><li><span><span>available</span><span> </span><span>for</span><span> </span><span>week</span><span> </span><span>beginning</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>May</span></span></li><li><span><span>cost</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>week</span><span>: £</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><strong><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>Cottage</span></span></strong><ul><li><span><span>cost</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>week</span><span>: £</span><span>480</span></span></li><li><span><span>building</span><span> </span><span>was</span><span> </span><span>originally</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>walk</span><span> </span><span>through</span><span> </span><span>doors</span><span> </span><span>from</span><span> </span><span>living</span><span> </span><span>room</span><span> </span><span>into</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>several</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>spaces</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>front</span></span></li><li><span><span>bathroom</span><span> </span><span>has</span><span> </span><span>a</span><span> </span><span>shower</span></span></li><li><span><span>central</span><span> </span><span>heating</span><span> </span><span>and</span><span> </span><span>stove</span><span> </span><span>that</span><span> </span><span>burns</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>views</span><span> </span><span>of</span><span> </span><span>old</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>from</span><span> </span><span>living</span><span> </span><span>room</span></span></li><li><span><span>view</span><span> </span><span>of</span><span> </span><span>hilltop</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>from</span><span> </span><span>the</span><span> </span><span>bedroom</span></span></li></ul></div><div><strong><span><span>Payment</span></span></strong><ul><li><span><span>deposit</span><span>: £</span><span>144</span></span></li><li><span><span>deadline</span><span> </span><span>for</span><span> </span><span>final</span><span> </span><span>payment</span><span>: </span><span>end</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's free the week beginning the 28th though, for seven nights."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "That's the beginning of high season, so it'd be £550 for the week."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "which we're calling Chervil Cottage."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "The building was built as a garage."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Yes, you get to it from the living room through French doors."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "There's plenty of room at the front for that."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "We can provide all the wood you need for it."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "There's a famous stone bridge, it's one of the oldest in the region, and you can see it from the living room."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "The bedroom window looks in the opposite direction, and has a lovely view of the hills, and the Monument at the top."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "You're coming in May, so the last day of March, please."
+    }
+  ]
 }

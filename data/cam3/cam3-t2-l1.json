@@ -1768,5 +1768,62 @@
       337.68
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN THREE WORDS OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>Programme</span><span> </span><span>of</span><span> </span><span>Activities</span><span> </span><span>for</span><span> </span><span>First</span><span> </span><span>Day</span></span></div></caption><tbody><tr><th><span><span>Time</span></span></th><th><span><span>Place</span></span></th><th><span><span>Event</span></span></th></tr><tr><td><span><em> (Example) </em><span><span><input disabled=\"disabled\" placeholder=\"10.00\" type=\"text\" value=\"\"></span></span></span></td><td rowspan=\"3\"><div><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div></td><td><span><span>Meet</span><span> </span><span>the</span><span> </span><span>Principal</span><span> </span><span>and</span><span> </span><span>staff</span></span></td></tr><tr><td><span><span>10</span><span>.</span><span>15</span></span></td><td><span><span>Talk</span><span> </span><span>by</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></td></tr><tr><td><span><span>10</span><span>.</span><span>45</span></span></td><td><span><span>Talk</span><span> </span><span>by</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></td></tr><tr><td><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></td><td><span><span>Classroom</span><span> </span><span>5</span></span></td><td><span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>test</span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Label the rooms on the map below.</p><p>Choose the correct letter, <strong>A-H</strong>, next to Questions 6-10.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam3-t2-l1-qimg-1.jpg\"></div><div><ul><li><span>A. </span><span><span>Computer</span><span> </span><span>Laboratory</span><span> (</span><span>CL</span><span>)</span></span></li><li><span>B. </span><span><span>Director</span><span>'</span><span>s</span><span> </span><span>Office</span><span> (</span><span>DO</span><span>)</span></span></li><li><span>C. </span><span><span>Library</span><span> (</span><span>L</span><span>)</span></span></li><li><span>D. </span><span><span>Main</span><span> </span><span>Hall</span><span> (</span><span>MH</span><span>)</span></span></li><li><span>E. </span><span><span>Storeroom</span><span> (</span><span>S</span><span>)</span></span></li><li><span>F. </span><span><span>Self</span><span> </span><span>Access</span><span> </span><span>Room</span><span> (</span><span>SAR</span><span>)</span></span></li><li><span>G. </span><span><span>Student</span><span> </span><span>Common</span><span> </span><span>Room</span><span> (</span><span>SCR</span><span>)</span></span></li><li><span>H. </span><span><span>Staff</span><span> </span><span>Room</span><span> (</span><span>SR</span><span>)</span></span></li></ul></div><div><div><span><span>6</span></span><span><span><button type=\"button\"><span><span>6</span></span></button></span></span></div><div><span><span>7</span></span><span><span><button type=\"button\"><span><span>7</span></span></button></span></span></div><div><span><span>8</span></span><span><span><button type=\"button\"><span><span>8</span></span></button></span></span></div><div><span><span>9</span></span><span><span><button type=\"button\"><span><span>9</span></span></button></span></span></div><div><span><span>10</span></span><span><span><button type=\"button\"><span><span>10</span></span></button></span></span></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN THREE WORDS OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>Programme</span><span> </span><span>of</span><span> </span><span>Activities</span><span> </span><span>for</span><span> </span><span>First</span><span> </span><span>Day</span></span></div></caption><tbody><tr><th><span><span>Time</span></span></th><th><span><span>Place</span></span></th><th><span><span>Event</span></span></th></tr><tr><td><span><em> (Example) </em><span><span><input disabled=\"disabled\" placeholder=\"10.00\" type=\"text\" value=\"\"></span></span></span></td><td rowspan=\"3\"><div><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div></td><td><span><span>Meet</span><span> </span><span>the</span><span> </span><span>Principal</span><span> </span><span>and</span><span> </span><span>staff</span></span></td></tr><tr><td><span><span>10</span><span>.</span><span>15</span></span></td><td><span><span>Talk</span><span> </span><span>by</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></td></tr><tr><td><span><span>10</span><span>.</span><span>45</span></span></td><td><span><span>Talk</span><span> </span><span>by</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></td></tr><tr><td><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></td><td><span><span>Classroom</span><span> </span><span>5</span></span></td><td><span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>test</span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Label the rooms on the map below.</p><p>Choose the correct letter, <strong>A-H</strong>, next to Questions 6-10.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam3-t2-l1-qimg-1.jpg\"></div><div><ul><li><span>A. </span><span><span>Computer</span><span> </span><span>Laboratory</span><span> (</span><span>CL</span><span>)</span></span></li><li><span>B. </span><span><span>Director</span><span>'</span><span>s</span><span> </span><span>Office</span><span> (</span><span>DO</span><span>)</span></span></li><li><span>C. </span><span><span>Library</span><span> (</span><span>L</span><span>)</span></span></li><li><span>D. </span><span><span>Main</span><span> </span><span>Hall</span><span> (</span><span>MH</span><span>)</span></span></li><li><span>E. </span><span><span>Storeroom</span><span> (</span><span>S</span><span>)</span></span></li><li><span>F. </span><span><span>Self</span><span> </span><span>Access</span><span> </span><span>Room</span><span> (</span><span>SAR</span><span>)</span></span></li><li><span>G. </span><span><span>Student</span><span> </span><span>Common</span><span> </span><span>Room</span><span> (</span><span>SCR</span><span>)</span></span></li><li><span>H. </span><span><span>Staff</span><span> </span><span>Room</span><span> (</span><span>SR</span><span>)</span></span></li></ul></div><div><div><span><span>6</span></span><span><span><button type=\"button\"><span><span>6</span></span></button></span></span></div><div><span><span>7</span></span><span><span><button type=\"button\"><span><span>7</span></span></button></span></span></div><div><span><span>8</span></span><span><span><button type=\"button\"><span><span>8</span></span></button></span></span></div><div><span><span>9</span></span><span><span><button type=\"button\"><span><span>9</span></span></button></span></span></div><div><span><span>10</span></span><span><span><button type=\"button\"><span><span>10</span></span></button></span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "At 10 o'clock, all the new students will gather in the Main Hall to meet the Principal and the rest of the staff."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Yes, so the Principal's talk will last about 15 minutes, and then the Director of Studies will talk to you for half an hour about the courses and the different requirements for each."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "After that, the Student Adviser will tell you about the various services and activities we offer to students."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "And then you'll go next door to Classroom 5 at 11 o'clock."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "It's just a placement test to help us find your level of English, so that we can put you in the right class."
+    },
+    {
+      "q": [
+        "Q7",
+        "Q8"
+      ],
+      "text": "And then past the library, which is next to the Language Lab, on the same side, and facing you is the Main Hall, at the end of the corridor, you can't miss it."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "The Computer Lab is immediately on your right. OK?"
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "The staff room is near the Main Entrance on the left over there, just opposite the Reception desk."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Uh. It's this area here, very close to where we are now, to the right of the Reception desk as you come in the Main Entrance."
+    }
+  ]
 }

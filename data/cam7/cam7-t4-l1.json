@@ -1838,5 +1838,85 @@
       380.57
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>HOMESTAY</span><span> </span><span>APPLICATION</span></span></div><div><div><span><em> (Example) </em><span><span>Surname</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Yuichini\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>First</span><span> </span><span>name</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Sex</span><span>: </span><span>female</span></span></div><div><span><span>Nationality</span><span>: </span><span>Japanese</span></span></div><div><span><span>Passport</span><span> </span><span>number</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Age</span><span>: </span><span>28</span><span> </span><span>years</span></span></div><div><span><span>Present</span><span> </span><span>address</span><span>: </span><span>Room</span><span> </span><span>21C</span><span>, </span><span>Willow</span><span> </span><span>College</span></span></div><div><span><span>Length</span><span> </span><span>of</span><span> </span><span>homestay</span><span>: </span><span>approx</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Course</span><span> </span><span>enrolled</span><span> </span><span>in</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><div><span><span>Family</span><span> </span><span>preferences</span><span>:</span></span></div><ul><li><span><span>no</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>no</span><span> </span><span>objection</span><span> </span><span>to</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Answer the questions below.</p><p>Write <strong>NO MORE THAN TWO WORDS</strong> for each answer.</p></div><div><div><div><div><span><span>What</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>student</span><span> </span><span>particularly</span><span> </span><span>like</span><span> </span><span>to</span><span> </span><span>eat</span><span>?</span></span></div><div><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>sport</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>student</span><span> </span><span>play</span><span>?</span></span></div><div><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>mode</span><span> </span><span>of</span><span> </span><span>transport</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>student</span><span> </span><span>prefer</span><span>?</span></span></div><div><span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div></div><div><div><span><span>When</span><span> </span><span>will</span><span> </span><span>the</span><span> </span><span>student</span><span> </span><span>find</span><span> </span><span>out</span><span> </span><span>her</span><span> </span><span>homestay</span><span> </span><span>address</span><span>?</span></span></div><div><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>HOMESTAY</span><span> </span><span>APPLICATION</span></span></div><div><div><span><em> (Example) </em><span><span>Surname</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Yuichini\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>First</span><span> </span><span>name</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Sex</span><span>: </span><span>female</span></span></div><div><span><span>Nationality</span><span>: </span><span>Japanese</span></span></div><div><span><span>Passport</span><span> </span><span>number</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Age</span><span>: </span><span>28</span><span> </span><span>years</span></span></div><div><span><span>Present</span><span> </span><span>address</span><span>: </span><span>Room</span><span> </span><span>21C</span><span>, </span><span>Willow</span><span> </span><span>College</span></span></div><div><span><span>Length</span><span> </span><span>of</span><span> </span><span>homestay</span><span>: </span><span>approx</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Course</span><span> </span><span>enrolled</span><span> </span><span>in</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><div><span><span>Family</span><span> </span><span>preferences</span><span>:</span></span></div><ul><li><span><span>no</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>no</span><span> </span><span>objection</span><span> </span><span>to</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Answer the questions below.</p><p>Write <strong>NO MORE THAN TWO WORDS</strong> for each answer.</p></div><div><div><div><div><span><span>What</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>student</span><span> </span><span>particularly</span><span> </span><span>like</span><span> </span><span>to</span><span> </span><span>eat</span><span>?</span></span></div><div><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>sport</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>student</span><span> </span><span>play</span><span>?</span></span></div><div><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>mode</span><span> </span><span>of</span><span> </span><span>transport</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>student</span><span> </span><span>prefer</span><span>?</span></span></div><div><span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div></div><div><div><span><span>When</span><span> </span><span>will</span><span> </span><span>the</span><span> </span><span>student</span><span> </span><span>find</span><span> </span><span>out</span><span> </span><span>her</span><span> </span><span>homestay</span><span> </span><span>address</span><span>?</span></span></div><div><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's Keiko."
+    },
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "KEIKO."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "OK, your passport number is JO6337, and you're how old?"
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "About four months, longer if I like it."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Well, I've enrolled for 20 weeks in the advanced English studies, because I need help with my writing, and I'm nearly at the end of my first 5 week course."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "I prefer, I mean, I like young children, but I'd like to be with older people."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "OK, and what about pets?"
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "I am a veterinarian, so that's fine."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "I really like seafood."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Now I play tennis on the weekend with my friends."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "I like catching the train."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "They are much faster."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "I'll check my records, and I'll give you details this afternoon."
+    }
+  ]
 }

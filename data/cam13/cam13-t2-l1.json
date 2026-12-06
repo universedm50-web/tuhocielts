@@ -2414,5 +2414,67 @@
       441.75
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>South</span><span> </span><span>City</span><span> </span><span>Cycling</span><span> </span><span>Club</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span> </span><span>of</span><span> </span><span>club</span><span> </span><span>secretary</span><span>: </span><span>Jim</span><span><input disabled=\"disabled\" placeholder=\"Hunter\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Membership</span></span></strong><ul><li><span><span>Full</span><span> </span><span>membership</span><span> </span><span>costs</span><span> $</span><span>260</span><span>; </span><span>this</span><span> </span><span>covers</span><span> </span><span>cycling</span><span> </span><span>and</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>all</span><span> </span><span>over</span><span> </span><span>Australia</span></span></li><li><span><span>Recreational</span><span> </span><span>membership</span><span> </span><span>costs</span><span> $</span><span>108</span></span></li><li><span><span>Cost</span><span> </span><span>of</span><span> </span><span>membership</span><span> </span><span>includes</span><span> </span><span>the</span><span> </span><span>club</span><span> </span><span>fee</span><span> </span><span>and</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>The</span><span> </span><span>club</span><span> </span><span>kit</span><span> </span><span>is</span><span> </span><span>made</span><span> </span><span>by</span><span> </span><span>a</span><span> </span><span>company</span><span> </span><span>called</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></div><div><strong><span><span>Training</span><span> </span><span>rides</span></span></strong><ul><li><span><span>Chance</span><span> </span><span>to</span><span> </span><span>improve</span><span> </span><span>cycling</span><span> </span><span>skills</span><span> </span><span>and</span><span> </span><span>fitness</span></span></li><li><span><span>Level</span><span> </span><span>B</span><span>: </span><span>speed</span><span> </span><span>about</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>kph</span></span></li><li><div><span><span>Weekly</span><span> </span><span>sessions</span></span></div><ul><li><span><span>Tuesdays</span><span> </span><span>at</span><span> </span><span>5</span><span>.</span><span>30</span><span> </span><span>am</span><span>, </span><span>meet</span><span> </span><span>at</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Thursdays</span><span> </span><span>at</span><span> </span><span>5</span><span>.</span><span>30</span><span> </span><span>am</span><span>, </span><span>meet</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>entrance</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></li></ul></div><div><strong><span><span>Further</span><span> </span><span>information</span></span></strong><ul><li><span><span>Rides</span><span> </span><span>are</span><span> </span><span>about</span><span> </span><span>an</span><span> </span><span>hour</span><span> </span><span>and</span><span> </span><span>a</span><span> </span><span>half</span></span></li><li><span><span>Members</span><span> </span><span>often</span><span> </span><span>have</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>together</span><span> </span><span>afterwards</span></span></li><li><span><span>There</span><span> </span><span>is</span><span> </span><span>not</span><span> </span><span>always</span><span> </span><span>a</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>with</span><span> </span><span>the</span><span> </span><span>group</span><span> </span><span>on</span><span> </span><span>these</span><span> </span><span>rides</span></span></li><li><span><span>Check</span><span> </span><span>and</span><span> </span><span>print</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>on</span><span> </span><span>the</span><span> </span><span>website</span><span> </span><span>beforehand</span></span></li><li><span><span>Bikes</span><span> </span><span>must</span><span> </span><span>have</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>South</span><span> </span><span>City</span><span> </span><span>Cycling</span><span> </span><span>Club</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span> </span><span>of</span><span> </span><span>club</span><span> </span><span>secretary</span><span>: </span><span>Jim</span><span><input disabled=\"disabled\" placeholder=\"Hunter\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Membership</span></span></strong><ul><li><span><span>Full</span><span> </span><span>membership</span><span> </span><span>costs</span><span> $</span><span>260</span><span>; </span><span>this</span><span> </span><span>covers</span><span> </span><span>cycling</span><span> </span><span>and</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>all</span><span> </span><span>over</span><span> </span><span>Australia</span></span></li><li><span><span>Recreational</span><span> </span><span>membership</span><span> </span><span>costs</span><span> $</span><span>108</span></span></li><li><span><span>Cost</span><span> </span><span>of</span><span> </span><span>membership</span><span> </span><span>includes</span><span> </span><span>the</span><span> </span><span>club</span><span> </span><span>fee</span><span> </span><span>and</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>The</span><span> </span><span>club</span><span> </span><span>kit</span><span> </span><span>is</span><span> </span><span>made</span><span> </span><span>by</span><span> </span><span>a</span><span> </span><span>company</span><span> </span><span>called</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></div><div><strong><span><span>Training</span><span> </span><span>rides</span></span></strong><ul><li><span><span>Chance</span><span> </span><span>to</span><span> </span><span>improve</span><span> </span><span>cycling</span><span> </span><span>skills</span><span> </span><span>and</span><span> </span><span>fitness</span></span></li><li><span><span>Level</span><span> </span><span>B</span><span>: </span><span>speed</span><span> </span><span>about</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>kph</span></span></li><li><div><span><span>Weekly</span><span> </span><span>sessions</span></span></div><ul><li><span><span>Tuesdays</span><span> </span><span>at</span><span> </span><span>5</span><span>.</span><span>30</span><span> </span><span>am</span><span>, </span><span>meet</span><span> </span><span>at</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Thursdays</span><span> </span><span>at</span><span> </span><span>5</span><span>.</span><span>30</span><span> </span><span>am</span><span>, </span><span>meet</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>entrance</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></li></ul></div><div><strong><span><span>Further</span><span> </span><span>information</span></span></strong><ul><li><span><span>Rides</span><span> </span><span>are</span><span> </span><span>about</span><span> </span><span>an</span><span> </span><span>hour</span><span> </span><span>and</span><span> </span><span>a</span><span> </span><span>half</span></span></li><li><span><span>Members</span><span> </span><span>often</span><span> </span><span>have</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>together</span><span> </span><span>afterwards</span></span></li><li><span><span>There</span><span> </span><span>is</span><span> </span><span>not</span><span> </span><span>always</span><span> </span><span>a</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>with</span><span> </span><span>the</span><span> </span><span>group</span><span> </span><span>on</span><span> </span><span>these</span><span> </span><span>rides</span></span></li><li><span><span>Check</span><span> </span><span>and</span><span> </span><span>print</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>on</span><span> </span><span>the</span><span> </span><span>website</span><span> </span><span>beforehand</span></span></li><li><span><span>Bikes</span><span> </span><span>must</span><span> </span><span>have</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "That costs $260, and that covers you not just for ordinary cycling, but also for races both here in the city and also in other parts of Australia."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "They also provide insurance in case you have an accident, though we hope you won't need that, of course."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "They're called Jerriz."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "If you can do about 25 km an hour, you'd probably be level B, and then level C are the novices who stay at about 15 km per hour."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "And the meeting point's the stadium."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "That's on Thursdays, it starts at the same time, but they meet at the main gate to the park."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "And the members often go somewhere for coffee afterwards, so it's quite a social event."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Sometimes, but not always."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "If you check the club website, you'll see that the route for each ride is clearly marked."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "And in winter, it's well before sunrise when we set out, so you need to make sure your bike's got lights."
+    }
+  ]
 }

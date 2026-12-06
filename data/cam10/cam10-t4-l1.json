@@ -1988,5 +1988,67 @@
       355.46
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>THORNDYKE</span><span>'</span><span>S</span><span> </span><span>BUILDERS</span></span></div><div><div><span><em> (Example) </em><span><span>Customer</span><span> </span><span>heard</span><span> </span><span>about</span><span> </span><span>Thorndyke</span><span>'</span><span>s</span><span> </span><span>from</span><span> </span><span>a</span><span><input disabled=\"disabled\" placeholder=\"friend\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Name</span><span>: </span><span>Edith</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Address</span><span>: </span><span>Flat</span><span> </span><span>4</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Park</span><span> </span><span>Flats</span><span> (</span><span>Behind</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>)</span></span></div><div><span><span>Phone</span><span> </span><span>number</span><span>: </span><span>875934</span></span></div><div><span><span>Best</span><span> </span><span>time</span><span> </span><span>to</span><span> </span><span>contact</span><span> </span><span>customer</span><span>: </span><span>during</span><span> </span><span>the</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Where</span><span> </span><span>to</span><span> </span><span>park</span><span>: </span><span>opposite</span><span> </span><span>entrance</span><span> </span><span>next</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Needs</span><span> </span><span>full</span><span> </span><span>quote</span><span> </span><span>showing</span><span> </span><span>all</span><span> </span><span>the</span><span> </span><span>jobs</span><span> </span><span>and</span><span> </span><span>the</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Area</span></span></th><th><span><span>Work</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>done</span></span></th><th><span><span>Notes</span></span></th></tr><tr><td rowspan=\"2\"><div><span><span>Kitchen</span></span></div></td><td><span><span>Replace</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>in</span><span> </span><span>the</span><span> </span><span>door</span></span></td><td><span><span>Fix</span><span> </span><span>tomorrow</span></span></td></tr><tr><td><span><span>Paint</span><span> </span><span>wall</span><span> </span><span>above</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></td><td><span><span>Strip</span><span> </span><span>paint</span><span> </span><span>and</span><span> </span><span>plaster</span><span> </span><span>approximately</span><span> </span><span>one</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>in</span><span> </span><span>advance</span></span></td></tr><tr><td><span><span>Garden</span></span></td><td><span><span>One</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>needs</span><span> </span><span>replacing</span><span> (</span><span>end</span><span> </span><span>of</span><span> </span><span>garden</span><span>)</span></span></td><td><span></span></td></tr></tbody></table></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>THORNDYKE</span><span>'</span><span>S</span><span> </span><span>BUILDERS</span></span></div><div><div><span><em> (Example) </em><span><span>Customer</span><span> </span><span>heard</span><span> </span><span>about</span><span> </span><span>Thorndyke</span><span>'</span><span>s</span><span> </span><span>from</span><span> </span><span>a</span><span><input disabled=\"disabled\" placeholder=\"friend\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Name</span><span>: </span><span>Edith</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Address</span><span>: </span><span>Flat</span><span> </span><span>4</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Park</span><span> </span><span>Flats</span><span> (</span><span>Behind</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>)</span></span></div><div><span><span>Phone</span><span> </span><span>number</span><span>: </span><span>875934</span></span></div><div><span><span>Best</span><span> </span><span>time</span><span> </span><span>to</span><span> </span><span>contact</span><span> </span><span>customer</span><span>: </span><span>during</span><span> </span><span>the</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Where</span><span> </span><span>to</span><span> </span><span>park</span><span>: </span><span>opposite</span><span> </span><span>entrance</span><span> </span><span>next</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Needs</span><span> </span><span>full</span><span> </span><span>quote</span><span> </span><span>showing</span><span> </span><span>all</span><span> </span><span>the</span><span> </span><span>jobs</span><span> </span><span>and</span><span> </span><span>the</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Area</span></span></th><th><span><span>Work</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>done</span></span></th><th><span><span>Notes</span></span></th></tr><tr><td rowspan=\"2\"><div><span><span>Kitchen</span></span></div></td><td><span><span>Replace</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>in</span><span> </span><span>the</span><span> </span><span>door</span></span></td><td><span><span>Fix</span><span> </span><span>tomorrow</span></span></td></tr><tr><td><span><span>Paint</span><span> </span><span>wall</span><span> </span><span>above</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></td><td><span><span>Strip</span><span> </span><span>paint</span><span> </span><span>and</span><span> </span><span>plaster</span><span> </span><span>approximately</span><span> </span><span>one</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>in</span><span> </span><span>advance</span></span></td></tr><tr><td><span><span>Garden</span></span></td><td><span><span>One</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>needs</span><span> </span><span>replacing</span><span> (</span><span>end</span><span> </span><span>of</span><span> </span><span>garden</span><span>)</span></span></td><td><span></span></td></tr></tbody></table></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's Edith Pargetter."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "No, actually it's East Park."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Yes, it's at the back of the library."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "So would the best time to ring you be in the morning?"
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Well, I always tell people in larger vehicles to park by the post box on the other side of the road from the entrance."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Oh yes, I'll list all the jobs separately with individual prices."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "With all the weather damage, the glass in the door has cracked, and I'd need that fixing."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Just the area over the cooker. It's very greasy..."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Well, if you want a proper job done, what I'd need to do is strip the old paint and plaster it about a week before I paint it."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Well, I'd like you to replace a fence."
+    }
+  ]
 }

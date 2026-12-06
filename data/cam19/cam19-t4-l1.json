@@ -2806,5 +2806,73 @@
       362.16
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>First</span><span> </span><span>day</span><span> </span><span>at</span><span> </span><span>work</span></span></div><div><div><ul><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>supervisor</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Where</span><span> </span><span>to</span><span> </span><span>leave</span><span> </span><span>coat</span><span> </span><span>and</span><span> </span><span>bag</span><span>: </span><span>use</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>in</span><span> </span><span>staffroom</span></span></li><li><div><span><span>See</span><span> </span><span>Tiffany</span><span> </span><span>in</span><span> </span><span>HR</span><span>:</span></span></div><ul><li><span><span>to</span><span> </span><span>give</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>number</span></span></li><li><span><span>to</span><span> </span><span>collect</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li></ul></li><li><span><span>Location</span><span> </span><span>of</span><span> </span><span>HR</span><span> </span><span>office</span><span>: </span><span>on</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>floor</span></span></li><li><span><span>Supervisor</span><span>'</span><span>s</span><span> </span><span>mobile</span><span> </span><span>number</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><table><caption><div><span><span>Responsibilities</span></span></div></caption><tbody><tr><th><span></span></th><th><span><span>Task</span><span> </span><span>1</span></span></th><th><span><span>Task</span><span> </span><span>2</span></span></th><th><span><span>Task</span><span> </span><span>3</span></span></th></tr><tr><td><strong><span><span>Bakery</span><span> </span><span>section</span></span></strong></td><td><span><span>Check</span><span> </span><span>sell-by</span><span> </span><span>dates</span></span></td><td><span><span>Change</span><span> </span><span>price</span><span> </span><span>labels</span></span></td><td><span><span>Use</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>labels</span></span></td></tr><tr><td><strong><span><span>Sushi</span><span> </span><span>takeaway</span><span> </span><span>counter</span></span></strong></td><td><span><span>Re-stock</span><span> </span><span>with</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>boxes</span><span> </span><span>if</span><span> </span><span>needed</span></span></td><td><span><span>Wipe</span><span> </span><span>preparation</span><span> </span><span>area</span><span> </span><span>and</span><span> </span><span>clean</span><span> </span><span>the</span><span> </span><span>sink</span></span></td><td><span><span>Do</span><span> </span><span>not</span><span> </span><span>clean</span><span> </span><span>any</span><span> </span><span>knives</span></span></td></tr><tr><td><strong><span><span>Meat</span><span> </span><span>and</span><span> </span><span>fish</span><span> </span><span>counters</span></span></strong></td><td><span><span>Clean</span><span> </span><span>the</span><span> </span><span>serving</span><span> </span><span>area</span><span>, </span><span>including</span><span> </span><span>the</span><span> </span><span>weighing</span><span> </span><span>scales</span></span></td><td><span><span>Collect</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>for</span><span> </span><span>the</span><span> </span><span>fish</span><span> </span><span>from</span><span> </span><span>the</span><span> </span><span>cold-room</span></span></td><td><span><span>Must</span><span> </span><span>wear</span><span> </span><span>special</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></td></tr></tbody></table></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>First</span><span> </span><span>day</span><span> </span><span>at</span><span> </span><span>work</span></span></div><div><div><ul><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>supervisor</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Where</span><span> </span><span>to</span><span> </span><span>leave</span><span> </span><span>coat</span><span> </span><span>and</span><span> </span><span>bag</span><span>: </span><span>use</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>in</span><span> </span><span>staffroom</span></span></li><li><div><span><span>See</span><span> </span><span>Tiffany</span><span> </span><span>in</span><span> </span><span>HR</span><span>:</span></span></div><ul><li><span><span>to</span><span> </span><span>give</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>number</span></span></li><li><span><span>to</span><span> </span><span>collect</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li></ul></li><li><span><span>Location</span><span> </span><span>of</span><span> </span><span>HR</span><span> </span><span>office</span><span>: </span><span>on</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>floor</span></span></li><li><span><span>Supervisor</span><span>'</span><span>s</span><span> </span><span>mobile</span><span> </span><span>number</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><table><caption><div><span><span>Responsibilities</span></span></div></caption><tbody><tr><th><span></span></th><th><span><span>Task</span><span> </span><span>1</span></span></th><th><span><span>Task</span><span> </span><span>2</span></span></th><th><span><span>Task</span><span> </span><span>3</span></span></th></tr><tr><td><strong><span><span>Bakery</span><span> </span><span>section</span></span></strong></td><td><span><span>Check</span><span> </span><span>sell-by</span><span> </span><span>dates</span></span></td><td><span><span>Change</span><span> </span><span>price</span><span> </span><span>labels</span></span></td><td><span><span>Use</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>labels</span></span></td></tr><tr><td><strong><span><span>Sushi</span><span> </span><span>takeaway</span><span> </span><span>counter</span></span></strong></td><td><span><span>Re-stock</span><span> </span><span>with</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>boxes</span><span> </span><span>if</span><span> </span><span>needed</span></span></td><td><span><span>Wipe</span><span> </span><span>preparation</span><span> </span><span>area</span><span> </span><span>and</span><span> </span><span>clean</span><span> </span><span>the</span><span> </span><span>sink</span></span></td><td><span><span>Do</span><span> </span><span>not</span><span> </span><span>clean</span><span> </span><span>any</span><span> </span><span>knives</span></span></td></tr><tr><td><strong><span><span>Meat</span><span> </span><span>and</span><span> </span><span>fish</span><span> </span><span>counters</span></span></strong></td><td><span><span>Clean</span><span> </span><span>the</span><span> </span><span>serving</span><span> </span><span>area</span><span>, </span><span>including</span><span> </span><span>the</span><span> </span><span>weighing</span><span> </span><span>scales</span></span></td><td><span><span>Collect</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>for</span><span> </span><span>the</span><span> </span><span>fish</span><span> </span><span>from</span><span> </span><span>the</span><span> </span><span>cold-room</span></span></td><td><span><span>Must</span><span> </span><span>wear</span><span> </span><span>special</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></td></tr></tbody></table></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's K A E D E N, in case you ever need to write it."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Put your coat and rucksack in one of the lockers there, uh, take whichever one is free."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "HR need to take a note of the number in it."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "OK, Tiffany will give you a uniform."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "The staffroom is on the first floor, and HR are a couple of floors above that, on the third floor."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "It's oh four one two double six five nine oh three (0412665903)."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "When something needs a new price label, put a yellow one on the package next to the original price."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Beneath those is where we keep the plastic boxes."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "We run out of those really quickly, so you should bring more from the storeroom."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Um. The fish is laid on ice, but when that starts to melt, you'll need to get more from the cold-room."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "You won't be serving customers directly, so, no, but make sure you put on thermal gloves when you take anything out of the cold-room."
+    }
+  ]
 }

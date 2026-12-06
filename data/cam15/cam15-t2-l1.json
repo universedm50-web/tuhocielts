@@ -2802,5 +2802,67 @@
       381.04
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-4</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><table><caption><div><span><span>Festival</span><span> </span><span>information</span></span></div></caption><tbody><tr><th><span><span>Date</span></span></th><th><span><span>Type</span><span> </span><span>of</span><span> </span><span>event</span></span></th><th><span><span>Details</span></span></th></tr><tr><td><span><span>17th</span></span></td><td><span><span>a</span><span> </span><span>concert</span></span></td><td><span><span>performers</span><span> </span><span>from</span><span> </span><span>Canada</span></span></td></tr><tr><td><span><span>18th</span></span></td><td><span><span>a</span><span> </span><span>ballet</span></span></td><td><span><span>company</span><span> </span><span>called</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></td></tr><tr><td><span><span>19th-20th</span><span> (</span><span>afternoon</span><span>)</span></span></td><td><span><span>a</span><span> </span><span>play</span></span></td><td><span><span>type</span><span> </span><span>of</span><span> </span><span>play</span><span>: </span><span>a</span><span> </span><span>comedy</span><span> </span><span>called</span><span> </span><span>Jemima</span><span> </span><span>has</span><span> </span><span>had</span><span> </span><span>a</span><span> </span><span>good</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></td></tr><tr><td><span><span>20th</span><span> (</span><span>evening</span><span>)</span></span></td><td><span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>show</span></span></td><td><span><span>show</span><span> </span><span>is</span><span> </span><span>called</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 5-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><div><strong><span><span>Workshops</span></span></strong><ul><li><span><span>Making</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>food</span></span></li><li><span><span>(</span><span>children</span><span> </span><span>only</span><span>) </span><span>Making</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>(</span><span>adults</span><span> </span><span>only</span><span>) </span><span>Making</span><span> </span><span>toys</span><span> </span><span>from</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>using</span><span> </span><span>various</span><span> </span><span>tools</span></span></li></ul></div><div><strong><span><span>Outdoor</span><span> </span><span>activities</span></span></strong><ul><li><span><span>Swimming</span><span> </span><span>in</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>Walking</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>woods</span><span>, </span><span>led</span><span> </span><span>by</span><span> </span><span>an</span><span> </span><span>expert</span><span> </span><span>on</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></div><div><span><span>See</span><span> </span><span>the</span><span> </span><span>festival</span><span> </span><span>organiser</span><span>'</span><span>s</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>for</span><span> </span><span>more</span><span> </span><span>information</span></span></div></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-4</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><table><caption><div><span><span>Festival</span><span> </span><span>information</span></span></div></caption><tbody><tr><th><span><span>Date</span></span></th><th><span><span>Type</span><span> </span><span>of</span><span> </span><span>event</span></span></th><th><span><span>Details</span></span></th></tr><tr><td><span><span>17th</span></span></td><td><span><span>a</span><span> </span><span>concert</span></span></td><td><span><span>performers</span><span> </span><span>from</span><span> </span><span>Canada</span></span></td></tr><tr><td><span><span>18th</span></span></td><td><span><span>a</span><span> </span><span>ballet</span></span></td><td><span><span>company</span><span> </span><span>called</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></td></tr><tr><td><span><span>19th-20th</span><span> (</span><span>afternoon</span><span>)</span></span></td><td><span><span>a</span><span> </span><span>play</span></span></td><td><span><span>type</span><span> </span><span>of</span><span> </span><span>play</span><span>: </span><span>a</span><span> </span><span>comedy</span><span> </span><span>called</span><span> </span><span>Jemima</span><span> </span><span>has</span><span> </span><span>had</span><span> </span><span>a</span><span> </span><span>good</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></td></tr><tr><td><span><span>20th</span><span> (</span><span>evening</span><span>)</span></span></td><td><span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>show</span></span></td><td><span><span>show</span><span> </span><span>is</span><span> </span><span>called</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 5-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><div><strong><span><span>Workshops</span></span></strong><ul><li><span><span>Making</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>food</span></span></li><li><span><span>(</span><span>children</span><span> </span><span>only</span><span>) </span><span>Making</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>(</span><span>adults</span><span> </span><span>only</span><span>) </span><span>Making</span><span> </span><span>toys</span><span> </span><span>from</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>using</span><span> </span><span>various</span><span> </span><span>tools</span></span></li></ul></div><div><strong><span><span>Outdoor</span><span> </span><span>activities</span></span></strong><ul><li><span><span>Swimming</span><span> </span><span>in</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>Walking</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>woods</span><span>, </span><span>led</span><span> </span><span>by</span><span> </span><span>an</span><span> </span><span>expert</span><span> </span><span>on</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></div><div><span><span>See</span><span> </span><span>the</span><span> </span><span>festival</span><span> </span><span>organiser</span><span>'</span><span>s</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>for</span><span> </span><span>more</span><span> </span><span>information</span></span></div></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "The name is spelled EUSTATIS."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "I haven't seen it myself, but the review in the local paper was very good."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "And what about dance?"
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Chat."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "It's going to focus on how to make food part of a healthy lifestyle."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Another workshop is just for children, and that's on creating posters."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Participants will be making toys out of wood, so there'll be a lot of sharp chisels and other tools around."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "There's a beautiful one just outside the town, and that'll be the venue for the swimming."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "The leader is an expert on insects."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "The festival organizer is keeping a blog."
+    }
+  ]
 }

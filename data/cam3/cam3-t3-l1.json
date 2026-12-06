@@ -2204,5 +2204,73 @@
       368.21
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>NOTES</span><span> - </span><span>Christmas</span><span> </span><span>Dinner</span></span></div><div><div><span><em> (Example) </em><span><span>Number</span><span> </span><span>to</span><span> </span><span>book</span><span> </span><span>for</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"45\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Date</span><span> </span><span>of</span><span> </span><span>dinner</span><span>: </span><span>21</span><span> </span><span>December</span></span></div><div><strong><span><span>Choices</span><span> </span><span>for</span><span> </span><span>venue</span><span>:</span></span></strong><ul><li><span><span>First</span><span> </span><span>choice</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>- </span><span>Tel</span><span>. </span><span>number</span><span>: </span><span>not</span><span> </span><span>known</span></span></li><li><span><span>Second</span><span> </span><span>choice</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>- </span><span>Tel</span><span>. </span><span>number</span><span>: </span><span>777192</span></span></li><li><span><span>Third</span><span> </span><span>choice</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>- </span><span>Tel</span><span>. </span><span>number</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li></ul></div><div><span><span>Price</span><span> </span><span>per</span><span> </span><span>person</span><span>: £</span><span>12</span></span></div><div><span><span>Restaurant</span><span> </span><span>must</span><span> </span><span>have</span><span> </span><span>vegetarian</span><span> </span><span>food</span><span> </span><span>and</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><strong><span><span>Menu</span><span>:</span></span></strong><ul><li><span><span>First</span><span> </span><span>course</span><span> - </span><span>French</span><span> </span><span>Onion</span><span> </span><span>Soup</span><span> </span><span>OR</span><span> </span><span>Fruit</span><span> </span><span>Juice</span></span></li><li><span><span>Main</span><span> </span><span>course</span><span> - </span><span>Roast</span><span> </span><span>Dinner</span><span> </span><span>OR</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><div><span><span>Dessert</span></span></div><ul><li><span><span>Plum</span><span> </span><span>Pudding</span><span> </span><span>OR</span><span> </span><span>Apple</span><span> </span><span>Pie</span></span></li><li><span><span>Coffee</span></span></li></ul></li></ul></div><div><span><span>Restaurant</span><span> </span><span>requires</span><span> </span><span>from</span><span> </span><span>us</span><span>: £</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>deposit</span><span> </span><span>and</span><span> </span><span>letter</span><span> </span><span>of</span><span> </span><span>confirmation</span><span> </span><span>and</span><span> </span><span>we</span><span> </span><span>must</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>in</span><span> </span><span>advance</span><span>.</span></span></div><div><span><span>Must</span><span> </span><span>confirm</span><span> </span><span>in</span><span> </span><span>writing</span><span> </span><span>by</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div><div><span><span>Put</span><span> </span><span>notice</span><span> </span><span>in</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>NOTES</span><span> - </span><span>Christmas</span><span> </span><span>Dinner</span></span></div><div><div><span><em> (Example) </em><span><span>Number</span><span> </span><span>to</span><span> </span><span>book</span><span> </span><span>for</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"45\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Date</span><span> </span><span>of</span><span> </span><span>dinner</span><span>: </span><span>21</span><span> </span><span>December</span></span></div><div><strong><span><span>Choices</span><span> </span><span>for</span><span> </span><span>venue</span><span>:</span></span></strong><ul><li><span><span>First</span><span> </span><span>choice</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>- </span><span>Tel</span><span>. </span><span>number</span><span>: </span><span>not</span><span> </span><span>known</span></span></li><li><span><span>Second</span><span> </span><span>choice</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>- </span><span>Tel</span><span>. </span><span>number</span><span>: </span><span>777192</span></span></li><li><span><span>Third</span><span> </span><span>choice</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>- </span><span>Tel</span><span>. </span><span>number</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li></ul></div><div><span><span>Price</span><span> </span><span>per</span><span> </span><span>person</span><span>: £</span><span>12</span></span></div><div><span><span>Restaurant</span><span> </span><span>must</span><span> </span><span>have</span><span> </span><span>vegetarian</span><span> </span><span>food</span><span> </span><span>and</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><strong><span><span>Menu</span><span>:</span></span></strong><ul><li><span><span>First</span><span> </span><span>course</span><span> - </span><span>French</span><span> </span><span>Onion</span><span> </span><span>Soup</span><span> </span><span>OR</span><span> </span><span>Fruit</span><span> </span><span>Juice</span></span></li><li><span><span>Main</span><span> </span><span>course</span><span> - </span><span>Roast</span><span> </span><span>Dinner</span><span> </span><span>OR</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><div><span><span>Dessert</span></span></div><ul><li><span><span>Plum</span><span> </span><span>Pudding</span><span> </span><span>OR</span><span> </span><span>Apple</span><span> </span><span>Pie</span></span></li><li><span><span>Coffee</span></span></li></ul></li></ul></div><div><span><span>Restaurant</span><span> </span><span>requires</span><span> </span><span>from</span><span> </span><span>us</span><span>: £</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>deposit</span><span> </span><span>and</span><span> </span><span>letter</span><span> </span><span>of</span><span> </span><span>confirmation</span><span> </span><span>and</span><span> </span><span>we</span><span> </span><span>must</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>in</span><span> </span><span>advance</span><span>.</span></span></div><div><span><span>Must</span><span> </span><span>confirm</span><span> </span><span>in</span><span> </span><span>writing</span><span> </span><span>by</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div><div><span><span>Put</span><span> </span><span>notice</span><span> </span><span>in</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Hmm, that new Indian restaurant in Wetherfield is supposed to be excellent, the Rajdoot."
+    },
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Well, let's put that down as the first choice, and have some backups."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "What about the Park View Hotel as a second choice?"
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "And the London Arms in case."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "777192, and London Arms, 208657."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "And a non-smoking section, you know what the boss is like."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Roast dinner or lentil curry,"
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Oh, and if we go ahead, they'd like a 50 pound deposit."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "We have to choose the menu in advance."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "It was oh, let's see, uh, the fourth of November."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Hmm. Well, the Newsletter is probably your best bet."
+    }
+  ]
 }

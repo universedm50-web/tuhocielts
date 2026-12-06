@@ -1943,5 +1943,67 @@
       320.36
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Transport</span><span> </span><span>Survey</span></span></div><div><div><span><em> (Example) </em><span><span>Travelled</span><span> </span><span>to</span><span> </span><span>town</span><span> </span><span>today</span><span>: </span><span>by</span><span><input disabled=\"disabled\" placeholder=\"bus\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Name</span><span>: </span><span>Luisa</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Address</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>White</span><span> </span><span>Stone</span><span> </span><span>Rd</span></span></div><div><span><span>Area</span><span>: </span><span>Bradfield</span></span></div><div><span><span>Postcode</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Occupation</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Reason</span><span> </span><span>for</span><span> </span><span>visit</span><span> </span><span>to</span><span> </span><span>town</span><span>: </span><span>to</span><span> </span><span>go</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Suggestions</span><span> </span><span>for</span><span> </span><span>improvement</span><span>:</span></span></div><div><ul><li><span><span>better</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>have</span><span> </span><span>more</span><span> </span><span>footpaths</span></span></li><li><span><span>more</span><span> </span><span>frequent</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li></ul></div><div><span><span>Things</span><span> </span><span>that</span><span> </span><span>would</span><span> </span><span>encourage</span><span> </span><span>cycling</span><span> </span><span>to</span><span> </span><span>work</span><span>:</span></span></div><div><ul><li><span><span>having</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>parking</span><span> </span><span>places</span><span> </span><span>for</span><span> </span><span>bicycles</span></span></li><li><span><span>being</span><span> </span><span>able</span><span> </span><span>to</span><span> </span><span>use</span><span> </span><span>a</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>at</span><span> </span><span>work</span></span></li><li><span><span>the</span><span> </span><span>opportunity</span><span> </span><span>to</span><span> </span><span>have</span><span> </span><span>cycling</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>on</span><span> </span><span>busy</span><span> </span><span>roads</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Transport</span><span> </span><span>Survey</span></span></div><div><div><span><em> (Example) </em><span><span>Travelled</span><span> </span><span>to</span><span> </span><span>town</span><span> </span><span>today</span><span>: </span><span>by</span><span><input disabled=\"disabled\" placeholder=\"bus\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Name</span><span>: </span><span>Luisa</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Address</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>White</span><span> </span><span>Stone</span><span> </span><span>Rd</span></span></div><div><span><span>Area</span><span>: </span><span>Bradfield</span></span></div><div><span><span>Postcode</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Occupation</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Reason</span><span> </span><span>for</span><span> </span><span>visit</span><span> </span><span>to</span><span> </span><span>town</span><span>: </span><span>to</span><span> </span><span>go</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Suggestions</span><span> </span><span>for</span><span> </span><span>improvement</span><span>:</span></span></div><div><ul><li><span><span>better</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>have</span><span> </span><span>more</span><span> </span><span>footpaths</span></span></li><li><span><span>more</span><span> </span><span>frequent</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li></ul></div><div><span><span>Things</span><span> </span><span>that</span><span> </span><span>would</span><span> </span><span>encourage</span><span> </span><span>cycling</span><span> </span><span>to</span><span> </span><span>work</span><span>:</span></span></div><div><ul><li><span><span>having</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>parking</span><span> </span><span>places</span><span> </span><span>for</span><span> </span><span>bicycles</span></span></li><li><span><span>being</span><span> </span><span>able</span><span> </span><span>to</span><span> </span><span>use</span><span> </span><span>a</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>at</span><span> </span><span>work</span></span></li><li><span><span>the</span><span> </span><span>opportunity</span><span> </span><span>to</span><span> </span><span>have</span><span> </span><span>cycling</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>on</span><span> </span><span>busy</span><span> </span><span>roads</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Yes, it's HARDIE."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "It's 19 White Stone Road."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "It's actually GT82LC."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "I'm a hairdresser."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Uh. But to see the dentist."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Well, something I've thought about for some time is that when I do walk, and I'm doing a later shift, I think the lighting should be better."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "And I don't think there are enough trains."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Well, I have thought about it, and where I work, there are no safe places to leave your bikes."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "So, I think I need a shower somewhere at work."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "I think I'd like to see you offering training for that, you know, I'd feel a lot better about starting if that was the case."
+    }
+  ]
 }

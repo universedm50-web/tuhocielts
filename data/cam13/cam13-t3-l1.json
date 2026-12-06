@@ -2043,5 +2043,67 @@
       448.82
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Moving</span><span> </span><span>to</span><span> </span><span>Banford</span><span> </span><span>City</span></span></div><div><div><span><em> (Example) </em><span><span>Linda</span><span> </span><span>recommends</span><span> </span><span>living</span><span> </span><span>in</span><span> </span><span>suburb</span><span> </span><span>of</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Dalton\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Accommodation</span></span></strong><ul><li><span><span>Average</span><span> </span><span>rent</span><span>: £</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>a</span><span> </span><span>month</span></span></li></ul></div><div><strong><span><span>Transport</span></span></strong><ul><li><span><span>Linda</span><span> </span><span>travels</span><span> </span><span>to</span><span> </span><span>work</span><span> </span><span>by</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>Limited</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>in</span><span> </span><span>city</span><span> </span><span>centre</span></span></li><li><span><span>Trains</span><span> </span><span>to</span><span> </span><span>London</span><span> </span><span>every</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>minutes</span></span></li><li><span><span>Poor</span><span> </span><span>train</span><span> </span><span>service</span><span> </span><span>at</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></div><div><strong><span><span>Advantages</span><span> </span><span>of</span><span> </span><span>living</span><span> </span><span>in</span><span> </span><span>Banford</span></span></strong><ul><li><span><span>New</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>opened</span><span> </span><span>recently</span></span></li><li><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>has</span><span> </span><span>excellent</span><span> </span><span>reputation</span></span></li><li><span><span>Good</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>on</span><span> </span><span>Bridge</span><span> </span><span>Street</span></span></li></ul></div><div><strong><span><span>Meet</span><span> </span><span>Linda</span></span></strong><ul><li><span><span>Meet</span><span> </span><span>Linda</span><span> </span><span>on</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>after</span><span> </span><span>5</span><span>.</span><span>30</span><span> </span><span>pm</span></span></li><li><span><span>In</span><span> </span><span>the</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>opposite</span><span> </span><span>the</span><span> </span><span>station</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Moving</span><span> </span><span>to</span><span> </span><span>Banford</span><span> </span><span>City</span></span></div><div><div><span><em> (Example) </em><span><span>Linda</span><span> </span><span>recommends</span><span> </span><span>living</span><span> </span><span>in</span><span> </span><span>suburb</span><span> </span><span>of</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Dalton\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Accommodation</span></span></strong><ul><li><span><span>Average</span><span> </span><span>rent</span><span>: £</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>a</span><span> </span><span>month</span></span></li></ul></div><div><strong><span><span>Transport</span></span></strong><ul><li><span><span>Linda</span><span> </span><span>travels</span><span> </span><span>to</span><span> </span><span>work</span><span> </span><span>by</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>Limited</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>in</span><span> </span><span>city</span><span> </span><span>centre</span></span></li><li><span><span>Trains</span><span> </span><span>to</span><span> </span><span>London</span><span> </span><span>every</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>minutes</span></span></li><li><span><span>Poor</span><span> </span><span>train</span><span> </span><span>service</span><span> </span><span>at</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></div><div><strong><span><span>Advantages</span><span> </span><span>of</span><span> </span><span>living</span><span> </span><span>in</span><span> </span><span>Banford</span></span></strong><ul><li><span><span>New</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>opened</span><span> </span><span>recently</span></span></li><li><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>has</span><span> </span><span>excellent</span><span> </span><span>reputation</span></span></li><li><span><span>Good</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>on</span><span> </span><span>Bridge</span><span> </span><span>Street</span></span></li></ul></div><div><strong><span><span>Meet</span><span> </span><span>Linda</span></span></strong><ul><li><span><span>Meet</span><span> </span><span>Linda</span><span> </span><span>on</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>after</span><span> </span><span>5</span><span>.</span><span>30</span><span> </span><span>pm</span></span></li><li><span><span>In</span><span> </span><span>the</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>opposite</span><span> </span><span>the</span><span> </span><span>station</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Yeah, you should be able to get something reasonable for £850 per month."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "I go by bike."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Anyway, driving to work in the city center would be a nightmare, because there's hardly any parking."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "There's a fast train every 30 minutes."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "It's weekends that are a problem."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "There are some nice restaurants in the city center, and a brand new cinema, which has only been open a couple of months."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "The schools are good, and the hospital here is one of the best in the country."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Oh, I can give you the name of my dentist too, in Bridge Street, if you're interested."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Thursday is preferable - Tuesday, I need to get home before 6 pm."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "It's opposite the station, and next to the museum."
+    }
+  ]
 }

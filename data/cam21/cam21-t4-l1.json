@@ -2173,5 +2173,79 @@
       323
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Survey</span><span> </span><span>about</span><span> </span><span>shopping</span><span> </span><span>in</span><span> </span><span>Broadbeach</span></span></div><div><div><span><span>Name</span><span>: </span><span>Martyn</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Today</span><span>'</span><span>s</span><span> </span><span>journey</span><span> </span><span>to</span><span> </span><span>Broadbeach</span><span> </span><span>town</span><span> </span><span>centre</span><span>: </span><span>used</span><span> </span><span>his</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><div><span><span>Purpose</span><span> </span><span>of</span><span> </span><span>today</span><span>'</span><span>s</span><span> </span><span>trip</span><span>:</span></span></div><ul><li><span><span>has</span><span> </span><span>visited</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>looking</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>new</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>collecting</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>after</span><span> </span><span>repair</span><span>)</span></span></li></ul></div><div><span><span>Preferred</span><span> </span><span>day</span><span> </span><span>for</span><span> </span><span>shopping</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><strong><span><span>Opinions</span><span> </span><span>about</span><span> </span><span>shopping</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>town</span><span> </span><span>centre</span></span></strong><ul><li><span><span>Finds</span><span> </span><span>the</span><span> </span><span>service</span><span> </span><span>in</span><span> </span><span>shops</span><span> </span><span>is</span><span> </span><span>excellent</span></span></li><li><span><span>Thinks</span><span> </span><span>there</span><span> </span><span>are</span><span> </span><span>too</span><span> </span><span>many</span><span> </span><span>places</span><span> </span><span>selling</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Would</span><span> </span><span>like</span><span> </span><span>more</span><span> </span><span>places</span><span> </span><span>to</span><span> </span><span>buy</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><strong><span><span>Opinions</span><span> </span><span>about</span><span> </span><span>new</span><span> </span><span>out-of-town</span><span> </span><span>Shopping</span><span> </span><span>Centre</span></span></strong><ul><li><span><span>Likes</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>best</span></span></li><li><span><span>Believes</span><span> </span><span>the</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>unnecessary</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Survey</span><span> </span><span>about</span><span> </span><span>shopping</span><span> </span><span>in</span><span> </span><span>Broadbeach</span></span></div><div><div><span><span>Name</span><span>: </span><span>Martyn</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Today</span><span>'</span><span>s</span><span> </span><span>journey</span><span> </span><span>to</span><span> </span><span>Broadbeach</span><span> </span><span>town</span><span> </span><span>centre</span><span>: </span><span>used</span><span> </span><span>his</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><div><span><span>Purpose</span><span> </span><span>of</span><span> </span><span>today</span><span>'</span><span>s</span><span> </span><span>trip</span><span>:</span></span></div><ul><li><span><span>has</span><span> </span><span>visited</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>looking</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>new</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>collecting</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>after</span><span> </span><span>repair</span><span>)</span></span></li></ul></div><div><span><span>Preferred</span><span> </span><span>day</span><span> </span><span>for</span><span> </span><span>shopping</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><strong><span><span>Opinions</span><span> </span><span>about</span><span> </span><span>shopping</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>town</span><span> </span><span>centre</span></span></strong><ul><li><span><span>Finds</span><span> </span><span>the</span><span> </span><span>service</span><span> </span><span>in</span><span> </span><span>shops</span><span> </span><span>is</span><span> </span><span>excellent</span></span></li><li><span><span>Thinks</span><span> </span><span>there</span><span> </span><span>are</span><span> </span><span>too</span><span> </span><span>many</span><span> </span><span>places</span><span> </span><span>selling</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Would</span><span> </span><span>like</span><span> </span><span>more</span><span> </span><span>places</span><span> </span><span>to</span><span> </span><span>buy</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><strong><span><span>Opinions</span><span> </span><span>about</span><span> </span><span>new</span><span> </span><span>out-of-town</span><span> </span><span>Shopping</span><span> </span><span>Centre</span></span></strong><ul><li><span><span>Likes</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>best</span></span></li><li><span><span>Believes</span><span> </span><span>the</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>unnecessary</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's LEIGH."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Well, normally I catch the bus, but I'm on my motorbike today because I'm going to work later."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Well, I've just been to the hairdresser."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Thanks a lot, and now I'm on my way to buy a suit that I can wear to the interview."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Yeah, well, I've got to go and pick up my laptop."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "If I'm free on a Monday, that's when I choose to come into town."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "For example, there are a lot of new coffee shops now."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "No, there are too many of them."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Well I think we have enough clothing shops, but there's only one place that sells books at the moment."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "It'd be nice to have a choice, you know?"
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "The glass roof is certainly impressive, but my favorite thing is the plants they've put around the building."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "I can't see any advantage in having it there, because the one in town is actually bigger."
+    }
+  ]
 }

@@ -2257,5 +2257,67 @@
       369.06
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>CHILDREN</span><span>'</span><span>S</span><span> </span><span>ART</span><span> </span><span>AND</span><span> </span><span>CRAFT</span><span> </span><span>WORKSHOPS</span></span></div><div><div><ul><li><span><em> (Example) </em><span><span>Workshops</span><span> </span><span>organised</span><span> </span><span>every</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Saturday\" type=\"text\" value=\"\"></span></span></span></li><li><span><span>Adults</span><span> </span><span>must</span><span> </span><span>accompany</span><span> </span><span>children</span><span> </span><span>under</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Cost</span><span>: £</span><span>2</span><span>.</span><span>50</span></span></li><li><span><span>Workshops</span><span> </span><span>held</span><span> </span><span>in</span><span>: </span><span>Winter</span><span> </span><span>House</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Street</span></span></li><li><span><span>Security</span><span> </span><span>device</span><span>: </span><span>must</span><span> </span><span>push</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>to</span><span> </span><span>open</span><span> </span><span>door</span></span></li><li><span><span>Should</span><span> </span><span>leave</span><span> </span><span>car</span><span> </span><span>behind</span><span> </span><span>the</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>Book</span><span> </span><span>workshops</span><span> </span><span>by</span><span> </span><span>phoning</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>on</span><span> </span><span>200765</span><span>)</span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN TWO WORDS</strong> for each answer.</p></div><div><table><caption><div><span><span>Next</span><span> </span><span>two</span><span> </span><span>workshops</span></span></div></caption><tbody><tr><th><span><span>Date</span></span></th><th><span><span>Workshop</span><span> </span><span>title</span></span></th><th><span><span>Children</span><span> </span><span>advised</span><span> </span><span>to</span><span> </span><span>wear</span><span>:</span></span></th><th><span><span>Please</span><span> </span><span>bring</span><span> (</span><span>if</span><span> </span><span>possible</span><span>):</span></span></th></tr><tr><td><span><span>16</span><span>/</span><span>11</span></span></td><td><span><span>'</span><span>Building</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>'</span></span></td><td><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></td><td><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></td></tr><tr><td><span><span>23</span><span>/</span><span>11</span></span></td><td><span><span>'</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>'</span></span></td><td><span><span>(</span><span>Nothing</span><span> </span><span>special</span><span>)</span></span></td><td><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></td></tr></tbody></table></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>CHILDREN</span><span>'</span><span>S</span><span> </span><span>ART</span><span> </span><span>AND</span><span> </span><span>CRAFT</span><span> </span><span>WORKSHOPS</span></span></div><div><div><ul><li><span><em> (Example) </em><span><span>Workshops</span><span> </span><span>organised</span><span> </span><span>every</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Saturday\" type=\"text\" value=\"\"></span></span></span></li><li><span><span>Adults</span><span> </span><span>must</span><span> </span><span>accompany</span><span> </span><span>children</span><span> </span><span>under</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Cost</span><span>: £</span><span>2</span><span>.</span><span>50</span></span></li><li><span><span>Workshops</span><span> </span><span>held</span><span> </span><span>in</span><span>: </span><span>Winter</span><span> </span><span>House</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Street</span></span></li><li><span><span>Security</span><span> </span><span>device</span><span>: </span><span>must</span><span> </span><span>push</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>to</span><span> </span><span>open</span><span> </span><span>door</span></span></li><li><span><span>Should</span><span> </span><span>leave</span><span> </span><span>car</span><span> </span><span>behind</span><span> </span><span>the</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>Book</span><span> </span><span>workshops</span><span> </span><span>by</span><span> </span><span>phoning</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>on</span><span> </span><span>200765</span><span>)</span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN TWO WORDS</strong> for each answer.</p></div><div><table><caption><div><span><span>Next</span><span> </span><span>two</span><span> </span><span>workshops</span></span></div></caption><tbody><tr><th><span><span>Date</span></span></th><th><span><span>Workshop</span><span> </span><span>title</span></span></th><th><span><span>Children</span><span> </span><span>advised</span><span> </span><span>to</span><span> </span><span>wear</span><span>:</span></span></th><th><span><span>Please</span><span> </span><span>bring</span><span> (</span><span>if</span><span> </span><span>possible</span><span>):</span></span></th></tr><tr><td><span><span>16</span><span>/</span><span>11</span></span></td><td><span><span>'</span><span>Building</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>'</span></span></td><td><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></td><td><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></td></tr><tr><td><span><span>23</span><span>/</span><span>11</span></span></td><td><span><span>'</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>'</span></span></td><td><span><span>(</span><span>Nothing</span><span> </span><span>special</span><span>)</span></span></td><td><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></td></tr></tbody></table></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Well, all ages from 5 upwards are welcome, though we do ask that children below 8 years of age are accompanied by an adult."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "And that's in Tamer Street."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "And I do need to tell you that there's a security entrance, so you need to press the green button for someone to let you in."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Your best bet is to leave your car at the back of the library, on a Saturday morning, there are plenty of spaces there."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Yes, and I must tell you, you really should book by calling the education department here."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "On Saturday the 16th, there's Building Castles."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "This involves quite a bit of glue, so just make sure the kids are in old clothes."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Exactly, and if possible, could you bring along bottle tops which the children might be able to use in the models, you know as decoration?"
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "On that day, it's what we call Undersea Worlds."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "But if you could search out some silver paper to bring along to use in the sessions, you know, it's shiny, it looks like water, that would be great."
+    }
+  ]
 }

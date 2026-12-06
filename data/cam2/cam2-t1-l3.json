@@ -2029,5 +2029,67 @@
       259.17
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 21-25</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><table><tbody><tr><th><span></span></th><th><span><span>TIM</span></span></th><th><span><span>JANE</span></span></th></tr><tr><td><span><span>Day</span><span> </span><span>of</span><span> </span><span>arrival</span></span></td><td><span><span>Sunday</span></span></td><td><span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span></span></td></tr><tr><td><span><span>Subject</span></span></td><td><span><span>History</span></span></td><td><span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span></span></td></tr><tr><td><span><span>Number</span><span> </span><span>of</span><span> </span><span>books</span><span> </span><span>to</span><span> </span><span>read</span></span></td><td><span><span><span><span>23</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q23\"></span></span></td><td><span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span></span></td></tr><tr><td><span><span>Day</span><span> </span><span>of</span><span> </span><span>first</span><span> </span><span>lecture</span></span></td><td><span><span>Tuesday</span></span></td><td><span><span><span><span>25</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q25\"></span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 26-30</strong></div><div><div><p>Answer the questions below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>Jane</span><span>'</span><span>s</span><span> </span><span>study</span><span> </span><span>strategy</span><span> </span><span>in</span><span> </span><span>lectures</span><span>?</span></span></div><div><span><span><span><span>26</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q26\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>Tim</span><span>'</span><span>s</span><span> </span><span>study</span><span> </span><span>strategy</span><span> </span><span>for</span><span> </span><span>reading</span><span>?</span></span></div><div><span><span><span><span>27</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q27\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>subject</span><span> </span><span>of</span><span> </span><span>Tim</span><span>'</span><span>s</span><span> </span><span>first</span><span> </span><span>lecture</span><span>?</span></span></div><div><span><span><span><span>28</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q28\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>title</span><span> </span><span>of</span><span> </span><span>Tim</span><span>'</span><span>s</span><span> </span><span>first</span><span> </span><span>essay</span><span>?</span></span></div><div><span><span><span><span>29</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q29\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>subject</span><span> </span><span>of</span><span> </span><span>Jane</span><span>'</span><span>s</span><span> </span><span>first</span><span> </span><span>essay</span><span>?</span></span></div><div><span><span><span><span>30</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q30\"></span></span></div></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 21-25</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><table><tbody><tr><th><span></span></th><th><span><span>TIM</span></span></th><th><span><span>JANE</span></span></th></tr><tr><td><span><span>Day</span><span> </span><span>of</span><span> </span><span>arrival</span></span></td><td><span><span>Sunday</span></span></td><td><span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span></span></td></tr><tr><td><span><span>Subject</span></span></td><td><span><span>History</span></span></td><td><span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span></span></td></tr><tr><td><span><span>Number</span><span> </span><span>of</span><span> </span><span>books</span><span> </span><span>to</span><span> </span><span>read</span></span></td><td><span><span><span><span>23</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q23\"></span></span></td><td><span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span></span></td></tr><tr><td><span><span>Day</span><span> </span><span>of</span><span> </span><span>first</span><span> </span><span>lecture</span></span></td><td><span><span>Tuesday</span></span></td><td><span><span><span><span>25</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q25\"></span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 26-30</strong></div><div><div><p>Answer the questions below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>Jane</span><span>'</span><span>s</span><span> </span><span>study</span><span> </span><span>strategy</span><span> </span><span>in</span><span> </span><span>lectures</span><span>?</span></span></div><div><span><span><span><span>26</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q26\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>Tim</span><span>'</span><span>s</span><span> </span><span>study</span><span> </span><span>strategy</span><span> </span><span>for</span><span> </span><span>reading</span><span>?</span></span></div><div><span><span><span><span>27</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q27\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>subject</span><span> </span><span>of</span><span> </span><span>Tim</span><span>'</span><span>s</span><span> </span><span>first</span><span> </span><span>lecture</span><span>?</span></span></div><div><span><span><span><span>28</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q28\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>title</span><span> </span><span>of</span><span> </span><span>Tim</span><span>'</span><span>s</span><span> </span><span>first</span><span> </span><span>essay</span><span>?</span></span></div><div><span><span><span><span>29</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q29\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>subject</span><span> </span><span>of</span><span> </span><span>Jane</span><span>'</span><span>s</span><span> </span><span>first</span><span> </span><span>essay</span><span>?</span></span></div><div><span><span><span><span>30</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q30\"></span></span></div></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q21"
+      ],
+      "text": "Uh. Sorry, Friday, not Saturday."
+    },
+    {
+      "q": [
+        "Q22"
+      ],
+      "text": "Oh, and you're doing biology, if I remember correctly."
+    },
+    {
+      "q": [
+        "Q23"
+      ],
+      "text": "Well, I counted 57, I could hardly believe it."
+    },
+    {
+      "q": [
+        "Q24"
+      ],
+      "text": "There are 43. I don't know how I'm gonna get through them all."
+    },
+    {
+      "q": [
+        "Q25"
+      ],
+      "text": "The day after, it's my busiest day."
+    },
+    {
+      "q": [
+        "Q26"
+      ],
+      "text": "Well, I'm going to use a cassette recorder and record them all."
+    },
+    {
+      "q": [
+        "Q27"
+      ],
+      "text": "My approach is to skim the book first to see what's important and what isn't."
+    },
+    {
+      "q": [
+        "Q28"
+      ],
+      "text": "Oh, it's a lecture on the French Revolution."
+    },
+    {
+      "q": [
+        "Q29"
+      ],
+      "text": "He's given us the title, \"Why study history?\""
+    },
+    {
+      "q": [
+        "Q30"
+      ],
+      "text": "Yes, I've got to write about animal language."
+    }
+  ]
 }

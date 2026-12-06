@@ -2586,5 +2586,67 @@
       437.86
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>PUBLIC</span><span> </span><span>LIBRARY</span></span></div><div><div><span><em> (Example) </em><span><span>The</span><span> </span><span>library</span><span> </span><span>re-opened</span><span> </span><span>last</span><span><input disabled=\"disabled\" placeholder=\"month\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>The</span><span> </span><span>library</span><span> </span><span>now</span><span> </span><span>has</span></span></strong><ul><li><span><span>a</span><span> </span><span>seating</span><span> </span><span>area</span><span> </span><span>with</span><span> </span><span>magazines</span></span></li><li><span><span>an</span><span> </span><span>expanded</span><span> </span><span>section</span><span> </span><span>for</span><span> </span><span>books</span><span> </span><span>on</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>a</span><span> </span><span>new</span><span> </span><span>section</span><span> </span><span>on</span><span> </span><span>local</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>a</span><span> </span><span>community</span><span> </span><span>room</span><span> </span><span>for</span><span> </span><span>meetings</span><span> (</span><span>also</span><span> </span><span>possible</span><span> </span><span>to</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>there</span><span>)</span></span></li><li><span><span>a</span><span> </span><span>new</span><span> </span><span>section</span><span> </span><span>of</span><span> </span><span>books</span><span> </span><span>for</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li></ul></div><div><strong><span><span>For</span><span> </span><span>younger</span><span> </span><span>children</span></span></strong><ul><li><span><span>the</span><span> </span><span>next</span><span> </span><span>Science</span><span> </span><span>Club</span><span> </span><span>meeting</span><span>: </span><span>experiments</span><span> </span><span>using</span><span> </span><span>things</span><span> </span><span>from</span><span> </span><span>your</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Reading</span><span> </span><span>Challenge</span><span>: </span><span>read</span><span> </span><span>six</span><span> </span><span>books</span><span> </span><span>during</span><span> </span><span>the</span><span> </span><span>holidays</span></span></li></ul></div><div><strong><span><span>For</span><span> </span><span>adults</span></span></strong><ul><li><span><span>this</span><span> </span><span>Friday</span><span>: </span><span>a</span><span> </span><span>local</span><span> </span><span>author</span><span> </span><span>talks</span><span> </span><span>about</span><span> </span><span>a</span><span> </span><span>novel</span><span> </span><span>based</span><span> </span><span>on</span><span> </span><span>a</span><span> </span><span>real</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>IT</span><span> </span><span>support</span><span> </span><span>is</span><span> </span><span>available</span><span> </span><span>on</span><span> </span><span>Tuesdays</span><span> - </span><span>no</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>is</span><span> </span><span>necessary</span></span></li><li><span><span>free</span><span> </span><span>check</span><span> </span><span>of</span><span> </span><span>blood</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>and</span><span> </span><span>cholesterol</span><span> </span><span>levels</span><span> (</span><span>over</span><span> </span><span>60s</span><span> </span><span>only</span><span>)</span></span></li></ul></div><div><strong><span><span>Other</span><span> </span><span>information</span></span></strong><ul><li><span><span>the</span><span> </span><span>library</span><span> </span><span>shop</span><span> </span><span>sells</span><span> </span><span>wall-charts</span><span>, </span><span>cards</span><span> </span><span>and</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>evenings</span><span> </span><span>and</span><span> </span><span>weekends</span><span>: </span><span>free</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>available</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>PUBLIC</span><span> </span><span>LIBRARY</span></span></div><div><div><span><em> (Example) </em><span><span>The</span><span> </span><span>library</span><span> </span><span>re-opened</span><span> </span><span>last</span><span><input disabled=\"disabled\" placeholder=\"month\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>The</span><span> </span><span>library</span><span> </span><span>now</span><span> </span><span>has</span></span></strong><ul><li><span><span>a</span><span> </span><span>seating</span><span> </span><span>area</span><span> </span><span>with</span><span> </span><span>magazines</span></span></li><li><span><span>an</span><span> </span><span>expanded</span><span> </span><span>section</span><span> </span><span>for</span><span> </span><span>books</span><span> </span><span>on</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>a</span><span> </span><span>new</span><span> </span><span>section</span><span> </span><span>on</span><span> </span><span>local</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>a</span><span> </span><span>community</span><span> </span><span>room</span><span> </span><span>for</span><span> </span><span>meetings</span><span> (</span><span>also</span><span> </span><span>possible</span><span> </span><span>to</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>there</span><span>)</span></span></li><li><span><span>a</span><span> </span><span>new</span><span> </span><span>section</span><span> </span><span>of</span><span> </span><span>books</span><span> </span><span>for</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li></ul></div><div><strong><span><span>For</span><span> </span><span>younger</span><span> </span><span>children</span></span></strong><ul><li><span><span>the</span><span> </span><span>next</span><span> </span><span>Science</span><span> </span><span>Club</span><span> </span><span>meeting</span><span>: </span><span>experiments</span><span> </span><span>using</span><span> </span><span>things</span><span> </span><span>from</span><span> </span><span>your</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Reading</span><span> </span><span>Challenge</span><span>: </span><span>read</span><span> </span><span>six</span><span> </span><span>books</span><span> </span><span>during</span><span> </span><span>the</span><span> </span><span>holidays</span></span></li></ul></div><div><strong><span><span>For</span><span> </span><span>adults</span></span></strong><ul><li><span><span>this</span><span> </span><span>Friday</span><span>: </span><span>a</span><span> </span><span>local</span><span> </span><span>author</span><span> </span><span>talks</span><span> </span><span>about</span><span> </span><span>a</span><span> </span><span>novel</span><span> </span><span>based</span><span> </span><span>on</span><span> </span><span>a</span><span> </span><span>real</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>IT</span><span> </span><span>support</span><span> </span><span>is</span><span> </span><span>available</span><span> </span><span>on</span><span> </span><span>Tuesdays</span><span> - </span><span>no</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>is</span><span> </span><span>necessary</span></span></li><li><span><span>free</span><span> </span><span>check</span><span> </span><span>of</span><span> </span><span>blood</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>and</span><span> </span><span>cholesterol</span><span> </span><span>levels</span><span> (</span><span>over</span><span> </span><span>60s</span><span> </span><span>only</span><span>)</span></span></li></ul></div><div><strong><span><span>Other</span><span> </span><span>information</span></span></strong><ul><li><span><span>the</span><span> </span><span>library</span><span> </span><span>shop</span><span> </span><span>sells</span><span> </span><span>wall-charts</span><span>, </span><span>cards</span><span> </span><span>and</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>evenings</span><span> </span><span>and</span><span> </span><span>weekends</span><span>: </span><span>free</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>available</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Well, we've got a much larger section of the library devoted to travel books now."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Yes, actually we've now got a new section with materials on the history of the town and surrounding region."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "It can be hired out for meetings, but at other times, people can use it to study."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "We've introduced a special section of fiction written specially for teenagers, but they might be a bit young for that."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "At the next meeting, they're going to be doing experiments with stuff that everyone has in the kitchen."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "It's called 'Catch the Mouse', and she based the story on a crime that actually took place here years ago."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "It's on Tuesday mornings, they don't need to make an appointment or anything."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "The hospital arranges for someone to come along and measure the level of sugar in your blood, and they check cholesterol levels at the same time."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Well, we do have a little shop with things like wall charts and greetings cards, and also stamps, so you can post the card straight away, which is really useful."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Yes, and it's free in the evening and at weekends."
+    }
+  ]
 }

@@ -2708,5 +2708,67 @@
       408.89
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-7</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Enquiry</span><span> </span><span>about</span><span> </span><span>booking</span><span> </span><span>hotel</span><span> </span><span>room</span><span> </span><span>for</span><span> </span><span>event</span></span></div><div><div><span><em> (Example) </em><span><span>Andrew</span><span> </span><span>is</span><span> </span><span>the</span><span><input disabled=\"disabled\" placeholder=\"Events\" type=\"text\" value=\"\"></span><span>Manager</span></span></span></div><div><strong><span><span>Rooms</span></span></strong><ul><li><div><span><span>Adelphi</span><span> </span><span>Room</span></span></div><ul><li><span><span>number</span><span> </span><span>of</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>can</span><span> </span><span>sit</span><span> </span><span>down</span><span> </span><span>to</span><span> </span><span>eat</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>has</span><span> </span><span>a</span><span> </span><span>gallery</span><span> </span><span>suitable</span><span> </span><span>for</span><span> </span><span>musicians</span></span></li><li><span><span>can</span><span> </span><span>go</span><span> </span><span>out</span><span> </span><span>and</span><span> </span><span>see</span><span> </span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>in</span><span> </span><span>pots</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>terrace</span></span></li><li><span><span>terrace</span><span> </span><span>has</span><span> </span><span>a</span><span> </span><span>view</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>group</span><span> </span><span>of</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></li><li><div><span><span>Carlton</span><span> </span><span>Room</span></span></div><ul><li><span><span>number</span><span> </span><span>of</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>can</span><span> </span><span>sit</span><span> </span><span>down</span><span> </span><span>to</span><span> </span><span>eat</span><span>: </span><span>110</span></span></li><li><span><span>has</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>view</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>lake</span></span></li></ul></li></ul></div><div><strong><span><span>Options</span></span></strong><ul><li><div><span><span>Master</span><span> </span><span>of</span><span> </span><span>Ceremonies</span><span>:</span></span></div><ul><li><span><span>can</span><span> </span><span>give</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>while</span><span> </span><span>people</span><span> </span><span>are</span><span> </span><span>eating</span></span></li><li><span><span>will</span><span> </span><span>provide</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>if</span><span> </span><span>there</span><span> </span><span>are</span><span> </span><span>any</span><span> </span><span>problems</span></span></li></ul></li><li><div><span><span>Accommodation</span><span>:</span></span></div><ul><li><span><span>in</span><span> </span><span>hotel</span><span> </span><span>rooms</span><span> </span><span>or</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li></ul></li></ul></div></div></div></div></div></div><div><div><strong>Questions 8-10</strong></div><div><div><p>What is said about using each of the following hotel facilities?</p><p>Choose the correct letter, <strong>A-C</strong>, next to Questions 8-10.</p></div><div><div><div><span><span>Availability</span></span></div><ul><li><span>A.</span><span><span>included</span><span> </span><span>in</span><span> </span><span>cost</span><span> </span><span>of</span><span> </span><span>hiring</span><span> </span><span>room</span></span></li><li><span>B.</span><span><span>available</span><span> </span><span>at</span><span> </span><span>extra</span><span> </span><span>charge</span></span></li><li><span>C.</span><span><span>not</span><span> </span><span>available</span></span></li></ul></div><div><div><span><span>Hotel</span><span> </span><span>facilities</span></span></div><div><span><span>8</span></span><span><span>outdoor</span><span> </span><span>swimming</span><span> </span><span>pool</span><span><button type=\"button\"><span><span>8</span></span></button></span></span></div><div><span><span>9</span></span><span><span>gym</span><span><button type=\"button\"><span><span>9</span></span></button></span></span></div><div><span><span>10</span></span><span><span>tennis</span><span> </span><span>courts</span><span><button type=\"button\"><span><span>10</span></span></button></span></span></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-7</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Enquiry</span><span> </span><span>about</span><span> </span><span>booking</span><span> </span><span>hotel</span><span> </span><span>room</span><span> </span><span>for</span><span> </span><span>event</span></span></div><div><div><span><em> (Example) </em><span><span>Andrew</span><span> </span><span>is</span><span> </span><span>the</span><span><input disabled=\"disabled\" placeholder=\"Events\" type=\"text\" value=\"\"></span><span>Manager</span></span></span></div><div><strong><span><span>Rooms</span></span></strong><ul><li><div><span><span>Adelphi</span><span> </span><span>Room</span></span></div><ul><li><span><span>number</span><span> </span><span>of</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>can</span><span> </span><span>sit</span><span> </span><span>down</span><span> </span><span>to</span><span> </span><span>eat</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>has</span><span> </span><span>a</span><span> </span><span>gallery</span><span> </span><span>suitable</span><span> </span><span>for</span><span> </span><span>musicians</span></span></li><li><span><span>can</span><span> </span><span>go</span><span> </span><span>out</span><span> </span><span>and</span><span> </span><span>see</span><span> </span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>in</span><span> </span><span>pots</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>terrace</span></span></li><li><span><span>terrace</span><span> </span><span>has</span><span> </span><span>a</span><span> </span><span>view</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>group</span><span> </span><span>of</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></li><li><div><span><span>Carlton</span><span> </span><span>Room</span></span></div><ul><li><span><span>number</span><span> </span><span>of</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>can</span><span> </span><span>sit</span><span> </span><span>down</span><span> </span><span>to</span><span> </span><span>eat</span><span>: </span><span>110</span></span></li><li><span><span>has</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>view</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>lake</span></span></li></ul></li></ul></div><div><strong><span><span>Options</span></span></strong><ul><li><div><span><span>Master</span><span> </span><span>of</span><span> </span><span>Ceremonies</span><span>:</span></span></div><ul><li><span><span>can</span><span> </span><span>give</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>while</span><span> </span><span>people</span><span> </span><span>are</span><span> </span><span>eating</span></span></li><li><span><span>will</span><span> </span><span>provide</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>if</span><span> </span><span>there</span><span> </span><span>are</span><span> </span><span>any</span><span> </span><span>problems</span></span></li></ul></li><li><div><span><span>Accommodation</span><span>:</span></span></div><ul><li><span><span>in</span><span> </span><span>hotel</span><span> </span><span>rooms</span><span> </span><span>or</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li></ul></li></ul></div></div></div></div></div></div><div><div><strong>Questions 8-10</strong></div><div><div><p>What is said about using each of the following hotel facilities?</p><p>Choose the correct letter, <strong>A-C</strong>, next to Questions 8-10.</p></div><div><div><div><span><span>Availability</span></span></div><ul><li><span>A.</span><span><span>included</span><span> </span><span>in</span><span> </span><span>cost</span><span> </span><span>of</span><span> </span><span>hiring</span><span> </span><span>room</span></span></li><li><span>B.</span><span><span>available</span><span> </span><span>at</span><span> </span><span>extra</span><span> </span><span>charge</span></span></li><li><span>C.</span><span><span>not</span><span> </span><span>available</span></span></li></ul></div><div><div><span><span>Hotel</span><span> </span><span>facilities</span></span></div><div><span><span>8</span></span><span><span>outdoor</span><span> </span><span>swimming</span><span> </span><span>pool</span><span><button type=\"button\"><span><span>8</span></span></button></span></span></div><div><span><span>9</span></span><span><span>gym</span><span><button type=\"button\"><span><span>9</span></span></button></span></span></div><div><span><span>10</span></span><span><span>tennis</span><span> </span><span>courts</span><span><button type=\"button\"><span><span>10</span></span></button></span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "One is the Adelphi room, that can seat 85 or hold over 100 if people are standing for a buffet."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "This has a beautiful display of pots of roses at that time of the year."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "From the terrace, you can see the area of trees within the grounds of the hotel."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "It can hold up to 110 people, and it has the advantage of a stage, which is useful if you have any entertainment."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "I suppose they make a speech during the meal, if we need one, do they?"
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Many guests are glad to have someone who can make themselves heard above the chatter, and they're also your support."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "But do you also have any other accommodation, like cabins, for example?"
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Normally you'd be able to use it, but it'll be closed throughout September for refurbishment, I'm afraid."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "The gym will be available though, at no extra charge."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "And the tennis courts but there is a small additional payment for those."
+    }
+  ]
 }

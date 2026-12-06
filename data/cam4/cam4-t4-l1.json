@@ -2854,5 +2854,67 @@
       431.99
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>GOODBYE</span><span> </span><span>PARTY</span><span> </span><span>FOR</span><span> </span><span>JOHN</span></span></div><div><div><span><em> (Example) </em><span><span>Date</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"22nd December\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Venue</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><strong><span><span>Invitations</span><span> (</span><span>Tony</span><span>)</span></span></strong><ul><li><strong><span><span>Who</span><span> </span><span>to</span><span> </span><span>invite</span><span>:</span></span></strong><ul><li><span><span>John</span><span> </span><span>and</span><span> </span><span>his</span><span> </span><span>wife</span></span></li><li><span><span>Director</span></span></li><li><span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>all</span><span> </span><span>the</span><span> </span><span>teachers</span></span></li><li><span><span>all</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></li><li><strong><span><span>Date</span><span> </span><span>for</span><span> </span><span>sending</span><span> </span><span>invitations</span><span>:</span></span></strong><ul><li><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li></ul></li></ul></div><div><strong><span><span>Present</span><span> (</span><span>Lisa</span><span>)</span></span></strong><ul><li><span><span>Collect</span><span> </span><span>money</span><span> </span><span>during</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Suggested</span><span> </span><span>amount</span><span> </span><span>per</span><span> </span><span>person</span><span>: $</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><div><span><span>Check</span><span> </span><span>prices</span><span> </span><span>for</span><span>:</span></span></div><ul><li><span><span>CD</span><span> </span><span>players</span></span></li><li><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>coffee</span><span> </span><span>maker</span></span></li></ul></li></ul></div><div><strong><span><span>Ask</span><span> </span><span>guests</span><span> </span><span>to</span><span> </span><span>bring</span><span>:</span></span></strong><ul><li><span><span>snacks</span></span></li><li><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></div><div><span><span>Ask</span><span> </span><span>student</span><span> </span><span>representative</span><span> </span><span>to</span><span> </span><span>prepare</span><span> </span><span>a</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>GOODBYE</span><span> </span><span>PARTY</span><span> </span><span>FOR</span><span> </span><span>JOHN</span></span></div><div><div><span><em> (Example) </em><span><span>Date</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"22nd December\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Venue</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><strong><span><span>Invitations</span><span> (</span><span>Tony</span><span>)</span></span></strong><ul><li><strong><span><span>Who</span><span> </span><span>to</span><span> </span><span>invite</span><span>:</span></span></strong><ul><li><span><span>John</span><span> </span><span>and</span><span> </span><span>his</span><span> </span><span>wife</span></span></li><li><span><span>Director</span></span></li><li><span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>all</span><span> </span><span>the</span><span> </span><span>teachers</span></span></li><li><span><span>all</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></li><li><strong><span><span>Date</span><span> </span><span>for</span><span> </span><span>sending</span><span> </span><span>invitations</span><span>:</span></span></strong><ul><li><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li></ul></li></ul></div><div><strong><span><span>Present</span><span> (</span><span>Lisa</span><span>)</span></span></strong><ul><li><span><span>Collect</span><span> </span><span>money</span><span> </span><span>during</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Suggested</span><span> </span><span>amount</span><span> </span><span>per</span><span> </span><span>person</span><span>: $</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><div><span><span>Check</span><span> </span><span>prices</span><span> </span><span>for</span><span>:</span></span></div><ul><li><span><span>CD</span><span> </span><span>players</span></span></li><li><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>coffee</span><span> </span><span>maker</span></span></li></ul></li></ul></div><div><strong><span><span>Ask</span><span> </span><span>guests</span><span> </span><span>to</span><span> </span><span>bring</span><span>:</span></span></strong><ul><li><span><span>snacks</span></span></li><li><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></div><div><span><span>Ask</span><span> </span><span>student</span><span> </span><span>representative</span><span> </span><span>to</span><span> </span><span>prepare</span><span> </span><span>a</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "And I've been looking at the college dining room."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "The office staff."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "And all the teachers and all the students."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Hmm. 10th."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Yeah, coffee breaks always the best time, cause people have got their money handy."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "We suggested $6 last time."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "And also I thought maybe you know a set of dictionaries."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Well, uh, oh, some music."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Uh. So we should ask the guests to bring photos."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Now the last thing is who shall we ask to do the speech?"
+    }
+  ]
 }

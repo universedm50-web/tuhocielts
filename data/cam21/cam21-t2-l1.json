@@ -2438,5 +2438,91 @@
       400.8
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>One-day</span><span> </span><span>classes</span><span> </span><span>at</span><span> </span><span>Steynford</span><span> </span><span>College</span></span></div></caption><tbody><tr><th><span><span>Course</span></span></th><th><span><span>Date</span></span></th><th><span><span>Cost</span></span></th><th><span><span>Notes</span></span></th></tr><tr><td><span><span>Vietnamese</span><span> </span><span>food</span></span></td><td><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></td><td><span><span>£</span><span>59</span></span></td><td><ul><li><span><span>It</span><span> </span><span>provides</span><span> </span><span>information</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>use</span><span> </span><span>of</span><span> </span><span>herbs</span><span>.</span></span></li><li><span><span>There</span><span> </span><span>are</span><span> </span><span>no</span><span> </span><span>places</span><span> </span><span>at</span><span> </span><span>present</span><span>.</span></span></li></ul></td></tr><tr><td><span><span>Bread</span><span> </span><span>making</span></span></td><td><span><span>20</span><span> </span><span>March</span></span></td><td><span><span>£</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></td><td><ul><li><span><span>There</span><span> </span><span>is</span><span> </span><span>also</span><span> </span><span>an</span><span> </span><span>extra</span><span> </span><span>charge</span><span> </span><span>for</span><span> </span><span>ingredients</span><span>.</span></span></li><li><span><span>Participants</span><span> </span><span>make</span><span> </span><span>white</span><span> </span><span>bread</span><span>, </span><span>sourdough</span><span> </span><span>and</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>.</span></span></li></ul></td></tr><tr><td><span><span>Face</span><span> </span><span>massage</span></span></td><td><span><span>23</span><span> </span><span>February</span></span></td><td><span><span>£</span><span>35</span></span></td><td><ul><li><span><span>The</span><span> </span><span>teacher</span><span> </span><span>trained</span><span> </span><span>in</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>.</span></span></li><li><span><span>Bring</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>.</span></span></li></ul></td></tr><tr><td><span><span>Candle</span><span> </span><span>making</span></span></td><td><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td><td><span><span>£</span><span>52</span></span></td><td><ul><li><span><span>Only</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>ingredients</span><span> </span><span>are</span><span> </span><span>used</span><span>.</span></span></li><li><span><span>The</span><span> </span><span>candles</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>used</span><span> </span><span>as</span><span> </span><span>presents</span><span>.</span></span></li></ul></td></tr><tr><td><span><span>Silk</span><span> </span><span>painting</span></span></td><td><span><span>18</span><span> </span><span>May</span></span></td><td><span><span>£</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></td><td><span><span>Bring</span><span> </span><span>an</span><span> </span><span>apron</span><span> </span><span>or</span><span> </span><span>old</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>.</span></span></td></tr><tr><td><span><span>DIY</span><span> </span><span>for</span><span> </span><span>beginners</span></span></td><td><span><span>24</span><span> </span><span>February</span></span></td><td><span><span>£</span><span>125</span></span></td><td><div><span><span>Learn</span><span> </span><span>how</span><span> </span><span>to</span></span></div><ul><li><span><span>use</span><span> </span><span>a</span><span> </span><span>drill</span><span>, </span><span>saw</span><span> </span><span>and</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>.</span></span></li><li><span><span>put</span><span> </span><span>up</span><span> </span><span>a</span><span> </span><span>shelf</span><span>.</span></span></li></ul></td></tr></tbody></table></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>One-day</span><span> </span><span>classes</span><span> </span><span>at</span><span> </span><span>Steynford</span><span> </span><span>College</span></span></div></caption><tbody><tr><th><span><span>Course</span></span></th><th><span><span>Date</span></span></th><th><span><span>Cost</span></span></th><th><span><span>Notes</span></span></th></tr><tr><td><span><span>Vietnamese</span><span> </span><span>food</span></span></td><td><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></td><td><span><span>£</span><span>59</span></span></td><td><ul><li><span><span>It</span><span> </span><span>provides</span><span> </span><span>information</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>use</span><span> </span><span>of</span><span> </span><span>herbs</span><span>.</span></span></li><li><span><span>There</span><span> </span><span>are</span><span> </span><span>no</span><span> </span><span>places</span><span> </span><span>at</span><span> </span><span>present</span><span>.</span></span></li></ul></td></tr><tr><td><span><span>Bread</span><span> </span><span>making</span></span></td><td><span><span>20</span><span> </span><span>March</span></span></td><td><span><span>£</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></td><td><ul><li><span><span>There</span><span> </span><span>is</span><span> </span><span>also</span><span> </span><span>an</span><span> </span><span>extra</span><span> </span><span>charge</span><span> </span><span>for</span><span> </span><span>ingredients</span><span>.</span></span></li><li><span><span>Participants</span><span> </span><span>make</span><span> </span><span>white</span><span> </span><span>bread</span><span>, </span><span>sourdough</span><span> </span><span>and</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>.</span></span></li></ul></td></tr><tr><td><span><span>Face</span><span> </span><span>massage</span></span></td><td><span><span>23</span><span> </span><span>February</span></span></td><td><span><span>£</span><span>35</span></span></td><td><ul><li><span><span>The</span><span> </span><span>teacher</span><span> </span><span>trained</span><span> </span><span>in</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>.</span></span></li><li><span><span>Bring</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>.</span></span></li></ul></td></tr><tr><td><span><span>Candle</span><span> </span><span>making</span></span></td><td><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td><td><span><span>£</span><span>52</span></span></td><td><ul><li><span><span>Only</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>ingredients</span><span> </span><span>are</span><span> </span><span>used</span><span>.</span></span></li><li><span><span>The</span><span> </span><span>candles</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>used</span><span> </span><span>as</span><span> </span><span>presents</span><span>.</span></span></li></ul></td></tr><tr><td><span><span>Silk</span><span> </span><span>painting</span></span></td><td><span><span>18</span><span> </span><span>May</span></span></td><td><span><span>£</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></td><td><span><span>Bring</span><span> </span><span>an</span><span> </span><span>apron</span><span> </span><span>or</span><span> </span><span>old</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>.</span></span></td></tr><tr><td><span><span>DIY</span><span> </span><span>for</span><span> </span><span>beginners</span></span></td><td><span><span>24</span><span> </span><span>February</span></span></td><td><span><span>£</span><span>125</span></span></td><td><div><span><span>Learn</span><span> </span><span>how</span><span> </span><span>to</span></span></div><ul><li><span><span>use</span><span> </span><span>a</span><span> </span><span>drill</span><span>, </span><span>saw</span><span> </span><span>and</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>.</span></span></li><li><span><span>put</span><span> </span><span>up</span><span> </span><span>a</span><span> </span><span>shelf</span><span>.</span></span></li></ul></td></tr></tbody></table></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "I remember there was one on how to make Vietnamese food that sounded good."
+    },
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "I think that was on the 13th of January."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "I'm quite interested in the bread making class."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "The actual cost is £48, but then there's an extra charge as well as that for the ingredients."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "And they learn how to make pizza, which is apparently really good."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "uh, The type of massage done is a traditional technique used in India, and she actually did her training there."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "You practice it on yourself, so you have to take a mirror to the class, so you can see what you're doing."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "And I think there was a class in candle making."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "uh, Yes, it's on the 6th."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "I think one reason why people like it is because the candles are all made out of natural products."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Oh, by the way, have you heard about the class on silk painting?"
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "It's £67.50, which is really good value, I think."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Like an apron, if you've got one, or a shirt that you don't use anymore, because the dye can really stain your clothes."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Yeah, that would be really useful, and I even need to learn how to use a hammer."
+    }
+  ]
 }

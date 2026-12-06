@@ -2185,5 +2185,67 @@
       347.54
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Advice</span><span> </span><span>on</span><span> </span><span>surfing</span><span> </span><span>holidays</span></span></div><div><div><strong><span><span>Jack</span><span>'</span><span>s</span><span> </span><span>advice</span></span></strong><ul><li><span><span>Recommends</span><span> </span><span>surfing</span><span> </span><span>for</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>holidays</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>summer</span></span></li><li><span><span>Need</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>quite</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><strong><span><span>Irish</span><span> </span><span>surfing</span><span> </span><span>locations</span></span></strong><ul><li><div><span><span>County</span><span> </span><span>Clare</span></span></div><ul><li><span><span>Lahinch</span><span> </span><span>has</span><span> </span><span>some</span><span> </span><span>good</span><span> </span><span>quality</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>and</span><span> </span><span>surf</span><span> </span><span>schools</span></span></li><li><span><span>There</span><span> </span><span>are</span><span> </span><span>famous</span><span> </span><span>cliffs</span><span> </span><span>nearby</span></span></li></ul></li><li><div><span><span>County</span><span> </span><span>Mayo</span></span></div><ul><li><span><span>Good</span><span> </span><span>surf</span><span> </span><span>school</span><span> </span><span>at</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>beach</span></span></li><li><span><span>Surf</span><span> </span><span>camp</span><span> </span><span>lasts</span><span> </span><span>for</span><span> </span><span>one</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Can</span><span> </span><span>also</span><span> </span><span>explore</span><span> </span><span>the</span><span> </span><span>local</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>by</span><span> </span><span>kayak</span></span></li></ul></li></ul></div><div><strong><span><span>Weather</span></span></strong><ul><li><span><span>Best</span><span> </span><span>month</span><span> </span><span>to</span><span> </span><span>go</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Average</span><span> </span><span>temperature</span><span> </span><span>in</span><span> </span><span>summer</span><span>: </span><span>approx</span><span>.</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>degrees</span></span></li></ul></div><div><strong><span><span>Costs</span></span></strong><ul><li><div><span><span>Equipment</span></span></div><ul><li><span><span>Wetsuit</span><span> </span><span>and</span><span> </span><span>surfboard</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>euros</span><span> </span><span>per</span><span> </span><span>day</span></span></li><li><span><span>Also</span><span> </span><span>advisable</span><span> </span><span>to</span><span> </span><span>hire</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>for</span><span> </span><span>warmth</span></span></li></ul></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Advice</span><span> </span><span>on</span><span> </span><span>surfing</span><span> </span><span>holidays</span></span></div><div><div><strong><span><span>Jack</span><span>'</span><span>s</span><span> </span><span>advice</span></span></strong><ul><li><span><span>Recommends</span><span> </span><span>surfing</span><span> </span><span>for</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>holidays</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>summer</span></span></li><li><span><span>Need</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>quite</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><strong><span><span>Irish</span><span> </span><span>surfing</span><span> </span><span>locations</span></span></strong><ul><li><div><span><span>County</span><span> </span><span>Clare</span></span></div><ul><li><span><span>Lahinch</span><span> </span><span>has</span><span> </span><span>some</span><span> </span><span>good</span><span> </span><span>quality</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>and</span><span> </span><span>surf</span><span> </span><span>schools</span></span></li><li><span><span>There</span><span> </span><span>are</span><span> </span><span>famous</span><span> </span><span>cliffs</span><span> </span><span>nearby</span></span></li></ul></li><li><div><span><span>County</span><span> </span><span>Mayo</span></span></div><ul><li><span><span>Good</span><span> </span><span>surf</span><span> </span><span>school</span><span> </span><span>at</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>beach</span></span></li><li><span><span>Surf</span><span> </span><span>camp</span><span> </span><span>lasts</span><span> </span><span>for</span><span> </span><span>one</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Can</span><span> </span><span>also</span><span> </span><span>explore</span><span> </span><span>the</span><span> </span><span>local</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>by</span><span> </span><span>kayak</span></span></li></ul></li></ul></div><div><strong><span><span>Weather</span></span></strong><ul><li><span><span>Best</span><span> </span><span>month</span><span> </span><span>to</span><span> </span><span>go</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Average</span><span> </span><span>temperature</span><span> </span><span>in</span><span> </span><span>summer</span><span>: </span><span>approx</span><span>.</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>degrees</span></span></li></ul></div><div><strong><span><span>Costs</span></span></strong><ul><li><div><span><span>Equipment</span></span></div><ul><li><span><span>Wetsuit</span><span> </span><span>and</span><span> </span><span>surfboard</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>euros</span><span> </span><span>per</span><span> </span><span>day</span></span></li><li><span><span>Also</span><span> </span><span>advisable</span><span> </span><span>to</span><span> </span><span>hire</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>for</span><span> </span><span>warmth</span></span></li></ul></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "I think it's the kind of holiday all the family can enjoy together."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Yes, you'll certainly learn more quickly, and won't tire as easily."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Yes, some very nice ones."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "There's a good surf school at Carrowniskey beach."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "3 hours every day for a week."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "One thing we did while the kids were surfing was to rent some kayaks to have a look around the bay, which is nearby."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "September's my favorite month, because the water is warmer then."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "The average temperature is about 19 degrees, and it usually doesn't go above 25 degrees."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "You can expect to pay a daily rate of about €30 for the hire of a wetsuit and board, but you can save about €40 if you hire by the week."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "You'll all get too cold if you don't, and make sure you also get boots."
+    }
+  ]
 }

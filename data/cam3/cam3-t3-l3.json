@@ -1926,5 +1926,85 @@
       269.46
     ]
   ],
-  "questions_html": "<div><strong>Questions 21-30</strong></div><div><div><p>Complete the form below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>YOUNG</span><span> </span><span>ELECTRONIC</span><span> </span><span>ENGINEER</span><span> </span><span>COMPETITION</span></span></div></caption><tbody><tr><th><span><span>Name</span><span>(</span><span>s</span><span>) </span><span>of</span><span> </span><span>designer</span><span>(</span><span>s</span><span>):</span></span></th><td><ul><li><span><span>John</span><span> </span><span>Brown</span></span></li><li><span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span></span></li></ul></td></tr><tr><th><span><span>Age</span><span>:</span></span></th><td><span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span></span></td></tr><tr><th><span><span>Name</span><span> </span><span>of</span><span> </span><span>design</span><span>:</span></span></th><td><span><span><span><span>23</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q23\"></span></span></td></tr><tr><th><span><span>Dimensions</span><span> </span><span>of</span><span> </span><span>equipment</span><span>:</span></span></th><td><span><span>Width</span><span>:</span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span><span>cm</span><span> &amp; </span><span>Length</span><span>:</span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span><span>cm</span><span> &amp; </span><span>Depth</span><span>:</span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span><span>cm</span></span></td></tr><tr><th><span><span>Power</span><span>:</span></span></th><td><span><span>Battery</span></span></td></tr><tr><th><span><span>Special</span><span> </span><span>features</span><span>:</span></span></th><td><ul><li><span><span><span><span>25</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q25\"></span><span>for</span><span> </span><span>children</span></span></li><li><span><span><span><span>26</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q26\"></span></span></li><li><span><span>price</span><span> </span><span>is</span><span><span><span>27</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q27\"></span></span></li></ul></td></tr><tr><th><span><span>Cost</span><span>:</span></span></th><td><ul><li><span><span>parts</span><span> $</span><span>5</span></span></li><li><span><span><span><span>28</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q28\"></span><span>$</span><span>9</span><span>.</span><span>50</span></span></li></ul></td></tr><tr><th><span><span>Other</span><span> </span><span>comments</span><span>:</span></span></th><td><ul><li><span><span>need</span><span> </span><span>help</span><span> </span><span>to</span><span> </span><span>make</span><span><span><span>29</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q29\"></span></span></li><li><span><span>would</span><span> </span><span>like</span><span> </span><span>to</span><span> </span><span>develop</span><span> </span><span>range</span><span> </span><span>of</span><span> </span><span>sizes</span></span></li></ul></td></tr><tr><th><span><span>Send</span><span> </span><span>by</span><span>:</span></span></th><td><span><span><span><span>30</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q30\"></span></span></td></tr></tbody></table></div></div>"
+  "questions_html": "<div><strong>Questions 21-30</strong></div><div><div><p>Complete the form below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>YOUNG</span><span> </span><span>ELECTRONIC</span><span> </span><span>ENGINEER</span><span> </span><span>COMPETITION</span></span></div></caption><tbody><tr><th><span><span>Name</span><span>(</span><span>s</span><span>) </span><span>of</span><span> </span><span>designer</span><span>(</span><span>s</span><span>):</span></span></th><td><ul><li><span><span>John</span><span> </span><span>Brown</span></span></li><li><span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span></span></li></ul></td></tr><tr><th><span><span>Age</span><span>:</span></span></th><td><span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span></span></td></tr><tr><th><span><span>Name</span><span> </span><span>of</span><span> </span><span>design</span><span>:</span></span></th><td><span><span><span><span>23</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q23\"></span></span></td></tr><tr><th><span><span>Dimensions</span><span> </span><span>of</span><span> </span><span>equipment</span><span>:</span></span></th><td><span><span>Width</span><span>:</span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span><span>cm</span><span> &amp; </span><span>Length</span><span>:</span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span><span>cm</span><span> &amp; </span><span>Depth</span><span>:</span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span><span>cm</span></span></td></tr><tr><th><span><span>Power</span><span>:</span></span></th><td><span><span>Battery</span></span></td></tr><tr><th><span><span>Special</span><span> </span><span>features</span><span>:</span></span></th><td><ul><li><span><span><span><span>25</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q25\"></span><span>for</span><span> </span><span>children</span></span></li><li><span><span><span><span>26</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q26\"></span></span></li><li><span><span>price</span><span> </span><span>is</span><span><span><span>27</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q27\"></span></span></li></ul></td></tr><tr><th><span><span>Cost</span><span>:</span></span></th><td><ul><li><span><span>parts</span><span> $</span><span>5</span></span></li><li><span><span><span><span>28</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q28\"></span><span>$</span><span>9</span><span>.</span><span>50</span></span></li></ul></td></tr><tr><th><span><span>Other</span><span> </span><span>comments</span><span>:</span></span></th><td><ul><li><span><span>need</span><span> </span><span>help</span><span> </span><span>to</span><span> </span><span>make</span><span><span><span>29</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q29\"></span></span></li><li><span><span>would</span><span> </span><span>like</span><span> </span><span>to</span><span> </span><span>develop</span><span> </span><span>range</span><span> </span><span>of</span><span> </span><span>sizes</span></span></li></ul></td></tr><tr><th><span><span>Send</span><span> </span><span>by</span><span>:</span></span></th><td><span><span><span><span>30</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q30\"></span></span></td></tr></tbody></table></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q21"
+      ],
+      "text": "Sorry, it's ANNE, and her surname is spelled REA."
+    },
+    {
+      "q": [
+        "Q22"
+      ],
+      "text": "OK, REA. And age is easy. you're both 16."
+    },
+    {
+      "q": [
+        "Q23"
+      ],
+      "text": "Uh. Too long, just say blind puzzle, that'll do."
+    },
+    {
+      "q": [
+        "Q24"
+      ],
+      "text": "I've got it noted down here, uh yes, length, uh, sorry, width is 20 centimeters."
+    },
+    {
+      "q": [
+        "Q24"
+      ],
+      "text": "OK, length is 50 centimeters, and then the depth is... well, it's very little."
+    },
+    {
+      "q": [
+        "Q24"
+      ],
+      "text": "I'd say 2.5 cm."
+    },
+    {
+      "q": [
+        "Q25"
+      ],
+      "text": "Well, it's safe for children."
+    },
+    {
+      "q": [
+        "Q26"
+      ],
+      "text": "OK, and of course we think it's educational."
+    },
+    {
+      "q": [
+        "Q27"
+      ],
+      "text": "OK, cheap price."
+    },
+    {
+      "q": [
+        "Q28"
+      ],
+      "text": "They were more expensive, say, $9.50."
+    },
+    {
+      "q": [
+        "Q29"
+      ],
+      "text": "Well, put something like, need help to make plastic pieces."
+    },
+    {
+      "q": [
+        "Q30"
+      ],
+      "text": "Well, the last date is the first of July."
+    },
+    {
+      "q": [
+        "Q30"
+      ],
+      "text": "Why not say that?"
+    }
+  ]
 }

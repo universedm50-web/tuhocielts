@@ -1850,5 +1850,79 @@
       324.63
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Transport</span><span> </span><span>survey</span></span></div><div><div><ul><li><span><span>Name</span><span>: </span><span>Sadie</span><span> </span><span>Jones</span></span></li><li><span><span>Year</span><span> </span><span>of</span><span> </span><span>birth</span><span>: </span><span>1991</span></span></li><li><span><span>Postcode</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><div><span><span>Travelling</span><span> </span><span>by</span><span> </span><span>bus</span></span></div><ul><li><span><span>Date</span><span> </span><span>of</span><span> </span><span>bus</span><span> </span><span>journey</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>Reason</span><span> </span><span>for</span><span> </span><span>trip</span><span>: </span><span>shopping</span><span> </span><span>and</span><span> </span><span>visit</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Travelled</span><span> </span><span>by</span><span> </span><span>bus</span><span> </span><span>because</span><span> </span><span>cost</span><span> </span><span>of</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>too</span><span> </span><span>high</span></span></li><li><span><span>Got</span><span> </span><span>on</span><span> </span><span>bus</span><span> </span><span>at</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>Street</span></span></li><li><div><span><span>Complaints</span><span> </span><span>about</span><span> </span><span>bus</span><span> </span><span>service</span><span>:</span></span></div><ul><li><span><span>bus</span><span> </span><span>today</span><span> </span><span>was</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>frequency</span><span> </span><span>of</span><span> </span><span>buses</span><span> </span><span>in</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li></ul></li></ul></li><li><div><span><span>Travelling</span><span> </span><span>by</span><span> </span><span>car</span></span></div><ul><li><span><span>Goes</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>by</span><span> </span><span>car</span></span></li></ul></li><li><div><span><span>Travelling</span><span> </span><span>by</span><span> </span><span>bicycle</span></span></div><ul><li><span><span>Dislikes</span><span> </span><span>travelling</span><span> </span><span>by</span><span> </span><span>bike</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>city</span><span> </span><span>centre</span><span> </span><span>because</span><span> </span><span>of</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Doesn</span><span>'</span><span>t</span><span> </span><span>own</span><span> </span><span>a</span><span> </span><span>bike</span><span> </span><span>because</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>lack</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Transport</span><span> </span><span>survey</span></span></div><div><div><ul><li><span><span>Name</span><span>: </span><span>Sadie</span><span> </span><span>Jones</span></span></li><li><span><span>Year</span><span> </span><span>of</span><span> </span><span>birth</span><span>: </span><span>1991</span></span></li><li><span><span>Postcode</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><div><span><span>Travelling</span><span> </span><span>by</span><span> </span><span>bus</span></span></div><ul><li><span><span>Date</span><span> </span><span>of</span><span> </span><span>bus</span><span> </span><span>journey</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>Reason</span><span> </span><span>for</span><span> </span><span>trip</span><span>: </span><span>shopping</span><span> </span><span>and</span><span> </span><span>visit</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Travelled</span><span> </span><span>by</span><span> </span><span>bus</span><span> </span><span>because</span><span> </span><span>cost</span><span> </span><span>of</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>too</span><span> </span><span>high</span></span></li><li><span><span>Got</span><span> </span><span>on</span><span> </span><span>bus</span><span> </span><span>at</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>Street</span></span></li><li><div><span><span>Complaints</span><span> </span><span>about</span><span> </span><span>bus</span><span> </span><span>service</span><span>:</span></span></div><ul><li><span><span>bus</span><span> </span><span>today</span><span> </span><span>was</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>frequency</span><span> </span><span>of</span><span> </span><span>buses</span><span> </span><span>in</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li></ul></li></ul></li><li><div><span><span>Travelling</span><span> </span><span>by</span><span> </span><span>car</span></span></div><ul><li><span><span>Goes</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>by</span><span> </span><span>car</span></span></li></ul></li><li><div><span><span>Travelling</span><span> </span><span>by</span><span> </span><span>bicycle</span></span></div><ul><li><span><span>Dislikes</span><span> </span><span>travelling</span><span> </span><span>by</span><span> </span><span>bike</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>city</span><span> </span><span>centre</span><span> </span><span>because</span><span> </span><span>of</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Doesn</span><span>'</span><span>t</span><span> </span><span>own</span><span> </span><span>a</span><span> </span><span>bike</span><span> </span><span>because</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>lack</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's DW307YZ."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "It's the 24th of April, isn't it?"
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Isn't it the 25th uh, no, ha, actually you're right."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Yes, I did some shopping, but the main reason I came here was to go to the dentist."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Yes, I stopped driving ages ago, because parking was so difficult to find, and it cost so much."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "At the bus stop on Claxby Street."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "But this morning it was late, only about 10 minutes, but still."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "I've noticed you have to wait a long time for a bus."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Uh. There aren't that many."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Mainly just to go to the supermarket."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "No, I'm not keen on cycling there because of all the pollution."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "And it doesn't have any storage, so we'd have to leave it in the hall outside the flat."
+    }
+  ]
 }

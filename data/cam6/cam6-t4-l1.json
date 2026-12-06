@@ -1825,5 +1825,62 @@
       305.9
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><div><strong><span><span>Title</span><span> </span><span>of</span><span> </span><span>conference</span><span>:</span></span></strong><ul><li><span><em> (Example) </em><span><span><input disabled=\"disabled\" placeholder=\"Future Directions\" type=\"text\" value=\"\"></span><span>in</span><span> </span><span>Computing</span></span></span></li></ul></div><div><strong><span><span>Three</span><span> </span><span>day</span><span> </span><span>cost</span><span>:</span></span></strong><ul><li><span><span>£</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Payment</span><span> </span><span>by</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>or</span><span> </span><span>on</span><span> </span><span>arrival</span></span></li></ul></div><div><strong><span><span>Accommodation</span><span>:</span></span></strong><ul><li><strong><span><span>Conference</span><span> </span><span>Centre</span></span></strong><ul><li><span><span>£</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>per</span><span> </span><span>night</span></span></li><li><span><span>near</span><span> </span><span>to</span><span> </span><span>conference</span><span> </span><span>rooms</span></span></li></ul></li><li><strong><span><span>Guest</span><span> </span><span>House</span></span></strong><ul><li><span><span>£</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>per</span><span> </span><span>night</span></span></li><li><span><span>approximately</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>walk</span><span> </span><span>from</span><span> </span><span>Conference</span><span> </span><span>Centre</span></span></li></ul></li></ul></div><div><strong><span><span>Further</span><span> </span><span>documents</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>sent</span><span>:</span></span></strong><ul><li><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>an</span><span> </span><span>application</span><span> </span><span>form</span></span></li></ul></div><div><strong><span><span>Location</span><span>:</span></span></strong><ul><li><span><span>Conference</span><span> </span><span>Centre</span><span> </span><span>is</span><span> </span><span>on</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>Park</span><span> </span><span>Road</span><span>, </span><span>next</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>.</span></span></li><li><span><span>Taxi</span><span> </span><span>costs</span><span> £</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>or</span><span> </span><span>take</span><span> </span><span>bus</span><span> </span><span>number</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>from</span><span> </span><span>station</span><span>.</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><div><strong><span><span>Title</span><span> </span><span>of</span><span> </span><span>conference</span><span>:</span></span></strong><ul><li><span><em> (Example) </em><span><span><input disabled=\"disabled\" placeholder=\"Future Directions\" type=\"text\" value=\"\"></span><span>in</span><span> </span><span>Computing</span></span></span></li></ul></div><div><strong><span><span>Three</span><span> </span><span>day</span><span> </span><span>cost</span><span>:</span></span></strong><ul><li><span><span>£</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Payment</span><span> </span><span>by</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>or</span><span> </span><span>on</span><span> </span><span>arrival</span></span></li></ul></div><div><strong><span><span>Accommodation</span><span>:</span></span></strong><ul><li><strong><span><span>Conference</span><span> </span><span>Centre</span></span></strong><ul><li><span><span>£</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>per</span><span> </span><span>night</span></span></li><li><span><span>near</span><span> </span><span>to</span><span> </span><span>conference</span><span> </span><span>rooms</span></span></li></ul></li><li><strong><span><span>Guest</span><span> </span><span>House</span></span></strong><ul><li><span><span>£</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>per</span><span> </span><span>night</span></span></li><li><span><span>approximately</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>walk</span><span> </span><span>from</span><span> </span><span>Conference</span><span> </span><span>Centre</span></span></li></ul></li></ul></div><div><strong><span><span>Further</span><span> </span><span>documents</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>sent</span><span>:</span></span></strong><ul><li><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>an</span><span> </span><span>application</span><span> </span><span>form</span></span></li></ul></div><div><strong><span><span>Location</span><span>:</span></span></strong><ul><li><span><span>Conference</span><span> </span><span>Centre</span><span> </span><span>is</span><span> </span><span>on</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>Park</span><span> </span><span>Road</span><span>, </span><span>next</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>.</span></span></li><li><span><span>Taxi</span><span> </span><span>costs</span><span> £</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>or</span><span> </span><span>take</span><span> </span><span>bus</span><span> </span><span>number</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>from</span><span> </span><span>station</span><span>.</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's £75."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "You'll have to send a cheque to us, or you can pay at the conference office."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "They are only £15 per night, but they are very basic, and you'd have to get your own breakfast, because they don't provide you with that, but it's very convenient."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Or there's a very reasonable guest house, which is £25 per night, and I think that includes your breakfast."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "It would be about a 10 minute walk away from here."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "The details are all in our conference pack, which I'll send you."
+    },
+    {
+      "q": [
+        "Q7",
+        "Q8"
+      ],
+      "text": "Well, it's on South Park Road, and it's right at the end of the road next to the library."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "It's a 10 minute taxi ride from the station, and will cost you £5."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "That's the 21A, and it brings you straight to the conference center."
+    }
+  ]
 }

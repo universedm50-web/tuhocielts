@@ -1984,5 +1984,67 @@
       329.3
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><div><strong><span><span>Ferry</span><span> </span><span>to</span><span> </span><span>Shetland</span><span> </span><span>Islands</span></span></strong><ul><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>ferry</span><span> </span><span>company</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>Ferries</span></span></li><li><span><span>Ferries</span><span> </span><span>depart</span><span> </span><span>seven</span><span> </span><span>times</span><span> </span><span>per</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>in</span><span> </span><span>summer</span></span></li><li><span><span>Cost</span><span> </span><span>for</span><span> </span><span>four</span><span> </span><span>people</span><span> </span><span>with</span><span> </span><span>car</span><span>: </span><span>a</span><span> </span><span>little</span><span> </span><span>less</span><span> </span><span>than</span><span> £</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Cancellation</span><span> </span><span>policy</span><span>: </span><span>receive</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>(</span><span>if</span><span> </span><span>cancelled</span><span> </span><span>a</span><span> </span><span>month</span><span> </span><span>in</span><span> </span><span>advance</span><span>)</span></span></li></ul></div><div><strong><span><span>Advice</span></span></strong><ul><li><div><span><span>Cabins</span><span>:</span></span></div><ul><li><span><span>book</span><span> </span><span>one</span><span> </span><span>with</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>luxury</span><span> </span><span>cabins</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>TV</span></span></li></ul></li><li><span><span>Bring</span><span> </span><span>snacks</span><span> </span><span>and</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>for</span><span> </span><span>the</span><span> </span><span>children</span></span></li><li><span><span>A</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>is</span><span> </span><span>required</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>dog</span><span> </span><span>kennels</span></span></li><li><span><span>Try</span><span> </span><span>to</span><span> </span><span>see</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>in</span><span> </span><span>the</span><span> </span><span>morning</span></span></li><li><span><span>If</span><span> </span><span>time</span><span>, </span><span>visit</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>Castle</span></span></li><li><span><span>The</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>restaurant</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>nearby</span><span> </span><span>village</span><span> </span><span>is</span><span> </span><span>recommended</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><div><strong><span><span>Ferry</span><span> </span><span>to</span><span> </span><span>Shetland</span><span> </span><span>Islands</span></span></strong><ul><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>ferry</span><span> </span><span>company</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>Ferries</span></span></li><li><span><span>Ferries</span><span> </span><span>depart</span><span> </span><span>seven</span><span> </span><span>times</span><span> </span><span>per</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>in</span><span> </span><span>summer</span></span></li><li><span><span>Cost</span><span> </span><span>for</span><span> </span><span>four</span><span> </span><span>people</span><span> </span><span>with</span><span> </span><span>car</span><span>: </span><span>a</span><span> </span><span>little</span><span> </span><span>less</span><span> </span><span>than</span><span> £</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Cancellation</span><span> </span><span>policy</span><span>: </span><span>receive</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>(</span><span>if</span><span> </span><span>cancelled</span><span> </span><span>a</span><span> </span><span>month</span><span> </span><span>in</span><span> </span><span>advance</span><span>)</span></span></li></ul></div><div><strong><span><span>Advice</span></span></strong><ul><li><div><span><span>Cabins</span><span>:</span></span></div><ul><li><span><span>book</span><span> </span><span>one</span><span> </span><span>with</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>luxury</span><span> </span><span>cabins</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>TV</span></span></li></ul></li><li><span><span>Bring</span><span> </span><span>snacks</span><span> </span><span>and</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>for</span><span> </span><span>the</span><span> </span><span>children</span></span></li><li><span><span>A</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>is</span><span> </span><span>required</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>dog</span><span> </span><span>kennels</span></span></li><li><span><span>Try</span><span> </span><span>to</span><span> </span><span>see</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>in</span><span> </span><span>the</span><span> </span><span>morning</span></span></li><li><span><span>If</span><span> </span><span>time</span><span>, </span><span>visit</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>Castle</span></span></li><li><span><span>The</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>restaurant</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>nearby</span><span> </span><span>village</span><span> </span><span>is</span><span> </span><span>recommended</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "There's only one, it's called Northern Ferries."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "There's only one ferry leaving every evening in summer anyway, seven days a week."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "They were really cheap, and four people and a car worked out at just under £250."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "I don't think it's their policy to give refunds, just a voucher, which you can use at a later date."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "We booked too late to get a cabin with a window."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "So it's best to bring some books for them."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "They're quite big, you just need to provide a blanket."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "They loved being on the sea at night, and in the morning, keeping a lookout for dolphins."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Drum Castle."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "We looked up restaurants in the area, and found an Italian one in a village nearby."
+    }
+  ]
 }

@@ -2446,5 +2446,69 @@
       408.18
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-4</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Dreamtime</span><span> </span><span>travel</span><span> </span><span>agency</span></span></div><div><div><span><em> (Example) </em><span><span>Holiday</span><span> </span><span>name</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Whale Watch\" type=\"text\" value=\"\"></span><span>Experience</span></span></span></div><div><span><span>Holiday</span><span> </span><span>length</span><span>: </span><span>2</span><span> </span><span>days</span></span></div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>transportation</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Maximum</span><span> </span><span>group</span><span> </span><span>size</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Next</span><span> </span><span>tour</span><span> </span><span>date</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Hotel</span><span> </span><span>name</span><span>: </span><span>The</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div></div></div></div></div></div><div><div><strong>Questions 5 and 6</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>5-6</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>things</span><span> </span><span>are</span><span> </span><span>included</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>price</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>tour</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>fishing</span><span> </span><span>trip</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>guided</span><span> </span><span>bushwalk</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>reptile</span><span> </span><span>park</span><span> </span><span>entry</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>table</span><span> </span><span>tennis</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>tennis</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>7</span></span><span><span>The</span><span> </span><span>tour</span><span> </span><span>costs</span><span> $</span><span><input placeholder=\"7\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>.</span></span></div><div><span><span>8</span></span><span><span>Bookings</span><span> </span><span>must</span><span> </span><span>be</span><span> </span><span>made</span><span> </span><span>no</span><span> </span><span>later</span><span> </span><span>than</span><span><input placeholder=\"8\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>days</span><span> </span><span>in</span><span> </span><span>advance</span><span>.</span></span></div><div><span><span>9</span></span><span><span>A</span><span><input placeholder=\"9\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>deposit</span><span> </span><span>is</span><span> </span><span>required</span><span>.</span></span></div><div><span><span>10</span></span><span><span>The</span><span> </span><span>customer</span><span>'</span><span>s</span><span> </span><span>reference</span><span> </span><span>number</span><span> </span><span>is</span><span><input placeholder=\"10\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>.</span></span></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-4</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Dreamtime</span><span> </span><span>travel</span><span> </span><span>agency</span></span></div><div><div><span><em> (Example) </em><span><span>Holiday</span><span> </span><span>name</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Whale Watch\" type=\"text\" value=\"\"></span><span>Experience</span></span></span></div><div><span><span>Holiday</span><span> </span><span>length</span><span>: </span><span>2</span><span> </span><span>days</span></span></div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>transportation</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Maximum</span><span> </span><span>group</span><span> </span><span>size</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Next</span><span> </span><span>tour</span><span> </span><span>date</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Hotel</span><span> </span><span>name</span><span>: </span><span>The</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div></div></div></div></div></div><div><div><strong>Questions 5 and 6</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>5-6</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>things</span><span> </span><span>are</span><span> </span><span>included</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>price</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>tour</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>fishing</span><span> </span><span>trip</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>guided</span><span> </span><span>bushwalk</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>reptile</span><span> </span><span>park</span><span> </span><span>entry</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>table</span><span> </span><span>tennis</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>tennis</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>7</span></span><span><span>The</span><span> </span><span>tour</span><span> </span><span>costs</span><span> $</span><span><input placeholder=\"7\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>.</span></span></div><div><span><span>8</span></span><span><span>Bookings</span><span> </span><span>must</span><span> </span><span>be</span><span> </span><span>made</span><span> </span><span>no</span><span> </span><span>later</span><span> </span><span>than</span><span><input placeholder=\"8\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>days</span><span> </span><span>in</span><span> </span><span>advance</span><span>.</span></span></div><div><span><span>9</span></span><span><span>A</span><span><input placeholder=\"9\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>deposit</span><span> </span><span>is</span><span> </span><span>required</span><span>.</span></span></div><div><span><span>10</span></span><span><span>The</span><span> </span><span>customer</span><span>'</span><span>s</span><span> </span><span>reference</span><span> </span><span>number</span><span> </span><span>is</span><span><input placeholder=\"10\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>.</span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Actually it's by minibus."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "We like to keep those tours small and personal, so we don't take a whole coach load of people. In fact, we only take up to 15 people on this tour, although we do run it with just 12 or 13."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Uh. There's one in three weeks' time, which is April the 18th, and we don't have another one until June the second."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "It's called the Pallisades."
+    },
+    {
+      "q": [
+        "Q5",
+        "Q6"
+      ],
+      "text": "But if you don't want to do the whale watch cruise, your guide will take anyone who is interested either on a bush walk."
+    },
+    {
+      "q": [
+        "Q5",
+        "Q6"
+      ],
+      "text": "But there are table tennis tables downstairs, and they are part of the accommodation package, just speak to your guide."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Um. Oh, it's actually $280."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Uh. Can I just mention that we require all bookings to be made at least 14 days before you travel to avoid cancellations of tours?"
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "And you also need to pay a 20% deposit,"
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "OK, it's 3 9 7 4 5 T, that's T for tango."
+    }
+  ]
 }

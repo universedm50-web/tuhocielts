@@ -2365,5 +2365,79 @@
       369.04
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Customer</span><span> </span><span>Satisfaction</span><span> </span><span>Survey</span></span></div><div><div><strong><span><span>Customer</span><span> </span><span>details</span></span></strong><ul><li><span><span>Name</span><span>: </span><span>Sophie</span><span> </span><span>Bird</span></span></li><li><span><span>Occupation</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Reason</span><span> </span><span>for</span><span> </span><span>travel</span><span> </span><span>today</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><strong><span><span>Journey</span><span> </span><span>information</span></span></strong><ul><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>station</span><span> </span><span>returning</span><span> </span><span>to</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Type</span><span> </span><span>of</span><span> </span><span>ticket</span><span> </span><span>purchased</span><span>: </span><span>standard</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>ticket</span></span></li><li><span><span>Cost</span><span> </span><span>of</span><span> </span><span>ticket</span><span>: £</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>When</span><span> </span><span>ticket</span><span> </span><span>was</span><span> </span><span>purchased</span><span>: </span><span>yesterday</span></span></li><li><span><span>Where</span><span> </span><span>ticket</span><span> </span><span>was</span><span> </span><span>bought</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></div><div><strong><span><span>Satisfaction</span><span> </span><span>with</span><span> </span><span>journey</span></span></strong><ul><li><span><span>Most</span><span> </span><span>satisfied</span><span> </span><span>with</span><span>: </span><span>the</span><span> </span><span>wifi</span></span></li><li><span><span>Least</span><span> </span><span>satisfied</span><span> </span><span>with</span><span>: </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>this</span><span> </span><span>morning</span></span></li></ul></div><div><strong><span><span>Satisfaction</span><span> </span><span>with</span><span> </span><span>station</span><span> </span><span>facilities</span></span></strong><ul><li><span><span>Most</span><span> </span><span>satisfied</span><span> </span><span>with</span><span>: </span><span>how</span><span> </span><span>much</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>was</span><span> </span><span>provided</span></span></li><li><span><span>Least</span><span> </span><span>satisfied</span><span> </span><span>with</span><span>: </span><span>lack</span><span> </span><span>of</span><span> </span><span>seats</span><span>, </span><span>particularly</span><span> </span><span>on</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Neither</span><span> </span><span>satisfied</span><span> </span><span>nor</span><span> </span><span>dissatisfied</span><span> </span><span>with</span><span>: </span><span>the</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>available</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Customer</span><span> </span><span>Satisfaction</span><span> </span><span>Survey</span></span></div><div><div><strong><span><span>Customer</span><span> </span><span>details</span></span></strong><ul><li><span><span>Name</span><span>: </span><span>Sophie</span><span> </span><span>Bird</span></span></li><li><span><span>Occupation</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Reason</span><span> </span><span>for</span><span> </span><span>travel</span><span> </span><span>today</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><strong><span><span>Journey</span><span> </span><span>information</span></span></strong><ul><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>station</span><span> </span><span>returning</span><span> </span><span>to</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Type</span><span> </span><span>of</span><span> </span><span>ticket</span><span> </span><span>purchased</span><span>: </span><span>standard</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>ticket</span></span></li><li><span><span>Cost</span><span> </span><span>of</span><span> </span><span>ticket</span><span>: £</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>When</span><span> </span><span>ticket</span><span> </span><span>was</span><span> </span><span>purchased</span><span>: </span><span>yesterday</span></span></li><li><span><span>Where</span><span> </span><span>ticket</span><span> </span><span>was</span><span> </span><span>bought</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></div><div><strong><span><span>Satisfaction</span><span> </span><span>with</span><span> </span><span>journey</span></span></strong><ul><li><span><span>Most</span><span> </span><span>satisfied</span><span> </span><span>with</span><span>: </span><span>the</span><span> </span><span>wifi</span></span></li><li><span><span>Least</span><span> </span><span>satisfied</span><span> </span><span>with</span><span>: </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>this</span><span> </span><span>morning</span></span></li></ul></div><div><strong><span><span>Satisfaction</span><span> </span><span>with</span><span> </span><span>station</span><span> </span><span>facilities</span></span></strong><ul><li><span><span>Most</span><span> </span><span>satisfied</span><span> </span><span>with</span><span>: </span><span>how</span><span> </span><span>much</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>was</span><span> </span><span>provided</span></span></li><li><span><span>Least</span><span> </span><span>satisfied</span><span> </span><span>with</span><span>: </span><span>lack</span><span> </span><span>of</span><span> </span><span>seats</span><span>, </span><span>particularly</span><span> </span><span>on</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Neither</span><span> </span><span>satisfied</span><span> </span><span>nor</span><span> </span><span>dissatisfied</span><span> </span><span>with</span><span>: </span><span>the</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>available</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "I'm a journalist."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "I came here to do some shopping."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Staunfirth, where I live."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "No, I just got a normal return ticket."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "I paid £23.70."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "So to answer your question, I got an e-ticket online."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Well, normally the trains run on time and are pretty reliable, but today there was a delay."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Uh. I think the best thing is that they've improved the amount of information about train times et cetera that's given to passengers."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "The trains are much more modern, and I like the new cafe, but one thing is that there aren't enough places to sit down."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Especially on the platforms."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "OK, uh, what about the parking at the station?"
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Well, to be honest, I don't really have an opinion, as I never use it."
+    }
+  ]
 }

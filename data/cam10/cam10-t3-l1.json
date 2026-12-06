@@ -2072,5 +2072,67 @@
       410.96
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Early</span><span> </span><span>Learning</span><span> </span><span>Childcare</span><span> </span><span>Centre</span><span> </span><span>Enrolment</span><span> </span><span>Form</span></span></div><div><div><span><em> (Example) </em><span><span>Parent</span><span> </span><span>or</span><span> </span><span>guardian</span><span>: </span><span>Carol</span><span><input disabled=\"disabled\" placeholder=\"Smith\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Personal</span><span> </span><span>Details</span></span></strong><ul><li><span><span>Child</span><span>'</span><span>s</span><span> </span><span>name</span><span>: </span><span>Kate</span></span></li><li><span><span>Age</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Address</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Road</span><span>, </span><span>Woodside</span><span>, </span><span>4032</span></span></li><li><span><span>Phone</span><span>: </span><span>3345</span><span> </span><span>9865</span></span></li></ul></div><div><strong><span><span>Childcare</span><span> </span><span>Information</span></span></strong><ul><li><span><span>Days</span><span> </span><span>enrolled</span><span> </span><span>for</span><span>: </span><span>Monday</span><span> </span><span>and</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Start</span><span> </span><span>time</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>am</span></span></li><li><span><span>Childcare</span><span> </span><span>group</span><span>: </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>group</span></span></li><li><span><span>Which</span><span> </span><span>meal</span><span>/</span><span>s</span><span> </span><span>are</span><span> </span><span>required</span><span> </span><span>each</span><span> </span><span>day</span><span>?</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>Medical</span><span> </span><span>conditions</span><span>: </span><span>needs</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Emergency</span><span> </span><span>contact</span><span>: </span><span>Jenny</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>Phone</span><span>: </span><span>3346</span><span> </span><span>7523</span></span></li><li><span><span>Relationship</span><span> </span><span>to</span><span> </span><span>child</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></div><div><strong><span><span>Fees</span></span></strong><ul><li><span><span>Will</span><span> </span><span>pay</span><span> </span><span>each</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Early</span><span> </span><span>Learning</span><span> </span><span>Childcare</span><span> </span><span>Centre</span><span> </span><span>Enrolment</span><span> </span><span>Form</span></span></div><div><div><span><em> (Example) </em><span><span>Parent</span><span> </span><span>or</span><span> </span><span>guardian</span><span>: </span><span>Carol</span><span><input disabled=\"disabled\" placeholder=\"Smith\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Personal</span><span> </span><span>Details</span></span></strong><ul><li><span><span>Child</span><span>'</span><span>s</span><span> </span><span>name</span><span>: </span><span>Kate</span></span></li><li><span><span>Age</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Address</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Road</span><span>, </span><span>Woodside</span><span>, </span><span>4032</span></span></li><li><span><span>Phone</span><span>: </span><span>3345</span><span> </span><span>9865</span></span></li></ul></div><div><strong><span><span>Childcare</span><span> </span><span>Information</span></span></strong><ul><li><span><span>Days</span><span> </span><span>enrolled</span><span> </span><span>for</span><span>: </span><span>Monday</span><span> </span><span>and</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Start</span><span> </span><span>time</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>am</span></span></li><li><span><span>Childcare</span><span> </span><span>group</span><span>: </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>group</span></span></li><li><span><span>Which</span><span> </span><span>meal</span><span>/</span><span>s</span><span> </span><span>are</span><span> </span><span>required</span><span> </span><span>each</span><span> </span><span>day</span><span>?</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>Medical</span><span> </span><span>conditions</span><span>: </span><span>needs</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Emergency</span><span> </span><span>contact</span><span>: </span><span>Jenny</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>Phone</span><span>: </span><span>3346</span><span> </span><span>7523</span></span></li><li><span><span>Relationship</span><span> </span><span>to</span><span> </span><span>child</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></div><div><strong><span><span>Fees</span></span></strong><ul><li><span><span>Will</span><span> </span><span>pay</span><span> </span><span>each</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "I'll put four down because that's how old she'll be when she starts."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "It's 46 Wombat Road, that's WOMBAT. Woodside 4032."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Oh dear. I suppose Thursday would be all right because she has swimming on Friday."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "I need to get to work in the city by 9:00 so I'll drop her off at 8:30 . You're pretty close to the city here so that should give me plenty of time to get there."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Well, I'll put her in the red group and we can always change her to the green one if there are any problems."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Yes, she'll only need lunch."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "No. But she does need to wear glasses."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "OK. That'd better be my sister... Jenny Ball . That's BALL. Her phone number is 3346 7523."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Great. So she is the child's aunt?"
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Oh, I'll do that then. I find it easier to budget that way and I'm not used to the term dates just yet."
+    }
+  ]
 }

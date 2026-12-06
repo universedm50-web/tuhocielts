@@ -2469,5 +2469,73 @@
       403.46
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>LIBRARY</span><span> </span><span>INFORMATION</span></span></div><div><div><span><em> (Example) </em><span><span>Minimum</span><span> </span><span>joining</span><span> </span><span>age</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"18 years\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>For</span><span> </span><span>registration</span><span>, </span><span>must</span><span> </span><span>take</span></span></strong><ul><li><span><span>two</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>and</span></span></li><li><span><span>two</span><span> </span><span>forms</span><span> </span><span>of</span><span> </span><span>I</span><span>.</span><span>D</span><span>. </span><span>e</span><span>.</span><span>g</span><span>. </span><span>driving</span><span> </span><span>licence</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><span><span>Cost</span><span> </span><span>to</span><span> </span><span>join</span><span> </span><span>per</span><span> </span><span>year</span><span> (</span><span>without</span><span> </span><span>current</span><span> </span><span>student</span><span> </span><span>card</span><span>): £</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Number</span><span> </span><span>of</span><span> </span><span>items</span><span> </span><span>allowed</span><span>: (</span><span>members</span><span> </span><span>of</span><span> </span><span>public</span><span>)</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Loan</span><span> </span><span>times</span><span>: </span><span>four</span><span> </span><span>weeks</span></span></div><div><span><span>Fines</span><span> </span><span>start</span><span> </span><span>at</span><span> £</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Computers</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>booked</span><span> </span><span>up</span><span> </span><span>to</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>hours</span><span> </span><span>in</span><span> </span><span>advance</span></span></div><div><span><span>Library</span><span> </span><span>holds</span><span> </span><span>most</span><span> </span><span>national</span><span> </span><span>papers</span><span>, </span><span>all</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>, </span><span>and</span><span> </span><span>magazines</span></span></div><div><span><span>Need</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>to</span><span> </span><span>use</span><span> </span><span>photocopier</span></span></div><div><strong><span><span>Creative</span><span> </span><span>Writing</span><span> </span><span>class</span></span></strong><ul><li><span><span>tutor</span><span> </span><span>is</span><span> </span><span>John</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>held</span><span> </span><span>on</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>evenings</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>LIBRARY</span><span> </span><span>INFORMATION</span></span></div><div><div><span><em> (Example) </em><span><span>Minimum</span><span> </span><span>joining</span><span> </span><span>age</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"18 years\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>For</span><span> </span><span>registration</span><span>, </span><span>must</span><span> </span><span>take</span></span></strong><ul><li><span><span>two</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>and</span></span></li><li><span><span>two</span><span> </span><span>forms</span><span> </span><span>of</span><span> </span><span>I</span><span>.</span><span>D</span><span>. </span><span>e</span><span>.</span><span>g</span><span>. </span><span>driving</span><span> </span><span>licence</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><span><span>Cost</span><span> </span><span>to</span><span> </span><span>join</span><span> </span><span>per</span><span> </span><span>year</span><span> (</span><span>without</span><span> </span><span>current</span><span> </span><span>student</span><span> </span><span>card</span><span>): £</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Number</span><span> </span><span>of</span><span> </span><span>items</span><span> </span><span>allowed</span><span>: (</span><span>members</span><span> </span><span>of</span><span> </span><span>public</span><span>)</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Loan</span><span> </span><span>times</span><span>: </span><span>four</span><span> </span><span>weeks</span></span></div><div><span><span>Fines</span><span> </span><span>start</span><span> </span><span>at</span><span> £</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Computers</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>booked</span><span> </span><span>up</span><span> </span><span>to</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>hours</span><span> </span><span>in</span><span> </span><span>advance</span></span></div><div><span><span>Library</span><span> </span><span>holds</span><span> </span><span>most</span><span> </span><span>national</span><span> </span><span>papers</span><span>, </span><span>all</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>, </span><span>and</span><span> </span><span>magazines</span></span></div><div><span><span>Need</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>to</span><span> </span><span>use</span><span> </span><span>photocopier</span></span></div><div><strong><span><span>Creative</span><span> </span><span>Writing</span><span> </span><span>class</span></span></strong><ul><li><span><span>tutor</span><span> </span><span>is</span><span> </span><span>John</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>held</span><span> </span><span>on</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>evenings</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "You'll also need to bring 2 passport photos with you."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Shall I bring a bank statement?"
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "That'll be fine."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Well, it's free for students here, but otherwise it's £125 per year, or £25 if you've got a current student card from another college."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "However, it's only 8 items for members of the public."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "The minimum fine is £1.50, but it can be much higher for some items, up to £5 per week."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "However, the earliest you can book a computer is 48 hours before you need it, and you can only book one hour at a time. If no-one else has booked the computer out, then you may be able to have another hour if you want."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "We've also got all the local papers, and a wide selection of magazines."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "You can get a card from the counter here, it doesn't take coins."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "GRANTINGHAM."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "No, sorry, Friday, he's just changed it."
+    }
+  ]
 }

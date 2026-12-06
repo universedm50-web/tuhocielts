@@ -2341,5 +2341,79 @@
       425.95
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the form below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>CRIME</span><span> </span><span>REPORT</span><span> </span><span>FORM</span></span></div></caption><tbody><tr><th><span><span>Type</span><span> </span><span>of</span><span> </span><span>crime</span><span>:</span></span></th><td><span><span>theft</span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Personal</span><span> </span><span>information</span></span></div></td></tr><tr><th><span><span>Name</span></span></th><td><span><em> (Example) </em><span><span>Louise</span><span><input disabled=\"disabled\" placeholder=\"Taylor\" type=\"text\" value=\"\"></span></span></span></td></tr><tr><th><span><span>Nationality</span></span></th><td><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></td></tr><tr><th><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span></span></th><td><span><span>14</span><span> </span><span>December</span><span> </span><span>1977</span></span></td></tr><tr><th><span><span>Occupation</span></span></th><td><span><span>interior</span><span> </span><span>designer</span></span></td></tr><tr><th><span><span>Reason</span><span> </span><span>for</span><span> </span><span>visit</span></span></th><td><span><span>business</span><span> (</span><span>to</span><span> </span><span>buy</span><span> </span><span>antique</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>)</span></span></td></tr><tr><th><span><span>Length</span><span> </span><span>of</span><span> </span><span>stay</span></span></th><td><span><span>two</span><span> </span><span>months</span></span></td></tr><tr><th><span><span>Current</span><span> </span><span>address</span></span></th><td><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>Apartments</span><span> (</span><span>No</span><span> </span><span>15</span><span>)</span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Details</span><span> </span><span>of</span><span> </span><span>theft</span></span></div></td></tr><tr><th><span><span>Items</span><span> </span><span>stolen</span></span></th><td><ul><li><span><span>a</span><span> </span><span>wallet</span><span> </span><span>containing</span><span> </span><span>approximately</span><span> £</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></td></tr><tr><th><span><span>Date</span><span> </span><span>of</span><span> </span><span>theft</span></span></th><td><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Possible</span><span> </span><span>time</span><span> </span><span>and</span><span> </span><span>place</span><span> </span><span>of</span><span> </span><span>theft</span></span></div></td></tr><tr><th><span><span>Location</span></span></th><td><span><span>outside</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>at</span><span> </span><span>about</span><span> </span><span>4</span><span> </span><span>pm</span></span></td></tr><tr><th><span><span>Details</span><span> </span><span>of</span><span> </span><span>suspect</span></span></th><td><ul><li><span><span>some</span><span> </span><span>boys</span><span> </span><span>asked</span><span> </span><span>for</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>then</span><span> </span><span>ran</span><span> </span><span>off</span></span></li><li><span><span>one</span><span> </span><span>had</span><span> </span><span>a</span><span> </span><span>T-shirt</span><span> </span><span>with</span><span> </span><span>a</span><span> </span><span>picture</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>tiger</span></span></li><li><span><span>he</span><span> </span><span>was</span><span> </span><span>about</span><span> </span><span>12</span><span>, </span><span>slim</span><span> </span><span>build</span><span> </span><span>with</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>hair</span></span></li></ul></td></tr><tr><td colspan=\"2\"><div><span><span>Crime</span><span> </span><span>reference</span><span> </span><span>number</span><span> </span><span>allocated</span></span></div></td></tr><tr><th><span><span>Crime</span><span> </span><span>reference</span><span> </span><span>number</span></span></th><td><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></td></tr></tbody></table></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the form below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>CRIME</span><span> </span><span>REPORT</span><span> </span><span>FORM</span></span></div></caption><tbody><tr><th><span><span>Type</span><span> </span><span>of</span><span> </span><span>crime</span><span>:</span></span></th><td><span><span>theft</span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Personal</span><span> </span><span>information</span></span></div></td></tr><tr><th><span><span>Name</span></span></th><td><span><em> (Example) </em><span><span>Louise</span><span><input disabled=\"disabled\" placeholder=\"Taylor\" type=\"text\" value=\"\"></span></span></span></td></tr><tr><th><span><span>Nationality</span></span></th><td><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></td></tr><tr><th><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span></span></th><td><span><span>14</span><span> </span><span>December</span><span> </span><span>1977</span></span></td></tr><tr><th><span><span>Occupation</span></span></th><td><span><span>interior</span><span> </span><span>designer</span></span></td></tr><tr><th><span><span>Reason</span><span> </span><span>for</span><span> </span><span>visit</span></span></th><td><span><span>business</span><span> (</span><span>to</span><span> </span><span>buy</span><span> </span><span>antique</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>)</span></span></td></tr><tr><th><span><span>Length</span><span> </span><span>of</span><span> </span><span>stay</span></span></th><td><span><span>two</span><span> </span><span>months</span></span></td></tr><tr><th><span><span>Current</span><span> </span><span>address</span></span></th><td><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>Apartments</span><span> (</span><span>No</span><span> </span><span>15</span><span>)</span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Details</span><span> </span><span>of</span><span> </span><span>theft</span></span></div></td></tr><tr><th><span><span>Items</span><span> </span><span>stolen</span></span></th><td><ul><li><span><span>a</span><span> </span><span>wallet</span><span> </span><span>containing</span><span> </span><span>approximately</span><span> £</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></td></tr><tr><th><span><span>Date</span><span> </span><span>of</span><span> </span><span>theft</span></span></th><td><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Possible</span><span> </span><span>time</span><span> </span><span>and</span><span> </span><span>place</span><span> </span><span>of</span><span> </span><span>theft</span></span></div></td></tr><tr><th><span><span>Location</span></span></th><td><span><span>outside</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>at</span><span> </span><span>about</span><span> </span><span>4</span><span> </span><span>pm</span></span></td></tr><tr><th><span><span>Details</span><span> </span><span>of</span><span> </span><span>suspect</span></span></th><td><ul><li><span><span>some</span><span> </span><span>boys</span><span> </span><span>asked</span><span> </span><span>for</span><span> </span><span>the</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>then</span><span> </span><span>ran</span><span> </span><span>off</span></span></li><li><span><span>one</span><span> </span><span>had</span><span> </span><span>a</span><span> </span><span>T-shirt</span><span> </span><span>with</span><span> </span><span>a</span><span> </span><span>picture</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>tiger</span></span></li><li><span><span>he</span><span> </span><span>was</span><span> </span><span>about</span><span> </span><span>12</span><span>, </span><span>slim</span><span> </span><span>build</span><span> </span><span>with</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>hair</span></span></li></ul></td></tr><tr><td colspan=\"2\"><div><span><span>Crime</span><span> </span><span>reference</span><span> </span><span>number</span><span> </span><span>allocated</span></span></div></td></tr><tr><th><span><span>Crime</span><span> </span><span>reference</span><span> </span><span>number</span></span></th><td><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></td></tr></tbody></table></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "No, I'm actually Canadian, though my mother was British."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "I'm an interior designer, and I come over to buy old furniture, antiques you know."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Well, at present, I've got a place at Park Apartments, that's on King Street."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "But there was quite a bit of cash there, about £250 Sterling I should think."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "I withdrew £300 from my account yesterday."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "But I did a bit of shopping, so I must have already spent about £50 of that."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "But then I realized my phone had gone as well."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "So that was September the 10th, and do you have any idea at all of where or when the things might possibly have been stolen?"
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "But I do remember that as we were leaving there, at about 4 o'clock, a group of young boys ran up to us, and they were really crowding round us."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "And they were asking us what time it was, then all of a sudden, they ran off."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "I do remember that, he was blonde."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "So, this is 10 digits, 8795482361."
+    }
+  ]
 }

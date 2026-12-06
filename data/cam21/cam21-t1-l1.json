@@ -2240,5 +2240,67 @@
       352.91
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>Oyster</span><span> </span><span>Bay</span><span> </span><span>Sailing</span><span> </span><span>Club</span><span> </span><span>Courses</span></span></div></caption><tbody><tr><th><span><span>Name</span><span> </span><span>of</span><span> </span><span>course</span></span></th><th><span><span>What</span><span> </span><span>you</span><span> </span><span>learn</span></span></th><th><span><span>Cost</span></span></th><th><span><span>Other</span><span> </span><span>information</span></span></th></tr><tr><td><span><span>Taster</span><span> </span><span>day</span></span></td><td><span><span>introduction</span><span> </span><span>to</span><span> </span><span>sailing</span></span></td><td><span><span>£</span><span>120</span><span> </span><span>if</span><span> </span><span>booking</span><span> </span><span>one</span><span> </span><span>place</span></span></td><td><span><span>small</span><span> </span><span>groups</span><span> (</span><span>max</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>people</span><span>)</span></span></td></tr><tr><td><span><span>Level</span><span> </span><span>1</span></span></td><td><ul><li><span><span>basic</span><span> </span><span>theory</span><span> </span><span>e</span><span>.</span><span>g</span><span>. </span><span>understanding</span><span> </span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>and</span><span> </span><span>tides</span></span></li><li><span><span>basic</span><span> </span><span>sailing</span><span> </span><span>skills</span><span> </span><span>including</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>information</span></span></li></ul></td><td><ul><li><span><span>£</span><span>200</span></span></li><li><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>available</span><span> </span><span>for</span><span> </span><span>club</span><span> </span><span>members</span></span></li><li><span><span>all</span><span> </span><span>inclusive</span><span> (</span><span>plus</span><span> </span><span>a</span><span> </span><span>useful</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>)</span></span></li></ul></td><td><span><span>a</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>at</span><span> </span><span>the</span><span> </span><span>end</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>course</span><span> </span><span>for</span><span> </span><span>all</span><span> </span><span>participants</span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><div><strong><span><span>General</span><span> </span><span>information</span></span></strong><ul><li><span><span>Participants</span><span> </span><span>must</span><span> </span><span>be</span><span> </span><span>able</span><span> </span><span>to</span><span> </span><span>swim</span><span>.</span></span></li><li><span><span>Bring</span><span> </span><span>suitable</span><span> </span><span>clothing</span><span>, </span><span>a</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>and</span><span> </span><span>toiletries</span><span> (</span><span>e</span><span>.</span><span>g</span><span>. </span><span>shampoo</span><span>).</span></span></li><li><span><span>There</span><span> </span><span>is</span><span> </span><span>a</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>at</span><span> </span><span>the</span><span> </span><span>club</span><span>.</span></span></li><li><span><span>Online</span><span> </span><span>training</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>are</span><span> </span><span>recommended</span><span>.</span></span></li><li><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>are</span><span> </span><span>available</span><span> </span><span>for</span><span> </span><span>course</span><span> </span><span>participants</span><span>.</span></span></li></ul></div></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>Oyster</span><span> </span><span>Bay</span><span> </span><span>Sailing</span><span> </span><span>Club</span><span> </span><span>Courses</span></span></div></caption><tbody><tr><th><span><span>Name</span><span> </span><span>of</span><span> </span><span>course</span></span></th><th><span><span>What</span><span> </span><span>you</span><span> </span><span>learn</span></span></th><th><span><span>Cost</span></span></th><th><span><span>Other</span><span> </span><span>information</span></span></th></tr><tr><td><span><span>Taster</span><span> </span><span>day</span></span></td><td><span><span>introduction</span><span> </span><span>to</span><span> </span><span>sailing</span></span></td><td><span><span>£</span><span>120</span><span> </span><span>if</span><span> </span><span>booking</span><span> </span><span>one</span><span> </span><span>place</span></span></td><td><span><span>small</span><span> </span><span>groups</span><span> (</span><span>max</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>people</span><span>)</span></span></td></tr><tr><td><span><span>Level</span><span> </span><span>1</span></span></td><td><ul><li><span><span>basic</span><span> </span><span>theory</span><span> </span><span>e</span><span>.</span><span>g</span><span>. </span><span>understanding</span><span> </span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>and</span><span> </span><span>tides</span></span></li><li><span><span>basic</span><span> </span><span>sailing</span><span> </span><span>skills</span><span> </span><span>including</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>information</span></span></li></ul></td><td><ul><li><span><span>£</span><span>200</span></span></li><li><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>available</span><span> </span><span>for</span><span> </span><span>club</span><span> </span><span>members</span></span></li><li><span><span>all</span><span> </span><span>inclusive</span><span> (</span><span>plus</span><span> </span><span>a</span><span> </span><span>useful</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>)</span></span></li></ul></td><td><span><span>a</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>at</span><span> </span><span>the</span><span> </span><span>end</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>course</span><span> </span><span>for</span><span> </span><span>all</span><span> </span><span>participants</span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><div><strong><span><span>General</span><span> </span><span>information</span></span></strong><ul><li><span><span>Participants</span><span> </span><span>must</span><span> </span><span>be</span><span> </span><span>able</span><span> </span><span>to</span><span> </span><span>swim</span><span>.</span></span></li><li><span><span>Bring</span><span> </span><span>suitable</span><span> </span><span>clothing</span><span>, </span><span>a</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>and</span><span> </span><span>toiletries</span><span> (</span><span>e</span><span>.</span><span>g</span><span>. </span><span>shampoo</span><span>).</span></span></li><li><span><span>There</span><span> </span><span>is</span><span> </span><span>a</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>at</span><span> </span><span>the</span><span> </span><span>club</span><span>.</span></span></li><li><span><span>Online</span><span> </span><span>training</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>are</span><span> </span><span>recommended</span><span>.</span></span></li><li><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>are</span><span> </span><span>available</span><span> </span><span>for</span><span> </span><span>course</span><span> </span><span>participants</span><span>.</span></span></li></ul></div></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "You'd be in a small group, usually about eight people, but no more than ten, and everyone's always very friendly."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "This is a mix of theory and practical skills, so you learn about things like the weather, which is obviously really important."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "He or she will make sure you understand everything you need to know about safety."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "There's a discount for members."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "And you also get a really good dictionary explaining all the sailing terminology."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "And on completion of the course You get a certificate."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "and a towel."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Or is there a cafe at the club?"
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "I recommend you watch some videos we use for training."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Yes, there are plenty in the changing rooms."
+    }
+  ]
 }

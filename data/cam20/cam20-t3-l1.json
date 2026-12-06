@@ -2081,5 +2081,67 @@
       346.36
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>Furniture</span><span> </span><span>Rental</span><span> </span><span>Companies</span></span></div></caption><tbody><tr><th><span><span>Name</span><span> </span><span>of</span><span> </span><span>company</span></span></th><th><span><span>Information</span><span> </span><span>about</span><span> </span><span>costs</span></span></th><th><span><span>Additional</span><span> </span><span>notes</span></span></th></tr><tr><td><span><span>Peak</span><span> </span><span>Rentals</span></span></td><td><span><span>Prices</span><span> </span><span>range</span><span> </span><span>from</span><span> $</span><span>105</span><span> </span><span>to</span><span> $</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>per</span><span> </span><span>room</span><span> </span><span>per</span><span> </span><span>month</span></span></td><td><ul><li><span><span>The</span><span> </span><span>furniture</span><span> </span><span>is</span><span> </span><span>very</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>Delivers</span><span> </span><span>in</span><span> </span><span>1-2</span><span> </span><span>days</span></span></li><li><span><span>Special</span><span> </span><span>offer</span><span>: </span><span>free</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>with</span><span> </span><span>every</span><span> </span><span>living</span><span> </span><span>room</span><span> </span><span>set</span></span></li></ul></td></tr><tr><td><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>and</span><span> </span><span>Oliver</span></span></td><td><span><span>Mid-range</span><span> </span><span>prices</span><span> </span><span>12</span><span>% </span><span>monthly</span><span> </span><span>fee</span><span> </span><span>for</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td><td><span><span>Also</span><span> </span><span>offers</span><span> </span><span>a</span><span> </span><span>cleaning</span><span> </span><span>service</span></span></td></tr><tr><td><span><span>Larch</span><span> </span><span>Furniture</span></span></td><td><span><span>Offers</span><span> </span><span>cheapest</span><span> </span><span>prices</span><span> </span><span>for</span><span> </span><span>renting</span><span> </span><span>furniture</span><span> </span><span>and</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>items</span></span></td><td><ul><li><span><span>Must</span><span> </span><span>have</span><span> </span><span>own</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Minimum</span><span> </span><span>contract</span><span> </span><span>length</span><span>: </span><span>six</span><span> </span><span>months</span></span></li></ul></td></tr><tr><td><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>Rentals</span></span></td><td><span><span>See</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>for</span><span> </span><span>the</span><span> </span><span>most</span><span> </span><span>up-to-date</span><span> </span><span>prices</span></span></td><td><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>are</span><span> </span><span>allowed</span><span> </span><span>within</span><span> </span><span>7</span><span> </span><span>days</span><span> </span><span>of</span><span> </span><span>delivery</span></span></td></tr></tbody></table></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>Furniture</span><span> </span><span>Rental</span><span> </span><span>Companies</span></span></div></caption><tbody><tr><th><span><span>Name</span><span> </span><span>of</span><span> </span><span>company</span></span></th><th><span><span>Information</span><span> </span><span>about</span><span> </span><span>costs</span></span></th><th><span><span>Additional</span><span> </span><span>notes</span></span></th></tr><tr><td><span><span>Peak</span><span> </span><span>Rentals</span></span></td><td><span><span>Prices</span><span> </span><span>range</span><span> </span><span>from</span><span> $</span><span>105</span><span> </span><span>to</span><span> $</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>per</span><span> </span><span>room</span><span> </span><span>per</span><span> </span><span>month</span></span></td><td><ul><li><span><span>The</span><span> </span><span>furniture</span><span> </span><span>is</span><span> </span><span>very</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>Delivers</span><span> </span><span>in</span><span> </span><span>1-2</span><span> </span><span>days</span></span></li><li><span><span>Special</span><span> </span><span>offer</span><span>: </span><span>free</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>with</span><span> </span><span>every</span><span> </span><span>living</span><span> </span><span>room</span><span> </span><span>set</span></span></li></ul></td></tr><tr><td><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>and</span><span> </span><span>Oliver</span></span></td><td><span><span>Mid-range</span><span> </span><span>prices</span><span> </span><span>12</span><span>% </span><span>monthly</span><span> </span><span>fee</span><span> </span><span>for</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td><td><span><span>Also</span><span> </span><span>offers</span><span> </span><span>a</span><span> </span><span>cleaning</span><span> </span><span>service</span></span></td></tr><tr><td><span><span>Larch</span><span> </span><span>Furniture</span></span></td><td><span><span>Offers</span><span> </span><span>cheapest</span><span> </span><span>prices</span><span> </span><span>for</span><span> </span><span>renting</span><span> </span><span>furniture</span><span> </span><span>and</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>items</span></span></td><td><ul><li><span><span>Must</span><span> </span><span>have</span><span> </span><span>own</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Minimum</span><span> </span><span>contract</span><span> </span><span>length</span><span>: </span><span>six</span><span> </span><span>months</span></span></li></ul></td></tr><tr><td><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>Rentals</span></span></td><td><span><span>See</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>for</span><span> </span><span>the</span><span> </span><span>most</span><span> </span><span>up-to-date</span><span> </span><span>prices</span></span></td><td><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>are</span><span> </span><span>allowed</span><span> </span><span>within</span><span> </span><span>7</span><span> </span><span>days</span><span> </span><span>of</span><span> </span><span>delivery</span></span></td></tr></tbody></table></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It says the monthly price per room starts at $105 and goes up to $239."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Yes. People have mentioned that the furniture from Peak Rentals is more modern than any of the other companies."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "You'll also get a lamp at no extra cost."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Then you could try Aaron and Oliver."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "I'd say they're a mid price company, but if you chose them, you need to be aware that they charge an extra 12% every month in case of damage."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "That's for both furniture and also electronic equipment."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "First of all, you have to take out insurance on the furniture, and you need to organize that yourself."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "It's called Space Rentals, and it's located very near to the house."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "So it's best to use their app to find out what it would cost you to use them."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "One good thing about that company is that if you don't like the furniture once it's delivered, you can request exchanges, as long as you do that within a week of receiving it."
+    }
+  ]
 }

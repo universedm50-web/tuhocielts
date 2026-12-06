@@ -1975,5 +1975,73 @@
       343.52
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>CAR</span><span> </span><span>INSURANCE</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Patrick Jones\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Address</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>, </span><span>Greendale</span></span></div><div><span><span>Contact</span><span> </span><span>number</span><span>: </span><span>730453</span></span></div><div><span><span>Occupation</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Size</span><span> </span><span>of</span><span> </span><span>car</span><span> </span><span>engine</span><span>: </span><span>1200cc</span></span></div><div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>car</span><span>:</span></span></div><ul><li><span><span>Manufacturer</span><span>: </span><span>Hewton</span></span></li><li><span><span>Model</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Year</span><span>: </span><span>1997</span></span></li></ul></div><div><span><span>Previous</span><span> </span><span>insurance</span><span> </span><span>company</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Any</span><span> </span><span>insurance</span><span> </span><span>claims</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>last</span><span> </span><span>five</span><span> </span><span>years</span><span>? </span><span>YES</span><span> ✓ </span><span>NO</span></span></div><div><span><span>If</span><span> </span><span>yes</span><span>, </span><span>give</span><span> </span><span>brief</span><span> </span><span>details</span><span>: </span><span>Car</span><span> </span><span>was</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>in</span><span> </span><span>1999</span></span></div><div><span><span>Name</span><span>(</span><span>s</span><span>) </span><span>of</span><span> </span><span>other</span><span> </span><span>driver</span><span>(</span><span>s</span><span>): </span><span>Simon</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>Relationship</span><span> </span><span>to</span><span> </span><span>main</span><span> </span><span>driver</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></div><div><div><span><span>Uses</span><span> </span><span>of</span><span> </span><span>car</span><span>:</span></span></div><ul><li><span><span>social</span></span></li><li><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><span><span>Start</span><span> </span><span>date</span><span>: </span><span>31</span><span> </span><span>January</span></span></div><div><div><span><span>Recommended</span><span> </span><span>Insurance</span><span> </span><span>arrangement</span></span></div><ul><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>company</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Annual</span><span> </span><span>cost</span><span>: $</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>CAR</span><span> </span><span>INSURANCE</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Patrick Jones\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Address</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>, </span><span>Greendale</span></span></div><div><span><span>Contact</span><span> </span><span>number</span><span>: </span><span>730453</span></span></div><div><span><span>Occupation</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Size</span><span> </span><span>of</span><span> </span><span>car</span><span> </span><span>engine</span><span>: </span><span>1200cc</span></span></div><div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>car</span><span>:</span></span></div><ul><li><span><span>Manufacturer</span><span>: </span><span>Hewton</span></span></li><li><span><span>Model</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Year</span><span>: </span><span>1997</span></span></li></ul></div><div><span><span>Previous</span><span> </span><span>insurance</span><span> </span><span>company</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Any</span><span> </span><span>insurance</span><span> </span><span>claims</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>last</span><span> </span><span>five</span><span> </span><span>years</span><span>? </span><span>YES</span><span> ✓ </span><span>NO</span></span></div><div><span><span>If</span><span> </span><span>yes</span><span>, </span><span>give</span><span> </span><span>brief</span><span> </span><span>details</span><span>: </span><span>Car</span><span> </span><span>was</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>in</span><span> </span><span>1999</span></span></div><div><span><span>Name</span><span>(</span><span>s</span><span>) </span><span>of</span><span> </span><span>other</span><span> </span><span>driver</span><span>(</span><span>s</span><span>): </span><span>Simon</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>Relationship</span><span> </span><span>to</span><span> </span><span>main</span><span> </span><span>driver</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></div><div><div><span><span>Uses</span><span> </span><span>of</span><span> </span><span>car</span><span>:</span></span></div><ul><li><span><span>social</span></span></li><li><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><span><span>Start</span><span> </span><span>date</span><span>: </span><span>31</span><span> </span><span>January</span></span></div><div><div><span><span>Recommended</span><span> </span><span>Insurance</span><span> </span><span>arrangement</span></span></div><ul><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>company</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Annual</span><span> </span><span>cost</span><span>: $</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's 27 Bank Road."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "Dentist."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Yes, SABLE."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Yes, it was Northern Star."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "It was stolen, but..."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "PAYNTER."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "He's my brother-in-law."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Well, um mainly for social use."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Yes, sometimes."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Mr Jones, I'm getting a couple of quotes coming up on the computer now, and best bet looks like being with a company called Red Flag."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "And that comes out at $450 per year."
+    }
+  ]
 }

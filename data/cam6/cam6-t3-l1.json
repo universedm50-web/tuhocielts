@@ -2358,5 +2358,73 @@
       367.64
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>OPENING</span><span> </span><span>A</span><span> </span><span>BANK</span><span> </span><span>ACCOUNT</span></span></div><div><div><span><em> (Example) </em><span><span>Application</span><span> </span><span>for</span><span> </span><span>a</span><span><input disabled=\"disabled\" placeholder=\"Current\" type=\"text\" value=\"\"></span><span>bank</span><span> </span><span>account</span></span></span></div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>current</span><span> </span><span>account</span><span>: </span><span>The</span><span> '</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>' </span><span>account</span></span></div><div><span><span>Full</span><span> </span><span>name</span><span> </span><span>of</span><span> </span><span>applicant</span><span>: </span><span>Pieter</span><span> </span><span>Henes</span></span></div><div><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Joint</span><span> </span><span>account</span><span> </span><span>holder</span><span>(</span><span>s</span><span>): </span><span>No</span></span></div><div><span><span>Current</span><span> </span><span>address</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>Exeter</span></span></div><div><span><span>Time</span><span> </span><span>at</span><span> </span><span>current</span><span> </span><span>address</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Previous</span><span> </span><span>address</span><span>: </span><span>Rielsdorf</span><span> </span><span>2</span><span>, </span><span>Utrecht</span><span>, </span><span>Holland</span></span></div><div><div><span><span>Telephone</span><span>:</span></span></div><ul><li><span><span>work</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>home</span><span> </span><span>796431</span></span></li></ul></div><div><span><span>Occupation</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>Identity</span><span> (</span><span>security</span><span>): </span><span>Name</span><span> </span><span>of</span><span> </span><span>his</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>: </span><span>Siti</span></span></div><div><div><span><span>Opening</span><span> </span><span>sum</span><span>:</span></span></div><ul><li><span><span>€</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>to</span><span> </span><span>be</span><span> </span><span>transferred</span><span> </span><span>from</span><span> </span><span>Fransen</span><span> </span><span>Bank</span><span>, </span><span>Utrecht</span></span></li></ul></div><div><span><span>Statements</span><span>: </span><span>Every</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div><div><span><span>Requests</span><span>: </span><span>Supply</span><span> </span><span>information</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>bank</span><span>'</span><span>s</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>service</span></span></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>OPENING</span><span> </span><span>A</span><span> </span><span>BANK</span><span> </span><span>ACCOUNT</span></span></div><div><div><span><em> (Example) </em><span><span>Application</span><span> </span><span>for</span><span> </span><span>a</span><span><input disabled=\"disabled\" placeholder=\"Current\" type=\"text\" value=\"\"></span><span>bank</span><span> </span><span>account</span></span></span></div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>current</span><span> </span><span>account</span><span>: </span><span>The</span><span> '</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>' </span><span>account</span></span></div><div><span><span>Full</span><span> </span><span>name</span><span> </span><span>of</span><span> </span><span>applicant</span><span>: </span><span>Pieter</span><span> </span><span>Henes</span></span></div><div><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Joint</span><span> </span><span>account</span><span> </span><span>holder</span><span>(</span><span>s</span><span>): </span><span>No</span></span></div><div><span><span>Current</span><span> </span><span>address</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>Exeter</span></span></div><div><span><span>Time</span><span> </span><span>at</span><span> </span><span>current</span><span> </span><span>address</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Previous</span><span> </span><span>address</span><span>: </span><span>Rielsdorf</span><span> </span><span>2</span><span>, </span><span>Utrecht</span><span>, </span><span>Holland</span></span></div><div><div><span><span>Telephone</span><span>:</span></span></div><ul><li><span><span>work</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>home</span><span> </span><span>796431</span></span></li></ul></div><div><span><span>Occupation</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>Identity</span><span> (</span><span>security</span><span>): </span><span>Name</span><span> </span><span>of</span><span> </span><span>his</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>: </span><span>Siti</span></span></div><div><div><span><span>Opening</span><span> </span><span>sum</span><span>:</span></span></div><ul><li><span><span>€</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>to</span><span> </span><span>be</span><span> </span><span>transferred</span><span> </span><span>from</span><span> </span><span>Fransen</span><span> </span><span>Bank</span><span>, </span><span>Utrecht</span></span></li></ul></div><div><span><span>Statements</span><span>: </span><span>Every</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div><div><span><span>Requests</span><span>: </span><span>Supply</span><span> </span><span>information</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>bank</span><span>'</span><span>s</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>service</span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "I've decided on the one called 'Select'."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "The 27th of the 1st, 1973."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "15. Riverside."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Ah, just two weeks actually."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Yes, I think the number at my office is 6 0 6 2 9 5."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Oh, no, sorry, 6 1 6."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "I'm an engineer by profession."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Mother's might be better, it's less likely to be known."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Well, I'm going to transfer 2,000 euros from my Dutch account, uh, just till I get paid."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Can I have them sent once a month?"
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "I was thinking of registering for your internet service at some stage."
+    }
+  ]
 }

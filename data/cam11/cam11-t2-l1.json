@@ -2577,5 +2577,67 @@
       425.74
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Enquiry</span><span> </span><span>about</span><span> </span><span>joining</span><span> </span><span>Youth</span><span> </span><span>Council</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>: </span><span>Roger</span><span><input disabled=\"disabled\" placeholder=\"Brown\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Age</span><span>: </span><span>18</span></span></div><div><span><span>Currently</span><span> </span><span>staying</span><span> </span><span>in</span><span> </span><span>a</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>during</span><span> </span><span>the</span><span> </span><span>week</span></span></div><div><span><span>Postal</span><span> </span><span>address</span><span>: </span><span>17</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Street</span><span>, </span><span>Stamford</span><span>, </span><span>Lincs</span></span></div><div><span><span>Postcode</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Occupation</span><span>: </span><span>student</span><span> </span><span>and</span><span> </span><span>part-time</span><span> </span><span>job</span><span> </span><span>as</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Studying</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>major</span><span> </span><span>subject</span><span>) </span><span>and</span><span> </span><span>history</span><span> (</span><span>minor</span><span> </span><span>subject</span><span>)</span></span></div><div><span><span>Hobbies</span><span>: </span><span>does</span><span> </span><span>a</span><span> </span><span>lot</span><span> </span><span>of</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>, </span><span>and</span><span> </span><span>is</span><span> </span><span>interested</span><span> </span><span>in</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></div><div><span><span>On</span><span> </span><span>Youth</span><span> </span><span>Council</span><span>, </span><span>wants</span><span> </span><span>to</span><span> </span><span>work</span><span> </span><span>with</span><span> </span><span>young</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>are</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></div><div><span><span>Will</span><span> </span><span>come</span><span> </span><span>to</span><span> </span><span>talk</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>Elections</span><span> </span><span>Officer</span><span> </span><span>next</span><span> </span><span>Monday</span><span> </span><span>at</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>pm</span></span></div><div><span><span>Mobile</span><span> </span><span>number</span><span>:</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Enquiry</span><span> </span><span>about</span><span> </span><span>joining</span><span> </span><span>Youth</span><span> </span><span>Council</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>: </span><span>Roger</span><span><input disabled=\"disabled\" placeholder=\"Brown\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Age</span><span>: </span><span>18</span></span></div><div><span><span>Currently</span><span> </span><span>staying</span><span> </span><span>in</span><span> </span><span>a</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>during</span><span> </span><span>the</span><span> </span><span>week</span></span></div><div><span><span>Postal</span><span> </span><span>address</span><span>: </span><span>17</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Street</span><span>, </span><span>Stamford</span><span>, </span><span>Lincs</span></span></div><div><span><span>Postcode</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Occupation</span><span>: </span><span>student</span><span> </span><span>and</span><span> </span><span>part-time</span><span> </span><span>job</span><span> </span><span>as</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Studying</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>major</span><span> </span><span>subject</span><span>) </span><span>and</span><span> </span><span>history</span><span> (</span><span>minor</span><span> </span><span>subject</span><span>)</span></span></div><div><span><span>Hobbies</span><span>: </span><span>does</span><span> </span><span>a</span><span> </span><span>lot</span><span> </span><span>of</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>, </span><span>and</span><span> </span><span>is</span><span> </span><span>interested</span><span> </span><span>in</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></div><div><span><span>On</span><span> </span><span>Youth</span><span> </span><span>Council</span><span>, </span><span>wants</span><span> </span><span>to</span><span> </span><span>work</span><span> </span><span>with</span><span> </span><span>young</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>are</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></div><div><span><span>Will</span><span> </span><span>come</span><span> </span><span>to</span><span> </span><span>talk</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>Elections</span><span> </span><span>Officer</span><span> </span><span>next</span><span> </span><span>Monday</span><span> </span><span>at</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>pm</span></span></div><div><span><span>Mobile</span><span> </span><span>number</span><span>:</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "At the moment, I'm looking for a flat to rent here, so I'm in a hostel from Monday to Friday."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "That's 17, Buckleigh Street - BUCKLEIGH."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "P, e, nine, seven, q, t."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "I've just finished a short-term contract as a courier, and now I'm working as a waiter in one of the big hotels."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "My ambition is to go into Parliament eventually, so my major subject is politics."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Well, I spend quite a lot of time cycling."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "For relaxation, I'm also keen on the cinema."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Well, my sister is blind, so I'm particularly interested in working with disabled young people to try and improve the quality of their lives."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Well, would 4:30 be OK?"
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Yes, my mobile number is 07788136711."
+    }
+  ]
 }

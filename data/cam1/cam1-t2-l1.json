@@ -2310,5 +2310,91 @@
       409.28
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><div><strong><span><span>KATE</span></span></strong><ul><li><span><em> (Example) </em><span><span>Her</span><span> </span><span>first</span><span> </span><span>impressions</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>town</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Quiet\" type=\"text\" value=\"\"></span></span></span></li><li><span><span>Type</span><span> </span><span>of</span><span> </span><span>accommodation</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Her</span><span> </span><span>feelings</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>accommodation</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>Her</span><span> </span><span>feelings</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>other</span><span> </span><span>students</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>course</span><span>: </span><span>Environmental</span><span> </span><span>Studies</span></span></li><li><span><span>Difficulties</span><span> </span><span>experienced</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>course</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>Suggestions</span><span> </span><span>for</span><span> </span><span>improving</span><span> </span><span>the</span><span> </span><span>course</span><span>:</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></div><div><strong><span><span>LUKI</span></span></strong><ul><li><span><span>First</span><span> </span><span>type</span><span> </span><span>of</span><span> </span><span>accommodation</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>Problem</span><span> </span><span>with</span><span> </span><span>the</span><span> </span><span>first</span><span> </span><span>accommodation</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Second</span><span> </span><span>type</span><span> </span><span>of</span><span> </span><span>accommodation</span><span>:</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>course</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Comments</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>course</span><span>: </span><span>Computer</span><span> </span><span>room</span><span> </span><span>busy</span></span></li><li><span><span>Suggestions</span><span> </span><span>for</span><span> </span><span>improving</span><span> </span><span>the</span><span> </span><span>course</span><span>:</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><div><strong><span><span>KATE</span></span></strong><ul><li><span><em> (Example) </em><span><span>Her</span><span> </span><span>first</span><span> </span><span>impressions</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>town</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Quiet\" type=\"text\" value=\"\"></span></span></span></li><li><span><span>Type</span><span> </span><span>of</span><span> </span><span>accommodation</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Her</span><span> </span><span>feelings</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>accommodation</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>Her</span><span> </span><span>feelings</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>other</span><span> </span><span>students</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>course</span><span>: </span><span>Environmental</span><span> </span><span>Studies</span></span></li><li><span><span>Difficulties</span><span> </span><span>experienced</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>course</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>Suggestions</span><span> </span><span>for</span><span> </span><span>improving</span><span> </span><span>the</span><span> </span><span>course</span><span>:</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></div><div><strong><span><span>LUKI</span></span></strong><ul><li><span><span>First</span><span> </span><span>type</span><span> </span><span>of</span><span> </span><span>accommodation</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>Problem</span><span> </span><span>with</span><span> </span><span>the</span><span> </span><span>first</span><span> </span><span>accommodation</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Second</span><span> </span><span>type</span><span> </span><span>of</span><span> </span><span>accommodation</span><span>:</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>course</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Comments</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>course</span><span>: </span><span>Computer</span><span> </span><span>room</span><span> </span><span>busy</span></span></li><li><span><span>Suggestions</span><span> </span><span>for</span><span> </span><span>improving</span><span> </span><span>the</span><span> </span><span>course</span><span>:</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Well, I went straight into student accommodation."
+    },
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It was a kind of student hostel."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "But sometimes I wished I had, the food at the hostel was awful."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Ha, to be honest, I haven't managed to make many friends, even though the place is full."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "People seem to keep to themselves."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "They're not really very friendly."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "I've enjoyed the course, but I feel there hasn't been enough contact with the lecturers."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Uh. They all seem to be incredibly busy."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "I think it would be helpful to have meetings with lecturers on the course, say once a fortnight - something like that."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "At first, I stayed with a family for 3 months."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "They were very kind to me, but they had three young children, and I found it difficult to study."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "So, after 3 months, I moved out, and now I live with two other students in a student house."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "I'm doing a Bachelor of Computing."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "But it would certainly help if we could reserve computer time."
+    }
+  ]
 }

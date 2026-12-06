@@ -2155,5 +2155,67 @@
       414.91
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1 and 2</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><span><em> (Example) </em><span><span><span><span>Gavin</span><span> </span><span>moved</span><span> </span><span>into</span><span> </span><span>his</span><span> </span><span>apartment</span><span><button type=\"button\" disabled=\"\"><span><span>B</span></span></button></span></span></span><span><span><span>A</span><span> </span><span>two</span><span> </span><span>days</span><span> </span><span>ago</span><span>.</span></span></span><span><span><span>B</span><span> </span><span>two</span><span> </span><span>weeks</span><span> </span><span>ago</span><span>.</span></span></span><span><span><span>C</span><span> </span><span>two</span><span> </span><span>months</span><span> </span><span>ago</span><span>.</span></span></span></span></span></div><div><div><span><span>1</span></span><span><span>Gavin</span><span>'</span><span>s</span><span> </span><span>apartment</span><span> </span><span>is</span><span> </span><span>located</span><span> </span><span>on</span><span> </span><span>the</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>ground</span><span> </span><span>floor</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>second</span><span> </span><span>floor</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>third</span><span> </span><span>floor</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>2</span></span><span><span>The</span><span> </span><span>monthly</span><span> </span><span>rent</span><span> </span><span>for</span><span> </span><span>Gavin</span><span>'</span><span>s</span><span> </span><span>apartment</span><span> </span><span>is</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>$</span><span>615</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>$</span><span>650</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>$</span><span>655</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 3-6</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>ITEM</span></span></th><th><span><span>VALUE</span></span></th></tr><tr><td><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></td><td><span><span>$</span><span>450</span></span></td></tr><tr><td><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></td><td><span><span>$</span><span>1</span><span>,</span><span>150</span></span></td></tr><tr><td><span><span>Watches</span></span></td><td><span><span>$</span><span>2</span><span>,</span><span>000</span></span></td></tr><tr><td><span><span>CDs</span><span> </span><span>and</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td><td><span><span>$</span><span>400</span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Total</span><span> </span><span>annual</span><span> </span><span>cost</span><span> </span><span>of</span><span> </span><span>insurance</span><span> $</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div></td></tr></tbody></table></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the form below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><table><caption><div><span><span>INSURANCE</span><span> </span><span>APPLICATION</span><span> </span><span>FORM</span></span></div></caption><tbody><tr><th><span><span>Name</span><span>:</span></span></th><td><span><span>Mr</span><span> </span><span>Gavin</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></td></tr><tr><th><span><span>Address</span><span>:</span></span></th><td><ul><li><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>Biggins</span><span> </span><span>Street</span></span></li><li><span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></td></tr><tr><th><span><span>Date</span><span> </span><span>of</span><span> </span><span>Birth</span><span>:</span></span></th><td><span><span>12th</span><span> </span><span>November</span><span> </span><span>1980</span></span></td></tr><tr><th><span><span>Telephone</span><span>:</span></span></th><td><span><span>Home</span><span>: </span><span>9872</span><span> </span><span>4855</span></span></td></tr><tr><th><span><span>Nationality</span><span>:</span></span></th><td><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></td></tr></tbody></table></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1 and 2</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><span><em> (Example) </em><span><span><span><span>Gavin</span><span> </span><span>moved</span><span> </span><span>into</span><span> </span><span>his</span><span> </span><span>apartment</span><span><button type=\"button\" disabled=\"\"><span><span>B</span></span></button></span></span></span><span><span><span>A</span><span> </span><span>two</span><span> </span><span>days</span><span> </span><span>ago</span><span>.</span></span></span><span><span><span>B</span><span> </span><span>two</span><span> </span><span>weeks</span><span> </span><span>ago</span><span>.</span></span></span><span><span><span>C</span><span> </span><span>two</span><span> </span><span>months</span><span> </span><span>ago</span><span>.</span></span></span></span></span></div><div><div><span><span>1</span></span><span><span>Gavin</span><span>'</span><span>s</span><span> </span><span>apartment</span><span> </span><span>is</span><span> </span><span>located</span><span> </span><span>on</span><span> </span><span>the</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>ground</span><span> </span><span>floor</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>second</span><span> </span><span>floor</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>third</span><span> </span><span>floor</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>2</span></span><span><span>The</span><span> </span><span>monthly</span><span> </span><span>rent</span><span> </span><span>for</span><span> </span><span>Gavin</span><span>'</span><span>s</span><span> </span><span>apartment</span><span> </span><span>is</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>$</span><span>615</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>$</span><span>650</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>$</span><span>655</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 3-6</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>ITEM</span></span></th><th><span><span>VALUE</span></span></th></tr><tr><td><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></td><td><span><span>$</span><span>450</span></span></td></tr><tr><td><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></td><td><span><span>$</span><span>1</span><span>,</span><span>150</span></span></td></tr><tr><td><span><span>Watches</span></span></td><td><span><span>$</span><span>2</span><span>,</span><span>000</span></span></td></tr><tr><td><span><span>CDs</span><span> </span><span>and</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td><td><span><span>$</span><span>400</span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Total</span><span> </span><span>annual</span><span> </span><span>cost</span><span> </span><span>of</span><span> </span><span>insurance</span><span> $</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div></td></tr></tbody></table></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the form below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><table><caption><div><span><span>INSURANCE</span><span> </span><span>APPLICATION</span><span> </span><span>FORM</span></span></div></caption><tbody><tr><th><span><span>Name</span><span>:</span></span></th><td><span><span>Mr</span><span> </span><span>Gavin</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></td></tr><tr><th><span><span>Address</span><span>:</span></span></th><td><ul><li><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>Biggins</span><span> </span><span>Street</span></span></li><li><span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></td></tr><tr><th><span><span>Date</span><span> </span><span>of</span><span> </span><span>Birth</span><span>:</span></span></th><td><span><span>12th</span><span> </span><span>November</span><span> </span><span>1980</span></span></td></tr><tr><th><span><span>Telephone</span><span>:</span></span></th><td><span><span>Home</span><span>: </span><span>9872</span><span> </span><span>4855</span></span></td></tr><tr><th><span><span>Nationality</span><span>:</span></span></th><td><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></td></tr></tbody></table></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "Um. It's on the third, no, uh, 2nd floor."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "It's $615 per month."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Uh. $450."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "And the stereo system cost $1,150."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "No, each one, and all together, the CDs and books cost me about $400."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Um. It comes to yeah, $184 for a 12 month period."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "That's MURRAY."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "And the address is 16C."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "It's two words, 'South Hills'."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "No, I was born in London, although my mother is from Tasmania."
+    }
+  ]
 }

@@ -2612,5 +2612,67 @@
       381.13
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>MINTONS</span><span> </span><span>CAR</span><span> </span><span>MART</span><span> - </span><span>Customer</span><span> </span><span>Enquiry</span></span></div><div><div><span><em> (Example) </em><span><span>Make</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Lida\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Engine</span><span> </span><span>size</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Model</span><span>: </span><span>Max</span></span></div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>gears</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Preferred</span><span> </span><span>colour</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>blue</span></span></div><div><strong><span><span>FINANCE</span></span></strong><ul><li><span><span>Customer</span><span> </span><span>wishes</span><span> </span><span>to</span><span> </span><span>arrange</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>Part</span><span> </span><span>exchange</span><span>? </span><span>yes</span></span></li></ul></div><div><strong><span><span>PERSONAL</span><span> </span><span>DETAILS</span></span></strong><ul><li><span><span>Name</span><span>: </span><span>Wendy</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Title</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>Address</span><span>: </span><span>20</span><span>, </span><span>Green</span><span> </span><span>Banks</span><span>,</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>, </span><span>Hampshire</span></span></li><li><span><span>Postcode</span><span>: </span><span>GU8</span><span> </span><span>9EW</span></span></li><li><span><span>Contact</span><span> </span><span>number</span><span>: (</span><span>for</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>only</span><span>) </span><span>0798</span><span> </span><span>257643</span></span></li></ul></div><div><strong><span><span>CURRENT</span><span> </span><span>CAR</span></span></strong><ul><li><span><span>Make</span><span>: </span><span>Conti</span></span></li><li><div><span><span>Model</span><span>:</span></span></div><ul><li><span><span>Name</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Year</span><span>: </span><span>1994</span></span></li></ul></li><li><span><span>Mileage</span><span>: </span><span>maximum</span><span> </span><span>70</span><span>,</span><span>000</span></span></li><li><span><span>Colour</span><span>: </span><span>metallic</span><span> </span><span>grey</span></span></li><li><span><span>Condition</span><span>:</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>MINTONS</span><span> </span><span>CAR</span><span> </span><span>MART</span><span> - </span><span>Customer</span><span> </span><span>Enquiry</span></span></div><div><div><span><em> (Example) </em><span><span>Make</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Lida\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Engine</span><span> </span><span>size</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Model</span><span>: </span><span>Max</span></span></div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>gears</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Preferred</span><span> </span><span>colour</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>blue</span></span></div><div><strong><span><span>FINANCE</span></span></strong><ul><li><span><span>Customer</span><span> </span><span>wishes</span><span> </span><span>to</span><span> </span><span>arrange</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>Part</span><span> </span><span>exchange</span><span>? </span><span>yes</span></span></li></ul></div><div><strong><span><span>PERSONAL</span><span> </span><span>DETAILS</span></span></strong><ul><li><span><span>Name</span><span>: </span><span>Wendy</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Title</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>Address</span><span>: </span><span>20</span><span>, </span><span>Green</span><span> </span><span>Banks</span><span>,</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>, </span><span>Hampshire</span></span></li><li><span><span>Postcode</span><span>: </span><span>GU8</span><span> </span><span>9EW</span></span></li><li><span><span>Contact</span><span> </span><span>number</span><span>: (</span><span>for</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>only</span><span>) </span><span>0798</span><span> </span><span>257643</span></span></li></ul></div><div><strong><span><span>CURRENT</span><span> </span><span>CAR</span></span></strong><ul><li><span><span>Make</span><span>: </span><span>Conti</span></span></li><li><div><span><span>Model</span><span>:</span></span></div><ul><li><span><span>Name</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Year</span><span>: </span><span>1994</span></span></li></ul></li><li><span><span>Mileage</span><span>: </span><span>maximum</span><span> </span><span>70</span><span>,</span><span>000</span></span></li><li><span><span>Colour</span><span>: </span><span>metallic</span><span> </span><span>grey</span></span></li><li><span><span>Condition</span><span>:</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "A 1.4 should do."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "I'd want automatic."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Hmm, but actually I think I prefer this lighter shade here, sky."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "I'd like credit provided the terms are reasonable."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "Wendy Harries, that's HARRIES."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "It's Doctor, actually."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Alton."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "I can give you a number just for messages, and then I'll get back to you when I can."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "I think it's 1996 and it's called a lion, like the animal."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "I'd probably describe it as reasonable."
+    }
+  ]
 }

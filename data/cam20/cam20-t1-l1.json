@@ -2397,5 +2397,67 @@
       375.88
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Name</span><span> </span><span>of</span><span> </span><span>restaurant</span></span></th><th><span><span>Location</span></span></th><th><span><span>Reason</span><span> </span><span>for</span><span> </span><span>recommendation</span></span></th><th><span><span>Other</span><span> </span><span>comments</span></span></th></tr><tr><td><span><span>The</span><span> </span><span>Junction</span></span></td><td><span><span>Greyson</span><span> </span><span>Street</span><span>, </span><span>near</span><span> </span><span>the</span><span> </span><span>station</span></span></td><td><span><span>Good</span><span> </span><span>for</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>are</span><span> </span><span>especially</span><span> </span><span>keen</span><span> </span><span>on</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></td><td><ul><li><span><span>Quite</span><span> </span><span>expensive</span></span></li><li><span><span>The</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>is</span><span> </span><span>a</span><span> </span><span>good</span><span> </span><span>place</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>drink</span></span></li></ul></td></tr><tr><td><span><span>Paloma</span></span></td><td><span><span>In</span><span> </span><span>Bow</span><span> </span><span>Street</span><span> </span><span>next</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>cinema</span></span></td><td><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>food</span><span>, </span><span>good</span><span> </span><span>for</span><span> </span><span>sharing</span></span></td><td><ul><li><span><span>Staff</span><span> </span><span>are</span><span> </span><span>very</span><span> </span><span>friendly</span></span></li><li><span><span>Need</span><span> </span><span>to</span><span> </span><span>pay</span><span> £</span><span>50</span><span> </span><span>deposit</span></span></li><li><span><span>A</span><span> </span><span>limited</span><span> </span><span>selection</span><span> </span><span>of</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>food</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>menu</span></span></li></ul></td></tr><tr><td><span><span>The</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td><td><span><span>At</span><span> </span><span>the</span><span> </span><span>top</span><span> </span><span>of</span><span> </span><span>a</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td><td><ul><li><span><span>A</span><span> </span><span>famous</span><span> </span><span>chef</span></span></li><li><span><span>All</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>are</span><span> </span><span>very</span><span> </span><span>good</span></span></li><li><span><span>Only</span><span> </span><span>uses</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>ingredients</span></span></li></ul></td><td><ul><li><span><span>Set</span><span> </span><span>lunch</span><span> </span><span>costs</span><span> £</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>per</span><span> </span><span>person</span></span></li><li><span><span>Portions</span><span> </span><span>probably</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>size</span></span></li></ul></td></tr></tbody></table></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Name</span><span> </span><span>of</span><span> </span><span>restaurant</span></span></th><th><span><span>Location</span></span></th><th><span><span>Reason</span><span> </span><span>for</span><span> </span><span>recommendation</span></span></th><th><span><span>Other</span><span> </span><span>comments</span></span></th></tr><tr><td><span><span>The</span><span> </span><span>Junction</span></span></td><td><span><span>Greyson</span><span> </span><span>Street</span><span>, </span><span>near</span><span> </span><span>the</span><span> </span><span>station</span></span></td><td><span><span>Good</span><span> </span><span>for</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>are</span><span> </span><span>especially</span><span> </span><span>keen</span><span> </span><span>on</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></td><td><ul><li><span><span>Quite</span><span> </span><span>expensive</span></span></li><li><span><span>The</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>is</span><span> </span><span>a</span><span> </span><span>good</span><span> </span><span>place</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>drink</span></span></li></ul></td></tr><tr><td><span><span>Paloma</span></span></td><td><span><span>In</span><span> </span><span>Bow</span><span> </span><span>Street</span><span> </span><span>next</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>cinema</span></span></td><td><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>food</span><span>, </span><span>good</span><span> </span><span>for</span><span> </span><span>sharing</span></span></td><td><ul><li><span><span>Staff</span><span> </span><span>are</span><span> </span><span>very</span><span> </span><span>friendly</span></span></li><li><span><span>Need</span><span> </span><span>to</span><span> </span><span>pay</span><span> £</span><span>50</span><span> </span><span>deposit</span></span></li><li><span><span>A</span><span> </span><span>limited</span><span> </span><span>selection</span><span> </span><span>of</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>food</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>menu</span></span></li></ul></td></tr><tr><td><span><span>The</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td><td><span><span>At</span><span> </span><span>the</span><span> </span><span>top</span><span> </span><span>of</span><span> </span><span>a</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td><td><ul><li><span><span>A</span><span> </span><span>famous</span><span> </span><span>chef</span></span></li><li><span><span>All</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>are</span><span> </span><span>very</span><span> </span><span>good</span></span></li><li><span><span>Only</span><span> </span><span>uses</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>ingredients</span></span></li></ul></td><td><ul><li><span><span>Set</span><span> </span><span>lunch</span><span> </span><span>costs</span><span> £</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>per</span><span> </span><span>person</span></span></li><li><span><span>Portions</span><span> </span><span>probably</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>size</span></span></li></ul></td></tr></tbody></table></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "it's probably the best restaurant in town for that."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "And before dinner, you can go up on the roof and have a drink."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Yeah, you can get lots of small dishes to share, which always works really well if you're in a group."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Not sure, I'd say the selection of those would be quite limited."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "AUDLEY."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "It's in that hotel near Baxter Bridge, on the top floor."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Anyway, it's had excellent reviews from all the newspapers."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "Everything at the restaurant has to be sourced within a short distance, and absolutely nothing flown in from abroad."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "That's quite reasonable for a top class restaurant, £30 a head."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "I imagine they'd be average."
+    }
+  ]
 }

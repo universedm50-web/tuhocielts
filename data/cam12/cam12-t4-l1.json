@@ -2513,5 +2513,67 @@
       422.87
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Cycle</span><span> </span><span>tour</span><span> </span><span>leader</span><span>: </span><span>Applicant</span><span> </span><span>enquiry</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>: </span><span>Margaret</span><span><input disabled=\"disabled\" placeholder=\"Smith\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>About</span><span> </span><span>the</span><span> </span><span>applicant</span><span>:</span></span></strong><ul><li><span><span>wants</span><span> </span><span>a</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>job</span></span></li><li><span><span>will</span><span> </span><span>soon</span><span> </span><span>start</span><span> </span><span>work</span><span> </span><span>as</span><span> </span><span>a</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>has</span><span> </span><span>led</span><span> </span><span>cycle</span><span> </span><span>trips</span><span> </span><span>in</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>interested</span><span> </span><span>in</span><span> </span><span>being</span><span> </span><span>a</span><span> </span><span>leader</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>cycling</span><span> </span><span>trip</span><span> </span><span>for</span><span> </span><span>families</span></span></li><li><span><span>is</span><span> </span><span>currently</span><span> </span><span>doing</span><span> </span><span>voluntary</span><span> </span><span>work</span><span> </span><span>with</span><span> </span><span>members</span><span> </span><span>of</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>club</span></span></li><li><span><span>available</span><span> </span><span>for</span><span> </span><span>five</span><span> </span><span>months</span><span> </span><span>from</span><span> </span><span>the</span><span> </span><span>1st</span><span> </span><span>of</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>can</span><span>'</span><span>t</span><span> </span><span>eat</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></div><div><strong><span><span>Contact</span><span> </span><span>details</span><span>:</span></span></strong><ul><li><span><span>address</span><span>: </span><span>27</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>Place</span><span>, </span><span>Dumfries</span></span></li><li><span><span>postcode</span><span>:</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><strong><span><span>Interview</span><span>:</span></span></strong><ul><li><span><span>interview</span><span> </span><span>at</span><span> </span><span>2</span><span>.</span><span>30</span><span> </span><span>pm</span><span> </span><span>on</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>will</span><span> </span><span>plan</span><span> </span><span>a</span><span> </span><span>short</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>about</span><span> </span><span>being</span><span> </span><span>a</span><span> </span><span>tour</span><span> </span><span>guide</span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Cycle</span><span> </span><span>tour</span><span> </span><span>leader</span><span>: </span><span>Applicant</span><span> </span><span>enquiry</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>: </span><span>Margaret</span><span><input disabled=\"disabled\" placeholder=\"Smith\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>About</span><span> </span><span>the</span><span> </span><span>applicant</span><span>:</span></span></strong><ul><li><span><span>wants</span><span> </span><span>a</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>job</span></span></li><li><span><span>will</span><span> </span><span>soon</span><span> </span><span>start</span><span> </span><span>work</span><span> </span><span>as</span><span> </span><span>a</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>has</span><span> </span><span>led</span><span> </span><span>cycle</span><span> </span><span>trips</span><span> </span><span>in</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>interested</span><span> </span><span>in</span><span> </span><span>being</span><span> </span><span>a</span><span> </span><span>leader</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>cycling</span><span> </span><span>trip</span><span> </span><span>for</span><span> </span><span>families</span></span></li><li><span><span>is</span><span> </span><span>currently</span><span> </span><span>doing</span><span> </span><span>voluntary</span><span> </span><span>work</span><span> </span><span>with</span><span> </span><span>members</span><span> </span><span>of</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>club</span></span></li><li><span><span>available</span><span> </span><span>for</span><span> </span><span>five</span><span> </span><span>months</span><span> </span><span>from</span><span> </span><span>the</span><span> </span><span>1st</span><span> </span><span>of</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>can</span><span>'</span><span>t</span><span> </span><span>eat</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></div><div><strong><span><span>Contact</span><span> </span><span>details</span><span>:</span></span></strong><ul><li><span><span>address</span><span>: </span><span>27</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>Place</span><span>, </span><span>Dumfries</span></span></li><li><span><span>postcode</span><span>:</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><strong><span><span>Interview</span><span>:</span></span></strong><ul><li><span><span>interview</span><span> </span><span>at</span><span> </span><span>2</span><span>.</span><span>30</span><span> </span><span>pm</span><span> </span><span>on</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>will</span><span> </span><span>plan</span><span> </span><span>a</span><span> </span><span>short</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>about</span><span> </span><span>being</span><span> </span><span>a</span><span> </span><span>tour</span><span> </span><span>guide</span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "No, temporary."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "I used to be a lawyer, and then I made a complete career change, and I'm going to be a doctor."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Yes, I've led several bike tours in Africa."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "Yes, I'm a volunteer worker in a youth club, where I help people to improve their cycling skills."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "My job is due to start on October the second, and I'm available from May the 1st until late September."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "Yes, I'm allergic to cheese."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Could you send it to 27 Arbuthnot Place - ARBUTHNOT - Place, Dumfries."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "DG74PH."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Got that, if you could return the application form by Friday this week, we can interview you on Tuesday next week, say 2:30 would that be possible for you?"
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "So, could you prepare a 10 minute talk about that please?"
+    }
+  ]
 }

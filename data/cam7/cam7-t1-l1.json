@@ -2488,5 +2488,67 @@
       465.19
     ]
   ],
-  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><span><span>Transport</span><span> </span><span>from</span><span> </span><span>Airport</span><span> </span><span>to</span><span> </span><span>Milton</span></span></div><div><div><span><em> (Example) </em><span><span>Distance</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"147\" type=\"text\" value=\"\"></span><span>miles</span></span></span></div><div><strong><span><span>Options</span><span>:</span></span></strong><ul><li><div><span><span>Car</span><span> </span><span>hire</span></span></div><ul><li><span><span>don</span><span>'</span><span>t</span><span> </span><span>want</span><span> </span><span>to</span><span> </span><span>drive</span></span></li></ul></li><li><div><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><ul><li><span><span>expensive</span></span></li></ul></li><li><div><span><span>Greyhound</span><span> </span><span>bus</span></span></div><ul><li><span><span>$</span><span>15</span><span> </span><span>single</span><span>, $</span><span>27</span><span>.</span><span>50</span><span> </span><span>return</span></span></li><li><span><span>direct</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>long</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></li><li><div><span><span>Airport</span><span> </span><span>Shuttle</span></span></div><ul><li><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>service</span></span></li><li><span><span>every</span><span> </span><span>2</span><span> </span><span>hours</span></span></li><li><span><span>$</span><span>35</span><span> </span><span>single</span><span>, $</span><span>65</span><span> </span><span>return</span></span></li><li><span><span>need</span><span> </span><span>to</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></li></ul></div></div></div></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>AIRPORT</span><span> </span><span>SHUTTLE</span><span> </span><span>BOOKING</span><span> </span><span>FORM</span></span></div><div><div><span><span>To</span><span>: </span><span>Milton</span></span></div><div><span><span>Date</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>No</span><span>. </span><span>of</span><span> </span><span>passengers</span><span>: </span><span>One</span></span></div><div><span><span>Bus</span><span> </span><span>Time</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>pm</span></span></div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>ticket</span><span>: </span><span>Single</span></span></div><div><span><span>Name</span><span>: </span><span>Janet</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></div><div><span><span>Flight</span><span> </span><span>No</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div><div><span><span>From</span><span>: </span><span>London</span><span> </span><span>Heathrow</span></span></div><div><span><span>Address</span><span> </span><span>in</span><span> </span><span>Milton</span><span>: </span><span>Vacation</span><span> </span><span>Motel</span><span>, </span><span>24</span><span>, </span><span>Kitchener</span><span> </span><span>Street</span></span></div><div><span><span>Fare</span><span>: $</span><span>35</span></span></div><div><span><span>Credit</span><span> </span><span>Card</span><span> </span><span>No</span><span>: (</span><span>Visa</span><span>)</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div></div>"
+  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><span><span>Transport</span><span> </span><span>from</span><span> </span><span>Airport</span><span> </span><span>to</span><span> </span><span>Milton</span></span></div><div><div><span><em> (Example) </em><span><span>Distance</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"147\" type=\"text\" value=\"\"></span><span>miles</span></span></span></div><div><strong><span><span>Options</span><span>:</span></span></strong><ul><li><div><span><span>Car</span><span> </span><span>hire</span></span></div><ul><li><span><span>don</span><span>'</span><span>t</span><span> </span><span>want</span><span> </span><span>to</span><span> </span><span>drive</span></span></li></ul></li><li><div><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><ul><li><span><span>expensive</span></span></li></ul></li><li><div><span><span>Greyhound</span><span> </span><span>bus</span></span></div><ul><li><span><span>$</span><span>15</span><span> </span><span>single</span><span>, $</span><span>27</span><span>.</span><span>50</span><span> </span><span>return</span></span></li><li><span><span>direct</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>long</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></li><li><div><span><span>Airport</span><span> </span><span>Shuttle</span></span></div><ul><li><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>service</span></span></li><li><span><span>every</span><span> </span><span>2</span><span> </span><span>hours</span></span></li><li><span><span>$</span><span>35</span><span> </span><span>single</span><span>, $</span><span>65</span><span> </span><span>return</span></span></li><li><span><span>need</span><span> </span><span>to</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></li></ul></div></div></div></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>AIRPORT</span><span> </span><span>SHUTTLE</span><span> </span><span>BOOKING</span><span> </span><span>FORM</span></span></div><div><div><span><span>To</span><span>: </span><span>Milton</span></span></div><div><span><span>Date</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>No</span><span>. </span><span>of</span><span> </span><span>passengers</span><span>: </span><span>One</span></span></div><div><span><span>Bus</span><span> </span><span>Time</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>pm</span></span></div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>ticket</span><span>: </span><span>Single</span></span></div><div><span><span>Name</span><span>: </span><span>Janet</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></div><div><span><span>Flight</span><span> </span><span>No</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div><div><span><span>From</span><span>: </span><span>London</span><span> </span><span>Heathrow</span></span></div><div><span><span>Address</span><span> </span><span>in</span><span> </span><span>Milton</span><span>: </span><span>Vacation</span><span> </span><span>Motel</span><span>, </span><span>24</span><span>, </span><span>Kitchener</span><span> </span><span>Street</span></span></div><div><span><span>Fare</span><span>: $</span><span>35</span></span></div><div><span><span>Credit</span><span> </span><span>Card</span><span> </span><span>No</span><span>: (</span><span>Visa</span><span>)</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "OK, in that case the quickest and most comfortable is a cab, and of course there are always plenty available, but it'll cost you."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "It goes directly from the airport here to the city center, and it's pretty fast."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Hmm. Too bad, the bus leaves at 3:45, so you would have quite a wait, more than 4 hours."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "It's a door to door service, and it would suit you much better, because there's one every two hours."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "But you do need to reserve a seat."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "I arrive on the 17th, so book it for then, please."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "And you said your expected time of arrival was 11:30, so if I book your shuttle for after 12, let's say 12:30, that should give you plenty of time to you know collect your baggage, maybe grab a coffee."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "No, it's THOMSON."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "Oh, uh, it's Air Canada flight number AC936 from London Heathrow."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "Yes, it's a visa card, and the number is 3303845020456837."
+    }
+  ]
 }

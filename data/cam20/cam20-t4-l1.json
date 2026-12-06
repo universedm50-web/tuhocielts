@@ -2157,5 +2157,79 @@
       339.82
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Advice</span><span> </span><span>on</span><span> </span><span>family</span><span> </span><span>visit</span></span></div><div><div><strong><span><span>Accommodation</span></span></strong><ul><li><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>Hotel</span><span> </span><span>on</span><span> </span><span>George</span><span> </span><span>Street</span></span></li><li><span><span>cost</span><span> </span><span>of</span><span> </span><span>family</span><span> </span><span>room</span><span> </span><span>per</span><span> </span><span>night</span><span>: £</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>(</span><span>approx</span><span>.)</span></span></li></ul></div><div><strong><span><span>Recommended</span><span> </span><span>trips</span></span></strong><ul><li><span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>tour</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>city</span><span> </span><span>centre</span><span> (</span><span>starts</span><span> </span><span>in</span><span> </span><span>Carlton</span><span> </span><span>Square</span><span>)</span></span></li><li><span><span>a</span><span> </span><span>trip</span><span> </span><span>by</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>to</span><span> </span><span>the</span><span> </span><span>old</span><span> </span><span>fort</span></span></li></ul></div><div><strong><span><span>Science</span><span> </span><span>Museum</span></span></strong><ul><li><span><span>best</span><span> </span><span>day</span><span> </span><span>to</span><span> </span><span>visit</span><span>:</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>see</span><span> </span><span>the</span><span> </span><span>exhibition</span><span> </span><span>about</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>, </span><span>which</span><span> </span><span>opens</span><span> </span><span>soon</span></span></li></ul></div><div><strong><span><span>Food</span></span></strong><ul><li><div><span><span>Clacton</span><span> </span><span>Market</span><span>:</span></span></div><ul><li><span><span>good</span><span> </span><span>for</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>food</span></span></li><li><span><span>need</span><span> </span><span>to</span><span> </span><span>have</span><span> </span><span>lunch</span><span> </span><span>before</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>p</span><span>.</span><span>m</span><span>.</span></span></li></ul></li></ul></div><div><strong><span><span>Theatre</span><span> </span><span>tickets</span></span></strong><ul><li><span><span>save</span><span> </span><span>up</span><span> </span><span>to</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>% </span><span>on</span><span> </span><span>ticket</span><span> </span><span>prices</span><span> </span><span>at</span><span> </span><span>bargaintickets</span><span>.</span><span>com</span></span></li></ul></div><div><strong><span><span>Free</span><span> </span><span>activities</span></span></strong><ul><li><div><span><span>Blakewell</span><span> </span><span>Gardens</span><span>:</span></span></div><ul><li><span><span>Roots</span><span> </span><span>Music</span><span> </span><span>Festival</span></span></li><li><span><span>climb</span><span> </span><span>Telegraph</span><span> </span><span>Hill</span><span> </span><span>to</span><span> </span><span>see</span><span> </span><span>a</span><span> </span><span>view</span><span> </span><span>of</span><span> </span><span>the</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Advice</span><span> </span><span>on</span><span> </span><span>family</span><span> </span><span>visit</span></span></div><div><div><strong><span><span>Accommodation</span></span></strong><ul><li><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>Hotel</span><span> </span><span>on</span><span> </span><span>George</span><span> </span><span>Street</span></span></li><li><span><span>cost</span><span> </span><span>of</span><span> </span><span>family</span><span> </span><span>room</span><span> </span><span>per</span><span> </span><span>night</span><span>: £</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>(</span><span>approx</span><span>.)</span></span></li></ul></div><div><strong><span><span>Recommended</span><span> </span><span>trips</span></span></strong><ul><li><span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>tour</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>city</span><span> </span><span>centre</span><span> (</span><span>starts</span><span> </span><span>in</span><span> </span><span>Carlton</span><span> </span><span>Square</span><span>)</span></span></li><li><span><span>a</span><span> </span><span>trip</span><span> </span><span>by</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>to</span><span> </span><span>the</span><span> </span><span>old</span><span> </span><span>fort</span></span></li></ul></div><div><strong><span><span>Science</span><span> </span><span>Museum</span></span></strong><ul><li><span><span>best</span><span> </span><span>day</span><span> </span><span>to</span><span> </span><span>visit</span><span>:</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>see</span><span> </span><span>the</span><span> </span><span>exhibition</span><span> </span><span>about</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>, </span><span>which</span><span> </span><span>opens</span><span> </span><span>soon</span></span></li></ul></div><div><strong><span><span>Food</span></span></strong><ul><li><div><span><span>Clacton</span><span> </span><span>Market</span><span>:</span></span></div><ul><li><span><span>good</span><span> </span><span>for</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>food</span></span></li><li><span><span>need</span><span> </span><span>to</span><span> </span><span>have</span><span> </span><span>lunch</span><span> </span><span>before</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>p</span><span>.</span><span>m</span><span>.</span></span></li></ul></li></ul></div><div><strong><span><span>Theatre</span><span> </span><span>tickets</span></span></strong><ul><li><span><span>save</span><span> </span><span>up</span><span> </span><span>to</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>% </span><span>on</span><span> </span><span>ticket</span><span> </span><span>prices</span><span> </span><span>at</span><span> </span><span>bargaintickets</span><span>.</span><span>com</span></span></li></ul></div><div><strong><span><span>Free</span><span> </span><span>activities</span></span></strong><ul><li><div><span><span>Blakewell</span><span> </span><span>Gardens</span><span>:</span></span></div><ul><li><span><span>Roots</span><span> </span><span>Music</span><span> </span><span>Festival</span></span></li><li><span><span>climb</span><span> </span><span>Telegraph</span><span> </span><span>Hill</span><span> </span><span>to</span><span> </span><span>see</span><span> </span><span>a</span><span> </span><span>view</span><span> </span><span>of</span><span> </span><span>the</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's actually on George Street."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "If you book a family room, it's about £125 per night."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "I think it's better to do a walking tour."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "There's one that starts from Carlton Square."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "If the weather's nice, one thing you could do is visit the old fort."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "You could get there by boat."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "They're here from Saturday for 4 nights, so Tuesday would be best I think."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "There's another one starting soon on space, which looks really good too."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "uh My cousin's vegetarian, I know it's one of the best places for that kind of food."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "You need to get there quite early though, at the weekend most of the stalls stop serving lunch at 2:30."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "On some seats, there's a 75% discount."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "And if you're in Blakewell Gardens - climb Telegraph Hill - you'll be able to look right down on the port."
+    }
+  ]
 }

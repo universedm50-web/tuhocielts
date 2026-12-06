@@ -2262,5 +2262,67 @@
       362.83
     ]
   ],
-  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>JOB</span><span> </span><span>ENQUIRY</span></span></div><div><div><ul><li><span><em> (Example) </em><span><span>Work</span><span> </span><span>at</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"a restaurant\" type=\"text\" value=\"\"></span></span></span></li><li><span><span>Type</span><span> </span><span>of</span><span> </span><span>work</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Number</span><span> </span><span>of</span><span> </span><span>hours</span><span> </span><span>per</span><span> </span><span>week</span><span>: </span><span>12</span><span> </span><span>hours</span></span></li><li><span><span>Would</span><span> </span><span>need</span><span> </span><span>work</span><span> </span><span>permit</span></span></li><li><span><span>Work</span><span> </span><span>in</span><span> </span><span>the</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>branch</span></span></li><li><span><span>Nearest</span><span> </span><span>bus</span><span> </span><span>stop</span><span>: </span><span>next</span><span> </span><span>to</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Pay</span><span>: £</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>an</span><span> </span><span>hour</span></span></li><li><div><span><span>Extra</span><span> </span><span>benefits</span><span>:</span></span></div><ul><li><span><span>a</span><span> </span><span>free</span><span> </span><span>dinner</span></span></li><li><span><span>extra</span><span> </span><span>pay</span><span> </span><span>when</span><span> </span><span>you</span><span> </span><span>work</span><span> </span><span>on</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>transport</span><span> </span><span>home</span><span> </span><span>when</span><span> </span><span>you</span><span> </span><span>work</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></li><li><div><span><span>Qualities</span><span> </span><span>required</span><span>:</span></span></div><ul><li><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>ability</span><span> </span><span>to</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></li><li><span><span>Interview</span><span> </span><span>arranged</span><span> </span><span>for</span><span>: </span><span>Thursday</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>at</span><span> </span><span>6</span><span> </span><span>p</span><span>.</span><span>m</span><span>.</span></span></li><li><span><span>Bring</span><span> </span><span>the</span><span> </span><span>names</span><span> </span><span>of</span><span> </span><span>two</span><span> </span><span>referees</span></span></li><li><span><span>Ask</span><span> </span><span>for</span><span>: </span><span>Samira</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>JOB</span><span> </span><span>ENQUIRY</span></span></div><div><div><ul><li><span><em> (Example) </em><span><span>Work</span><span> </span><span>at</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"a restaurant\" type=\"text\" value=\"\"></span></span></span></li><li><span><span>Type</span><span> </span><span>of</span><span> </span><span>work</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Number</span><span> </span><span>of</span><span> </span><span>hours</span><span> </span><span>per</span><span> </span><span>week</span><span>: </span><span>12</span><span> </span><span>hours</span></span></li><li><span><span>Would</span><span> </span><span>need</span><span> </span><span>work</span><span> </span><span>permit</span></span></li><li><span><span>Work</span><span> </span><span>in</span><span> </span><span>the</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>branch</span></span></li><li><span><span>Nearest</span><span> </span><span>bus</span><span> </span><span>stop</span><span>: </span><span>next</span><span> </span><span>to</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Pay</span><span>: £</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>an</span><span> </span><span>hour</span></span></li><li><div><span><span>Extra</span><span> </span><span>benefits</span><span>:</span></span></div><ul><li><span><span>a</span><span> </span><span>free</span><span> </span><span>dinner</span></span></li><li><span><span>extra</span><span> </span><span>pay</span><span> </span><span>when</span><span> </span><span>you</span><span> </span><span>work</span><span> </span><span>on</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>transport</span><span> </span><span>home</span><span> </span><span>when</span><span> </span><span>you</span><span> </span><span>work</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></li><li><div><span><span>Qualities</span><span> </span><span>required</span><span>:</span></span></div><ul><li><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>ability</span><span> </span><span>to</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></li><li><span><span>Interview</span><span> </span><span>arranged</span><span> </span><span>for</span><span>: </span><span>Thursday</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>at</span><span> </span><span>6</span><span> </span><span>p</span><span>.</span><span>m</span><span>.</span></span></li><li><span><span>Bring</span><span> </span><span>the</span><span> </span><span>names</span><span> </span><span>of</span><span> </span><span>two</span><span> </span><span>referees</span></span></li><li><span><span>Ask</span><span> </span><span>for</span><span>: </span><span>Samira</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>",
+  "guided_highlights": [
+    {
+      "q": [
+        "Q1"
+      ],
+      "text": "It's answering the phone."
+    },
+    {
+      "q": [
+        "Q2"
+      ],
+      "text": "The one we're recruiting for is in Hillsdunne Road."
+    },
+    {
+      "q": [
+        "Q3"
+      ],
+      "text": "Yes, the nearest one would probably be just beside the library."
+    },
+    {
+      "q": [
+        "Q4"
+      ],
+      "text": "We're offering £4.45 an hour."
+    },
+    {
+      "q": [
+        "Q5"
+      ],
+      "text": "And we also offer extra pay for working on national holidays."
+    },
+    {
+      "q": [
+        "Q6"
+      ],
+      "text": "if you're working after 11 o'clock, we drive you home."
+    },
+    {
+      "q": [
+        "Q7"
+      ],
+      "text": "Well, for this particular job, we want a clear voice, which you obviously do have."
+    },
+    {
+      "q": [
+        "Q8"
+      ],
+      "text": "And you must be able to think quickly, you know."
+    },
+    {
+      "q": [
+        "Q9"
+      ],
+      "text": "That'd be 22nd of October."
+    },
+    {
+      "q": [
+        "Q10"
+      ],
+      "text": "MANUJA."
+    }
+  ]
 }
