@@ -123,7 +123,7 @@
       "word": "operation",
       "ipa": "/ˌɒpəˈreɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -242,7 +242,7 @@
       "word": "volunteer",
       "ipa": "/ˌvɒlənˈtɪə(r)/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Work & Career"
@@ -657,7 +657,7 @@
       "word": "benefit",
       "ipa": "/ˈbenɪfɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Work & Career"
@@ -676,7 +676,7 @@
       "word": "gain",
       "ipa": "/ɡeɪn/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Society & Demographics"
@@ -957,7 +957,7 @@
       "word": "elderly",
       "ipa": "/ˈeldəli/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Health & Medicine"
@@ -1355,7 +1355,7 @@
       "word": "self-esteem",
       "ipa": "/ˌself ɪˈstiːm/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Society & Demographics"
@@ -1604,7 +1604,7 @@
       "word": "prospect",
       "ipa": "/ˈprɒspekt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1730,7 +1730,7 @@
       "word": "isolation",
       "ipa": "/ˌaɪsəˈleɪʃn/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics",
         "Health & Medicine"
@@ -1746,6 +1746,456 @@
       ],
       "found_in": "question",
       "context": "(E) escape isolation"
+    },
+    {
+      "word": "adult",
+      "ipa": "/ˈædʌlt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dành cho người lớn, trưởng thành",
+      "word_family": [
+        "adult (n.)",
+        "adulthood (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…selves.Let me start by briefly explaining what we mean by volunteering.Volunteers are teenagers and adults who choose to spend some time unpaid, helping other people in some way.Most volunteers devote two or three hours to this every week.While a few…"
+    },
+    {
+      "word": "amazing",
+      "ipa": "/əˈmeɪ.zɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Education & Learning"
+      ],
+      "meaning_vi": "tuyệt vời, đáng kinh ngạc",
+      "word_family": [
+        "amaze (v.)",
+        "amazed (adj.)",
+        "amazement (n.)",
+        "amazingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…or a little while, they can forget the difficulties that they face now.Our volunteer Consuela is an amazing woman.She has difficulty walking herself.But she doesn't let that stop her.She helps a couple of people with similar difficulties, who had alm…"
+    },
+    {
+      "word": "apply",
+      "ipa": "/əˈplaɪ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Work & Career",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "áp dụng, ứng dụng",
+      "word_family": [
+        "application (n.)",
+        "applicant (n.)",
+        "appliance (n.)",
+        "applicable (adj.)",
+        "inapplicable (adj.)",
+        "applicability (n.)",
+        "applied (adj.)",
+        "reapply (v.)",
+        "misapply (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…s mental or physical ill health.And volunteering may be a valuable element of their CV when they're applying for jobs.Employers usually look favorably on someone who's given up time to help others.Significantly, most volunteers feel that what they're…"
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…s an amazing woman.She has difficulty walking herself.But she doesn't let that stop her.She helps a couple of people with similar difficulties, who had almost stopped walking altogether, by using herself as an example.Consuela encourages them to walk…"
+    },
+    {
+      "word": "depend",
+      "ipa": "/dɪˈpend/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Work & Career",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "phụ thuộc vào",
+      "word_family": [
+        "dependable (adj.)",
+        "dependably (adv.)",
+        "dependability (n.)",
+        "dependence (n.)",
+        "dependency (n.)",
+        "dependent (adj.)",
+        "dependent (n.)",
+        "dependant (n.)",
+        "independence (n.)",
+        "independent (adj.)",
+        "independent (n.)",
+        "independently (adv.)",
+        "interdependence (n.)",
+        "interdependent (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Volunteers can do all sorts of things, depending on their own abilities and interests.If they're supporting a family that's struggling for example, they may be able to give them tips on coo…"
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…e's helping them to realize that they aren't helpless, and that they can do something themselves to improve their situation.This has been great for their self-esteem, and the last volunteer I'll mention, though there are plenty more, is Juba.She volu…"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Volunteers can do all sorts of things, depending on their own abilities and interests.If they're supporting a family that's struggling for example, they may be able to give them tips on cooking.Or recommend how to plan their b…"
+    },
+    {
+      "word": "listener",
+      "ipa": "/ˈlɪs.ən.ər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thính giả, người nghe đài",
+      "word_family": [
+        "listen (v.)",
+        "listen (n.)",
+        "listenable (adj.)",
+        "unlistenable (adj.)",
+        "listening (n.)",
+        "listening (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ople, go to the local community center, where a group of people come in and sing.The songs take the listeners back to their youth.And for a little while, they can forget the difficulties that they face now.Our volunteer Consuela is an amazing woman.S…"
+    },
+    {
+      "word": "local",
+      "ipa": "/ˈləʊ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "địa phương",
+      "word_family": [
+        "local (n.)",
+        "locale (n.)",
+        "localise (v.)",
+        "localize (v.)",
+        "localisation (n.)",
+        "localization (n.)",
+        "localised (adj.)",
+        "localized (adj.)",
+        "locality (n.)",
+        "locally (adv.)",
+        "locate (v.)",
+        "located (adj.)",
+        "location (n.)",
+        "locational (adj.)",
+        "locator (n.)",
+        "relocate (v.)",
+        "relocation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…'s beginning to show signs of dementia.Once a week, they along with other elderly people, go to the local community center, where a group of people come in and sing.The songs take the listeners back to their youth.And for a little while, they can for…"
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "both",
+      "context": "…op sensibly on their income.They might even do some painting or wallpapering, perhaps alongside any members of the family.Who are able to do it, or even do some babysitting, so that parents can go out for a while.The benefit from volunteering isn't o…"
+    },
+    {
+      "word": "opinion",
+      "ipa": "/əˈpɪn.jən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "ý kiến, quan điểm",
+      "word_family": [
+        "opinionated (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…cantly, most volunteers feel that what they're doing gives them a purpose in their lives, and in my opinion, they're lucky in that respect.As many people don't have that feeling."
+    },
+    {
+      "word": "plenty",
+      "ipa": "/ˈplenti/",
+      "pos": "pron",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "rất nhiều, dồi dào",
+      "word_family": [
+        "plenty (n.)",
+        "plenty (adv.)",
+        "plentiful (adj.)",
+        "plentifully (adv.)",
+        "plentifulness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…on.This has been great for their self-esteem, and the last volunteer I'll mention, though there are plenty more, is Juba.She volunteers with a teenage girl with learning difficulties.Who wasn't very good at talking to other people.Juba's worked very…"
+    },
+    {
+      "word": "similar",
+      "ipa": "/ˈsɪm.ɪ.lər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tương tự, gần giống nhau",
+      "word_family": [
+        "similarity (n.)",
+        "similarly (adv.)",
+        "dissimilar (adj.)",
+        "dissimilarity (n.)",
+        "dissimilarly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…has difficulty walking herself.But she doesn't let that stop her.She helps a couple of people with similar difficulties, who had almost stopped walking altogether, by using herself as an example.Consuela encourages them to walk more and more.Minh vi…"
+    },
+    {
+      "word": "teenage",
+      "ipa": "/ˈtiːn.eɪdʒ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thuộc tuổi thiếu niên",
+      "word_family": [
+        "teen (n.)",
+        "teen (adj.)",
+        "teenager (n.)",
+        "teenaged (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…m, and the last volunteer I'll mention, though there are plenty more, is Juba.She volunteers with a teenage girl with learning difficulties.Who wasn't very good at talking to other people.Juba's worked very patiently with her, and now the girl is far…"
+    },
+    {
+      "word": "teenager",
+      "ipa": "/ˈtiːneɪdʒə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thanh thiếu niên",
+      "word_family": [
+        "teen (n.)",
+        "teen (adj.)",
+        "teenage (adj.)",
+        "teenaged (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…olunteers yourselves.Let me start by briefly explaining what we mean by volunteering.Volunteers are teenagers and adults who choose to spend some time unpaid, helping other people in some way.Most volunteers devote two or three hours to this every we…"
+    },
+    {
+      "word": "cope",
+      "ipa": "/kəʊp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy"
+      ],
+      "meaning_vi": "đối phó, đương đầu, đáp ứng",
+      "word_family": [
+        "coping (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…isn't only for the people being helped, volunteers also gain from it.They're using their skills to cope with somebody's mental or physical ill health.And volunteering may be a valuable element of their CV when they're applying for jobs.Employers usu…"
+    },
+    {
+      "word": "struggling",
+      "ipa": "/ˈstrʌɡlɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đang gặp khó khăn, vật lộn để sống",
+      "word_family": [
+        "struggle (n.)",
+        "struggle (v.)",
+        "struggler (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…rts of things, depending on their own abilities and interests.If they're supporting a family that's struggling for example, they may be able to give them tips on cooking.Or recommend how to plan their budget, or how to shop sensibly on their income.T…"
+    },
+    {
+      "word": "supporting",
+      "ipa": "/səˈpɔː.tɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "phụ trợ, hỗ trợ",
+      "word_family": [
+        "support (n./v.)",
+        "supporter (n.)",
+        "supportive (adj.)",
+        "supportively (adv.)",
+        "unsupported (adj.)",
+        "unsupportive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Volunteers can do all sorts of things, depending on their own abilities and interests.If they're supporting a family that's struggling for example, they may be able to give them tips on cooking.Or recommend how to plan their budget, or how to shop…"
+    },
+    {
+      "word": "hop",
+      "ipa": "/hɒp/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "hoa bia",
+      "word_family": [
+        "hop (v.)",
+        "hopper (n.)"
+      ],
+      "found_in": "both",
+      "context": "…rector of operations for an organization that arranges volunteering in this part of the country.I'm hoping I can persuade one or two of you to become volunteers yourselves.Let me start by briefly explaining what we mean by volunteering.Volunteers are…"
     }
   ],
   "phrasal_verbs": [
@@ -1878,7 +2328,7 @@
     },
     {
       "phrase": "benefit from",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Work & Career"
@@ -1976,5 +2426,374 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam14/cam14-t3-l2.mp3",
+  "audio_duration": 390.26,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      1.52,
+      2.74
+    ],
+    [
+      0,
+      20,
+      121,
+      4.62,
+      11.06
+    ],
+    [
+      0,
+      121,
+      177,
+      12.84,
+      17.34
+    ],
+    [
+      0,
+      177,
+      228,
+      37.76,
+      42.68
+    ],
+    [
+      1,
+      16,
+      167,
+      46.06,
+      55.7
+    ],
+    [
+      1,
+      167,
+      243,
+      56.8,
+      61.3
+    ],
+    [
+      1,
+      243,
+      307,
+      62.3,
+      65.82
+    ],
+    [
+      1,
+      307,
+      414,
+      67.5,
+      74.34
+    ],
+    [
+      1,
+      414,
+      475,
+      75.18,
+      78.64
+    ],
+    [
+      1,
+      475,
+      580,
+      78.64,
+      85.64
+    ],
+    [
+      1,
+      581,
+      667,
+      87.1,
+      92.74
+    ],
+    [
+      1,
+      667,
+      775,
+      93.58,
+      99.54
+    ],
+    [
+      1,
+      775,
+      854,
+      99.54,
+      105.16
+    ],
+    [
+      1,
+      854,
+      948,
+      106.26,
+      112.06
+    ],
+    [
+      1,
+      948,
+      1039,
+      112.06,
+      118.24
+    ],
+    [
+      1,
+      1039,
+      1138,
+      119.48,
+      126.72
+    ],
+    [
+      1,
+      1138,
+      1219,
+      127.32,
+      131.96
+    ],
+    [
+      1,
+      1219,
+      1305,
+      131.96,
+      137.96
+    ],
+    [
+      1,
+      1305,
+      1384,
+      139.14,
+      143.5
+    ],
+    [
+      1,
+      1384,
+      1530,
+      144.46,
+      153.76
+    ],
+    [
+      1,
+      1530,
+      1569,
+      153.76,
+      156.42
+    ],
+    [
+      2,
+      10,
+      97,
+      156.42,
+      189.52
+    ],
+    [
+      2,
+      97,
+      138,
+      189.52,
+      203.45
+    ],
+    [
+      3,
+      16,
+      171,
+      203.45,
+      212.75
+    ],
+    [
+      3,
+      171,
+      244,
+      213.75,
+      217.73
+    ],
+    [
+      3,
+      244,
+      370,
+      218.84,
+      226.74
+    ],
+    [
+      3,
+      370,
+      419,
+      227.58,
+      229.98
+    ],
+    [
+      3,
+      419,
+      495,
+      229.98,
+      234.76
+    ],
+    [
+      3,
+      495,
+      538,
+      235.78,
+      238.42
+    ],
+    [
+      3,
+      538,
+      573,
+      239.24,
+      241.2
+    ],
+    [
+      3,
+      573,
+      607,
+      241.2,
+      243.44
+    ],
+    [
+      3,
+      607,
+      737,
+      244.48,
+      252.74
+    ],
+    [
+      3,
+      737,
+      784,
+      252.74,
+      256.6
+    ],
+    [
+      3,
+      784,
+      861,
+      258.35,
+      263.07
+    ],
+    [
+      3,
+      861,
+      930,
+      263.07,
+      267.99
+    ],
+    [
+      3,
+      930,
+      1005,
+      267.99,
+      272.87
+    ],
+    [
+      3,
+      1005,
+      1047,
+      273.8,
+      276.48
+    ],
+    [
+      3,
+      1047,
+      1112,
+      277.3,
+      280.64
+    ],
+    [
+      3,
+      1112,
+      1131,
+      280.64,
+      282.14
+    ],
+    [
+      3,
+      1131,
+      1215,
+      283.44,
+      288.5
+    ],
+    [
+      3,
+      1215,
+      1274,
+      288.5,
+      293.64
+    ],
+    [
+      3,
+      1274,
+      1368,
+      294.28,
+      299.72
+    ],
+    [
+      3,
+      1368,
+      1440,
+      300.94,
+      305.26
+    ],
+    [
+      3,
+      1440,
+      1628,
+      306.28,
+      317.3
+    ],
+    [
+      3,
+      1628,
+      1746,
+      318.27,
+      326.54
+    ],
+    [
+      3,
+      1746,
+      1808,
+      327.43,
+      330.75
+    ],
+    [
+      3,
+      1808,
+      1856,
+      330.75,
+      333.59
+    ],
+    [
+      3,
+      1856,
+      1983,
+      334.51,
+      342.89
+    ],
+    [
+      3,
+      1983,
+      2053,
+      343.94,
+      348.4
+    ],
+    [
+      3,
+      2053,
+      2089,
+      349.08,
+      350.6
+    ],
+    [
+      4,
+      10,
+      39,
+      353.13,
+      355.77
+    ],
+    [
+      4,
+      39,
+      88,
+      357.24,
+      360.32
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11 and 12</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>11-12</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>activities</span><span> </span><span>that</span><span> </span><span>volunteers</span><span> </span><span>do</span><span> </span><span>are</span><span> </span><span>mentioned</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>decorating</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>cleaning</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>delivering</span><span> </span><span>meals</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>shopping</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>childcare</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 13 and 14</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>13-14</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>ways</span><span> </span><span>that</span><span> </span><span>volunteers</span><span> </span><span>can</span><span> </span><span>benefit</span><span> </span><span>from</span><span> </span><span>volunteering</span><span> </span><span>are</span><span> </span><span>mentioned</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>learning</span><span> </span><span>how</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>part</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>team</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>having</span><span> </span><span>a</span><span> </span><span>sense</span><span> </span><span>of</span><span> </span><span>purpose</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>realising</span><span> </span><span>how</span><span> </span><span>lucky</span><span> </span><span>they</span><span> </span><span>are</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>improved</span><span> </span><span>ability</span><span> </span><span>at</span><span> </span><span>time</span><span> </span><span>management</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>boosting</span><span> </span><span>their</span><span> </span><span>employment</span><span> </span><span>prospects</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 15-20</strong></div><div><div><p>What has each of the following volunteers helped someone to do?</p><p>Choose the correct letter, <strong>A-G</strong>, next to Questions 15-20.</p></div><div><div><div><span><span>What</span><span> </span><span>volunteers</span><span> </span><span>have</span><span> </span><span>helped</span><span> </span><span>people</span><span> </span><span>to</span><span> </span><span>do</span></span></div><ul><li><span>A.</span><span><span>overcome</span><span> </span><span>physical</span><span> </span><span>difficulties</span></span></li><li><span>B.</span><span><span>rediscover</span><span> </span><span>skills</span><span> </span><span>not</span><span> </span><span>used</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>long</span><span> </span><span>time</span></span></li><li><span>C.</span><span><span>improve</span><span> </span><span>their</span><span> </span><span>communication</span><span> </span><span>skills</span></span></li><li><span>D.</span><span><span>solve</span><span> </span><span>problems</span><span> </span><span>independently</span></span></li><li><span>E.</span><span><span>escape</span><span> </span><span>isolation</span></span></li><li><span>F.</span><span><span>remember</span><span> </span><span>past</span><span> </span><span>times</span></span></li><li><span>G.</span><span><span>start</span><span> </span><span>a</span><span> </span><span>new</span><span> </span><span>hobby</span></span></li></ul></div><div><div><span><span>Volunteers</span></span></div><div><span><span>15</span></span><span><span>Habib</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>Consuela</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Minh</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>Tanya</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>Alexei</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>Juba</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

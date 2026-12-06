@@ -91,7 +91,7 @@
       "word": "infrastructure",
       "ipa": "/ˈɪnfrəstrʌktʃə(r)/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Transport & Infrastructure",
         "Urbanization & Architecture"
@@ -196,7 +196,7 @@
       "word": "facility",
       "ipa": "/fəˈsɪləti/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Travel, Leisure & Sports"
@@ -250,7 +250,7 @@
       "word": "highway",
       "ipa": "/ˈhaɪweɪ/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -464,7 +464,7 @@
       "word": "increasing",
       "ipa": "/ɪnˈkriːsɪŋ/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -595,7 +595,7 @@
       "word": "affect",
       "ipa": "/əˈfekt/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -748,7 +748,7 @@
       "word": "extend",
       "ipa": "/ɪkˈstend/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Urbanization & Architecture"
@@ -771,7 +771,7 @@
       "word": "immediate",
       "ipa": "/ɪˈmiːdiət/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Law, Crime & Governance"
       ],
@@ -1083,7 +1083,7 @@
       "word": "fume",
       "ipa": "/fjuːm/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Health & Medicine"
@@ -1329,7 +1329,7 @@
       "word": "pitch",
       "ipa": "/pɪtʃ/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1390,7 +1390,7 @@
       "word": "beyond",
       "ipa": "/bɪˈjɒnd/",
       "pos": "preposition",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1506,7 +1506,7 @@
       "word": "skateboard",
       "ipa": "/ˈskeɪtbɔːd/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1523,7 +1523,7 @@
       "word": "ramp",
       "ipa": "/ræmp/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Travel, Leisure & Sports",
         "Urbanization & Architecture"
@@ -1706,7 +1706,7 @@
       "word": "concern",
       "ipa": "/kənˈsɜːn/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1862,7 +1862,7 @@
       "word": "unsafe",
       "ipa": "/ʌnˈseɪf/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -2005,6 +2005,374 @@
       ],
       "found_in": "question",
       "context": "Label the map below."
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…runs alongside the river is very well used by both cyclists and pedestrians, since the surface was improved last year, but overtaking can be a problem.So we're going to add a bit on the side to make it wider.At some stage, we'd like to extend the pa…"
+    },
+    {
+      "word": "local",
+      "ipa": "/ˈləʊ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "địa phương",
+      "word_family": [
+        "local (n.)",
+        "locale (n.)",
+        "localise (v.)",
+        "localize (v.)",
+        "localisation (n.)",
+        "localization (n.)",
+        "localised (adj.)",
+        "localized (adj.)",
+        "locality (n.)",
+        "locally (adv.)",
+        "locate (v.)",
+        "located (adj.)",
+        "location (n.)",
+        "locational (adj.)",
+        "locator (n.)",
+        "relocate (v.)",
+        "relocation (n.)"
+      ],
+      "found_in": "both",
+      "context": "Part 2, you will hear a town councilor reporting on the local transport network and a recreation facility.First, you have some time to look at questions 11 to 14.Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "word": "path",
+      "ipa": "/pɑːθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "lối đi, đường mòn",
+      "word_family": [
+        "pathless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…t the reduction in the train service.But it doesn't seem to have affected people too much.The cycle path that runs alongside the river is very well used by both cyclists and pedestrians, since the surface was improved last year, but overtaking can be…"
+    },
+    {
+      "word": "planned",
+      "ipa": "/plænd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "được quy hoạch, có kế hoạch",
+      "word_family": [
+        "plan (n.)",
+        "plan (v.)",
+        "planner (n.)",
+        "planning (n.)",
+        "unplanned (adj.)",
+        "replan (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…artment have told us that it would be dangerous to have a pedestrian crossing where we'd originally planned it, as there's a bend in the road there, so that'll need some more thought.On Station Road near the station and level crossing, drivers can fa…"
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Thank you.Well, we now have the results of the survey carried out last month.About traffic and road transport in the town.People were generally satisfied with the state of the roads.…"
+    },
+    {
+      "word": "screen",
+      "ipa": "/skriːn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation",
+        "Media & Communication"
+      ],
+      "meaning_vi": "màn hình, phòng chiếu phim",
+      "word_family": [
+        "screen (v.)",
+        "screening (n.)",
+        "unscreened (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…out how it could be made a more attractive and useful space.If you have a look at the map up on the screen, you can see the river up in the north, and the Community Hall near the entrance from the road.At present, cars can park between the Community…"
+    },
+    {
+      "word": "service",
+      "ipa": "/ˈsɜː.vɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "dịch vụ, phòng hỗ trợ",
+      "word_family": [
+        "service (v.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "serviceable (adj.)",
+        "unserviceable (adj.)",
+        "servicing (n.)",
+        "serving (n.)",
+        "serving (adj.)",
+        "disservice (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…avoid traffic elsewhere.We'd expected more complaints by commuters about the reduction in the train service.But it doesn't seem to have affected people too much.The cycle path that runs alongside the river is very well used by both cyclists and pedes…"
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "đề nghị, gợi ý",
+      "word_family": [
+        "suggestion (n.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…unity Hall and that line of trees to the east, but this is quite dangerous for pedestrians.So we're suggesting a new car park on the opposite side of the Community Hall right next to it.We also have a new location for the cricket pitch, as we've now…"
+    },
+    {
+      "word": "transport",
+      "ipa": "/trænˈspɔːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Technology & Innovation",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "vận chuyển, chuyên chở",
+      "word_family": [
+        "transport (n.)",
+        "transportation (n.)",
+        "transporter (n.)",
+        "transportable (adj.)",
+        "transportability (n.)"
+      ],
+      "found_in": "both",
+      "context": "Part 2, you will hear a town councilor reporting on the local transport network and a recreation facility.First, you have some time to look at questions 11 to 14.Now listen carefully and answer questions 11 to 14."
+    },
+    {
+      "word": "cycle",
+      "ipa": "/ˈsaɪ.kəl/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "chu trình, vòng tuần hoàn",
+      "word_family": [
+        "cycle (v.)",
+        "cyclic (adj.)",
+        "cyclical (adj.)",
+        "cyclically (adv.)",
+        "cycling (n.)",
+        "cyclist (n.)",
+        "bicycle (n.)",
+        "bicycle (v.)",
+        "bicyclist (n.)",
+        "tricycle (n.)",
+        "unicycle (n.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "recycled (adj.)",
+        "recycling (n.)"
+      ],
+      "found_in": "both",
+      "context": "…s about the reduction in the train service.But it doesn't seem to have affected people too much.The cycle path that runs alongside the river is very well used by both cyclists and pedestrians, since the surface was improved last year, but overtaking…"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "both",
+      "context": "…ocal people.About how it could be made a more attractive and useful space.If you have a look at the map up on the screen, you can see the river up in the north, and the Community Hall near the entrance from the road.At present, cars can park between…"
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ed, and we've now got signs up requesting them not to leave their engines running at that time.This means pedestrians waiting on the pavement to cross the railway line don't have to breathe in car fumes.We've had some problems with cyclists leaving t…"
+    },
+    {
+      "word": "player",
+      "ipa": "/ˈpleɪə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "đơn vị, tổ chức tham gia (trong một ngành/thị trường)",
+      "word_family": [
+        "play (n.)",
+        "play (v.)",
+        "playing (n.)",
+        "playable (adj.)",
+        "unplayable (adj.)",
+        "playful (adj.)",
+        "playfully (adv.)",
+        "playfulness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…it in the southeast corner near the road.The pavilion is very well used at present by both football players and cricketers.It will stay where it is now, to the left of the line of trees and near to the river.Handy for both the football and cricket pi…"
+    },
+    {
+      "word": "driver",
+      "ipa": "/ˈdraɪ.vər/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Science & Space",
+        "Environment & Nature",
+        "Education & Learning"
+      ],
+      "meaning_vi": "động lực thúc đẩy, yếu tố chi phối",
+      "word_family": [
+        "drive (n.)",
+        "drive (v.)",
+        "driven (adj.)",
+        "driverless (adj.)",
+        "driving (adj.)",
+        "driving (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…road there, so that'll need some more thought.On Station Road near the station and level crossing, drivers can face quite long waits if the level crossing's closed, and we've now got signs up requesting them not to leave their engines running at tha…"
     }
   ],
   "phrasal_verbs": [
@@ -2021,7 +2389,7 @@
     },
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Law, Crime & Governance",
         "Society & Demographics"
@@ -2205,5 +2573,339 @@
         "Media & Communication"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam16/cam16-t4-l2.mp3",
+  "audio_duration": 384.41,
+  "audio_sync": [
+    [
+      0,
+      10,
+      116,
+      0,
+      7.33
+    ],
+    [
+      0,
+      116,
+      172,
+      8.7,
+      12.36
+    ],
+    [
+      0,
+      172,
+      223,
+      42.85,
+      47.01
+    ],
+    [
+      1,
+      12,
+      68,
+      50.49,
+      54.17
+    ],
+    [
+      1,
+      68,
+      87,
+      55.11,
+      55.65
+    ],
+    [
+      2,
+      20,
+      30,
+      56.43,
+      56.91
+    ],
+    [
+      2,
+      30,
+      97,
+      57.92,
+      61.68
+    ],
+    [
+      2,
+      97,
+      142,
+      61.68,
+      64.36
+    ],
+    [
+      2,
+      142,
+      202,
+      65.18,
+      67.96
+    ],
+    [
+      2,
+      202,
+      274,
+      68.64,
+      72.34
+    ],
+    [
+      2,
+      274,
+      415,
+      72.92,
+      80.8
+    ],
+    [
+      2,
+      415,
+      499,
+      81.92,
+      86.74
+    ],
+    [
+      2,
+      499,
+      552,
+      87,
+      89.86
+    ],
+    [
+      2,
+      552,
+      723,
+      89.86,
+      102.6
+    ],
+    [
+      2,
+      723,
+      780,
+      102.96,
+      105.92
+    ],
+    [
+      2,
+      780,
+      923,
+      106.8,
+      115.08
+    ],
+    [
+      2,
+      923,
+      1047,
+      116.7,
+      124.04
+    ],
+    [
+      2,
+      1047,
+      1101,
+      124.78,
+      127.62
+    ],
+    [
+      2,
+      1101,
+      1233,
+      128.1,
+      134.36
+    ],
+    [
+      2,
+      1233,
+      1291,
+      135.22,
+      137.58
+    ],
+    [
+      2,
+      1291,
+      1494,
+      137.88,
+      148.88
+    ],
+    [
+      2,
+      1494,
+      1704,
+      150.06,
+      162.72
+    ],
+    [
+      2,
+      1704,
+      1812,
+      163.36,
+      169.24
+    ],
+    [
+      2,
+      1812,
+      1920,
+      170.44,
+      176.1
+    ],
+    [
+      2,
+      1920,
+      1975,
+      176.36,
+      179.52
+    ],
+    [
+      3,
+      10,
+      97,
+      183.39,
+      188.95
+    ],
+    [
+      3,
+      97,
+      138,
+      219.48,
+      222.92
+    ],
+    [
+      4,
+      12,
+      91,
+      226.46,
+      231.74
+    ],
+    [
+      4,
+      92,
+      117,
+      232.74,
+      233.64
+    ],
+    [
+      5,
+      20,
+      122,
+      233.86,
+      240.48
+    ],
+    [
+      5,
+      122,
+      184,
+      240.48,
+      244.18
+    ],
+    [
+      5,
+      184,
+      326,
+      244.9,
+      252.72
+    ],
+    [
+      5,
+      326,
+      459,
+      253.54,
+      261.6
+    ],
+    [
+      5,
+      459,
+      554,
+      261.6,
+      268
+    ],
+    [
+      5,
+      554,
+      700,
+      269,
+      278
+    ],
+    [
+      5,
+      700,
+      826,
+      278.4,
+      286.18
+    ],
+    [
+      5,
+      826,
+      900,
+      287.02,
+      291.12
+    ],
+    [
+      5,
+      900,
+      1041,
+      292.22,
+      300
+    ],
+    [
+      5,
+      1041,
+      1096,
+      300.66,
+      303.34
+    ],
+    [
+      5,
+      1096,
+      1149,
+      303.68,
+      306.12
+    ],
+    [
+      5,
+      1149,
+      1222,
+      307.87,
+      312.35
+    ],
+    [
+      5,
+      1222,
+      1349,
+      313.05,
+      319.95
+    ],
+    [
+      5,
+      1349,
+      1431,
+      320.91,
+      325.77
+    ],
+    [
+      5,
+      1431,
+      1516,
+      326.41,
+      330.81
+    ],
+    [
+      5,
+      1516,
+      1733,
+      331.49,
+      344.49
+    ],
+    [
+      6,
+      10,
+      36,
+      348.12,
+      349.86
+    ],
+    [
+      6,
+      36,
+      95,
+      349.86,
+      354.5
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-14</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Local</span><span> </span><span>council</span><span> </span><span>report</span><span> </span><span>on</span><span> </span><span>traffic</span><span> </span><span>and</span><span> </span><span>highways</span></span></div><div><div><div><span><span>11</span></span><span><span>A</span><span> </span><span>survey</span><span> </span><span>found</span><span> </span><span>people</span><span>'</span><span>s</span><span> </span><span>main</span><span> </span><span>concern</span><span> </span><span>about</span><span> </span><span>traffic</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>area</span><span> </span><span>was</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>cuts</span><span> </span><span>to</span><span> </span><span>public</span><span> </span><span>transport</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>poor</span><span> </span><span>maintenance</span><span> </span><span>of</span><span> </span><span>roads</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>changes</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>type</span><span> </span><span>of</span><span> </span><span>traffic</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>Which</span><span> </span><span>change</span><span> </span><span>will</span><span> </span><span>shortly</span><span> </span><span>be</span><span> </span><span>made</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>cycle</span><span> </span><span>path</span><span> </span><span>next</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>river</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>It</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>widened</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>It</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>extended</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>It</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>resurfaced</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>Plans</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>pedestrian</span><span> </span><span>crossing</span><span> </span><span>have</span><span> </span><span>been</span><span> </span><span>postponed</span><span> </span><span>because</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>Post</span><span> </span><span>Office</span><span> </span><span>has</span><span> </span><span>moved</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>proposed</span><span> </span><span>location</span><span> </span><span>is</span><span> </span><span>unsafe</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>funding</span><span> </span><span>is</span><span> </span><span>not</span><span> </span><span>available</span><span> </span><span>at</span><span> </span><span>present</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>14</span></span><span><span>On</span><span> </span><span>Station</span><span> </span><span>Road</span><span>, </span><span>notices</span><span> </span><span>have</span><span> </span><span>been</span><span> </span><span>erected</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>telling</span><span> </span><span>cyclists</span><span> </span><span>not</span><span> </span><span>to</span><span> </span><span>leave</span><span> </span><span>their</span><span> </span><span>bikes</span><span> </span><span>outside</span><span> </span><span>the</span><span> </span><span>station</span><span> </span><span>ticket</span><span> </span><span>office</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>asking</span><span> </span><span>motorists</span><span> </span><span>to</span><span> </span><span>switch</span><span> </span><span>off</span><span> </span><span>engines</span><span> </span><span>when</span><span> </span><span>waiting</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>level</span><span> </span><span>crossing</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>warning</span><span> </span><span>pedestrians</span><span> </span><span>to</span><span> </span><span>leave</span><span> </span><span>enough</span><span> </span><span>time</span><span> </span><span>when</span><span> </span><span>crossing</span><span> </span><span>the</span><span> </span><span>railway</span><span> </span><span>line</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 15-20</strong></div><div><div><p>Label the map below.</p><p>Choose the correct letter, <strong>A-I</strong>, next to Questions 15-20.</p></div><div><div><span><span>Recreation</span><span> </span><span>ground</span><span> </span><span>after</span><span> </span><span>proposed</span><span> </span><span>changes</span></span></div><div><img alt=\"diagram\" src=\"./images/questions/cam16-t4-l2-qimg-1.jpg\"></div><div><div><span><span>15</span></span><span><span>New</span><span> </span><span>car</span><span> </span><span>park</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>New</span><span> </span><span>cricket</span><span> </span><span>pitch</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Children</span><span>'</span><span>s</span><span> </span><span>playground</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>Skateboard</span><span> </span><span>ramp</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>Pavilion</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>Notice</span><span> </span><span>board</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

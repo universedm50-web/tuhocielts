@@ -215,7 +215,7 @@
       "word": "limited",
       "ipa": "/ˈlɪmɪtɪd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Business & Economy"
@@ -660,7 +660,7 @@
       "word": "on board",
       "ipa": "/ɒn bɔːd/",
       "pos": "phrase",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Travel, Leisure & Sports"
@@ -886,7 +886,7 @@
       "word": "impressive",
       "ipa": "/ɪmˈpresɪv/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Travel, Leisure & Sports"
@@ -997,6 +997,224 @@
       ],
       "found_in": "question",
       "context": "The Italian restaurant in a nearby village is recommended"
+    },
+    {
+      "word": "advance",
+      "ipa": "/ədˈvɑːns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space"
+      ],
+      "meaning_vi": "sự đi trước (in advance: trước, đặt trước)",
+      "word_family": [
+        "advance (v.)",
+        "advanced (adj.)",
+        "advancement (n.)",
+        "advancing (adj.)"
+      ],
+      "found_in": "both",
+      "context": "It's a good idea to book in advance, because I think they get booked up quite quickly."
+    },
+    {
+      "word": "anyway",
+      "ipa": "/ˈen.i.weɪ/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "dù sao đi nữa, nhân tiện",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "There's only one ferry leaving every evening in summer anyway, seven days a week."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I can check the name of it for you if you're interested."
+    },
+    {
+      "word": "lovely",
+      "ipa": "/ˈlʌv.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dễ thương, tốt bụng, đáng mến",
+      "word_family": [
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Sounds lovely."
+    },
+    {
+      "word": "prefer",
+      "ipa": "/prɪˈfɜːr/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thích hơn, ưa chuộng hơn",
+      "word_family": [
+        "preference (n.)",
+        "preferable (adj.)",
+        "preferably (adv.)",
+        "preferential (adj.)",
+        "preferentially (adv.)",
+        "preferred (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I prefer driving to flying."
+    },
+    {
+      "word": "booked",
+      "ipa": "/bʊkt/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "đã kín lịch, đã có hẹn",
+      "word_family": [
+        "book (n.)",
+        "book (v.)",
+        "bookable (adj.)",
+        "unbooked (adj.)",
+        "booking (n.)",
+        "booklet (n.)",
+        "bookish (adj.)",
+        "rebook (v.)",
+        "overbook (v.)",
+        "overbooked (adj.)",
+        "overbooking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's a good idea to book in advance, because I think they get booked up quite quickly."
+    },
+    {
+      "word": "peak",
+      "ipa": "/piːk/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy",
+        "History & Archaeology",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "đỉnh điểm, mức cao nhất",
+      "word_family": [
+        "peak (v.)",
+        "peak (adj.)",
+        "peaked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I was expecting it to be more like £400 during the peak season."
+    },
+    {
+      "word": "lookout",
+      "ipa": "/ˈlʊk.aʊt/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "người quan sát, người canh gác dẫn đường",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "They loved being on the sea at night, and in the morning, keeping a lookout for dolphins."
+    },
+    {
+      "word": "waking",
+      "ipa": "/ˈweɪkɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "khi thức, lúc tỉnh táo",
+      "word_family": [
+        "wake (v.)",
+        "wake (n.)",
+        "waken (v.)",
+        "wakeful (adj.)",
+        "wakefulness (n.)",
+        "awake (adj.)",
+        "awake (v.)",
+        "awaken (v.)",
+        "awakening (n.)",
+        "awakening (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I quite like that idea, leaving at night and waking up as you arrive on the island."
+    },
+    {
+      "word": "dog",
+      "ipa": "/dɒɡ/",
+      "pos": "v",
+      "cefr": "C2",
+      "topics": [
+        "Science & Space"
+      ],
+      "meaning_vi": "đeo bám, gây trở ngại dai dẳng",
+      "word_family": [
+        "dog (n.)",
+        "dogged (adj.)",
+        "doggedly (adv.)",
+        "doggedness (n.)"
+      ],
+      "found_in": "both",
+      "context": "We may need to bring the dog, if I can't get anyone to look after him."
     }
   ],
   "phrasal_verbs": [
@@ -1222,5 +1440,549 @@
         "Agriculture & Food"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam21/cam21-t3-l1.mp3",
+  "audio_duration": 389.64,
+  "audio_sync": [
+    [
+      0,
+      10,
+      19,
+      1.26,
+      2.36
+    ],
+    [
+      0,
+      20,
+      108,
+      3.61,
+      10.37
+    ],
+    [
+      0,
+      109,
+      160,
+      11.58,
+      16
+    ],
+    [
+      0,
+      161,
+      207,
+      41.3,
+      45.62
+    ],
+    [
+      1,
+      6,
+      69,
+      49.08,
+      52.82
+    ],
+    [
+      1,
+      70,
+      105,
+      53.46,
+      56
+    ],
+    [
+      2,
+      5,
+      29,
+      56.54,
+      58.08
+    ],
+    [
+      2,
+      30,
+      57,
+      58.74,
+      60.24
+    ],
+    [
+      2,
+      58,
+      106,
+      60.6,
+      64.34
+    ],
+    [
+      3,
+      6,
+      38,
+      64.34,
+      66.12
+    ],
+    [
+      4,
+      5,
+      52,
+      66.46,
+      69.64
+    ],
+    [
+      4,
+      53,
+      89,
+      70.4,
+      71.68
+    ],
+    [
+      5,
+      6,
+      28,
+      72.28,
+      73.74
+    ],
+    [
+      6,
+      5,
+      35,
+      74.16,
+      75.56
+    ],
+    [
+      6,
+      36,
+      117,
+      76.16,
+      80.52
+    ],
+    [
+      6,
+      118,
+      155,
+      81.02,
+      82.92
+    ],
+    [
+      6,
+      156,
+      200,
+      83.54,
+      86.46
+    ],
+    [
+      7,
+      6,
+      36,
+      87.1,
+      89.48
+    ],
+    [
+      7,
+      37,
+      120,
+      90.34,
+      96.46
+    ],
+    [
+      7,
+      121,
+      173,
+      97.57,
+      100.43
+    ],
+    [
+      8,
+      5,
+      93,
+      100.81,
+      106.85
+    ],
+    [
+      9,
+      6,
+      69,
+      107.43,
+      112.29
+    ],
+    [
+      10,
+      5,
+      14,
+      112.29,
+      113.17
+    ],
+    [
+      10,
+      15,
+      32,
+      113.29,
+      114.37
+    ],
+    [
+      10,
+      33,
+      119,
+      114.93,
+      119.27
+    ],
+    [
+      10,
+      120,
+      158,
+      119.77,
+      121.37
+    ],
+    [
+      11,
+      6,
+      24,
+      121.97,
+      123.99
+    ],
+    [
+      11,
+      25,
+      72,
+      124.63,
+      128.11
+    ],
+    [
+      11,
+      73,
+      97,
+      129.01,
+      130.51
+    ],
+    [
+      12,
+      5,
+      29,
+      131.01,
+      132.81
+    ],
+    [
+      12,
+      30,
+      129,
+      133.43,
+      139.89
+    ],
+    [
+      12,
+      130,
+      184,
+      140.37,
+      143.25
+    ],
+    [
+      13,
+      6,
+      61,
+      143.67,
+      147.55
+    ],
+    [
+      14,
+      10,
+      101,
+      151.26,
+      157.92
+    ],
+    [
+      14,
+      102,
+      139,
+      198.42,
+      202.18
+    ],
+    [
+      15,
+      5,
+      36,
+      205.66,
+      207.42
+    ],
+    [
+      15,
+      37,
+      85,
+      208.08,
+      210.7
+    ],
+    [
+      15,
+      86,
+      147,
+      212.22,
+      214.78
+    ],
+    [
+      15,
+      148,
+      221,
+      215.5,
+      219.08
+    ],
+    [
+      15,
+      222,
+      296,
+      219.76,
+      224.6
+    ],
+    [
+      15,
+      297,
+      330,
+      225.38,
+      226.74
+    ],
+    [
+      16,
+      6,
+      18,
+      227.12,
+      228.3
+    ],
+    [
+      17,
+      5,
+      87,
+      228.74,
+      233.46
+    ],
+    [
+      17,
+      88,
+      162,
+      234,
+      238.36
+    ],
+    [
+      18,
+      6,
+      31,
+      239.44,
+      241.74
+    ],
+    [
+      18,
+      32,
+      49,
+      242.36,
+      243.2
+    ],
+    [
+      18,
+      50,
+      61,
+      243.62,
+      244.18
+    ],
+    [
+      19,
+      5,
+      47,
+      244.78,
+      246.96
+    ],
+    [
+      20,
+      6,
+      9,
+      247.24,
+      247.52
+    ],
+    [
+      20,
+      10,
+      80,
+      248.18,
+      252.14
+    ],
+    [
+      21,
+      5,
+      38,
+      252.72,
+      254.3
+    ],
+    [
+      21,
+      39,
+      67,
+      255.06,
+      256.54
+    ],
+    [
+      21,
+      68,
+      122,
+      257.08,
+      260.24
+    ],
+    [
+      22,
+      6,
+      26,
+      260.84,
+      262.08
+    ],
+    [
+      23,
+      5,
+      34,
+      262.08,
+      264.2
+    ],
+    [
+      23,
+      35,
+      78,
+      264.84,
+      266.74
+    ],
+    [
+      23,
+      79,
+      168,
+      267.58,
+      272.4
+    ],
+    [
+      23,
+      169,
+      182,
+      273.08,
+      273.84
+    ],
+    [
+      24,
+      6,
+      35,
+      274.24,
+      276.24
+    ],
+    [
+      25,
+      5,
+      21,
+      276.7,
+      277.38
+    ],
+    [
+      25,
+      22,
+      85,
+      277.98,
+      281.34
+    ],
+    [
+      25,
+      86,
+      169,
+      281.8,
+      286.1
+    ],
+    [
+      26,
+      6,
+      23,
+      286.48,
+      287.32
+    ],
+    [
+      27,
+      5,
+      17,
+      287.92,
+      289.06
+    ],
+    [
+      28,
+      6,
+      29,
+      289.7,
+      291.16
+    ],
+    [
+      28,
+      30,
+      66,
+      291.7,
+      293.84
+    ],
+    [
+      29,
+      5,
+      38,
+      294.58,
+      296.5
+    ],
+    [
+      29,
+      39,
+      111,
+      297.14,
+      301.52
+    ],
+    [
+      30,
+      6,
+      20,
+      302.18,
+      302.96
+    ],
+    [
+      30,
+      21,
+      47,
+      303.8,
+      305.26
+    ],
+    [
+      31,
+      5,
+      48,
+      306.04,
+      308.56
+    ],
+    [
+      31,
+      49,
+      132,
+      309.32,
+      313.64
+    ],
+    [
+      31,
+      133,
+      189,
+      314.44,
+      316.68
+    ],
+    [
+      32,
+      6,
+      23,
+      317.26,
+      318.56
+    ],
+    [
+      32,
+      24,
+      44,
+      318.98,
+      319.72
+    ],
+    [
+      33,
+      10,
+      38,
+      323.72,
+      325.1
+    ],
+    [
+      33,
+      39,
+      97,
+      325.82,
+      329.3
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><div><strong><span><span>Ferry</span><span> </span><span>to</span><span> </span><span>Shetland</span><span> </span><span>Islands</span></span></strong><ul><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>ferry</span><span> </span><span>company</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>Ferries</span></span></li><li><span><span>Ferries</span><span> </span><span>depart</span><span> </span><span>seven</span><span> </span><span>times</span><span> </span><span>per</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>in</span><span> </span><span>summer</span></span></li><li><span><span>Cost</span><span> </span><span>for</span><span> </span><span>four</span><span> </span><span>people</span><span> </span><span>with</span><span> </span><span>car</span><span>: </span><span>a</span><span> </span><span>little</span><span> </span><span>less</span><span> </span><span>than</span><span> £</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Cancellation</span><span> </span><span>policy</span><span>: </span><span>receive</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>(</span><span>if</span><span> </span><span>cancelled</span><span> </span><span>a</span><span> </span><span>month</span><span> </span><span>in</span><span> </span><span>advance</span><span>)</span></span></li></ul></div><div><strong><span><span>Advice</span></span></strong><ul><li><div><span><span>Cabins</span><span>:</span></span></div><ul><li><span><span>book</span><span> </span><span>one</span><span> </span><span>with</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>luxury</span><span> </span><span>cabins</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>TV</span></span></li></ul></li><li><span><span>Bring</span><span> </span><span>snacks</span><span> </span><span>and</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>for</span><span> </span><span>the</span><span> </span><span>children</span></span></li><li><span><span>A</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>is</span><span> </span><span>required</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>dog</span><span> </span><span>kennels</span></span></li><li><span><span>Try</span><span> </span><span>to</span><span> </span><span>see</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>in</span><span> </span><span>the</span><span> </span><span>morning</span></span></li><li><span><span>If</span><span> </span><span>time</span><span>, </span><span>visit</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>Castle</span></span></li><li><span><span>The</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>restaurant</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>nearby</span><span> </span><span>village</span><span> </span><span>is</span><span> </span><span>recommended</span></span></li></ul></div></div></div></div></div>"
 }

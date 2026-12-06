@@ -528,7 +528,7 @@
       "word": "cover",
       "ipa": "/ˈkʌvə(r)/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -570,7 +570,7 @@
       "word": "focus",
       "ipa": "/ˈfəʊkəs/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -975,7 +975,7 @@
       "word": "membership",
       "ipa": "/ˈmembəʃɪp/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Business & Economy"
@@ -1086,7 +1086,7 @@
       "word": "review",
       "ipa": "/rɪˈvjuː/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1169,7 +1169,7 @@
       "word": "qualified",
       "ipa": "/ˈkwɒlɪfaɪd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Health & Medicine"
@@ -1265,7 +1265,7 @@
       "word": "limited",
       "ipa": "/ˈlɪmɪtɪd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1510,7 +1510,7 @@
       "word": "reserve",
       "ipa": "/rɪˈzɜːv/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -1595,7 +1595,7 @@
       "word": "clinic",
       "ipa": "/ˈklɪnɪk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1607,6 +1607,356 @@
       ],
       "found_in": "question",
       "context": "It takes place in a special clinic."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…pecial opening offers is a fitness test, a complete review of your cardiac fitness and muscle tone, actually done in the shop by qualified staff.This would normally cost £30 but is available at half price for this month only.There are only a limited…"
+    },
+    {
+      "word": "chance",
+      "ipa": "/tʃɑːns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "cơ hội, khả năng",
+      "word_family": [
+        "chance (v.)",
+        "chancy (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…p will be open from 9:00 am this Saturday, and if you go along to the opening, then you'll have the chance to meet the national 400 meters running champion Paul King.Who's coming along to open the shop, and he will be staying around until about midda…"
+    },
+    {
+      "word": "complete",
+      "ipa": "/kəmˈpliːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hoàn thành, điền đầy đủ",
+      "word_family": [
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
+      "found_in": "both",
+      "context": "…f all Bradcaster fixtures in the coming year.One of the special opening offers is a fitness test, a complete review of your cardiac fitness and muscle tone, actually done in the shop by qualified staff.This would normally cost £30 but is available at…"
+    },
+    {
+      "word": "correct",
+      "ipa": "/kəˈrekt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "chính xác, đúng",
+      "word_family": [
+        "correct (v.)",
+        "correction (n.)",
+        "corrective (adj.)",
+        "correctively (adv.)",
+        "correctly (adv.)",
+        "correctness (n.)",
+        "correctable (adj.)",
+        "corrector (n.)",
+        "incorrect (adj.)",
+        "incorrectly (adv.)",
+        "incorrectness (n.)",
+        "uncorrected (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…win a signed copy of Paul King's DVD 'Spring Tips', while the first person to get all the questions correct gets a year's free membership of the Bradcaster Gym.All entrants will receive a special sports calendar, with details of all Bradcaster fixtur…"
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…ecial attractions all weekend.There will be free tickets for local sporting events for the first 50 customers.And also a special competition open to all.Just answer 15 out of 20 sports questions correctly to win a signed copy of Paul King's DVD 'Spri…"
+    },
+    {
+      "word": "detail",
+      "ipa": "/ˈdiːteɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "Science & Space"
+      ],
+      "meaning_vi": "chi tiết, thông tin cụ thể",
+      "word_family": [
+        "detail (v.)",
+        "detailed (adj.)",
+        "detailing (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…r's free membership of the Bradcaster Gym.All entrants will receive a special sports calendar, with details of all Bradcaster fixtures in the coming year.One of the special opening offers is a fitness test, a complete review of your cardiac fitness a…"
+    },
+    {
+      "word": "event",
+      "ipa": "/ɪˈvent/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự kiện",
+      "word_family": [
+        "eventful (adj.)",
+        "eventfully (adv.)",
+        "uneventful (adj.)",
+        "uneventfully (adv.)",
+        "eventual (adj.)",
+        "eventually (adv.)",
+        "eventuality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…l be a whole range of special attractions all weekend.There will be free tickets for local sporting events for the first 50 customers.And also a special competition open to all.Just answer 15 out of 20 sports questions correctly to win a signed copy…"
+    },
+    {
+      "word": "exactly",
+      "ipa": "/ɪɡˈzæktli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "chính xác, đích xác",
+      "word_family": [
+        "exact (adj.)",
+        "exact (v.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…tion.You'll find all the well-known names, as well as some less well-known ones.If they haven't got exactly what you want in stock, they promise to get it for you in 10 days, unlike the other store, where it can take up to 14 days.They cover all the…"
+    },
+    {
+      "word": "huge",
+      "ipa": "/hjuːdʒ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "rất lớn, khổng lồ",
+      "word_family": [
+        "hugely (adv.)",
+        "hugeness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…minimalist look with the company's signature colors of black and red.The first three floors have a huge range of sports clothing as well as equipment.And on the top floor, there's a café and a book and DVD section.You'll find all the well-known name…"
+    },
+    {
+      "word": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "mời",
+      "word_family": [
+        "invite (n.)",
+        "invitation (n.)",
+        "inviting (adj.)",
+        "invitingly (adv.)",
+        "uninvited (adj.)",
+        "uninviting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…od news for all of you who've found the original shop in the north of the town hard to get to.I was invited to a special preview, and I can promise you, this is the ultimate in sports retailing.The whole place has been given a new minimalist look wit…"
+    },
+    {
+      "word": "program",
+      "ipa": "/ˈprəʊɡræm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "chương trình (đào tạo, huấn luyện)",
+      "word_family": [
+        "program (v.)",
+        "programme (n.)",
+        "programme (v.)",
+        "programmer (n.)",
+        "programming (n.)",
+        "programmable (adj.)",
+        "programmatic (adj.)",
+        "programmatically (adv.)",
+        "reprogram (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 2.You will hear part of a radio program about the opening of a new local sports shop.First, you have some time to look at questions 11 to 16.Now listen carefully, and answer questions 11 to 16."
+    },
+    {
+      "word": "receive",
+      "ipa": "/rɪˈsiːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhận được",
+      "word_family": [
+        "receipt (n.)",
+        "received (adj.)",
+        "receiver (n.)",
+        "receivership (n.)",
+        "reception (n.)",
+        "receptionist (n.)",
+        "receptive (adj.)",
+        "receptively (adv.)",
+        "receptiveness (n.)",
+        "receptivity (n.)",
+        "recipient (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…get all the questions correct gets a year's free membership of the Bradcaster Gym.All entrants will receive a special sports calendar, with details of all Bradcaster fixtures in the coming year.One of the special opening offers is a fitness test, a c…"
+    },
+    {
+      "word": "devoted",
+      "ipa": "/dɪˈvəʊtɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "dành riêng cho, tận tụy",
+      "word_family": [
+        "devote (v.)",
+        "devotedly (adv.)",
+        "devotee (n.)",
+        "devotion (n.)",
+        "devotional (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…the widest range of equipment in the country.As well as that, a whole section of the third floor is devoted to sports bags, including the latest designs from the States.If you can't find what you want here, it doesn't exist."
+    },
+    {
+      "word": "meter",
+      "ipa": "/ˈmiːtə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "máy đo, đồng hồ đo",
+      "word_family": [
+        "meter (v.)",
+        "metered (adj.)",
+        "metric (adj.)",
+        "metrical (adj.)",
+        "metrically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…Saturday, and if you go along to the opening, then you'll have the chance to meet the national 400 meters running champion Paul King.Who's coming along to open the shop, and he will be staying around until about midday to chat to any fans who want t…"
     }
   ],
   "phrasal_verbs": [
@@ -1807,5 +2157,283 @@
         "Health & Medicine"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam9/cam9-t1-l2.mp3",
+  "audio_duration": 333.43,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0.02,
+      1.36
+    ],
+    [
+      0,
+      20,
+      103,
+      2.96,
+      8.68
+    ],
+    [
+      0,
+      103,
+      159,
+      9.62,
+      14.48
+    ],
+    [
+      0,
+      159,
+      211,
+      39.8,
+      44.92
+    ],
+    [
+      1,
+      7,
+      94,
+      48.35,
+      52.09
+    ],
+    [
+      2,
+      5,
+      26,
+      52.09,
+      53.47
+    ],
+    [
+      2,
+      26,
+      112,
+      54.11,
+      60.37
+    ],
+    [
+      2,
+      112,
+      230,
+      61.41,
+      68.61
+    ],
+    [
+      2,
+      230,
+      261,
+      69.19,
+      71.03
+    ],
+    [
+      2,
+      261,
+      331,
+      71.53,
+      75.83
+    ],
+    [
+      2,
+      331,
+      397,
+      76.49,
+      79.89
+    ],
+    [
+      2,
+      397,
+      509,
+      80.41,
+      86.29
+    ],
+    [
+      2,
+      509,
+      609,
+      87.18,
+      94.52
+    ],
+    [
+      2,
+      609,
+      715,
+      95.02,
+      101.02
+    ],
+    [
+      2,
+      715,
+      796,
+      101.02,
+      107.18
+    ],
+    [
+      2,
+      796,
+      860,
+      107.8,
+      112.04
+    ],
+    [
+      2,
+      860,
+      935,
+      112.96,
+      117.72
+    ],
+    [
+      2,
+      935,
+      1086,
+      118.84,
+      128.64
+    ],
+    [
+      2,
+      1086,
+      1160,
+      128.64,
+      134.19
+    ],
+    [
+      2,
+      1160,
+      1268,
+      135.07,
+      141.25
+    ],
+    [
+      2,
+      1268,
+      1392,
+      142.07,
+      149.73
+    ],
+    [
+      2,
+      1392,
+      1447,
+      150.41,
+      153.49
+    ],
+    [
+      3,
+      10,
+      100,
+      156.96,
+      163.54
+    ],
+    [
+      3,
+      100,
+      141,
+      188.86,
+      193.26
+    ],
+    [
+      4,
+      5,
+      178,
+      196.7,
+      207.1
+    ],
+    [
+      4,
+      178,
+      325,
+      207.64,
+      216.84
+    ],
+    [
+      4,
+      325,
+      393,
+      218.53,
+      221.93
+    ],
+    [
+      4,
+      393,
+      473,
+      222.93,
+      227.35
+    ],
+    [
+      4,
+      473,
+      516,
+      227.97,
+      231.25
+    ],
+    [
+      4,
+      516,
+      731,
+      231.44,
+      247.86
+    ],
+    [
+      4,
+      731,
+      843,
+      249.32,
+      255.94
+    ],
+    [
+      4,
+      843,
+      1000,
+      256.58,
+      267.52
+    ],
+    [
+      4,
+      1000,
+      1080,
+      268.54,
+      274.1
+    ],
+    [
+      4,
+      1080,
+      1141,
+      275.15,
+      278.27
+    ],
+    [
+      4,
+      1141,
+      1181,
+      278.65,
+      283.67
+    ],
+    [
+      4,
+      1181,
+      1251,
+      283.67,
+      288.65
+    ],
+    [
+      4,
+      1251,
+      1318,
+      289.31,
+      292.93
+    ],
+    [
+      5,
+      10,
+      39,
+      296.91,
+      298.99
+    ],
+    [
+      5,
+      39,
+      88,
+      300.32,
+      303.44
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-16</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>SPORTS</span><span> </span><span>WORLD</span></span></div><div><div><ul><li><span><span>a</span><span> </span><span>new</span><span><span><span>11</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q11\"></span><span>of</span><span> </span><span>an</span><span> </span><span>international</span><span> </span><span>sports</span><span> </span><span>goods</span><span> </span><span>company</span></span></li><li><span><span>located</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>shopping</span><span> </span><span>centre</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>12</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q12\"></span><span>of</span><span> </span><span>Bradcaster</span></span></li><li><span><span>has</span><span> </span><span>sports</span><span><span><span>13</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q13\"></span><span>and</span><span> </span><span>equipment</span><span> </span><span>on</span><span> </span><span>floors</span><span> </span><span>1</span><span> - </span><span>3</span></span></li><li><span><span>can</span><span> </span><span>get</span><span> </span><span>you</span><span> </span><span>any</span><span> </span><span>item</span><span> </span><span>within</span><span><span><span>14</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q14\"></span><span>days</span></span></li><li><span><span>shop</span><span> </span><span>specialises</span><span> </span><span>in</span><span> </span><span>equipment</span><span> </span><span>for</span><span><span><span>15</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q15\"></span></span></li><li><span><span>has</span><span> </span><span>a</span><span> </span><span>special</span><span> </span><span>section</span><span> </span><span>which</span><span> </span><span>just</span><span> </span><span>sells</span><span><span><span>16</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q16\"></span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 17 and 18</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>17</span></span><span><span>A</span><span> </span><span>champion</span><span> </span><span>athlete</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>shop</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>on</span><span> </span><span>Saturday</span><span> </span><span>morning</span><span> </span><span>only</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>all</span><span> </span><span>day</span><span> </span><span>Saturday</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>for</span><span> </span><span>the</span><span> </span><span>whole</span><span> </span><span>weekend</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>18</span></span><span><span>The</span><span> </span><span>first</span><span> </span><span>person</span><span> </span><span>to</span><span> </span><span>answer</span><span> </span><span>20</span><span> </span><span>quiz</span><span> </span><span>questions</span><span> </span><span>correctly</span><span> </span><span>will</span><span> </span><span>win</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>gym</span><span> </span><span>membership</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>a</span><span> </span><span>video</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>a</span><span> </span><span>calendar</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 19 and 20</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>19-20</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>pieces</span><span> </span><span>of</span><span> </span><span>information</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>speaker</span><span> </span><span>give</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>fitness</span><span> </span><span>test</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>You</span><span> </span><span>need</span><span> </span><span>to</span><span> </span><span>reserve</span><span> </span><span>a</span><span> </span><span>place</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>It</span><span> </span><span>is</span><span> </span><span>free</span><span> </span><span>to</span><span> </span><span>account</span><span> </span><span>holders</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>You</span><span> </span><span>get</span><span> </span><span>advice</span><span> </span><span>on</span><span> </span><span>how</span><span> </span><span>to</span><span> </span><span>improve</span><span> </span><span>your</span><span> </span><span>health</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>It</span><span> </span><span>takes</span><span> </span><span>place</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>special</span><span> </span><span>clinic</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>It</span><span> </span><span>is</span><span> </span><span>cheaper</span><span> </span><span>this</span><span> </span><span>month</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

@@ -527,7 +527,7 @@
       "word": "clay",
       "ipa": "/kleɪ/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology",
         "Environment & Nature"
@@ -595,7 +595,7 @@
       "word": "waterway",
       "ipa": "/ˈwɔː.tə.weɪ/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Transport & Infrastructure",
         "Environment & Nature"
@@ -927,7 +927,7 @@
       "word": "puff",
       "ipa": "/pʌf/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -1033,7 +1033,7 @@
       "word": "temporary",
       "ipa": "/ˈtem.pər.ər.i/",
       "pos": "adj.",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Urbanization & Architecture"
@@ -1422,7 +1422,7 @@
       "word": "cell",
       "ipa": "/sel/",
       "pos": "n.",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1657,7 +1657,7 @@
       "word": "mite",
       "ipa": "/maɪt/",
       "pos": "n.",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Environment & Nature",
         "Health & Medicine"
@@ -1886,7 +1886,7 @@
       "word": "reject",
       "ipa": "/rɪˈdʒekt/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Work & Career"
@@ -2031,6 +2031,929 @@
       ],
       "found_in": "question",
       "context": "List of Words/Phrases: E. protection"
+    },
+    {
+      "word": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "cho phép",
+      "word_family": [
+        "allowance (n.)",
+        "allowable (adj.)",
+        "allowably (adv.)",
+        "allowed (adj.)",
+        "unallowed (adj.)",
+        "disallow (v.)"
+      ],
+      "found_in": "passage",
+      "context": "In their new location, the beekeeper will pay the farmer to allow his bees to feed in such places as orange groves."
+    },
+    {
+      "word": "consider",
+      "ipa": "/kənˈsɪd.ər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "xem xét, cân nhắc, cho rằng",
+      "word_family": [
+        "considerable (adj.)",
+        "considerably (adv.)",
+        "inconsiderable (adj.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "consideration (n.)",
+        "considering (prep.)",
+        "considering (conj.)",
+        "considered (adj.)",
+        "unconsidered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Most people consider almond honey too bitter to eat so the bees get to keep it for themselves."
+    },
+    {
+      "word": "contain",
+      "ipa": "/kənˈteɪn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "History & Archaeology",
+        "Law, Crime & Governance",
+        "Media & Communication"
+      ],
+      "meaning_vi": "chứa đựng, bao gồm",
+      "word_family": [
+        "container (n.)",
+        "containerize (v.)",
+        "containerise (v.)",
+        "containerization (n.)",
+        "containerisation (n.)",
+        "containment (n.)",
+        "containable (adj.)",
+        "content (n.)",
+        "contents (n.)",
+        "self-contained (adj.)",
+        "uncontained (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "These temporary hive extensions contain frames of empty comb for the bees to fill with honey."
+    },
+    {
+      "word": "disease",
+      "ipa": "/dɪˈziːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "bệnh tật",
+      "word_family": [
+        "diseased (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "After this, approximately a quarter of the hives weakened by disease, mites, or an ageing or dead queen, will have to be replaced."
+    },
+    {
+      "word": "double",
+      "ipa": "/ˈdʌbl/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tăng gấp đôi",
+      "word_family": [
+        "double (n.)",
+        "double (adj.)",
+        "double (adv.)",
+        "doubly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "To create new colonies, a healthy double hive, teeming with bees, can be separated into two boxes."
+    },
+    {
+      "word": "empty",
+      "ipa": "/ˈempti/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "trống rỗng, hụt hẫng",
+      "word_family": [
+        "empty (v.)",
+        "emptiness (n.)",
+        "emptily (adv.)"
+      ],
+      "found_in": "both",
+      "context": "These temporary hive extensions contain frames of empty comb for the bees to fill with honey."
+    },
+    {
+      "word": "entrance",
+      "ipa": "/ˈentrəns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "lối vào, cửa vào",
+      "word_family": [
+        "enter (v.)",
+        "entrant (n.)",
+        "entry (n.)",
+        "re-enter (v.)",
+        "re-entry (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Just in case some are still lively, bees can be pacified with a few puffs of smoke blown into each hive's narrow entrance."
+    },
+    {
+      "word": "extra",
+      "ipa": "/ˈek.strə/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm, phụ trội",
+      "word_family": [
+        "extra (n.)",
+        "extra (adv.)"
+      ],
+      "found_in": "both",
+      "context": "To encourage the bees to produce as much honey as possible during this period, the beekeepers open the hives and stack extra boxes called supers on top."
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lĩnh vực, ngành",
+      "word_family": [
+        "field (v.)",
+        "fielder (n.)",
+        "fieldwork (n.)",
+        "fieldworker (n.)",
+        "infield (n.)",
+        "outfield (n.)",
+        "outfielder (n.)",
+        "midfield (n.)",
+        "midfielder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Every spring a migratory beekeeper in California may move up to 160 million bees to flowering fields in Minnesota and every winter his family may haul the hives back to California, where farmers will rent the bees to pollinate almond and cherry trees."
+    },
+    {
+      "word": "full-time",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "toàn thời gian",
+      "word_family": [
+        "full-timer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "To eke out a full-time living from their honeybees, about half the nation's 2,000 commercial beekeepers pull up stakes each spring, migrating north to find more flowers for their bees."
+    },
+    {
+      "word": "glove",
+      "ipa": "/ɡlʌv/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Science & Space",
+        "Work & Career"
+      ],
+      "meaning_vi": "găng tay",
+      "word_family": [
+        "glove (v.)",
+        "gloved (adj.)",
+        "ungloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It is not necessary to wear gloves or a beekeeper's veil because the hives are not being opened and the bees should remain relatively quiet."
+    },
+    {
+      "word": "hire",
+      "ipa": "/ˈhaɪə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "thuê, tuyển dụng",
+      "word_family": [
+        "hire (n.)",
+        "hirer (n.)",
+        "hiring (n.)",
+        "hired (adj.)",
+        "hirable (adj.)",
+        "rehire (v.)"
+      ],
+      "found_in": "both",
+      "context": "For the three-week long bloom, beekeepers can hire out their hives for $32 each."
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Not until the 1920s when cars and trucks became affordable and roads improved, did migratory beekeeping begin to catch on."
+    },
+    {
+      "word": "insect",
+      "ipa": "/ˈɪn.sekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "côn trùng",
+      "word_family": [
+        "insecticide (n.)",
+        "insectivore (n.)",
+        "insectivorous (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Besides turning floral nectar into honey, these hardworking insects also pollinate crops for farmers - for a fee."
+    },
+    {
+      "word": "mat",
+      "ipa": "/mæt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "tấm thảm, tấm lót",
+      "word_family": [
+        "mat (v.)",
+        "matted (adj.)",
+        "matting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "One half will hold the queen and a young, already mated queen can be put in the other half, to make two hives from one."
+    },
+    {
+      "word": "nation",
+      "ipa": "/ˈneɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "quốc gia, dân tộc",
+      "word_family": [
+        "national (adj.)",
+        "national (n.)",
+        "nationally (adv.)",
+        "nationality (n.)",
+        "nationalism (n.)",
+        "nationalist (n.)",
+        "nationalist (adj.)",
+        "nationalistic (adj.)",
+        "nationalize (v.)",
+        "nationalization (n.)",
+        "nationwide (adj.)",
+        "nationwide (adv.)",
+        "international (adj.)",
+        "internationally (adv.)",
+        "multinational (adj.)",
+        "multinational (n.)"
+      ],
+      "found_in": "passage",
+      "context": "To eke out a full-time living from their honeybees, about half the nation's 2,000 commercial beekeepers pull up stakes each spring, migrating north to find more flowers for their bees."
+    },
+    {
+      "word": "necessary",
+      "ipa": "/ˈnesəsəri/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Law, Crime & Governance",
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cần thiết, bắt buộc",
+      "word_family": [
+        "necessarily (adv.)",
+        "necessitate (v.)",
+        "necessity (n.)",
+        "unnecessary (adj.)",
+        "unnecessarily (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It is not necessary to wear gloves or a beekeeper's veil because the hives are not being opened and the bees should remain relatively quiet."
+    },
+    {
+      "word": "particular",
+      "ipa": "/pəˈtɪkjələ(r)/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Science & Space",
+        "Society & Demographics",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Travel, Leisure & Sports",
+        "History & Archaeology",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cụ thể, đặc biệt, riêng biệt",
+      "word_family": [
+        "particular (n.)",
+        "particulars (n.)",
+        "particularity (n.)",
+        "particularize (v.)",
+        "particularization (n.)",
+        "particularly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "At this time, the beehives are in particular demand by farmers who have almond groves; they need two hives an acre."
+    },
+    {
+      "word": "period",
+      "ipa": "/ˈpɪəriəd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "giai đoạn, khoảng thời gian",
+      "word_family": [
+        "periodic (adj.)",
+        "periodical (adj.)",
+        "periodical (n.)",
+        "periodically (adv.)",
+        "periodicity (n.)",
+        "aperiodic (adj.)",
+        "periodize (v.)",
+        "periodization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "To encourage the bees to produce as much honey as possible during this period, the beekeepers open the hives and stack extra boxes called supers on top."
+    },
+    {
+      "word": "pound",
+      "ipa": "/paʊnd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "pao (đơn vị đo trọng lượng/lực, khoảng 0,454 kg)",
+      "word_family": [
+        "pound (v.)",
+        "pounding (n.)",
+        "pounding (adj.)",
+        "poundage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They are heavy with honey and may weigh up to 90 pounds each."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The honey produced here is fragrant and sweet and can be sold by the beekeepers."
+    },
+    {
+      "word": "remain",
+      "ipa": "/rɪˈmeɪn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Transport & Infrastructure",
+        "Work & Career"
+      ],
+      "meaning_vi": "vẫn còn, duy trì",
+      "word_family": [
+        "remainder (n.)",
+        "remaining (adj.)",
+        "remains (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It is not necessary to wear gloves or a beekeeper's veil because the hives are not being opened and the bees should remain relatively quiet."
+    },
+    {
+      "word": "replace",
+      "ipa": "/rɪˈpleɪs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "History & Archaeology",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Transport & Infrastructure",
+        "Education & Learning"
+      ],
+      "meaning_vi": "thay thế",
+      "word_family": [
+        "replacement (n.)",
+        "replaceable (adj.)",
+        "irreplaceable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "After this, approximately a quarter of the hives weakened by disease, mites, or an ageing or dead queen, will have to be replaced."
+    },
+    {
+      "word": "screen",
+      "ipa": "/skriːn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation",
+        "Media & Communication"
+      ],
+      "meaning_vi": "màn hình, phòng chiếu phim",
+      "word_family": [
+        "screen (v.)",
+        "screening (n.)",
+        "unscreened (adj.)"
+      ],
+      "found_in": "both",
+      "context": "To prevent the queen from crawling up to the top and laying eggs, a screen can be inserted between the brood chamber and the supers."
+    },
+    {
+      "word": "separated",
+      "ipa": "/ˈsepəreɪtɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "bị lạc nhau, bị tách rời",
+      "word_family": [
+        "separate (adj./v.)",
+        "separately (adv.)",
+        "separateness (n.)",
+        "separation (n.)",
+        "separable (adj.)",
+        "inseparable (adj.)",
+        "inseparably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "To create new colonies, a healthy double hive, teeming with bees, can be separated into two boxes."
+    },
+    {
+      "word": "steel",
+      "ipa": "/stiːl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "thép",
+      "word_family": [
+        "steel (v.)",
+        "steely (adj.)",
+        "steeliness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The uncapped frames are put in a carousel that sits on the bottom of a large stainless steel drum."
+    },
+    {
+      "word": "truck",
+      "ipa": "/trʌk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "xe tải",
+      "word_family": [
+        "truck (v.)",
+        "trucker (n.)",
+        "trucking (n.)",
+        "truckload (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Not until the 1920s when cars and trucks became affordable and roads improved, did migratory beekeeping begin to catch on."
+    },
+    {
+      "word": "weigh",
+      "ipa": "/weɪ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "nặng, có trọng lượng là",
+      "word_family": [
+        "weighing (n.)",
+        "weight (n.)",
+        "weight (v.)",
+        "weighted (adj.)",
+        "unweighted (adj.)",
+        "weighting (n.)",
+        "weighty (adj.)",
+        "weightily (adv.)",
+        "weightiness (n.)",
+        "weightless (adj.)",
+        "weightlessly (adv.)",
+        "weightlessness (n.)",
+        "outweigh (v.)",
+        "overweight (adj.)",
+        "underweight (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They are heavy with honey and may weigh up to 90 pounds each."
+    },
+    {
+      "word": "wooden",
+      "ipa": "/ˈwʊd.ən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "bằng gỗ",
+      "word_family": [
+        "wood (n.)",
+        "wooded (adj.)",
+        "woodenly (adv.)",
+        "woodenness (n.)",
+        "woodland (n.)",
+        "woody (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In the 1880s North American beekeepers experimented with the same idea, moving bees on barges along the Mississippi and on waterways in Florida, but their lighter, wooden hives kept falling into the water."
+    },
+    {
+      "word": "dead",
+      "ipa": "/ded/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cực kỳ, rất (khẩu ngữ)",
+      "word_family": [
+        "dead (adj.)",
+        "dead (n.)",
+        "deadly (adj.)",
+        "deadly (adv.)",
+        "deaden (v.)",
+        "deadness (n.)",
+        "death (n.)",
+        "deathly (adj.)",
+        "deathly (adv.)",
+        "die (v.)",
+        "undead (adj.)",
+        "undead (n.)"
+      ],
+      "found_in": "passage",
+      "context": "After this, approximately a quarter of the hives weakened by disease, mites, or an ageing or dead queen, will have to be replaced."
+    },
+    {
+      "word": "filling",
+      "ipa": "/ˈfɪl.ɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "nhanh no, chắc dạ (đồ ăn)",
+      "word_family": [
+        "fill (v.)",
+        "fill (n.)",
+        "filler (n.)",
+        "filling (n.)",
+        "refill (v.)",
+        "refill (n.)",
+        "unfilled (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "By the time the flowers bloom, the new queens will be laying eggs, filling each hive with young worker bees."
+    },
+    {
+      "word": "keeper",
+      "ipa": "/ˈkiːpə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "người chăm sóc (động vật trong sở thú)",
+      "word_family": [
+        "keep (v.)",
+        "keep (n.)",
+        "keeping (n.)",
+        "upkeep (n.)",
+        "zookeeper (n.)"
+      ],
+      "found_in": "both",
+      "context": "Moving north in the summer and south in the winter lets bees work a longer blooming season, making more honey - and money - for their keepers."
+    },
+    {
+      "word": "pour",
+      "ipa": "/pɔː(r)/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "rót vào, đổ vào (tiền bạc, nguồn lực)",
+      "word_family": [
+        "pour (n.)",
+        "pourable (adj.)",
+        "pouring (adj.)",
+        "downpour (n.)",
+        "outpouring (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Finally the honey is poured into barrels for shipment."
+    },
+    {
+      "word": "railroad",
+      "ipa": "/ˈreɪl.rəʊd/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Transport & Infrastructure",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "đường sắt (tiếng Anh-Mỹ)",
+      "word_family": [
+        "railroad (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Other keepers tried the railroad and horse-drawn wagons, but that didn't prove practical."
+    },
+    {
+      "word": "stainless",
+      "ipa": "/ˈsteɪn.ləs/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "không gỉ",
+      "word_family": [
+        "stain (n.)",
+        "stain (v.)",
+        "stained (adj.)",
+        "unstained (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The uncapped frames are put in a carousel that sits on the bottom of a large stainless steel drum."
+    },
+    {
+      "word": "horse-drawn",
+      "ipa": "/ˈhɔːs.drɔːn/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Transport & Infrastructure",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "do ngựa kéo",
+      "word_family": [
+        "horse (n.)",
+        "draw (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Other keepers tried the railroad and horse-drawn wagons, but that didn't prove practical."
+    },
+    {
+      "word": "quarter",
+      "ipa": "/ˈkwɔːtə(r)/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khoảng cách gần (trong cụm at close quarters)",
+      "word_family": [
+        "quarter (v.)",
+        "quarterly (adj.)",
+        "quarterly (adv.)",
+        "quarterly (n.)",
+        "quarters (n.)"
+      ],
+      "found_in": "passage",
+      "context": "After this, approximately a quarter of the hives weakened by disease, mites, or an ageing or dead queen, will have to be replaced."
+    },
+    {
+      "word": "stacked",
+      "ipa": "/stækt/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "được xếp chồng lên nhau",
+      "word_family": [
+        "stack (n.)",
+        "stack (v.)",
+        "stacker (n.)",
+        "stackable (adj.)",
+        "unstacked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But at night, the hives are stacked onto wooden pallets, back-to-back in sets of four, and lifted onto a truck."
+    },
+    {
+      "word": "throw",
+      "ipa": "/θrəʊ/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "làm bối rối, làm bất ngờ",
+      "word_family": [
+        "throw (n.)",
+        "thrower (n.)",
+        "throwing (n.)",
+        "throwback (n.)",
+        "throwaway (adj.)",
+        "throwaway (n.)",
+        "overthrow (v.)",
+        "overthrow (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A switch is flipped and the frames begin to whirl at 300 revolutions per minute; centrifugal force throws the honey out of the combs."
     }
   ],
   "phrasal_verbs": [
@@ -2091,7 +3014,7 @@
     },
     {
       "phrase": "end up",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -2258,5 +3181,6 @@
         "Science & Space"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 13-19</strong></div><div><div><p>Complete the flowchart below.</p><p>Choose the correct letter, <strong>A-R</strong>, in boxes 13-19 on your answer sheet.</p></div><div><div><p><span><span>The</span><span> </span><span>flowchart</span><span> </span><span>below</span><span> </span><span>outlines</span><span> </span><span>the</span><span> </span><span>movements</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>migratory</span><span> </span><span>beekeeper</span><span> </span><span>as</span><span> </span><span>described</span><span> </span><span>in</span><span> </span><span>Reading</span><span> </span><span>Passage</span><span> </span><span>2</span><span>.</span></span></p></div><div><div><span><span>List</span><span> </span><span>of</span><span> </span><span>Words</span><span>/</span><span>Phrases</span></span></div><ul><li><span>A.</span><span><span>smoke</span></span></li><li><span>B.</span><span><span>chemicals</span></span></li><li><span>C.</span><span><span>pay</span></span></li><li><span>D.</span><span><span>barrels</span></span></li><li><span>E.</span><span><span>protection</span></span></li><li><span>F.</span><span><span>charge</span></span></li><li><span>G.</span><span><span>set</span><span> </span><span>off</span></span></li><li><span>H.</span><span><span>light</span></span></li><li><span>I.</span><span><span>split</span></span></li><li><span>J.</span><span><span>pollinate</span></span></li><li><span>K.</span><span><span>machines</span></span></li><li><span>L.</span><span><span>supers</span></span></li><li><span>M.</span><span><span>combs</span></span></li><li><span>N.</span><span><span>screen</span></span></li><li><span>O.</span><span><span>prepare</span></span></li><li><span>P.</span><span><span>full</span></span></li><li><span>Q.</span><span><span>empty</span></span></li><li><span>R.</span><span><span>queens</span></span></li></ul></div><div><div><span><span>BEEKEEPER</span><span> </span><span>MOVEMENTS</span></span></div><div><div><span><em> (Example) </em><span><span>In</span><span> </span><span>February</span><span>, </span><span>Californian</span><span> </span><span>farmers</span><span> </span><span>hire</span><span> </span><span>bees</span><span> </span><span>to</span><span> </span><span>help</span><span><button type=\"button\" disabled=\"\"><span><span>J</span></span></button></span><span>almond</span><span> </span><span>trees</span><span>.</span></span></span></div><div>↓</div><div><span><span>In</span><span> </span><span>March</span><span>, </span><span>beekeepers</span><span><span><span>13</span></span><button type=\"button\"><span><span></span></span></button></span><span>for</span><span> </span><span>migration</span><span> </span><span>at</span><span> </span><span>night</span><span> </span><span>when</span><span> </span><span>the</span><span> </span><span>hives</span><span> </span><span>are</span><span><span><span>14</span></span><button type=\"button\"><span><span></span></span></button></span><span>and</span><span> </span><span>the</span><span> </span><span>bees</span><span> </span><span>are</span><span> </span><span>generally</span><span> </span><span>tranquil</span><span>. </span><span>A</span><span> </span><span>little</span><span><span><span>15</span></span><button type=\"button\"><span><span></span></span></button></span><span>can</span><span> </span><span>ensure</span><span> </span><span>that</span><span> </span><span>this</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>case</span><span>.</span></span></div><div>↓</div><div><span><span>They</span><span> </span><span>transport</span><span> </span><span>their</span><span> </span><span>hives</span><span> </span><span>to</span><span> </span><span>orange</span><span> </span><span>groves</span><span> </span><span>where</span><span> </span><span>farmers</span><span><span><span>16</span></span><button type=\"button\"><span><span></span></span></button></span><span>beekeepers</span><span> </span><span>for</span><span> </span><span>placing</span><span> </span><span>them</span><span> </span><span>on</span><span> </span><span>their</span><span> </span><span>land</span><span>. </span><span>Here</span><span> </span><span>the</span><span> </span><span>bees</span><span> </span><span>make</span><span> </span><span>honey</span><span>.</span></span></div><div>↓</div><div><span><span>After</span><span> </span><span>three</span><span> </span><span>weeks</span><span>, </span><span>the</span><span> </span><span>supers</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>taken</span><span> </span><span>to</span><span> </span><span>a</span><span> </span><span>warehouse</span><span> </span><span>where</span><span><span><span>17</span></span><button type=\"button\"><span><span></span></span></button></span><span>are</span><span> </span><span>used</span><span> </span><span>to</span><span> </span><span>remove</span><span> </span><span>the</span><span> </span><span>wax</span><span> </span><span>and</span><span> </span><span>extract</span><span> </span><span>the</span><span> </span><span>honey</span><span> </span><span>from</span><span> </span><span>the</span><span><span><span>18</span></span><button type=\"button\"><span><span></span></span></button></span><span>.</span></span></div><div>↓</div><div><span><span>After</span><span> </span><span>the</span><span> </span><span>honey</span><span> </span><span>collection</span><span>, </span><span>the</span><span> </span><span>old</span><span> </span><span>hives</span><span> </span><span>are</span><span> </span><span>rejected</span><span>. </span><span>Good</span><span> </span><span>double</span><span> </span><span>hives</span><span> </span><span>are</span><span><span><span>19</span></span><button type=\"button\"><span><span></span></span></button></span><span>and</span><span> </span><span>re-queened</span><span> </span><span>and</span><span> </span><span>the</span><span> </span><span>beekeeper</span><span> </span><span>transports</span><span> </span><span>them</span><span> </span><span>to</span><span> </span><span>their</span><span> </span><span>summer</span><span> </span><span>base</span><span>.</span></span></div></div></div></div></div></div><div><div><strong>Questions 20-23</strong></div><div><div><p>Label the diagram below.</p><p>Choose <strong>ONE OR TWO WORDS</strong> from the passage for each answer.</p><p>Write your answers in boxes 20-23 on your answer sheet.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam1-t2-r2-qimg-1.jpg\"></div><div><span><span>A</span><span> </span><span>BEEHIVE</span></span></div><div><div><ul><li><span><span><span><span>20</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q20\"></span></span></li><li><span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span></span></li><li><span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span></span></li><li><span><span><span><span>23</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q23\"></span></span></li></ul></div></div></div></div></div><div><div><strong>Questions 24-27</strong></div><div><div><p>Do the following statements agree with the claims of the writer in Reading Passage 2?</p><p>In boxes 24-27 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>YES</strong></em></td><td><em>if the statement agrees with the claims of the writer</em></td></tr><tr><td><em><strong>NO</strong></em></td><td><em>if the statement contradicts the claims of the writer</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if it is impossible to say what the writer thinks about this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>24</span></span><span><span>The</span><span> </span><span>Egyptians</span><span> </span><span>keep</span><span> </span><span>bees</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>banks</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Nile</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>25</span></span><span><span>First</span><span> </span><span>attempts</span><span> </span><span>at</span><span> </span><span>migratory</span><span> </span><span>beekeeping</span><span> </span><span>in</span><span> </span><span>America</span><span> </span><span>were</span><span> </span><span>unsuccessful</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>26</span></span><span><span>Bees</span><span> </span><span>keep</span><span> </span><span>honey</span><span> </span><span>for</span><span> </span><span>themselves</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>bottom</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>hive</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>27</span></span><span><span>The</span><span> </span><span>honey</span><span> </span><span>is</span><span> </span><span>spun</span><span> </span><span>to</span><span> </span><span>make</span><span> </span><span>it</span><span> </span><span>liquid</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div>"
 }

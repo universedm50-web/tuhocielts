@@ -1,0 +1,599 @@
+{
+  "cabin#2": {
+    "patterns": ["stay in a cabin", "rent a cabin"],
+    "collocations": ["log cabin", "wooden cabin", "remote cabin", "holiday cabin"],
+    "syn": ["lodge", "chalet", "cottage"],
+    "example_en": "Many ecotourists prefer staying in a rustic wooden cabin rather than a luxury hotel.",
+    "example_vi": "Nhiều du khách sinh thái thích ở trong một căn nhà gỗ mộc mạc hơn là khách sạn sang trọng."
+  },
+  "cabinet": {
+    "patterns": ["in a cabinet", "display cabinet for sth"],
+    "collocations": ["filing cabinet", "display cabinet", "kitchen cabinet", "wooden cabinet"],
+    "syn": ["cupboard", "case"],
+    "example_en": "Antique clockmakers crafted each ornate oak cabinet by hand to protect the delicate mechanism.",
+    "example_vi": "Các nghệ nhân làm đồng hồ cổ đã chế tác thủ công từng vỏ hộp gỗ sồi tinh xảo để bảo vệ bộ máy mong manh."
+  },
+  "cafeteria": {
+    "patterns": ["in the cafeteria", "eat at the cafeteria"],
+    "collocations": ["school cafeteria", "campus cafeteria", "staff cafeteria", "self-service cafeteria"],
+    "syn": ["canteen", "dining hall"],
+    "example_en": "The university cafeteria has introduced healthier plant-based options to encourage better student nutrition.",
+    "example_vi": "Căng tin đại học đã bổ sung các lựa chọn thực phẩm thuần thực vật lành mạnh hơn để khuyến khích dinh dưỡng tốt cho sinh viên."
+  },
+  "cage": {
+    "patterns": ["keep sth in a cage", "escape from a cage"],
+    "collocations": ["bird cage", "wire cage", "battery cage", "confined to a cage"],
+    "syn": ["enclosure", "pen"],
+    "example_en": "Animal welfare advocates argue that keeping wild birds in small cages causes severe stress.",
+    "example_vi": "Những người ủng hộ phúc lợi động vật cho rằng việc nhốt chim hoang dã trong những chiếc lồng nhỏ gây ra căng thẳng nghiêm trọng."
+  },
+  "calf": {
+    "patterns": ["give birth to a calf", "protect a calf"],
+    "collocations": ["whale calf", "newborn calf", "elephant calf", "nurse a calf"],
+    "syn": ["young", "offspring"],
+    "example_en": "Humpback whales migrate to warm tropical waters each winter to give birth to their calves.",
+    "example_vi": "Cá voi lưng gù di cư đến vùng biển nhiệt đới ấm áp mỗi mùa đông để sinh con non."
+  },
+  "camel": {
+    "patterns": ["ride a camel", "transport goods by camel"],
+    "collocations": ["camel caravan", "desert camel", "domesticated camel"],
+    "example_en": "Because camels can survive days without water, they were essential for ancient desert trade routes.",
+    "example_vi": "Vì lạc đà có thể sống nhiều ngày không cần nước, chúng từng rất thiết yếu cho các tuyến đường thương mại sa mạc cổ đại."
+  },
+  "campsite": {
+    "patterns": ["pitch a tent at a campsite", "book a campsite"],
+    "collocations": ["designated campsite", "coastal campsite", "campsite facilities", "overnight campsite"],
+    "syn": ["campground", "camping ground"],
+    "breakdown": "camp (trại) + site (địa điểm)",
+    "example_en": "Hikers must use designated campsites to minimize damage to the fragile alpine ecosystem.",
+    "example_vi": "Người đi bộ đường dài phải sử dụng các khu cắm trại được chỉ định để giảm thiểu tổn hại đến hệ sinh thái núi cao mong manh."
+  },
+  "canvas": {
+    "patterns": ["made of canvas", "heavy canvas"],
+    "collocations": ["waterproof canvas", "canvas tent", "canvas sail", "canvas bag"],
+    "syn": ["tarpaulin", "sailcloth"],
+    "example_en": "Early explorers relied on durable waterproof canvas to construct shelters that could withstand fierce winds.",
+    "example_vi": "Những nhà thám hiểm thời kỳ đầu dựa vào vải bạt chống thấm bền chắc để dựng nơi trú ẩn chịu được gió dữ."
+  },
+  "canvas#2": {
+    "patterns": ["paint on canvas", "oil on canvas"],
+    "collocations": ["blank canvas", "stretched canvas", "large-scale canvas", "oil on canvas"],
+    "example_en": "She spent several months preparing the large linen canvas before sketching the historical scene.",
+    "example_vi": "Cô đã dành vài tháng chuẩn bị tấm toan vải lanh cỡ lớn trước khi phác thảo khung cảnh lịch sử."
+  },
+  "capital#2": {
+    "patterns": ["the capital of + country", "in the capital"],
+    "collocations": ["capital city", "national capital", "financial capital", "cultural capital"],
+    "syn": ["metropolis", "seat of government"],
+    "example_en": "Rapid urbanization has drawn millions of rural workers toward the nation's bustling capital city.",
+    "example_vi": "Quá trình đô thị hóa nhanh chóng đã thu hút hàng triệu lao động nông thôn đến thủ đô nhộn nhịp của đất nước."
+  },
+  "capture#4": {
+    "patterns": ["capture of sb/sth", "evade capture", "lead to the capture of sb"],
+    "collocations": ["avoid capture", "carbon capture", "capture by authorities", "escape capture"],
+    "syn": ["arrest", "seizure", "apprehension"],
+    "ant": ["release", "escape"],
+    "example_en": "The rare predator managed to evade capture for weeks before conservationists safely relocated it.",
+    "example_vi": "Loài thú săn mồi quý hiếm đã tránh được sự bắt giữ suốt nhiều tuần trước khi các nhà bảo tồn di dời nó an toàn."
+  },
+  "carbohydrate": {
+    "patterns": ["rich in carbohydrates", "low in carbohydrates"],
+    "collocations": ["complex carbohydrates", "refined carbohydrates", "carbohydrate intake", "source of carbohydrates"],
+    "syn": ["carb", "starch"],
+    "breakdown": "carbo- (cacbon) + hydrate (ngậm nước)",
+    "example_en": "Endurance athletes consume complex carbohydrates before a race to maintain steady energy levels.",
+    "example_vi": "Các vận động viên sức bền tiêu thụ chất bột đường phức hợp trước cuộc đua để duy trì mức năng lượng ổn định."
+  },
+  "carbon footprint": {
+    "patterns": ["reduce one's carbon footprint", "measure a carbon footprint"],
+    "collocations": ["lower carbon footprint", "offset a carbon footprint", "global carbon footprint", "personal carbon footprint"],
+    "syn": ["carbon emissions", "environmental impact"],
+    "breakdown": "carbon (khí thải carbon) + footprint (dấu chân/dấu vết tác động)",
+    "example_en": "Switching to public transport is one of the simplest ways to reduce your carbon footprint.",
+    "example_vi": "Chuyển sang sử dụng phương tiện công cộng là một trong những cách đơn giản nhất để giảm lượng khí thải carbon của bạn."
+  },
+  "caring": {
+    "patterns": ["be caring toward(s) sb", "a caring + noun"],
+    "collocations": ["caring attitude", "caring environment", "caring profession", "caring community"],
+    "syn": ["compassionate", "thoughtful", "considerate"],
+    "ant": ["uncaring", "indifferent"],
+    "example_en": "A supportive and caring school environment significantly improves children's emotional well-being and academic confidence.",
+    "example_vi": "Một môi trường học đường hỗ trợ và biết quan tâm giúp cải thiện đáng kể sức khỏe tinh thần và sự tự tin học tập của trẻ."
+  },
+  "carnival": {
+    "patterns": ["hold a carnival", "take part in a carnival"],
+    "collocations": ["annual carnival", "street carnival", "carnival atmosphere", "carnival parade"],
+    "syn": ["festival", "fiesta", "celebration"],
+    "example_en": "Every February, the annual street carnival attracts thousands of visitors with music and elaborate costumes.",
+    "example_vi": "Mỗi tháng Hai, lễ hội hóa trang đường phố thường niên thu hút hàng nghìn du khách với âm nhạc và trang phục cầu kỳ."
+  },
+  "carpenter": {
+    "patterns": ["work as a carpenter", "skilled carpenter"],
+    "collocations": ["master carpenter", "skilled carpenter", "hire a carpenter", "carpenter's workshop"],
+    "syn": ["woodworker", "joiner"],
+    "example_en": "A skilled carpenter was hired to restore the historic library's damaged oak bookshelves.",
+    "example_vi": "Một người thợ mộc lành nghề đã được thuê để phục chế những giá sách gỗ sồi bị hư hại của thư viện lịch sử."
+  },
+  "carpet": {
+    "patterns": ["be carpeted with/in sth", "carpet + noun"],
+    "collocations": ["carpeted with flowers", "carpeted with snow", "carpet the forest floor", "thickly carpeted"],
+    "syn": ["blanket", "cover", "coat"],
+    "example_en": "In late autumn, fallen golden leaves completely carpet the narrow paths through the botanical garden.",
+    "example_vi": "Vào cuối thu, lá vàng rụng phủ kín như một tấm thảm trên những lối đi hẹp xuyên qua vườn thực vật."
+  },
+  "cart": {
+    "patterns": ["pull a cart", "load sth onto a cart"],
+    "collocations": ["horse-drawn cart", "wooden cart", "hand cart", "market cart"],
+    "syn": ["wagon", "barrow"],
+    "example_en": "Before railways were built, local farmers transported fresh produce to town in horse-drawn carts.",
+    "example_vi": "Trước khi đường sắt được xây dựng, nông dân địa phương vận chuyển nông sản tươi vào thị trấn bằng xe ngựa chở hàng."
+  },
+  "cartography": {
+    "patterns": ["the history of cartography", "advances in cartography"],
+    "collocations": ["modern cartography", "digital cartography", "ancient cartography", "satellite cartography"],
+    "syn": ["mapmaking"],
+    "breakdown": "carto- (bản đồ) + -graphy (ngành vẽ/ghi chép)",
+    "example_en": "Satellite imagery has revolutionized modern cartography, enabling scientists to map remote glaciers accurately.",
+    "example_vi": "Ảnh vệ tinh đã cách mạng hóa ngành bản đồ học hiện đại, giúp các nhà khoa học lập bản đồ chính xác các sông băng hẻo lánh."
+  },
+  "caste": {
+    "patterns": ["caste system", "belong to a caste"],
+    "collocations": ["worker caste", "soldier caste", "insect caste", "social caste"],
+    "syn": ["class", "stratum", "rank"],
+    "example_en": "Within a termite colony, each caste performs a specialized role such as foraging or defense.",
+    "example_vi": "Trong một đàn mối, mỗi nhóm cá thể chuyên biệt đảm nhận một vai trò riêng như kiếm ăn hoặc bảo vệ."
+  },
+  "casual#2": {
+    "patterns": ["a casual + noun", "casual to the eye"],
+    "collocations": ["casual observer", "casual visitor", "casual glance", "casual passerby"],
+    "syn": ["passing", "occasional", "chance"],
+    "ant": ["regular", "deliberate"],
+    "example_en": "To a casual observer, the two butterfly species appear identical despite having very different habitats.",
+    "example_vi": "Đối với một người quan sát thoáng qua, hai loài bướm này trông giống hệt nhau dù có môi trường sống rất khác nhau."
+  },
+  "casualty": {
+    "patterns": ["become a casualty of sth", "suffer casualties"],
+    "collocations": ["heavy casualties", "civilian casualties", "economic casualty", "high casualty rate"],
+    "syn": ["victim", "fatality", "loss"],
+    "example_en": "Small independent bookshops became an early casualty of the rapid shift toward online retail.",
+    "example_vi": "Các hiệu sách độc lập nhỏ đã trở thành nạn nhân đầu tiên của sự chuyển dịch nhanh chóng sang bán lẻ trực tuyến."
+  },
+  "catalogue#2": {
+    "patterns": ["in a catalogue", "browse a catalogue"],
+    "collocations": ["online catalogue", "library catalogue", "exhibition catalogue", "product catalogue"],
+    "syn": ["directory", "index", "inventory"],
+    "example_en": "Students can search the digital library catalogue to check whether a journal is available.",
+    "example_vi": "Sinh viên có thể tra cứu danh mục thư viện kỹ thuật số để kiểm tra xem một tạp chí có sẵn hay không."
+  },
+  "catastrophic": {
+    "patterns": ["catastrophic for sb/sth", "have catastrophic consequences"],
+    "collocations": ["catastrophic impact", "catastrophic failure", "catastrophic consequences", "catastrophic event"],
+    "syn": ["disastrous", "devastating", "calamitous"],
+    "ant": ["beneficial", "mild"],
+    "breakdown": "catastrophe (thảm họa) + -ic (thuộc về)",
+    "example_en": "Rising sea levels could have catastrophic consequences for low-lying coastal communities around the world.",
+    "example_vi": "Mực nước biển dâng cao có thể gây ra những hậu quả thảm khốc cho các cộng đồng ven biển vùng trũng trên toàn thế giới."
+  },
+  "catch#2": {
+    "patterns": ["catch a bus/train/flight", "catch the + time + train"],
+    "collocations": ["catch the bus", "catch an early train", "catch a flight", "catch the ferry"],
+    "syn": ["board", "take", "get on"],
+    "ant": ["miss"],
+    "example_en": "Commuters often leave home before sunrise to catch the first express train into the city.",
+    "example_vi": "Người đi làm thường rời khỏi nhà trước bình minh để bắt chuyến tàu tốc hành đầu tiên vào thành phố."
+  },
+  "catch": {
+    "patterns": ["annual catch", "total catch of sth"],
+    "collocations": ["fish catch", "record catch", "commercial catch", "catch limit"],
+    "syn": ["haul", "yield", "harvest"],
+    "example_en": "Strict quotas were introduced after overfishing dramatically reduced the annual cod catch.",
+    "example_vi": "Các hạn ngạch nghiêm ngặt đã được áp dụng sau khi tình trạng đánh bắt quá mức làm giảm mạnh sản lượng cá tuyết hàng năm."
+  },
+  "categorize": {
+    "patterns": ["categorize sth as sth", "categorize sth into sth"],
+    "collocations": ["broadly categorize", "categorize data", "categorize species", "categorize into groups"],
+    "syn": ["classify", "group", "sort"],
+    "breakdown": "category (hạng mục) + -ize (làm cho/phân thành)",
+    "example_en": "Researchers categorize sleep disorders into several distinct types based on their underlying causes.",
+    "example_vi": "Các nhà nghiên cứu phân loại rối loạn giấc ngủ thành nhiều dạng riêng biệt dựa trên nguyên nhân sâu xa của chúng."
+  },
+  "caterpillar": {
+    "patterns": ["turn into a butterfly", "caterpillar stage"],
+    "collocations": ["butterfly caterpillar", "moth caterpillar", "hungry caterpillar", "caterpillar infestation"],
+    "syn": ["larva"],
+    "example_en": "Certain tropical caterpillars mimic poisonous snakes to deter hungry birds from attacking them.",
+    "example_vi": "Một số loài sâu bướm nhiệt đới bắt chước rắn độc để ngăn những con chim đói tấn công chúng."
+  },
+  "cathedral": {
+    "patterns": ["visit a cathedral", "build a cathedral"],
+    "collocations": ["Gothic cathedral", "historic cathedral", "cathedral spire", "medieval cathedral"],
+    "syn": ["basilica", "minster"],
+    "example_en": "The medieval cathedral took over two centuries to complete and remains a major architectural landmark.",
+    "example_vi": "Ngôi thánh đường thời trung cổ mất hơn hai thế kỷ để hoàn thành và vẫn là một công trình kiến trúc mang tính biểu tượng."
+  },
+  "caution#2": {
+    "patterns": ["caution sb against doing sth", "caution that + clause"],
+    "collocations": ["caution against", "strongly caution", "experts caution", "caution consumers"],
+    "syn": ["warn", "advise", "alert"],
+    "example_en": "Economists caution against drawing hasty conclusions from a single quarter of sluggish growth.",
+    "example_vi": "Các nhà kinh tế cảnh báo không nên rút ra kết luận vội vàng chỉ từ một quý tăng trưởng chậm chạp."
+  },
+  "cavity": {
+    "patterns": ["nest in a cavity", "form a cavity"],
+    "collocations": ["tree cavity", "natural cavity", "underground cavity", "hollow cavity"],
+    "syn": ["hollow", "hole", "recess"],
+    "example_en": "Owls and woodpeckers frequently rely on natural tree cavities to shelter their young from predators.",
+    "example_vi": "Cú và chim gõ kiến thường dựa vào các hốc cây tự nhiên để che chở cho con non khỏi thú săn mồi."
+  },
+  "celebrated": {
+    "patterns": ["be celebrated for sth", "a celebrated + noun"],
+    "collocations": ["celebrated author", "celebrated work", "widely celebrated", "internationally celebrated"],
+    "syn": ["renowned", "acclaimed", "distinguished"],
+    "ant": ["obscure", "unknown"],
+    "example_en": "The museum is hosting a retrospective dedicated to the country's most celebrated twentieth-century architect.",
+    "example_vi": "Bảo tàng đang tổ chức một triển lãm hồi cố dành riêng cho kiến trúc sư lừng danh nhất thế kỷ hai mươi của đất nước."
+  },
+  "celebrity": {
+    "patterns": ["become a celebrity", "celebrity endorsement"],
+    "collocations": ["celebrity culture", "celebrity status", "minor celebrity", "celebrity chef"],
+    "syn": ["star", "public figure", "luminary"],
+    "example_en": "Many brands invest heavily in celebrity endorsements to boost consumer trust and product visibility.",
+    "example_vi": "Nhiều thương hiệu đầu tư mạnh vào việc nhờ người nổi tiếng quảng bá để tăng niềm tin của người tiêu dùng và độ nhận diện sản phẩm."
+  },
+  "cemetery": {
+    "patterns": ["buried in a cemetery", "visit a cemetery"],
+    "collocations": ["local cemetery", "historic cemetery", "military cemetery", "ancient cemetery"],
+    "syn": ["graveyard", "burial ground"],
+    "example_en": "Archaeologists uncovered valuable clues about Roman diets while excavating an ancient cemetery.",
+    "example_vi": "Các nhà khảo cổ đã phát hiện những manh mối quý giá về chế độ ăn của người La Mã khi khai quật một khu mộ cổ."
+  },
+  "center": {
+    "patterns": ["center on/around sth", "be centered on sth"],
+    "collocations": ["center on", "center around", "debate centers on", "research centers on"],
+    "syn": ["focus", "concentrate", "revolve"],
+    "example_en": "Current public debate centers on how to balance rapid technological progress with data privacy.",
+    "example_vi": "Cuộc tranh luận công khai hiện nay xoay quanh cách cân bằng giữa tiến bộ công nghệ nhanh chóng và quyền riêng tư dữ liệu."
+  },
+  "central#2": {
+    "patterns": ["be central to sth", "play a central role in sth"],
+    "collocations": ["central role", "central theme", "central argument", "central issue"],
+    "syn": ["core", "pivotal", "key"],
+    "ant": ["peripheral", "minor"],
+    "example_en": "Effective communication plays a central role in maintaining strong collaboration across remote teams.",
+    "example_vi": "Giao tiếp hiệu quả đóng vai trò trọng tâm trong việc duy trì sự hợp tác chặt chẽ giữa các nhóm làm việc từ xa."
+  },
+  "centralise": {
+    "patterns": ["centralise sth", "be centralised in + place"],
+    "collocations": ["centralise power", "centralise control", "centralise administration", "highly centralised"],
+    "syn": ["consolidate", "concentrate", "unify"],
+    "ant": ["decentralise", "devolve"],
+    "breakdown": "central (trung tâm) + -ise (hóa)",
+    "example_en": "The government decided to centralise healthcare funding to ensure equal standards across all regions.",
+    "example_vi": "Chính phủ quyết định tập trung hóa nguồn tài trợ y tế nhằm đảm bảo tiêu chuẩn đồng đều ở mọi khu vực."
+  },
+  "certain#2": {
+    "patterns": ["be certain of/about sth", "be certain to do sth", "be certain that + clause"],
+    "collocations": ["almost certain", "virtually certain", "make certain", "certain to succeed"],
+    "syn": ["sure", "convinced", "definite"],
+    "ant": ["uncertain", "doubtful"],
+    "example_en": "Scientists are now virtually certain that human activity is the primary driver of global warming.",
+    "example_vi": "Các nhà khoa học hiện nay gần như chắc chắn rằng hoạt động của con người là nguyên nhân chính gây ra sự nóng lên toàn cầu."
+  },
+  "certification": {
+    "patterns": ["obtain certification", "certification in sth"],
+    "collocations": ["organic certification", "professional certification", "official certification", "certification process"],
+    "syn": ["accreditation", "qualification", "credential"],
+    "breakdown": "certify (chứng nhận) + -ation (danh từ)",
+    "example_en": "Farms must undergo rigorous annual inspections before receiving official organic certification.",
+    "example_vi": "Các trang trại phải trải qua các đợt kiểm tra nghiêm ngặt hàng năm trước khi nhận được giấy chứng nhận hữu cơ chính thức."
+  },
+  "chain#2": {
+    "patterns": ["in chains", "break the chains of sth"],
+    "collocations": ["iron chains", "heavy chains", "break free from chains", "chains of poverty"],
+    "syn": ["shackles", "fetters", "bonds"],
+    "ant": ["freedom", "liberty"],
+    "example_en": "Access to quality education can help marginalized communities break the chains of generational poverty.",
+    "example_vi": "Tiếp cận giáo dục chất lượng có thể giúp các cộng đồng yếu thế phá vỡ xiềng xích của cảnh nghèo đói qua nhiều thế hệ."
+  },
+  "changing room": {
+    "patterns": ["in the changing room", "use the changing room"],
+    "collocations": ["swimming pool changing room", "gym changing room", "changing room facilities", "store changing room"],
+    "syn": ["locker room", "fitting room"],
+    "example_en": "The newly renovated leisure center features spacious changing rooms with accessible lockers for all visitors.",
+    "example_vi": "Trung tâm giải trí mới được cải tạo có các phòng thay đồ rộng rãi với tủ khóa tiện lợi cho mọi khách tham quan."
+  },
+  "channel#3": {
+    "patterns": ["channel sth into sth", "channel one's energy/emotions"],
+    "collocations": ["channel energy into", "channel funds into", "channel creativity", "channel frustration"],
+    "syn": ["direct", "redirect", "funnel"],
+    "example_en": "Youth sports programs help teenagers channel their excess energy into teamwork and personal discipline.",
+    "example_vi": "Các chương trình thể thao thanh thiếu niên giúp giới trẻ điều hướng năng lượng dư thừa vào tinh thần đồng đội và kỷ luật cá nhân."
+  },
+  "characterize": {
+    "patterns": ["characterize sth as sth", "be characterized by sth"],
+    "collocations": ["be characterized by", "accurately characterize", "characterize a period", "characterize a style"],
+    "syn": ["define", "typify", "distinguish"],
+    "breakdown": "character (đặc tính) + -ize (mô tả/định tính)",
+    "example_en": "The late nineteenth century was characterized by rapid industrial expansion and dramatic social change.",
+    "example_vi": "Cuối thế kỷ mười chín được đặc trưng bởi sự mở rộng công nghiệp nhanh chóng và những biến đổi xã hội sâu sắc."
+  },
+  "charge#4": {
+    "patterns": ["in charge of sth/sb", "take charge of sth", "put sb in charge"],
+    "collocations": ["in charge of", "take charge", "person in charge", "overall charge"],
+    "syn": ["responsibility", "control", "supervision"],
+    "example_en": "An experienced curator was put in charge of organizing the museum's international sculpture exhibition.",
+    "example_vi": "Một giám tuyển giàu kinh nghiệm đã được giao phụ trách tổ chức triển lãm điêu khắc quốc tế của bảo tàng."
+  },
+  "charged": {
+    "patterns": ["emotionally/politically charged", "a charged + noun"],
+    "collocations": ["emotionally charged", "politically charged", "charged atmosphere", "highly charged debate"],
+    "syn": ["tense", "heated", "intense"],
+    "ant": ["calm", "neutral"],
+    "example_en": "The town hall meeting turned into an emotionally charged debate over the proposed highway expansion.",
+    "example_vi": "Cuộc họp hội đồng thị trấn đã biến thành một cuộc tranh luận đầy căng thẳng về đề xuất mở rộng đường cao tốc."
+  },
+  "chatter": {
+    "patterns": ["background chatter", "chatter of sb"],
+    "collocations": ["constant chatter", "background chatter", "idle chatter", "excited chatter"],
+    "syn": ["babble", "murmur", "small talk"],
+    "ant": ["silence", "quiet"],
+    "example_en": "The constant background chatter in open-plan offices can significantly reduce employees' concentration.",
+    "example_vi": "Tiếng trò chuyện râm ran liên tục trong các văn phòng không gian mở có thể làm giảm đáng kể sự tập trung của nhân viên."
+  },
+  "check": {
+    "patterns": ["carry out a check on sth", "run a check", "keep sth in check"],
+    "collocations": ["security check", "safety check", "background check", "routine check"],
+    "syn": ["inspection", "examination", "verification"],
+    "example_en": "Engineers perform routine safety checks on every bridge to detect structural wear early.",
+    "example_vi": "Các kỹ sư thực hiện kiểm tra an toàn định kỳ trên mọi cây cầu để phát hiện sớm tình trạng xuống cấp kết cấu."
+  },
+  "cheque#2": {
+    "patterns": ["pay by cheque", "write a cheque for + amount"],
+    "collocations": ["bank cheque", "blank cheque", "cash a cheque", "pay by cheque"],
+    "syn": ["check (US)", "bank draft"],
+    "example_en": "With the rise of contactless banking, fewer customers choose to pay for goods by cheque.",
+    "example_vi": "Với sự phổ biến của ngân hàng không tiếp xúc, ngày càng ít khách hàng chọn thanh toán hàng hóa bằng séc."
+  },
+  "chic": {
+    "patterns": ["look chic", "a chic + noun"],
+    "collocations": ["chic boutique", "effortlessly chic", "chic design", "chic restaurant"],
+    "syn": ["stylish", "fashionable", "elegant"],
+    "ant": ["unfashionable", "frumpy"],
+    "example_en": "The former warehouse district has been transformed into a vibrant area full of chic cafes.",
+    "example_vi": "Khu nhà kho cũ đã được chuyển đổi thành một khu vực sôi động với đầy những quán cà phê sang trọng."
+  },
+  "chill": {
+    "patterns": ["send a chill down one's spine", "feel a chill"],
+    "collocations": ["send a chill", "sudden chill", "chill of excitement", "spine-tingling chill"],
+    "syn": ["shiver", "thrill", "tingle"],
+    "example_en": "The orchestra's haunting final movement sent a sudden chill down the audience's spine.",
+    "example_vi": "Chương cuối đầy ám ảnh của dàn nhạc đã mang lại cảm giác rùng mình nổi da gà cho khán giả."
+  },
+  "chilled": {
+    "patterns": ["serve sth chilled", "chilled + drink/food"],
+    "collocations": ["chilled water", "chilled beverage", "chilled food", "served chilled"],
+    "syn": ["cold", "cooled", "refrigerated"],
+    "ant": ["warm", "heated"],
+    "example_en": "Supermarkets rely on energy-intensive refrigeration units to keep chilled products fresh during transit.",
+    "example_vi": "Các siêu thị dựa vào hệ thống làm lạnh tiêu tốn nhiều năng lượng để giữ thực phẩm ướp lạnh luôn tươi ngon trong quá trình vận chuyển."
+  },
+  "chimney": {
+    "patterns": ["smoke rising from a chimney", "sweep a chimney"],
+    "collocations": ["factory chimney", "brick chimney", "chimney smoke", "industrial chimney"],
+    "syn": ["flue", "smokestack"],
+    "example_en": "During the Industrial Revolution, tall factory chimneys poured thick coal smoke over urban neighborhoods.",
+    "example_vi": "Trong cuộc Cách mạng Công nghiệp, các ống khói nhà máy cao vút xả khói than dày đặc xuống các khu dân cư đô thị."
+  },
+  "chip": {
+    "patterns": ["chip sth off/away", "chip at sth"],
+    "collocations": ["chip away at", "chip stone", "easily chipped", "chipped paint"],
+    "syn": ["carve", "flake", "nick"],
+    "example_en": "Prehistoric toolmakers carefully chipped flint stones to create sharp edges for hunting and cutting.",
+    "example_vi": "Những người chế tác công cụ thời tiền sử đã cẩn thận đẽo đá lửa để tạo ra các cạnh sắc phục vụ săn bắn và cắt gọt."
+  },
+  "cholesterol": {
+    "patterns": ["lower/reduce cholesterol", "high/low cholesterol"],
+    "collocations": ["blood cholesterol", "cholesterol levels", "high cholesterol", "lower cholesterol"],
+    "example_en": "A diet rich in soluble fiber and healthy fats can help lower blood cholesterol levels.",
+    "example_vi": "Một chế độ ăn giàu chất xơ hòa tan và chất béo lành mạnh có thể giúp giảm mức cholesterol trong máu."
+  },
+  "chop": {
+    "patterns": ["chop sth up", "chop sth into + pieces", "chop down sth"],
+    "collocations": ["chop vegetables", "finely chopped", "chop wood", "chop down trees"],
+    "syn": ["dice", "slice", "cut"],
+    "example_en": "Before simmering the soup, the chef finely chopped fresh herbs, carrots, and celery.",
+    "example_vi": "Trước khi ninh súp, đầu bếp đã thái nhỏ các loại thảo mộc tươi, cà rốt và cần tây."
+  },
+  "chord": {
+    "patterns": ["play/strike a chord", "major/minor chord"],
+    "collocations": ["musical chord", "guitar chord", "minor chord", "chord progression"],
+    "syn": ["harmony", "triad"],
+    "example_en": "Composers often use minor chords to evoke a sense of melancholy or dramatic tension.",
+    "example_vi": "Các nhà soạn nhạc thường sử dụng hợp âm thứ để gợi lên cảm giác u sầu hoặc căng thẳng kịch tính."
+  },
+  "chronicle": {
+    "patterns": ["a chronicle of sth", "historical chronicle"],
+    "collocations": ["historical chronicle", "medieval chronicle", "detailed chronicle", "vivid chronicle"],
+    "syn": ["record", "annals", "account"],
+    "breakdown": "chron- (thời gian) + -icle (bản ghi)",
+    "example_en": "Her memoir serves as a vivid chronicle of rural life during the post-war recovery period.",
+    "example_vi": "Cuốn hồi ký của bà đóng vai trò như một biên niên sử sống động về đời sống nông thôn trong giai đoạn phục hồi sau chiến tranh."
+  },
+  "chunk": {
+    "patterns": ["a large/significant chunk of sth", "in chunks"],
+    "collocations": ["large chunk", "significant chunk", "chunk of time", "chunk of the budget"],
+    "syn": ["portion", "block", "segment"],
+    "ant": ["sliver", "fraction"],
+    "example_en": "Housing costs now absorb a substantial chunk of the average household's monthly income.",
+    "example_vi": "Chi phí nhà ở hiện nay chiếm một phần lớn trong thu nhập hàng tháng của hộ gia đình trung bình."
+  },
+  "cinematic": {
+    "patterns": ["cinematic + noun", "cinematic experience"],
+    "collocations": ["cinematic experience", "cinematic technique", "cinematic quality", "cinematic masterpiece"],
+    "syn": ["filmic", "theatrical"],
+    "breakdown": "cinema (điện ảnh) + -tic (thuộc về)",
+    "example_en": "Modern documentaries increasingly employ dramatic lighting and cinematic techniques to engage wider audiences.",
+    "example_vi": "Phim tài liệu hiện đại ngày càng sử dụng ánh sáng kịch tính và các kỹ thuật điện ảnh để thu hút đông đảo khán giả hơn."
+  },
+  "circle#2": {
+    "patterns": ["in + adj. + circles", "move in circles"],
+    "collocations": ["academic circles", "political circles", "social circle", "scientific circles"],
+    "syn": ["community", "sphere", "group"],
+    "example_en": "The controversial theory sparked intense debate within international academic circles for over a decade.",
+    "example_vi": "Học thuyết gây tranh cãi này đã châm ngòi cho cuộc tranh luận gay gắt trong giới học thuật quốc tế suốt hơn một thập kỷ."
+  },
+  "circulation": {
+    "patterns": ["improve/boost circulation", "blood circulation"],
+    "collocations": ["blood circulation", "poor circulation", "improve circulation", "healthy circulation"],
+    "syn": ["flow", "movement"],
+    "breakdown": "circulate (tuần hoàn) + -ion (sự)",
+    "example_en": "Regular aerobic exercise strengthens the heart and promotes healthy blood circulation throughout the body.",
+    "example_vi": "Tập thể dục nhịp điệu thường xuyên giúp tăng cường sức khỏe tim mạch và thúc đẩy sự tuần hoàn máu khỏe mạnh khắp cơ thể."
+  },
+  "civil#2": {
+    "patterns": ["civil + noun"],
+    "collocations": ["civil engineering", "civil engineer", "civil infrastructure", "civil works"],
+    "syn": ["structural", "public-works"],
+    "ant": ["military"],
+    "example_en": "Advances in civil engineering have enabled cities to build earthquake-resistant bridges and underground tunnels.",
+    "example_vi": "Những tiến bộ trong kỹ thuật xây dựng dân dụng đã giúp các thành phố xây dựng cầu và đường hầm chống động đất."
+  },
+  "clam": {
+    "patterns": ["harvest clams", "clam shell"],
+    "collocations": ["giant clam", "clam shell", "freshwater clam", "clam farming"],
+    "syn": ["bivalve", "shellfish"],
+    "example_en": "Filter-feeding organisms such as clams play a vital role in maintaining coastal water quality.",
+    "example_vi": "Các sinh vật ăn lọc như con nghêu đóng vai trò thiết yếu trong việc duy trì chất lượng nước ven biển."
+  },
+  "cleanse": {
+    "patterns": ["cleanse sth of sth", "cleanse the body/environment"],
+    "collocations": ["cleanse the air", "cleanse toxins", "cleanse the water", "cleanse a wound"],
+    "syn": ["purify", "purge", "rid"],
+    "ant": ["contaminate", "pollute"],
+    "example_en": "Wetlands naturally cleanse polluted runoff before it flows into rivers and underground aquifers.",
+    "example_vi": "Các vùng đất ngập nước làm sạch tự nhiên dòng chảy ô nhiễm trước khi nó đổ vào sông và tầng chứa nước ngầm."
+  },
+  "cleansing": {
+    "patterns": ["cleansing + noun", "have a cleansing effect"],
+    "collocations": ["cleansing effect", "cleansing agent", "cleansing properties", "cleansing ritual"],
+    "syn": ["purifying", "detoxifying", "antiseptic"],
+    "ant": ["polluting", "contaminating"],
+    "example_en": "Heavy monsoon rains had a welcome cleansing effect on the city's smog-filled atmosphere.",
+    "example_vi": "Những cơn mưa gió mùa lớn đã mang lại tác dụng làm sạch đáng quý cho bầu không khí đầy khói bụi của thành phố."
+  },
+  "cleanup": {
+    "patterns": ["cleanup of sth", "launch a cleanup"],
+    "collocations": ["cleanup operation", "environmental cleanup", "beach cleanup", "oil spill cleanup"],
+    "syn": ["decontamination", "remediation", "clearance"],
+    "breakdown": "clean (làm sạch) + up (hoàn toàn)",
+    "example_en": "Hundreds of local volunteers joined the coastal cleanup operation after the cargo ship leaked oil.",
+    "example_vi": "Hàng trăm tình nguyện viên địa phương đã tham gia chiến dịch khắc phục ô nhiễm ven biển sau khi tàu chở hàng rò rỉ dầu."
+  },
+  "clear-cut": {
+    "patterns": ["a clear-cut + noun", "be clear-cut"],
+    "collocations": ["clear-cut answer", "clear-cut distinction", "clear-cut evidence", "clear-cut case"],
+    "syn": ["unambiguous", "definite", "straightforward"],
+    "ant": ["ambiguous", "vague"],
+    "breakdown": "clear (rõ ràng) + cut (dứt khoát)",
+    "example_en": "There is rarely a clear-cut distinction between genetic predisposition and environmental influence in behavior.",
+    "example_vi": "Hiếm khi có một ranh giới rõ ràng giữa khuynh hướng di truyền và ảnh hưởng môi trường trong hành vi."
+  },
+  "climax": {
+    "patterns": ["reach a climax", "climax of sth"],
+    "collocations": ["dramatic climax", "emotional climax", "build to a climax", "reach a climax"],
+    "syn": ["peak", "culmination", "pinnacle"],
+    "ant": ["anticlimax", "nadir"],
+    "example_en": "The festival reached its dramatic climax with a synchronized fireworks display over the harbor.",
+    "example_vi": "Lễ hội đã đạt đến cao trào kịch tính với màn trình diễn pháo hoa đồng bộ trên bến cảng."
+  },
+  "cling": {
+    "patterns": ["cling to sth/sb", "cling onto sth"],
+    "collocations": ["cling to hope", "cling to power", "cling to traditions", "cling tightly"],
+    "syn": ["hold on", "adhere", "grip"],
+    "ant": ["release", "let go"],
+    "example_en": "Some traditional industries cling to outdated business models despite mounting competition from digital platforms.",
+    "example_vi": "Một số ngành công nghiệp truyền thống vẫn cố bám giữ các mô hình kinh doanh lỗi thời bất chấp sự cạnh tranh ngày càng lớn từ nền tảng số."
+  },
+  "clipper": {
+    "patterns": ["sail on a clipper", "tea clipper"],
+    "collocations": ["tea clipper", "clipper ship", "nineteenth-century clipper", "fast clipper"],
+    "syn": ["sailing vessel", "tall ship"],
+    "example_en": "Nineteenth-century tea clippers raced from China to London to deliver fresh harvests at top prices.",
+    "example_vi": "Những chiếc thuyền buồm tốc độ cao chở trà thế kỷ mười chín đã đua từ Trung Quốc về London để giao vụ mùa mới với giá cao nhất."
+  },
+  "clone": {
+    "patterns": ["clone sth", "genetically clone"],
+    "collocations": ["clone an animal", "clone cells", "clone endangered species", "successfully clone"],
+    "syn": ["replicate", "duplicate"],
+    "example_en": "Some biologists have proposed cloning endangered mammals to preserve genetic diversity, though ethical concerns remain.",
+    "example_vi": "Một số nhà sinh vật học đề xuất nhân bản vô tính các loài thú có nguy cơ tuyệt chủng để bảo tồn đa dạng di truyền, dù vẫn còn lo ngại đạo đức."
+  },
+  "clot": {
+    "patterns": ["form a clot", "dissolve a clot"],
+    "collocations": ["blood clot", "clot formation", "dangerous clot", "prevent clots"],
+    "syn": ["thrombus", "coagulation"],
+    "example_en": "Passengers on long-haul flights are advised to stretch regularly to reduce the risk of blood clots.",
+    "example_vi": "Hành khách trên các chuyến bay đường dài được khuyên nên duỗi người thường xuyên để giảm nguy cơ hình thành cục máu đông."
+  },
+  "clown": {
+    "patterns": ["dress as a clown", "circus clown"],
+    "collocations": ["circus clown", "professional clown", "hospital clown", "clown costume"],
+    "syn": ["jester", "buffoon", "comic"],
+    "example_en": "Hospital clowns visit pediatric wards regularly to ease anxiety and lift young patients' spirits.",
+    "example_vi": "Các nghệ sĩ chú hề bệnh viện thường xuyên ghé thăm khoa nhi để giảm bớt lo âu và nâng cao tinh thần cho bệnh nhi."
+  },
+  "clumsy": {
+    "patterns": ["be clumsy with sth", "a clumsy attempt to do sth"],
+    "collocations": ["clumsy movement", "clumsy attempt", "clumsy design", "look clumsy"],
+    "syn": ["awkward", "ungainly", "ham-fisted"],
+    "ant": ["graceful", "agile"],
+    "example_en": "Early robotic hands were too clumsy to pick up fragile objects like glass or ripe fruit.",
+    "example_vi": "Những bàn tay robot thời kỳ đầu quá vụng về để có thể nhặt các vật dễ vỡ như thủy tinh hoặc trái cây chín."
+  },
+  "co-founder": {
+    "patterns": ["co-founder of + organization"],
+    "collocations": ["startup co-founder", "company co-founder", "former co-founder", "co-founder and CEO"],
+    "syn": ["joint founder", "co-creator"],
+    "breakdown": "co- (cùng) + founder (người sáng lập)",
+    "example_en": "As co-founder of the clean-energy startup, she oversaw both product design and international expansion.",
+    "example_vi": "Với tư cách người đồng sáng lập công ty khởi nghiệp năng lượng sạch, cô phụ trách cả thiết kế sản phẩm lẫn mở rộng quốc tế."
+  },
+  "co-opt": {
+    "patterns": ["co-opt sth for/into sth", "be co-opted to do sth"],
+    "collocations": ["co-opt a mechanism", "co-opt a movement", "co-opt technology", "co-opt for commercial use"],
+    "syn": ["appropriate", "repurpose", "adopt"],
+    "breakdown": "co- (cùng) + opt (chọn lựa)",
+    "example_en": "Evolution often co-opts existing biological structures for entirely new functions, such as feathers for flight.",
+    "example_vi": "Quá trình tiến hóa thường trưng dụng các cấu trúc sinh học sẵn có cho những chức năng hoàn toàn mới, chẳng hạn như lông vũ để bay."
+  },
+  "co-ordinate": {
+    "patterns": ["co-ordinate sth", "co-ordinate with sb"],
+    "collocations": ["co-ordinate efforts", "co-ordinate a response", "closely co-ordinate", "co-ordinate activities"],
+    "syn": ["organize", "synchronize", "orchestrate"],
+    "breakdown": "co- (cùng) + ordinate (sắp xếp theo trật tự)",
+    "example_en": "International agencies must closely co-ordinate their relief efforts to deliver aid after natural disasters.",
+    "example_vi": "Các cơ quan quốc tế phải phối hợp chặt chẽ nỗ lực cứu trợ để chuyển hàng viện trợ sau thiên tai."
+  },
+  "co-worker": {
+    "patterns": ["work alongside co-workers", "collaborate with co-workers"],
+    "collocations": ["supportive co-worker", "former co-worker", "remote co-worker", "relationships with co-workers"],
+    "syn": ["colleague", "associate", "workmate"],
+    "breakdown": "co- (cùng) + worker (người làm việc)",
+    "example_en": "Building mutual trust among co-workers is essential for maintaining high morale in hybrid workplaces.",
+    "example_vi": "Xây dựng niềm tin lẫn nhau giữa các đồng nghiệp là điều thiết yếu để duy trì tinh thần làm việc cao tại môi trường làm việc kết hợp."
+  },
+  "coarse": {
+    "patterns": ["coarse + noun"],
+    "collocations": ["coarse sand", "coarse fabric", "coarse texture", "coarse salt"],
+    "syn": ["rough", "gritty", "harsh"],
+    "ant": ["fine", "smooth"],
+    "example_en": "Water drains much faster through coarse sandy soil than through dense, tightly packed clay.",
+    "example_vi": "Nước thoát nhanh hơn nhiều qua đất cát thô so với qua lớp đất sét đặc nén chặt."
+  },
+  "cod": {
+    "patterns": ["cod stocks", "Atlantic cod"],
+    "collocations": ["Atlantic cod", "cod fishery", "cod population", "salted cod"],
+    "example_en": "Decades of intensive trawling caused Atlantic cod populations to collapse along the Canadian coast.",
+    "example_vi": "Nhiều thập kỷ đánh bắt lưới kéo cường độ cao đã khiến quần thể cá tuyết Đại Tây Dương suy sụp dọc bờ biển Canada."
+  }
+}

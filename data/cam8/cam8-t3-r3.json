@@ -929,7 +929,7 @@
       "word": "mutation",
       "ipa": "/mjuːˈteɪ.ʃən/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -973,7 +973,7 @@
       "word": "adaptation",
       "ipa": "/ˌæd.æpˈteɪ.ʃən/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1617,7 +1617,7 @@
       "word": "systematic",
       "ipa": "/ˌsɪs.təˈmæt.ɪk/",
       "pos": "adj.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space"
       ],
@@ -1851,7 +1851,7 @@
       "word": "energetic",
       "ipa": "/ˌen.əˈdʒet.ɪk/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Travel, Leisure & Sports"
@@ -1941,7 +1941,7 @@
       "word": "extend",
       "ipa": "/ɪkˈstend/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -2359,12 +2359,2135 @@
       ],
       "found_in": "question",
       "context": "Conserving energy may help to extend a human's life."
+    },
+    {
+      "word": "ability",
+      "ipa": "/əˈbɪl.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "khả năng, năng lực",
+      "word_family": [
+        "able (adj.)",
+        "unable (adj.)",
+        "ably (adv.)",
+        "inability (n.)",
+        "disability (n.)",
+        "disable (v.)",
+        "disabled (adj.)",
+        "enable (v.)",
+        "enablement (n.)"
+      ],
+      "found_in": "passage",
+      "context": "At least as long as a biological system has the ability to renew itself it could actually become older without ageing; an organism is an open, dynamic system through which new material continuously flows."
+    },
+    {
+      "word": "accept",
+      "ipa": "/əkˈsept/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career",
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "chấp nhận",
+      "word_family": [
+        "acceptance (n.)",
+        "acceptable (adj.)",
+        "unacceptable (adj.)",
+        "acceptably (adv.)",
+        "unacceptably (adv.)",
+        "acceptability (n.)",
+        "accepted (adj.)",
+        "accepting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Everyone accepts this as 'biologically' obvious."
+    },
+    {
+      "word": "active",
+      "ipa": "/ˈæk.tɪv/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Business & Economy",
+        "Law, Crime & Governance",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tích cực, chủ động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "activity (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Animals which save energy by hibernation or lethargy (e.g. bats or hedgehogs) live much longer than those which are always active."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "At least as long as a biological system has the ability to renew itself it could actually become older without ageing; an organism is an open, dynamic system through which new material continuously flows."
+    },
+    {
+      "word": "average",
+      "ipa": "/ˈævərɪdʒ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Business & Economy",
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Science & Space",
+        "History & Archaeology",
+        "Education & Learning",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trung bình, bình thường",
+      "word_family": [
+        "average (n.)",
+        "average (v.)",
+        "averagely (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "For example, the average duration of human life has hardly changed in thousands of years."
+    },
+    {
+      "word": "basic",
+      "ipa": "/ˈbeɪ.sɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cơ bản, căn bản",
+      "word_family": [
+        "basic (n.)",
+        "base (n.)",
+        "base (v.)",
+        "based (adj.)",
+        "baseless (adj.)",
+        "basement (n.)",
+        "basically (adv.)",
+        "basics (n.)",
+        "basis (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It is always the basic material which constitutes the object and which, in the natural course of things, is worn down and becomes 'older'."
+    },
+    {
+      "word": "bat",
+      "ipa": "/bæt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "con dơi",
+      "word_family": [
+        "bat (v.)",
+        "batter (n.)",
+        "batting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Animals which save energy by hibernation or lethargy (e.g. bats or hedgehogs) live much longer than those which are always active."
+    },
+    {
+      "word": "behave",
+      "ipa": "/bɪˈheɪv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Work & Career",
+        "Science & Space",
+        "Health & Medicine",
+        "Technology & Innovation",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cư xử, hành xử",
+      "word_family": [
+        "behavior (n.)",
+        "behavioral (adj.)",
+        "behaviorally (adv.)",
+        "behaviorism (n.)",
+        "behaviorist (n.)",
+        "behaviorist (adj.)",
+        "behaviour (n.)",
+        "behavioural (adj.)",
+        "behaviourally (adv.)",
+        "behaviourism (n.)",
+        "behaviourist (n.)",
+        "behaviourist (adj.)",
+        "misbehave (v.)",
+        "misbehavior (n.)",
+        "misbehaviour (n.)",
+        "well-behaved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Animals which behave 'frugally' with energy become particularly old, for example, crocodiles and tortoises."
+    },
+    {
+      "word": "certainly",
+      "ipa": "/ˈsɜː.tən.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "chắc chắn, nhất định",
+      "word_family": [
+        "certain (adj.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Extreme high performance sports may lead to optimal cardiovascular performance, but they quite certainly do not prolong life."
+    },
+    {
+      "word": "chain",
+      "ipa": "/tʃeɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Law, Crime & Governance",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chuỗi (khách sạn, cửa hàng)",
+      "word_family": [
+        "chain (v.)",
+        "unchain (v.)",
+        "unchained (adj.)",
+        "enchain (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Parrots and birds of prey are often held chained up."
+    },
+    {
+      "word": "chemistry",
+      "ipa": "/ˈkemɪstri/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "hóa học",
+      "word_family": [
+        "chemical (adj.)",
+        "chemical (n.)",
+        "chemically (adv.)",
+        "chemist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Ageing in this case must occur according to the laws of physical chemistry and of thermodynamics."
+    },
+    {
+      "word": "condition",
+      "ipa": "/kənˈdɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Work & Career",
+        "Health & Medicine",
+        "Science & Space",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Agriculture & Food",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "điều kiện (khí hậu, môi trường)",
+      "word_family": [
+        "condition (v.)",
+        "conditional (adj.)",
+        "conditional (n.)",
+        "conditionally (adv.)",
+        "unconditional (adj.)",
+        "unconditionally (adv.)",
+        "conditioned (adj.)",
+        "unconditioned (adj.)",
+        "conditioner (n.)",
+        "conditioning (n.)",
+        "precondition (n.)",
+        "precondition (v.)",
+        "recondition (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Because of changes in the genetic material (mutations) these have new characteristics and in the course of their individual lives they are tested for optimal or better adaptation to the environmental conditions."
+    },
+    {
+      "word": "control",
+      "ipa": "/kənˈtrəʊl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "History & Archaeology",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "quyền kiểm soát, sự kiểm soát",
+      "word_family": [
+        "control (v.)",
+        "controllable (adj.)",
+        "uncontrollable (adj.)",
+        "uncontrollably (adv.)",
+        "controlled (adj.)",
+        "uncontrolled (adj.)",
+        "controlling (adj.)",
+        "controller (n.)",
+        "self-control (n.)",
+        "self-controlled (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "If a life span is a genetically determined biological characteristic, it is logically necessary to propose the existence of an internal clock, which in some way measures and controls the ageing process and which finally determines death as the last step in a fixed programme."
+    },
+    {
+      "word": "crocodile",
+      "ipa": "/ˈkrɒk.ə.daɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "cá sấu",
+      "word_family": [
+        "crocodilian (adj.)",
+        "crocodilian (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Animals which behave 'frugally' with energy become particularly old, for example, crocodiles and tortoises."
+    },
+    {
+      "word": "determined",
+      "ipa": "/dɪˈtɜː.mɪnd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "quyết tâm",
+      "word_family": [
+        "determine (v.)",
+        "determination (n.)",
+        "determinedly (adv.)",
+        "determining (adj.)",
+        "determinant (n.)",
+        "undetermined (adj.)",
+        "predetermined (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "If a life span is a genetically determined biological characteristic, it is logically necessary to propose the existence of an internal clock, which in some way measures and controls the ageing process and which finally determines death as the last step in a fixed programme."
+    },
+    {
+      "word": "develop",
+      "ipa": "/dɪˈvel.əp/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Health & Medicine",
+        "History & Archaeology",
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "phát triển, xây dựng",
+      "word_family": [
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "development (n.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdeveloped (adj.)",
+        "undeveloped (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Each of us can develop his or her own 'energy saving programme' with a little self-observation, critical self-control and, above all, logical consistency."
+    },
+    {
+      "word": "development",
+      "ipa": "/dɪˈveləpmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "khu dự án xây dựng, sự phát triển",
+      "word_family": [
+        "develop (v.)",
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdevelopment (n.)"
+      ],
+      "found_in": "both",
+      "context": "Although more and more people attain an advanced age as a result of developments in medical care and better nutrition, the characteristic upper limit for most remains 80 years."
+    },
+    {
+      "word": "diet",
+      "ipa": "/ˈdaɪət/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Education & Learning"
+      ],
+      "meaning_vi": "chế độ ăn uống",
+      "word_family": [
+        "diet (v.)",
+        "dietary (adj.)",
+        "dieter (n.)",
+        "dietician (n.)",
+        "dietitian (n.)",
+        "dietetics (n.)",
+        "dietetic (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The metabolic rate of mice can be reduced by a very low consumption of food (hunger diet)."
+    },
+    {
+      "word": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Science & Space",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "năng lượng, nhiệt huyết",
+      "word_family": [
+        "energetic (adj.)",
+        "energetically (adv.)",
+        "energize (v.)",
+        "energise (v.)",
+        "energizing (adj.)",
+        "energising (adj.)",
+        "energized (adj.)",
+        "energizer (n.)",
+        "energiser (n.)"
+      ],
+      "found_in": "both",
+      "context": "Animals which behave 'frugally' with energy become particularly old, for example, crocodiles and tortoises."
+    },
+    {
+      "word": "exchange",
+      "ipa": "/ɪksˈtʃeɪndʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Transport & Infrastructure",
+        "Culture, Art & Language",
+        "Work & Career",
+        "Health & Medicine",
+        "Science & Space"
+      ],
+      "meaning_vi": "sự trao đổi",
+      "word_family": [
+        "exchange (v.)",
+        "exchangeable (adj.)",
+        "non-exchangeable (adj.)",
+        "unexchangeable (adj.)",
+        "exchanger (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Thus our bodies continuously exchange old substance for new, just like a spring which more or less maintains its form and movement, but in which the water molecules are always different."
+    },
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪə.ri.əns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "kinh nghiệm, trải nghiệm",
+      "word_family": [
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Thus they are not able to 'experience life' and so they attain a high life span in captivity."
+    },
+    {
+      "word": "fixed",
+      "ipa": "/fɪkst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Science & Space",
+        "Work & Career"
+      ],
+      "meaning_vi": "cố định, gắn chặt",
+      "word_family": [
+        "fix (v.)",
+        "fix (n.)",
+        "fixedly (adv.)",
+        "fixedness (n.)",
+        "fixation (n.)",
+        "fixate (v.)",
+        "fixated (adj.)",
+        "fixture (n.)",
+        "fixer (n.)",
+        "fixable (adj.)",
+        "unfixed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "If a life span is a genetically determined biological characteristic, it is logically necessary to propose the existence of an internal clock, which in some way measures and controls the ageing process and which finally determines death as the last step in a fixed programme."
+    },
+    {
+      "word": "further",
+      "ipa": "/ˈfɜː.ðər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm nữa, sâu hơn",
+      "word_family": [
+        "further (adv.)",
+        "further (v.)",
+        "furtherance (n.)",
+        "furthermore (adv.)",
+        "furthest (adj.)",
+        "furthest (adv.)",
+        "far (adj.)",
+        "far (adv.)",
+        "farther (adj.)",
+        "farther (adv.)",
+        "farthest (adj.)",
+        "farthest (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "A further argument against the simple wear and tear theory is the observation that the time within which organisms age lies between a few days (even a few hours for unicellular organisms) and several thousand years, as with mammoth trees."
+    },
+    {
+      "word": "general",
+      "ipa": "/ˈdʒenrəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Work & Career",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chung, phổ quát",
+      "word_family": [
+        "general (n.)",
+        "generalise (v.)",
+        "generalize (v.)",
+        "generalisation (n.)",
+        "generalization (n.)",
+        "generalised (adj.)",
+        "generalized (adj.)",
+        "generally (adv.)",
+        "generality (n.)",
+        "generalship (n.)",
+        "generalist (n.)",
+        "generalist (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Relaxation lowers metabolic rate, as does adequate sleep and in general an equable and balanced personality."
+    },
+    {
+      "word": "hardly",
+      "ipa": "/ˈhɑːdli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Education & Learning",
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "hầu như không",
+      "word_family": [
+        "hard (adj.)",
+        "hard (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "For example, the average duration of human life has hardly changed in thousands of years."
+    },
+    {
+      "word": "hunger",
+      "ipa": "/ˈhʌŋɡə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "nạn đói, cơn đói",
+      "word_family": [
+        "hunger (v.)",
+        "hungry (adj.)",
+        "hungrily (adv.)",
+        "hungriness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The metabolic rate of mice can be reduced by a very low consumption of food (hunger diet)."
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tăng, làm tăng lên",
+      "word_family": [
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Experience will show that to live in this way not only increases the life span but is also very healthy."
+    },
+    {
+      "word": "individual",
+      "ipa": "/ˌɪn.dɪˈvɪdʒ.u.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cá thể, cá nhân",
+      "word_family": [
+        "individual (adj.)",
+        "individualism (n.)",
+        "individualist (n.)",
+        "individualist (adj.)",
+        "individualistic (adj.)",
+        "individualistically (adv.)",
+        "individuality (n.)",
+        "individualize (v.)",
+        "individualise (v.)",
+        "individualization (n.)",
+        "individualisation (n.)",
+        "individually (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Because of changes in the genetic material (mutations) these have new characteristics and in the course of their individual lives they are tested for optimal or better adaptation to the environmental conditions."
+    },
+    {
+      "word": "law",
+      "ipa": "/lɔː/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "luật pháp, quy định pháp luật",
+      "word_family": [
+        "lawful (adj.)",
+        "lawfully (adv.)",
+        "lawfulness (n.)",
+        "unlawful (adj.)",
+        "unlawfully (adv.)",
+        "unlawfulness (n.)",
+        "lawless (adj.)",
+        "lawlessly (adv.)",
+        "lawlessness (n.)",
+        "lawyer (n.)",
+        "outlaw (n.)",
+        "outlaw (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Ageing in this case must occur according to the laws of physical chemistry and of thermodynamics."
+    },
+    {
+      "word": "limit",
+      "ipa": "/ˈlɪm.ɪt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "giới hạn, hạn chế",
+      "word_family": [
+        "limit (n.)",
+        "limitation (n.)",
+        "limited (adj.)",
+        "unlimited (adj.)",
+        "limitless (adj.)",
+        "limitlessly (adv.)",
+        "limitlessness (n.)",
+        "limiting (adj.)",
+        "limiter (n.)",
+        "delimit (v.)",
+        "delimitation (n.)"
+      ],
+      "found_in": "both",
+      "context": "Although more and more people attain an advanced age as a result of developments in medical care and better nutrition, the characteristic upper limit for most remains 80 years."
+    },
+    {
+      "word": "loss",
+      "ipa": "/lɒs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy",
+        "Law, Crime & Governance",
+        "Health & Medicine",
+        "Education & Learning",
+        "Agriculture & Food",
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sự mất mát, thiệt hại",
+      "word_family": [
+        "lose (v.)",
+        "loser (n.)",
+        "losing (adj.)",
+        "lost (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But are the wear and tear and loss of function of technical objects and the death of living organisms really similar or comparable?"
+    },
+    {
+      "word": "male",
+      "ipa": "/meɪl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nam, giống đực",
+      "word_family": [
+        "male (n.)",
+        "maleness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If you examine the metabolic rates of the two sexes you establish that the higher male metabolic rate roughly accounts for the lower male life span."
+    },
+    {
+      "word": "material",
+      "ipa": "/məˈtɪə.ri.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "vật liệu",
+      "word_family": [
+        "material (adj.)",
+        "materially (adv.)",
+        "immaterial (adj.)",
+        "materialise (v.)",
+        "materialize (v.)",
+        "materialisation (n.)",
+        "materialization (n.)",
+        "materialism (n.)",
+        "materialist (n.)",
+        "materialistic (adj.)"
+      ],
+      "found_in": "both",
+      "context": "It is always the basic material which constitutes the object and which, in the natural course of things, is worn down and becomes 'older'."
+    },
+    {
+      "word": "medical",
+      "ipa": "/ˈmed.ɪ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thuộc y học, y tế",
+      "word_family": [
+        "medical (n.)",
+        "medically (adv.)",
+        "medic (n.)",
+        "medicine (n.)",
+        "medicinal (adj.)",
+        "medicinally (adv.)",
+        "medicate (v.)",
+        "medication (n.)",
+        "paramedic (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Although more and more people attain an advanced age as a result of developments in medical care and better nutrition, the characteristic upper limit for most remains 80 years."
+    },
+    {
+      "word": "movement",
+      "ipa": "/ˈmuːvmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "trào lưu, phong trào; sự di chuyển",
+      "word_family": [
+        "move (v.)",
+        "move (n.)",
+        "movable (adj.)",
+        "moveable (adj.)",
+        "immovable (adj.)",
+        "immovably (adv.)",
+        "moving (adj.)",
+        "movingly (adv.)",
+        "moved (adj.)",
+        "unmoved (adj.)",
+        "unmoving (adj.)",
+        "mover (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Thus our bodies continuously exchange old substance for new, just like a spring which more or less maintains its form and movement, but in which the water molecules are always different."
+    },
+    {
+      "word": "natural",
+      "ipa": "/ˈnætʃ.ər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về tự nhiên",
+      "word_family": [
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "nature (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Nothing lives for ever!\" However, in this statement we think of artificially produced, technical objects, products which are subjected to natural wear and tear during use."
+    },
+    {
+      "word": "nature",
+      "ipa": "/ˈneɪ.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bản chất, tính chất",
+      "word_family": [
+        "natural (adj.)",
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The reason for this is easy to recognise: in nature, the existent organisms either adapt or are regularly replaced by new types."
+    },
+    {
+      "word": "necessary",
+      "ipa": "/ˈnesəsəri/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Law, Crime & Governance",
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cần thiết, bắt buộc",
+      "word_family": [
+        "necessarily (adv.)",
+        "necessitate (v.)",
+        "necessity (n.)",
+        "unnecessary (adj.)",
+        "unnecessarily (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It is not, in principle, necessary for a biological system to age and die."
+    },
+    {
+      "word": "object",
+      "ipa": "/ˈɒb.dʒɪkt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "đồ vật, vật thể",
+      "word_family": [
+        "object (v.)",
+        "objection (n.)",
+        "objectionable (adj.)",
+        "objectionably (adv.)",
+        "unobjectionable (adj.)",
+        "objector (n.)",
+        "objective (adj.)",
+        "objective (n.)",
+        "objectively (adv.)",
+        "objectiveness (n.)",
+        "objectivity (n.)",
+        "objectify (v.)",
+        "objectification (n.)",
+        "objectless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "\"Nothing lives for ever!\" However, in this statement we think of artificially produced, technical objects, products which are subjected to natural wear and tear during use."
+    },
+    {
+      "word": "particularly",
+      "ipa": "/pəˈtɪkjələli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Work & Career",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "đặc biệt, nhất là",
+      "word_family": [
+        "particular (adj.)",
+        "particular (n.)",
+        "particulars (n.)",
+        "particularity (n.)",
+        "particularize (v.)",
+        "particularization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Thus ageing and death should not be seen as inevitable, particularly as the organism possesses many mechanisms for repair."
+    },
+    {
+      "word": "performance",
+      "ipa": "/pəˈfɔːməns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Business & Economy",
+        "Health & Medicine",
+        "Education & Learning",
+        "Science & Space",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "màn trình diễn, hiệu suất thi đấu",
+      "word_family": [
+        "perform (v.)",
+        "performer (n.)",
+        "performing (adj.)",
+        "performable (adj.)",
+        "performative (adj.)",
+        "performatively (adv.)",
+        "nonperformance (n.)",
+        "outperform (v.)",
+        "underperform (v.)",
+        "underperformance (n.)",
+        "underperforming (adj.)",
+        "overperform (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Extreme high performance sports may lead to optimal cardiovascular performance, but they quite certainly do not prolong life."
+    },
+    {
+      "word": "personality",
+      "ipa": "/ˌpɜː.sənˈæl.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Education & Learning",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Science & Space"
+      ],
+      "meaning_vi": "tính cách, nhân cách",
+      "word_family": [
+        "person (n.)",
+        "persona (n.)",
+        "personal (adj.)",
+        "personally (adv.)",
+        "personalize (v.)",
+        "personalise (v.)",
+        "personalization (n.)",
+        "personalisation (n.)",
+        "personalized (adj.)",
+        "personalised (adj.)",
+        "personify (v.)",
+        "personification (n.)",
+        "impersonal (adj.)",
+        "impersonally (adv.)",
+        "impersonality (n.)",
+        "interpersonal (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Relaxation lowers metabolic rate, as does adequate sleep and in general an equable and balanced personality."
+    },
+    {
+      "word": "physical",
+      "ipa": "/ˈfɪzɪkl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Science & Space",
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Education & Learning",
+        "History & Archaeology",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về thể chất, thực thể",
+      "word_family": [
+        "physical (n.)",
+        "physically (adv.)",
+        "physics (n.)",
+        "physicist (n.)",
+        "physique (n.)",
+        "physicality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Ageing in this case must occur according to the laws of physical chemistry and of thermodynamics."
+    },
+    {
+      "word": "process",
+      "ipa": "/ˈprəʊ.ses/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Technology & Innovation",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Health & Medicine",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "quá trình, quy trình",
+      "word_family": [
+        "process (v.)",
+        "processed (adj.)",
+        "unprocessed (adj.)",
+        "processing (n.)",
+        "processor (n.)",
+        "processable (adj.)",
+        "reprocess (v.)",
+        "reprocessing (n.)"
+      ],
+      "found_in": "both",
+      "context": "If a life span is a genetically determined biological characteristic, it is logically necessary to propose the existence of an internal clock, which in some way measures and controls the ageing process and which finally determines death as the last step in a fixed programme."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Nothing lives for ever!\" However, in this statement we think of artificially produced, technical objects, products which are subjected to natural wear and tear during use."
+    },
+    {
+      "word": "product",
+      "ipa": "/ˈprɒdʌkt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Agriculture & Food",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sản phẩm",
+      "word_family": [
+        "produce (n./v.)",
+        "producer (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Nothing lives for ever!\" However, in this statement we think of artificially produced, technical objects, products which are subjected to natural wear and tear during use."
+    },
+    {
+      "word": "programme",
+      "ipa": "/ˈprəʊ.ɡræm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Work & Career"
+      ],
+      "meaning_vi": "chương trình (truyền hình, phát thanh)",
+      "word_family": [
+        "programme (v.)",
+        "program (n./v.)",
+        "programmer (n.)",
+        "programming (n.)",
+        "programmable (adj.)",
+        "programmatic (adj.)",
+        "programmatically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "If a life span is a genetically determined biological characteristic, it is logically necessary to propose the existence of an internal clock, which in some way measures and controls the ageing process and which finally determines death as the last step in a fixed programme."
+    },
+    {
+      "word": "rat",
+      "ipa": "/ræt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "con chuột (chuột cống/chuột đồng lớn)",
+      "word_family": [
+        "rat (v.)",
+        "ratty (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "If you examine the metabolic rates of the two sexes you establish that the higher male metabolic rate roughly accounts for the lower male life span."
+    },
+    {
+      "word": "reduce",
+      "ipa": "/rɪˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space",
+        "Education & Learning",
+        "Health & Medicine",
+        "Business & Economy",
+        "Transport & Infrastructure",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "làm giảm, cắt giảm",
+      "word_family": [
+        "reduced (adj.)",
+        "reducible (adj.)",
+        "irreducible (adj.)",
+        "reduction (n.)",
+        "reductive (adj.)",
+        "reductionism (n.)",
+        "reductionist (n.)",
+        "reductionist (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The metabolic rate of mice can be reduced by a very low consumption of food (hunger diet)."
+    },
+    {
+      "word": "regularly",
+      "ipa": "/ˈreɡ.jə.lə.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Media & Communication",
+        "History & Archaeology",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Work & Career"
+      ],
+      "meaning_vi": "thường xuyên",
+      "word_family": [
+        "regular (adj.)",
+        "regular (n.)",
+        "regularity (n.)",
+        "regularise (v.)",
+        "regularisation (n.)",
+        "irregular (adj.)",
+        "irregularly (adv.)",
+        "irregularity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The reason for this is easy to recognise: in nature, the existent organisms either adapt or are regularly replaced by new types."
+    },
+    {
+      "word": "relationship",
+      "ipa": "/rɪˈleɪʃnʃɪp/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Environment & Nature",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "mối quan hệ",
+      "word_family": [
+        "relate (v.)",
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Like the life span, the metabolic rate has for different organisms a fixed mathematical relationship to the body mass."
+    },
+    {
+      "word": "repair",
+      "ipa": "/rɪˈpeər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Environment & Nature",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sửa chữa",
+      "word_family": [
+        "repair (n.)",
+        "repairable (adj.)",
+        "irreparable (adj.)",
+        "irreparably (adv.)",
+        "repairer (n.)",
+        "reparation (n.)",
+        "unrepaired (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Thus ageing and death should not be seen as inevitable, particularly as the organism possesses many mechanisms for repair."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This leads to the result that at some time or other the object stops working and is unusable ('death' in the biological sense)."
+    },
+    {
+      "word": "sex",
+      "ipa": "/seks/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "giới tính",
+      "word_family": [
+        "sex (v.)",
+        "sexual (adj.)",
+        "sexually (adv.)",
+        "sexuality (n.)",
+        "asexual (adj.)",
+        "bisexual (adj.)",
+        "bisexual (n.)",
+        "heterosexual (adj.)",
+        "heterosexual (n.)",
+        "homosexual (adj.)",
+        "homosexual (n.)",
+        "sexism (n.)",
+        "sexist (adj.)",
+        "sexist (n.)",
+        "sexy (adj.)",
+        "sexily (adv.)",
+        "sexiness (n.)",
+        "sexless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "If you examine the metabolic rates of the two sexes you establish that the higher male metabolic rate roughly accounts for the lower male life span."
+    },
+    {
+      "word": "similar",
+      "ipa": "/ˈsɪm.ɪ.lər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tương tự, gần giống nhau",
+      "word_family": [
+        "similarity (n.)",
+        "similarly (adv.)",
+        "dissimilar (adj.)",
+        "dissimilarity (n.)",
+        "dissimilarly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "But are the wear and tear and loss of function of technical objects and the death of living organisms really similar or comparable?"
+    },
+    {
+      "word": "similarly",
+      "ipa": "/ˈsɪm.ɪ.lə.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "tương tự như vậy",
+      "word_family": [
+        "similar (adj.)",
+        "similarity (n.)",
+        "dissimilar (adj.)",
+        "dissimilarity (n.)",
+        "dissimilarly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Again this relationship is valid not only for birds, but also, similarly on average within the systematic unit, for all other organisms (plants, animals, unicellular organisms)."
+    },
+    {
+      "word": "statement",
+      "ipa": "/ˈsteɪt.mənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Science & Space",
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nhận định, câu phát biểu",
+      "word_family": [
+        "state (v.)",
+        "state (n.)",
+        "stated (adj.)",
+        "unstated (adj.)",
+        "restate (v.)",
+        "restatement (n.)",
+        "overstate (v.)",
+        "overstatement (n.)",
+        "understate (v.)",
+        "understatement (n.)",
+        "misstate (v.)",
+        "misstatement (n.)"
+      ],
+      "found_in": "both",
+      "context": "\"Nothing lives for ever!\" However, in this statement we think of artificially produced, technical objects, products which are subjected to natural wear and tear during use."
+    },
+    {
+      "word": "system",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hệ thống",
+      "word_family": [
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Our 'dead' products are 'static', closed systems."
+    },
+    {
+      "word": "tend",
+      "ipa": "/tend/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Society & Demographics",
+        "Media & Communication",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Health & Medicine",
+        "Work & Career",
+        "Business & Economy",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "có xu hướng",
+      "word_family": [
+        "tendency (n.)"
+      ],
+      "found_in": "both",
+      "context": "It follows from the above that sparing use of energy reserves should tend to extend life."
+    },
+    {
+      "word": "unit",
+      "ipa": "/ˈjuːnɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "học phần, đơn vị tín chỉ",
+      "word_family": [
+        "unite (v.)",
+        "united (adj.)",
+        "unity (n.)",
+        "union (n.)",
+        "unify (v.)",
+        "unification (n.)",
+        "unitary (adj.)",
+        "subunit (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Again this relationship is valid not only for birds, but also, similarly on average within the systematic unit, for all other organisms (plants, animals, unicellular organisms)."
+    },
+    {
+      "word": "upper",
+      "ipa": "/ˈʌpə(r)/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "ở phía trên",
+      "word_family": [
+        "up (adv.)",
+        "up (prep.)",
+        "up (adj.)",
+        "uppermost (adj.)",
+        "uppermost (adv.)",
+        "upward (adj.)",
+        "upward (adv.)",
+        "upwards (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Although more and more people attain an advanced age as a result of developments in medical care and better nutrition, the characteristic upper limit for most remains 80 years."
+    },
+    {
+      "word": "accounts",
+      "ipa": "/əˈkaʊnts/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "phòng kế toán, bộ phận tài chính",
+      "word_family": [
+        "account (n.)",
+        "account (v.)",
+        "accountable (adj.)",
+        "unaccountable (adj.)",
+        "unaccountably (adv.)",
+        "accountability (n.)",
+        "accountant (n.)",
+        "accountancy (n.)",
+        "accounting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If you examine the metabolic rates of the two sexes you establish that the higher male metabolic rate roughly accounts for the lower male life span."
+    },
+    {
+      "word": "artificially",
+      "ipa": "/ˌɑːtɪˈfɪʃəli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "một cách nhân tạo",
+      "word_family": [
+        "artificial (adj.)",
+        "artificiality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Nothing lives for ever!\" However, in this statement we think of artificially produced, technical objects, products which are subjected to natural wear and tear during use."
+    },
+    {
+      "word": "continuously",
+      "ipa": "/kənˈtɪn.ju.əs.li/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Work & Career",
+        "History & Archaeology",
+        "Science & Space"
+      ],
+      "meaning_vi": "liên tục, không ngừng nghỉ",
+      "word_family": [
+        "continuous (adj.)",
+        "continue (v.)",
+        "continual (adj.)",
+        "continually (adv.)",
+        "continued (adj.)",
+        "continuing (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuum (n.)",
+        "discontinuous (adj.)",
+        "discontinuity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "At least as long as a biological system has the ability to renew itself it could actually become older without ageing; an organism is an open, dynamic system through which new material continuously flows."
+    },
+    {
+      "word": "dead",
+      "ipa": "/ded/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cực kỳ, rất (khẩu ngữ)",
+      "word_family": [
+        "dead (adj.)",
+        "dead (n.)",
+        "deadly (adj.)",
+        "deadly (adv.)",
+        "deaden (v.)",
+        "deadness (n.)",
+        "death (n.)",
+        "deathly (adj.)",
+        "deathly (adv.)",
+        "die (v.)",
+        "undead (adj.)",
+        "undead (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Our 'dead' products are 'static', closed systems."
+    },
+    {
+      "word": "logically",
+      "ipa": "/ˈlɒdʒ.ɪ.kəl.i/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "một cách hợp lý, có trình tự logic",
+      "word_family": [
+        "logic (n.)",
+        "logical (adj.)",
+        "illogical (adj.)",
+        "illogically (adv.)",
+        "logicality (n.)",
+        "illogicality (n.)",
+        "logician (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If a life span is a genetically determined biological characteristic, it is logically necessary to propose the existence of an internal clock, which in some way measures and controls the ageing process and which finally determines death as the last step in a fixed programme."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "That means that they live life 'energetically' - more intensively, but not for as long."
+    },
+    {
+      "word": "prey",
+      "ipa": "/preɪ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "con mồi",
+      "word_family": [
+        "prey (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Parrots and birds of prey are often held chained up."
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The reason for this is easy to recognise: in nature, the existent organisms either adapt or are regularly replaced by new types."
+    },
+    {
+      "word": "remains",
+      "ipa": "/rɪˈmeɪnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "di tích, dấu tích còn sót lại",
+      "word_family": [
+        "remain (v.)",
+        "remainder (n.)",
+        "remaining (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Although more and more people attain an advanced age as a result of developments in medical care and better nutrition, the characteristic upper limit for most remains 80 years."
+    },
+    {
+      "word": "restricted",
+      "ipa": "/rɪˈstrɪktɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "giới hạn, hạn chế",
+      "word_family": [
+        "restrict (v.)",
+        "restriction (n.)",
+        "restrictive (adj.)",
+        "restrictively (adv.)",
+        "unrestricted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Our life span is restricted."
+    },
+    {
+      "word": "saving",
+      "ipa": "/ˈseɪ.vɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "khoản tiết kiệm",
+      "word_family": [
+        "save (v.)",
+        "save (n.)",
+        "saver (n.)",
+        "saving (adj.)",
+        "savings (n.)",
+        "saviour (n.)",
+        "savior (n.)",
+        "savable (adj.)",
+        "saveable (adj.)",
+        "unsaved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Each of us can develop his or her own 'energy saving programme' with a little self-observation, critical self-control and, above all, logical consistency."
+    },
+    {
+      "word": "self-control",
+      "ipa": "/ˌself.kənˈtrəʊl/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khả năng tự kiểm soát bản thân",
+      "word_family": [
+        "self-controlled (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Each of us can develop his or her own 'energy saving programme' with a little self-observation, critical self-control and, above all, logical consistency."
+    },
+    {
+      "word": "span",
+      "ipa": "/spæn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "khoảng thời gian, quãng thời gian",
+      "word_family": [
+        "span (v.)",
+        "spanner (n.)"
+      ],
+      "found_in": "both",
+      "context": "Our life span is restricted."
+    },
+    {
+      "word": "thus",
+      "ipa": "/ðʌs/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Media & Communication",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "do đó, vì vậy",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Destruction of old material and formation of new material are thus in permanent dynamic equilibrium."
+    },
+    {
+      "word": "tortoise",
+      "ipa": "/ˈtɔːtəs/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "rùa cạn",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Animals which behave 'frugally' with energy become particularly old, for example, crocodiles and tortoises."
+    },
+    {
+      "word": "worn",
+      "ipa": "/wɔːn/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "bị mòn, sờn cũ",
+      "word_family": [
+        "wear (v.)",
+        "wear (n.)",
+        "wearable (adj.)",
+        "unworn (adj.)",
+        "worn-out (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It is always the basic material which constitutes the object and which, in the natural course of things, is worn down and becomes 'older'."
+    },
+    {
+      "word": "genetically",
+      "ipa": "/dʒəˈnetɪkli/",
+      "pos": "adv",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "về mặt di truyền",
+      "word_family": [
+        "gene (n.)",
+        "genetic (adj.)",
+        "geneticist (n.)",
+        "genetics (n.)",
+        "genome (n.)",
+        "genomic (adj.)",
+        "genomics (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If a life span is a genetically determined biological characteristic, it is logically necessary to propose the existence of an internal clock, which in some way measures and controls the ageing process and which finally determines death as the last step in a fixed programme."
+    },
+    {
+      "word": "hedgehog",
+      "ipa": "/ˈhedʒhɒɡ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "con nhím gai",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Animals which save energy by hibernation or lethargy (e.g. bats or hedgehogs) live much longer than those which are always active."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "lead to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -2533,5 +4656,6 @@
         "Science & Space"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 27-32</strong></div><div><div><p>Reading Passage 3 has seven paragraphs, A-G.</p><p>Choose the correct heading for each paragraph from the list of headings below.</p><p>Choose the correct number, <strong>i-x</strong>, in boxes 27-32 on your answer sheet.</p></div><div><div><div><span><span>List</span><span> </span><span>of</span><span> </span><span>Headings</span></span></div><ul><li><span>i.</span><span><span>The</span><span> </span><span>biological</span><span> </span><span>clock</span></span></li><li><span>ii.</span><span><span>Why</span><span> </span><span>dying</span><span> </span><span>is</span><span> </span><span>beneficial</span></span></li><li><span>iii.</span><span><span>The</span><span> </span><span>ageing</span><span> </span><span>process</span><span> </span><span>of</span><span> </span><span>men</span><span> </span><span>and</span><span> </span><span>women</span></span></li><li><span>iv.</span><span><span>Prolonging</span><span> </span><span>your</span><span> </span><span>life</span></span></li><li><span>v.</span><span><span>Limitations</span><span> </span><span>of</span><span> </span><span>life</span><span> </span><span>span</span></span></li><li><span>vi.</span><span><span>Modes</span><span> </span><span>of</span><span> </span><span>development</span><span> </span><span>of</span><span> </span><span>different</span><span> </span><span>species</span></span></li><li><span>vii.</span><span><span>A</span><span> </span><span>stable</span><span> </span><span>life</span><span> </span><span>span</span><span> </span><span>despite</span><span> </span><span>improvements</span></span></li><li><span>viii.</span><span><span>Energy</span><span> </span><span>consumption</span></span></li><li><span>ix.</span><span><span>Fundamental</span><span> </span><span>differences</span><span> </span><span>in</span><span> </span><span>ageing</span><span> </span><span>of</span><span> </span><span>objects</span><span> </span><span>and</span><span> </span><span>organisms</span></span></li><li><span>x.</span><span><span>Repair</span><span> </span><span>of</span><span> </span><span>genetic</span><span> </span><span>material</span></span></li></ul></div><div><div><span><em> (Example) </em><span><span>Paragraph</span><span> </span><span>A</span><span><button type=\"button\" disabled=\"\"><span><span>v</span></span></button></span></span></span></div><div><span><span>27</span></span><span><span>Paragraph</span><span> </span><span>B</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div><div><span><span>28</span></span><span><span>Paragraph</span><span> </span><span>C</span><span><button type=\"button\"><span><span>28</span></span></button></span></span></div><div><span><span>29</span></span><span><span>Paragraph</span><span> </span><span>D</span><span><button type=\"button\"><span><span>29</span></span></button></span></span></div><div><span><span>30</span></span><span><span>Paragraph</span><span> </span><span>E</span><span><button type=\"button\"><span><span>30</span></span></button></span></span></div><div><span><span>31</span></span><span><span>Paragraph</span><span> </span><span>F</span><span><button type=\"button\"><span><span>31</span></span></button></span></span></div><div><span><span>32</span></span><span><span>Paragraph</span><span> </span><span>G</span><span><button type=\"button\"><span><span>32</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 33-36</strong></div><div><div><p>Complete the notes below.</p><p>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.</p><p>Write your answers in boxes 33-36 on your answer sheet.</p></div><div><div><div><div><ul><li><span><span>Objects</span><span> </span><span>age</span><span> </span><span>in</span><span> </span><span>accordance</span><span> </span><span>with</span><span> </span><span>principles</span><span> </span><span>of</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span><span>and</span><span> </span><span>of</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span></span></li><li><span><span>Through</span><span> </span><span>mutations</span><span>, </span><span>organisms</span><span> </span><span>can</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>better</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>environment</span></span></li><li><span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span><span>would</span><span> </span><span>pose</span><span> </span><span>a</span><span> </span><span>serious</span><span> </span><span>problem</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>theory</span><span> </span><span>of</span><span> </span><span>evolution</span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 37-40</strong></div><div><div><p>Do the following statements agree with the claims of the writer in Reading Passage 3?</p><p>In boxes 37-40 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>YES</strong></em></td><td><em>if the statement agrees with the claims of the writer</em></td></tr><tr><td><em><strong>NO</strong></em></td><td><em>if the statement contradicts the claims of the writer</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if it is impossible to say what the writer thinks about this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>37</span></span><span><span>The</span><span> </span><span>wear</span><span> </span><span>and</span><span> </span><span>tear</span><span> </span><span>theory</span><span> </span><span>applies</span><span> </span><span>to</span><span> </span><span>both</span><span> </span><span>artificial</span><span> </span><span>objects</span><span> </span><span>and</span><span> </span><span>biological</span><span> </span><span>systems</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>38</span></span><span><span>In</span><span> </span><span>principle</span><span>, </span><span>it</span><span> </span><span>is</span><span> </span><span>possible</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>biological</span><span> </span><span>system</span><span> </span><span>to</span><span> </span><span>become</span><span> </span><span>older</span><span> </span><span>without</span><span> </span><span>ageing</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>39</span></span><span><span>Within</span><span> </span><span>seven</span><span> </span><span>years</span><span>, </span><span>about</span><span> </span><span>90</span><span> </span><span>per</span><span> </span><span>cent</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>human</span><span> </span><span>body</span><span> </span><span>is</span><span> </span><span>replaced</span><span> </span><span>as</span><span> </span><span>new</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>40</span></span><span><span>Conserving</span><span> </span><span>energy</span><span> </span><span>may</span><span> </span><span>help</span><span> </span><span>to</span><span> </span><span>extend</span><span> </span><span>a</span><span> </span><span>human</span><span>'</span><span>s</span><span> </span><span>life</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div>"
 }

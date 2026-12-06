@@ -1,0 +1,638 @@
+{
+  "rationale": {
+    "patterns": ["rationale behind/for sth", "provide/explain the rationale for sth"],
+    "collocations": ["underlying rationale", "economic rationale", "clear rationale", "scientific rationale"],
+    "syn": ["reasoning", "justification", "logic"],
+    "breakdown": "rational (hợp lý) + -e → cơ sở lý luận hợp lý",
+    "example_en": "The committee failed to explain the economic rationale behind cutting public transport subsidies.",
+    "example_vi": "Ủy ban đã không giải thích được cơ sở lý luận kinh tế đằng sau việc cắt giảm trợ cấp giao thông công cộng."
+  },
+  "reach#2": {
+    "patterns": ["reach + destination/level/point", "reach an agreement/conclusion"],
+    "collocations": ["reach a peak", "reach the summit", "reach maturity", "reach a consensus"],
+    "syn": ["arrive at", "attain", "achieve"],
+    "ant": ["leave", "depart from"],
+    "example_en": "Global temperatures are projected to reach unprecedented levels before the end of this century.",
+    "example_vi": "Nhiệt độ toàn cầu được dự báo sẽ chạm tới những mức chưa từng có trước cuối thế kỷ này."
+  },
+  "realisation": {
+    "patterns": ["the realisation that + clause", "come to the realisation that"],
+    "collocations": ["sudden realisation", "growing realisation", "painful realisation", "gradual realisation"],
+    "syn": ["awareness", "recognition", "comprehension"],
+    "ant": ["ignorance", "oblivion"],
+    "breakdown": "realise (nhận ra) + -ation (danh từ)",
+    "example_en": "There is a growing realisation that economic growth must be balanced with environmental protection.",
+    "example_vi": "Ngày càng có sự nhận ra rằng tăng trưởng kinh tế phải được cân bằng với bảo vệ môi trường."
+  },
+  "realm": {
+    "patterns": ["in/within the realm of sth", "beyond the realm of possibility"],
+    "collocations": ["public realm", "digital realm", "realm of science", "realm of possibility"],
+    "syn": ["domain", "sphere", "field"],
+    "example_en": "Artificial intelligence has rapidly expanded beyond the realm of theoretical research into everyday healthcare.",
+    "example_vi": "Trí tuệ nhân tạo đã nhanh chóng mở rộng vượt ra ngoài lĩnh vực nghiên cứu lý thuyết sang chăm sóc sức khỏe hằng ngày."
+  },
+  "reasonably": {
+    "patterns": ["reasonably + adj/adv", "be reasonably priced/sure/confident"],
+    "collocations": ["reasonably priced", "reasonably confident", "reasonably accurate", "behave reasonably"],
+    "syn": ["fairly", "moderately", "rationally"],
+    "ant": ["unreasonably", "excessively"],
+    "breakdown": "reason (lý do) + -able (có thể) + -ly (trạng từ)",
+    "example_en": "The new regional rail network provides a reasonably affordable alternative to commuting by private car.",
+    "example_vi": "Mạng lưới đường sắt khu vực mới cung cấp một lựa chọn thay thế có giá cả tương đối phải chăng cho việc đi làm bằng ô tô cá nhân."
+  },
+  "recession": {
+    "patterns": ["fall/slip into recession", "recover/emerge from recession"],
+    "collocations": ["economic recession", "severe recession", "global recession", "trigger a recession"],
+    "syn": ["downturn", "slump", "contraction"],
+    "ant": ["boom", "prosperity"],
+    "breakdown": "re- (lùi lại) + cess (đi) + -ion (danh từ)",
+    "example_en": "Small manufacturing firms struggled to retain staff during the prolonged global economic recession.",
+    "example_vi": "Các doanh nghiệp sản xuất nhỏ đã chật vật giữ chân nhân viên trong suốt cuộc suy thoái kinh tế toàn cầu kéo dài."
+  },
+  "record#4": {
+    "patterns": ["record sth (on sth)", "be recorded live"],
+    "collocations": ["record an interview", "record audio", "record a podcast", "record bird calls"],
+    "syn": ["capture", "tape", "register"],
+    "example_en": "Marine biologists used underwater microphones to record whale songs across the Pacific Ocean.",
+    "example_vi": "Các nhà sinh vật học biển đã sử dụng micrô dưới nước để thu lại tiếng hát của cá voi trên khắp Thái Bình Dương."
+  },
+  "recreational": {
+    "patterns": ["recreational + noun", "for recreational purposes"],
+    "collocations": ["recreational facilities", "recreational activities", "recreational space", "recreational use"],
+    "syn": ["leisure", "pastime", "amusement"],
+    "ant": ["professional", "commercial"],
+    "breakdown": "recreation (sự giải trí) + -al (thuộc về)",
+    "example_en": "Urban planners should allocate more green land for recreational facilities in densely populated districts.",
+    "example_vi": "Các nhà quy hoạch đô thị nên phân bổ thêm đất xanh cho các cơ sở giải trí tại những quận đông dân cư."
+  },
+  "redevelopment": {
+    "patterns": ["the redevelopment of sth", "undergo redevelopment"],
+    "collocations": ["urban redevelopment", "waterfront redevelopment", "redevelopment project", "major redevelopment"],
+    "syn": ["renovation", "reconstruction", "revitalisation"],
+    "breakdown": "re- (lại) + develop (phát triển) + -ment (danh từ)",
+    "example_en": "The waterfront redevelopment transformed abandoned warehouses into vibrant cultural venues and public parks.",
+    "example_vi": "Dự án tái phát triển khu vực ven sông đã biến những nhà kho bỏ hoang thành các không gian văn hóa sôi động và công viên công cộng."
+  },
+  "reed": {
+    "patterns": ["a bed of reeds", "grow among the reeds"],
+    "collocations": ["reed bed", "wetland reeds", "woven reeds", "dried reeds"],
+    "example_en": "Dense beds of reeds along the riverbank provide essential nesting habitats for migratory birds.",
+    "example_vi": "Những bãi lau sậy dày đặc dọc bờ sông cung cấp môi trường làm tổ thiết yếu cho các loài chim di cư."
+  },
+  "refund": {
+    "patterns": ["get/receive/claim a refund (for sth)", "offer/issue a full refund"],
+    "collocations": ["full refund", "partial refund", "tax refund", "refund policy"],
+    "syn": ["reimbursement", "repayment", "rebate"],
+    "breakdown": "re- (trả lại) + fund (tiền quỹ)",
+    "example_en": "Passengers whose flights are cancelled due to technical faults are entitled to a full refund.",
+    "example_vi": "Hành khách có chuyến bay bị hủy do lỗi kỹ thuật có quyền nhận khoản tiền hoàn lại toàn bộ."
+  },
+  "refurbishment": {
+    "patterns": ["undergo refurbishment", "close for refurbishment"],
+    "collocations": ["major refurbishment", "extensive refurbishment", "refurbishment programme", "building refurbishment"],
+    "syn": ["renovation", "restoration", "remodelling"],
+    "breakdown": "re- (lại) + furbish (đánh bóng, tân trang) + -ment (danh từ)",
+    "example_en": "The historic library will remain closed for six months while undergoing extensive interior refurbishment.",
+    "example_vi": "Thư viện lịch sử sẽ đóng cửa trong sáu tháng để tiến hành đợt tân trang nội thất quy mô lớn."
+  },
+  "regard#3": {
+    "patterns": ["be highly/widely regarded (as sth)", "regard sb/sth with + noun"],
+    "collocations": ["highly regarded", "widely regarded", "regard with respect", "regard as an authority"],
+    "syn": ["respect", "esteem", "value"],
+    "ant": ["despise", "disregard"],
+    "example_en": "Professor Patel is widely regarded as one of the foremost authorities on renewable energy policy.",
+    "example_vi": "Giáo sư Patel được đánh giá rộng rãi là một trong những chuyên gia hàng đầu về chính sách năng lượng tái tạo."
+  },
+  "regard#4": {
+    "patterns": ["in this/that regard", "with regard to sth", "in every regard"],
+    "collocations": ["in this regard", "with regard to", "in certain regards", "in all regards"],
+    "syn": ["respect", "aspect", "matter"],
+    "example_en": "Public education plays a vital role, and in this regard, early childhood funding is crucial.",
+    "example_vi": "Giáo dục công đóng vai trò thiết yếu, và ở khía cạnh này, nguồn tài trợ cho giáo dục mầm non là cực kỳ quan trọng."
+  },
+  "regeneration": {
+    "patterns": ["the regeneration of sth", "economic/urban regeneration"],
+    "collocations": ["urban regeneration", "economic regeneration", "regeneration scheme", "forest regeneration"],
+    "syn": ["revitalisation", "renewal", "revival"],
+    "ant": ["decline", "decay"],
+    "breakdown": "re- (lại) + generate (tạo ra) + -ion (danh từ)",
+    "example_en": "Targeted government investment has accelerated the economic regeneration of former coal-mining towns.",
+    "example_vi": "Nguồn đầu tư có trọng điểm của chính phủ đã đẩy nhanh quá trình hồi sinh kinh tế của các thị trấn khai thác than cũ."
+  },
+  "regime": {
+    "patterns": ["under a regime", "overthrow/topple a regime"],
+    "collocations": ["authoritarian regime", "military regime", "political regime", "oppressive regime"],
+    "syn": ["administration", "government", "rule"],
+    "example_en": "Strict censorship was imposed on independent newspapers under the previous authoritarian regime.",
+    "example_vi": "Chế độ kiểm duyệt nghiêm ngặt đã được áp đặt lên các tờ báo độc lập dưới chế độ độc tài trước đây."
+  },
+  "regulation#2": {
+    "patterns": ["the regulation of sth", "tight/strict regulation of sth"],
+    "collocations": ["temperature regulation", "emotional regulation", "market regulation", "self-regulation"],
+    "syn": ["control", "management", "oversight"],
+    "ant": ["deregulation", "chaos"],
+    "breakdown": "regulate (điều tiết) + -ion (danh từ)",
+    "example_en": "The hypothalamus plays a central role in the regulation of human body temperature and sleep.",
+    "example_vi": "Vùng dưới đồi đóng vai trò trung tâm trong việc điều tiết nhiệt độ cơ thể và giấc ngủ của con người."
+  },
+  "rehearsal": {
+    "patterns": ["in rehearsal", "hold/attend a rehearsal (for sth)"],
+    "collocations": ["dress rehearsal", "final rehearsal", "rehearsal room", "orchestra rehearsal"],
+    "syn": ["practice", "run-through", "drill"],
+    "breakdown": "rehearse (tập dượt) + -al (danh từ)",
+    "example_en": "The symphony orchestra scheduled an extra dress rehearsal to refine its timing before opening night.",
+    "example_vi": "Dàn nhạc giao hưởng đã sắp xếp thêm một buổi tổng duyệt để hoàn thiện nhịp điệu trước đêm khai mạc."
+  },
+  "reintroduction": {
+    "patterns": ["the reintroduction of sth (into/to sth)"],
+    "collocations": ["species reintroduction", "reintroduction programme", "successful reintroduction", "reintroduction into the wild"],
+    "syn": ["restoration", "return", "re-establishment"],
+    "ant": ["extinction", "eradication"],
+    "breakdown": "re- (lại) + introduce (đưa vào) + -tion (danh từ)",
+    "example_en": "Conservationists celebrated the successful reintroduction of grey wolves into the national park ecosystem.",
+    "example_vi": "Các nhà bảo tồn đã ăn mừng sự tái thả thành công loài sói xám trở lại hệ sinh thái vườn quốc gia."
+  },
+  "rejection": {
+    "patterns": ["the rejection of sth", "face/suffer rejection"],
+    "collocations": ["outright rejection", "fear of rejection", "rejection letter", "social rejection"],
+    "syn": ["refusal", "dismissal", "denial"],
+    "ant": ["acceptance", "approval"],
+    "breakdown": "re- (lại) + ject (ném) + -ion (danh từ)",
+    "example_en": "The council's outright rejection of the housing proposal disappointed many local community advocates.",
+    "example_vi": "Sự bác bỏ thẳng thừng của hội đồng đối với đề xuất nhà ở đã khiến nhiều nhà vận động cộng đồng địa phương thất vọng."
+  },
+  "release#2": {
+    "patterns": ["the release of sth (into sth)", "secure/order the release of sb"],
+    "collocations": ["carbon release", "release of hormones", "early release", "gradual release"],
+    "syn": ["discharge", "emission", "liberation"],
+    "ant": ["retention", "confinement"],
+    "example_en": "Thawing permafrost could accelerate the release of vast quantities of methane into the atmosphere.",
+    "example_vi": "Tầng đất đóng băng vĩnh cửu tan chảy có thể đẩy nhanh sự giải phóng một lượng lớn khí mê-tan vào khí quyển."
+  },
+  "reliably": {
+    "patterns": ["reliably + verb", "predict/measure/operate reliably"],
+    "collocations": ["reliably predict", "operate reliably", "reliably informed", "measure reliably"],
+    "syn": ["dependably", "consistently", "accurately"],
+    "ant": ["unreliably", "erratically"],
+    "breakdown": "rely (tin cậy) + -able + -ly (trạng từ)",
+    "example_en": "Modern weather satellites can now reliably predict the path of tropical cyclones several days ahead.",
+    "example_vi": "Các vệ tinh thời tiết hiện đại giờ đây có thể dự đoán một cách đáng tin cậy đường đi của bão nhiệt đới trước vài ngày."
+  },
+  "relocate": {
+    "patterns": ["relocate (sth/sb) to/from + place", "relocate overseas/abroad"],
+    "collocations": ["relocate headquarters", "relocate to a new site", "forced to relocate", "relocate manufacturing"],
+    "syn": ["move", "transfer", "reposition"],
+    "ant": ["remain", "stay"],
+    "breakdown": "re- (lại) + locate (đặt vị trí)",
+    "example_en": "Rising commercial rents have prompted several technology startups to relocate to smaller regional cities.",
+    "example_vi": "Giá thuê mặt bằng thương mại tăng cao đã thúc đẩy nhiều công ty khởi nghiệp công nghệ di dời sang các thành phố khu vực nhỏ hơn."
+  },
+  "renew": {
+    "patterns": ["renew sth", "renew efforts/interest/commitment"],
+    "collocations": ["renew a contract", "renew efforts", "renew interest", "renew a subscription"],
+    "syn": ["revive", "restore", "refresh"],
+    "ant": ["terminate", "cancel"],
+    "breakdown": "re- (lại) + new (mới)",
+    "example_en": "Recent archaeological discoveries in Egypt have renewed public interest in ancient trade networks.",
+    "example_vi": "Những khám phá khảo cổ gần đây ở Ai Cập đã khôi phục lại sự quan tâm của công chúng đối với các mạng lưới thương mại cổ đại."
+  },
+  "repetitive": {
+    "patterns": ["repetitive + noun", "become monotonous and repetitive"],
+    "collocations": ["repetitive tasks", "repetitive work", "repetitive strain injury", "repetitive pattern"],
+    "syn": ["monotonous", "tedious", "unchanging"],
+    "ant": ["varied", "diverse"],
+    "breakdown": "repeat (lặp lại) + -itive (tính từ)",
+    "example_en": "Industrial robots are increasingly used to perform repetitive assembly-line tasks with greater precision.",
+    "example_vi": "Robot công nghiệp ngày càng được sử dụng để thực hiện các công việc lắp ráp lặp đi lặp lại với độ chính xác cao hơn."
+  },
+  "reply": {
+    "patterns": ["reply to sb/sth", "reply that + clause"],
+    "collocations": ["reply promptly", "reply to an email", "fail to reply", "reply in writing"],
+    "syn": ["respond", "answer", "retort"],
+    "ant": ["ask", "inquire"],
+    "example_en": "Applicants are advised to reply promptly to the admissions office once they receive an offer.",
+    "example_vi": "Các ứng viên được khuyên nên phản hồi nhanh chóng cho phòng tuyển sinh ngay khi nhận được thư mời nhập học."
+  },
+  "representation": {
+    "patterns": ["a representation of sth", "visual/accurate representation"],
+    "collocations": ["accurate representation", "visual representation", "artistic representation", "symbolic representation"],
+    "syn": ["depiction", "portrayal", "illustration"],
+    "breakdown": "represent (miêu tả) + -ation (danh từ)",
+    "example_en": "The museum exhibit features an accurate visual representation of daily life in Roman Britain.",
+    "example_vi": "Cuộc triển lãm của bảo tàng trưng bày một hình ảnh biểu thị chính xác về đời sống hằng ngày ở nước Anh thời La Mã."
+  },
+  "reptile": {
+    "patterns": ["cold-blooded reptile", "species of reptile"],
+    "collocations": ["marine reptile", "endangered reptile", "reptile habitat", "reptile species"],
+    "example_en": "Unlike mammals, most reptiles rely on external heat sources to regulate their internal body temperature.",
+    "example_vi": "Không giống như động vật có vú, hầu hết các loài bò sát dựa vào nguồn nhiệt bên ngoài để điều hòa thân nhiệt."
+  },
+  "reservation": {
+    "patterns": ["make/book/cancel a reservation", "a reservation for + number/time"],
+    "collocations": ["hotel reservation", "advance reservation", "confirm a reservation", "reservation desk"],
+    "syn": ["booking", "appointment"],
+    "breakdown": "reserve (đặt trước) + -ation (danh từ)",
+    "example_en": "Visitors wishing to dine at the harbour restaurant during peak season must make an advance reservation.",
+    "example_vi": "Du khách muốn dùng bữa tại nhà hàng bến cảng vào mùa cao điểm phải đặt chỗ trước."
+  },
+  "reserve#4": {
+    "patterns": ["reserve sth for sb/sth", "be reserved exclusively for"],
+    "collocations": ["reserve parking spaces", "reserve funds", "reserve judgment", "reserve seats for"],
+    "syn": ["set aside", "allocate", "earmark"],
+    "example_en": "The front rows of the auditorium are strictly reserved for elderly guests and wheelchair users.",
+    "example_vi": "Các hàng ghế đầu của khán phòng được dành riêng nghiêm ngặt cho khách cao tuổi và người sử dụng xe lăn."
+  },
+  "resident#2": {
+    "patterns": ["resident + noun", "be resident in + place"],
+    "collocations": ["resident population", "resident species", "resident doctor", "resident artist"],
+    "syn": ["local", "native", "inhabiting"],
+    "ant": ["migratory", "visiting"],
+    "example_en": "Unlike migratory flocks, the resident bird population remains in the coastal wetlands throughout winter.",
+    "example_vi": "Không giống như các đàn chim di cư, quần thể chim bản địa vẫn ở lại vùng đất ngập nước ven biển suốt mùa đông."
+  },
+  "resort": {
+    "patterns": ["stay at/in a resort", "coastal/ski/holiday resort"],
+    "collocations": ["seaside resort", "ski resort", "luxury resort", "tourist resort"],
+    "syn": ["retreat", "destination"],
+    "example_en": "Rapid construction of luxury coastal resorts has placed immense pressure on local freshwater supplies.",
+    "example_vi": "Việc xây dựng nhanh chóng các khu nghỉ dưỡng ven biển sang trọng đã gây áp lực lớn lên nguồn nước ngọt địa phương."
+  },
+  "respectively": {
+    "patterns": ["A and B ... X and Y, respectively"],
+    "collocations": ["accounted for ... respectively", "rose to ... respectively", "aged ... respectively"],
+    "syn": ["correspondingly", "individually", "in turn"],
+    "breakdown": "respective (tương ứng) + -ly (trạng từ)",
+    "example_en": "Solar and wind energy accounted for 18% and 27% of national electricity output, respectively.",
+    "example_vi": "Năng lượng mặt trời và năng lượng gió lần lượt chiếm 18% và 27% sản lượng điện quốc gia."
+  },
+  "restricted": {
+    "patterns": ["be restricted to sb/sth", "restricted + noun"],
+    "collocations": ["restricted access", "restricted area", "restricted diet", "restricted mobility"],
+    "syn": ["limited", "confined", "controlled"],
+    "ant": ["unrestricted", "unlimited"],
+    "example_en": "Entry to the fragile archaeological excavation site is strictly restricted to accredited research staff.",
+    "example_vi": "Việc ra vào khu vực khai quật khảo cổ dễ hư hại bị giới hạn nghiêm ngặt chỉ dành cho nhân viên nghiên cứu được công nhận."
+  },
+  "return#2": {
+    "patterns": ["return sth to sb/sth", "return borrowed items"],
+    "collocations": ["return a book", "return faulty goods", "return a deposit", "return a favour"],
+    "syn": ["give back", "hand back", "restore"],
+    "ant": ["keep", "retain"],
+    "example_en": "Students must return all overdue library books before they are permitted to sit final examinations.",
+    "example_vi": "Sinh viên phải trả lại tất cả sách thư viện quá hạn trước khi được phép tham dự kỳ thi cuối kỳ."
+  },
+  "revise": {
+    "patterns": ["revise sth (in light of sth)", "revise an estimate/opinion/policy"],
+    "collocations": ["revise a forecast", "revise guidelines", "revise one's opinion", "upwardly revised"],
+    "syn": ["modify", "amend", "reconsider"],
+    "ant": ["maintain", "retain"],
+    "breakdown": "re- (lại) + vise (nhìn, xem xét)",
+    "example_en": "Economists had to revise their annual growth forecasts downward after export figures fell unexpectedly.",
+    "example_vi": "Các nhà kinh tế đã phải điều chỉnh giảm dự báo tăng trưởng hằng năm sau khi số liệu xuất khẩu sụt giảm bất ngờ."
+  },
+  "rewarding#2": {
+    "patterns": ["be rewarding to do sth", "find sth deeply/immensely rewarding"],
+    "collocations": ["rewarding career", "rewarding experience", "financially rewarding", "emotionally rewarding"],
+    "syn": ["fulfilling", "gratifying", "worthwhile"],
+    "ant": ["unrewarding", "frustrating"],
+    "breakdown": "reward (phần thưởng) + -ing (tính từ)",
+    "example_en": "Although nursing can be physically demanding, many practitioners describe it as an immensely rewarding career.",
+    "example_vi": "Mặc dù nghề điều dưỡng có thể đòi hỏi nhiều thể lực, nhiều người hành nghề mô tả đây là một sự nghiệp vô cùng bổ ích và thỏa mãn."
+  },
+  "ridiculous": {
+    "patterns": ["be ridiculous to do sth", "sound/seem ridiculous"],
+    "collocations": ["ridiculous price", "ridiculous idea", "utterly ridiculous", "ridiculous claim"],
+    "syn": ["absurd", "preposterous", "ludicrous"],
+    "ant": ["sensible", "reasonable"],
+    "example_en": "Many commuters argued that paying such a ridiculous fare for a delayed service was completely unacceptable.",
+    "example_vi": "Nhiều người đi làm cho rằng việc phải trả một mức giá vé vô lý như vậy cho một dịch vụ bị trễ là hoàn toàn không thể chấp nhận được."
+  },
+  "risk#2": {
+    "patterns": ["risk doing sth", "risk + noun (losing/damaging sth)"],
+    "collocations": ["risk losing", "risk damaging", "risk one's life", "risk alienating"],
+    "syn": ["jeopardise", "endanger", "hazard"],
+    "ant": ["safeguard", "protect"],
+    "example_en": "Companies that ignore digital security standards risk losing both customer trust and sensitive financial data.",
+    "example_vi": "Các công ty phớt lờ tiêu chuẩn bảo mật kỹ thuật số có nguy cơ đánh mất cả niềm tin của khách hàng lẫn dữ liệu tài chính nhạy cảm."
+  },
+  "ritual": {
+    "patterns": ["perform/observe a ritual", "ancient/religious/daily ritual"],
+    "collocations": ["religious ritual", "ancient ritual", "cultural ritual", "daily ritual"],
+    "syn": ["ceremony", "rite", "custom"],
+    "example_en": "Anthropologists studied how traditional harvest rituals strengthened social cohesion in rural farming communities.",
+    "example_vi": "Các nhà nhân chủng học đã nghiên cứu cách những nghi lễ thu hoạch truyền thống củng cố sự gắn kết xã hội trong các cộng đồng nông thôn."
+  },
+  "rival": {
+    "patterns": ["a rival to/for sb/sth", "compete against/outperform rivals"],
+    "collocations": ["fierce rival", "main rival", "commercial rival", "political rival"],
+    "syn": ["competitor", "opponent", "adversary"],
+    "ant": ["ally", "partner"],
+    "example_en": "The smartphone manufacturer lowered its prices to gain market share from its closest commercial rivals.",
+    "example_vi": "Nhà sản xuất điện thoại thông minh đã hạ giá bán để giành thị phần từ các đối thủ cạnh tranh thương mại sát sườn nhất."
+  },
+  "roam": {
+    "patterns": ["roam (around/through/across) + place", "roam freely"],
+    "collocations": ["roam freely", "roam the plains", "roam the streets", "roam wild"],
+    "syn": ["wander", "stray", "range"],
+    "ant": ["stay", "settle"],
+    "example_en": "Before widespread fencing was introduced, vast herds of wild bison roamed freely across the North American plains.",
+    "example_vi": "Trước khi hệ thống hàng rào rộng khắp được dựng lên, những đàn bò rừng hoang dã khổng lồ đã đi lang thang tự do trên khắp các đồng bằng Bắc Mỹ."
+  },
+  "rooftop": {
+    "patterns": ["on the rooftop", "rooftop + noun"],
+    "collocations": ["rooftop garden", "rooftop solar panels", "rooftop terrace", "rooftop farming"],
+    "breakdown": "roof (mái nhà) + top (đỉnh)",
+    "example_en": "Installing rooftop gardens helps insulate urban buildings while reducing stormwater runoff during heavy rain.",
+    "example_vi": "Việc thiết lập các khu vườn trên sân thượng giúp cách nhiệt cho các tòa nhà đô thị đồng thời giảm lượng nước mưa chảy tràn khi mưa lớn."
+  },
+  "rotate": {
+    "patterns": ["rotate around/on sth", "rotate sth (clockwise/counterclockwise)"],
+    "collocations": ["rotate on an axis", "rotate crops", "rotate rapidly", "rotate shifts"],
+    "syn": ["spin", "revolve", "turn"],
+    "example_en": "Wind turbine blades rotate smoothly to convert kinetic energy from moving air into clean electricity.",
+    "example_vi": "Các cánh tuabin gió xoay tròn nhịp nhàng để chuyển hóa động năng từ luồng không khí chuyển động thành nguồn điện sạch."
+  },
+  "rounded": {
+    "patterns": ["rounded + noun", "have rounded edges/corners"],
+    "collocations": ["rounded edges", "rounded corners", "rounded pebbles", "rounded shape"],
+    "syn": ["curved", "smooth", "spherical"],
+    "ant": ["angular", "sharp"],
+    "example_en": "Centuries of flowing river water gradually wore the rough stones down into smooth, rounded pebbles.",
+    "example_vi": "Hàng thế kỷ dòng nước sông chảy xiết đã dần mài mòn những tảng đá thô ráp thành những viên sỏi nhẵn nhụi, bo tròn."
+  },
+  "routine#2": {
+    "patterns": ["routine + noun", "as a routine matter"],
+    "collocations": ["routine check-up", "routine maintenance", "routine inspection", "routine procedure"],
+    "syn": ["regular", "standard", "ordinary"],
+    "ant": ["unusual", "extraordinary"],
+    "example_en": "Routine maintenance of bridges and railway tracks is essential to prevent costly structural failures.",
+    "example_vi": "Việc bảo trì thường lệ các cây cầu và đường ray xe lửa là thiết yếu để ngăn ngừa những sự cố kết cấu tốn kém."
+  },
+  "rubber": {
+    "patterns": ["made of rubber", "natural/synthetic rubber"],
+    "collocations": ["natural rubber", "synthetic rubber", "rubber sole", "rubber plantation"],
+    "example_en": "Because natural rubber is both waterproof and elastic, it remains indispensable for manufacturing vehicle tyres.",
+    "example_vi": "Bởi vì cao su tự nhiên vừa chống thấm nước vừa có tính đàn hồi, nó vẫn không thể thiếu trong việc sản xuất lốp xe."
+  },
+  "ruler": {
+    "patterns": ["absolute/ancient ruler", "under the rule of a ruler"],
+    "collocations": ["ancient ruler", "absolute ruler", "foreign ruler", "hereditary ruler"],
+    "syn": ["monarch", "sovereign", "leader"],
+    "ant": ["subject", "citizen"],
+    "breakdown": "rule (cai trị) + -er (người)",
+    "example_en": "Ancient rulers often commissioned monumental temples to display their wealth and consolidate political authority.",
+    "example_vi": "Các vị quân vương thời cổ đại thường cho xây dựng những ngôi đền đồ sộ để phô trương sự giàu có và củng cố quyền lực chính trị."
+  },
+  "sacrifice": {
+    "patterns": ["sacrifice sth (for sb/sth)", "sacrifice quality for speed"],
+    "collocations": ["sacrifice quality", "sacrifice personal time", "sacrifice comfort", "sacrifice long-term gains"],
+    "syn": ["forfeit", "give up", "forego"],
+    "ant": ["preserve", "retain"],
+    "example_en": "Manufacturers must be careful not to sacrifice product safety in pursuit of lower production costs.",
+    "example_vi": "Các nhà sản xuất phải cẩn trọng không hy sinh độ an toàn của sản phẩm chỉ để theo đuổi chi phí sản xuất thấp hơn."
+  },
+  "safeguard": {
+    "patterns": ["safeguard sb/sth (from/against sth)"],
+    "collocations": ["safeguard privacy", "safeguard biodiversity", "safeguard public health", "safeguard cultural heritage"],
+    "syn": ["protect", "preserve", "shield"],
+    "ant": ["endanger", "jeopardise"],
+    "breakdown": "safe (an toàn) + guard (bảo vệ)",
+    "example_en": "Stricter data protection laws are urgently needed to safeguard citizens' personal information against cybercrime.",
+    "example_vi": "Các đạo luật bảo vệ dữ liệu nghiêm ngặt hơn đang rất cấp thiết để bảo vệ thông tin cá nhân của công dân khỏi tội phạm mạng."
+  },
+  "sail": {
+    "patterns": ["sail across/around/to + place", "set sail (for sth)"],
+    "collocations": ["sail across the ocean", "sail solo", "set sail", "sail a yacht"],
+    "syn": ["voyage", "navigate", "cruise"],
+    "example_en": "Early Polynesian navigators sailed thousands of kilometres across the Pacific using stars and ocean swells.",
+    "example_vi": "Những nhà hàng hải Polynesia thời kỳ đầu đã căng buồm vượt hàng nghìn ki-lô-mét qua Thái Bình Dương nhờ vào các vì sao và sóng biển."
+  },
+  "sandstone": {
+    "patterns": ["carved from/out of sandstone", "sandstone + noun"],
+    "collocations": ["sandstone cliffs", "sandstone formations", "sandstone building", "red sandstone"],
+    "breakdown": "sand (cát) + stone (đá)",
+    "example_en": "Many of the city's nineteenth-century landmarks were constructed using locally quarried golden sandstone.",
+    "example_vi": "Nhiều công trình biểu tượng thế kỷ XIX của thành phố được xây dựng bằng đá sa thạch màu vàng khai thác tại địa phương."
+  },
+  "scanner": {
+    "patterns": ["pass through a scanner", "use a scanner to + verb"],
+    "collocations": ["security scanner", "barcode scanner", "brain scanner", "document scanner"],
+    "breakdown": "scan (quét) + -er (thiết bị)",
+    "example_en": "Modern medical scanners allow doctors to detect internal injuries accurately without invasive surgery.",
+    "example_vi": "Các máy quét y tế hiện đại cho phép bác sĩ phát hiện chính xác những tổn thương bên trong mà không cần phẫu thuật xâm lấn."
+  },
+  "sceptic": {
+    "patterns": ["convince/silence sceptics", "climate/economic sceptic"],
+    "collocations": ["climate sceptic", "vocal sceptic", "convince the sceptics", "remain a sceptic"],
+    "syn": ["doubter", "cynic", "critic"],
+    "ant": ["believer", "advocate"],
+    "example_en": "Even the most vocal sceptics were convinced once the clinical trial published its peer-reviewed results.",
+    "example_vi": "Ngay cả những người hoài nghi lên tiếng mạnh mẽ nhất cũng bị thuyết phục khi thử nghiệm lâm sàng công bố kết quả được bình duyệt."
+  },
+  "sceptical": {
+    "patterns": ["be sceptical about/of sth", "remain deeply sceptical"],
+    "collocations": ["deeply sceptical", "sceptical attitude", "sceptical about claims", "remain sceptical"],
+    "syn": ["doubtful", "dubious", "cynical"],
+    "ant": ["convinced", "trusting"],
+    "breakdown": "sceptic (người hoài nghi) + -al (tính từ)",
+    "example_en": "Consumers are increasingly sceptical about companies that make vague environmental claims without independent verification.",
+    "example_vi": "Người tiêu dùng ngày càng hoài nghi về các công ty đưa ra những tuyên bố mơ hồ về môi trường mà không có sự xác minh độc lập."
+  },
+  "scepticism": {
+    "patterns": ["greet/meet sth with scepticism", "widespread/growing scepticism about sth"],
+    "collocations": ["public scepticism", "healthy scepticism", "widespread scepticism", "view with scepticism"],
+    "syn": ["doubt", "disbelief", "suspicion"],
+    "ant": ["belief", "confidence"],
+    "breakdown": "sceptic (hoài nghi) + -ism (chủ nghĩa, thái độ)",
+    "example_en": "Initial proposals for driverless public buses were met with considerable scepticism from local residents.",
+    "example_vi": "Những đề xuất ban đầu về xe buýt công cộng không người lái đã vấp phải sự hoài nghi đáng kể từ cư dân địa phương."
+  },
+  "seafood": {
+    "patterns": ["fresh/sustainable seafood", "seafood + noun"],
+    "collocations": ["sustainable seafood", "fresh seafood", "seafood industry", "seafood allergy"],
+    "breakdown": "sea (biển) + food (thực phẩm)",
+    "example_en": "Overfishing threatens both marine biodiversity and the global supply of affordable, sustainable seafood.",
+    "example_vi": "Việc đánh bắt cá quá mức đe dọa cả đa dạng sinh học biển lẫn nguồn cung hải sản bền vững, giá cả phải chăng trên toàn cầu."
+  },
+  "seaweed": {
+    "patterns": ["harvest/cultivate seaweed", "seaweed + noun"],
+    "collocations": ["edible seaweed", "seaweed farming", "dried seaweed", "seaweed extract"],
+    "breakdown": "sea (biển) + weed (cỏ dại, thực vật)",
+    "example_en": "Researchers are investigating seaweed farming as a low-carbon alternative for producing biodegradable packaging.",
+    "example_vi": "Các nhà nghiên cứu đang khảo sát việc nuôi trồng rong biển như một giải pháp ít carbon để sản xuất bao bì phân hủy sinh học."
+  },
+  "secrete": {
+    "patterns": ["secrete sth (into sth)"],
+    "collocations": ["secrete hormones", "secrete enzymes", "secrete mucus", "secrete a substance"],
+    "syn": ["release", "emit", "excrete"],
+    "ant": ["absorb", "retain"],
+    "example_en": "When the human body experiences acute stress, the adrenal glands rapidly secrete adrenaline into the bloodstream.",
+    "example_vi": "Khi cơ thể con người trải qua căng thẳng cấp tính, tuyến thượng thận nhanh chóng tiết ra adrenaline vào máu."
+  },
+  "seize": {
+    "patterns": ["seize an opportunity/chance", "seize on/upon sth"],
+    "collocations": ["seize the opportunity", "seize the initiative", "seize on an idea", "seize the moment"],
+    "syn": ["grasp", "grab", "capitalise on"],
+    "ant": ["miss", "squander"],
+    "example_en": "Forward-thinking entrepreneurs quickly seized on the shift toward remote work to launch collaborative software.",
+    "example_vi": "Các doanh nhân có tầm nhìn xa đã nhanh chóng nắm bắt xu hướng làm việc từ xa để ra mắt các phần mềm cộng tác."
+  },
+  "serious#2": {
+    "patterns": ["be serious about sth/doing sth", "serious + noun"],
+    "collocations": ["serious commitment", "serious researcher", "take sth seriously", "serious candidate"],
+    "syn": ["earnest", "sincere", "dedicated"],
+    "ant": ["casual", "frivolous"],
+    "example_en": "If governments are truly serious about cutting carbon emissions, they must invest heavily in public transit.",
+    "example_vi": "Nếu các chính phủ thực sự nghiêm túc về việc cắt giảm khí thải carbon, họ phải đầu tư mạnh vào giao thông công cộng."
+  },
+  "seriously": {
+    "patterns": ["seriously + verb/adj", "be seriously affected/damaged/injured"],
+    "collocations": ["seriously damaged", "seriously affected", "seriously undermine", "seriously consider"],
+    "syn": ["severely", "gravely", "critically"],
+    "ant": ["slightly", "mildly"],
+    "breakdown": "serious (nghiêm trọng) + -ly (trạng từ)",
+    "example_en": "Prolonged drought has seriously undermined agricultural productivity across several southern provinces.",
+    "example_vi": "Hạn hán kéo dài đã làm suy yếu nghiêm trọng năng suất nông nghiệp trên khắp nhiều tỉnh phía nam."
+  },
+  "setback": {
+    "patterns": ["suffer/face/experience a setback", "overcome a setback"],
+    "collocations": ["major setback", "temporary setback", "financial setback", "suffer a setback"],
+    "syn": ["obstacle", "hindrance", "reversal"],
+    "ant": ["breakthrough", "advance"],
+    "breakdown": "set (đặt) + back (lùi lại)",
+    "example_en": "Despite experiencing a major financial setback in its first year, the clinic eventually became self-sustaining.",
+    "example_vi": "Mặc dù gặp phải một trở ngại tài chính lớn trong năm đầu tiên, phòng khám cuối cùng cũng tự chủ được nguồn lực."
+  },
+  "severity": {
+    "patterns": ["the severity of sth", "vary in severity"],
+    "collocations": ["severity of symptoms", "severity of climate change", "extreme severity", "assess the severity"],
+    "syn": ["intensity", "seriousness", "harshness"],
+    "ant": ["mildness", "leniency"],
+    "breakdown": "severe (nghiêm trọng, khắc nghiệt) + -ity (danh từ)",
+    "example_en": "Early diagnosis can significantly reduce the severity of chronic respiratory illnesses in older adults.",
+    "example_vi": "Chẩn đoán sớm có thể làm giảm đáng kể mức độ nghiêm trọng của các bệnh hô hấp mãn tính ở người lớn tuổi."
+  },
+  "sew": {
+    "patterns": ["sew sth (by hand/machine)", "sew sth together/onto sth"],
+    "collocations": ["sew by hand", "sew garments", "sew a button", "sewing machine"],
+    "syn": ["stitch", "mend", "tailor"],
+    "example_en": "Before industrial textile factories emerged, most families had to sew and repair their own clothing by hand.",
+    "example_vi": "Trước khi các nhà máy dệt công nghiệp xuất hiện, hầu hết các gia đình đều phải tự khâu và sửa quần áo bằng tay."
+  },
+  "sharply": {
+    "patterns": ["rise/fall/drop/decline sharply", "contrast sharply with sth"],
+    "collocations": ["rise sharply", "decline sharply", "contrast sharply", "divided sharply"],
+    "syn": ["dramatically", "steeply", "abruptly"],
+    "ant": ["gradually", "slightly"],
+    "breakdown": "sharp (mạnh, sắc) + -ly (trạng từ)",
+    "example_en": "Between 2015 and 2020, sales of electric vehicles rose sharply across Western Europe.",
+    "example_vi": "Từ năm 2015 đến năm 2020, doanh số bán xe điện đã tăng mạnh mẽ trên khắp khu vực Tây Âu."
+  },
+  "shell": {
+    "patterns": ["hard/protective shell", "collect shells"],
+    "collocations": ["snail shell", "seashell", "protective shell", "turtle shell"],
+    "example_en": "Ocean acidification makes it harder for marine molluscs to form and maintain their protective calcium shells.",
+    "example_vi": "Quá trình axit hóa đại dương khiến các loài động vật thân mềm dưới biển khó hình thành và duy trì lớp vỏ canxi bảo vệ hơn."
+  },
+  "shelter#2": {
+    "patterns": ["shelter (sb/sth) from sth", "shelter under/behind sth"],
+    "collocations": ["shelter from the storm", "shelter from the wind", "shelter wildlife", "shelter the homeless"],
+    "syn": ["protect", "shield", "harbour"],
+    "ant": ["expose"],
+    "example_en": "Rows of tall cypress trees were planted around the orchard to shelter delicate blossoms from coastal winds.",
+    "example_vi": "Những hàng cây bách cao đã được trồng quanh vườn cây ăn quả để che chắn những bông hoa mỏng manh khỏi gió biển."
+  },
+  "shiny": {
+    "patterns": ["shiny + noun", "look/appear shiny"],
+    "collocations": ["shiny surface", "shiny metal", "shiny coat", "shiny new"],
+    "syn": ["glossy", "polished", "gleaming"],
+    "ant": ["dull", "matte"],
+    "breakdown": "shine (tỏa sáng) + -y (tính từ)",
+    "example_en": "Certain desert beetles have shiny outer wings that reflect intense sunlight to prevent overheating.",
+    "example_vi": "Một số loài bọ cánh cứng sa mạc có đôi cánh ngoài sáng bóng giúp phản chiếu ánh nắng gay gắt để tránh bị quá nhiệt."
+  },
+  "shy": {
+    "patterns": ["be shy about doing sth", "be shy with/around sb"],
+    "collocations": ["naturally shy", "shy child", "shy away from", "painfully shy"],
+    "syn": ["timid", "reserved", "bashful"],
+    "ant": ["confident", "outgoing"],
+    "example_en": "Small-group discussions can encourage shy students to share their ideas more comfortably in class.",
+    "example_vi": "Các buổi thảo luận nhóm nhỏ có thể khuyến khích những học sinh nhút nhát chia sẻ ý tưởng thoải mái hơn trong lớp."
+  },
+  "sibling": {
+    "patterns": ["older/younger sibling", "sibling + noun"],
+    "collocations": ["sibling rivalry", "older sibling", "younger sibling", "sibling bond"],
+    "syn": ["brother or sister"],
+    "example_en": "Psychologists found that children who grow up with older siblings often develop negotiation skills earlier.",
+    "example_vi": "Các nhà tâm lý học phát hiện rằng trẻ em lớn lên cùng anh chị ruột thường phát triển kỹ năng thương lượng sớm hơn."
+  },
+  "signify": {
+    "patterns": ["signify sth", "signify that + clause"],
+    "collocations": ["signify a shift", "signify status", "signify approval", "signify the beginning of"],
+    "syn": ["indicate", "denote", "represent"],
+    "breakdown": "sign (dấu hiệu) + -ify (làm cho, biểu thị)",
+    "example_en": "In many traditional societies, specific colours and patterns in woven textiles signify social status.",
+    "example_vi": "Trong nhiều xã hội truyền thống, những màu sắc và hoa văn cụ thể trên vải dệt biểu thị địa vị xã hội."
+  },
+  "silence": {
+    "patterns": ["in silence", "break/maintain silence"],
+    "collocations": ["complete silence", "awkward silence", "break the silence", "moment of silence"],
+    "syn": ["quietness", "stillness", "hush"],
+    "ant": ["noise", "clamour"],
+    "example_en": "The reading room is designated as a quiet zone where visitors are asked to study in complete silence.",
+    "example_vi": "Phòng đọc được quy định là khu vực yên tĩnh, nơi khách đến được yêu cầu học tập trong sự im lặng hoàn toàn."
+  },
+  "simulate": {
+    "patterns": ["simulate sth", "computer-simulated"],
+    "collocations": ["simulate real-world conditions", "simulate flight", "simulate natural habitats", "simulate an environment"],
+    "syn": ["replicate", "imitate", "model"],
+    "example_en": "Astronauts train in underwater tanks designed to simulate the weightless conditions of outer space.",
+    "example_vi": "Các phi hành gia tập luyện trong những bể nước dưới mặt đất được thiết kế để mô phỏng điều kiện không trọng lực ngoài không gian."
+  },
+  "simultaneous": {
+    "patterns": ["simultaneous + noun", "be simultaneous with sth"],
+    "collocations": ["simultaneous translation", "simultaneous occurrence", "simultaneous growth", "simultaneous release"],
+    "syn": ["concurrent", "coinciding", "synchronous"],
+    "ant": ["sequential", "consecutive"],
+    "example_en": "International conferences rely on skilled interpreters to provide accurate simultaneous translation in multiple languages.",
+    "example_vi": "Các hội nghị quốc tế dựa vào những phiên dịch viên lành nghề để cung cấp dịch vụ phiên dịch đồng thời chính xác bằng nhiều ngôn ngữ."
+  },
+  "sink#2": {
+    "patterns": ["in/at the sink", "kitchen/bathroom sink"],
+    "collocations": ["kitchen sink", "bathroom sink", "blocked sink", "stainless steel sink"],
+    "syn": ["basin", "washbasin"],
+    "example_en": "Installing low-flow taps on kitchen and bathroom sinks is a simple way to conserve household water.",
+    "example_vi": "Lắp đặt vòi nước lưu lượng thấp tại bồn rửa bếp và phòng tắm là một cách đơn giản để tiết kiệm nước sinh hoạt."
+  },
+  "sledge": {
+    "patterns": ["pull/ride a sledge", "dog sledge"],
+    "collocations": ["dog sledge", "wooden sledge", "heavy sledge", "sledge expedition"],
+    "syn": ["sled", "sleigh"],
+    "example_en": "Early polar explorers relied on dog sledges to transport food and scientific equipment across frozen terrain.",
+    "example_vi": "Những nhà thám hiểm vùng cực thời kỳ đầu đã dựa vào xe trượt tuyết chó kéo để vận chuyển lương thực và thiết bị khoa học qua địa hình băng giá."
+  },
+  "slippery": {
+    "patterns": ["slippery + noun", "become slippery when wet"],
+    "collocations": ["slippery surface", "slippery road", "slippery slope", "dangerously slippery"],
+    "syn": ["slick", "icy", "greasy"],
+    "ant": ["grippy", "rough"],
+    "breakdown": "slip (trượt) + -ery (tính từ)",
+    "example_en": "Warning signs were placed along the harbour walkway because wet cobblestones become dangerously slippery after rain.",
+    "example_vi": "Các biển cảnh báo đã được đặt dọc lối đi bến cảng vì đá cuội ướt trở nên trơn trượt nguy hiểm sau cơn mưa."
+  },
+  "slum": {
+    "patterns": ["live in a slum", "urban/inner-city slum"],
+    "collocations": ["urban slum", "slum clearance", "slum dwellers", "overcrowded slum"],
+    "syn": ["shanty town", "ghetto"],
+    "example_en": "Rapid rural-to-urban migration without adequate housing planning often leads to the expansion of overcrowded slums.",
+    "example_vi": "Sự di cư nhanh chóng từ nông thôn ra thành thị mà thiếu quy hoạch nhà ở phù hợp thường dẫn đến sự mở rộng của các khu ổ chuột đông đúc."
+  },
+  "smash": {
+    "patterns": ["smash sth (into pieces)", "smash into sth"],
+    "collocations": ["smash a window", "smash a record", "smash into pieces", "smash through a barrier"],
+    "syn": ["shatter", "crush", "break"],
+    "ant": ["mend", "repair"],
+    "example_en": "Violent storm waves smashed against the harbour wall, destroying several moored fishing boats.",
+    "example_vi": "Những con sóng bão dữ dội đã đập mạnh vào bức tường cảng, phá hủy nhiều tàu đánh cá đang neo đậu."
+  }
+}

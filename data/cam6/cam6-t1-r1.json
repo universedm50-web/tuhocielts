@@ -269,7 +269,7 @@
       "word": "underpin",
       "ipa": "/ˌʌndəˈpɪn/",
       "pos": "v",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Science & Space",
         "Business & Economy"
@@ -482,7 +482,7 @@
       "word": "nutritional",
       "ipa": "/njuːˈtrɪʃənəl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Agriculture & Food"
@@ -958,7 +958,7 @@
       "word": "tweak",
       "ipa": "/twiːk/",
       "pos": "v",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Technology & Innovation",
         "Travel, Leisure & Sports"
@@ -1197,7 +1197,7 @@
       "word": "analyse",
       "ipa": "/ˈænəlaɪz/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -1551,7 +1551,7 @@
       "word": "sensor",
       "ipa": "/ˈsensə/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Science & Space"
@@ -1607,7 +1607,7 @@
       "word": "impact",
       "ipa": "/ˈɪmpækt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Society & Demographics"
@@ -2056,7 +2056,7 @@
       "word": "fix",
       "ipa": "/fɪks/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation"
       ],
@@ -2097,7 +2097,7 @@
       "word": "reference",
       "ipa": "/ˈrefərəns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -2139,7 +2139,7 @@
       "word": "expertise",
       "ipa": "/ˌekspɜːˈtiːz/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Science & Space"
@@ -2257,7 +2257,7 @@
       "word": "reproduce",
       "ipa": "/ˌriːprəˈdjuːs/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Science & Space"
@@ -2406,7 +2406,7 @@
       "word": "requirement",
       "ipa": "/rɪˈkwaɪəmənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Travel, Leisure & Sports"
@@ -2423,7 +2423,7 @@
       "word": "calculate",
       "ipa": "/ˈkælkjəleɪt/",
       "pos": "v",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space"
       ],
@@ -2473,7 +2473,7 @@
       "word": "exclusively",
       "ipa": "/ɪkˈskluːsɪvli/",
       "pos": "adv",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Society & Demographics"
@@ -2491,6 +2491,1443 @@
       ],
       "found_in": "question",
       "context": "are currently exclusively used by Australians"
+    },
+    {
+      "word": "ability",
+      "ipa": "/əˈbɪl.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "khả năng, năng lực",
+      "word_family": [
+        "able (adj.)",
+        "unable (adj.)",
+        "ably (adv.)",
+        "inability (n.)",
+        "disability (n.)",
+        "disable (v.)",
+        "disabled (adj.)",
+        "enable (v.)",
+        "enablement (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…heart rate, sweating, heat production or any other factor that might have an impact on an athlete's ability to run."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "He points out the data on the swimmers in second and third place, which shows that the one who finished third actually swam faster."
+    },
+    {
+      "word": "advice",
+      "ipa": "/ədˈvaɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Work & Career"
+      ],
+      "meaning_vi": "lời khuyên",
+      "word_family": [
+        "advise (v.)",
+        "advisable (adj.)",
+        "inadvisable (adj.)",
+        "advisability (n.)",
+        "inadvisability (n.)",
+        "advised (adj.)",
+        "unadvised (adj.)",
+        "ill-advised (adj.)",
+        "advisedly (adv.)",
+        "adviser (n.)",
+        "advisor (n.)",
+        "advisory (adj.)",
+        "advisory (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Both provide intensive coaching, training facilities and nutritional advice."
+    },
+    {
+      "word": "average",
+      "ipa": "/ˈævərɪdʒ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Business & Economy",
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Science & Space",
+        "History & Archaeology",
+        "Education & Learning",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trung bình, bình thường",
+      "word_family": [
+        "average (n.)",
+        "average (v.)",
+        "averagely (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…mer's performance into factors that can be analysed individually - stroke length, stroke frequency, average duration of each stroke, velocity, start, lap and finish times, and so on."
+    },
+    {
+      "word": "certain",
+      "ipa": "/ˈsɜː.tən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Business & Economy",
+        "Media & Communication",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "nhất định, nào đó",
+      "word_family": [
+        "certainly (adv.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If IgA levels suddenly fall below a certain level, training is eased or dropped altogether."
+    },
+    {
+      "word": "cloth",
+      "ipa": "/klɒθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "vải vóc",
+      "word_family": [
+        "clothe (v.)",
+        "clothed (adj.)",
+        "clothes (n.)",
+        "clothing (n.)",
+        "unclothed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…hnology in Melbourne, they are developing unobtrusive sensors that will be embedded in an athlete's clothes or running shoes to monitor heart rate, sweating, heat production or any other factor that might have an impact on an athlete's ability to run…"
+    },
+    {
+      "word": "coach",
+      "ipa": "/kəʊtʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "xe khách đường dài",
+      "word_family": [
+        "coach (v.)",
+        "coaching (n.)",
+        "coachload (n.)"
+      ],
+      "found_in": "passage",
+      "context": "At the Australian Institute of Sport (AIS), hundreds of youngsters and pros live and train under the eyes of coaches."
+    },
+    {
+      "word": "collect",
+      "ipa": "/kəˈlekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Business & Economy",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "thu thập",
+      "word_family": [
+        "collectable (adj.)",
+        "collectable (n.)",
+        "collected (adj.)",
+        "collectible (adj.)",
+        "collectible (n.)",
+        "collection (n.)",
+        "collective (adj.)",
+        "collective (n.)",
+        "collectively (adv.)",
+        "collectivism (n.)",
+        "collectivist (adj.)",
+        "collectivist (n.)",
+        "collector (n.)",
+        "uncollected (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They are backed up by technicians who design instruments to collect data from athletes."
+    },
+    {
+      "word": "competition",
+      "ipa": "/ˌkɒm.pəˈtɪʃ.ən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Society & Demographics",
+        "Education & Learning",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự cạnh tranh",
+      "word_family": [
+        "compete (v.)",
+        "competing (adj.)",
+        "competitor (n.)",
+        "competitive (adj.)",
+        "competitively (adv.)",
+        "competitiveness (n.)",
+        "uncompetitive (adj.)",
+        "noncompetitive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Mason's contribution to sport also includes the development of the SWAN (SWimming ANalysis) system now used in Australian national competitions."
+    },
+    {
+      "word": "cough",
+      "ipa": "/kɒf/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "ho, khạc ra",
+      "word_family": [
+        "cough (n.)",
+        "coughing (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Fricker gives the example of athletes who may be down with coughs and colds 11 or 12 times a year."
+    },
+    {
+      "word": "danger",
+      "ipa": "/ˈdeɪndʒə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự nguy hiểm, rủi ro",
+      "word_family": [
+        "dangerous (adj.)",
+        "dangerously (adv.)",
+        "endanger (v.)",
+        "endangered (adj.)",
+        "endangerment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Soon, IgA levels start rising again, and the danger passes."
+    },
+    {
+      "word": "data",
+      "ipa": "/ˈdeɪ.tə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space",
+        "Education & Learning",
+        "Health & Medicine",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "dữ liệu",
+      "word_family": [
+        "datum (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They are backed up by technicians who design instruments to collect data from athletes."
+    },
+    {
+      "word": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "thiết kế",
+      "word_family": [
+        "design (v.)",
+        "designed (adj.)",
+        "designer (n.)",
+        "designing (adj.)",
+        "redesign (n.)",
+        "redesign (v.)",
+        "redesigned (adj.)",
+        "well-designed (adj.)",
+        "undesigned (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They are backed up by technicians who design instruments to collect data from athletes."
+    },
+    {
+      "word": "development",
+      "ipa": "/dɪˈveləpmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "khu dự án xây dựng, sự phát triển",
+      "word_family": [
+        "develop (v.)",
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdevelopment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Mason's contribution to sport also includes the development of the SWAN (SWimming ANalysis) system now used in Australian national competitions."
+    },
+    {
+      "word": "digital",
+      "ipa": "/ˈdɪdʒ.ɪ.təl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Media & Communication"
+      ],
+      "meaning_vi": "kỹ thuật số",
+      "word_family": [
+        "digit (n.)",
+        "digitally (adv.)",
+        "digitize (v.)",
+        "digitise (v.)",
+        "digitization (n.)",
+        "digitisation (n.)",
+        "digitized (adj.)",
+        "digitalize (v.)",
+        "digitalization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It collects images from digital cameras running at 50 frames a second and breaks down each part of a swimmer's performance into factors that can be analysed individually - st…"
+    },
+    {
+      "word": "distance",
+      "ipa": "/ˈdɪs.təns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Science & Space",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "khoảng cách, quãng đường",
+      "word_family": [
+        "distance (v.)",
+        "distant (adj.)",
+        "distantly (adv.)",
+        "equidistant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Looking side-on, Mason measures the distance between strokes."
+    },
+    {
+      "word": "effect",
+      "ipa": "/ɪˈfekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Work & Career"
+      ],
+      "meaning_vi": "hiệu ứng, tác động, ấn tượng",
+      "word_family": [
+        "effect (v.)",
+        "effective (adj.)",
+        "ineffective (adj.)",
+        "effectively (adv.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The same has happened to the 'altitude tent', developed by AIS to replicate the effect of altitude training at sea level."
+    },
+    {
+      "word": "exact",
+      "ipa": "/ɪɡˈzækt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "chính xác",
+      "word_family": [
+        "exact (v.)",
+        "exactly (adv.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A lot of their work comes down to measurement - everything from the exact angle of a swimmer's dive to the second-by-second power output of a cyclist."
+    },
+    {
+      "word": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Media & Communication",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "yêu cầu, mong đợi",
+      "word_family": [
+        "expectation (n.)",
+        "expectancy (n.)",
+        "expectant (adj.)",
+        "expectantly (adv.)",
+        "expected (adj.)",
+        "expectedly (adv.)",
+        "unexpected (adj.)",
+        "unexpectedly (adv.)",
+        "unexpectedness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Well before a championship, sports scientists and coaches start to prepare the athlete by developing a 'competition model', based on what they expect will be the winning times."
+    },
+    {
+      "word": "extra",
+      "ipa": "/ˈek.strə/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm, phụ trội",
+      "word_family": [
+        "extra (n.)",
+        "extra (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The focus is on individuals, tweaking performances to squeeze an extra hundredth of a second here, an extra millimetre there."
+    },
+    {
+      "word": "focus",
+      "ipa": "/ˈfəʊ.kəs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "History & Archaeology",
+        "Media & Communication",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "tập trung vào",
+      "word_family": [
+        "focus (n.)",
+        "focal (adj.)",
+        "focused (adj.)",
+        "unfocused (adj.)",
+        "refocus (v.)"
+      ],
+      "found_in": "passage",
+      "context": "They all focus on one aim: winning."
+    },
+    {
+      "word": "image",
+      "ipa": "/ˈɪmɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "hình ảnh thương hiệu, diện mạo",
+      "word_family": [
+        "image (v.)",
+        "imagery (n.)",
+        "imaging (n.)",
+        "imagine (v.)",
+        "imagination (n.)",
+        "imaginative (adj.)",
+        "unimaginative (adj.)",
+        "imaginatively (adv.)",
+        "imaginary (adj.)",
+        "imaginable (adj.)",
+        "unimaginable (adj.)",
+        "unimaginably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It collects images from digital cameras running at 50 frames a second and breaks down each part of a swimmer's performance into factors that can be analysed indiv…"
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "both",
+      "context": "\"We can't waste our time looking at ethereal scientific questions that don't help the coach work with an athlete and improve performance,\" says Peter Fricker; chief of science at AIS."
+    },
+    {
+      "word": "include",
+      "ipa": "/ɪnˈkluːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "bao gồm, tính cả",
+      "word_family": [
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Mason's contribution to sport also includes the development of the SWAN (SWimming ANalysis) system now used in Australian national competitions."
+    },
+    {
+      "word": "introduce",
+      "ipa": "/ˌɪntrəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Business & Economy",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Law, Crime & Governance",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du nhập, đưa vào",
+      "word_family": [
+        "introduction (n.)",
+        "introductory (adj.)",
+        "reintroduce (v.)",
+        "reintroduction (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Since the tests were introduced, AIS athletes in all sports have been remarkably successful at staying healthy."
+    },
+    {
+      "word": "length",
+      "ipa": "/leŋθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Media & Communication",
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chiều dài, độ dài",
+      "word_family": [
+        "lengthen (v.)",
+        "lengthy (adj.)",
+        "lengthily (adv.)",
+        "lengthiness (n.)",
+        "lengthways (adv.)",
+        "lengthwise (adv.)",
+        "lengthwise (adj.)",
+        "long (adj.)",
+        "long (adv.)",
+        "longish (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…s down each part of a swimmer's performance into factors that can be analysed individually - stroke length, stroke frequency, average duration of each stroke, velocity, start, lap and finish times, and so on."
+    },
+    {
+      "word": "medicine",
+      "ipa": "/ˈmed.ɪ.sən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning"
+      ],
+      "meaning_vi": "ngành y, y học",
+      "word_family": [
+        "medical (adj.)",
+        "medical (n.)",
+        "medically (adv.)",
+        "medicinal (adj.)",
+        "medicinally (adv.)",
+        "medicate (v.)",
+        "medication (n.)",
+        "medicated (adj.)",
+        "medic (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A big part of the secret is an extensive and expensive network of sporting academies underpinned by science and medicine."
+    },
+    {
+      "word": "millimetre",
+      "ipa": "/ˈmɪlimiːtə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space"
+      ],
+      "meaning_vi": "mi-li-mét",
+      "word_family": [
+        "metre (n.)",
+        "metric (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The focus is on individuals, tweaking performances to squeeze an extra hundredth of a second here, an extra millimetre there."
+    },
+    {
+      "word": "nation",
+      "ipa": "/ˈneɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "quốc gia, dân tộc",
+      "word_family": [
+        "national (adj.)",
+        "national (n.)",
+        "nationally (adv.)",
+        "nationality (n.)",
+        "nationalism (n.)",
+        "nationalist (n.)",
+        "nationalist (adj.)",
+        "nationalistic (adj.)",
+        "nationalize (v.)",
+        "nationalization (n.)",
+        "nationwide (adj.)",
+        "nationwide (adv.)",
+        "international (adj.)",
+        "internationally (adv.)",
+        "multinational (adj.)",
+        "multinational (n.)"
+      ],
+      "found_in": "both",
+      "context": "Techniques like these have transformed Australia into arguably the world's most successful sporting nation."
+    },
+    {
+      "word": "national",
+      "ipa": "/ˈnæʃnəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "quốc gia, toàn quốc",
+      "word_family": [
+        "national (n.)",
+        "nation (n.)",
+        "nationally (adv.)",
+        "nationality (n.)",
+        "nationalism (n.)",
+        "nationalist (n.)",
+        "nationalist (adj.)",
+        "nationalistic (adj.)",
+        "nationalize (v.)",
+        "nationalization (n.)",
+        "nationwide (adj.)",
+        "nationwide (adv.)",
+        "international (adj.)",
+        "internationally (adv.)",
+        "multinational (adj.)",
+        "multinational (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Mason's contribution to sport also includes the development of the SWAN (SWimming ANalysis) system now used in Australian national competitions."
+    },
+    {
+      "word": "period",
+      "ipa": "/ˈpɪəriəd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "giai đoạn, khoảng thời gian",
+      "word_family": [
+        "periodic (adj.)",
+        "periodical (adj.)",
+        "periodical (n.)",
+        "periodically (adv.)",
+        "periodicity (n.)",
+        "aperiodic (adj.)",
+        "periodize (v.)",
+        "periodization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"A start of 'this' much, each free-swimming period has to be 'this' fast, with a certain stroke frequency and stroke length, with turns done in 'these' times.\" All the training is then geared to…"
+    },
+    {
+      "word": "prepare",
+      "ipa": "/prɪˈpeə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chuẩn bị, đào tạo sẵn sàng",
+      "word_family": [
+        "preparation (n.)",
+        "preparatory (adj.)",
+        "prepared (adj.)",
+        "unprepared (adj.)",
+        "preparedness (n.)",
+        "unpreparedness (n.)",
+        "prep (n.)",
+        "prep (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Well before a championship, sports scientists and coaches start to prepare the athlete by developing a 'competition model', based on what they expect will be the winning times."
+    },
+    {
+      "word": "production",
+      "ipa": "/prəˈdʌk.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự sản xuất, xuất bản",
+      "word_family": [
+        "produce (n./v.)",
+        "producer (n.)",
+        "product (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…hat will be embedded in an athlete's clothes or running shoes to monitor heart rate, sweating, heat production or any other factor that might have an impact on an athlete's ability to run."
+    },
+    {
+      "word": "programme",
+      "ipa": "/ˈprəʊ.ɡræm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Work & Career"
+      ],
+      "meaning_vi": "chương trình (truyền hình, phát thanh)",
+      "word_family": [
+        "programme (v.)",
+        "program (n./v.)",
+        "programmer (n.)",
+        "programming (n.)",
+        "programmable (adj.)",
+        "programmatic (adj.)",
+        "programmatically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Another body, the Australian Sports Commission (ASC), finances programmes of excellence in a total of 96 sports for thousands of sportsmen and women."
+    },
+    {
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cung cấp, bố trí sẵn",
+      "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Both provide intensive coaching, training facilities and nutritional advice."
+    },
+    {
+      "word": "research",
+      "ipa": "/rɪˈsɜːtʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Media & Communication",
+        "Health & Medicine",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nghiên cứu",
+      "word_family": [
+        "research (v.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The AIS employs more than 100 sports scientists and doctors, and collaborates with scores of others in universities and research centres."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It's the tiny, gradual improvements that add up to world-beating results."
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà khoa học",
+      "word_family": [
+        "science (n.)",
+        "scientific (adj.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The AIS employs more than 100 sports scientists and doctors, and collaborates with scores of others in universities and research centres."
+    },
+    {
+      "word": "sheet",
+      "ipa": "/ʃiːt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "tờ giấy, phiếu (bài tập)",
+      "word_family": [
+        "sheeting (n.)"
+      ],
+      "found_in": "both",
+      "context": "\"Take a look,\" says Mason, pulling out a sheet of data."
+    },
+    {
+      "word": "skill",
+      "ipa": "/skɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "kỹ năng, tay nghề",
+      "word_family": [
+        "skilled (adj.)",
+        "unskilled (adj.)",
+        "skilful (adj.)",
+        "skilfully (adv.)",
+        "skilfulness (n.)",
+        "unskilful (adj.)",
+        "skillful (adj.)",
+        "skillfully (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "AIS scientists work across a number of sports, applying skills learned in one - such as building muscle strength in golfers - to others, such as swimming and squash."
+    },
+    {
+      "word": "squash",
+      "ipa": "/skwɒʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "môn bóng quần",
+      "word_family": [
+        "squash (v.)",
+        "squashed (adj.)",
+        "squashy (adj.)",
+        "squashiness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "AIS scientists work across a number of sports, applying skills learned in one - such as building muscle strength in golfers - to others, such as swimming and squash."
+    },
+    {
+      "word": "successful",
+      "ipa": "/səkˈses.fəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thành công",
+      "word_family": [
+        "succeed (v.)",
+        "success (n.)",
+        "successfully (adv.)",
+        "unsuccessful (adj.)",
+        "unsuccessfully (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Since the tests were introduced, AIS athletes in all sports have been remarkably successful at staying healthy."
+    },
+    {
+      "word": "suddenly",
+      "ipa": "/ˈsʌdənli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đột ngột, bất ngờ",
+      "word_family": [
+        "sudden (adj.)",
+        "sudden (n.)",
+        "suddenness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If IgA levels suddenly fall below a certain level, training is eased or dropped altogether."
+    },
+    {
+      "word": "swimmer",
+      "ipa": "/ˈswɪm.ər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vận động viên bơi lội, người bơi",
+      "word_family": [
+        "swim (n./v.)",
+        "swimming (n.)",
+        "swimmingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "A lot of their work comes down to measurement - everything from the exact angle of a swimmer's dive to the second-by-second power output of a cyclist."
+    },
+    {
+      "word": "system",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hệ thống",
+      "word_family": [
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "To demonstrate how the system works, Bruce Mason at AIS shows off the prototype of a 3D analysis tool for studying swimmers."
+    },
+    {
+      "word": "tent",
+      "ipa": "/tent/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "lều, rạp bằng vải",
+      "word_family": [
+        "tented (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The same has happened to the 'altitude tent', developed by AIS to replicate the effect of altitude training at sea level."
+    },
+    {
+      "word": "tiny",
+      "ipa": "/ˈtaɪni/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Science & Space",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Education & Learning",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "nhỏ bé, chật hẹp",
+      "word_family": [
+        "tininess (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's the tiny, gradual improvements that add up to world-beating results."
+    },
+    {
+      "word": "tool",
+      "ipa": "/tuːl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Technology & Innovation",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "công cụ",
+      "word_family": [
+        "tool (v.)",
+        "tooling (n.)",
+        "retool (v.)"
+      ],
+      "found_in": "passage",
+      "context": "To demonstrate how the system works, Bruce Mason at AIS shows off the prototype of a 3D analysis tool for studying swimmers."
+    },
+    {
+      "word": "total",
+      "ipa": "/ˈtəʊtl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tổng cộng, toàn bộ",
+      "word_family": [
+        "total (n.)",
+        "total (v.)",
+        "totality (n.)",
+        "totally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Another body, the Australian Sports Commission (ASC), finances programmes of excellence in a total of 96 sports for thousands of sportsmen and women."
+    },
+    {
+      "word": "training",
+      "ipa": "/ˈtreɪ.nɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự đào tạo, huấn luyện",
+      "word_family": [
+        "train (v.)",
+        "trained (adj.)",
+        "untrained (adj.)",
+        "trainable (adj.)",
+        "trainee (n.)",
+        "trainer (n.)",
+        "retrain (v.)",
+        "retraining (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Both provide intensive coaching, training facilities and nutritional advice."
+    },
+    {
+      "word": "fully",
+      "ipa": "/ˈfʊl.i/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "hoàn toàn, đầy đủ",
+      "word_family": [
+        "full (adj.)",
+        "full (adv.)",
+        "fullness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When fully developed, this system will enable him to build a biomechanical profile for coaches to use to help budding swimmers."
+    },
+    {
+      "word": "hundredth",
+      "ipa": "/ˈhʌndrədθ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "một phần trăm",
+      "word_family": [
+        "hundred (n.)",
+        "hundred (adj.)",
+        "hundredth (adj.)",
+        "hundredfold (adj.)",
+        "hundredfold (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The focus is on individuals, tweaking performances to squeeze an extra hundredth of a second here, an extra millimetre there."
+    },
+    {
+      "word": "spit",
+      "ipa": "/spɪt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "tiếng phì hơi, sự khạc/bắn nước bọt",
+      "word_family": [
+        "spit (v.)",
+        "spittle (n.)",
+        "spitter (n.)"
+      ],
+      "found_in": "passage",
+      "context": "At the end of each race, SWAN spits out data on each swimmer."
+    },
+    {
+      "word": "sporting",
+      "ipa": "/ˈspɔːtɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "thuộc về thể thao",
+      "word_family": [
+        "sport (n.)",
+        "sport (v.)",
+        "sporty (adj.)",
+        "sportiness (n.)",
+        "sportsman (n.)",
+        "sportswoman (n.)",
+        "sportsperson (n.)",
+        "sportsmanship (n.)",
+        "unsporting (adj.)",
+        "unsportsmanlike (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "A big part of the secret is an extensive and expensive network of sporting academies underpinned by science and medicine."
+    },
+    {
+      "word": "sweating",
+      "ipa": "/ˈswet.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "sự đổ mồ hôi",
+      "word_family": [
+        "sweat (n./v.)",
+        "sweaty (adj.)",
+        "sweatiness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…usive sensors that will be embedded in an athlete's clothes or running shoes to monitor heart rate, sweating, heat production or any other factor that might have an impact on an athlete's ability to run."
+    },
+    {
+      "word": "arm",
+      "ipa": "/ɑːm/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trang bị (kiến thức, thông tin)",
+      "word_family": [
+        "arm (n.)",
+        "armed (adj.)",
+        "unarmed (adj.)",
+        "armoury (n.)",
+        "armory (n.)",
+        "armament (n.)",
+        "disarm (v.)",
+        "disarmament (n.)",
+        "rearm (v.)",
+        "rearmament (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A wire-frame model of a champion swimmer slices through the water , her arms moving in slow motion."
+    },
+    {
+      "word": "doctor",
+      "ipa": "/ˈdɒktə(r)/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "giả mạo, chỉnh sửa gian lận (số liệu, doanh số)",
+      "word_family": [
+        "doctor (n.)",
+        "doctoral (adj.)",
+        "doctorate (n.)",
+        "doctored (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The AIS employs more than 100 sports scientists and doctors, and collaborates with scores of others in universities and research centres."
     }
   ],
   "phrasal_verbs": [
@@ -2579,7 +4016,7 @@
     },
     {
       "phrase": "point out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Science & Space"
@@ -2718,5 +4155,6 @@
         "Technology & Innovation"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-7</strong></div><div><div><p>Reading Passage 1 has six paragraphs, A-F.</p><p>Which paragraph contains the following information?</p><p>Choose the correct letter, <strong>A-F</strong>, in boxes 1-7 on your answer sheet.</p><div><em><strong>NB</strong> You may use any letter more than once.</em></div></div><div><div><div><span><span>1</span></span><span><span>a</span><span> </span><span>reference</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>exchange</span><span> </span><span>of</span><span> </span><span>expertise</span><span> </span><span>between</span><span> </span><span>different</span><span> </span><span>sports</span><span><button type=\"button\"><span><span>1</span></span></button></span></span></div><div><span><span>2</span></span><span><span>an</span><span> </span><span>explanation</span><span> </span><span>of</span><span> </span><span>how</span><span> </span><span>visual</span><span> </span><span>imaging</span><span> </span><span>is</span><span> </span><span>employed</span><span> </span><span>in</span><span> </span><span>investigations</span><span><button type=\"button\"><span><span>2</span></span></button></span></span></div><div><span><span>3</span></span><span><span>a</span><span> </span><span>reason</span><span> </span><span>for</span><span> </span><span>narrowing</span><span> </span><span>the</span><span> </span><span>scope</span><span> </span><span>of</span><span> </span><span>research</span><span> </span><span>activity</span><span><button type=\"button\"><span><span>3</span></span></button></span></span></div><div><span><span>4</span></span><span><span>how</span><span> </span><span>some</span><span> </span><span>AIS</span><span> </span><span>ideas</span><span> </span><span>have</span><span> </span><span>been</span><span> </span><span>reproduced</span><span><button type=\"button\"><span><span>4</span></span></button></span></span></div><div><span><span>5</span></span><span><span>how</span><span> </span><span>obstacles</span><span> </span><span>to</span><span> </span><span>optimum</span><span> </span><span>achievement</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>investigated</span><span><button type=\"button\"><span><span>5</span></span></button></span></span></div><div><span><span>6</span></span><span><span>an</span><span> </span><span>overview</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>funded</span><span> </span><span>support</span><span> </span><span>of</span><span> </span><span>athletes</span><span><button type=\"button\"><span><span>6</span></span></button></span></span></div><div><span><span>7</span></span><span><span>how</span><span> </span><span>performance</span><span> </span><span>requirements</span><span> </span><span>are</span><span> </span><span>calculated</span><span> </span><span>before</span><span> </span><span>an</span><span> </span><span>event</span><span><button type=\"button\"><span><span>7</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 8-11</strong></div><div><div><p>Choose the correct letter, <strong>A-C</strong>, next to Questions 8-11.</p></div><div><div><div><span><span>Classify</span><span> </span><span>the</span><span> </span><span>following</span><span> </span><span>techniques</span><span> </span><span>according</span><span> </span><span>to</span><span> </span><span>whether</span><span> </span><span>the</span><span> </span><span>writer</span><span> </span><span>states</span><span> </span><span>they</span></span></div><ul><li><span>A.</span><span><span>are</span><span> </span><span>currently</span><span> </span><span>exclusively</span><span> </span><span>used</span><span> </span><span>by</span><span> </span><span>Australians</span></span></li><li><span>B.</span><span><span>will</span><span> </span><span>be</span><span> </span><span>used</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>future</span><span> </span><span>by</span><span> </span><span>Australians</span></span></li><li><span>C.</span><span><span>are</span><span> </span><span>currently</span><span> </span><span>used</span><span> </span><span>by</span><span> </span><span>both</span><span> </span><span>Australians</span><span> </span><span>and</span><span> </span><span>their</span><span> </span><span>rivals</span></span></li></ul></div><div><div><span><span>8</span></span><span><span>cameras</span><span><button type=\"button\"><span><span>8</span></span></button></span></span></div><div><span><span>9</span></span><span><span>sensors</span><span><button type=\"button\"><span><span>9</span></span></button></span></span></div><div><span><span>10</span></span><span><span>protein</span><span> </span><span>tests</span><span><button type=\"button\"><span><span>10</span></span></button></span></span></div><div><span><span>11</span></span><span><span>altitude</span><span> </span><span>tents</span><span><button type=\"button\"><span><span>11</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 12 and 13</strong></div><div><div><p>Answer the questions below.</p><p>Choose <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> from the passage for each answer.</p><p>Write your answers in boxes 12-13 on your answer sheet.</p></div><div><div><div><div><span><span>What</span><span> </span><span>is</span><span> </span><span>produced</span><span> </span><span>to</span><span> </span><span>help</span><span> </span><span>an</span><span> </span><span>athlete</span><span> </span><span>plan</span><span> </span><span>their</span><span> </span><span>performance</span><span> </span><span>in</span><span> </span><span>an</span><span> </span><span>event</span><span>?</span></span></div><div><span><span><span><span>12</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q12\"></span></span></div></div><div><div><span><span>By</span><span> </span><span>how</span><span> </span><span>much</span><span> </span><span>did</span><span> </span><span>some</span><span> </span><span>cyclists</span><span>' </span><span>performance</span><span> </span><span>improve</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>1996</span><span> </span><span>Olympic</span><span> </span><span>Games</span><span>?</span></span></div><div><span><span><span><span>13</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q13\"></span></span></div></div></div></div></div></div>"
 }

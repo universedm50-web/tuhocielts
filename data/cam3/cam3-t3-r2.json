@@ -295,7 +295,7 @@
       "word": "hut",
       "ipa": "/hʌt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -426,7 +426,7 @@
       "word": "scour",
       "ipa": "/ˈskaʊə(r)/",
       "pos": "v",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Environment & Nature",
         "Agriculture & Food"
@@ -1031,7 +1031,7 @@
       "word": "adaptation",
       "ipa": "/ˌædæpˈteɪʃn/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -1135,7 +1135,7 @@
       "word": "archaeological",
       "ipa": "/ˌɑːkiəˈlɒdʒɪkl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology"
       ],
@@ -1646,7 +1646,7 @@
       "word": "primitive",
       "ipa": "/ˈprɪmətɪv/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology",
         "Society & Demographics"
@@ -1667,7 +1667,7 @@
       "word": "ecological",
       "ipa": "/ˌiːkəˈlɒdʒɪkl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1832,7 +1832,7 @@
       "word": "ecologist",
       "ipa": "/iˈkɒlədʒɪst/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1945,7 +1945,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -2216,7 +2216,7 @@
       "word": "ironically",
       "ipa": "/aɪˈrɒnɪkli/",
       "pos": "adv",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Culture, Art & Language",
         "Society & Demographics"
@@ -2286,7 +2286,7 @@
       "word": "define",
       "ipa": "/dɪˈfaɪn/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Law, Crime & Governance"
       ],
@@ -3008,7 +3008,7 @@
       "word": "application",
       "ipa": "/ˌæplɪˈkeɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Law, Crime & Governance"
@@ -3030,7 +3030,7 @@
       "word": "insight",
       "ipa": "/ˈɪnsaɪt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "History & Archaeology"
@@ -3043,12 +3043,1421 @@
       ],
       "found_in": "question",
       "context": "The application of our new insights into the Amazonian past would..."
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The archaeological evidence shows that the natural history of Amazonia is to a surprising extent tied to the activities of its prehistoric inhabitants."
+    },
+    {
+      "word": "advanced",
+      "ipa": "/ədˈvɑːnst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "trình độ cao, nâng cao",
+      "word_family": [
+        "advance (n.)",
+        "advance (v.)",
+        "advancement (n.)",
+        "advancing (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "(Indeed, some contemporary tribes, including the Siriono, still live among the earthworks of earlier cultures.) Far from being evolutionarily retarded, prehistoric Amazonian people developed technologies and cultures that were advanced for their time."
+    },
+    {
+      "word": "appearance",
+      "ipa": "/əˈpɪərəns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "diện mạo, vẻ bề ngoài",
+      "word_family": [
+        "appear (v.)",
+        "disappear (v.)",
+        "disappearance (n.)",
+        "reappear (v.)",
+        "reappearance (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If the lives of Indians today seem \"primitive\", the appearance is not the result of some environmental adaptation or ecological barrier; rather it is a comparatively recent adaptation to centuries of economic and political pressure."
+    },
+    {
+      "word": "argue",
+      "ipa": "/ˈɑːɡjuː/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "lập luận, tranh luận",
+      "word_family": [
+        "argument (n.)",
+        "arguable (adj.)",
+        "arguably (adv.)",
+        "argumentative (adj.)",
+        "argumentatively (adv.)",
+        "unarguable (adj.)",
+        "unarguably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Investigators who argue otherwise have unwittingly projected the present onto the past."
+    },
+    {
+      "word": "arrival",
+      "ipa": "/əˈraɪ.vəl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sự đến nơi, ngày đến",
+      "word_family": [
+        "arrive (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…e with populations perhaps as large as 100,000 - thrived there for more than 1,000 years before the arrival of Europeans."
+    },
+    {
+      "word": "arrow",
+      "ipa": "/ˈærəʊ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "mũi tên chỉ đường",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Other than bows, arrows and crude digging sticks, the only tools the Siriono seemed to possess were \"two machetes worn to the size of pocket-knives\"."
+    },
+    {
+      "word": "band",
+      "ipa": "/bænd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "ban nhạc",
+      "word_family": [
+        "band (v.)",
+        "banded (adj.)",
+        "banding (n.)",
+        "disband (v.)",
+        "disbandment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In 1942 Allan R Holmberg, a doctoral student in anthropology from Yale University, USA, ventured deep into the jungle of Bolivian Amazonia and searched out an isolated band of Siriono Indians."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If the lives of Indians today seem \"primitive\", the appearance is not the result of some environmental adaptation or ecological barrier; rather it is a comparatively recent adaptation to centuries of economic and political pressure."
+    },
+    {
+      "word": "challenge",
+      "ipa": "/ˈtʃæl.ɪndʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Agriculture & Food",
+        "Business & Economy",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Science & Space",
+        "Work & Career",
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "thử thách, thách thức",
+      "word_family": [
+        "challenge (v.)",
+        "challenger (n.)",
+        "challenging (adj.)",
+        "challengingly (adv.)",
+        "unchallenged (adj.)",
+        "unchallenging (adj.)",
+        "challenged (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The challenge is especially difficult in Amazonia."
+    },
+    {
+      "word": "culture",
+      "ipa": "/ˈkʌltʃə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "văn hóa",
+      "word_family": [
+        "culture (v.)",
+        "cultural (adj.)",
+        "culturally (adv.)",
+        "cultured (adj.)",
+        "uncultured (adj.)",
+        "multicultural (adj.)",
+        "multiculturalism (n.)",
+        "intercultural (adj.)",
+        "subculture (n.)",
+        "subcultural (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Archaeological traces of far more elaborate cultures have been dismissed as the ruins of invaders from outside the region, abandoned to decay in the uncompromising tropical environment."
+    },
+    {
+      "word": "destroy",
+      "ipa": "/dɪˈstrɔɪ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "phá hủy, tàn phá",
+      "word_family": [
+        "destroyer (n.)",
+        "destruction (n.)",
+        "destructive (adj.)",
+        "destructively (adv.)",
+        "destructiveness (n.)",
+        "indestructible (adj.)",
+        "indestructibility (n.)"
+      ],
+      "found_in": "both",
+      "context": "In June 1992 political and environmental leaders from across the world met in Rio de Janeiro to discuss how developing countries can advance their economies without destroying their natural resources."
+    },
+    {
+      "word": "development",
+      "ipa": "/dɪˈveləpmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "khu dự án xây dựng, sự phát triển",
+      "word_family": [
+        "develop (v.)",
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdevelopment (n.)"
+      ],
+      "found_in": "both",
+      "context": "Because the tropical forest has been depicted as ecologically unfit for large-scale human occupation, some environmentalists have opposed development of any kind."
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thảo luận, bàn bạc",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In June 1992 political and environmental leaders from across the world met in Rio de Janeiro to discuss how developing countries can advance their economies without destroying their natural resources."
+    },
+    {
+      "word": "economic",
+      "ipa": "/ˌekəˈnɒmɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thuộc về kinh tế",
+      "word_family": [
+        "economy (n.)",
+        "economical (adj.)",
+        "uneconomical (adj.)",
+        "uneconomic (adj.)",
+        "economically (adv.)",
+        "uneconomically (adv.)",
+        "economics (n.)",
+        "economist (n.)",
+        "economize (v.)",
+        "economise (v.)"
+      ],
+      "found_in": "passage",
+      "context": "If the lives of Indians today seem \"primitive\", the appearance is not the result of some environmental adaptation or ecological barrier; rather it is a comparatively recent adaptation to centuries of economic and political pressure."
+    },
+    {
+      "word": "economy",
+      "ipa": "/ɪˈkɒnəmi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "nền kinh tế",
+      "word_family": [
+        "economic (adj.)",
+        "economical (adj.)",
+        "uneconomic (adj.)",
+        "uneconomical (adj.)",
+        "economically (adv.)",
+        "uneconomically (adv.)",
+        "economics (n.)",
+        "economist (n.)",
+        "economize (v.)",
+        "economise (v.)"
+      ],
+      "found_in": "passage",
+      "context": "In June 1992 political and environmental leaders from across the world met in Rio de Janeiro to discuss how developing countries can advance their economies without destroying their natural resources."
+    },
+    {
+      "word": "environment",
+      "ipa": "/ɪnˈvaɪ.rən.mənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "môi trường",
+      "word_family": [
+        "environmental (adj.)",
+        "environmentally (adv.)",
+        "environmentalism (n.)",
+        "environmentalist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Archaeological traces of far more elaborate cultures have been dismissed as the ruins of invaders from outside the region, abandoned to decay in the uncompromising tropical environment."
+    },
+    {
+      "word": "environmental",
+      "ipa": "/ɪnˌvaɪrənˈmentl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Education & Learning",
+        "Health & Medicine",
+        "Science & Space",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thuộc về môi trường",
+      "word_family": [
+        "environment (n.)",
+        "environmentally (adv.)",
+        "environmentalism (n.)",
+        "environmentalist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If the lives of Indians today seem \"primitive\", the appearance is not the result of some environmental adaptation or ecological barrier; rather it is a comparatively recent adaptation to centuries of economic and political pressure."
+    },
+    {
+      "word": "especially",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đặc biệt là",
+      "word_family": [
+        "especial (adj.)",
+        "special (adj.)",
+        "special (n.)",
+        "specialist (adj./n.)",
+        "specialize (v.)",
+        "specialization (n.)",
+        "specialty (n.)",
+        "specially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The challenge is especially difficult in Amazonia."
+    },
+    {
+      "word": "gather",
+      "ipa": "/ˈɡæð.ər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Technology & Innovation",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thu hoạch, gom lại, thu thập",
+      "word_family": [
+        "gather (n.)",
+        "gatherer (n.)",
+        "gathering (n.)",
+        "regather (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Evidence gathered in recent years from anthropology and archaeology indicates that the region has supported a series of indigenous cultures for eleven thousand…"
+    },
+    {
+      "word": "habit",
+      "ipa": "/ˈhæb.ɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Business & Economy",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Education & Learning"
+      ],
+      "meaning_vi": "thói quen",
+      "word_family": [
+        "habitual (adj.)",
+        "habitually (adv.)",
+        "habitualness (n.)",
+        "habituate (v.)",
+        "habituation (n.)"
+      ],
+      "found_in": "both",
+      "context": "The other major casualty of the \"naturalism\" of environmental scientists has been the indigenous Amazonians, whose habits of hunting, fishing, and slash-and-burn cultivation often have been represented as harmful to the habitat."
+    },
+    {
+      "word": "hole",
+      "ipa": "/həʊl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lỗ thủng, lỗ hổng",
+      "word_family": [
+        "hole (v.)",
+        "holey (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Life itself was a perpetual and punishing search for food: some families grew manioc and other starchy crops in small garden plots cleared from the forest, while other members of the tribe scoured the country for small game and promising fish holes."
+    },
+    {
+      "word": "hunting",
+      "ipa": "/ˈhʌntɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "sự săn bắn, săn mồi",
+      "word_family": [
+        "hunt (n.)",
+        "hunt (v.)",
+        "hunter (n.)",
+        "hunted (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The other major casualty of the \"naturalism\" of environmental scientists has been the indigenous Amazonians, whose habits of hunting, fishing, and slash-and-burn cultivation often have been represented as harmful to the habitat."
+    },
+    {
+      "word": "image",
+      "ipa": "/ˈɪmɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "hình ảnh thương hiệu, diện mạo",
+      "word_family": [
+        "image (v.)",
+        "imagery (n.)",
+        "imaging (n.)",
+        "imagine (v.)",
+        "imagination (n.)",
+        "imaginative (adj.)",
+        "unimaginative (adj.)",
+        "imaginatively (adv.)",
+        "imaginary (adj.)",
+        "imaginable (adj.)",
+        "unimaginable (adj.)",
+        "unimaginably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Although the lives of the Siriono have changed in the intervening decades, the image of them as Stone Age relics has endured."
+    },
+    {
+      "word": "judge",
+      "ipa": "/dʒʌdʒ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "đánh giá, phán đoán",
+      "word_family": [
+        "judge (n.)",
+        "judgement (n.)",
+        "judgment (n.)",
+        "judgemental (adj.)",
+        "judgmental (adj.)",
+        "judgmentally (adv.)",
+        "judicial (adj.)",
+        "judicially (adv.)",
+        "judiciary (n.)",
+        "judicious (adj.)",
+        "injudicious (adj.)",
+        "misjudge (v.)",
+        "misjudgement (n.)",
+        "misjudgment (n.)",
+        "prejudge (v.)"
+      ],
+      "found_in": "passage",
+      "context": "The apparent simplicity of Indian ways of life has been judged an evolutionary adaptation to forest ecology, living proof that Amazonia could not - and cannot - sustain a more complex society."
+    },
+    {
+      "word": "jungle",
+      "ipa": "/ˈdʒʌŋɡl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "rừng rậm nhiệt đới",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "In 1942 Allan R Holmberg, a doctoral student in anthropology from Yale University, USA, ventured deep into the jungle of Bolivian Amazonia and searched out an isolated band of Siriono Indians."
+    },
+    {
+      "word": "leader",
+      "ipa": "/ˈliː.dər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Education & Learning"
+      ],
+      "meaning_vi": "trưởng đoàn, người dẫn đầu",
+      "word_family": [
+        "lead (v.)",
+        "lead (n.)",
+        "lead (adj.)",
+        "leadership (n.)",
+        "leaderless (adj.)",
+        "leading (adj.)",
+        "leading (n.)",
+        "mislead (v.)",
+        "misleading (adj.)",
+        "misleadingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In June 1992 political and environmental leaders from across the world met in Rio de Janeiro to discuss how developing countries can advance their economies without destroying their natural resources."
+    },
+    {
+      "word": "local",
+      "ipa": "/ˈləʊ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "địa phương",
+      "word_family": [
+        "local (n.)",
+        "locale (n.)",
+        "localise (v.)",
+        "localize (v.)",
+        "localisation (n.)",
+        "localization (n.)",
+        "localised (adj.)",
+        "localized (adj.)",
+        "locality (n.)",
+        "locally (adv.)",
+        "locate (v.)",
+        "located (adj.)",
+        "location (n.)",
+        "locational (adj.)",
+        "locator (n.)",
+        "relocate (v.)",
+        "relocation (n.)"
+      ],
+      "found_in": "both",
+      "context": "When local resources became depleted, the tribe moved on."
+    },
+    {
+      "word": "major",
+      "ipa": "/ˈmeɪdʒər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Work & Career",
+        "Health & Medicine",
+        "Science & Space",
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chính, chuyên ngành chính",
+      "word_family": [
+        "major (v.)",
+        "major (n.)",
+        "majority (n.)",
+        "majorly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Ironically, one major casualty of that extreme position has been the environment itself."
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Life itself was a perpetual and punishing search for food: some families grew manioc and other starchy crops in small garden plots cleared from the forest, while other members of the tribe scoured the country for small game and promising fish holes."
+    },
+    {
+      "word": "natural",
+      "ipa": "/ˈnætʃ.ər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về tự nhiên",
+      "word_family": [
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "nature (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "both",
+      "context": "To casual observers, as well as to influential natural scientists and regional planners, the luxuriant forests of Amazonia seem ageless, unconquerable, a habitat totally hostile to human civilization."
+    },
+    {
+      "word": "otherwise",
+      "ipa": "/ˈʌðəwaɪz/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "mặt khác, ngoài ra, nếu không thì",
+      "word_family": [
+        "otherwise (conj.)",
+        "other (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Investigators who argue otherwise have unwittingly projected the present onto the past."
+    },
+    {
+      "word": "political",
+      "ipa": "/pəˈlɪt.ɪ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thuộc về chính trị",
+      "word_family": [
+        "politics (n.)",
+        "politician (n.)",
+        "politically (adv.)",
+        "apolitical (adj.)",
+        "politicize (v.)",
+        "politicise (v.)",
+        "politicization (n.)",
+        "politicisation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If the lives of Indians today seem \"primitive\", the appearance is not the result of some environmental adaptation or ecological barrier; rather it is a comparatively recent adaptation to centuries of economic and political pressure."
+    },
+    {
+      "word": "population",
+      "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "dân số, quần thể",
+      "word_family": [
+        "populate (v.)",
+        "populated (adj.)",
+        "unpopulated (adj.)",
+        "populous (adj.)",
+        "populace (n.)",
+        "overpopulate (v.)",
+        "overpopulated (adj.)",
+        "overpopulation (n.)",
+        "underpopulated (adj.)",
+        "depopulate (v.)",
+        "depopulation (n.)",
+        "repopulate (v.)",
+        "repopulation (n.)"
+      ],
+      "found_in": "both",
+      "context": "…ndigenous cultures for eleven thousand years; an extensive network of complex societies - some with populations perhaps as large as 100,000 - thrived there for more than 1,000 years before the arrival of Europeans."
+    },
+    {
+      "word": "position",
+      "ipa": "/pəˈzɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vị trí",
+      "word_family": [
+        "position (v.)",
+        "positional (adj.)",
+        "positioning (n.)",
+        "reposition (v.)",
+        "repositioning (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Ironically, one major casualty of that extreme position has been the environment itself."
+    },
+    {
+      "word": "recent",
+      "ipa": "/ˈriː.sənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
+      "meaning_vi": "gần đây, mới đây",
+      "word_family": [
+        "recently (adv.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
+      "found_in": "both",
+      "context": "Evidence gathered in recent years from anthropology and archaeology indicates that the region has supported a series of indigenous cultures for eleven thousand years; an e…"
+    },
+    {
+      "word": "region",
+      "ipa": "/ˈriː.dʒən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics",
+        "Science & Space",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "History & Archaeology",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "khu vực, vùng, miền",
+      "word_family": [
+        "regional (adj.)",
+        "regionally (adv.)",
+        "regionalism (n.)"
+      ],
+      "found_in": "both",
+      "context": "Archaeological traces of far more elaborate cultures have been dismissed as the ruins of invaders from outside the region, abandoned to decay in the uncompromising tropical environment."
+    },
+    {
+      "word": "research",
+      "ipa": "/rɪˈsɜːtʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Media & Communication",
+        "Health & Medicine",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nghiên cứu",
+      "word_family": [
+        "research (v.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Ecologists have assumed that tropical ecosystems were shaped entirely by natural forces and they have focused their research on habitats they believe have escaped human influence."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "If the lives of Indians today seem \"primitive\", the appearance is not the result of some environmental adaptation or ecological barrier; rather it is a comparatively recent adaptation to centuries of economic and political pressure."
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà khoa học",
+      "word_family": [
+        "science (n.)",
+        "scientific (adj.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "To casual observers, as well as to influential natural scientists and regional planners, the luxuriant forests of Amazonia seem ageless, unconquerable, a habitat totally hostile to human civilization."
+    },
+    {
+      "word": "select",
+      "ipa": "/sɪˈlekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Technology & Innovation",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "lựa chọn, tuyển chọn",
+      "word_family": [
+        "select (adj.)",
+        "selection (n.)",
+        "selective (adj.)",
+        "selectively (adv.)",
+        "selectivity (n.)",
+        "selectiveness (n.)",
+        "selector (n.)",
+        "selected (adj.)",
+        "unselected (adj.)",
+        "selectable (adj.)",
+        "deselect (v.)",
+        "preselect (v.)",
+        "reselect (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Archaeology makes clear that with judicious management selected parts of the region could support more people than anyone thought before."
+    },
+    {
+      "word": "series",
+      "ipa": "/ˈsɪə.riːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Media & Communication",
+        "History & Archaeology",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chuỗi, loạt (bài giảng)",
+      "word_family": [
+        "serial (adj.)",
+        "serial (n.)",
+        "serialize (v.)",
+        "serialization (n.)",
+        "serially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…athered in recent years from anthropology and archaeology indicates that the region has supported a series of indigenous cultures for eleven thousand years; an extensive network of complex societies - some with populations perhaps as large as 100,000…"
+    },
+    {
+      "word": "society",
+      "ipa": "/səˈsaɪ.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "xã hội",
+      "word_family": [
+        "societal (adj.)",
+        "societally (adv.)",
+        "social (adj.)",
+        "social (n.)",
+        "socially (adv.)",
+        "socialize (v.)",
+        "socialise (v.)",
+        "socialization (n.)",
+        "socialisation (n.)",
+        "sociable (adj.)",
+        "sociability (n.)",
+        "unsociable (adj.)",
+        "unsocial (adj.)",
+        "antisocial (adj.)",
+        "asocial (adj.)",
+        "socialism (n.)",
+        "socialist (n.)",
+        "socialist (adj.)",
+        "sociology (n.)",
+        "sociologist (n.)",
+        "sociological (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The apparent simplicity of Indian ways of life has been judged an evolutionary adaptation to forest ecology, living proof that Amazonia could not - and cannot - sustain a more complex society."
+    },
+    {
+      "word": "surprising",
+      "ipa": "/səˈpraɪ.zɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "đáng ngạc nhiên",
+      "word_family": [
+        "surprise (n./v.)",
+        "surprised (adj.)",
+        "surprisingly (adv.)",
+        "unsurprised (adj.)",
+        "unsurprising (adj.)",
+        "unsurprisingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The archaeological evidence shows that the natural history of Amazonia is to a surprising extent tied to the activities of its prehistoric inhabitants."
+    },
+    {
+      "word": "technology",
+      "ipa": "/tekˈnɒl.ə.dʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Education & Learning",
+        "Science & Space",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "công nghệ",
+      "word_family": [
+        "technological (adj.)",
+        "technologically (adv.)",
+        "technologist (n.)"
+      ],
+      "found_in": "both",
+      "context": "As for technology, Holmberg noted, the Siriono \"may be classified among the most handicapped peoples of the world\"."
+    },
+    {
+      "word": "tool",
+      "ipa": "/tuːl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Technology & Innovation",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "công cụ",
+      "word_family": [
+        "tool (v.)",
+        "tooling (n.)",
+        "retool (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Other than bows, arrows and crude digging sticks, the only tools the Siriono seemed to possess were \"two machetes worn to the size of pocket-knives\"."
+    },
+    {
+      "word": "totally",
+      "ipa": "/ˈtəʊ.təl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Society & Demographics",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "hoàn toàn",
+      "word_family": [
+        "total (adj.)",
+        "total (n.)",
+        "total (v.)",
+        "totality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "To casual observers, as well as to influential natural scientists and regional planners, the luxuriant forests of Amazonia seem ageless, unconquerable, a habitat totally hostile to human civilization."
+    },
+    {
+      "word": "bow",
+      "ipa": "/bəʊ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "cây cung (vũ khí bắn tên)",
+      "word_family": [
+        "bow (v.)",
+        "bowed (adj.)",
+        "unbowed (adj.)",
+        "bowing (n.)",
+        "bowman (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Other than bows, arrows and crude digging sticks, the only tools the Siriono seemed to possess were \"two machetes worn to the size of pocket-knives\"."
+    },
+    {
+      "word": "focused",
+      "ipa": "/ˈfəʊkəst/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Education & Learning"
+      ],
+      "meaning_vi": "tập trung, chuyên sâu",
+      "word_family": [
+        "focus (n.)",
+        "focus (v.)",
+        "focal (adj.)",
+        "unfocused (adj.)",
+        "refocus (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Ecologists have assumed that tropical ecosystems were shaped entirely by natural forces and they have focused their research on habitats they believe have escaped human influence."
+    },
+    {
+      "word": "maker",
+      "ipa": "/ˈmeɪkə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "nhà sản xuất, hãng chế tạo",
+      "word_family": [
+        "make (v.)",
+        "make (n.)",
+        "making (n.)",
+        "remake (v.)",
+        "remake (n.)"
+      ],
+      "found_in": "passage",
+      "context": "While policy makers struggle to define and implement appropriate legislation, development of the most destructive kind has continued apace over vast areas."
+    },
+    {
+      "word": "opposed",
+      "ipa": "/əˈpəʊzd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đối lập, trái ngược nhau",
+      "word_family": [
+        "opponent (n.)",
+        "oppose (v.)",
+        "opposing (adj.)",
+        "opposite (adj.)",
+        "opposite (n.)",
+        "opposite (prep.)",
+        "opposite (adv.)",
+        "opposition (n.)",
+        "oppositional (adj.)",
+        "unopposed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Because the tropical forest has been depicted as ecologically unfit for large-scale human occupation, some environmentalists have opposed development of any kind."
+    },
+    {
+      "word": "respect",
+      "ipa": "/rɪˈspekt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Media & Communication"
+      ],
+      "meaning_vi": "khía cạnh, phương diện",
+      "word_family": [
+        "respect (v.)",
+        "respectable (adj.)",
+        "respectably (adv.)",
+        "respectability (n.)",
+        "respectful (adj.)",
+        "respectfully (adv.)",
+        "respectfulness (n.)",
+        "disrespect (n.)",
+        "disrespect (v.)",
+        "disrespectful (adj.)",
+        "disrespectfully (adv.)",
+        "disrespectfulness (n.)",
+        "respected (adj.)",
+        "respective (adj.)",
+        "respectively (adv.)",
+        "irrespective (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Indeed, in many respects the Siriono epitomize the popular conception of life in Amazonia."
+    },
+    {
+      "word": "revised",
+      "ipa": "/rɪˈvaɪzd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "được hiệu đính, chỉnh sửa lại",
+      "word_family": [
+        "revise (v.)",
+        "revision (n.)",
+        "unrevised (adj.)",
+        "reviser (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The evidence for a revised view of Amazonia will take many people by surprise."
+    },
+    {
+      "word": "struggle",
+      "ipa": "/ˈstrʌɡl/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Health & Medicine",
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "vật lộn, chật vật, đấu tranh",
+      "word_family": [
+        "struggle (n.)",
+        "struggler (n.)",
+        "struggling (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "While policy makers struggle to define and implement appropriate legislation, development of the most destructive kind has continued apace over vast areas."
+    },
+    {
+      "word": "worn",
+      "ipa": "/wɔːn/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "bị mòn, sờn cũ",
+      "word_family": [
+        "wear (v.)",
+        "wear (n.)",
+        "wearable (adj.)",
+        "unworn (adj.)",
+        "worn-out (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Other than bows, arrows and crude digging sticks, the only tools the Siriono seemed to possess were \"two machetes worn to the size of pocket-knives\"."
+    },
+    {
+      "word": "depleted",
+      "ipa": "/dɪˈpliː.tɪd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "bị cạn kiệt, suy giảm nghiêm trọng",
+      "word_family": [
+        "deplete (v.)",
+        "undepleted (adj.)",
+        "depletion (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When local resources became depleted, the tribe moved on."
+    },
+    {
+      "word": "ecologically",
+      "ipa": "/ˌiː.kəˈlɒdʒ.ɪ.kəl.i/",
+      "pos": "adv",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "về mặt sinh thái",
+      "word_family": [
+        "ecology (n.)",
+        "ecological (adj.)",
+        "ecologist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Because the tropical forest has been depicted as ecologically unfit for large-scale human occupation, some environmentalists have opposed development of any kind."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "search out",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Travel, Leisure & Sports",
         "History & Archaeology"
@@ -3198,5 +4607,6 @@
         "Law, Crime & Governance"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 13-15</strong></div><div><div><p>Reading Passage 2 has six paragraphs, A-F.</p><p>Choose the most suitable headings for paragraphs A, B and D from the list of headings below.</p><p>Choose the correct number, <strong>i-vii</strong>, in boxes 13-15 on your answer sheet.</p></div><div><div><div><span><span>List</span><span> </span><span>of</span><span> </span><span>Headings</span></span></div><ul><li><span>i.</span><span><span>Amazonia</span><span> </span><span>as</span><span> </span><span>unable</span><span> </span><span>to</span><span> </span><span>sustain</span><span> </span><span>complex</span><span> </span><span>societies</span></span></li><li><span>ii.</span><span><span>The</span><span> </span><span>role</span><span> </span><span>of</span><span> </span><span>recent</span><span> </span><span>technology</span><span> </span><span>in</span><span> </span><span>ecological</span><span> </span><span>research</span><span> </span><span>in</span><span> </span><span>Amazonia</span></span></li><li><span>iii.</span><span><span>The</span><span> </span><span>hostility</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>indigenous</span><span> </span><span>population</span><span> </span><span>to</span><span> </span><span>North</span><span> </span><span>American</span><span> </span><span>influences</span></span></li><li><span>iv.</span><span><span>Recent</span><span> </span><span>evidence</span></span></li><li><span>v.</span><span><span>Early</span><span> </span><span>research</span><span> </span><span>among</span><span> </span><span>the</span><span> </span><span>Indian</span><span> </span><span>Amazons</span></span></li><li><span>vi.</span><span><span>The</span><span> </span><span>influence</span><span> </span><span>of</span><span> </span><span>prehistoric</span><span> </span><span>inhabitants</span><span> </span><span>on</span><span> </span><span>Amazonian</span><span> </span><span>natural</span><span> </span><span>history</span></span></li><li><span>vii.</span><span><span>The</span><span> </span><span>great</span><span> </span><span>difficulty</span><span> </span><span>of</span><span> </span><span>changing</span><span> </span><span>local</span><span> </span><span>attitudes</span><span> </span><span>and</span><span> </span><span>practices</span></span></li></ul></div><div><div><span><span>13</span></span><span><span>Paragraph</span><span> </span><span>A</span><span><button type=\"button\"><span><span>13</span></span></button></span></span></div><div><span><span>14</span></span><span><span>Paragraph</span><span> </span><span>B</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><em> (Example) </em><span><span>Paragraph</span><span> </span><span>C</span><span><button type=\"button\" disabled=\"\"><span><span>iv</span></span></button></span></span></span></div><div><span><span>15</span></span><span><span>Paragraph</span><span> </span><span>D</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 16-21</strong></div><div><div><p>Do the following statements agree with the claims of the writer in Reading Passage 2?</p><p>In boxes 16-21 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>YES</strong></em></td><td><em>if the statement agrees with the claims of the writer</em></td></tr><tr><td><em><strong>NO</strong></em></td><td><em>if the statement contradicts the claims of the writer</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if it is impossible to say what the writer thinks about this</em></td></tr></tbody></table></div></div><div><div><div><span><em> (Example) </em><span><span>The</span><span> </span><span>prehistoric</span><span> </span><span>inhabitants</span><span> </span><span>of</span><span> </span><span>Amazonia</span><span> </span><span>were</span><span> </span><span>relatively</span><span> </span><span>backward</span><span> </span><span>in</span><span> </span><span>technological</span><span> </span><span>terms</span><span>.</span><span><button type=\"button\" disabled=\"\"><span><span>NO</span></span></button></span></span></span></div><div><div><span><span>16</span></span><span><span>The</span><span> </span><span>reason</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>simplicity</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Indian</span><span> </span><span>way</span><span> </span><span>of</span><span> </span><span>life</span><span> </span><span>is</span><span> </span><span>that</span><span> </span><span>Amazonia</span><span> </span><span>has</span><span> </span><span>always</span><span> </span><span>been</span><span> </span><span>unable</span><span> </span><span>to</span><span> </span><span>support</span><span> </span><span>a</span><span> </span><span>more</span><span> </span><span>complex</span><span> </span><span>society</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>17</span></span><span><span>There</span><span> </span><span>is</span><span> </span><span>a</span><span> </span><span>crucial</span><span> </span><span>popular</span><span> </span><span>misconception</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>human</span><span> </span><span>history</span><span> </span><span>of</span><span> </span><span>Amazonia</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>18</span></span><span><span>There</span><span> </span><span>are</span><span> </span><span>lessons</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>learned</span><span> </span><span>from</span><span> </span><span>similar</span><span> </span><span>ecosystems</span><span> </span><span>in</span><span> </span><span>other</span><span> </span><span>parts</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>world</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>19</span></span><span><span>Most</span><span> </span><span>ecologists</span><span> </span><span>were</span><span> </span><span>aware</span><span> </span><span>that</span><span> </span><span>the</span><span> </span><span>areas</span><span> </span><span>of</span><span> </span><span>Amazonia</span><span> </span><span>they</span><span> </span><span>were</span><span> </span><span>working</span><span> </span><span>in</span><span> </span><span>had</span><span> </span><span>been</span><span> </span><span>shaped</span><span> </span><span>by</span><span> </span><span>human</span><span> </span><span>settlement</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>20</span></span><span><span>The</span><span> </span><span>indigenous</span><span> </span><span>Amazonian</span><span> </span><span>Indians</span><span> </span><span>are</span><span> </span><span>necessary</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>well-being</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>forest</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>21</span></span><span><span>It</span><span> </span><span>would</span><span> </span><span>be</span><span> </span><span>possible</span><span> </span><span>for</span><span> </span><span>certain</span><span> </span><span>parts</span><span> </span><span>of</span><span> </span><span>Amazonia</span><span> </span><span>to</span><span> </span><span>support</span><span> </span><span>a</span><span> </span><span>higher</span><span> </span><span>population</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 22-25</strong></div><div><div><p>Choose the correct letter, <strong>A, B, C or D</strong>.</p></div><div><div><div><div><span><span>22</span></span><span><span>In</span><span> </span><span>1942</span><span> </span><span>the</span><span> </span><span>US</span><span> </span><span>anthropology</span><span> </span><span>student</span><span> </span><span>concluded</span><span> </span><span>that</span><span> </span><span>the</span><span> </span><span>Siriono</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>were</span><span> </span><span>unusually</span><span> </span><span>aggressive</span><span> </span><span>and</span><span> </span><span>cruel</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>had</span><span> </span><span>had</span><span> </span><span>their</span><span> </span><span>way</span><span> </span><span>of</span><span> </span><span>life</span><span> </span><span>destroyed</span><span> </span><span>by</span><span> </span><span>invaders</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>were</span><span> </span><span>an</span><span> </span><span>extremely</span><span> </span><span>primitive</span><span> </span><span>society</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>had</span><span> </span><span>only</span><span> </span><span>recently</span><span> </span><span>made</span><span> </span><span>permanent</span><span> </span><span>settlements</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>23</span></span><span><span>The</span><span> </span><span>author</span><span> </span><span>believes</span><span> </span><span>recent</span><span> </span><span>discoveries</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>remains</span><span> </span><span>of</span><span> </span><span>complex</span><span> </span><span>societies</span><span> </span><span>in</span><span> </span><span>Amazonia</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>are</span><span> </span><span>evidence</span><span> </span><span>of</span><span> </span><span>early</span><span> </span><span>indigenous</span><span> </span><span>communities</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>are</span><span> </span><span>the</span><span> </span><span>remains</span><span> </span><span>of</span><span> </span><span>settlements</span><span> </span><span>by</span><span> </span><span>invaders</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>are</span><span> </span><span>the</span><span> </span><span>ruins</span><span> </span><span>of</span><span> </span><span>communities</span><span> </span><span>established</span><span> </span><span>since</span><span> </span><span>the</span><span> </span><span>European</span><span> </span><span>invasions</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>show</span><span> </span><span>the</span><span> </span><span>region</span><span> </span><span>has</span><span> </span><span>only</span><span> </span><span>relatively</span><span> </span><span>recently</span><span> </span><span>been</span><span> </span><span>covered</span><span> </span><span>by</span><span> </span><span>forest</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>24</span></span><span><span>The</span><span> </span><span>assumption</span><span> </span><span>that</span><span> </span><span>the</span><span> </span><span>tropical</span><span> </span><span>ecosystem</span><span> </span><span>of</span><span> </span><span>Amazonia</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>created</span><span> </span><span>solely</span><span> </span><span>by</span><span> </span><span>natural</span><span> </span><span>forces</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>has</span><span> </span><span>often</span><span> </span><span>been</span><span> </span><span>questioned</span><span> </span><span>by</span><span> </span><span>ecologists</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>past</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>has</span><span> </span><span>been</span><span> </span><span>shown</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>incorrect</span><span> </span><span>by</span><span> </span><span>recent</span><span> </span><span>research</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>was</span><span> </span><span>made</span><span> </span><span>by</span><span> </span><span>Peter</span><span> </span><span>Feinsinger</span><span> </span><span>and</span><span> </span><span>other</span><span> </span><span>ecologists</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>has</span><span> </span><span>led</span><span> </span><span>to</span><span> </span><span>some</span><span> </span><span>fruitful</span><span> </span><span>discoveries</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>25</span></span><span><span>The</span><span> </span><span>application</span><span> </span><span>of</span><span> </span><span>our</span><span> </span><span>new</span><span> </span><span>insights</span><span> </span><span>into</span><span> </span><span>the</span><span> </span><span>Amazonian</span><span> </span><span>past</span><span> </span><span>would</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>warn</span><span> </span><span>us</span><span> </span><span>against</span><span> </span><span>allowing</span><span> </span><span>any</span><span> </span><span>development</span><span> </span><span>at</span><span> </span><span>all</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>cause</span><span> </span><span>further</span><span> </span><span>suffering</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>Indian</span><span> </span><span>communities</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>change</span><span> </span><span>present</span><span> </span><span>policies</span><span> </span><span>on</span><span> </span><span>development</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>region</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>reduce</span><span> </span><span>the</span><span> </span><span>amount</span><span> </span><span>of</span><span> </span><span>hunting</span><span>, </span><span>fishing</span><span>, </span><span>and</span><span> '</span><span>slash-and-burn</span><span>'.</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

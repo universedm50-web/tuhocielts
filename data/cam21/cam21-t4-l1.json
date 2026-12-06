@@ -190,7 +190,7 @@
       "word": "spare",
       "ipa": "/speər/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Business & Economy"
@@ -763,7 +763,7 @@
       "word": "specifically",
       "ipa": "/spəˈsɪf.ɪ.kəl.i/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1066,7 +1066,7 @@
       "word": "impressive",
       "ipa": "/ɪmˈpres.ɪv/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1317,6 +1317,149 @@
       ],
       "found_in": "question",
       "context": "Believes the ______ is unnecessary"
+    },
+    {
+      "word": "double",
+      "ipa": "/ˈdʌbl/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tăng gấp đôi",
+      "word_family": [
+        "double (n.)",
+        "double (adj.)",
+        "double (adv.)",
+        "doubly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "And is your family name spelled L double E?"
+    },
+    {
+      "word": "fixed",
+      "ipa": "/fɪkst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Science & Space",
+        "Work & Career"
+      ],
+      "meaning_vi": "cố định, gắn chặt",
+      "word_family": [
+        "fix (v.)",
+        "fix (n.)",
+        "fixedly (adv.)",
+        "fixedness (n.)",
+        "fixation (n.)",
+        "fixate (v.)",
+        "fixated (adj.)",
+        "fixture (n.)",
+        "fixer (n.)",
+        "fixable (adj.)",
+        "unfixed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It broke a couple of days ago, so I took it to the shop to get it fixed."
+    },
+    {
+      "word": "lovely",
+      "ipa": "/ˈlʌv.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dễ thương, tốt bụng, đáng mến",
+      "word_family": [
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, yeah, and it's lovely."
+    },
+    {
+      "word": "luck",
+      "ipa": "/lʌk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sự may mắn",
+      "word_family": [
+        "lucky (adj.)",
+        "luckily (adv.)",
+        "unlucky (adj.)",
+        "unluckily (adv.)",
+        "luckless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, good luck with that."
+    },
+    {
+      "word": "occupied",
+      "ipa": "/ˈɒk.jʊ.paɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đã bị chiếm giữ, đầy chỗ",
+      "word_family": [
+        "occupy (v.)",
+        "occupancy (n.)",
+        "occupant (n.)",
+        "occupier (n.)",
+        "occupation (n.)",
+        "occupational (adj.)",
+        "occupationally (adv.)",
+        "unoccupied (adj.)",
+        "reoccupy (v.)",
+        "preoccupy (v.)",
+        "preoccupied (adj.)",
+        "preoccupation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's a shame as those places could be occupied by other kinds of shops."
+    },
+    {
+      "word": "roof",
+      "ipa": "/ruːf/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "mái nhà, mái vòm",
+      "word_family": [
+        "roof (v.)",
+        "roofing (n.)",
+        "roofer (n.)",
+        "rooftop (n.)",
+        "rooftop (adj.)",
+        "roofed (adj.)",
+        "roofless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The glass roof is certainly impressive, but my favorite thing is the plants they've put around the building."
     }
   ],
   "phrasal_verbs": [
@@ -1507,5 +1650,528 @@
         "Urbanization & Architecture"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam21/cam21-t4-l1.mp3",
+  "audio_duration": 383.35,
+  "audio_sync": [
+    [
+      0,
+      10,
+      19,
+      1.1,
+      2.12
+    ],
+    [
+      0,
+      20,
+      115,
+      2.98,
+      9.02
+    ],
+    [
+      0,
+      116,
+      167,
+      10.4,
+      14.86
+    ],
+    [
+      0,
+      168,
+      214,
+      50.14,
+      54.62
+    ],
+    [
+      1,
+      6,
+      19,
+      58.21,
+      58.81
+    ],
+    [
+      1,
+      20,
+      65,
+      59.33,
+      62.09
+    ],
+    [
+      1,
+      66,
+      129,
+      62.09,
+      65.11
+    ],
+    [
+      2,
+      4,
+      42,
+      65.11,
+      68.75
+    ],
+    [
+      3,
+      6,
+      26,
+      69.51,
+      70.33
+    ],
+    [
+      3,
+      27,
+      57,
+      70.95,
+      72.85
+    ],
+    [
+      4,
+      4,
+      51,
+      73.47,
+      75.87
+    ],
+    [
+      5,
+      6,
+      25,
+      75.87,
+      77.03
+    ],
+    [
+      5,
+      26,
+      52,
+      77.53,
+      78.99
+    ],
+    [
+      5,
+      53,
+      94,
+      79.59,
+      81.77
+    ],
+    [
+      6,
+      4,
+      17,
+      82.87,
+      84.01
+    ],
+    [
+      6,
+      18,
+      36,
+      84.01,
+      84.93
+    ],
+    [
+      7,
+      6,
+      49,
+      85.35,
+      88.85
+    ],
+    [
+      8,
+      4,
+      15,
+      89.31,
+      92.81
+    ],
+    [
+      9,
+      6,
+      16,
+      92.81,
+      93.85
+    ],
+    [
+      9,
+      17,
+      64,
+      94.37,
+      96.91
+    ],
+    [
+      9,
+      65,
+      157,
+      97.49,
+      102.91
+    ],
+    [
+      10,
+      4,
+      10,
+      103.15,
+      103.59
+    ],
+    [
+      11,
+      6,
+      52,
+      104.41,
+      108.07
+    ],
+    [
+      12,
+      4,
+      98,
+      108.75,
+      114.91
+    ],
+    [
+      13,
+      6,
+      59,
+      115.33,
+      118.01
+    ],
+    [
+      13,
+      60,
+      102,
+      118.53,
+      121.03
+    ],
+    [
+      14,
+      4,
+      44,
+      121.03,
+      123.15
+    ],
+    [
+      14,
+      45,
+      106,
+      123.79,
+      126.69
+    ],
+    [
+      15,
+      6,
+      17,
+      126.95,
+      127.39
+    ],
+    [
+      15,
+      18,
+      44,
+      127.95,
+      129.29
+    ],
+    [
+      16,
+      4,
+      87,
+      129.67,
+      134.39
+    ],
+    [
+      16,
+      88,
+      127,
+      134.91,
+      136.35
+    ],
+    [
+      17,
+      6,
+      59,
+      136.79,
+      139.97
+    ],
+    [
+      18,
+      4,
+      53,
+      140.47,
+      143.57
+    ],
+    [
+      18,
+      54,
+      126,
+      143.95,
+      147.89
+    ],
+    [
+      18,
+      127,
+      204,
+      147.89,
+      152.27
+    ],
+    [
+      18,
+      205,
+      233,
+      152.93,
+      154.13
+    ],
+    [
+      18,
+      234,
+      243,
+      154.35,
+      154.95
+    ],
+    [
+      19,
+      6,
+      47,
+      155.59,
+      158.01
+    ],
+    [
+      19,
+      48,
+      127,
+      158.81,
+      163.73
+    ],
+    [
+      20,
+      4,
+      51,
+      164.27,
+      166.47
+    ],
+    [
+      20,
+      52,
+      116,
+      167.19,
+      170.29
+    ],
+    [
+      20,
+      117,
+      169,
+      170.89,
+      173.53
+    ],
+    [
+      21,
+      10,
+      101,
+      176.96,
+      184.34
+    ],
+    [
+      21,
+      102,
+      139,
+      214.96,
+      218.58
+    ],
+    [
+      22,
+      6,
+      112,
+      222.01,
+      228.35
+    ],
+    [
+      23,
+      4,
+      51,
+      228.81,
+      230.99
+    ],
+    [
+      24,
+      6,
+      60,
+      231.83,
+      234.73
+    ],
+    [
+      25,
+      4,
+      62,
+      235.37,
+      239.27
+    ],
+    [
+      26,
+      6,
+      71,
+      239.95,
+      244.21
+    ],
+    [
+      27,
+      4,
+      50,
+      244.63,
+      246.83
+    ],
+    [
+      28,
+      6,
+      36,
+      247.37,
+      248.91
+    ],
+    [
+      28,
+      37,
+      77,
+      249.59,
+      252.47
+    ],
+    [
+      28,
+      78,
+      131,
+      253.13,
+      256.43
+    ],
+    [
+      28,
+      132,
+      154,
+      256.91,
+      257.83
+    ],
+    [
+      29,
+      4,
+      35,
+      258.35,
+      260.35
+    ],
+    [
+      29,
+      36,
+      107,
+      260.97,
+      264.37
+    ],
+    [
+      30,
+      6,
+      41,
+      264.37,
+      266.61
+    ],
+    [
+      31,
+      4,
+      106,
+      267.53,
+      273.25
+    ],
+    [
+      31,
+      107,
+      147,
+      274.22,
+      275.74
+    ],
+    [
+      32,
+      6,
+      89,
+      276.42,
+      281.26
+    ],
+    [
+      33,
+      4,
+      23,
+      281.82,
+      282.98
+    ],
+    [
+      33,
+      24,
+      60,
+      283.5,
+      284.92
+    ],
+    [
+      34,
+      6,
+      52,
+      285.2,
+      287.36
+    ],
+    [
+      35,
+      4,
+      31,
+      287.36,
+      289
+    ],
+    [
+      35,
+      32,
+      140,
+      289.68,
+      295.08
+    ],
+    [
+      35,
+      141,
+      176,
+      295.9,
+      297.86
+    ],
+    [
+      36,
+      6,
+      50,
+      298.85,
+      300.77
+    ],
+    [
+      36,
+      51,
+      106,
+      301.71,
+      305.91
+    ],
+    [
+      37,
+      4,
+      12,
+      305.91,
+      306.35
+    ],
+    [
+      37,
+      13,
+      102,
+      306.95,
+      310.83
+    ],
+    [
+      38,
+      6,
+      45,
+      311.11,
+      313.55
+    ],
+    [
+      39,
+      10,
+      38,
+      316.66,
+      318.84
+    ],
+    [
+      39,
+      39,
+      97,
+      319.5,
+      323
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Survey</span><span> </span><span>about</span><span> </span><span>shopping</span><span> </span><span>in</span><span> </span><span>Broadbeach</span></span></div><div><div><span><span>Name</span><span>: </span><span>Martyn</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Today</span><span>'</span><span>s</span><span> </span><span>journey</span><span> </span><span>to</span><span> </span><span>Broadbeach</span><span> </span><span>town</span><span> </span><span>centre</span><span>: </span><span>used</span><span> </span><span>his</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><div><span><span>Purpose</span><span> </span><span>of</span><span> </span><span>today</span><span>'</span><span>s</span><span> </span><span>trip</span><span>:</span></span></div><ul><li><span><span>has</span><span> </span><span>visited</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>looking</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>new</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>collecting</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>after</span><span> </span><span>repair</span><span>)</span></span></li></ul></div><div><span><span>Preferred</span><span> </span><span>day</span><span> </span><span>for</span><span> </span><span>shopping</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><strong><span><span>Opinions</span><span> </span><span>about</span><span> </span><span>shopping</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>town</span><span> </span><span>centre</span></span></strong><ul><li><span><span>Finds</span><span> </span><span>the</span><span> </span><span>service</span><span> </span><span>in</span><span> </span><span>shops</span><span> </span><span>is</span><span> </span><span>excellent</span></span></li><li><span><span>Thinks</span><span> </span><span>there</span><span> </span><span>are</span><span> </span><span>too</span><span> </span><span>many</span><span> </span><span>places</span><span> </span><span>selling</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Would</span><span> </span><span>like</span><span> </span><span>more</span><span> </span><span>places</span><span> </span><span>to</span><span> </span><span>buy</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><strong><span><span>Opinions</span><span> </span><span>about</span><span> </span><span>new</span><span> </span><span>out-of-town</span><span> </span><span>Shopping</span><span> </span><span>Centre</span></span></strong><ul><li><span><span>Likes</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>best</span></span></li><li><span><span>Believes</span><span> </span><span>the</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>unnecessary</span></span></li></ul></div></div></div></div></div>"
 }

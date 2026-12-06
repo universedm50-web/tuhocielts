@@ -219,7 +219,7 @@
       "word": "dense",
       "ipa": "/dens/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Culture, Art & Language"
@@ -278,7 +278,7 @@
       "word": "specifically",
       "ipa": "/spəˈsɪf.ɪ.kəl.i/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -301,7 +301,7 @@
       "word": "refer",
       "ipa": "/rɪˈfɜːr/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Culture, Art & Language"
@@ -716,7 +716,7 @@
       "word": "destructive",
       "ipa": "/dɪˈstrʌk.tɪv/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Society & Demographics"
@@ -917,7 +917,7 @@
       "word": "stoic",
       "ipa": "/ˈstəʊ.ɪk/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "C2",
       "topics": [
         "Culture, Art & Language",
         "History & Archaeology"
@@ -1015,7 +1015,7 @@
       "word": "caution",
       "ipa": "/ˈkɔː.ʃən/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics"
       ],
@@ -1962,7 +1962,7 @@
       "word": "symptom",
       "ipa": "/ˈsɪmp.təm/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -2189,7 +2189,7 @@
       "word": "insight",
       "ipa": "/ˈɪn.saɪt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Culture, Art & Language",
         "Education & Learning"
@@ -2515,7 +2515,7 @@
       "word": "response",
       "ipa": "/rɪˈspɒns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Media & Communication"
@@ -2656,6 +2656,595 @@
       ],
       "found_in": "question",
       "context": "In business, people benefit from Stoicism by identifying obstacles as opportunity."
+    },
+    {
+      "word": "artist",
+      "ipa": "/ˈɑːtɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nghệ sĩ",
+      "word_family": [
+        "art (n.)",
+        "artistic (adj.)",
+        "artistically (adv.)",
+        "artistry (n.)",
+        "arty (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Using this definition as a model, we can see that throughout the centuries Stoicism has been practiced in more recent history by kings, presidents, artists, writers, and entrepreneurs."
+    },
+    {
+      "word": "behavior",
+      "ipa": "/bɪˈheɪ.vjər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space",
+        "Society & Demographics",
+        "Work & Career",
+        "Education & Learning",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "hành vi, tập tính",
+      "word_family": [
+        "behave (v.)",
+        "behavioral (adj.)",
+        "behaviorally (adv.)",
+        "behaviorism (n.)",
+        "behaviorist (n.)",
+        "behaviorist (adj.)",
+        "behaviour (n.)",
+        "behavioural (adj.)",
+        "behaviourally (adv.)",
+        "behaviourism (n.)",
+        "behaviourist (n.)",
+        "behaviourist (adj.)",
+        "misbehave (v.)",
+        "misbehavior (n.)",
+        "misbehaviour (n.)",
+        "well-behaved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Stoicism had a profound influence on Albert Ellis, who invented cognitive behavior therapy, which is used to help people manage their problems, by changing the way that they think and behave."
+    },
+    {
+      "word": "beside",
+      "ipa": "/bɪˈsaɪd/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bên cạnh",
+      "word_family": [
+        "besides (prep.)",
+        "besides (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Thomas Jefferson kept a copy of Seneca beside his bed."
+    },
+    {
+      "word": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sự lựa chọn",
+      "word_family": [
+        "choice (adj.)",
+        "choose (v.)",
+        "choosy (adj.)",
+        "choosiness (n.)",
+        "chosen (adj.)",
+        "chooser (n.)",
+        "unchosen (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In the words of Epictetus, external events I cannot control, but the choices I make with regard to them, I do control."
+    },
+    {
+      "word": "control",
+      "ipa": "/kənˈtrəʊl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "History & Archaeology",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "quyền kiểm soát, sự kiểm soát",
+      "word_family": [
+        "control (v.)",
+        "controllable (adj.)",
+        "uncontrollable (adj.)",
+        "uncontrollably (adv.)",
+        "controlled (adj.)",
+        "uncontrolled (adj.)",
+        "controlling (adj.)",
+        "controller (n.)",
+        "self-control (n.)",
+        "self-controlled (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The road to virtue in turn lay in understanding that destructive emotions like anger and jealousy are under our conscious control."
+    },
+    {
+      "word": "event",
+      "ipa": "/ɪˈvent/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự kiện",
+      "word_family": [
+        "eventful (adj.)",
+        "eventfully (adv.)",
+        "uneventful (adj.)",
+        "uneventfully (adv.)",
+        "eventual (adj.)",
+        "eventually (adv.)",
+        "eventuality (n.)"
+      ],
+      "found_in": "both",
+      "context": "In the words of Epictetus, external events I cannot control, but the choices I make with regard to them, I do control."
+    },
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪə.ri.əns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "kinh nghiệm, trải nghiệm",
+      "word_family": [
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
+      "found_in": "both",
+      "context": "The modern day philosopher and writer, Nassim Nicholas Taleb, defines a Stoic as someone who has a different perspective on experiences, which most of us would see as wholly negative."
+    },
+    {
+      "word": "fear",
+      "ipa": "/fɪə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Media & Communication"
+      ],
+      "meaning_vi": "nỗi sợ hãi, lo ngại",
+      "word_family": [
+        "fear (v.)",
+        "fearful (adj.)",
+        "fearfully (adv.)",
+        "fearfulness (n.)",
+        "fearless (adj.)",
+        "fearlessly (adv.)",
+        "fearlessness (n.)",
+        "fearsome (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "A Stoic \"transforms fear into caution, pain into transformation, mistakes into initiation, and desire into undertaking\"."
+    },
+    {
+      "word": "leader",
+      "ipa": "/ˈliː.dər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Education & Learning"
+      ],
+      "meaning_vi": "trưởng đoàn, người dẫn đầu",
+      "word_family": [
+        "lead (v.)",
+        "lead (n.)",
+        "lead (adj.)",
+        "leadership (n.)",
+        "leaderless (adj.)",
+        "leading (adj.)",
+        "leading (n.)",
+        "mislead (v.)",
+        "misleading (adj.)",
+        "misleadingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Today's political leaders are no different, with many finding their inspiration from the ancient texts."
+    },
+    {
+      "word": "mistake",
+      "ipa": "/mɪˈsteɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sai lầm, lỗi",
+      "word_family": [
+        "mistake (v.)",
+        "mistaken (adj.)",
+        "mistakenly (adv.)",
+        "unmistakable (adj.)",
+        "unmistakably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "A Stoic \"transforms fear into caution, pain into transformation, mistakes into initiation, and desire into undertaking\"."
+    },
+    {
+      "word": "neighbor",
+      "ipa": "/ˈneɪbə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hàng xóm",
+      "word_family": [
+        "neighbor (v.)",
+        "neighborhood (n.)",
+        "neighboring (adj.)",
+        "neighborly (adj.)",
+        "neighborliness (n.)",
+        "unneighborly (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "George Washington was introduced to Stoicism by his neighbors at age 17."
+    },
+    {
+      "word": "opinion",
+      "ipa": "/əˈpɪn.jən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "ý kiến, quan điểm",
+      "word_family": [
+        "opinionated (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Specifically, I am referring to Stoicism, which in my opinion is the most practical of all philosophies, and therefore the most appealing."
+    },
+    {
+      "word": "pain",
+      "ipa": "/peɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "nỗi đau, sự đau đớn",
+      "word_family": [
+        "pain (v.)",
+        "pained (adj.)",
+        "painful (adj.)",
+        "painfully (adv.)",
+        "painfulness (n.)",
+        "painless (adj.)",
+        "painlessly (adv.)",
+        "painlessness (n.)",
+        "painkiller (n.)",
+        "painkilling (adj.)",
+        "painstaking (adj.)",
+        "painstakingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "A Stoic \"transforms fear into caution, pain into transformation, mistakes into initiation, and desire into undertaking\"."
+    },
+    {
+      "word": "president",
+      "ipa": "/ˈprez.ɪ.dənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "chủ tịch",
+      "word_family": [
+        "presidency (n.)",
+        "presidential (adj.)",
+        "preside (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Using this definition as a model, we can see that throughout the centuries Stoicism has been practiced in more recent history by kings, presidents, artists, writers, and entrepreneurs."
+    },
+    {
+      "word": "solve",
+      "ipa": "/sɒlv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space",
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "giải quyết",
+      "word_family": [
+        "solution (n.)",
+        "solver (n.)",
+        "solvable (adj.)",
+        "unsolvable (adj.)",
+        "unsolved (adj.)",
+        "soluble (adj.)",
+        "insoluble (adj.)",
+        "solubility (n.)",
+        "insolubility (n.)"
+      ],
+      "found_in": "passage",
+      "context": "To solve their problems and to achieve their greatest triumphs."
+    },
+    {
+      "word": "therefore",
+      "ipa": "/ˈðeə.fɔːr/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space"
+      ],
+      "meaning_vi": "do đó, vì vậy",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Specifically, I am referring to Stoicism, which in my opinion is the most practical of all philosophies, and therefore the most appealing."
+    },
+    {
+      "word": "bed",
+      "ipa": "/bed/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đáy (hồ, sông, biển)",
+      "word_family": [
+        "bed (v.)",
+        "bedded (adj.)",
+        "bedding (n.)",
+        "embed (v.)",
+        "embedded (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Thomas Jefferson kept a copy of Seneca beside his bed."
+    },
+    {
+      "word": "challenging",
+      "ipa": "/ˈtʃæl.ɪn.dʒɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Work & Career",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Science & Space"
+      ],
+      "meaning_vi": "đầy thử thách, khó khăn",
+      "word_family": [
+        "challenge (n.)",
+        "challenge (v.)",
+        "challenger (n.)",
+        "challengingly (adv.)",
+        "unchallenged (adj.)",
+        "unchallenging (adj.)",
+        "challenged (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The idea is that we can take control of our lives by challenging the irrational beliefs that create our faulty thinking symptoms and behaviors by using logic instead."
+    },
+    {
+      "word": "finding",
+      "ipa": "/ˈfaɪn.dɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "phát hiện, kết quả nghiên cứu",
+      "word_family": [
+        "find (v.)",
+        "find (n.)",
+        "finder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Today's political leaders are no different, with many finding their inspiration from the ancient texts."
+    },
+    {
+      "word": "inspired",
+      "ipa": "/ɪnˈspaɪəd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "được truyền cảm hứng, đầy hứng khởi",
+      "word_family": [
+        "inspire (v.)",
+        "inspiration (n.)",
+        "inspirational (adj.)",
+        "inspirationally (adv.)",
+        "uninspired (adj.)",
+        "inspiring (adj.)",
+        "uninspiring (adj.)",
+        "inspiringly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The founding fathers of the United States were inspired by the philosophy."
+    },
+    {
+      "word": "intended",
+      "ipa": "/ɪnˈten.dɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "dự định, dự kiến",
+      "word_family": [
+        "intend (v.)",
+        "unintended (adj.)",
+        "intention (n.)",
+        "intentional (adj.)",
+        "unintentional (adj.)",
+        "intentionally (adv.)",
+        "unintentionally (adv.)",
+        "intentionality (n.)",
+        "intent (n.)",
+        "intent (adj.)",
+        "intently (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Cato definitely didn't, Marcus Aurelius never intended his Meditations to be anything but personal, Seneca's letters were, well, letters."
+    },
+    {
+      "word": "minister",
+      "ipa": "/ˈmɪn.ɪ.stər/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "bộ trưởng",
+      "word_family": [
+        "minister (v.)",
+        "ministerial (adj.)",
+        "ministry (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Wen Jiabao, the former prime minister of China, claims that Meditations is one of two books he travels with, and that he has read it more than 100 times over the course of his life."
+    },
+    {
+      "word": "note-taking",
+      "ipa": "/ˈnəʊtˌteɪkɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "kỹ năng ghi chép",
+      "word_family": [
+        "note-taker (n.)",
+        "notetaking (n.)",
+        "notetaker (n.)",
+        "note (n.)",
+        "note (v.)"
+      ],
+      "found_in": "passage",
+      "context": "And Epictetus' thoughts come to us by way of a note-taking student."
+    },
+    {
+      "word": "founding",
+      "ipa": "/ˈfaʊn.dɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sáng lập",
+      "word_family": [
+        "founding (n.)",
+        "found (v.)",
+        "foundation (n.)",
+        "foundational (adj.)",
+        "founder (n.)",
+        "co-founder (n.)",
+        "co-found (v.)"
+      ],
+      "found_in": "passage",
+      "context": "The founding fathers of the United States were inspired by the philosophy."
+    },
+    {
+      "word": "prime",
+      "ipa": "/praɪm/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đắc địa, tốt nhất, hàng đầu",
+      "word_family": [
+        "prime (v.)",
+        "prime (n.)",
+        "primed (adj.)",
+        "primer (n.)",
+        "primary (adj.)",
+        "primarily (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Wen Jiabao, the former prime minister of China, claims that Meditations is one of two books he travels with, and that he has read it more than 100 times over the course of his life."
     }
   ],
   "phrasal_verbs": [
@@ -2843,5 +3432,311 @@
         "Society & Demographics"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam16/cam16-t1-l4.mp3",
+  "audio_duration": 490.49,
+  "audio_sync": [
+    [
+      0,
+      11,
+      111,
+      0.08,
+      7.4
+    ],
+    [
+      0,
+      112,
+      168,
+      9.47,
+      13.51
+    ],
+    [
+      0,
+      169,
+      220,
+      64.14,
+      68.44
+    ],
+    [
+      1,
+      9,
+      101,
+      71.98,
+      79.04
+    ],
+    [
+      1,
+      102,
+      163,
+      79.04,
+      84.18
+    ],
+    [
+      1,
+      164,
+      227,
+      84.18,
+      89.8
+    ],
+    [
+      1,
+      228,
+      366,
+      90.33,
+      100.47
+    ],
+    [
+      1,
+      367,
+      532,
+      102.28,
+      115.44
+    ],
+    [
+      1,
+      533,
+      668,
+      116.44,
+      124.96
+    ],
+    [
+      1,
+      669,
+      806,
+      126.14,
+      136.5
+    ],
+    [
+      1,
+      807,
+      874,
+      136.5,
+      142.66
+    ],
+    [
+      2,
+      0,
+      149,
+      144.1,
+      154.68
+    ],
+    [
+      2,
+      150,
+      280,
+      155.6,
+      166.7
+    ],
+    [
+      2,
+      281,
+      349,
+      167.68,
+      172.28
+    ],
+    [
+      2,
+      350,
+      468,
+      173.36,
+      182.2
+    ],
+    [
+      2,
+      469,
+      652,
+      183.79,
+      197.19
+    ],
+    [
+      2,
+      653,
+      773,
+      198.68,
+      210.72
+    ],
+    [
+      3,
+      0,
+      184,
+      211.9,
+      226.5
+    ],
+    [
+      3,
+      185,
+      259,
+      232.08,
+      235.88
+    ],
+    [
+      3,
+      260,
+      332,
+      236.88,
+      241.84
+    ],
+    [
+      3,
+      333,
+      402,
+      241.84,
+      247.48
+    ],
+    [
+      3,
+      403,
+      457,
+      248.47,
+      252.11
+    ],
+    [
+      3,
+      458,
+      516,
+      253.96,
+      257.72
+    ],
+    [
+      3,
+      517,
+      691,
+      257.72,
+      271.62
+    ],
+    [
+      3,
+      692,
+      878,
+      272.96,
+      286.24
+    ],
+    [
+      3,
+      879,
+      982,
+      287.86,
+      293.98
+    ],
+    [
+      3,
+      983,
+      1145,
+      295.18,
+      306.98
+    ],
+    [
+      3,
+      1146,
+      1327,
+      308.55,
+      321.41
+    ],
+    [
+      4,
+      0,
+      191,
+      322.44,
+      334.96
+    ],
+    [
+      4,
+      192,
+      236,
+      335.78,
+      338.62
+    ],
+    [
+      4,
+      237,
+      403,
+      339.72,
+      351.46
+    ],
+    [
+      4,
+      404,
+      462,
+      352.82,
+      356.52
+    ],
+    [
+      4,
+      463,
+      610,
+      357.48,
+      367.3
+    ],
+    [
+      4,
+      611,
+      663,
+      367.98,
+      371.5
+    ],
+    [
+      5,
+      0,
+      147,
+      373.19,
+      384.61
+    ],
+    [
+      5,
+      148,
+      219,
+      385.46,
+      389.78
+    ],
+    [
+      5,
+      220,
+      268,
+      391,
+      394.78
+    ],
+    [
+      5,
+      269,
+      342,
+      395.43,
+      400.49
+    ],
+    [
+      5,
+      343,
+      376,
+      401.47,
+      403.35
+    ],
+    [
+      5,
+      377,
+      547,
+      404.34,
+      418.26
+    ],
+    [
+      5,
+      548,
+      605,
+      419.31,
+      422.97
+    ],
+    [
+      6,
+      11,
+      37,
+      424.67,
+      426.37
+    ],
+    [
+      6,
+      38,
+      94,
+      427.05,
+      430.63
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Stoicism</span></span></div><div><div><span><span>Stoicism</span><span> </span><span>is</span><span> </span><span>still</span><span> </span><span>relevant</span><span> </span><span>today</span><span> </span><span>because</span><span> </span><span>of</span><span> </span><span>its</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span><span>appeal</span><span>.</span></span></div><div><strong><span><span>Ancient</span><span> </span><span>Stoics</span></span></strong><ul><li><span><span>Stoicism</span><span> </span><span>was</span><span> </span><span>founded</span><span> </span><span>over</span><span> </span><span>2</span><span>,</span><span>000</span><span> </span><span>years</span><span> </span><span>ago</span><span> </span><span>in</span><span> </span><span>Greece</span><span>.</span></span></li><li><span><span>The</span><span> </span><span>Stoics</span><span>' </span><span>ideas</span><span> </span><span>are</span><span> </span><span>surprisingly</span><span> </span><span>well</span><span> </span><span>known</span><span>, </span><span>despite</span><span> </span><span>not</span><span> </span><span>being</span><span> </span><span>intended</span><span> </span><span>for</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span><span>.</span></span></li></ul></div><div><strong><span><span>Stoic</span><span> </span><span>principles</span></span></strong><ul><li><span><span>Happiness</span><span> </span><span>could</span><span> </span><span>be</span><span> </span><span>achieved</span><span> </span><span>by</span><span> </span><span>leading</span><span> </span><span>a</span><span> </span><span>virtuous</span><span> </span><span>life</span><span>.</span></span></li><li><span><span>Controlling</span><span> </span><span>emotions</span><span> </span><span>was</span><span> </span><span>essential</span><span>.</span></span></li><li><span><span>Epictetus</span><span> </span><span>said</span><span> </span><span>that</span><span> </span><span>external</span><span> </span><span>events</span><span> </span><span>cannot</span><span> </span><span>be</span><span> </span><span>controlled</span><span> </span><span>but</span><span> </span><span>the</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span><span>people</span><span> </span><span>make</span><span> </span><span>in</span><span> </span><span>response</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>controlled</span><span>.</span></span></li><li><span><span>A</span><span> </span><span>Stoic</span><span> </span><span>is</span><span> </span><span>someone</span><span> </span><span>who</span><span> </span><span>has</span><span> </span><span>a</span><span> </span><span>different</span><span> </span><span>view</span><span> </span><span>on</span><span> </span><span>experiences</span><span> </span><span>which</span><span> </span><span>others</span><span> </span><span>would</span><span> </span><span>consider</span><span> </span><span>as</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span><span>.</span></span></li></ul></div><div><strong><span><span>The</span><span> </span><span>influence</span><span> </span><span>of</span><span> </span><span>Stoicism</span></span></strong><ul><li><span><span>George</span><span> </span><span>Washington</span><span> </span><span>organised</span><span> </span><span>a</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>about</span><span> </span><span>Cato</span><span> </span><span>to</span><span> </span><span>motivate</span></span></li><li><span><span>The</span><span> </span><span>French</span><span> </span><span>artist</span><span> </span><span>Delacroix</span><span> </span><span>was</span><span> </span><span>a</span><span> </span><span>Stoic</span><span>.</span></span></li><li><span><span>Adam</span><span> </span><span>Smith</span><span>'</span><span>s</span><span> </span><span>ideas</span><span> </span><span>on</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span><span>were</span><span> </span><span>influenced</span><span> </span><span>by</span><span> </span><span>Stoicism</span><span>.</span></span></li><li><span><span>Some</span><span> </span><span>of</span><span> </span><span>today</span><span>'</span><span>s</span><span> </span><span>political</span><span> </span><span>leaders</span><span> </span><span>are</span><span> </span><span>inspired</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>Stoics</span><span>.</span></span></li><li><div><span><span>Cognitive</span><span> </span><span>Behaviour</span><span> </span><span>Therapy</span><span> (</span><span>CBT</span><span>)</span></span></div><ul><li><span><span>the</span><span> </span><span>treatment</span><span> </span><span>for</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>is</span><span> </span><span>based</span><span> </span><span>on</span><span> </span><span>ideas</span><span> </span><span>from</span><span> </span><span>Stoicism</span></span></li><li><span><span>people</span><span> </span><span>learn</span><span> </span><span>to</span><span> </span><span>base</span><span> </span><span>their</span><span> </span><span>thinking</span><span> </span><span>on</span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>.</span></span></li></ul></li><li><span><span>In</span><span> </span><span>business</span><span>, </span><span>people</span><span> </span><span>benefit</span><span> </span><span>from</span><span> </span><span>Stoicism</span><span> </span><span>by</span><span> </span><span>identifying</span><span> </span><span>obstacles</span><span> </span><span>as</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span><span>.</span></span></li></ul></div><div><strong><span><span>Relevance</span><span> </span><span>of</span><span> </span><span>Stoicism</span></span></strong><ul><li><span><span>It</span><span> </span><span>requires</span><span> </span><span>a</span><span> </span><span>lot</span><span> </span><span>of</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>but</span><span> </span><span>Stoicism</span><span> </span><span>can</span><span> </span><span>help</span><span> </span><span>people</span><span> </span><span>to</span><span> </span><span>lead</span><span> </span><span>a</span><span> </span><span>good</span><span> </span><span>life</span><span>.</span></span></li><li><span><span>It</span><span> </span><span>teaches</span><span> </span><span>people</span><span> </span><span>that</span><span> </span><span>having</span><span> </span><span>a</span><span> </span><span>strong</span><span> </span><span>character</span><span> </span><span>is</span><span> </span><span>more</span><span> </span><span>important</span><span> </span><span>than</span><span> </span><span>anything</span><span> </span><span>else</span><span>.</span></span></li></ul></div></div></div></div></div>"
 }

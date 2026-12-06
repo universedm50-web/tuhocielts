@@ -100,7 +100,7 @@
       "word": "address",
       "ipa": "/əˈdres/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -477,7 +477,7 @@
       "word": "wing",
       "ipa": "/wɪŋ/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -776,7 +776,7 @@
       "word": "corridor",
       "ipa": "/ˈkɒr.ɪ.dɔːr/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -841,7 +841,7 @@
       "word": "cover",
       "ipa": "/ˈkʌv.ər/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Education & Learning"
@@ -1195,7 +1195,7 @@
       "word": "unsure",
       "ipa": "/ʌnˈʃɔːr/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1288,6 +1288,43 @@
       ],
       "found_in": "passage",
       "context": "The floor seniors will introduce themselves later today, and answer any questions you have."
+    },
+    {
+      "word": "dine",
+      "ipa": "/daɪn/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "dùng bữa, ăn tối",
+      "word_family": [
+        "diner (n.)",
+        "dining (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…of the university.As you can see, the building you're in now, which contains this main lounge, the dining room, the recreation room, the kitchen, and the offices, was part of the original old house built in the 1840s to be used by the family of Geor…"
+    },
+    {
+      "word": "welcoming",
+      "ipa": "/ˈwelkəmɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "thân thiện, niềm nở, tạo cảm giác chào đón",
+      "word_family": [
+        "welcome (n.)",
+        "welcome (v.)",
+        "welcome (adj.)",
+        "unwelcome (adj.)",
+        "unwelcoming (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 2.You will hear an address by the college president, welcoming new students to a residential college.First, you have some time to look at questions 11 to 14.Now listen carefully to the first part of the talk, and answer questions 11 to 14."
     }
   ],
   "phrasal_verbs": [
@@ -1333,7 +1370,7 @@
     },
     {
       "phrase": "refer to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -1473,5 +1510,304 @@
         "Society & Demographics"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam2/cam2-t2-l2.mp3",
+  "audio_duration": 315.78,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      1.71,
+      2.83
+    ],
+    [
+      0,
+      20,
+      119,
+      4.34,
+      9.96
+    ],
+    [
+      0,
+      119,
+      175,
+      11.58,
+      16.38
+    ],
+    [
+      0,
+      175,
+      257,
+      36.26,
+      42.4
+    ],
+    [
+      1,
+      18,
+      46,
+      45.76,
+      46.68
+    ],
+    [
+      1,
+      46,
+      76,
+      46.9,
+      48.2
+    ],
+    [
+      1,
+      76,
+      102,
+      48.66,
+      50.34
+    ],
+    [
+      1,
+      103,
+      204,
+      50.34,
+      55.82
+    ],
+    [
+      1,
+      204,
+      444,
+      56.62,
+      71.34
+    ],
+    [
+      1,
+      444,
+      503,
+      72.22,
+      75.28
+    ],
+    [
+      1,
+      503,
+      652,
+      75.28,
+      85.65
+    ],
+    [
+      1,
+      652,
+      803,
+      86.94,
+      96.82
+    ],
+    [
+      1,
+      803,
+      902,
+      97.42,
+      102.96
+    ],
+    [
+      1,
+      902,
+      993,
+      102.96,
+      109.08
+    ],
+    [
+      1,
+      993,
+      1080,
+      110.16,
+      115.6
+    ],
+    [
+      1,
+      1080,
+      1127,
+      115.6,
+      118.82
+    ],
+    [
+      1,
+      1127,
+      1180,
+      119.64,
+      122.18
+    ],
+    [
+      1,
+      1180,
+      1245,
+      123.01,
+      126.49
+    ],
+    [
+      1,
+      1245,
+      1277,
+      126.93,
+      128.75
+    ],
+    [
+      2,
+      10,
+      97,
+      131.72,
+      138.42
+    ],
+    [
+      2,
+      97,
+      148,
+      158.08,
+      162.88
+    ],
+    [
+      3,
+      18,
+      109,
+      166.97,
+      171.59
+    ],
+    [
+      3,
+      109,
+      260,
+      172.67,
+      179.95
+    ],
+    [
+      3,
+      260,
+      343,
+      180.52,
+      186.18
+    ],
+    [
+      3,
+      343,
+      421,
+      186.18,
+      189.16
+    ],
+    [
+      3,
+      421,
+      502,
+      189.94,
+      194.06
+    ],
+    [
+      3,
+      502,
+      639,
+      194.82,
+      201.44
+    ],
+    [
+      3,
+      639,
+      703,
+      202.28,
+      205.22
+    ],
+    [
+      3,
+      703,
+      792,
+      206.24,
+      211.1
+    ],
+    [
+      3,
+      792,
+      892,
+      211.56,
+      217.22
+    ],
+    [
+      3,
+      892,
+      993,
+      218.16,
+      222.96
+    ],
+    [
+      3,
+      993,
+      1110,
+      224.28,
+      229.82
+    ],
+    [
+      3,
+      1110,
+      1179,
+      230.42,
+      234.3
+    ],
+    [
+      3,
+      1179,
+      1291,
+      234.3,
+      241.16
+    ],
+    [
+      3,
+      1291,
+      1379,
+      242.17,
+      246.89
+    ],
+    [
+      3,
+      1379,
+      1501,
+      247.51,
+      254.31
+    ],
+    [
+      3,
+      1501,
+      1670,
+      255.33,
+      264.25
+    ],
+    [
+      3,
+      1670,
+      1761,
+      264.25,
+      269.67
+    ],
+    [
+      3,
+      1761,
+      1868,
+      270.21,
+      275.21
+    ],
+    [
+      3,
+      1868,
+      1882,
+      275.73,
+      276.13
+    ],
+    [
+      4,
+      10,
+      39,
+      279.88,
+      281.62
+    ],
+    [
+      4,
+      39,
+      93,
+      282.68,
+      285.78
+    ]
+  ],
+  "questions_html": "<div><div><strong>Question 11</strong></div><div><div><p>Choose the correct letter, <strong>A, B, C or D</strong>.</p></div><div><div><div><div><span><span>11</span></span><span><span>Smith</span><span> </span><span>House</span><span> </span><span>was</span><span> </span><span>originally</span><span> </span><span>built</span><span> </span><span>as</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>a</span><span> </span><span>residential</span><span> </span><span>college</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>a</span><span> </span><span>family</span><span> </span><span>house</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>a</span><span> </span><span>university</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>an</span><span> </span><span>office</span><span> </span><span>block</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 12-14</strong></div><div><div><p>Complete the explanation of the room number.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam2-t2-l2-qimg-1.jpg\"></div><div><div><ul><li><span><span><span><span>12</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q12\"></span><span>wing</span></span></li><li><span><span><span><span>13</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q13\"></span></span></li><li><span><span>personal</span><span><span><span>14</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q14\"></span></span></li></ul></div></div></div></div></div><div><div><strong>Questions 15-17</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><span><span>15</span></span><span><span>Students</span><span> </span><span>need</span><span> </span><span>a</span><span> </span><span>front</span><span> </span><span>door</span><span> </span><span>key</span><span> </span><span>between</span><span><input placeholder=\"15\" type=\"text\" value=\"\" data-q=\"Q15\"></span><span>AND</span><span><input placeholder=\"15\" type=\"text\" value=\"\" data-q=\"Q15\"></span><span>.</span></span></div><div><span><span>16</span></span><span><span>In</span><span> </span><span>an</span><span> </span><span>emergency</span><span>, </span><span>students</span><span> </span><span>should</span><span> </span><span>use</span><span><input placeholder=\"16\" type=\"text\" value=\"\" data-q=\"Q16\"></span><span>.</span></span></div><div><span><span>17</span></span><span><span>Fees</span><span> </span><span>also</span><span> </span><span>cover</span><span> </span><span>some</span><span><input placeholder=\"17\" type=\"text\" value=\"\" data-q=\"Q17\"></span><span>charges</span><span>.</span></span></div></div></div></div></div><div><div><strong>Questions 18-20</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><span><span>HOUSE</span><span> </span><span>RULES</span></span></div><div><div><ul><li><span><span>No</span><span> </span><span>noise</span><span> </span><span>after</span><span> </span><span>9</span><span> </span><span>pm</span><span>.</span></span></li><li><span><span>Smoking</span><span> </span><span>only</span><span> </span><span>allowed</span><span> </span><span>on</span><span><span><span>18</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q18\"></span></span></li><li><span><span>No</span><span> </span><span>changes</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>made</span><span> </span><span>to</span><span><span><span>19</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q19\"></span></span></li><li><span><span>If</span><span> </span><span>you</span><span> </span><span>have</span><span> </span><span>any</span><span> </span><span>questions</span><span>, </span><span>ask</span><span> </span><span>the</span><span><span><span>20</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q20\"></span></span></li></ul></div></div></div></div></div></div>"
 }

@@ -339,7 +339,7 @@
       "word": "waterway",
       "ipa": "/ˈwɔːtəweɪ/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Transport & Infrastructure",
         "Environment & Nature"
@@ -473,7 +473,7 @@
       "word": "lock",
       "ipa": "/lɒk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "C1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -770,7 +770,7 @@
       "word": "millennium",
       "ipa": "/mɪˈleniəm/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology",
         "Society & Demographics"
@@ -972,7 +972,7 @@
       "word": "range",
       "ipa": "/reɪndʒ/",
       "pos": "v",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Technology & Innovation"
@@ -1129,7 +1129,7 @@
       "word": "structure",
       "ipa": "/ˈstrʌktʃə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Technology & Innovation"
@@ -1207,7 +1207,7 @@
       "word": "source",
       "ipa": "/sɔːs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language",
         "Science & Space"
@@ -1566,7 +1566,7 @@
       "word": "crane",
       "ipa": "/kreɪn/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "Technology & Innovation"
@@ -1633,7 +1633,7 @@
       "word": "stress",
       "ipa": "/stres/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Science & Space"
@@ -1799,7 +1799,7 @@
       "word": "fixed",
       "ipa": "/fɪkst/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation"
       ],
@@ -2181,7 +2181,7 @@
       "word": "pump",
       "ipa": "/pʌmp/",
       "pos": "v",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation"
       ],
@@ -2360,7 +2360,7 @@
       "word": "revolution",
       "ipa": "/ˌrevəˈluːʃn/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Technology & Innovation"
@@ -2384,7 +2384,7 @@
       "word": "upright",
       "ipa": "/ˈʌpraɪt/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Urbanization & Architecture"
@@ -2435,7 +2435,7 @@
       "word": "orbit",
       "ipa": "/ˈɔːbɪt/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Technology & Innovation"
@@ -2476,7 +2476,7 @@
       "word": "width",
       "ipa": "/wɪdθ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Urbanization & Architecture"
@@ -2537,7 +2537,7 @@
       "word": "aqueduct",
       "ipa": "/ˈækwɪdʌkt/",
       "pos": "n",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Transport & Infrastructure",
         "Urbanization & Architecture"
@@ -2973,6 +2973,820 @@
       ],
       "found_in": "question",
       "context": "Boat travels through tunnel beneath Roman _____"
+    },
+    {
+      "word": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "cho phép",
+      "word_family": [
+        "allowance (n.)",
+        "allowable (adj.)",
+        "allowably (adv.)",
+        "allowed (adj.)",
+        "unallowed (adj.)",
+        "disallow (v.)"
+      ],
+      "found_in": "passage",
+      "context": "A hydraulic clamp, which prevents the arms of the Wheel moving while the gondola is docked, is removed, allowing the Wheel to turn."
+    },
+    {
+      "word": "amount",
+      "ipa": "/əˈmaʊnt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "số lượng, khoản (tiền)",
+      "word_family": [
+        "amount (v.)"
+      ],
+      "found_in": "passage",
+      "context": "So when a boat enters a gondola, the amount of water leaving the gondola weighs exactly the same as the boat."
+    },
+    {
+      "word": "boil",
+      "ipa": "/bɔɪl/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Science & Space"
+      ],
+      "meaning_vi": "luộc, đun sôi",
+      "word_family": [
+        "boil (n.)",
+        "boiled (adj.)",
+        "boiler (n.)",
+        "boiling (adj.)",
+        "boiling (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…power It takes just 1.5 kilowatt-hours (5.4 MJ) of energy to rotate the Wheel - roughly the same as boiling eight small domestic kettles of water."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When the project was launched in 1994, the British Waterways authority was keen to create a dramatic twenty-first-century landmark which would not only be a fitting commemoration of the Millennium, but also a lasting symbol of the economic regeneration of the region."
+    },
+    {
+      "word": "connect",
+      "ipa": "/kəˈnekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Media & Communication",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "History & Archaeology",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "kết nối, đấu nối (đường dây điện thoại)",
+      "word_family": [
+        "connected (adj.)",
+        "connectedness (n.)",
+        "unconnected (adj.)",
+        "connection (n.)",
+        "connectivity (n.)",
+        "connector (n.)",
+        "connective (adj.)",
+        "disconnect (v.)",
+        "disconnected (adj.)",
+        "disconnection (n.)",
+        "reconnect (v.)",
+        "reconnection (n.)",
+        "interconnect (v.)",
+        "interconnected (adj.)",
+        "interconnection (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The axle connects to the outer arms of the Wheel, which begin to rotate at a speed of 1/8 of a revolution per minute."
+    },
+    {
+      "word": "direction",
+      "ipa": "/dəˈrekʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "định hướng, phương hướng",
+      "word_family": [
+        "direct (adj.)",
+        "direct (adv.)",
+        "direct (v.)",
+        "directed (adj.)",
+        "directional (adj.)",
+        "directionless (adj.)",
+        "directive (n.)",
+        "directive (adj.)",
+        "directly (adv.)",
+        "directness (n.)",
+        "director (n.)",
+        "directorate (n.)",
+        "directorial (adj.)",
+        "directorship (n.)",
+        "directory (n.)",
+        "indirect (adj.)",
+        "indirectly (adv.)",
+        "misdirect (v.)",
+        "misdirection (n.)",
+        "redirect (v.)",
+        "redirection (n.)",
+        "bidirectional (adj.)",
+        "unidirectional (adj.)",
+        "omnidirectional (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Two eight-metre-wide cogs orbit a fixed inner cog of the same width, connected by two smaller cogs travelling in the opposite direction to the outer cogs - so ensuring that the gondolas always remain level."
+    },
+    {
+      "word": "distance",
+      "ipa": "/ˈdɪs.təns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Science & Space",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "khoảng cách, quãng đường",
+      "word_family": [
+        "distance (v.)",
+        "distant (adj.)",
+        "distantly (adv.)",
+        "equidistant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Historically, the two canals had been joined near the town of Falkirk by a sequence of 11 locks - enclosed sections of canal in which the water level could be raised or lowered - that stepped down across a distance of 1.5 km."
+    },
+    {
+      "word": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Science & Space",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "năng lượng, nhiệt huyết",
+      "word_family": [
+        "energetic (adj.)",
+        "energetically (adv.)",
+        "energize (v.)",
+        "energise (v.)",
+        "energizing (adj.)",
+        "energising (adj.)",
+        "energized (adj.)",
+        "energizer (n.)",
+        "energiser (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…five and a half minutes while using very little power It takes just 1.5 kilowatt-hours (5.4 MJ) of energy to rotate the Wheel - roughly the same as boiling eight small domestic kettles of water."
+    },
+    {
+      "word": "enter",
+      "ipa": "/ˈen.tər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đi vào, bước vào",
+      "word_family": [
+        "entrance (n.)",
+        "entrant (n.)",
+        "entry (n.)",
+        "re-enter (v.)",
+        "re-entry (n.)"
+      ],
+      "found_in": "passage",
+      "context": "So when a boat enters a gondola, the amount of water leaving the gondola weighs exactly the same as the boat."
+    },
+    {
+      "word": "exactly",
+      "ipa": "/ɪɡˈzæktli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "chính xác, đích xác",
+      "word_family": [
+        "exact (adj.)",
+        "exact (v.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
+      ],
+      "found_in": "passage",
+      "context": "So when a boat enters a gondola, the amount of water leaving the gondola weighs exactly the same as the boat."
+    },
+    {
+      "word": "hole",
+      "ipa": "/həʊl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lỗ thủng, lỗ hổng",
+      "word_family": [
+        "hole (v.)",
+        "holey (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Over 45,000 bolt holes were matched with their bolts, and each bolt was hand-tightened."
+    },
+    {
+      "word": "huge",
+      "ipa": "/hjuːdʒ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "rất lớn, khổng lồ",
+      "word_family": [
+        "hugely (adv.)",
+        "hugeness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The eventual winner was a plan for the huge rotating steel boat lift which was to become The Falkirk Wheel."
+    },
+    {
+      "word": "litre",
+      "ipa": "/ˈliː.tər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "lít (đơn vị đo dung tích)",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Two diametrically opposed water-filled 'gondolas', each with a capacity of 360,000 litres, are fitted between the ends of the arms."
+    },
+    {
+      "word": "natural",
+      "ipa": "/ˈnætʃ.ər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về tự nhiên",
+      "word_family": [
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "nature (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The unique shape of the structure is claimed to have been inspired by various sources, both manmade and natural, most notably a Celtic double-headed axe, but also the vast turning Propeller of a ship, the ribcage of a whale Or the spine of a fish."
+    },
+    {
+      "word": "object",
+      "ipa": "/ˈɒb.dʒɪkt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "đồ vật, vật thể",
+      "word_family": [
+        "object (v.)",
+        "objection (n.)",
+        "objectionable (adj.)",
+        "objectionably (adv.)",
+        "unobjectionable (adj.)",
+        "objector (n.)",
+        "objective (adj.)",
+        "objective (n.)",
+        "objectively (adv.)",
+        "objectiveness (n.)",
+        "objectivity (n.)",
+        "objectify (v.)",
+        "objectification (n.)",
+        "objectless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This is because, according to Archimedes' principle of displacement, floating objects displace their own weight in water."
+    },
+    {
+      "word": "opposite",
+      "ipa": "/ˈɒpəzɪt/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "đối diện",
+      "word_family": [
+        "opposite (n.)",
+        "opposite (adj.)",
+        "opponent (n.)",
+        "oppose (v.)",
+        "opposed (adj.)",
+        "opposing (adj.)",
+        "opposite (adv.)",
+        "opposition (n.)",
+        "oppositional (adj.)",
+        "unopposed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Two eight-metre-wide cogs orbit a fixed inner cog of the same width, connected by two smaller cogs travelling in the opposite direction to the outer cogs - so ensuring that the gondolas always remain level."
+    },
+    {
+      "word": "position",
+      "ipa": "/pəˈzɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vị trí",
+      "word_family": [
+        "position (v.)",
+        "positional (adj.)",
+        "positioning (n.)",
+        "reposition (v.)",
+        "repositioning (n.)"
+      ],
+      "found_in": "both",
+      "context": "In the summer of 2001, the structure was then dismantled and transported on 35 lorries to Falkirk, before all being bolted back together again on the ground, and finally lifted into position in five large sections by crane."
+    },
+    {
+      "word": "project",
+      "ipa": "/ˈprɒdʒ.ekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dự án",
+      "word_family": [
+        "project (v.)",
+        "projected (adj.)",
+        "projection (n.)",
+        "projector (n.)",
+        "projectile (n.)",
+        "projectile (adj.)",
+        "projectionist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Opened in 2002, it is central to the ambitious £84.5m Millennium Link project to restore navigability across Scotland by reconnecting the historic waterways of the Forth & Clyde and Union Canals."
+    },
+    {
+      "word": "system",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hệ thống",
+      "word_family": [
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "As the wheel rotates, the gondolas are kept in the up right position by a simple gearing system."
+    },
+    {
+      "word": "various",
+      "ipa": "/ˈveəriəs/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Science & Space",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Health & Medicine",
+        "Work & Career"
+      ],
+      "meaning_vi": "nhiều, đa dạng, khác nhau",
+      "word_family": [
+        "variously (adv.)",
+        "vary (v.)",
+        "variable (adj.)",
+        "variable (n.)",
+        "variability (n.)",
+        "variably (adv.)",
+        "invariable (adj.)",
+        "invariably (adv.)",
+        "variant (n.)",
+        "variant (adj.)",
+        "variation (n.)",
+        "varied (adj.)",
+        "unvaried (adj.)",
+        "variety (n.)",
+        "varying (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The unique shape of the structure is claimed to have been inspired by various sources, both manmade and natural, most notably a Celtic double-headed axe, but also the vast turning Propeller of a ship, the ribcage of a whale Or the spine of a fish."
+    },
+    {
+      "word": "weigh",
+      "ipa": "/weɪ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "nặng, có trọng lượng là",
+      "word_family": [
+        "weighing (n.)",
+        "weight (n.)",
+        "weight (v.)",
+        "weighted (adj.)",
+        "unweighted (adj.)",
+        "weighting (n.)",
+        "weighty (adj.)",
+        "weightily (adv.)",
+        "weightiness (n.)",
+        "weightless (adj.)",
+        "weightlessly (adv.)",
+        "weightlessness (n.)",
+        "outweigh (v.)",
+        "overweight (adj.)",
+        "underweight (adj.)"
+      ],
+      "found_in": "both",
+      "context": "These gondolas always weigh the same, whether or not they are carrying boats."
+    },
+    {
+      "word": "balanced",
+      "ipa": "/ˈbæl.ənst/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication"
+      ],
+      "meaning_vi": "cân bằng, cân đối",
+      "word_family": [
+        "balance (n.)",
+        "balance (v.)",
+        "unbalanced (adj.)",
+        "imbalance (n.)",
+        "imbalanced (adj.)",
+        "rebalance (v.)",
+        "rebalance (n.)"
+      ],
+      "found_in": "passage",
+      "context": "This keeps the Wheel balanced and so, despite its enormous mass, it rotates through 180° in five and a half minutes while using very little power It takes just 1.5 kilowat…"
+    },
+    {
+      "word": "enclosed",
+      "ipa": "/ɪnˈkləʊzd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "kín, khép kín, chật hẹp",
+      "word_family": [
+        "enclose (v.)",
+        "enclosure (n.)",
+        "unenclosed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Historically, the two canals had been joined near the town of Falkirk by a sequence of 11 locks - enclosed sections of canal in which the water level could be raised or lowered - that stepped down across a distance of 1.5 km."
+    },
+    {
+      "word": "floating",
+      "ipa": "/ˈfləʊ.tɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "nổi trên mặt nước",
+      "word_family": [
+        "float (v.)",
+        "float (n.)",
+        "flotation (n.)",
+        "floatation (n.)",
+        "floater (n.)",
+        "afloat (adj.)",
+        "afloat (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "This is because, according to Archimedes' principle of displacement, floating objects displace their own weight in water."
+    },
+    {
+      "word": "inspired",
+      "ipa": "/ɪnˈspaɪəd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "được truyền cảm hứng, đầy hứng khởi",
+      "word_family": [
+        "inspire (v.)",
+        "inspiration (n.)",
+        "inspirational (adj.)",
+        "inspirationally (adv.)",
+        "uninspired (adj.)",
+        "inspiring (adj.)",
+        "uninspiring (adj.)",
+        "inspiringly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The unique shape of the structure is claimed to have been inspired by various sources, both manmade and natural, most notably a Celtic double-headed axe, but also the vast turning Propeller of a ship, the ribcage of a whale Or the spine of a fish."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The remaining 11 metres of lift needed to reach the Union Canal is achieved by means of a pair of locks."
+    },
+    {
+      "word": "opposed",
+      "ipa": "/əˈpəʊzd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đối lập, trái ngược nhau",
+      "word_family": [
+        "opponent (n.)",
+        "oppose (v.)",
+        "opposing (adj.)",
+        "opposite (adj.)",
+        "opposite (n.)",
+        "opposite (prep.)",
+        "opposite (adv.)",
+        "opposition (n.)",
+        "oppositional (adj.)",
+        "unopposed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Two diametrically opposed water-filled 'gondolas', each with a capacity of 360,000 litres, are fitted between the ends of the arms."
+    },
+    {
+      "word": "opposing",
+      "ipa": "/əˈpəʊzɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Media & Communication",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đối lập, trái ngược",
+      "word_family": [
+        "opponent (n.)",
+        "oppose (v.)",
+        "opposed (adj.)",
+        "opposite (adj.)",
+        "opposite (n.)",
+        "opposite (prep.)",
+        "opposite (adv.)",
+        "opposition (n.)",
+        "oppositional (adj.)",
+        "unopposed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The Wheel consists of two sets of opposing axe-shaped arms, attached about 25 metres apart to a fixed central spine."
+    },
+    {
+      "word": "arm",
+      "ipa": "/ɑːm/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trang bị (kiến thức, thông tin)",
+      "word_family": [
+        "arm (n.)",
+        "armed (adj.)",
+        "unarmed (adj.)",
+        "armoury (n.)",
+        "armory (n.)",
+        "armament (n.)",
+        "disarm (v.)",
+        "disarmament (n.)",
+        "rearm (v.)",
+        "rearmament (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The Wheel consists of two sets of opposing axe-shaped arms, attached about 25 metres apart to a fixed central spine."
+    },
+    {
+      "word": "rolling",
+      "ipa": "/ˈrəʊlɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "cuộn trào, nhấp nhô liên tục (sóng biển)",
+      "word_family": [
+        "roll (n.)",
+        "roll (v.)",
+        "roller (n.)",
+        "rolling (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Numerous ideas were submitted for the Project, including concepts ranging from rolling eggs to tilting tanks, from giant see-saws to overhead monorails."
+    },
+    {
+      "word": "steppe",
+      "ipa": "/step/",
+      "pos": "n",
+      "cefr": "C2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "thảo nguyên (vùng đồng cỏ khô rộng lớn ở Á-Âu)",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Historically, the two canals had been joined near the town of Falkirk by a sequence of 11 locks - enclosed sections of canal in which the water level could be raised or lowered - that stepped down across a distance of 1.5 km."
     }
   ],
   "phrasal_verbs": [
@@ -3042,7 +3856,7 @@
     },
     {
       "phrase": "put together",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation"
       ],
@@ -3168,5 +3982,6 @@
         "Transport & Infrastructure"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 14-19</strong></div><div><div><p>Do the following statements agree with the information given in Reading Passage 2?</p><p>In boxes 14-19 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>TRUE</strong></em></td><td><em>if the statement agrees with the information</em></td></tr><tr><td><em><strong>FALSE</strong></em></td><td><em>if the statement contradicts the information</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if there is no information on this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>14</span></span><span><span>The</span><span> </span><span>Falkirk</span><span> </span><span>Wheel</span><span> </span><span>has</span><span> </span><span>linked</span><span> </span><span>the</span><span> </span><span>Forth</span><span> &amp; </span><span>Clyde</span><span> </span><span>Canal</span><span> </span><span>with</span><span> </span><span>the</span><span> </span><span>Union</span><span> </span><span>Canal</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>first</span><span> </span><span>time</span><span> </span><span>in</span><span> </span><span>their</span><span> </span><span>history</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>15</span></span><span><span>There</span><span> </span><span>was</span><span> </span><span>some</span><span> </span><span>opposition</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>design</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Falkirk</span><span> </span><span>Wheel</span><span> </span><span>at</span><span> </span><span>first</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>16</span></span><span><span>The</span><span> </span><span>Falkirk</span><span> </span><span>Wheel</span><span> </span><span>was</span><span> </span><span>initially</span><span> </span><span>put</span><span> </span><span>together</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>location</span><span> </span><span>where</span><span> </span><span>its</span><span> </span><span>components</span><span> </span><span>were</span><span> </span><span>manufactured</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>17</span></span><span><span>The</span><span> </span><span>Falkirk</span><span> </span><span>Wheel</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>only</span><span> </span><span>boat</span><span> </span><span>lift</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>world</span><span> </span><span>which</span><span> </span><span>has</span><span> </span><span>steel</span><span> </span><span>sections</span><span> </span><span>bolted</span><span> </span><span>together</span><span> </span><span>by</span><span> </span><span>hand</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>18</span></span><span><span>The</span><span> </span><span>weight</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>gondolas</span><span> </span><span>varies</span><span> </span><span>according</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>size</span><span> </span><span>of</span><span> </span><span>boat</span><span> </span><span>being</span><span> </span><span>carried</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>19</span></span><span><span>The</span><span> </span><span>construction</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Falkirk</span><span> </span><span>Wheel</span><span> </span><span>site</span><span> </span><span>took</span><span> </span><span>into</span><span> </span><span>account</span><span> </span><span>the</span><span> </span><span>presence</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>nearby</span><span> </span><span>ancient</span><span> </span><span>monument</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 20-26</strong></div><div><div><p>Label the diagram below.</p><p>Choose <strong>ONE WORD</strong> from the passage for each answer.</p><p>Write your answers in boxes 20-26 on your answer sheet.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam11-t1-r2-qimg-1.jpg\"></div><div><div><ul><li><span><span>A</span><span> </span><span>pair</span><span> </span><span>of</span><span><span><span>20</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q20\"></span><span>are</span><span> </span><span>lifted</span><span> </span><span>in</span><span> </span><span>order</span><span> </span><span>to</span><span> </span><span>shut</span><span> </span><span>out</span><span> </span><span>water</span><span> </span><span>from</span><span> </span><span>canal</span><span> </span><span>basin</span></span></li><li><span><span>A</span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span><span>is</span><span> </span><span>taken</span><span> </span><span>out</span><span>, </span><span>enabling</span><span> </span><span>Wheel</span><span> </span><span>to</span><span> </span><span>rotate</span></span></li><li><span><span>Hydraulic</span><span> </span><span>motors</span><span> </span><span>drive</span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span></span></li><li><span><span>A</span><span> </span><span>range</span><span> </span><span>of</span><span> </span><span>different-sized</span><span><span><span>23</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q23\"></span><span>ensures</span><span> </span><span>boat</span><span> </span><span>keeps</span><span> </span><span>upright</span></span></li><li><span><span>Boat</span><span> </span><span>reaches</span><span> </span><span>top</span><span> </span><span>Wheel</span><span>, </span><span>then</span><span> </span><span>moves</span><span> </span><span>directly</span><span> </span><span>onto</span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span></span></li><li><span><span>Boat</span><span> </span><span>travels</span><span> </span><span>through</span><span> </span><span>tunnel</span><span> </span><span>beneath</span><span> </span><span>Roman</span><span><span><span>25</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q25\"></span></span></li><li><span><span><span><span>26</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q26\"></span><span>raise</span><span> </span><span>boat</span><span> </span><span>11</span><span> </span><span>m</span><span> </span><span>to</span><span> </span><span>level</span><span> </span><span>of</span><span> </span><span>Union</span><span> </span><span>Canal</span></span></li></ul></div></div></div></div></div>"
 }

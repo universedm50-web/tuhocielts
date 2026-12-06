@@ -137,7 +137,7 @@
       "word": "major",
       "ipa": "/ˈmeɪdʒə(r)/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -229,7 +229,7 @@
       "word": "steel",
       "ipa": "/stiːl/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Technology & Innovation"
@@ -274,7 +274,7 @@
       "word": "apprenticeship",
       "ipa": "/əˈprentɪʃɪp/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -609,7 +609,7 @@
       "word": "site",
       "ipa": "/saɪt/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Business & Economy"
@@ -688,7 +688,7 @@
       "word": "ideal",
       "ipa": "/aɪˈdɪəl/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -1094,7 +1094,7 @@
       "word": "corridor",
       "ipa": "/ˈkɒrɪdɔː(r)/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1168,7 +1168,7 @@
       "word": "access",
       "ipa": "/ˈækses/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Urbanization & Architecture"
@@ -1210,7 +1210,7 @@
       "word": "courtyard",
       "ipa": "/ˈkɔːtjɑːd/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1260,7 +1260,7 @@
       "word": "canteen",
       "ipa": "/kænˈtiːn/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Agriculture & Food"
@@ -1394,7 +1394,7 @@
       "word": "resource",
       "ipa": "/rɪˈsɔːs/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1623,6 +1623,187 @@
       ],
       "found_in": "question",
       "context": "Plan of Stevenson's site (diagram)"
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "He set up this company when he finished his apprenticeship, in 1926, although he actually started making plans two years earlier, in 1924."
+    },
+    {
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "e rằng, rất tiếc (dùng để từ chối hoặc xác nhận một cách lịch sự)",
+      "word_family": [
+        "unafraid (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The meeting room is the last one on the right, and I'm afraid there's no natural daylight in the room."
+    },
+    {
+      "word": "crossing",
+      "ipa": "/ˈkrɒs.ɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "chuyến băng qua, hành trình vượt qua",
+      "word_family": [
+        "cross (v.)",
+        "cross (n.)",
+        "cross (adj.)",
+        "crossed (adj.)",
+        "uncrossed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "You can get to the warehouse by crossing to the far side of the courtyard, and then the door is on your right."
+    },
+    {
+      "word": "factory",
+      "ipa": "/ˈfæktri/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nhà máy, xí nghiệp",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "The factory is the very big room on the far side of the site."
+    },
+    {
+      "word": "manage",
+      "ipa": "/ˈmænɪdʒ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Law, Crime & Governance",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "xoay xở thành công, làm được việc khó",
+      "word_family": [
+        "manageable (adj.)",
+        "unmanageable (adj.)",
+        "manageably (adv.)",
+        "unmanageably (adv.)",
+        "manageability (n.)",
+        "management (n.)",
+        "manager (n.)",
+        "managerial (adj.)",
+        "managing (adj.)",
+        "mismanage (v.)",
+        "mismanagement (n.)"
+      ],
+      "found_in": "passage",
+      "context": "My name is Julia Simmons, and since the beginning of this year, I've been the managing director."
+    },
+    {
+      "word": "visitor",
+      "ipa": "/ˈvɪzɪtə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du khách, khách tham quan",
+      "word_family": [
+        "visit (v.)",
+        "visit (n.)",
+        "visiting (adj.)",
+        "visitation (n.)",
+        "revisit (v.)",
+        "unvisited (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "As you can see, we're in the reception area, which we try to make attractive and welcoming to visitors."
+    },
+    {
+      "word": "continuing",
+      "ipa": "/kənˈtɪnjuːɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "liên tục, tiếp diễn",
+      "word_family": [
+        "continue (v.)",
+        "continual (adj.)",
+        "continually (adv.)",
+        "continued (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuous (adj.)",
+        "continuously (adv.)",
+        "discontinue (v.)",
+        "discontinuation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You'll be using the meeting room quite often, and you'll find it by walking along the corridor to the left of the courtyard, and continuing along it to the end."
+    },
+    {
+      "word": "expanded",
+      "ipa": "/ɪkˈspændɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning"
+      ],
+      "meaning_vi": "được mở rộng",
+      "word_family": [
+        "expand (v.)",
+        "expandable (adj.)",
+        "expanding (adj.)",
+        "expanse (n.)",
+        "expansion (n.)",
+        "expansionary (adj.)",
+        "expansionism (n.)",
+        "expansionist (n.)",
+        "expansionist (adj.)",
+        "expansive (adj.)",
+        "expansively (adv.)",
+        "expansiveness (n.)",
+        "unexpanded (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Over the years, we've expanded the premises considerably."
     }
   ],
   "phrasal_verbs": [
@@ -1649,7 +1830,7 @@
     },
     {
       "phrase": "come about",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy"
       ],
@@ -1888,5 +2069,374 @@
         "Urbanization & Architecture"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam16/cam16-t1-l2.mp3",
+  "audio_duration": 416.66,
+  "audio_sync": [
+    [
+      0,
+      11,
+      133,
+      0,
+      8.51
+    ],
+    [
+      0,
+      134,
+      189,
+      9.86,
+      13.6
+    ],
+    [
+      0,
+      190,
+      241,
+      44.09,
+      48.21
+    ],
+    [
+      1,
+      15,
+      122,
+      51.76,
+      57.88
+    ],
+    [
+      1,
+      123,
+      187,
+      58.5,
+      61.82
+    ],
+    [
+      1,
+      188,
+      284,
+      61.82,
+      68.12
+    ],
+    [
+      1,
+      285,
+      321,
+      70.55,
+      72.51
+    ],
+    [
+      1,
+      322,
+      409,
+      73.29,
+      78.71
+    ],
+    [
+      1,
+      410,
+      427,
+      79.05,
+      80.75
+    ],
+    [
+      1,
+      428,
+      566,
+      81.61,
+      92.33
+    ],
+    [
+      1,
+      567,
+      602,
+      92.33,
+      95.35
+    ],
+    [
+      1,
+      603,
+      791,
+      96.92,
+      109.02
+    ],
+    [
+      1,
+      792,
+      854,
+      109.02,
+      113.74
+    ],
+    [
+      1,
+      855,
+      976,
+      113.74,
+      121.76
+    ],
+    [
+      1,
+      977,
+      1071,
+      121.76,
+      128.06
+    ],
+    [
+      1,
+      1072,
+      1129,
+      129.77,
+      133.25
+    ],
+    [
+      1,
+      1130,
+      1226,
+      133.93,
+      140.23
+    ],
+    [
+      1,
+      1227,
+      1394,
+      141.11,
+      152.35
+    ],
+    [
+      1,
+      1395,
+      1507,
+      153.8,
+      161.02
+    ],
+    [
+      1,
+      1508,
+      1574,
+      161.02,
+      165.52
+    ],
+    [
+      1,
+      1575,
+      1660,
+      165.52,
+      171.92
+    ],
+    [
+      1,
+      1661,
+      1825,
+      172.8,
+      182.62
+    ],
+    [
+      1,
+      1826,
+      1944,
+      183.34,
+      191.12
+    ],
+    [
+      1,
+      1945,
+      1998,
+      191.52,
+      194.68
+    ],
+    [
+      2,
+      11,
+      98,
+      198.55,
+      204.07
+    ],
+    [
+      2,
+      99,
+      140,
+      234.58,
+      238.02
+    ],
+    [
+      3,
+      15,
+      85,
+      241.6,
+      246.58
+    ],
+    [
+      3,
+      86,
+      189,
+      246.58,
+      254.04
+    ],
+    [
+      3,
+      190,
+      325,
+      254.98,
+      263.64
+    ],
+    [
+      3,
+      326,
+      401,
+      264.18,
+      268.86
+    ],
+    [
+      3,
+      402,
+      445,
+      268.86,
+      271.94
+    ],
+    [
+      3,
+      446,
+      507,
+      271.94,
+      277.66
+    ],
+    [
+      3,
+      508,
+      619,
+      278.58,
+      285.44
+    ],
+    [
+      3,
+      620,
+      730,
+      286.32,
+      292.78
+    ],
+    [
+      3,
+      731,
+      785,
+      294.08,
+      297.34
+    ],
+    [
+      3,
+      786,
+      818,
+      297.92,
+      299.76
+    ],
+    [
+      3,
+      819,
+      887,
+      299.76,
+      305.06
+    ],
+    [
+      3,
+      888,
+      947,
+      305.8,
+      309.2
+    ],
+    [
+      3,
+      948,
+      1048,
+      309.2,
+      316.58
+    ],
+    [
+      3,
+      1049,
+      1209,
+      317.94,
+      329.36
+    ],
+    [
+      3,
+      1210,
+      1312,
+      329.36,
+      337.16
+    ],
+    [
+      3,
+      1313,
+      1368,
+      338.5,
+      341.7
+    ],
+    [
+      3,
+      1369,
+      1492,
+      342.12,
+      349.88
+    ],
+    [
+      3,
+      1493,
+      1563,
+      349.88,
+      355.26
+    ],
+    [
+      3,
+      1564,
+      1625,
+      355.26,
+      360.01
+    ],
+    [
+      3,
+      1626,
+      1689,
+      360.51,
+      364.37
+    ],
+    [
+      3,
+      1690,
+      1749,
+      365.15,
+      368.87
+    ],
+    [
+      3,
+      1750,
+      1779,
+      369.39,
+      371.17
+    ],
+    [
+      3,
+      1780,
+      1800,
+      371.17,
+      372.45
+    ],
+    [
+      3,
+      1801,
+      1845,
+      373.76,
+      376.6
+    ],
+    [
+      4,
+      11,
+      37,
+      380.36,
+      382.14
+    ],
+    [
+      4,
+      38,
+      97,
+      383,
+      386.8
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-14</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>11</span></span><span><span>Stevenson</span><span>'</span><span>s</span><span> </span><span>was</span><span> </span><span>founded</span><span> </span><span>in</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>1923</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>1924</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>1926</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>Originally</span><span>, </span><span>Stevenson</span><span>'</span><span>s</span><span> </span><span>manufactured</span><span> </span><span>goods</span><span> </span><span>for</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>healthcare</span><span> </span><span>industry</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>automotive</span><span> </span><span>industry</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>the</span><span> </span><span>machine</span><span> </span><span>tools</span><span> </span><span>industry</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>What</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>speaker</span><span> </span><span>say</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>company</span><span> </span><span>premises</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>The</span><span> </span><span>company</span><span> </span><span>has</span><span> </span><span>recently</span><span> </span><span>moved</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>The</span><span> </span><span>company</span><span> </span><span>has</span><span> </span><span>no</span><span> </span><span>plans</span><span> </span><span>to</span><span> </span><span>move</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>The</span><span> </span><span>company</span><span> </span><span>is</span><span> </span><span>going</span><span> </span><span>to</span><span> </span><span>move</span><span> </span><span>shortly</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>14</span></span><span><span>The</span><span> </span><span>programme</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>work</span><span> </span><span>experience</span><span> </span><span>group</span><span> </span><span>includes</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>time</span><span> </span><span>to</span><span> </span><span>do</span><span> </span><span>research</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>meetings</span><span> </span><span>with</span><span> </span><span>a</span><span> </span><span>teacher</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>talks</span><span> </span><span>by</span><span> </span><span>staff</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 15-20</strong></div><div><div><p>Label the map below.</p><p>Choose the correct letter, <strong>A-J</strong>, next to Questions 15-20.</p></div><div><div><span><span>Plan</span><span> </span><span>of</span><span> </span><span>Stevenson</span><span>'</span><span>s</span><span> </span><span>site</span></span></div><div><img alt=\"diagram\" src=\"./images/questions/cam16-t1-l2-qimg-1.jpg\"></div><div><div><span><span>15</span></span><span><span>coffee</span><span> </span><span>room</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>warehouse</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>staff</span><span> </span><span>canteen</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>meeting</span><span> </span><span>room</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>human</span><span> </span><span>resources</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>boardroom</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

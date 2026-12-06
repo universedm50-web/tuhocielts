@@ -220,7 +220,7 @@
       "word": "tobacco",
       "ipa": "/təˈbækəʊ/",
       "pos": "n",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Agriculture & Food"
@@ -958,7 +958,7 @@
       "word": "latter",
       "ipa": "/ˈlætə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "C1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -1103,7 +1103,7 @@
       "word": "harm",
       "ipa": "/hɑːm/",
       "pos": "n",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine"
       ],
@@ -1147,7 +1147,7 @@
       "word": "substantial",
       "ipa": "/səbˈstænʃl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "C1",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -1372,7 +1372,7 @@
       "word": "element",
       "ipa": "/ˈelɪmənt/",
       "pos": "n",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space"
       ],
@@ -1389,7 +1389,7 @@
       "word": "harmful",
       "ipa": "/ˈhɑːmfl/",
       "pos": "adj",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine"
       ],
@@ -1468,7 +1468,7 @@
       "word": "cell",
       "ipa": "/sel/",
       "pos": "n",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -1679,7 +1679,7 @@
       "word": "criticize",
       "ipa": "/ˈkrɪtɪsaɪz/",
       "pos": "v",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Media & Communication",
         "Society & Demographics"
@@ -1801,7 +1801,7 @@
       "word": "impact",
       "ipa": "/ˈɪmpækt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Society & Demographics"
@@ -2322,6 +2322,1249 @@
       ],
       "found_in": "question",
       "context": "Smoke-free public places offer the best solution."
+    },
+    {
+      "word": "ability",
+      "ipa": "/əˈbɪl.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "khả năng, năng lực",
+      "word_family": [
+        "able (adj.)",
+        "unable (adj.)",
+        "ably (adv.)",
+        "inability (n.)",
+        "disability (n.)",
+        "disable (v.)",
+        "disabled (adj.)",
+        "enable (v.)",
+        "enablement (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Carbon monoxide, for example, competes with oxygen in red blood cells and interferes with the blood's ability to deliver life-giving oxygen to the heart."
+    },
+    {
+      "word": "action",
+      "ipa": "/ˈækʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hành động, biện pháp xử lý",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "activity (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "both",
+      "context": "The study argues that the type of action needed against passive smoking should be similar to that being taken against illegal drugs and AIDS (SIDA)."
+    },
+    {
+      "word": "addition",
+      "ipa": "/əˈdɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "sự bổ sung; ngoài ra (in addition to)",
+      "word_family": [
+        "add (v.)",
+        "added (adj.)",
+        "additional (adj.)",
+        "additionally (adv.)",
+        "additive (n.)",
+        "additive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In addition to being responsible for more than 85 per cent of lung cancers, smoking is associated with cancers of, amongst others, the mouth, stomach and kidneys, and is thought to cause about 14 per cent of leukemia and cervical cancers."
+    },
+    {
+      "word": "affect",
+      "ipa": "/əˈfekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "ảnh hưởng đến, tác động đến",
+      "word_family": [
+        "affect (n.)",
+        "affected (adj.)",
+        "unaffected (adj.)",
+        "affectedly (adv.)",
+        "affecting (adj.)",
+        "affectingly (adv.)",
+        "affection (n.)",
+        "affectionate (adj.)",
+        "affectionately (adv.)",
+        "affective (adj.)",
+        "affectively (adv.)",
+        "disaffected (adj.)",
+        "disaffection (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Nicotine and other toxins in cigarette smoke activate small blood cells called platelets, which increases the likelihood of blood clots, thereby affecting blood circulation throughout the body."
+    },
+    {
+      "word": "argue",
+      "ipa": "/ˈɑːɡjuː/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "lập luận, tranh luận",
+      "word_family": [
+        "argument (n.)",
+        "arguable (adj.)",
+        "arguably (adv.)",
+        "argumentative (adj.)",
+        "argumentatively (adv.)",
+        "unarguable (adj.)",
+        "unarguably (adv.)"
+      ],
+      "found_in": "both",
+      "context": "They argue that those scientists are underestimating the damage done by passive smoking and, in support of their recent findings, cite some previous resear…"
+    },
+    {
+      "word": "attack",
+      "ipa": "/əˈtæk/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "History & Archaeology",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "tấn công",
+      "word_family": [
+        "attack (n.)",
+        "attacker (n.)",
+        "counterattack (n.)",
+        "counterattack (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…search which points to passive smoking as the cause for between 30,000 and 60,000 deaths from heart attacks each year in the United States."
+    },
+    {
+      "word": "blood",
+      "ipa": "/blʌd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "máu",
+      "word_family": [
+        "blood (v.)",
+        "bleed (v.)",
+        "bleeding (n.)",
+        "bleeding (adj.)",
+        "bloody (adj.)",
+        "bloodless (adj.)",
+        "bloodied (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Carbon monoxide, for example, competes with oxygen in red blood cells and interferes with the blood's ability to deliver life-giving oxygen to the heart."
+    },
+    {
+      "word": "breathe",
+      "ipa": "/briːð/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hít thở",
+      "word_family": [
+        "breath (n.)",
+        "breathable (adj.)",
+        "unbreathable (adj.)",
+        "breather (n.)",
+        "breathing (n.)",
+        "breathless (adj.)",
+        "breathlessly (adv.)",
+        "breathlessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Leaving aside the philosophical question of whether anyone should have to breathe someone else's cigarette smoke, the report suggests that the smoke experienced by many people in their daily lives is enough to produce substantial adverse effects on a person's heart and lungs."
+    },
+    {
+      "word": "breathing",
+      "ipa": "/ˈbriːðɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "hơi thở, sự hô hấp",
+      "word_family": [
+        "breath (n.)",
+        "breathe (v.)",
+        "breathable (adj.)",
+        "unbreathable (adj.)",
+        "breather (n.)",
+        "breathless (adj.)",
+        "breathlessly (adv.)",
+        "breathlessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Passive smoking, the breathing in of the side-stream smoke from the burning of tobacco between puffs or of the smoke exhaled by a smoker, also causes a serious health risk."
+    },
+    {
+      "word": "burn",
+      "ipa": "/bɜːn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "đốt cháy",
+      "word_family": [
+        "burn (n.)",
+        "burner (n.)",
+        "burning (n.)",
+        "burning (adj.)",
+        "burnt (adj.)",
+        "burned (adj.)",
+        "unburnt (adj.)",
+        "unburned (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Passive smoking, the breathing in of the side-stream smoke from the burning of tobacco between puffs or of the smoke exhaled by a smoker, also causes a serious health risk."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "In addition to being responsible for more than 85 per cent of lung cancers, smoking is associated with cancers of, amongst others, the mouth, stomach and kidneys, and is thought to cause about 14 per cent of leukemia and cervical cancers."
+    },
+    {
+      "word": "childhood",
+      "ipa": "/ˈtʃaɪld.hʊd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Education & Learning"
+      ],
+      "meaning_vi": "thời thơ ấu",
+      "word_family": [
+        "child (n.)",
+        "childish (adj.)",
+        "childishly (adv.)",
+        "childishness (n.)",
+        "childlike (adj.)",
+        "childless (adj.)",
+        "childlessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It has been calculated that 17 per cent of cases of lung cancer can be attributed to high levels of exposure to secondhand tobacco smoke during childhood and adolescence."
+    },
+    {
+      "word": "clearly",
+      "ipa": "/ˈklɪəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "rõ ràng",
+      "word_family": [
+        "clear (adj.)",
+        "clear (v.)",
+        "clear (adv.)",
+        "clearness (n.)",
+        "clearance (n.)",
+        "clearing (n.)",
+        "clarify (v.)",
+        "clarification (n.)",
+        "clarity (n.)",
+        "unclear (adj.)",
+        "unclearly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Smoking, it is believed, is responsible for 30 per cent of all deaths from cancer and clearly represents the most important preventable cause of cancer in countries like the United States today."
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "As an illustration of the health risks, in the case of a married couple where one partner is a smoker and one a non-smoker, the latter is believed to have a 30 per cent higher risk of death from heart disease because of passive smoking."
+    },
+    {
+      "word": "damage",
+      "ipa": "/ˈdæm.ɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Business & Economy",
+        "Agriculture & Food",
+        "History & Archaeology",
+        "Travel, Leisure & Sports",
+        "Science & Space"
+      ],
+      "meaning_vi": "tổn thương, thiệt hại",
+      "word_family": [
+        "damage (v.)",
+        "damages (n.)",
+        "damaged (adj.)",
+        "undamaged (adj.)",
+        "damaging (adj.)",
+        "damagingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "They argue that those scientists are underestimating the damage done by passive smoking and, in support of their recent findings, cite some previous research which points to passive smoking as the cause for…"
+    },
+    {
+      "word": "danger",
+      "ipa": "/ˈdeɪndʒə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự nguy hiểm, rủi ro",
+      "word_family": [
+        "dangerous (adj.)",
+        "dangerously (adv.)",
+        "endanger (v.)",
+        "endangered (adj.)",
+        "endangerment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A report published in 1992 by the US Environmental Protection Agency (EPA) emphasized the health dangers, especially from side-stream smoke."
+    },
+    {
+      "word": "drug",
+      "ipa": "/drʌɡ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "thuốc, dược phẩm",
+      "word_family": [
+        "drug (v.)",
+        "drugged (adj.)",
+        "druggist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The study argues that the type of action needed against passive smoking should be similar to that being taken against illegal drugs and AIDS (SIDA)."
+    },
+    {
+      "word": "effect",
+      "ipa": "/ɪˈfekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Work & Career"
+      ],
+      "meaning_vi": "hiệu ứng, tác động, ấn tượng",
+      "word_family": [
+        "effect (v.)",
+        "effective (adj.)",
+        "ineffective (adj.)",
+        "effectively (adv.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Leaving aside the philosophical question of whether anyone should have to breathe someone else's cigarette smoke, the report suggests that the smoke experienced by many people in their daily lives is enough to produce substantial adverse effects on a person's heart and lungs."
+    },
+    {
+      "word": "especially",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đặc biệt là",
+      "word_family": [
+        "especial (adj.)",
+        "special (adj.)",
+        "special (n.)",
+        "specialist (adj./n.)",
+        "specialize (v.)",
+        "specialization (n.)",
+        "specialty (n.)",
+        "specially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "A report published in 1992 by the US Environmental Protection Agency (EPA) emphasized the health dangers, especially from side-stream smoke."
+    },
+    {
+      "word": "experienced",
+      "ipa": "/ɪkˈspɪəriənst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "giàu kinh nghiệm, có kinh nghiệm",
+      "word_family": [
+        "experience (n./v.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Leaving aside the philosophical question of whether anyone should have to breathe someone else's cigarette smoke, the report suggests that the smoke experienced by many people in their daily lives is enough to produce substantial adverse effects on a person's heart and lungs."
+    },
+    {
+      "word": "figure",
+      "ipa": "/ˈfɪɡə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics",
+        "Education & Learning",
+        "Health & Medicine",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "con số, số liệu",
+      "word_family": [
+        "figure (v.)",
+        "figurative (adj.)",
+        "figuratively (adv.)",
+        "figurine (n.)",
+        "configure (v.)",
+        "configuration (n.)",
+        "disfigure (v.)",
+        "disfigurement (n.)",
+        "transfigure (v.)",
+        "transfiguration (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The risk of lung cancer also increases over the years of exposure and the figure jumps to 80 per cent if the spouse has been smoking four packs a day for 20 years."
+    },
+    {
+      "word": "further",
+      "ipa": "/ˈfɜː.ðər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm nữa, sâu hơn",
+      "word_family": [
+        "further (adv.)",
+        "further (v.)",
+        "furtherance (n.)",
+        "furthermore (adv.)",
+        "furthest (adj.)",
+        "furthest (adv.)",
+        "far (adj.)",
+        "far (adv.)",
+        "farther (adj.)",
+        "farther (adv.)",
+        "farthest (adj.)",
+        "farthest (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It further states that people who do not smoke do not have the benefit of their system adapting to the smoke inhalation."
+    },
+    {
+      "word": "include",
+      "ipa": "/ɪnˈkluːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "bao gồm, tính cả",
+      "word_family": [
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The report, published in the Journal of the American Medical Association (AMA), was based on the researchers' own earlier research but also includes a review of studies over the past few years."
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tăng, làm tăng lên",
+      "word_family": [
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "In recent times, scientific research has been providing evidence that years of cigarette smoking vastly increases the risk of developing fatal medical conditions."
+    },
+    {
+      "word": "likely",
+      "ipa": "/ˈlaɪk.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "có khả năng xảy ra",
+      "word_family": [
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)"
+      ],
+      "found_in": "both",
+      "context": "This type of smoke contains more, smaller particles and is therefore more likely to be deposited deep in the lungs."
+    },
+    {
+      "word": "mainly",
+      "ipa": "/ˈmeɪn.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "chủ yếu",
+      "word_family": [
+        "main (adj.)",
+        "main (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In 1990, smoking caused more than 84,000 deaths, mainly resulting from such problems as pneumonia, bronchitis and influenza."
+    },
+    {
+      "word": "partner",
+      "ipa": "/ˈpɑːtnə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Society & Demographics",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đối tác, thành viên hợp danh",
+      "word_family": [
+        "partner (v.)",
+        "partnership (n.)"
+      ],
+      "found_in": "both",
+      "context": "As an illustration of the health risks, in the case of a married couple where one partner is a smoker and one a non-smoker, the latter is believed to have a 30 per cent higher risk of death from heart disease because of passive smoking."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Leaving aside the philosophical question of whether anyone should have to breathe someone else's cigarette smoke, the report suggests that the smoke experienced by many people in their daily lives is enough to produce substantial adverse effects on a person's heart and lungs."
+    },
+    {
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cung cấp, bố trí sẵn",
+      "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In recent times, scientific research has been providing evidence that years of cigarette smoking vastly increases the risk of developing fatal medical conditions."
+    },
+    {
+      "word": "public",
+      "ipa": "/ˈpʌb.lɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "công chúng, người dân",
+      "word_family": [
+        "public (adj.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicity (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The UCSF researchers maintain that the simplest and most cost-effective action is to establish smoke-free work places, schools and public places."
+    },
+    {
+      "word": "recent",
+      "ipa": "/ˈriː.sənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
+      "meaning_vi": "gần đây, mới đây",
+      "word_family": [
+        "recently (adv.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In recent times, scientific research has been providing evidence that years of cigarette smoking vastly increases the risk of developing fatal medical conditions."
+    },
+    {
+      "word": "researcher",
+      "ipa": "/rɪˈsɜː.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Health & Medicine",
+        "Technology & Innovation",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "nhà nghiên cứu",
+      "word_family": [
+        "research (n.)",
+        "research (v.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "A more recent study by researchers at the University of California at San Francisco (UCSF) has shown that second-hand cigarette smoke does more harm to non-smokers than to smokers."
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà khoa học",
+      "word_family": [
+        "science (n.)",
+        "scientific (adj.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "They argue that those scientists are underestimating the damage done by passive smoking and, in support of their recent findings, cite some previous research which points t…"
+    },
+    {
+      "word": "second-hand",
+      "ipa": "/ˌsek.əndˈhænd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đã qua sử dụng, đồ cũ",
+      "word_family": [
+        "second-hand (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "A more recent study by researchers at the University of California at San Francisco (UCSF) has shown that second-hand cigarette smoke does more harm to non-smokers than to smokers."
+    },
+    {
+      "word": "serious",
+      "ipa": "/ˈsɪəriəs/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "nghiêm trọng",
+      "word_family": [
+        "seriously (adv.)",
+        "seriousness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Passive smoking, the breathing in of the side-stream smoke from the burning of tobacco between puffs or of the smoke exhaled by a smoker, also causes a serious health risk."
+    },
+    {
+      "word": "similar",
+      "ipa": "/ˈsɪm.ɪ.lər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tương tự, gần giống nhau",
+      "word_family": [
+        "similarity (n.)",
+        "similarly (adv.)",
+        "dissimilar (adj.)",
+        "dissimilarity (n.)",
+        "dissimilarly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The study argues that the type of action needed against passive smoking should be similar to that being taken against illegal drugs and AIDS (SIDA)."
+    },
+    {
+      "word": "smoker",
+      "ipa": "/ˈsməʊ.kər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "người hút thuốc lá",
+      "word_family": [
+        "smoke (n.)",
+        "smoke (v.)",
+        "smoked (adj.)",
+        "smokeless (adj.)",
+        "smoking (n.)",
+        "smoking (adj.)",
+        "smoky (adj.)",
+        "smokiness (n.)",
+        "nonsmoker (n.)",
+        "nonsmoking (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Passive smoking, the breathing in of the side-stream smoke from the burning of tobacco between puffs or of the smoke exhaled by a smoker, also causes a serious health risk."
+    },
+    {
+      "word": "stomach",
+      "ipa": "/ˈstʌmək/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "bụng, dạ dày",
+      "word_family": [
+        "stomach (v.)"
+      ],
+      "found_in": "passage",
+      "context": "In addition to being responsible for more than 85 per cent of lung cancers, smoking is associated with cancers of, amongst others, the mouth, stomach and kidneys, and is thought to cause about 14 per cent of leukemia and cervical cancers."
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "đề nghị, gợi ý",
+      "word_family": [
+        "suggestion (n.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Leaving aside the philosophical question of whether anyone should have to breathe someone else's cigarette smoke, the report suggests that the smoke experienced by many people in their daily lives is enough to produce substantial adverse effects on a person's heart and lungs."
+    },
+    {
+      "word": "system",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hệ thống",
+      "word_family": [
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
+      ],
+      "found_in": "both",
+      "context": "The study suggests that people who smoke cigarettes are continually damaging their cardiovascular system, which adapts in order to compensate for the effects of smoking."
+    },
+    {
+      "word": "therefore",
+      "ipa": "/ˈðeə.fɔːr/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space"
+      ],
+      "meaning_vi": "do đó, vì vậy",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "This type of smoke contains more, smaller particles and is therefore more likely to be deposited deep in the lungs."
+    },
+    {
+      "word": "throughout",
+      "ipa": "/θruːˈaʊt/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Work & Career",
+        "Media & Communication"
+      ],
+      "meaning_vi": "trong suốt",
+      "word_family": [
+        "throughout (adv.)",
+        "through (prep.)",
+        "through (adv.)",
+        "through (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Nicotine and other toxins in cigarette smoke activate small blood cells called platelets, which increases the likelihood of blood clots, thereby affecting blood circulation throughout the body."
+    },
+    {
+      "word": "aside",
+      "ipa": "/əˈsaɪd/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "bên cạnh, ngoại trừ",
+      "word_family": [
+        "aside (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Leaving aside the philosophical question of whether anyone should have to breathe someone else's cigarette smoke, the report suggests that the smoke experienced by many people in their daily lives is enough to produce substantial adverse effects on a person's heart and lungs."
+    },
+    {
+      "word": "damaging",
+      "ipa": "/ˈdæm.ɪ.dʒɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "gây hại, có hại",
+      "word_family": [
+        "damage (n./v.)",
+        "damages (n.)",
+        "damaged (adj.)",
+        "undamaged (adj.)",
+        "damagingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The study suggests that people who smoke cigarettes are continually damaging their cardiovascular system, which adapts in order to compensate for the effects of smoking."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This means that passive smoking is the third most preventable cause of death after active smoking and alcohol-related diseases."
+    },
+    {
+      "word": "resulting",
+      "ipa": "/rɪˈzʌl.tɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "phát sinh, là kết quả của",
+      "word_family": [
+        "result (n.)",
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In 1990, smoking caused more than 84,000 deaths, mainly resulting from such problems as pneumonia, bronchitis and influenza."
+    },
+    {
+      "word": "calculated",
+      "ipa": "/ˈkælkjuleɪtɪd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
+      "meaning_vi": "được tính toán kỹ lưỡng",
+      "word_family": [
+        "calculate (v.)",
+        "calculation (n.)",
+        "calculator (n.)",
+        "calculable (adj.)",
+        "incalculable (adj.)",
+        "incalculably (adv.)",
+        "calculatedly (adv.)",
+        "uncalculated (adj.)",
+        "calculating (adj.)",
+        "calculatingly (adv.)",
+        "miscalculate (v.)",
+        "miscalculation (n.)",
+        "recalculate (v.)",
+        "recalculation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It has been calculated that 17 per cent of cases of lung cancer can be attributed to high levels of exposure to secondhand tobacco smoke during childhood and adolescence."
+    },
+    {
+      "word": "doctor",
+      "ipa": "/ˈdɒktə(r)/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "giả mạo, chỉnh sửa gian lận (số liệu, doanh số)",
+      "word_family": [
+        "doctor (n.)",
+        "doctoral (adj.)",
+        "doctorate (n.)",
+        "doctored (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The American Medical Association represents about half of all US doctors and is a strong opponent of smoking."
+    },
+    {
+      "word": "marry",
+      "ipa": "/ˈmær.i/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "kết hợp hài hòa, khớp với nhau",
+      "word_family": [
+        "marriage (n.)",
+        "married (adj.)",
+        "unmarried (adj.)",
+        "marriageable (adj.)",
+        "remarry (v.)",
+        "remarriage (n.)",
+        "intermarry (v.)",
+        "intermarriage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "As an illustration of the health risks, in the case of a married couple where one partner is a smoker and one a non-smoker, the latter is believed to have a 30 per cent higher risk of death from heart disease because of passive smoking."
     }
   ],
   "phrasal_verbs": [
@@ -2358,7 +3601,7 @@
     },
     {
       "phrase": "take up",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics"
       ],
@@ -2469,5 +3712,6 @@
         "Health & Medicine"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 15-17</strong></div><div><div><p>Choose the correct letter, <strong>A, B, C or D</strong>.</p></div><div><div><div><div><span><span>15</span></span><span><span>According</span><span> </span><span>to</span><span> </span><span>information</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>text</span><span>, </span><span>leukaemia</span><span> </span><span>and</span><span> </span><span>pneumonia</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>are</span><span> </span><span>responsible</span><span> </span><span>for</span><span> </span><span>84</span><span>,</span><span>000</span><span> </span><span>deaths</span><span> </span><span>each</span><span> </span><span>year</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>are</span><span> </span><span>strongly</span><span> </span><span>linked</span><span> </span><span>to</span><span> </span><span>cigarette</span><span> </span><span>smoking</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>are</span><span> </span><span>strongly</span><span> </span><span>linked</span><span> </span><span>to</span><span> </span><span>lung</span><span> </span><span>cancer</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>result</span><span> </span><span>in</span><span> </span><span>30</span><span> </span><span>per</span><span> </span><span>cent</span><span> </span><span>of</span><span> </span><span>deaths</span><span> </span><span>per</span><span> </span><span>year</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>16</span></span><span><span>According</span><span> </span><span>to</span><span> </span><span>information</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>text</span><span>, </span><span>intake</span><span> </span><span>of</span><span> </span><span>carbon</span><span> </span><span>monoxide</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>inhibits</span><span> </span><span>the</span><span> </span><span>flow</span><span> </span><span>of</span><span> </span><span>oxygen</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>heart</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>increases</span><span> </span><span>absorption</span><span> </span><span>of</span><span> </span><span>other</span><span> </span><span>smoke</span><span> </span><span>particles</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>inhibits</span><span> </span><span>red</span><span> </span><span>blood</span><span> </span><span>cell</span><span> </span><span>formation</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>promotes</span><span> </span><span>nicotine</span><span> </span><span>absorption</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>17</span></span><span><span>According</span><span> </span><span>to</span><span> </span><span>information</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>text</span><span>, </span><span>intake</span><span> </span><span>of</span><span> </span><span>nicotine</span><span> </span><span>encourages</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>blood</span><span> </span><span>circulation</span><span> </span><span>through</span><span> </span><span>the</span><span> </span><span>body</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>activity</span><span> </span><span>of</span><span> </span><span>other</span><span> </span><span>toxins</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>blood</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>formation</span><span> </span><span>of</span><span> </span><span>blood</span><span> </span><span>clots</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>an</span><span> </span><span>increase</span><span> </span><span>of</span><span> </span><span>platelets</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>blood</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 18-21</strong></div><div><div><p>Do the following statements agree with the claims of the writer in Reading Passage 2?</p><p>In boxes 18-21 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>YES</strong></em></td><td><em>if the statement agrees with the claims of the writer</em></td></tr><tr><td><em><strong>NO</strong></em></td><td><em>if the statement contradicts the claims of the writer</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if it is impossible to say what the writer thinks about this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>18</span></span><span><span>Thirty</span><span> </span><span>per</span><span> </span><span>cent</span><span> </span><span>of</span><span> </span><span>deaths</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>United</span><span> </span><span>States</span><span> </span><span>are</span><span> </span><span>caused</span><span> </span><span>by</span><span> </span><span>smoking-related</span><span> </span><span>diseases</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>19</span></span><span><span>If</span><span> </span><span>one</span><span> </span><span>partner</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>marriage</span><span> </span><span>smokes</span><span>, </span><span>the</span><span> </span><span>other</span><span> </span><span>is</span><span> </span><span>likely</span><span> </span><span>to</span><span> </span><span>take</span><span> </span><span>up</span><span> </span><span>smoking</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>20</span></span><span><span>Teenagers</span><span> </span><span>whose</span><span> </span><span>parents</span><span> </span><span>smoke</span><span> </span><span>are</span><span> </span><span>at</span><span> </span><span>risk</span><span> </span><span>of</span><span> </span><span>getting</span><span> </span><span>lung</span><span> </span><span>cancer</span><span> </span><span>at</span><span> </span><span>some</span><span> </span><span>time</span><span> </span><span>during</span><span> </span><span>their</span><span> </span><span>lives</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>21</span></span><span><span>Opponents</span><span> </span><span>of</span><span> </span><span>smoking</span><span> </span><span>financed</span><span> </span><span>the</span><span> </span><span>UCSF</span><span> </span><span>study</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 22-24</strong></div><div><div><p>Choose ONE phrase from the list of phrases A-J below to complete each of the following sentences (Questions 22-24).</p><p>Choose the correct letter, <strong>A-J</strong>, next to Questions 22-24.</p></div><div><div><ul><li><span>A.</span><span><span>includes</span><span> </span><span>reviews</span><span> </span><span>of</span><span> </span><span>studies</span><span> </span><span>in</span><span> </span><span>its</span><span> </span><span>reports</span><span>.</span></span></li><li><span>B.</span><span><span>argues</span><span> </span><span>for</span><span> </span><span>stronger</span><span> </span><span>action</span><span> </span><span>against</span><span> </span><span>smoking</span><span> </span><span>in</span><span> </span><span>public</span><span> </span><span>places</span><span>.</span></span></li><li><span>C.</span><span><span>is</span><span> </span><span>one</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>two</span><span> </span><span>most</span><span> </span><span>preventable</span><span> </span><span>causes</span><span> </span><span>of</span><span> </span><span>death</span><span>.</span></span></li><li><span>D.</span><span><span>is</span><span> </span><span>more</span><span> </span><span>likely</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>at</span><span> </span><span>risk</span><span> </span><span>from</span><span> </span><span>passive</span><span> </span><span>smoking</span><span> </span><span>diseases</span><span>.</span></span></li><li><span>E.</span><span><span>is</span><span> </span><span>more</span><span> </span><span>harmful</span><span> </span><span>to</span><span> </span><span>non-smokersthan</span><span> </span><span>to</span><span> </span><span>smokers</span><span>.</span></span></li><li><span>F.</span><span><span>is</span><span> </span><span>less</span><span> </span><span>likely</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>at</span><span> </span><span>risk</span><span> </span><span>of</span><span> </span><span>contracting</span><span> </span><span>lung</span><span> </span><span>cancer</span><span>.</span></span></li><li><span>G.</span><span><span>is</span><span> </span><span>more</span><span> </span><span>likely</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>at</span><span> </span><span>risk</span><span> </span><span>of</span><span> </span><span>contracting</span><span> </span><span>various</span><span> </span><span>cancers</span><span>.</span></span></li><li><span>H.</span><span><span>opposes</span><span> </span><span>smoking</span><span> </span><span>and</span><span> </span><span>publishes</span><span> </span><span>research</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>subject</span><span>.</span></span></li><li><span>I.</span><span><span>is</span><span> </span><span>just</span><span> </span><span>as</span><span> </span><span>harmful</span><span> </span><span>to</span><span> </span><span>smokers</span><span> </span><span>as</span><span> </span><span>it</span><span> </span><span>is</span><span> </span><span>to</span><span> </span><span>non-smokers</span><span>.</span></span></li><li><span>J.</span><span><span>reduces</span><span> </span><span>the</span><span> </span><span>quantity</span><span> </span><span>of</span><span> </span><span>blood</span><span> </span><span>flowing</span><span> </span><span>around</span><span> </span><span>the</span><span> </span><span>body</span><span>.</span></span></li></ul></div><div><div><span><span>22</span></span><span><span>Passive</span><span> </span><span>smoking</span><span><button type=\"button\"><span><span>22</span></span></button></span></span></div><div><span><span>23</span></span><span><span>Compared</span><span> </span><span>with</span><span> </span><span>a</span><span> </span><span>non-smoker</span><span>, </span><span>a</span><span> </span><span>smoker</span><span><button type=\"button\"><span><span>23</span></span></button></span></span></div><div><span><span>24</span></span><span><span>The</span><span> </span><span>American</span><span> </span><span>Medical</span><span> </span><span>Association</span><span><button type=\"button\"><span><span>24</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 25-28</strong></div><div><div><p>Choose the correct letter, <strong>A-D</strong>, next to Questions 25-28.</p><div><em><strong>NB</strong> You may use any letter more than once.</em></div></div><div><div><div><span><span>Classify</span><span> </span><span>the</span><span> </span><span>following</span><span> </span><span>statements</span><span> </span><span>as</span><span> </span><span>being</span></span></div><ul><li><span>A.</span><span><span>a</span><span> </span><span>finding</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>UCSF</span><span> </span><span>study</span></span></li><li><span>B.</span><span><span>an</span><span> </span><span>opinion</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>UCSF</span><span> </span><span>study</span></span></li><li><span>C.</span><span><span>a</span><span> </span><span>finding</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>EPA</span><span> </span><span>report</span></span></li><li><span>D.</span><span><span>an</span><span> </span><span>assumption</span><span> </span><span>of</span><span> </span><span>consultants</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>tobacco</span><span> </span><span>industry</span></span></li></ul></div><div><div><span><span>25</span></span><span><span>Smokers</span><span>' </span><span>cardiovascular</span><span> </span><span>systems</span><span> </span><span>adapt</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>intake</span><span> </span><span>of</span><span> </span><span>environmental</span><span> </span><span>smoke</span><span>.</span><span><button type=\"button\"><span><span>25</span></span></button></span></span></div><div><span><span>26</span></span><span><span>There</span><span> </span><span>is</span><span> </span><span>a</span><span> </span><span>philosophical</span><span> </span><span>question</span><span> </span><span>as</span><span> </span><span>to</span><span> </span><span>whether</span><span> </span><span>people</span><span> </span><span>should</span><span> </span><span>have</span><span> </span><span>to</span><span> </span><span>inhale</span><span> </span><span>others</span><span>' </span><span>smoke</span><span>.</span><span><button type=\"button\"><span><span>26</span></span></button></span></span></div><div><span><span>27</span></span><span><span>Smoke-free</span><span> </span><span>public</span><span> </span><span>places</span><span> </span><span>offer</span><span> </span><span>the</span><span> </span><span>best</span><span> </span><span>solution</span><span>.</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div><div><span><span>28</span></span><span><span>The</span><span> </span><span>intake</span><span> </span><span>of</span><span> </span><span>side-stream</span><span> </span><span>smoke</span><span> </span><span>is</span><span> </span><span>more</span><span> </span><span>harmful</span><span> </span><span>than</span><span> </span><span>smoke</span><span> </span><span>exhaled</span><span> </span><span>by</span><span> </span><span>a</span><span> </span><span>smoker</span><span>.</span><span><button type=\"button\"><span><span>28</span></span></button></span></span></div></div></div></div></div>"
 }

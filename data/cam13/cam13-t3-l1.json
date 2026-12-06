@@ -133,7 +133,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -305,7 +305,7 @@
       "word": "reasonable",
       "ipa": "/ˈriːznəbl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -327,7 +327,7 @@
       "word": "typically",
       "ipa": "/ˈtɪpɪkli/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -450,7 +450,7 @@
       "word": "link",
       "ipa": "/lɪŋk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -560,7 +560,7 @@
       "word": "nightmare",
       "ipa": "/ˈnaɪtmeə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -857,7 +857,7 @@
       "word": "appreciate",
       "ipa": "/əˈpriːʃieɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Media & Communication"
@@ -997,7 +997,7 @@
       "word": "limited",
       "ipa": "/ˈlɪmɪtɪd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Urbanization & Architecture"
@@ -1119,6 +1119,114 @@
       ],
       "found_in": "question",
       "context": "_____ has excellent reputation"
+    },
+    {
+      "word": "brand",
+      "ipa": "/brænd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication"
+      ],
+      "meaning_vi": "thương hiệu, nhãn hiệu",
+      "word_family": [
+        "brand (v.)",
+        "branded (adj.)",
+        "unbranded (adj.)",
+        "branding (n.)",
+        "rebrand (v.)",
+        "rebranding (n.)"
+      ],
+      "found_in": "passage",
+      "context": "There are some nice restaurants in the city center, and a brand new cinema, which has only been open a couple of months."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, I can give you the name of my dentist too, in Bridge Street, if you're interested."
+    },
+    {
+      "word": "public",
+      "ipa": "/ˈpʌb.lɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "công chúng, người dân",
+      "word_family": [
+        "public (adj.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicity (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I work in the city center, so I don't have to use public transport."
+    },
+    {
+      "word": "agent",
+      "ipa": "/ˈeɪdʒənt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "tác nhân, hoạt chất",
+      "word_family": [
+        "agency (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We want to make some appointments with estate agents."
+    },
+    {
+      "word": "estate",
+      "ipa": "/ɪˈsteɪt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "điền trang, khu đất rộng lớn",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "We want to make some appointments with estate agents."
     }
   ],
   "phrasal_verbs": [
@@ -1134,7 +1242,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1293,5 +1401,647 @@
         "Transport & Infrastructure"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam13/cam13-t3-l1.mp3",
+  "audio_duration": 478.82,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      1.58,
+      2.68
+    ],
+    [
+      0,
+      22,
+      147,
+      4.25,
+      11.97
+    ],
+    [
+      0,
+      148,
+      202,
+      13.83,
+      17.43
+    ],
+    [
+      0,
+      203,
+      268,
+      43.02,
+      46.64
+    ],
+    [
+      0,
+      269,
+      347,
+      47.74,
+      52.88
+    ],
+    [
+      1,
+      7,
+      29,
+      52.88,
+      58.2
+    ],
+    [
+      2,
+      6,
+      20,
+      59.1,
+      60.34
+    ],
+    [
+      2,
+      21,
+      41,
+      60.94,
+      61.98
+    ],
+    [
+      2,
+      42,
+      73,
+      62.9,
+      64.44
+    ],
+    [
+      2,
+      74,
+      143,
+      65.32,
+      68.74
+    ],
+    [
+      3,
+      7,
+      33,
+      69.48,
+      72.28
+    ],
+    [
+      3,
+      34,
+      49,
+      72.78,
+      73.8
+    ],
+    [
+      4,
+      6,
+      52,
+      74.66,
+      78.46
+    ],
+    [
+      5,
+      7,
+      105,
+      79.12,
+      89.38
+    ],
+    [
+      6,
+      11,
+      45,
+      93.35,
+      95.51
+    ],
+    [
+      6,
+      46,
+      86,
+      96.55,
+      98.93
+    ],
+    [
+      6,
+      87,
+      106,
+      101.05,
+      101.95
+    ],
+    [
+      6,
+      107,
+      208,
+      103.41,
+      109.39
+    ],
+    [
+      6,
+      209,
+      254,
+      111.54,
+      115.14
+    ],
+    [
+      7,
+      7,
+      29,
+      119.23,
+      120.47
+    ],
+    [
+      8,
+      6,
+      20,
+      121.84,
+      122.68
+    ],
+    [
+      8,
+      21,
+      41,
+      123.38,
+      124.34
+    ],
+    [
+      8,
+      42,
+      73,
+      125.24,
+      126.78
+    ],
+    [
+      8,
+      74,
+      143,
+      127.58,
+      131.06
+    ],
+    [
+      9,
+      7,
+      33,
+      131.7,
+      134.62
+    ],
+    [
+      9,
+      34,
+      49,
+      135.06,
+      136.16
+    ],
+    [
+      10,
+      6,
+      52,
+      137,
+      140.9
+    ],
+    [
+      11,
+      7,
+      105,
+      141.38,
+      151.58
+    ],
+    [
+      12,
+      6,
+      23,
+      152.81,
+      154.29
+    ],
+    [
+      12,
+      24,
+      88,
+      154.29,
+      157.77
+    ],
+    [
+      13,
+      7,
+      79,
+      158.71,
+      165.99
+    ],
+    [
+      13,
+      80,
+      113,
+      166.59,
+      169.25
+    ],
+    [
+      13,
+      114,
+      203,
+      170.09,
+      177.95
+    ],
+    [
+      14,
+      6,
+      32,
+      178.97,
+      180.13
+    ],
+    [
+      14,
+      33,
+      67,
+      180.93,
+      182.65
+    ],
+    [
+      14,
+      68,
+      117,
+      183.65,
+      186.65
+    ],
+    [
+      15,
+      7,
+      10,
+      186.65,
+      187.33
+    ],
+    [
+      15,
+      11,
+      32,
+      187.33,
+      189.11
+    ],
+    [
+      15,
+      33,
+      100,
+      189.83,
+      195.15
+    ],
+    [
+      15,
+      101,
+      114,
+      195.91,
+      197.59
+    ],
+    [
+      16,
+      6,
+      33,
+      198.57,
+      200.11
+    ],
+    [
+      16,
+      34,
+      70,
+      200.65,
+      202.77
+    ],
+    [
+      17,
+      7,
+      43,
+      203.31,
+      207.47
+    ],
+    [
+      17,
+      44,
+      144,
+      208.77,
+      217.63
+    ],
+    [
+      17,
+      145,
+      193,
+      217.63,
+      222.52
+    ],
+    [
+      18,
+      6,
+      84,
+      223.08,
+      228.4
+    ],
+    [
+      19,
+      7,
+      26,
+      229.24,
+      230.76
+    ],
+    [
+      19,
+      27,
+      59,
+      231.93,
+      234.61
+    ],
+    [
+      19,
+      60,
+      98,
+      235.47,
+      238.73
+    ],
+    [
+      19,
+      99,
+      127,
+      239.15,
+      241.95
+    ],
+    [
+      20,
+      6,
+      18,
+      242.73,
+      243.39
+    ],
+    [
+      21,
+      7,
+      57,
+      244.05,
+      248.77
+    ],
+    [
+      21,
+      58,
+      91,
+      248.77,
+      251.75
+    ],
+    [
+      21,
+      92,
+      125,
+      252.55,
+      255.85
+    ],
+    [
+      21,
+      126,
+      164,
+      257.13,
+      259.77
+    ],
+    [
+      21,
+      165,
+      252,
+      259.77,
+      267.43
+    ],
+    [
+      21,
+      253,
+      305,
+      268.68,
+      273.62
+    ],
+    [
+      21,
+      306,
+      330,
+      274.28,
+      275.7
+    ],
+    [
+      22,
+      11,
+      105,
+      279.18,
+      310.21
+    ],
+    [
+      22,
+      106,
+      146,
+      310.21,
+      314.31
+    ],
+    [
+      23,
+      7,
+      127,
+      317.5,
+      326.98
+    ],
+    [
+      23,
+      128,
+      159,
+      327.91,
+      330.13
+    ],
+    [
+      24,
+      6,
+      39,
+      330.73,
+      332.47
+    ],
+    [
+      25,
+      7,
+      31,
+      332.89,
+      335.07
+    ],
+    [
+      25,
+      32,
+      85,
+      335.69,
+      339.57
+    ],
+    [
+      25,
+      86,
+      164,
+      340.49,
+      346.57
+    ],
+    [
+      25,
+      165,
+      226,
+      347.73,
+      352.51
+    ],
+    [
+      25,
+      227,
+      313,
+      353.31,
+      361.41
+    ],
+    [
+      25,
+      314,
+      380,
+      362.56,
+      367.6
+    ],
+    [
+      26,
+      6,
+      21,
+      368.7,
+      370.32
+    ],
+    [
+      27,
+      7,
+      47,
+      371.04,
+      374.28
+    ],
+    [
+      28,
+      6,
+      43,
+      375.05,
+      377.47
+    ],
+    [
+      29,
+      7,
+      46,
+      378.34,
+      381.1
+    ],
+    [
+      30,
+      6,
+      51,
+      382.02,
+      385.18
+    ],
+    [
+      30,
+      52,
+      105,
+      385.91,
+      388.81
+    ],
+    [
+      31,
+      7,
+      57,
+      389.65,
+      392.69
+    ],
+    [
+      32,
+      6,
+      19,
+      393.83,
+      394.31
+    ],
+    [
+      32,
+      20,
+      48,
+      395.11,
+      397.05
+    ],
+    [
+      33,
+      7,
+      63,
+      397.93,
+      403.67
+    ],
+    [
+      34,
+      6,
+      71,
+      404.82,
+      411.04
+    ],
+    [
+      35,
+      7,
+      17,
+      411.04,
+      412.99
+    ],
+    [
+      35,
+      18,
+      97,
+      414.41,
+      421.01
+    ],
+    [
+      35,
+      98,
+      116,
+      422.21,
+      423.45
+    ],
+    [
+      35,
+      117,
+      167,
+      423.91,
+      427.75
+    ],
+    [
+      36,
+      6,
+      16,
+      428.97,
+      429.19
+    ],
+    [
+      36,
+      17,
+      47,
+      430.17,
+      432.69
+    ],
+    [
+      36,
+      48,
+      82,
+      433.47,
+      435.63
+    ],
+    [
+      37,
+      7,
+      18,
+      436.19,
+      437.15
+    ],
+    [
+      37,
+      19,
+      42,
+      438.13,
+      439.43
+    ],
+    [
+      38,
+      11,
+      40,
+      443.04,
+      444.62
+    ],
+    [
+      38,
+      41,
+      90,
+      445.88,
+      448.82
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Moving</span><span> </span><span>to</span><span> </span><span>Banford</span><span> </span><span>City</span></span></div><div><div><span><em> (Example) </em><span><span>Linda</span><span> </span><span>recommends</span><span> </span><span>living</span><span> </span><span>in</span><span> </span><span>suburb</span><span> </span><span>of</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Dalton\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Accommodation</span></span></strong><ul><li><span><span>Average</span><span> </span><span>rent</span><span>: £</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>a</span><span> </span><span>month</span></span></li></ul></div><div><strong><span><span>Transport</span></span></strong><ul><li><span><span>Linda</span><span> </span><span>travels</span><span> </span><span>to</span><span> </span><span>work</span><span> </span><span>by</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>Limited</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>in</span><span> </span><span>city</span><span> </span><span>centre</span></span></li><li><span><span>Trains</span><span> </span><span>to</span><span> </span><span>London</span><span> </span><span>every</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>minutes</span></span></li><li><span><span>Poor</span><span> </span><span>train</span><span> </span><span>service</span><span> </span><span>at</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></div><div><strong><span><span>Advantages</span><span> </span><span>of</span><span> </span><span>living</span><span> </span><span>in</span><span> </span><span>Banford</span></span></strong><ul><li><span><span>New</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>opened</span><span> </span><span>recently</span></span></li><li><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>has</span><span> </span><span>excellent</span><span> </span><span>reputation</span></span></li><li><span><span>Good</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>on</span><span> </span><span>Bridge</span><span> </span><span>Street</span></span></li></ul></div><div><strong><span><span>Meet</span><span> </span><span>Linda</span></span></strong><ul><li><span><span>Meet</span><span> </span><span>Linda</span><span> </span><span>on</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>after</span><span> </span><span>5</span><span>.</span><span>30</span><span> </span><span>pm</span></span></li><li><span><span>In</span><span> </span><span>the</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>opposite</span><span> </span><span>the</span><span> </span><span>station</span></span></li></ul></div></div></div></div></div>"
 }

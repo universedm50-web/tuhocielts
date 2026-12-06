@@ -406,7 +406,7 @@
       "word": "income",
       "ipa": "/ˈɪŋ.kʌm/",
       "pos": "n",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Work & Career"
@@ -536,7 +536,7 @@
       "word": "consequence",
       "ipa": "/ˈkɒn.sɪ.kwəns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Technology & Innovation"
@@ -687,7 +687,7 @@
       "word": "occupation",
       "ipa": "/ˌɒk.jʊˈpeɪ.ʃən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -735,7 +735,7 @@
       "word": "automation",
       "ipa": "/ˌɔː.təˈmeɪ.ʃən/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Work & Career"
@@ -812,7 +812,7 @@
       "word": "undertake",
       "ipa": "/ˌʌn.dəˈteɪk/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career"
       ],
@@ -936,7 +936,7 @@
       "word": "peripheral",
       "ipa": "/pəˈrɪf.ər.əl/",
       "pos": "adj",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -954,7 +954,7 @@
       "word": "novice",
       "ipa": "/ˈnɒv.ɪs/",
       "pos": "n",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -1031,7 +1031,7 @@
       "word": "instinct",
       "ipa": "/ˈɪn.stɪŋkt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Science & Space"
@@ -1294,7 +1294,7 @@
       "word": "advent",
       "ipa": "/ˈæd.vent/",
       "pos": "n",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Technology & Innovation",
         "History & Archaeology"
@@ -1639,6 +1639,3137 @@
       ],
       "found_in": "question",
       "context": "Authorities should take measures to ensure that there will be adequately paid work for everyone."
+    },
+    {
+      "word": "analyse",
+      "ipa": "/ˈæn.əl.aɪz/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Media & Communication"
+      ],
+      "meaning_vi": "phân tích",
+      "word_family": [
+        "analyze (v.)",
+        "analysis (n.)",
+        "analyst (n.)",
+        "analytical (adj.)",
+        "analytic (adj.)",
+        "analytically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Algorithms are capable of learning from data to undertake tasks that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence."
+    },
+    {
+      "word": "attract",
+      "ipa": "/əˈtrækt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "thu hút, hấp dẫn",
+      "word_family": [
+        "attraction (n.)",
+        "attractive (adj.)",
+        "attractively (adv.)",
+        "attractiveness (n.)",
+        "unattractive (adj.)",
+        "unattractively (adv.)",
+        "unattractiveness (n.)",
+        "attractor (n.)",
+        "attracted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Organisations are attracted to using algorithms because they want to make choices based on what they consider is 'perfect information', as well as to reduce costs and enhance productivity.\""
+    },
+    {
+      "word": "avoid",
+      "ipa": "/əˈvɔɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Transport & Infrastructure",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tránh, né tránh",
+      "word_family": [
+        "avoidance (n.)",
+        "avoidable (adj.)",
+        "unavoidable (adj.)",
+        "unavoidably (adv.)",
+        "avoidably (adv.)",
+        "avoidability (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's scenarios like these that many researchers are working to avoid."
+    },
+    {
+      "word": "campaign",
+      "ipa": "/kæmˈpeɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "chiến dịch",
+      "word_family": [
+        "campaign (v.)",
+        "campaigner (n.)",
+        "campaigning (n.)",
+        "campaigning (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "However, the company had started using a[n]... algorithm that defined when account managers should contact certain customers about which kinds of campaigns and what to offer them.\""
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "\"It's the laws that restrict the supply of capital to the job market, not the advent of new technologies that causes unemployment.\""
+    },
+    {
+      "word": "certain",
+      "ipa": "/ˈsɜː.tən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Business & Economy",
+        "Media & Communication",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "nhất định, nào đó",
+      "word_family": [
+        "certainly (adv.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "passage",
+      "context": "However, the company had started using a[n]... algorithm that defined when account managers should contact certain customers about which kinds of campaigns and what to offer them.\""
+    },
+    {
+      "word": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sự lựa chọn",
+      "word_family": [
+        "choice (adj.)",
+        "choose (v.)",
+        "choosy (adj.)",
+        "choosiness (n.)",
+        "chosen (adj.)",
+        "chooser (n.)",
+        "unchosen (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Organisations are attracted to using algorithms because they want to make choices based on what they consider is 'perfect information', as well as to reduce costs and enhance productivity.\""
+    },
+    {
+      "word": "client",
+      "ipa": "/ˈklaɪənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "khách hàng (sử dụng dịch vụ chuyên nghiệp)",
+      "word_family": [
+        "clientele (n.)",
+        "clientelism (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of experience to assess a situation and reach a decision."
+    },
+    {
+      "word": "colleague",
+      "ipa": "/ˈkɒl.iːɡ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Science & Space",
+        "Business & Economy",
+        "Society & Demographics",
+        "Education & Learning"
+      ],
+      "meaning_vi": "đồng nghiệp",
+      "word_family": [
+        "collegial (adj.)",
+        "collegiality (n.)",
+        "collegially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Pachidi and colleagues even observed people developing strategies to make the algorithm work to their own advantage."
+    },
+    {
+      "word": "consider",
+      "ipa": "/kənˈsɪd.ər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "xem xét, cân nhắc, cho rằng",
+      "word_family": [
+        "considerable (adj.)",
+        "considerably (adv.)",
+        "inconsiderable (adj.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "consideration (n.)",
+        "considering (prep.)",
+        "considering (conj.)",
+        "considered (adj.)",
+        "unconsidered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Organisations are attracted to using algorithms because they want to make choices based on what they consider is 'perfect information', as well as to reduce costs and enhance productivity.\""
+    },
+    {
+      "word": "contact",
+      "ipa": "/ˈkɒntækt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Science & Space",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "liên lạc, liên hệ",
+      "word_family": [
+        "contact (v.)",
+        "contactable (adj.)",
+        "contactless (adj.)",
+        "non-contact (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of experience to assess a situation and reach a decision."
+    },
+    {
+      "word": "contract",
+      "ipa": "/ˈkɒn.trækt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "hợp đồng",
+      "word_family": [
+        "contract (v.)",
+        "contraction (n.)",
+        "contractor (n.)",
+        "contractual (adj.)",
+        "contractually (adv.)",
+        "contracted (adj.)",
+        "contracting (adj.)",
+        "contractile (adj.)",
+        "subcontract (v.)",
+        "subcontract (n.)",
+        "subcontractor (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Algorithms are capable of learning from data to undertake tasks that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence."
+    },
+    {
+      "word": "control",
+      "ipa": "/kənˈtrəʊl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "History & Archaeology",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "quyền kiểm soát, sự kiểm soát",
+      "word_family": [
+        "control (v.)",
+        "controllable (adj.)",
+        "uncontrollable (adj.)",
+        "uncontrollably (adv.)",
+        "controlled (adj.)",
+        "uncontrolled (adj.)",
+        "controlling (adj.)",
+        "controller (n.)",
+        "self-control (n.)",
+        "self-controlled (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Another issue is the extent to which the technology influences or even controls the workforce."
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "passage",
+      "context": "However, the company had started using a[n]... algorithm that defined when account managers should contact certain customers about which kinds of campaigns and what to offer them.\""
+    },
+    {
+      "word": "data",
+      "ipa": "/ˈdeɪ.tə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space",
+        "Education & Learning",
+        "Health & Medicine",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "dữ liệu",
+      "word_family": [
+        "datum (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening as a result of the 'algorithmication' of jobs that are dependent on data rather than on production - the so-called knowledge economy."
+    },
+    {
+      "word": "define",
+      "ipa": "/dɪˈfaɪn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Work & Career",
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "xác định rõ, định nghĩa",
+      "word_family": [
+        "definable (adj.)",
+        "undefinable (adj.)",
+        "defined (adj.)",
+        "undefined (adj.)",
+        "defining (adj.)",
+        "definite (adj.)",
+        "indefinite (adj.)",
+        "definitely (adv.)",
+        "indefinitely (adv.)",
+        "definiteness (n.)",
+        "indefiniteness (n.)",
+        "definition (n.)",
+        "definitive (adj.)",
+        "definitively (adv.)",
+        "redefine (v.)",
+        "redefinition (n.)"
+      ],
+      "found_in": "passage",
+      "context": "However, the company had started using a[n]... algorithm that defined when account managers should contact certain customers about which kinds of campaigns and what to offer them.\""
+    },
+    {
+      "word": "deliver",
+      "ipa": "/dɪˈlɪvə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Media & Communication"
+      ],
+      "meaning_vi": "vận chuyển, cung cấp đến",
+      "word_family": [
+        "deliverable (adj.)",
+        "deliverable (n.)",
+        "deliverance (n.)",
+        "deliverer (n.)",
+        "delivery (n.)",
+        "undelivered (adj.)",
+        "redeliver (v.)",
+        "redelivery (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They deliver humankind the capacity to live in a way that nobody could have once imagined,\" he adds."
+    },
+    {
+      "word": "designer",
+      "ipa": "/dɪˈzaɪ.nər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nhà thiết kế",
+      "word_family": [
+        "design (n.)",
+        "design (v.)",
+        "designed (adj.)",
+        "designing (adj.)",
+        "redesign (n.)",
+        "redesign (v.)"
+      ],
+      "found_in": "passage",
+      "context": "The algorithm - usually built by external designers - often becomes the keeper of knowledge, she explains."
+    },
+    {
+      "word": "develop",
+      "ipa": "/dɪˈvel.əp/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Health & Medicine",
+        "History & Archaeology",
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "phát triển, xây dựng",
+      "word_family": [
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "development (n.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdeveloped (adj.)",
+        "undeveloped (adj.)"
+      ],
+      "found_in": "both",
+      "context": "\"If routine cognitive tasks are taken over by AI, how do professions develop their future experts?\" she asks."
+    },
+    {
+      "word": "economic",
+      "ipa": "/ˌekəˈnɒmɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thuộc về kinh tế",
+      "word_family": [
+        "economy (n.)",
+        "economical (adj.)",
+        "uneconomical (adj.)",
+        "uneconomic (adj.)",
+        "economically (adv.)",
+        "uneconomically (adv.)",
+        "economics (n.)",
+        "economist (n.)",
+        "economize (v.)",
+        "economise (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…e coming changes with bold new policies that guarantee full employment, fair incomes and a thriving economic democracy."
+    },
+    {
+      "word": "economy",
+      "ipa": "/ɪˈkɒnəmi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "nền kinh tế",
+      "word_family": [
+        "economic (adj.)",
+        "economical (adj.)",
+        "uneconomic (adj.)",
+        "uneconomical (adj.)",
+        "economically (adv.)",
+        "uneconomically (adv.)",
+        "economics (n.)",
+        "economist (n.)",
+        "economize (v.)",
+        "economise (v.)"
+      ],
+      "found_in": "both",
+      "context": "Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening as a result of the 'algorithmication' of jobs that are dependent on data rather than on production - the so-called knowledge economy."
+    },
+    {
+      "word": "education",
+      "ipa": "/ˌedʒuˈkeɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "giáo dục, việc học hành",
+      "word_family": [
+        "educate (v.)",
+        "educated (adj.)",
+        "uneducated (adj.)",
+        "educational (adj.)",
+        "educationally (adv.)",
+        "educationalist (n.)",
+        "educationist (n.)",
+        "educative (adj.)",
+        "educator (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…jor transitions across the whole life course for everyone: \"The traditional trajectory of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,\" says Low."
+    },
+    {
+      "word": "effect",
+      "ipa": "/ɪˈfekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Work & Career"
+      ],
+      "meaning_vi": "hiệu ứng, tác động, ấn tượng",
+      "word_family": [
+        "effect (v.)",
+        "effective (adj.)",
+        "ineffective (adj.)",
+        "effectively (adv.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Automation - or 'embodied artificial intelligence' (AI) - is one aspect of the disruptive effects of technology on the labour market."
+    },
+    {
+      "word": "effectively",
+      "ipa": "/ɪˈfek.tɪv.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Education & Learning",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "một cách hiệu quả",
+      "word_family": [
+        "effect (n.)",
+        "effect (v.)",
+        "effective (adj.)",
+        "ineffective (adj.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Alternative explorations - where experimentation and human instinct lead to progress and new ideas - are effectively discouraged."
+    },
+    {
+      "word": "employment",
+      "ipa": "/ɪmˈplɔɪmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Business & Economy",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "việc làm, sự tuyển dụng",
+      "word_family": [
+        "employ (v.)",
+        "employ (n.)",
+        "employee (n.)",
+        "employer (n.)",
+        "employable (adj.)",
+        "employability (n.)",
+        "unemployable (adj.)",
+        "employed (adj.)",
+        "unemployed (adj.)",
+        "unemployment (n.)"
+      ],
+      "found_in": "both",
+      "context": "Instead, he envisages a multistage employment life: one where retraining happens across the life course, and where multiple jobs and no job happen by choice at different stages."
+    },
+    {
+      "word": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Media & Communication",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "yêu cầu, mong đợi",
+      "word_family": [
+        "expectation (n.)",
+        "expectancy (n.)",
+        "expectant (adj.)",
+        "expectantly (adv.)",
+        "expected (adj.)",
+        "expectedly (adv.)",
+        "unexpected (adj.)",
+        "unexpectedly (adv.)",
+        "unexpectedness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The number of jobs will increase: we would expect there to be 150 jobs.\""
+    },
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪə.ri.əns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "kinh nghiệm, trải nghiệm",
+      "word_family": [
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of experience to assess a situation and reach a decision."
+    },
+    {
+      "word": "expert",
+      "ipa": "/ˈek.spɜːt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Health & Medicine",
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "chuyên gia",
+      "word_family": [
+        "expert (adj.)",
+        "expertise (n.)",
+        "expertly (adv.)",
+        "expertness (n.)",
+        "inexpert (adj.)",
+        "inexpertly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"If routine cognitive tasks are taken over by AI, how do professions develop their future experts?\" she asks."
+    },
+    {
+      "word": "false",
+      "ipa": "/fɔːls/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Media & Communication"
+      ],
+      "meaning_vi": "sai sự thật, giả",
+      "word_family": [
+        "false (adv.)",
+        "falsehood (n.)",
+        "falsely (adv.)",
+        "falseness (n.)",
+        "falsify (v.)",
+        "falsification (n.)",
+        "falsity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"We are seeing cases where workers feed the algorithm with false data to reach their targets,\" she reports."
+    },
+    {
+      "word": "fixed",
+      "ipa": "/fɪkst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Science & Space",
+        "Work & Career"
+      ],
+      "meaning_vi": "cố định, gắn chặt",
+      "word_family": [
+        "fix (v.)",
+        "fix (n.)",
+        "fixedly (adv.)",
+        "fixedness (n.)",
+        "fixation (n.)",
+        "fixate (v.)",
+        "fixated (adj.)",
+        "fixture (n.)",
+        "fixer (n.)",
+        "fixable (adj.)",
+        "unfixed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "On the subject of job losses, Low believes the predictions are founded on a fallacy: \"It assumes that the number of jobs is fixed."
+    },
+    {
+      "word": "frequent",
+      "ipa": "/ˈfriː.kwənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Science & Space",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Health & Medicine",
+        "Media & Communication",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thường xuyên, hay gặp",
+      "word_family": [
+        "frequent (v.)",
+        "frequency (n.)",
+        "frequently (adv.)",
+        "infrequent (adj.)",
+        "infrequently (adv.)",
+        "infrequency (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of experience to assess a situation and reach a decision."
+    },
+    {
+      "word": "full-time",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "toàn thời gian",
+      "word_family": [
+        "full-timer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…involve major transitions across the whole life course for everyone: \"The traditional trajectory of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,\" says Low."
+    },
+    {
+      "word": "global",
+      "ipa": "/ˈɡləʊ.bəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "toàn cầu",
+      "word_family": [
+        "globe (n.)",
+        "globally (adv.)",
+        "globalize (v.)",
+        "globalise (v.)",
+        "globalization (n.)",
+        "globalisation (n.)",
+        "globalized (adj.)",
+        "globalised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "According to a leading business consultancy, 3-14% of the global workforce will need to switch to a different occupation within the next 10-15 years, and all workers will need to adapt as their occupations evolve alongside increasingly capable machines."
+    },
+    {
+      "word": "government",
+      "ipa": "/ˈɡʌv.ən.mənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "chính phủ",
+      "word_family": [
+        "govern (v.)",
+        "governance (n.)",
+        "governess (n.)",
+        "governmental (adj.)",
+        "nongovernmental (adj.)",
+        "governor (n.)",
+        "governorship (n.)",
+        "governable (adj.)",
+        "ungovernable (adj.)",
+        "ungoverned (adj.)",
+        "misgovern (v.)",
+        "misgovernment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "He adds: \"If there is going to be change to jobs as a result of AI and robotics then I'd like to see governments seizing the opportunity to improve policy to enforce good job security."
+    },
+    {
+      "word": "imagine",
+      "ipa": "/ɪˈmædʒ.ɪn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tưởng tượng, hình dung",
+      "word_family": [
+        "imagination (n.)",
+        "imaginative (adj.)",
+        "unimaginative (adj.)",
+        "imaginatively (adv.)",
+        "imaginary (adj.)",
+        "imaginable (adj.)",
+        "unimaginable (adj.)",
+        "unimaginably (adv.)",
+        "image (n.)",
+        "imagery (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They deliver humankind the capacity to live in a way that nobody could have once imagined,\" he adds."
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "He adds: \"If there is going to be change to jobs as a result of AI and robotics then I'd like to see governments seizing the opportunity to improve policy to enforce good job security."
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tăng, làm tăng lên",
+      "word_family": [
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "The number of jobs will increase: we would expect there to be 150 jobs.\""
+    },
+    {
+      "word": "individual",
+      "ipa": "/ˌɪn.dɪˈvɪdʒ.u.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cá thể, cá nhân",
+      "word_family": [
+        "individual (adj.)",
+        "individualism (n.)",
+        "individualist (n.)",
+        "individualist (adj.)",
+        "individualistic (adj.)",
+        "individualistically (adv.)",
+        "individuality (n.)",
+        "individualize (v.)",
+        "individualise (v.)",
+        "individualization (n.)",
+        "individualisation (n.)",
+        "individually (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Their objective is to make AI technologies more trustworthy and transparent, so that organisations and individuals understand how AI decisions are made."
+    },
+    {
+      "word": "industrial",
+      "ipa": "/ɪnˈdʌstriəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "History & Archaeology",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "thuộc về công nghiệp",
+      "word_family": [
+        "industry (n.)",
+        "industrialist (n.)",
+        "industrialism (n.)",
+        "industrialize (v.)",
+        "industrialise (v.)",
+        "industrialized (adj.)",
+        "industrialised (adj.)",
+        "industrialization (n.)",
+        "industrialisation (n.)",
+        "industrially (adv.)",
+        "pre-industrial (adj.)",
+        "post-industrial (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Just as the industrial revolution brought people past subsistence agriculture, and the corporate revolution enabled mass production, a third revolution has been pronounced."
+    },
+    {
+      "word": "instruction",
+      "ipa": "/ɪnˈstrʌk.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Technology & Innovation",
+        "Media & Communication"
+      ],
+      "meaning_vi": "sự giảng dạy, sự hướng dẫn",
+      "word_family": [
+        "instruct (v.)",
+        "instructional (adj.)",
+        "instructive (adj.)",
+        "instructively (adv.)",
+        "instructor (n.)",
+        "uninstructed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In cases like this, Pachidi believes, a short-sighted view begins to creep into working practices whereby workers learn through the \"algorithm's eyes\" and become dependent on its instructions."
+    },
+    {
+      "word": "intelligence",
+      "ipa": "/ɪnˈtelɪdʒəns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "trí thông minh",
+      "word_family": [
+        "intelligent (adj.)",
+        "intelligently (adv.)",
+        "unintelligent (adj.)",
+        "intelligentsia (n.)",
+        "intelligible (adj.)",
+        "unintelligible (adj.)",
+        "intelligibility (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Automation - or 'embodied artificial intelligence' (AI) - is one aspect of the disruptive effects of technology on the labour market."
+    },
+    {
+      "word": "issue",
+      "ipa": "/ˈɪʃ.uː/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Environment & Nature",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Law, Crime & Governance",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "vấn đề",
+      "word_family": [
+        "issue (v.)",
+        "issuance (n.)",
+        "issuer (n.)",
+        "reissue (v.)",
+        "reissue (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Another issue is the extent to which the technology influences or even controls the workforce."
+    },
+    {
+      "word": "knowledge",
+      "ipa": "/ˈnɒlɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space"
+      ],
+      "meaning_vi": "kiến thức, sự hiểu biết",
+      "word_family": [
+        "know (v.)",
+        "knowing (adj.)",
+        "knowingly (adv.)",
+        "unknowing (adj.)",
+        "unknowingly (adv.)",
+        "known (adj.)",
+        "unknown (adj.)",
+        "knowledgeable (adj.)",
+        "knowledgeably (adv.)",
+        "unknowledgeable (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening as a result of the 'algorithmication' of jobs that are dependent on data rather than on production - the so-called knowledge economy."
+    },
+    {
+      "word": "law",
+      "ipa": "/lɔː/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "luật pháp, quy định pháp luật",
+      "word_family": [
+        "lawful (adj.)",
+        "lawfully (adv.)",
+        "lawfulness (n.)",
+        "unlawful (adj.)",
+        "unlawfully (adv.)",
+        "unlawfulness (n.)",
+        "lawless (adj.)",
+        "lawlessly (adv.)",
+        "lawlessness (n.)",
+        "lawyer (n.)",
+        "outlaw (n.)",
+        "outlaw (v.)"
+      ],
+      "found_in": "passage",
+      "context": "\"It's the laws that restrict the supply of capital to the job market, not the advent of new technologies that causes unemployment.\""
+    },
+    {
+      "word": "leader",
+      "ipa": "/ˈliː.dər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Education & Learning"
+      ],
+      "meaning_vi": "trưởng đoàn, người dẫn đầu",
+      "word_family": [
+        "lead (v.)",
+        "lead (n.)",
+        "lead (adj.)",
+        "leadership (n.)",
+        "leaderless (adj.)",
+        "leading (adj.)",
+        "leading (n.)",
+        "mislead (v.)",
+        "misleading (adj.)",
+        "misleadingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…law to prepare for a fairer future of work and leisure.\" McGaughey's findings are a call to arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee full employment, fair incomes and…"
+    },
+    {
+      "word": "legal",
+      "ipa": "/ˈliː.ɡəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "thuộc về pháp lý, hợp pháp",
+      "word_family": [
+        "legality (n.)",
+        "legally (adv.)",
+        "legalize (v.)",
+        "legalise (v.)",
+        "legalization (n.)",
+        "legalisation (n.)",
+        "legalism (n.)",
+        "legalistic (adj.)",
+        "legalistically (adv.)",
+        "illegal (adj.)",
+        "illegally (adv.)",
+        "illegality (n.)",
+        "paralegal (n.)",
+        "paralegal (adj.)",
+        "extralegal (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Algorithms are capable of learning from data to undertake tasks that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence."
+    },
+    {
+      "word": "leisure",
+      "ipa": "/ˈleʒ.ər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Work & Career"
+      ],
+      "meaning_vi": "thời gian rảnh rỗi, sự giải trí",
+      "word_family": [
+        "leisurely (adj.)",
+        "leisurely (adv.)",
+        "leisured (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "We can 'reprogramme' the law to prepare for a fairer future of work and leisure.\" McGaughey's findings are a call to arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new poli…"
+    },
+    {
+      "word": "loss",
+      "ipa": "/lɒs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy",
+        "Law, Crime & Governance",
+        "Health & Medicine",
+        "Education & Learning",
+        "Agriculture & Food",
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sự mất mát, thiệt hại",
+      "word_family": [
+        "lose (v.)",
+        "loser (n.)",
+        "losing (adj.)",
+        "lost (adj.)"
+      ],
+      "found_in": "both",
+      "context": "On the subject of job losses, Low believes the predictions are founded on a fallacy: \"It assumes that the number of jobs is fixed."
+    },
+    {
+      "word": "major",
+      "ipa": "/ˈmeɪdʒər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Work & Career",
+        "Health & Medicine",
+        "Science & Space",
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chính, chuyên ngành chính",
+      "word_family": [
+        "major (v.)",
+        "major (n.)",
+        "majority (n.)",
+        "majorly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Economist Professor Hamish Low believes that the future of work will involve major transitions across the whole life course for everyone: \"The traditional trajectory of full-time education followed by full-time work followed by…"
+    },
+    {
+      "word": "medical",
+      "ipa": "/ˈmed.ɪ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thuộc y học, y tế",
+      "word_family": [
+        "medical (n.)",
+        "medically (adv.)",
+        "medic (n.)",
+        "medicine (n.)",
+        "medicinal (adj.)",
+        "medicinally (adv.)",
+        "medicate (v.)",
+        "medication (n.)",
+        "paramedic (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Algorithms are capable of learning from data to undertake tasks that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence."
+    },
+    {
+      "word": "opportunity",
+      "ipa": "/ˌɒp.əˈtʃuː.nə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cơ hội",
+      "word_family": [
+        "opportune (adj.)",
+        "inopportune (adj.)",
+        "opportunely (adv.)",
+        "inopportunely (adv.)",
+        "opportunism (n.)",
+        "opportunist (n.)",
+        "opportunist (adj.)",
+        "opportunistic (adj.)",
+        "opportunistically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "He adds: \"If there is going to be change to jobs as a result of AI and robotics then I'd like to see governments seizing the opportunity to improve policy to enforce good job security."
+    },
+    {
+      "word": "organisation",
+      "ipa": "/ˌɔː.ɡə.naɪˈzeɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "cấu trúc tổ chức, sự sắp xếp",
+      "word_family": [
+        "organise (v.)",
+        "organisational (adj.)",
+        "organisationally (adv.)",
+        "organised (adj.)",
+        "organiser (n.)",
+        "disorganise (v.)",
+        "disorganisation (n.)",
+        "disorganised (adj.)",
+        "unorganised (adj.)",
+        "reorganise (v.)",
+        "reorganisation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Their objective is to make AI technologies more trustworthy and transparent, so that organisations and individuals understand how AI decisions are made."
+    },
+    {
+      "word": "personal",
+      "ipa": "/ˈpɜːsənl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "cá nhân, riêng tư",
+      "word_family": [
+        "person (n.)",
+        "persona (n.)",
+        "personality (n.)",
+        "personalize (v.)",
+        "personalise (v.)",
+        "personalization (n.)",
+        "personalisation (n.)",
+        "personalized (adj.)",
+        "personalised (adj.)",
+        "personally (adv.)",
+        "personify (v.)",
+        "personification (n.)",
+        "impersonal (adj.)",
+        "impersonally (adv.)",
+        "impersonality (n.)",
+        "impersonate (v.)",
+        "impersonation (n.)",
+        "impersonator (n.)",
+        "interpersonal (adj.)",
+        "personnel (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of experience to assess a situation and reach a decision."
+    },
+    {
+      "word": "practice",
+      "ipa": "/ˈpræk.tɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Science & Space"
+      ],
+      "meaning_vi": "tập quán, thông lệ, hoạt động thực tiễn",
+      "word_family": [
+        "practice (v.)",
+        "practise (v.)",
+        "practical (adj.)",
+        "impractical (adj.)",
+        "practicality (n.)",
+        "practically (adv.)",
+        "practitioner (n.)",
+        "practiced (adj.)",
+        "practised (adj.)",
+        "practicing (adj.)",
+        "practising (adj.)",
+        "unpracticed (adj.)",
+        "unpractised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In cases like this, Pachidi believes, a short-sighted view begins to creep into working practices whereby workers learn through the \"algorithm's eyes\" and become dependent on its instructions."
+    },
+    {
+      "word": "prepare",
+      "ipa": "/prɪˈpeə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chuẩn bị, đào tạo sẵn sàng",
+      "word_family": [
+        "preparation (n.)",
+        "preparatory (adj.)",
+        "prepared (adj.)",
+        "unprepared (adj.)",
+        "preparedness (n.)",
+        "unpreparedness (n.)",
+        "prep (n.)",
+        "prep (v.)"
+      ],
+      "found_in": "passage",
+      "context": "We can 'reprogramme' the law to prepare for a fairer future of work and leisure.\" McGaughey's findings are a call to arms to leaders of organisations, governments and banks to pre-em…"
+    },
+    {
+      "word": "previously",
+      "ipa": "/ˈpriː.vi.əs.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "History & Archaeology",
+        "Education & Learning",
+        "Science & Space",
+        "Media & Communication",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "trước đây, trước đó",
+      "word_family": [
+        "previous (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Algorithms are capable of learning from data to undertake tasks that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence."
+    },
+    {
+      "word": "production",
+      "ipa": "/prəˈdʌk.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự sản xuất, xuất bản",
+      "word_family": [
+        "produce (n./v.)",
+        "producer (n.)",
+        "product (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening as a result of the 'algorithmication' of jobs that are dependent on data rather than on production - the so-called knowledge economy."
+    },
+    {
+      "word": "profession",
+      "ipa": "/prəˈfeʃ.ən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "ngành nghề chuyên môn",
+      "word_family": [
+        "professional (adj.)",
+        "professional (n.)",
+        "professionalism (n.)",
+        "professionally (adv.)",
+        "professionalize (v.)",
+        "professionalization (n.)",
+        "unprofessional (adj.)",
+        "unprofessionally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"If routine cognitive tasks are taken over by AI, how do professions develop their future experts?\" she asks."
+    },
+    {
+      "word": "progress",
+      "ipa": "/ˈprəʊɡres/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Law, Crime & Governance",
+        "Health & Medicine",
+        "History & Archaeology",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "sự tiến bộ, tiến triển",
+      "word_family": [
+        "progress (v.)",
+        "progression (n.)",
+        "progressive (adj.)",
+        "progressive (n.)",
+        "progressively (adv.)",
+        "progressiveness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Alternative explorations - where experimentation and human instinct lead to progress and new ideas - are effectively discouraged."
+    },
+    {
+      "word": "promise",
+      "ipa": "/ˈprɒmɪs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Business & Economy",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "hứa, cam kết",
+      "word_family": [
+        "promise (n.)",
+        "promising (adj.)",
+        "promisingly (adv.)",
+        "unpromising (adj.)",
+        "promised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"The promises of these new technologies are astounding."
+    },
+    {
+      "word": "publish",
+      "ipa": "/ˈpʌb.lɪʃ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Science & Space",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "xuất bản, công bố",
+      "word_family": [
+        "publication (n.)",
+        "published (adj.)",
+        "unpublished (adj.)",
+        "publisher (n.)",
+        "publishing (n.)",
+        "republish (v.)"
+      ],
+      "found_in": "both",
+      "context": "His recently published research answers the question of whether automation, AI and robotics will mean a 'jobless future' by looking at the causes of unemployment."
+    },
+    {
+      "word": "recently",
+      "ipa": "/ˈriːsntli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "History & Archaeology",
+        "Media & Communication",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Business & Economy"
+      ],
+      "meaning_vi": "gần đây, mới đây",
+      "word_family": [
+        "recent (adj.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
+      "found_in": "both",
+      "context": "His recently published research answers the question of whether automation, AI and robotics will mean a 'jobless future' by looking at the causes of unemployment."
+    },
+    {
+      "word": "research",
+      "ipa": "/rɪˈsɜːtʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Media & Communication",
+        "Health & Medicine",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nghiên cứu",
+      "word_family": [
+        "research (v.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
+      "found_in": "both",
+      "context": "His recently published research answers the question of whether automation, AI and robotics will mean a 'jobless future' by looking at the causes of unemployment."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening as a result of the 'algorithmication' of jobs that are dependent on data rather than on production - the so-called knowledge economy."
+    },
+    {
+      "word": "robot",
+      "ipa": "/ˈrəʊbɒt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "rô-bốt, người máy",
+      "word_family": [
+        "robotic (adj.)",
+        "robotics (n.)",
+        "robotically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "If in 30 years, half of 100 jobs are being carried out by robots, that doesn't mean we are left with just 50 jobs for humans."
+    },
+    {
+      "word": "routine",
+      "ipa": "/ruːˈtiːn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "chuỗi động tác, thói quen tập luyện",
+      "word_family": [
+        "routine (adj.)",
+        "routinely (adv.)",
+        "routinize (v.)",
+        "routinise (v.)",
+        "routinization (n.)",
+        "routinisation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"If routine cognitive tasks are taken over by AI, how do professions develop their future experts?\" she asks."
+    },
+    {
+      "word": "scan",
+      "ipa": "/skæn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Education & Learning",
+        "Health & Medicine",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "quét (dữ liệu, hình ảnh)",
+      "word_family": [
+        "scan (n.)",
+        "scanner (n.)",
+        "scanning (n.)",
+        "scannable (adj.)",
+        "rescan (v.)",
+        "rescan (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Algorithms are capable of learning from data to undertake tasks that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence."
+    },
+    {
+      "word": "situation",
+      "ipa": "/ˌsɪtʃuˈeɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tình huống, hoàn cảnh",
+      "word_family": [
+        "situate (v.)",
+        "situated (adj.)",
+        "situational (adj.)",
+        "situationally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"The way telecoms salespeople work is through personal and frequent contact with clients, using the benefit of experience to assess a situation and reach a decision."
+    },
+    {
+      "word": "smartphone",
+      "ipa": "/ˈsmɑːt.fəʊn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Media & Communication"
+      ],
+      "meaning_vi": "điện thoại thông minh",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "'Disembodied AI', like the algorithms running in our smartphones, is another."
+    },
+    {
+      "word": "social",
+      "ipa": "/ˈsəʊ.ʃəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thuộc xã hội, giao tiếp xã hội",
+      "word_family": [
+        "social (n.)",
+        "socially (adv.)",
+        "socialize (v.)",
+        "socialise (v.)",
+        "socialization (n.)",
+        "socialisation (n.)",
+        "socialism (n.)",
+        "socialist (n.)",
+        "socialist (adj.)",
+        "socialistic (adj.)",
+        "socialite (n.)",
+        "sociable (adj.)",
+        "sociability (n.)",
+        "sociably (adv.)",
+        "unsociable (adj.)",
+        "unsocial (adj.)",
+        "antisocial (adj.)",
+        "antisocially (adv.)",
+        "asocial (adj.)",
+        "society (n.)",
+        "societal (adj.)",
+        "societally (adv.)",
+        "sociology (n.)",
+        "sociologist (n.)",
+        "sociological (adj.)",
+        "sociologically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "But social policies can tackle this through retraining and redeployment.\""
+    },
+    {
+      "word": "task",
+      "ipa": "/tɑːsk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "nhiệm vụ, công việc",
+      "word_family": [
+        "task (v.)",
+        "multitask (v.)",
+        "multitasking (n.)"
+      ],
+      "found_in": "both",
+      "context": "Algorithms are capable of learning from data to undertake tasks that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence."
+    },
+    {
+      "word": "technology",
+      "ipa": "/tekˈnɒl.ə.dʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Education & Learning",
+        "Science & Space",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "công nghệ",
+      "word_family": [
+        "technological (adj.)",
+        "technologically (adv.)",
+        "technologist (n.)"
+      ],
+      "found_in": "both",
+      "context": "Automation - or 'embodied artificial intelligence' (AI) - is one aspect of the disruptive effects of technology on the labour market."
+    },
+    {
+      "word": "traditional",
+      "ipa": "/trəˈdɪʃ.ən.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Work & Career",
+        "Education & Learning",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "truyền thống",
+      "word_family": [
+        "tradition (n.)",
+        "traditionally (adv.)",
+        "traditionalist (n.)",
+        "traditionalist (adj.)",
+        "traditionalism (n.)",
+        "untraditional (adj.)",
+        "nontraditional (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…t the future of work will involve major transitions across the whole life course for everyone: \"The traditional trajectory of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,\" says Low."
+    },
+    {
+      "word": "account",
+      "ipa": "/əˈkaʊnt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Media & Communication",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning"
+      ],
+      "meaning_vi": "bản tường thuật, lời kể; sổ sách kế toán",
+      "word_family": [
+        "account (v.)",
+        "accountable (adj.)",
+        "unaccountable (adj.)",
+        "unaccountably (adv.)",
+        "accountability (n.)",
+        "accountant (n.)",
+        "accountancy (n.)",
+        "accounting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "However, the company had started using a[n]... algorithm that defined when account managers should contact certain customers about which kinds of campaigns and what to offer them.\""
+    },
+    {
+      "word": "agriculture",
+      "ipa": "/ˈæɡ.rɪ.kʌl.tʃər/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Environment & Nature",
+        "History & Archaeology",
+        "Work & Career"
+      ],
+      "meaning_vi": "nông nghiệp",
+      "word_family": [
+        "agricultural (adj.)",
+        "agriculturally (adv.)",
+        "agriculturalist (n.)",
+        "agriculturist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Just as the industrial revolution brought people past subsistence agriculture, and the corporate revolution enabled mass production, a third revolution has been pronounced."
+    },
+    {
+      "word": "alongside",
+      "ipa": "/əˌlɒŋˈsaɪd/",
+      "pos": "prep",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Technology & Innovation",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "bên cạnh, song hành với",
+      "word_family": [
+        "alongside (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "According to a leading business consultancy, 3-14% of the global workforce will need to switch to a different occupation within the next 10-15 years, and all workers will need to adapt as their occupations evolve alongside increasingly capable machines."
+    },
+    {
+      "word": "artificial",
+      "ipa": "/ˌɑːtɪˈfɪʃl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Science & Space",
+        "Technology & Innovation",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "nhân tạo, hóa học",
+      "word_family": [
+        "artificially (adv.)",
+        "artificiality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Automation - or 'embodied artificial intelligence' (AI) - is one aspect of the disruptive effects of technology on the labour market."
+    },
+    {
+      "word": "aspect",
+      "ipa": "/ˈæs.pekt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Media & Communication",
+        "Science & Space",
+        "Health & Medicine",
+        "History & Archaeology",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation",
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "khía cạnh, phương diện",
+      "word_family": [
+        "aspectual (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Automation - or 'embodied artificial intelligence' (AI) - is one aspect of the disruptive effects of technology on the labour market."
+    },
+    {
+      "word": "assume",
+      "ipa": "/əˈsjuːm/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Business & Economy",
+        "History & Archaeology",
+        "Work & Career",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "giả định, cho rằng",
+      "word_family": [
+        "assumption (n.)",
+        "assumed (adj.)",
+        "assuming (conj.)",
+        "assuming (adj.)",
+        "unassuming (adj.)",
+        "unassumingly (adv.)",
+        "assumable (adj.)",
+        "reassume (v.)"
+      ],
+      "found_in": "passage",
+      "context": "On the subject of job losses, Low believes the predictions are founded on a fallacy: \"It assumes that the number of jobs is fixed."
+    },
+    {
+      "word": "bold",
+      "ipa": "/bəʊld/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "táo bạo, mạnh dạn",
+      "word_family": [
+        "boldly (adv.)",
+        "boldness (n.)",
+        "embolden (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…call to arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee full employment, fair incomes and a thriving economic democracy."
+    },
+    {
+      "word": "capital",
+      "ipa": "/ˈkæp.ɪ.təl/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "nguồn vốn, tiền vốn",
+      "word_family": [
+        "capital (adj.)",
+        "capitalism (n.)",
+        "capitalist (n.)",
+        "capitalist (adj.)",
+        "capitalistic (adj.)",
+        "capitalize (v.)",
+        "capitalise (v.)",
+        "capitalization (n.)",
+        "capitalisation (n.)",
+        "recapitalize (v.)",
+        "recapitalization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"It's the laws that restrict the supply of capital to the job market, not the advent of new technologies that causes unemployment.\""
+    },
+    {
+      "word": "corporate",
+      "ipa": "/ˈkɔːpərət/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "thuộc về doanh nghiệp, tập đoàn",
+      "word_family": [
+        "corporately (adv.)",
+        "corporation (n.)",
+        "corporatism (n.)",
+        "corporatist (adj.)",
+        "corporatist (n.)",
+        "incorporate (v.)",
+        "incorporated (adj.)",
+        "unincorporated (adj.)",
+        "incorporation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Just as the industrial revolution brought people past subsistence agriculture, and the corporate revolution enabled mass production, a third revolution has been pronounced."
+    },
+    {
+      "word": "creep",
+      "ipa": "/kriːp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "lẻn tới, tiến đến một cách lặng lẽ",
+      "word_family": [
+        "creep (n.)",
+        "creeper (n.)",
+        "creepy (adj.)",
+        "creepily (adv.)",
+        "creepiness (n.)",
+        "creeping (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In cases like this, Pachidi believes, a short-sighted view begins to creep into working practices whereby workers learn through the \"algorithm's eyes\" and become dependent on its instructions."
+    },
+    {
+      "word": "democracy",
+      "ipa": "/dɪˈmɒk.rə.si/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "nền dân chủ",
+      "word_family": [
+        "democrat (n.)",
+        "democratic (adj.)",
+        "democratically (adv.)",
+        "undemocratic (adj.)",
+        "undemocratically (adv.)",
+        "democratize (v.)",
+        "democratization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…changes with bold new policies that guarantee full employment, fair incomes and a thriving economic democracy."
+    },
+    {
+      "word": "dependent",
+      "ipa": "/dɪˈpendənt/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Business & Economy",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Education & Learning"
+      ],
+      "meaning_vi": "phụ thuộc vào",
+      "word_family": [
+        "depend (v.)",
+        "dependable (adj.)",
+        "dependably (adv.)",
+        "dependability (n.)",
+        "dependence (n.)",
+        "dependency (n.)",
+        "dependent (n.)",
+        "dependant (n.)",
+        "independence (n.)",
+        "independent (adj.)",
+        "independent (n.)",
+        "independently (adv.)",
+        "interdependence (n.)",
+        "interdependent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening as a result of the 'algorithmication' of jobs that are dependent on data rather than on production - the so-called knowledge economy."
+    },
+    {
+      "word": "discouraged",
+      "ipa": "/dɪsˈkʌrɪdʒd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "nản lòng, mất tinh thần",
+      "word_family": [
+        "discourage (v.)",
+        "discouraging (adj.)",
+        "discouragingly (adv.)",
+        "discouragement (n.)",
+        "courage (n.)",
+        "courageous (adj.)",
+        "courageously (adv.)",
+        "encourage (v.)",
+        "encouraged (adj.)",
+        "encouraging (adj.)",
+        "encouragingly (adv.)",
+        "encouragement (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Alternative explorations - where experimentation and human instinct lead to progress and new ideas - are effectively discouraged."
+    },
+    {
+      "word": "enable",
+      "ipa": "/ɪˈneɪ.bəl/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Media & Communication",
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "History & Archaeology",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "cho phép, giúp có thể",
+      "word_family": [
+        "enabler (n.)",
+        "enabling (adj.)",
+        "disable (v.)",
+        "disabled (adj.)",
+        "disability (n.)",
+        "able (adj.)",
+        "ably (adv.)",
+        "ability (n.)",
+        "unable (adj.)",
+        "inability (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"Just as the industrial revolution brought people past subsistence agriculture, and the corporate revolution enabled mass production, a third revolution has been pronounced."
+    },
+    {
+      "word": "exploration",
+      "ipa": "/ˌekspləˈreɪʃn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space",
+        "History & Archaeology",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Education & Learning"
+      ],
+      "meaning_vi": "sự khám phá, sự tìm tòi nghiên cứu",
+      "word_family": [
+        "explore (v.)",
+        "exploratory (adj.)",
+        "explorer (n.)",
+        "unexplored (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Alternative explorations - where experimentation and human instinct lead to progress and new ideas - are effectively discouraged."
+    },
+    {
+      "word": "extent",
+      "ipa": "/ɪkˈstent/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Media & Communication",
+        "Education & Learning",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "History & Archaeology",
+        "Urbanization & Architecture",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "mức độ, quy mô, phạm vi",
+      "word_family": [
+        "extend (v.)",
+        "extendable (adj.)",
+        "extensible (adj.)",
+        "extended (adj.)",
+        "extension (n.)",
+        "extensive (adj.)",
+        "extensively (adv.)",
+        "extensiveness (n.)"
+      ],
+      "found_in": "both",
+      "context": "Another issue is the extent to which the technology influences or even controls the workforce."
+    },
+    {
+      "word": "external",
+      "ipa": "/ɪkˈstɜː.nəl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics",
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "bên ngoài, ngoại thương",
+      "word_family": [
+        "exterior (adj.)",
+        "exterior (n.)",
+        "externally (adv.)",
+        "externality (n.)",
+        "externalize (v.)",
+        "externalise (v.)",
+        "externalization (n.)",
+        "externalisation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The algorithm - usually built by external designers - often becomes the keeper of knowledge, she explains."
+    },
+    {
+      "word": "finding",
+      "ipa": "/ˈfaɪn.dɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "phát hiện, kết quả nghiên cứu",
+      "word_family": [
+        "find (v.)",
+        "find (n.)",
+        "finder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We can 'reprogramme' the law to prepare for a fairer future of work and leisure.\" McGaughey's findings are a call to arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee fu…"
+    },
+    {
+      "word": "fully",
+      "ipa": "/ˈfʊl.i/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "hoàn toàn, đầy đủ",
+      "word_family": [
+        "full (adj.)",
+        "full (adv.)",
+        "fullness (n.)"
+      ],
+      "found_in": "both",
+      "context": "In the meantime, says Pachidi, \"We need to make sure we fully understand the dilemmas that this new world raises regarding expertise, occupational boundaries and control.\""
+    },
+    {
+      "word": "gathering",
+      "ipa": "/ˈɡæð.ər.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "buổi tụ họp, cuộc gặp mặt",
+      "word_family": [
+        "gather (v.)",
+        "gather (n.)",
+        "gatherer (n.)",
+        "regather (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Algorithms are capable of learning from data to undertake tasks that previously needed human judgement, such as reading legal contracts, analysing medical scans and gathering market intelligence."
+    },
+    {
+      "word": "guarantee",
+      "ipa": "/ˌɡærənˈtiː/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Technology & Innovation",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bảo đảm, cam đoan",
+      "word_family": [
+        "guarantee (n.)",
+        "guaranteed (adj.)",
+        "unguaranteed (adj.)",
+        "guarantor (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee full employment, fair incomes and a thriving economic democracy."
+    },
+    {
+      "word": "increasingly",
+      "ipa": "/ɪnˈkriː.sɪŋ.li/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Education & Learning",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "ngày càng",
+      "word_family": [
+        "increase (v.)",
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "According to a leading business consultancy, 3-14% of the global workforce will need to switch to a different occupation within the next 10-15 years, and all workers will need to adapt as their occupations evolve alongside increasingly capable machines."
+    },
+    {
+      "word": "keeper",
+      "ipa": "/ˈkiːpə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "người chăm sóc (động vật trong sở thú)",
+      "word_family": [
+        "keep (v.)",
+        "keep (n.)",
+        "keeping (n.)",
+        "upkeep (n.)",
+        "zookeeper (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The algorithm - usually built by external designers - often becomes the keeper of knowledge, she explains."
+    },
+    {
+      "word": "labour",
+      "ipa": "/ˈleɪbə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Business & Economy",
+        "Agriculture & Food",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lao động; làm việc vất vả",
+      "word_family": [
+        "labour (v.)",
+        "labor (n.)",
+        "labor (v.)",
+        "labourer (n.)",
+        "laborer (n.)",
+        "laborious (adj.)",
+        "laboriously (adv.)",
+        "laboured (adj.)",
+        "labored (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Automation - or 'embodied artificial intelligence' (AI) - is one aspect of the disruptive effects of technology on the labour market."
+    },
+    {
+      "word": "leading",
+      "ipa": "/ˈliːdɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "hàng đầu, dẫn đầu",
+      "word_family": [
+        "lead (v.)",
+        "lead (n.)",
+        "lead (adj.)",
+        "leader (n.)",
+        "leadership (n.)",
+        "leaderless (adj.)",
+        "leading (n.)",
+        "mislead (v.)",
+        "misleading (adj.)",
+        "misleadingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "According to a leading business consultancy, 3-14% of the global workforce will need to switch to a different occupation within the next 10-15 years, and all workers will need to adapt as their occupations evolve alongside increasingly capable machines."
+    },
+    {
+      "word": "mass",
+      "ipa": "/mæs/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Science & Space",
+        "Media & Communication",
+        "Business & Economy"
+      ],
+      "meaning_vi": "đại chúng, hàng loạt, quy mô lớn",
+      "word_family": [
+        "mass (n.)",
+        "mass (v.)",
+        "massive (adj.)",
+        "massively (adv.)",
+        "massiveness (n.)",
+        "amass (v.)"
+      ],
+      "found_in": "both",
+      "context": "\"Just as the industrial revolution brought people past subsistence agriculture, and the corporate revolution enabled mass production, a third revolution has been pronounced."
+    },
+    {
+      "word": "meantime",
+      "ipa": "/ˈmiːn.taɪm/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "trong thời gian chờ đợi, trong lúc này",
+      "word_family": [
+        "meantime (adv.)",
+        "meanwhile (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In the meantime, says Pachidi, \"We need to make sure we fully understand the dilemmas that this new world raises regarding expertise, occupational boundaries and control.\""
+    },
+    {
+      "word": "multiple",
+      "ipa": "/ˈmʌl.tɪ.pəl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "nhiều, đa dạng",
+      "word_family": [
+        "multiple (n.)",
+        "multiply (v.)",
+        "multiplication (n.)",
+        "multiplicity (n.)",
+        "multiplicative (adj.)",
+        "multiplier (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Instead, he envisages a multistage employment life: one where retraining happens across the life course, and where multiple jobs and no job happen by choice at different stages."
+    },
+    {
+      "word": "objective",
+      "ipa": "/əbˈdʒektɪv/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Science & Space",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "mục tiêu, mục đích",
+      "word_family": [
+        "objective (adj.)",
+        "objectively (adv.)",
+        "objectiveness (n.)",
+        "objectivity (n.)",
+        "object (n.)",
+        "object (v.)",
+        "objectify (v.)",
+        "objectification (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Their objective is to make AI technologies more trustworthy and transparent, so that organisations and individuals understand how AI decisions are made."
+    },
+    {
+      "word": "observation",
+      "ipa": "/ˌɒb.zəˈveɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "History & Archaeology",
+        "Media & Communication",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sự quan sát, nhận xét",
+      "word_family": [
+        "observational (adj.)",
+        "observationally (adv.)",
+        "observe (v.)",
+        "observer (n.)",
+        "observable (adj.)",
+        "observably (adv.)",
+        "unobservable (adj.)",
+        "observant (adj.)",
+        "observantly (adv.)",
+        "observance (n.)",
+        "observatory (n.)",
+        "observed (adj.)",
+        "unobserved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"One way of learning about a job is 'legitimate peripheral participation' - a novice stands next to experts and learns by observation."
+    },
+    {
+      "word": "participation",
+      "ipa": "/pɑːˌtɪsɪˈpeɪʃn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Education & Learning"
+      ],
+      "meaning_vi": "sự tham gia",
+      "word_family": [
+        "participant (n.)",
+        "participate (v.)",
+        "participative (adj.)",
+        "participatory (adj.)",
+        "non-participant (n.)",
+        "non-participating (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"One way of learning about a job is 'legitimate peripheral participation' - a novice stands next to experts and learns by observation."
+    },
+    {
+      "word": "pension",
+      "ipa": "/ˈpenʃn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lương hưu",
+      "word_family": [
+        "pension (v.)",
+        "pensionable (adj.)",
+        "pensioner (n.)",
+        "pensioned (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…eryone: \"The traditional trajectory of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,\" says Low."
+    },
+    {
+      "word": "regarding",
+      "ipa": "/rɪˈɡɑː.dɪŋ/",
+      "pos": "prep",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "về, liên quan đến",
+      "word_family": [
+        "regard (n.)",
+        "regard (v.)",
+        "regardless (adj.)",
+        "regardless (adv.)",
+        "disregard (v.)",
+        "disregard (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In the meantime, says Pachidi, \"We need to make sure we fully understand the dilemmas that this new world raises regarding expertise, occupational boundaries and control.\""
+    },
+    {
+      "word": "retirement",
+      "ipa": "/rɪˈtaɪəmənt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sự lui về ở ẩn, sự nghỉ hưu",
+      "word_family": [
+        "retire (v.)",
+        "retired (adj.)",
+        "retiree (n.)",
+        "retiring (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…he traditional trajectory of full-time education followed by full-time work followed by a pensioned retirement is a thing of the past,\" says Low."
+    },
+    {
+      "word": "so-called",
+      "ipa": "/ˌsəʊˈkɔːld/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication",
+        "History & Archaeology",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cái gọi là",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Dr Stella Pachidi from Cambridge Judge Business School believes that some of the most fundamental changes are happening as a result of the 'algorithmication' of jobs that are dependent on data rather than on production - the so-called knowledge economy."
+    },
+    {
+      "word": "tackle",
+      "ipa": "/ˈtækl/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career",
+        "Business & Economy",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "giải quyết, xử lý (vấn đề)",
+      "word_family": [
+        "tackle (n.)",
+        "tackler (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But social policies can tackle this through retraining and redeployment.\""
+    },
+    {
+      "word": "telecommunications",
+      "ipa": "/ˌtelikəˌmjuːnɪˈkeɪʃnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Media & Communication",
+        "Business & Economy"
+      ],
+      "meaning_vi": "viễn thông",
+      "word_family": [
+        "telecommunication (n.)",
+        "telecom (n.)"
+      ],
+      "found_in": "both",
+      "context": "For over two years, Pachidi monitored a telecommunications company."
+    },
+    {
+      "word": "arm",
+      "ipa": "/ɑːm/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trang bị (kiến thức, thông tin)",
+      "word_family": [
+        "arm (n.)",
+        "armed (adj.)",
+        "unarmed (adj.)",
+        "armoury (n.)",
+        "armory (n.)",
+        "armament (n.)",
+        "disarm (v.)",
+        "disarmament (n.)",
+        "rearm (v.)",
+        "rearmament (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…me' the law to prepare for a fairer future of work and leisure.\" McGaughey's findings are a call to arms to leaders of organisations, governments and banks to pre-empt the coming changes with bold new policies that guarantee full employment, fair inc…"
+    },
+    {
+      "word": "enhancement",
+      "ipa": "/ɪnˈhɑːns.mənt/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "sự nâng cấp, sự cải tiến",
+      "word_family": [
+        "enhance (v.)",
+        "enhanced (adj.)",
+        "enhancing (adj.)",
+        "enhancer (n.)",
+        "unenhanced (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"But these enhancements are not without consequences,\" says Pachidi."
+    },
+    {
+      "word": "humankind",
+      "ipa": "/ˌhjuːmənˈkaɪnd/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "loài người, nhân loại",
+      "word_family": [
+        "human (adj.)",
+        "human (n.)",
+        "humanity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They deliver humankind the capacity to live in a way that nobody could have once imagined,\" he adds."
+    },
+    {
+      "word": "jobless",
+      "ipa": "/ˈdʒɒbləs/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Work & Career",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thất nghiệp, không tạo ra việc làm",
+      "word_family": [
+        "job (n.)",
+        "joblessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "His recently published research answers the question of whether automation, AI and robotics will mean a 'jobless future' by looking at the causes of unemployment."
+    },
+    {
+      "word": "legitimate",
+      "ipa": "/lɪˈdʒɪtɪmət/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Business & Economy"
+      ],
+      "meaning_vi": "hợp pháp, chính đáng",
+      "word_family": [
+        "legitimate (v.)",
+        "legitimately (adv.)",
+        "legitimacy (n.)",
+        "legitimize (v.)",
+        "legitimise (v.)",
+        "legitimization (n.)",
+        "legitimisation (n.)",
+        "legitimation (n.)",
+        "illegitimate (adj.)",
+        "illegitimately (adv.)",
+        "illegitimacy (n.)",
+        "delegitimize (v.)",
+        "delegitimise (v.)",
+        "delegitimization (n.)",
+        "delegitimisation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"One way of learning about a job is 'legitimate peripheral participation' - a novice stands next to experts and learns by observation."
+    },
+    {
+      "word": "occupational",
+      "ipa": "/ˌɒk.jəˈpeɪ.ʃən.əl/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Work & Career"
+      ],
+      "meaning_vi": "thuộc về nghề nghiệp, công việc",
+      "word_family": [
+        "occupy (v.)",
+        "occupancy (n.)",
+        "occupant (n.)",
+        "occupier (n.)",
+        "occupation (n.)",
+        "occupationally (adv.)",
+        "occupied (adj.)",
+        "unoccupied (adj.)",
+        "reoccupy (v.)",
+        "preoccupy (v.)",
+        "preoccupied (adj.)",
+        "preoccupation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In the meantime, says Pachidi, \"We need to make sure we fully understand the dilemmas that this new world raises regarding expertise, occupational boundaries and control.\""
+    },
+    {
+      "word": "retrain",
+      "ipa": "/ˌriːˈtreɪn/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "đào tạo lại, học thêm kỹ năng nghề mới",
+      "word_family": [
+        "retraining (n.)",
+        "train (v.)",
+        "training (n.)",
+        "trainer (n.)",
+        "trainee (n.)",
+        "trained (adj.)",
+        "untrained (adj.)",
+        "trainable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Instead, he envisages a multistage employment life: one where retraining happens across the life course, and where multiple jobs and no job happen by choice at different stages."
+    },
+    {
+      "word": "robotics",
+      "ipa": "/rəʊˈbɒtɪks/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "ngành khoa học rô-bốt",
+      "word_family": [
+        "robot (n.)",
+        "robotic (adj.)",
+        "robotically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "His recently published research answers the question of whether automation, AI and robotics will mean a 'jobless future' by looking at the causes of unemployment."
+    },
+    {
+      "word": "seize",
+      "ipa": "/siːz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "nắm bắt ngay, tận dụng triệt để (seize on)",
+      "word_family": [
+        "seizure (n.)"
+      ],
+      "found_in": "passage",
+      "context": "He adds: \"If there is going to be change to jobs as a result of AI and robotics then I'd like to see governments seizing the opportunity to improve policy to enforce good job security."
+    },
+    {
+      "word": "stag",
+      "ipa": "/stæɡ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hươu đực",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Instead, he envisages a multistage employment life: one where retraining happens across the life course, and where multiple jobs and no job happen by choice at different stages."
+    },
+    {
+      "word": "whereby",
+      "ipa": "/weəˈbaɪ/",
+      "pos": "adv",
+      "cefr": "C1",
+      "topics": [
+        "Technology & Innovation",
+        "Law, Crime & Governance",
+        "Education & Learning"
+      ],
+      "meaning_vi": "theo đó, nhờ đó mà",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "In cases like this, Pachidi believes, a short-sighted view begins to creep into working practices whereby workers learn through the \"algorithm's eyes\" and become dependent on its instructions."
+    },
+    {
+      "word": "embodied",
+      "ipa": "/ɪmˈbɒdid/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nội tại, được hiện thân bên trong",
+      "word_family": [
+        "embody (v.)",
+        "embodiment (n.)",
+        "disembodied (adj.)",
+        "disembody (v.)"
+      ],
+      "found_in": "both",
+      "context": "Automation - or 'embodied artificial intelligence' (AI) - is one aspect of the disruptive effects of technology on the labour market."
     }
   ],
   "paraphrases": [
@@ -1775,5 +4906,6 @@
         "Work & Career"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 27-30</strong></div><div><div><p>Choose the correct letter, <strong>A, B, C or D</strong>.</p></div><div><div><div><div><span><span>27</span></span><span><span>The</span><span> </span><span>first</span><span> </span><span>paragraph</span><span> </span><span>tells</span><span> </span><span>us</span><span> </span><span>about</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>kinds</span><span> </span><span>of</span><span> </span><span>jobs</span><span> </span><span>that</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>most</span><span> </span><span>affected</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>growth</span><span> </span><span>of</span><span> </span><span>AI</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>extent</span><span> </span><span>to</span><span> </span><span>which</span><span> </span><span>AI</span><span> </span><span>will</span><span> </span><span>alter</span><span> </span><span>the</span><span> </span><span>nature</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>work</span><span> </span><span>that</span><span> </span><span>people</span><span> </span><span>do</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>the</span><span> </span><span>proportion</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>world</span><span>'</span><span>s</span><span> </span><span>labour</span><span> </span><span>force</span><span> </span><span>who</span><span> </span><span>will</span><span> </span><span>have</span><span> </span><span>jobs</span><span> </span><span>in</span><span> </span><span>AI</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>future</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>the</span><span> </span><span>difference</span><span> </span><span>between</span><span> </span><span>ways</span><span> </span><span>that</span><span> </span><span>embodied</span><span> </span><span>and</span><span> </span><span>disembodied</span><span> </span><span>AI</span><span> </span><span>will</span><span> </span><span>impact</span><span> </span><span>on</span><span> </span><span>workers</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>28</span></span><span><span>According</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>second</span><span> </span><span>paragraph</span><span>, </span><span>what</span><span> </span><span>is</span><span> </span><span>Stella</span><span> </span><span>Pachidi</span><span>'</span><span>s</span><span> </span><span>view</span><span> </span><span>of</span><span> </span><span>the</span><span> '</span><span>knowledge</span><span> </span><span>economy</span><span>'?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>It</span><span> </span><span>is</span><span> </span><span>having</span><span> </span><span>an</span><span> </span><span>influence</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>jobs</span><span> </span><span>available</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>It</span><span> </span><span>is</span><span> </span><span>changing</span><span> </span><span>people</span><span>'</span><span>s</span><span> </span><span>attitudes</span><span> </span><span>towards</span><span> </span><span>their</span><span> </span><span>occupations</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>It</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>main</span><span> </span><span>reason</span><span> </span><span>why</span><span> </span><span>the</span><span> </span><span>production</span><span> </span><span>sector</span><span> </span><span>is</span><span> </span><span>declining</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>It</span><span> </span><span>is</span><span> </span><span>a</span><span> </span><span>key</span><span> </span><span>factor</span><span> </span><span>driving</span><span> </span><span>current</span><span> </span><span>developments</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>workplace</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>29</span></span><span><span>What</span><span> </span><span>did</span><span> </span><span>Pachidi</span><span> </span><span>observe</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>telecommunications</span><span> </span><span>company</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>staff</span><span> </span><span>disagreeing</span><span> </span><span>with</span><span> </span><span>the</span><span> </span><span>recommendations</span><span> </span><span>of</span><span> </span><span>AI</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>staff</span><span> </span><span>feeling</span><span> </span><span>resentful</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>intrusion</span><span> </span><span>of</span><span> </span><span>AI</span><span> </span><span>in</span><span> </span><span>their</span><span> </span><span>work</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>staff</span><span> </span><span>making</span><span> </span><span>sure</span><span> </span><span>that</span><span> </span><span>AI</span><span> </span><span>produces</span><span> </span><span>the</span><span> </span><span>results</span><span> </span><span>that</span><span> </span><span>they</span><span> </span><span>want</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>staff</span><span> </span><span>allowing</span><span> </span><span>AI</span><span> </span><span>to</span><span> </span><span>carry</span><span> </span><span>out</span><span> </span><span>tasks</span><span> </span><span>they</span><span> </span><span>ought</span><span> </span><span>to</span><span> </span><span>do</span><span> </span><span>themselves</span></span></span></span></div></div></div></div><div><div><span><span>30</span></span><span><span>In</span><span> </span><span>his</span><span> </span><span>recently</span><span> </span><span>published</span><span> </span><span>research</span><span>, </span><span>Ewan</span><span> </span><span>McGaughey</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>challenges</span><span> </span><span>the</span><span> </span><span>idea</span><span> </span><span>that</span><span> </span><span>redundancy</span><span> </span><span>is</span><span> </span><span>a</span><span> </span><span>negative</span><span> </span><span>thing</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>shows</span><span> </span><span>the</span><span> </span><span>profound</span><span> </span><span>effect</span><span> </span><span>of</span><span> </span><span>mass</span><span> </span><span>unemployment</span><span> </span><span>on</span><span> </span><span>society</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>highlights</span><span> </span><span>some</span><span> </span><span>differences</span><span> </span><span>between</span><span> </span><span>past</span><span> </span><span>and</span><span> </span><span>future</span><span> </span><span>job</span><span> </span><span>losses</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>illustrates</span><span> </span><span>how</span><span> </span><span>changes</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>job</span><span> </span><span>market</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>successfully</span><span> </span><span>handled</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 31-34</strong></div><div><div><div><p>Complete the summary using the list of words or phrases below.</p></div><div><p>Choose the correct letter, <strong>A-G</strong>, in boxes 31-34 on your answer sheet.</p></div></div><div><div><ul><li><span>A.</span><span><span>pressure</span></span></li><li><span>B.</span><span><span>satisfaction</span></span></li><li><span>C.</span><span><span>intuition</span></span></li><li><span>D.</span><span><span>promotion</span></span></li><li><span>E.</span><span><span>reliance</span></span></li><li><span>F.</span><span><span>confidence</span></span></li><li><span>G.</span><span><span>information</span></span></li></ul></div><div><div><span><span>The</span><span> '</span><span>algorithmication</span><span>' </span><span>of</span><span> </span><span>jobs</span></span></div><div><p><span><span>Stella</span><span> </span><span>Pachidi</span><span> </span><span>of</span><span> </span><span>Cambridge</span><span> </span><span>Judge</span><span> </span><span>Business</span><span> </span><span>School</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>focusing</span><span> </span><span>on</span><span> </span><span>the</span><span> '</span><span>algorithmication</span><span>' </span><span>of</span><span> </span><span>jobs</span><span> </span><span>which</span><span> </span><span>rely</span><span> </span><span>not</span><span> </span><span>on</span><span> </span><span>production</span><span> </span><span>but</span><span> </span><span>on</span><span><span><span>31</span></span><button type=\"button\"><span><span></span></span></button></span><span>.</span></span></p><p><span><span>While</span><span> </span><span>monitoring</span><span> </span><span>a</span><span> </span><span>telecommunications</span><span> </span><span>company</span><span>, </span><span>Pachidi</span><span> </span><span>observed</span><span> </span><span>a</span><span> </span><span>growing</span><span><span><span>32</span></span><button type=\"button\"><span><span></span></span></button></span><span>on</span><span> </span><span>the</span><span> </span><span>recommendations</span><span> </span><span>made</span><span> </span><span>by</span><span> </span><span>AI</span><span>, </span><span>as</span><span> </span><span>workers</span><span> </span><span>begin</span><span> </span><span>to</span><span> </span><span>learn</span><span> </span><span>through</span><span> </span><span>the</span><span> '</span><span>algorithm</span><span>'</span><span>s</span><span> </span><span>eyes</span><span>'. </span><span>Meanwhile</span><span>, </span><span>staff</span><span> </span><span>are</span><span> </span><span>deterred</span><span> </span><span>from</span><span> </span><span>experimenting</span><span> </span><span>and</span><span> </span><span>using</span><span> </span><span>their</span><span> </span><span>own</span><span><span><span>33</span></span><button type=\"button\"><span><span></span></span></button></span><span>, </span><span>and</span><span> </span><span>are</span><span> </span><span>therefore</span><span> </span><span>prevented</span><span> </span><span>from</span><span> </span><span>achieving</span><span> </span><span>innovation</span><span>.</span></span></p><p><span><span>To</span><span> </span><span>avoid</span><span> </span><span>the</span><span> </span><span>kind</span><span> </span><span>of</span><span> </span><span>situations</span><span> </span><span>which</span><span> </span><span>Pachidi</span><span> </span><span>observed</span><span>, </span><span>researchers</span><span> </span><span>are</span><span> </span><span>trying</span><span> </span><span>to</span><span> </span><span>make</span><span> </span><span>AI</span><span>'</span><span>s</span><span> </span><span>decision-making</span><span> </span><span>process</span><span> </span><span>easier</span><span> </span><span>to</span><span> </span><span>comprehend</span><span>, </span><span>and</span><span> </span><span>to</span><span> </span><span>increase</span><span> </span><span>users</span><span>'</span><span><span><span>34</span></span><button type=\"button\"><span><span></span></span></button></span><span>with</span><span> </span><span>regard</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>technology</span><span>.</span></span></p></div></div></div></div></div><div><div><strong>Questions 35-40</strong></div><div><div><p>Look at the following statements (Questions 35-40) and the list of people below.</p><p>Match each statement with the correct person, A-C.                              </p><p>Choose the correct letter, <strong>A-C</strong>, next to Questions 35-40.</p><div><em><strong>NB</strong> You may use any letter more than once.</em></div></div><div><div><div><span><span>List</span><span> </span><span>of</span><span> </span><span>people</span></span></div><ul><li><span>A.</span><span><span>Stella</span><span> </span><span>Pachidi</span></span></li><li><span>B.</span><span><span>Hamish</span><span> </span><span>Low</span></span></li><li><span>C.</span><span><span>Ewan</span><span> </span><span>McGaughey</span></span></li></ul></div><div><div><span><span>35</span></span><span><span>Greater</span><span> </span><span>levels</span><span> </span><span>of</span><span> </span><span>automation</span><span> </span><span>will</span><span> </span><span>not</span><span> </span><span>result</span><span> </span><span>in</span><span> </span><span>lower</span><span> </span><span>employment</span><span>.</span><span><button type=\"button\"><span><span>35</span></span></button></span></span></div><div><span><span>36</span></span><span><span>There</span><span> </span><span>are</span><span> </span><span>several</span><span> </span><span>reasons</span><span> </span><span>why</span><span> </span><span>AI</span><span> </span><span>is</span><span> </span><span>appealing</span><span> </span><span>to</span><span> </span><span>businesses</span><span>.</span><span><button type=\"button\"><span><span>36</span></span></button></span></span></div><div><span><span>37</span></span><span><span>AI</span><span>'</span><span>s</span><span> </span><span>potential</span><span> </span><span>to</span><span> </span><span>transform</span><span> </span><span>people</span><span>'</span><span>s</span><span> </span><span>lives</span><span> </span><span>has</span><span> </span><span>parallels</span><span> </span><span>with</span><span> </span><span>major</span><span> </span><span>cultural</span><span> </span><span>shifts</span><span> </span><span>which</span><span> </span><span>occurred</span><span> </span><span>in</span><span> </span><span>previous</span><span> </span><span>eras</span><span>.</span><span><button type=\"button\"><span><span>37</span></span></button></span></span></div><div><span><span>38</span></span><span><span>It</span><span> </span><span>is</span><span> </span><span>important</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>aware</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>range</span><span> </span><span>of</span><span> </span><span>problems</span><span> </span><span>that</span><span> </span><span>AI</span><span> </span><span>causes</span><span>.</span><span><button type=\"button\"><span><span>38</span></span></button></span></span></div><div><span><span>39</span></span><span><span>People</span><span> </span><span>are</span><span> </span><span>going</span><span> </span><span>to</span><span> </span><span>follow</span><span> </span><span>a</span><span> </span><span>less</span><span> </span><span>conventional</span><span> </span><span>career</span><span> </span><span>path</span><span> </span><span>than</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>past</span><span>.</span><span><button type=\"button\"><span><span>39</span></span></button></span></span></div><div><span><span>40</span></span><span><span>Authorities</span><span> </span><span>should</span><span> </span><span>take</span><span> </span><span>measures</span><span> </span><span>to</span><span> </span><span>ensure</span><span> </span><span>that</span><span> </span><span>there</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>adequately</span><span> </span><span>paid</span><span> </span><span>work</span><span> </span><span>for</span><span> </span><span>everyone</span><span>.</span><span><button type=\"button\"><span><span>40</span></span></button></span></span></div></div></div></div></div>"
 }

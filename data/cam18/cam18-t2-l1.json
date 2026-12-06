@@ -534,7 +534,7 @@
       "word": "requirement",
       "ipa": "/rɪˈkwaɪəmənt/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -673,7 +673,7 @@
       "word": "equally",
       "ipa": "/ˈiːkwəli/",
       "pos": "adverb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -791,7 +791,7 @@
       "word": "certificate",
       "ipa": "/səˈtɪfɪkət/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1306,7 +1306,7 @@
       "word": "delivery",
       "ipa": "/dɪˈlɪvəri/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Transport & Infrastructure"
@@ -1372,7 +1372,7 @@
       "word": "straightforward",
       "ipa": "/ˌstreɪtˈfɔːwəd/",
       "pos": "adjective",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -1739,6 +1739,162 @@
       ],
       "found_in": "question",
       "context": "Maintaining stock and organising _____"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "So, I understand you're interested in restaurant work."
+    },
+    {
+      "word": "pound",
+      "ipa": "/paʊnd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "pao (đơn vị đo trọng lượng/lực, khoảng 0,454 kg)",
+      "word_family": [
+        "pound (v.)",
+        "pounding (n.)",
+        "pounding (adj.)",
+        "poundage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's an annual salary of 23,000 pounds."
+    },
+    {
+      "word": "prefer",
+      "ipa": "/prɪˈfɜːr/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thích hơn, ưa chuộng hơn",
+      "word_family": [
+        "preference (n.)",
+        "preferable (adj.)",
+        "preferably (adv.)",
+        "preferential (adj.)",
+        "preferentially (adv.)",
+        "preferred (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I might prefer that, actually."
+    },
+    {
+      "word": "worth",
+      "ipa": "/wɜːθ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "có giá trị bằng, đáng giá",
+      "word_family": [
+        "worth (n.)",
+        "worthy (adj.)",
+        "worthily (adv.)",
+        "worthiness (n.)",
+        "unworthy (adj.)",
+        "unworthily (adv.)",
+        "unworthiness (n.)",
+        "worthless (adj.)",
+        "worthlessly (adv.)",
+        "worthlessness (n.)",
+        "worthwhile (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I know that if they like you it's likely you'll be promoted quite quickly, so that's worth thinking about."
+    },
+    {
+      "word": "serving",
+      "ipa": "/ˈsɜː.vɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "khẩu phần ăn",
+      "word_family": [
+        "serving (adj.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "service (n./v.)"
+      ],
+      "found_in": "passage",
+      "context": "But then you have the afternoons and evenings free, so the restaurant starts serving breakfast from 7:00 am.And you'd have to be there at 5:30 to set everything up, but you'd be finished at 12:30."
+    },
+    {
+      "word": "supporting",
+      "ipa": "/səˈpɔː.tɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "phụ trợ, hỗ trợ",
+      "word_family": [
+        "support (n./v.)",
+        "supporter (n.)",
+        "supportive (adj.)",
+        "supportively (adv.)",
+        "unsupported (adj.)",
+        "unsupportive (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Right, well obviously this role would involve supporting the sous chef and other senior staff, and you'd be responsible for making sure there's enough stock each week.And sorting out all the deliveries."
+    },
+    {
+      "word": "hop",
+      "ipa": "/hɒp/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "hoa bia",
+      "word_family": [
+        "hop (v.)",
+        "hopper (n.)"
+      ],
+      "found_in": "passage",
+      "context": "OK, and what about the salary?In my last job, I was getting £9.50 per hour.I was hoping to get a bit more than that."
     }
   ],
   "collocations": [
@@ -2128,7 +2284,7 @@
     },
     {
       "phrase": "sort out",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -2139,7 +2295,7 @@
     },
     {
       "phrase": "send off",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Media & Communication"
@@ -2239,5 +2395,619 @@
         "Work & Career"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam18/cam18-t2-l1.mp3",
+  "audio_duration": 431.44,
+  "audio_sync": [
+    [
+      0,
+      10,
+      123,
+      0.27,
+      8.96
+    ],
+    [
+      0,
+      123,
+      177,
+      10.44,
+      13.92
+    ],
+    [
+      0,
+      177,
+      226,
+      39.22,
+      43.08
+    ],
+    [
+      1,
+      6,
+      60,
+      46.34,
+      49.32
+    ],
+    [
+      2,
+      4,
+      68,
+      49.8,
+      54.16
+    ],
+    [
+      3,
+      6,
+      46,
+      54.72,
+      56.9
+    ],
+    [
+      3,
+      46,
+      104,
+      56.9,
+      61.12
+    ],
+    [
+      3,
+      104,
+      164,
+      61.74,
+      64.82
+    ],
+    [
+      4,
+      4,
+      13,
+      64.82,
+      65.76
+    ],
+    [
+      5,
+      6,
+      10,
+      65.76,
+      66.02
+    ],
+    [
+      5,
+      10,
+      69,
+      66.74,
+      69.82
+    ],
+    [
+      5,
+      69,
+      131,
+      70.44,
+      74.32
+    ],
+    [
+      6,
+      4,
+      15,
+      74.68,
+      75.16
+    ],
+    [
+      6,
+      15,
+      46,
+      75.68,
+      77.58
+    ],
+    [
+      7,
+      6,
+      19,
+      77.74,
+      78.48
+    ],
+    [
+      8,
+      4,
+      39,
+      78.84,
+      81.64
+    ],
+    [
+      9,
+      6,
+      9,
+      81.64,
+      82.39
+    ],
+    [
+      9,
+      10,
+      97,
+      82.39,
+      90.08
+    ],
+    [
+      9,
+      97,
+      215,
+      90.92,
+      97.4
+    ],
+    [
+      10,
+      4,
+      21,
+      97.94,
+      98.66
+    ],
+    [
+      11,
+      6,
+      44,
+      99.28,
+      101.58
+    ],
+    [
+      12,
+      4,
+      28,
+      102.08,
+      104.72
+    ],
+    [
+      12,
+      29,
+      91,
+      104.72,
+      108.14
+    ],
+    [
+      12,
+      91,
+      116,
+      108.56,
+      110.48
+    ],
+    [
+      13,
+      6,
+      24,
+      110.48,
+      111.76
+    ],
+    [
+      13,
+      24,
+      138,
+      112.54,
+      119.08
+    ],
+    [
+      14,
+      4,
+      30,
+      119.48,
+      120.9
+    ],
+    [
+      14,
+      30,
+      54,
+      121.2,
+      122.46
+    ],
+    [
+      15,
+      6,
+      9,
+      122.78,
+      123.1
+    ],
+    [
+      15,
+      9,
+      103,
+      124.2,
+      129.14
+    ],
+    [
+      15,
+      103,
+      188,
+      130.02,
+      134.74
+    ],
+    [
+      15,
+      188,
+      260,
+      135.46,
+      138.96
+    ],
+    [
+      16,
+      4,
+      39,
+      138.96,
+      141.34
+    ],
+    [
+      16,
+      39,
+      63,
+      141.72,
+      142.86
+    ],
+    [
+      16,
+      63,
+      175,
+      143.48,
+      150.44
+    ],
+    [
+      17,
+      6,
+      76,
+      150.9,
+      154.78
+    ],
+    [
+      17,
+      76,
+      127,
+      155.2,
+      157.84
+    ],
+    [
+      18,
+      4,
+      16,
+      158.16,
+      158.8
+    ],
+    [
+      18,
+      16,
+      69,
+      159.06,
+      161.36
+    ],
+    [
+      19,
+      6,
+      14,
+      161.36,
+      162
+    ],
+    [
+      19,
+      14,
+      83,
+      162.96,
+      166.68
+    ],
+    [
+      19,
+      83,
+      131,
+      166.96,
+      169.16
+    ],
+    [
+      20,
+      4,
+      9,
+      169.16,
+      173.62
+    ],
+    [
+      21,
+      10,
+      104,
+      173.62,
+      179.14
+    ],
+    [
+      21,
+      104,
+      144,
+      204.54,
+      207.6
+    ],
+    [
+      22,
+      6,
+      9,
+      211.12,
+      211.4
+    ],
+    [
+      22,
+      10,
+      67,
+      211.98,
+      215.1
+    ],
+    [
+      22,
+      67,
+      103,
+      215.42,
+      217.66
+    ],
+    [
+      23,
+      4,
+      17,
+      217.66,
+      218.98
+    ],
+    [
+      24,
+      6,
+      15,
+      219.7,
+      220.26
+    ],
+    [
+      24,
+      15,
+      31,
+      221.12,
+      226.28
+    ],
+    [
+      24,
+      31,
+      72,
+      227.1,
+      229.2
+    ],
+    [
+      25,
+      4,
+      14,
+      229.52,
+      230.1
+    ],
+    [
+      26,
+      6,
+      49,
+      230.68,
+      232.78
+    ],
+    [
+      27,
+      4,
+      21,
+      233.36,
+      234.34
+    ],
+    [
+      28,
+      6,
+      142,
+      235.12,
+      242.92
+    ],
+    [
+      28,
+      142,
+      237,
+      242.92,
+      248.12
+    ],
+    [
+      29,
+      4,
+      34,
+      248.68,
+      250.92
+    ],
+    [
+      29,
+      34,
+      79,
+      251.7,
+      255.06
+    ],
+    [
+      29,
+      79,
+      120,
+      255.66,
+      258.02
+    ],
+    [
+      30,
+      6,
+      97,
+      258.64,
+      266.44
+    ],
+    [
+      31,
+      4,
+      23,
+      266.8,
+      267.86
+    ],
+    [
+      31,
+      23,
+      61,
+      268.46,
+      270.68
+    ],
+    [
+      32,
+      6,
+      61,
+      270.68,
+      274.32
+    ],
+    [
+      32,
+      62,
+      170,
+      275.18,
+      282
+    ],
+    [
+      32,
+      170,
+      258,
+      282,
+      288.32
+    ],
+    [
+      33,
+      4,
+      8,
+      288.32,
+      289.5
+    ],
+    [
+      33,
+      9,
+      56,
+      289.5,
+      292.04
+    ],
+    [
+      34,
+      6,
+      74,
+      292.04,
+      296.98
+    ],
+    [
+      34,
+      74,
+      138,
+      297.64,
+      301.24
+    ],
+    [
+      35,
+      4,
+      34,
+      301.92,
+      303.72
+    ],
+    [
+      36,
+      6,
+      173,
+      304.28,
+      314.98
+    ],
+    [
+      36,
+      173,
+      208,
+      314.98,
+      317.04
+    ],
+    [
+      37,
+      4,
+      103,
+      317.04,
+      323.24
+    ],
+    [
+      38,
+      6,
+      79,
+      323.56,
+      327.78
+    ],
+    [
+      38,
+      79,
+      116,
+      328.04,
+      329.76
+    ],
+    [
+      38,
+      116,
+      151,
+      330.48,
+      332.32
+    ],
+    [
+      38,
+      152,
+      191,
+      332.76,
+      336.26
+    ],
+    [
+      39,
+      4,
+      10,
+      336.26,
+      336.6
+    ],
+    [
+      40,
+      6,
+      112,
+      337.26,
+      343.42
+    ],
+    [
+      41,
+      4,
+      35,
+      343.42,
+      345.32
+    ],
+    [
+      41,
+      35,
+      59,
+      346.3,
+      347.56
+    ],
+    [
+      42,
+      6,
+      25,
+      348.04,
+      349.22
+    ],
+    [
+      42,
+      25,
+      98,
+      349.82,
+      353.46
+    ],
+    [
+      42,
+      98,
+      183,
+      354.5,
+      360.28
+    ],
+    [
+      43,
+      10,
+      36,
+      364.8,
+      366.68
+    ],
+    [
+      43,
+      36,
+      92,
+      367.78,
+      371.48
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Working</span><span> </span><span>at</span><span> </span><span>Milo</span><span>'</span><span>s</span><span> </span><span>Restaurants</span></span></div><div><div><strong><span><span>Benefits</span></span></strong><ul><li><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>provided</span><span> </span><span>for</span><span> </span><span>all</span><span> </span><span>staff</span></span></li><li><span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>during</span><span> </span><span>weekdays</span><span> </span><span>at</span><span> </span><span>all</span><span> </span><span>Milo</span><span>'</span><span>s</span><span> </span><span>Restaurants</span></span></li><li><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>provided</span><span> </span><span>after</span><span> </span><span>midnight</span></span></li></ul></div><div><strong><span><span>Person</span><span> </span><span>specification</span></span></strong><ul><li><span><span>must</span><span> </span><span>be</span><span> </span><span>prepared</span><span> </span><span>to</span><span> </span><span>work</span><span> </span><span>well</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>team</span></span></li><li><span><span>must</span><span> </span><span>care</span><span> </span><span>about</span><span> </span><span>maintaining</span><span> </span><span>a</span><span> </span><span>high</span><span> </span><span>standard</span><span> </span><span>of</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>must</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>qualification</span><span> </span><span>in</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Location</span></span></th><th><span><span>Job</span><span> </span><span>title</span></span></th><th><span><span>Responsibilities</span><span> </span><span>include</span></span></th><th><span><span>Pay</span><span> </span><span>and</span><span> </span><span>conditions</span></span></th></tr><tr><td><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>Street</span></span></td><td><span><span>Breakfast</span><span> </span><span>supervisor</span></span></td><td><ul><li><span><span>Checking</span><span> </span><span>portions</span><span>, </span><span>etc</span><span>. </span><span>are</span><span> </span><span>correct</span></span></li><li><span><span>Making</span><span> </span><span>sure</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>is</span><span> </span><span>clean</span></span></li></ul></td><td><ul><li><span><span>Starting</span><span> </span><span>salary</span><span> £</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>per</span><span> </span><span>hour</span></span></li><li><span><span>Start</span><span> </span><span>work</span><span> </span><span>at</span><span> </span><span>5</span><span>.</span><span>30</span><span> </span><span>a</span><span>.</span><span>m</span><span>.</span></span></li></ul></td></tr><tr><td><span><span>City</span><span> </span><span>Road</span></span></td><td><span><span>Junior</span><span> </span><span>chef</span></span></td><td><ul><li><span><span>Supporting</span><span> </span><span>senior</span><span> </span><span>chefs</span></span></li><li><span><span>Maintaining</span><span> </span><span>stock</span><span> </span><span>and</span><span> </span><span>organising</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></td><td><ul><li><span><span>Annual</span><span> </span><span>salary</span><span> £</span><span>23</span><span>,</span><span>000</span></span></li><li><span><span>No</span><span> </span><span>work</span><span> </span><span>on</span><span> </span><span>a</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>once</span><span> </span><span>a</span><span> </span><span>month</span></span></li></ul></td></tr></tbody></table></div></div></div>"
 }

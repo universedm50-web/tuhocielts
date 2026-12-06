@@ -45,7 +45,7 @@
     paraphrasesLoaded: false,
     paraphrasesPromise: null,
     searchIndexed: false,
-    dirtyScreens: { topics: true, paraphrases: true, cambridge: true },
+    dirtyScreens: { topics: true, paraphrases: true, cambridge: true, bookmarks: true },
     vocabRender: { items: [], rendered: 0, observer: null },
     paraRender: { items: [], rendered: 0, observer: null },
     lastReaderKey: '',
@@ -58,9 +58,34 @@
       flaggedCollocations: new Set(),
       flaggedPhrasalVerbs: new Set(),
       flaggedQuestions: new Set(),
+      savedSentences: new Map(),
+      vocabSrs: {},
+      vocabNotes: {},
     },
-    activeScreen: 'topics', // 'topics' | 'paraphrases' | 'cambridge'
+    vocabExtra: {},
+    activeScreen: 'topics', // 'topics' | 'paraphrases' | 'cambridge' | 'bookmarks'
     globalSearch: '',
+    // Screen 4 (Review: SRS Vocab + Bookmarked Sentences)
+    reviewSubTab: 'vocab_srs', // 'vocab_srs' | 'sentences'
+    srs: {
+      mode: 'flashcard', // 'flashcard' | 'cloze' | 'audio'
+      scope: 'due', // 'due' | 'all_flagged' | 'listening' | 'reading'
+      queue: [],
+      idx: 0,
+      revealed: false,
+      typedVal: '',
+      checkResult: null, // null | 'correct' | 'wrong'
+      sessionDone: 0,
+      queueDirty: true,
+    },
+    qvp: { type: 'vocab', key: '', word: '' },
+    bmSkillFilter: 'all',
+    bmStatusFilter: 'unresolved',
+    bmBookFilter: 'all',
+    bmQuickSearch: '',
+    bmClip: { activeId: '', start: 0, end: 0, loop: false, speed: 1 },
+    sentenceMarkMode: false,
+    playMarkedOnly: false,
     // Screen 1 filters
     topicFilter: 'all',
     typeFilter: 'all',
@@ -78,11 +103,18 @@
     selectedBook: null,
     selectedTest: 1,
     selectedPassageId: null,
-    passageSubTab: 'vocab', // 'vocab' | 'collocations' | 'paraphrases'
+    lastActivePassageId: null,
+    lastActivePassageTab: 'vocab',
+    portalDismissed: false,
+    passageSubTab: 'vocab', // 'vocab' | 'phrasal_verbs' | 'questions' | 'paraphrases'
     passageCefrFilter: 'all',
     showReaderPane: true,
+    hideTranscriptText: false,
+    guidedMode: false,
     studyMode: false,
     highlightReaderVocab: true,
+    readerSearch: { passageId: '', query: '', marks: [], activeIdx: -1 },
+    quizByPassage: {},
     readerFocusQuery: '',
     showQuestionAnswers: true,
     speechAccent: localStorage.getItem('ielts_kb_accent') || 'en-GB',
@@ -146,6 +178,7 @@
                 : [],
             }))
           : [];
+        p.questions_html = typeof full.questions_html === 'string' ? full.questions_html : '';
         p.vocab = Array.isArray(full.vocab) ? full.vocab : [];
         p.phrasal_verbs = Array.isArray(full.phrasal_verbs) ? full.phrasal_verbs : [];
         p.paraphrases = Array.isArray(full.paraphrases)
@@ -580,14 +613,69 @@
       if (Array.isArray(parsed.flaggedQuestions)) {
         state.progress.flaggedQuestions = new Set(parsed.flaggedQuestions);
       }
+      if (Array.isArray(parsed.savedSentences)) {
+        state.progress.savedSentences = new Map();
+        for (const item of parsed.savedSentences) {
+          if (item && item.id) state.progress.savedSentences.set(item.id, item);
+        }
+      }
+      if (parsed.vocabSrs && typeof parsed.vocabSrs === 'object') {
+        state.progress.vocabSrs = { ...parsed.vocabSrs };
+      }
+      if (parsed.vocabNotes && typeof parsed.vocabNotes === 'object') {
+        state.progress.vocabNotes = { ...parsed.vocabNotes };
+      }
     } catch (err) {
       console.warn('Không thể đọc tiến độ từ localStorage:', err);
     }
   }
 
-  function saveProgress() {
-    const payload = {
-      version: 1,
+  const SYNC_PIN_KEY = 'ielts_kb_sync_pin_v1';
+  const syncState = {
+    enabled: false,
+    locked: false,
+    timer: null,
+    lastPullAt: 0,
+    isApplyingRemote: false,
+  };
+
+  function getSavedSyncPin() {
+    try { return localStorage.getItem(SYNC_PIN_KEY) || ''; } catch (_) { return ''; }
+  }
+
+  function setSavedSyncPin(pin) {
+    try {
+      if (pin) localStorage.setItem(SYNC_PIN_KEY, pin);
+      else localStorage.removeItem(SYNC_PIN_KEY);
+    } catch (_) {}
+  }
+
+  function setSyncPill(mode, text) {
+    const el = document.getElementById('sync-status-pill');
+    if (!el) return;
+    if (mode === 'hidden') {
+      el.classList.add('hidden');
+      return;
+    }
+    el.classList.remove('hidden', 'is-saving', 'is-locked', 'is-error');
+    if (mode === 'saving') el.classList.add('is-saving');
+    else if (mode === 'locked') el.classList.add('is-locked');
+    else if (mode === 'error') el.classList.add('is-error');
+    el.textContent = text;
+  }
+
+  function loadAllQuizAnswersRaw() {
+    try {
+      const raw = localStorage.getItem(QUIZ_STORAGE_KEY);
+      return raw ? JSON.parse(raw) : {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function buildProgressPayload() {
+    return {
+      version: 2,
       updated_at: new Date().toISOString(),
       masteredVocab: Array.from(state.progress.masteredVocab),
       masteredCollocations: Array.from(state.progress.masteredCollocations),
@@ -597,12 +685,156 @@
       flaggedCollocations: Array.from(state.progress.flaggedCollocations),
       flaggedPhrasalVerbs: Array.from(state.progress.flaggedPhrasalVerbs),
       flaggedQuestions: Array.from(state.progress.flaggedQuestions),
+      savedSentences: Array.from(state.progress.savedSentences.values()),
+      vocabSrs: state.progress.vocabSrs || {},
+      vocabNotes: state.progress.vocabNotes || {},
+      quizAnswers: loadAllQuizAnswersRaw(),
     };
+  }
+
+  function hasAnyLocalProgress(payload) {
+    return (
+      (payload.masteredVocab && payload.masteredVocab.length > 0) ||
+      (payload.masteredPhrasalVerbs && payload.masteredPhrasalVerbs.length > 0) ||
+      (payload.completedPassages && payload.completedPassages.length > 0) ||
+      (payload.flaggedVocab && payload.flaggedVocab.length > 0) ||
+      (payload.flaggedQuestions && payload.flaggedQuestions.length > 0) ||
+      (payload.savedSentences && payload.savedSentences.length > 0) ||
+      (payload.quizAnswers && Object.keys(payload.quizAnswers).length > 0)
+    );
+  }
+
+  function applyProgressPayload(parsed) {
+    if (!parsed || typeof parsed !== 'object') return;
+    syncState.isApplyingRemote = true;
+    try {
+      state.progress.masteredVocab = migrateVocabKeys(parsed.masteredVocab || []);
+      state.progress.masteredCollocations = new Set(parsed.masteredCollocations || []);
+      state.progress.masteredPhrasalVerbs = new Set(parsed.masteredPhrasalVerbs || []);
+      state.progress.completedPassages = new Set(parsed.completedPassages || []);
+      state.progress.flaggedVocab = migrateVocabKeys(parsed.flaggedVocab || []);
+      state.progress.flaggedCollocations = new Set(parsed.flaggedCollocations || []);
+      state.progress.flaggedPhrasalVerbs = new Set(parsed.flaggedPhrasalVerbs || []);
+      state.progress.flaggedQuestions = new Set(parsed.flaggedQuestions || []);
+      state.progress.savedSentences = new Map();
+      if (Array.isArray(parsed.savedSentences)) {
+        for (const item of parsed.savedSentences) {
+          if (item && item.id) state.progress.savedSentences.set(item.id, item);
+        }
+      }
+      state.progress.vocabSrs =
+        parsed.vocabSrs && typeof parsed.vocabSrs === 'object' ? { ...parsed.vocabSrs } : {};
+      state.progress.vocabNotes =
+        parsed.vocabNotes && typeof parsed.vocabNotes === 'object' ? { ...parsed.vocabNotes } : {};
+      state.srs.queueDirty = true;
+      if (parsed.quizAnswers && typeof parsed.quizAnswers === 'object') {
+        try {
+          localStorage.setItem(QUIZ_STORAGE_KEY, JSON.stringify(parsed.quizAnswers));
+        } catch (_) {}
+        // Refresh cached in-memory quiz answers
+        for (const [pid, ans] of Object.entries(parsed.quizAnswers)) {
+          if (state.quizByPassage[pid]) {
+            state.quizByPassage[pid].answers = { ...(ans || {}) };
+          }
+        }
+      }
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
+      } catch (_) {}
+    } finally {
+      syncState.isApplyingRemote = false;
+    }
+  }
+
+  async function syncPushToServer() {
+    if (!syncState.enabled || syncState.locked || syncState.isApplyingRemote) return;
+    setSyncPill('saving', '⏳ Đang lưu...');
+    try {
+      const headers = { 'Content-Type': 'application/json' };
+      const pin = getSavedSyncPin();
+      if (pin) headers['X-Sync-Pin'] = pin;
+      const res = await fetch('./api/progress', {
+        method: 'PUT',
+        headers,
+        body: JSON.stringify(buildProgressPayload()),
+      });
+      if (res.status === 401) {
+        syncState.locked = true;
+        setSyncPill('locked', '🔒 Nhập mã đồng bộ');
+        return;
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      setSyncPill('synced', '☁️ Đã đồng bộ');
+    } catch (_) {
+      setSyncPill('error', '⚠ Lỗi lưu server');
+    }
+  }
+
+  function scheduleServerSync() {
+    if (!syncState.enabled || syncState.locked || syncState.isApplyingRemote) return;
+    setSyncPill('saving', '⏳ Đang lưu...');
+    if (syncState.timer) clearTimeout(syncState.timer);
+    syncState.timer = setTimeout(() => {
+      syncState.timer = null;
+      syncPushToServer();
+    }, 400);
+  }
+
+  async function syncPullFromServer({ silent = true } = {}) {
+    try {
+      const headers = {};
+      const pin = getSavedSyncPin();
+      if (pin) headers['X-Sync-Pin'] = pin;
+      const res = await fetch('./api/progress', { method: 'GET', headers, cache: 'no-store' });
+      if (res.status === 404 || res.status === 405) {
+        // Static hosting (e.g. GitHub Pages) without backend API
+        syncState.enabled = false;
+        setSyncPill('hidden');
+        return;
+      }
+      if (res.status === 401) {
+        syncState.enabled = true;
+        syncState.locked = true;
+        setSyncPill('locked', '🔒 Nhập mã đồng bộ');
+        if (!silent) showToast('Server yêu cầu mã đồng bộ (SYNC_PIN). Hãy bấm nút "🔒 Nhập mã đồng bộ" trên thanh trên.');
+        return;
+      }
+      if (!res.ok) return;
+
+      const json = await res.json();
+      syncState.enabled = true;
+      syncState.locked = false;
+      syncState.lastPullAt = Date.now();
+
+      if (json && json.exists && json.data) {
+        applyProgressPayload(json.data);
+        state.lastReaderKey = '';
+        renderAll();
+        setSyncPill('synced', '☁️ Đã đồng bộ');
+      } else {
+        // Server file does not exist yet: migrate existing localStorage data up to server
+        const localPayload = buildProgressPayload();
+        if (hasAnyLocalProgress(localPayload)) {
+          await syncPushToServer();
+        } else {
+          setSyncPill('synced', '☁️ Đã đồng bộ');
+        }
+      }
+    } catch (_) {
+      // Offline or static file:// mode
+      syncState.enabled = false;
+      setSyncPill('hidden');
+    }
+  }
+
+  function saveProgress() {
+    const payload = buildProgressPayload();
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
     } catch (err) {
       console.warn('Không thể lưu tiến độ vào localStorage:', err);
     }
+    scheduleServerSync();
   }
 
   function exportProgress() {
@@ -617,6 +849,7 @@
       flaggedCollocations: Array.from(state.progress.flaggedCollocations),
       flaggedPhrasalVerbs: Array.from(state.progress.flaggedPhrasalVerbs),
       flaggedQuestions: Array.from(state.progress.flaggedQuestions),
+      savedSentences: Array.from(state.progress.savedSentences.values()),
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], {
       type: 'application/json',
@@ -646,6 +879,9 @@
         ) {
           throw new Error('Định dạng JSON không hợp lệ.');
         }
+        if (!window.confirm('Nhập file JSON sẽ ghi đè toàn bộ tiến độ học hiện tại. Bạn có chắc chắn muốn tiếp tục không?')) {
+          return;
+        }
         state.progress.masteredVocab = migrateVocabKeys(parsed.masteredVocab || []);
         state.progress.masteredCollocations = new Set(parsed.masteredCollocations || []);
         state.progress.masteredPhrasalVerbs = new Set(parsed.masteredPhrasalVerbs || []);
@@ -654,6 +890,12 @@
         state.progress.flaggedCollocations = new Set(parsed.flaggedCollocations || []);
         state.progress.flaggedPhrasalVerbs = new Set(parsed.flaggedPhrasalVerbs || []);
         state.progress.flaggedQuestions = new Set(parsed.flaggedQuestions || []);
+        state.progress.savedSentences = new Map();
+        if (Array.isArray(parsed.savedSentences)) {
+          for (const item of parsed.savedSentences) {
+            if (item && item.id) state.progress.savedSentences.set(item.id, item);
+          }
+        }
         saveProgress();
         renderAll();
         showToast('Đã nhập tiến độ học thành công!');
@@ -724,11 +966,24 @@
           ? state.progress.flaggedPhrasalVerbs
           : state.progress.flaggedVocab;
     if (set.has(key)) {
+      if (!window.confirm('Bạn có chắc chắn muốn bỏ lưu (xóa từ này khỏi danh sách ôn tập ★) không?')) {
+        return false;
+      }
       set.delete(key);
     } else {
       set.add(key);
     }
+    state.srs.queueDirty = true;
+    state.dirtyScreens.bookmarks = true;
     saveProgress();
+    updateHeaderStats();
+
+    if (type === 'vocab') {
+      const flaggedNow = set.has(key);
+      document
+        .querySelectorAll(`#passage-reader-body .reader-hl-vocab[data-jump-vocab="${CSS.escape(key)}"]`)
+        .forEach((el) => el.classList.toggle('is-flagged-vocab', flaggedNow));
+    }
 
     if (state.activeScreen === 'topics' && state.statusFilter === 'flagged') {
       renderVocabGrid();
@@ -741,6 +996,9 @@
   function toggleQuestionFlagged(passageId, qNum) {
     const key = questionFlagKey(passageId, qNum);
     if (state.progress.flaggedQuestions.has(key)) {
+      if (!window.confirm('Bạn có chắc chắn muốn bỏ đánh dấu lưu ý câu hỏi này không?')) {
+        return;
+      }
       state.progress.flaggedQuestions.delete(key);
     } else {
       state.progress.flaggedQuestions.add(key);
@@ -798,6 +1056,102 @@
         : (state.db.paraphrases || []).length;
     document.getElementById('nav-count-paraphrases').textContent = String(totalParas);
     document.getElementById('nav-count-passages').textContent = String(totalPassages);
+    const bmCountEl = document.getElementById('nav-count-bookmarks');
+    let unresolvedSents = 0;
+    for (const item of state.progress.savedSentences.values()) {
+      if (!item.resolved) unresolvedSents++;
+    }
+    const dueVocab = getDueSrsEntries('due').length;
+    const rvSentEl = document.getElementById('rv-count-sentences');
+    if (rvSentEl) rvSentEl.textContent = String(unresolvedSents);
+    const rvVocabEl = document.getElementById('rv-count-vocab');
+    if (rvVocabEl) rvVocabEl.textContent = String(dueVocab);
+    if (bmCountEl) {
+      bmCountEl.textContent = String(unresolvedSents + dueVocab);
+    }
+  }
+
+  const LAST_PASSAGE_KEY = 'ielts_kb_last_passage_v1';
+
+  function rememberActivePassage(passageId, subTab) {
+    if (!passageId) return;
+    state.lastActivePassageId = passageId;
+    state.lastActivePassageTab = subTab || state.passageSubTab || 'vocab';
+    state.portalDismissed = false;
+    try {
+      localStorage.setItem(
+        LAST_PASSAGE_KEY,
+        JSON.stringify({ id: passageId, tab: state.lastActivePassageTab })
+      );
+    } catch (_) {}
+    syncReturnPassagePortal();
+  }
+
+  function loadRememberedPassage() {
+    try {
+      const raw = localStorage.getItem(LAST_PASSAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (parsed && parsed.id && state.passagesById.has(parsed.id)) {
+        state.lastActivePassageId = parsed.id;
+        state.lastActivePassageTab = parsed.tab || 'vocab';
+      }
+    } catch (_) {}
+  }
+
+  function syncReturnPassagePortal() {
+    const portal = document.getElementById('return-passage-portal');
+    if (!portal) return;
+
+    const pid = state.lastActivePassageId;
+    const p = pid ? state.passagesById.get(pid) : null;
+    const isViewingThisPassage =
+      state.activeScreen === 'cambridge' && state.selectedPassageId === pid;
+
+    if (!p || isViewingThisPassage || state.portalDismissed) {
+      portal.classList.add('hidden');
+      return;
+    }
+
+    const isListening = String(p.skill || '').toLowerCase() === 'listening';
+    const iconEl = document.getElementById('return-portal-icon');
+    const labelEl = document.getElementById('return-portal-label');
+    const mainBtn = document.getElementById('btn-return-passage');
+
+    if (iconEl) iconEl.textContent = isListening ? '🎧' : '📖';
+    if (labelEl) {
+      const shortPart = isListening
+        ? p.part.replace(/^Part\s*/i, 'L')
+        : p.part.replace(/^Passage\s*/i, 'R');
+      labelEl.textContent = `Cam ${p.book} • T${p.test} • ${shortPart} — ${p.title}`;
+    }
+    if (mainBtn) {
+      mainBtn.title = `Quay lại ngay: Cam ${p.book} Test ${p.test} ${p.part} — ${p.title}`;
+    }
+
+    const audioControls = document.getElementById('return-portal-audio-controls');
+    if (audioControls) {
+      const hasAudio = isListening && Boolean(p.has_audio || p.audio);
+      audioControls.classList.toggle('hidden', !hasAudio);
+      if (hasAudio) syncPortalAudioUI();
+    }
+    portal.classList.remove('hidden');
+  }
+
+  function syncPortalAudioUI() {
+    const audioEl = document.getElementById('listening-audio-el');
+    const playBtn = document.getElementById('portal-audio-play');
+    const timeEl = document.getElementById('portal-audio-time');
+    if (!audioEl || !playBtn) return;
+    const isSameLoaded = state.audio.passageId === state.lastActivePassageId;
+    playBtn.textContent = isSameLoaded && !audioEl.paused ? '⏸' : '▶';
+    if (timeEl) {
+      if (isSameLoaded && Number.isFinite(audioEl.duration) && audioEl.duration > 0) {
+        timeEl.textContent = `${formatAudioTime(audioEl.currentTime || 0)}/${formatAudioTime(audioEl.duration)}`;
+      } else {
+        timeEl.textContent = '0:00';
+      }
+    }
   }
 
   function switchScreen(screenName, forceRender = false) {
@@ -822,6 +1176,7 @@
     }
 
     if (!forceRender && !state.dirtyScreens[screenName]) {
+      syncReturnPassagePortal();
       return;
     }
 
@@ -833,7 +1188,10 @@
       renderParaphrasesScreen();
     } else if (screenName === 'cambridge') {
       renderCambridgeScreen();
+    } else if (screenName === 'bookmarks') {
+      renderBookmarksScreen();
     }
+    syncReturnPassagePortal();
   }
 
   function jumpToPassage(passageId, subTab = 'vocab') {
@@ -985,6 +1343,69 @@
 
   const VOCAB_CHUNK_SIZE = 48;
 
+  function renderVocabExtraHtml(key, compact = true) {
+    const extra = state.vocabExtra && (state.vocabExtra[key] || state.vocabExtra[String(key || '').split('#')[0]]);
+    if (!extra) return '';
+    const rows = [];
+    const blockCls = compact ? 'entry-extra-block' : 'srs-extra-block';
+    const rowCls = compact ? 'entry-extra-row' : 'srs-extra-row';
+    const lblCls = compact ? 'entry-extra-label' : 'srs-extra-label';
+    const chipCls = compact ? 'entry-extra-chip' : 'srs-extra-chip';
+
+    if (Array.isArray(extra.patterns) && extra.patterns.length > 0) {
+      rows.push(
+        `<div class="${rowCls}"><span class="${lblCls}">Cấu trúc:</span>${extra.patterns
+          .map((p) => `<span class="${chipCls} is-pattern">${escapeHtml(p)}</span>`)
+          .join('')}</div>`
+      );
+    }
+    if (Array.isArray(extra.collocations) && extra.collocations.length > 0) {
+      rows.push(
+        `<div class="${rowCls}"><span class="${lblCls}">Collocations:</span>${extra.collocations
+          .map((c) => `<span class="${chipCls}">${escapeHtml(c)}</span>`)
+          .join('')}</div>`
+      );
+    }
+    if ((Array.isArray(extra.syn) && extra.syn.length > 0) || (Array.isArray(extra.ant) && extra.ant.length > 0)) {
+      const synHtml = (extra.syn || []).map((s) => `<span class="${chipCls} is-syn">≈ ${escapeHtml(s)}</span>`).join('');
+      const antHtml = (extra.ant || []).map((a) => `<span class="${chipCls} is-ant">≠ ${escapeHtml(a)}</span>`).join('');
+      rows.push(`<div class="${rowCls}"><span class="${lblCls}">Đồng / Trái:</span>${synHtml}${antHtml}</div>`);
+    }
+    if (extra.breakdown) {
+      rows.push(
+        `<div class="${rowCls}"><span class="${lblCls}">Gốc từ:</span><span>${escapeHtml(extra.breakdown)}</span></div>`
+      );
+    }
+    if (extra.example_en) {
+      rows.push(
+        `<div class="entry-extra-example">
+          ${renderSpeakButton(extra.example_en, 'Nghe câu ví dụ')}
+          <div class="entry-extra-example-body">
+            <span class="entry-extra-en">${escapeHtml(extra.example_en)}</span>
+            ${extra.example_vi ? `<span class="entry-extra-vi">${escapeHtml(extra.example_vi)}</span>` : ''}
+          </div>
+        </div>`
+      );
+    }
+    if (rows.length === 0) return '';
+    return `<div class="${blockCls}">${rows.join('')}</div>`;
+  }
+
+  function renderFreqToggleBtn(type, key) {
+    const globalEntry = state.entriesByKey.get(`${type}|${key}`);
+    const count =
+      globalEntry && Array.isArray(globalEntry.occurrences) && globalEntry.occurrences.length > 0
+        ? globalEntry.occurrences.length
+        : 1;
+    return `<button type="button" class="freq-badge freq-toggle-btn" data-toggle-freq-occs="1" data-entry-type="${escapeHtml(type)}" data-entry-key="${escapeHtml(key)}" aria-expanded="false" title="Bấm để xem danh sách ${count} bài có từ này">×${count} bài <span class="freq-caret">▾</span></button>`;
+  }
+
+  function renderTopicsToggleBtn(topics) {
+    const list = Array.isArray(topics) ? topics : [];
+    if (list.length === 0) return '';
+    return `<button type="button" class="topic-toggle-btn" data-toggle-topics-drawer="1" aria-expanded="false" title="Bấm để xem ${list.length} chủ đề IELTS">${list.length} chủ đề <span class="freq-caret">▾</span></button>`;
+  }
+
   function renderEntryCardHtml(entry) {
     const mastered = isEntryMastered(entry.type, entry.key);
     const flagged = isEntryFlagged(entry.type, entry.key);
@@ -999,25 +1420,10 @@
             ${entry.word_family.map((wf) => `<span class="wf-chip">${escapeHtml(wf)}</span>`).join('')}
           </div>`
         : '';
+    const extraHtml = entry.type === 'vocab' ? renderVocabExtraHtml(entry.key, true) : '';
 
     const topicsHtml = (entry.topics || [])
       .map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`)
-      .join('');
-
-    const sourcesHtml = (entry.occurrences || [])
-      .map(
-        (occ, idx) => `
-        <button
-          type="button"
-          class="source-tag"
-          data-entry-type="${escapeHtml(entry.type)}"
-          data-entry-key="${escapeHtml(entry.key)}"
-          data-occ-index="${idx}"
-          title="Xem câu ngữ cảnh trong ${escapeHtml(occ.title)}"
-        >
-          ${escapeHtml(formatSourceLabel(occ))}
-        </button>`
-      )
       .join('');
 
     return `
@@ -1038,11 +1444,6 @@
                   : entry.type === 'phrasal_verb'
                     ? `<span class="entry-type-pill entry-type-pill-pv">Phrasal Verb</span>`
                     : ''
-              }
-              ${
-                (entry.occurrences || []).length >= 2
-                  ? `<span class="freq-badge" title="Xuất hiện ở ${(entry.occurrences || []).length} bài khác nhau">×${(entry.occurrences || []).length} bài</span>`
-                  : ''
               }
             </div>
             ${entry.ipa ? `<div class="entry-ipa">${escapeHtml(entry.ipa)}</div>` : ''}
@@ -1076,8 +1477,13 @@
 
         <div class="entry-meaning">${escapeHtml(entry.meaning_vi)}</div>
         ${wordFamilyHtml}
-        <div class="topic-chips-row">${topicsHtml}</div>
-        <div class="entry-sources">${sourcesHtml}</div>
+        ${extraHtml}
+        <div class="entry-meta-toggles">
+          ${renderFreqToggleBtn(entry.type, entry.key)}
+          ${renderTopicsToggleBtn(entry.topics)}
+        </div>
+        <div class="topic-chips-row topic-drawer hidden">${topicsHtml}</div>
+        <div class="freq-occs-drawer hidden"></div>
       </article>
     `;
   }
@@ -1566,6 +1972,7 @@
 
     renderCambridgeBreadcrumb();
     syncNavQuickJump();
+    syncReturnPassagePortal();
 
     if (state.selectedPassageId) {
       booksView.classList.add('hidden');
@@ -1842,7 +2249,9 @@
           const lower = match.toLowerCase();
           const hit = uniqueEntries.find((e) => lower.startsWith(e.word));
           if (!hit) return `<span class="reader-hl-vocab">${match}</span>`;
-          return `<span class="reader-hl-vocab" data-jump-vocab="${escapeHtml(hit.key)}" title="Bấm để dóng sang thẻ từ vựng">${match}</span>`;
+          const senseKey = resolveSenseKey('vocab', hit.word, passage.id);
+          const flaggedCls = isEntryFlagged('vocab', senseKey) ? ' is-flagged-vocab' : '';
+          return `<span class="reader-hl-vocab${flaggedCls}" data-jump-vocab="${escapeHtml(senseKey)}" title="Bấm để xem nhanh & lưu ôn tập">${match}</span>`;
         });
       }
     }
@@ -1856,6 +2265,64 @@
     const m = Math.floor(total / 60);
     const s = total % 60;
     return `${m}:${s < 10 ? '0' : ''}${s}`;
+  }
+
+  function splitParagraphIntoSentences(para) {
+    const text = String(para || '');
+    if (!text.trim()) return [];
+    // Protect common abbreviations & leading paragraph labels ("A. ", "B. ") from splitting
+    const abbrRe = /\b(?:Mr|Mrs|Ms|Dr|Prof|St|Sr|Jr|vs|etc|e\.g|i\.e|Fig|No|Vol|U\.S|U\.K|a\.m|p\.m)\.$/i;
+    const sentences = [];
+    let start = 0;
+    const boundaryRe = /([.!?]+["'”’)\]]*)\s+(?=[A-Z0-9"“‘(])/g;
+    let m;
+    while ((m = boundaryRe.exec(text)) !== null) {
+      const endPos = m.index + m[1].length;
+      const chunk = text.slice(start, endPos);
+      // Do not split right after a 1-letter paragraph label like "A." at start of paragraph
+      if (start === 0 && /^[A-Z]\.$/.test(chunk.trim())) continue;
+      if (abbrRe.test(chunk.trim())) continue;
+      sentences.push({ start, end: endPos, text: chunk });
+      start = m.index + m[0].length;
+    }
+    if (start < text.length) {
+      sentences.push({ start, end: text.length, text: text.slice(start) });
+    }
+    return sentences;
+  }
+
+  function buildReadingSentencesHtml(para, paraIdx, passage, focusQuery) {
+    // If focusQuery matches across sentence boundaries, fall back to paragraph-level highlight
+    if (focusQuery) {
+      const fullRes = buildPassageHighlightHtml(para, passage, focusQuery);
+      if (fullRes.matchedFocus) {
+        const sents = splitParagraphIntoSentences(para);
+        let anySentMatched = false;
+        const sentHtmls = sents.map((s, sIdx) => {
+          const r = buildPassageHighlightHtml(s.text, passage, focusQuery);
+          if (r.matchedFocus) anySentMatched = true;
+          const sentKey = `${passage.id}|p${paraIdx}|s${sIdx}`;
+          const isMarked = state.progress.savedSentences.has(sentKey);
+          return `<span class="reader-sent ${isMarked ? 'is-marked-sent' : ''}" data-sent-key="${escapeHtml(sentKey)}" data-para-idx="${paraIdx}" data-sent-idx="${sIdx}" title="Alt+Click hoặc bật 'Đánh dấu câu' để lưu câu này">${r.html}</span>`;
+        });
+        if (anySentMatched) {
+          return { html: sentHtmls.join(' '), matchedFocus: true };
+        }
+        return fullRes;
+      }
+    }
+
+    const sents = splitParagraphIntoSentences(para);
+    if (sents.length === 0) return { html: escapeHtml(para), matchedFocus: false };
+    let matchedFocus = false;
+    const out = sents.map((s, sIdx) => {
+      const r = buildPassageHighlightHtml(s.text, passage, focusQuery);
+      if (r.matchedFocus) matchedFocus = true;
+      const sentKey = `${passage.id}|p${paraIdx}|s${sIdx}`;
+      const isMarked = state.progress.savedSentences.has(sentKey);
+      return `<span class="reader-sent ${isMarked ? 'is-marked-sent' : ''}" data-sent-key="${escapeHtml(sentKey)}" data-para-idx="${paraIdx}" data-sent-idx="${sIdx}" title="Alt+Click hoặc bật 'Đánh dấu câu' để lưu câu này">${r.html}</span>`;
+    });
+    return { html: out.join(' '), matchedFocus };
   }
 
   function buildSyncedParagraphHtml(para, paraIdx, paraSegments, passage, focusQuery) {
@@ -1881,7 +2348,9 @@
       const res = buildPassageHighlightHtml(sentText, passage, focusQuery);
       if (res.matchedFocus) matchedFocus = true;
       const isPlaying = state.audio.passageId === passage.id && state.audio.activeSyncIdx === syncIdx;
-      html += `<span class="sync-sent ${isPlaying ? 'is-playing' : ''}" data-sync-idx="${syncIdx}" data-start="${st}" data-end="${en}" title="Bấm để nghe câu này (${formatAudioTime(st)})">${res.html}</span>`;
+      const sentKey = `${passage.id}|sync${syncIdx}`;
+      const isMarked = state.progress.savedSentences.has(sentKey);
+      html += `<span class="sync-sent ${isPlaying ? 'is-playing' : ''} ${isMarked ? 'is-marked-sent' : ''}" data-sent-key="${escapeHtml(sentKey)}" data-sync-idx="${syncIdx}" data-start="${st}" data-end="${en}" title="Bấm để nghe (${formatAudioTime(st)}) • Alt+Click hoặc phím M để lưu câu">${res.html}</span>`;
       cursor = ce;
     }
 
@@ -1893,6 +2362,102 @@
     }
 
     return { html, matchedFocus };
+  }
+
+  function getMarkedSyncIndices(passageId) {
+    const out = [];
+    for (const item of state.progress.savedSentences.values()) {
+      if (item.passage_id === passageId && item.skill === 'listening' && typeof item.sent_idx === 'number') {
+        out.push(item.sent_idx);
+      }
+    }
+    return out.sort((a, b) => a - b);
+  }
+
+  function syncMarkedAudioButton(passageId) {
+    const btn = document.getElementById('audio-btn-play-marked');
+    if (!btn) return;
+    const marked = getMarkedSyncIndices(passageId);
+    btn.classList.toggle('hidden', marked.length === 0);
+    btn.classList.toggle('is-active', state.playMarkedOnly && marked.length > 0);
+    btn.textContent =
+      state.playMarkedOnly && marked.length > 0
+        ? `⏹ Dừng lặp (${marked.length} câu)`
+        : `▶ Lặp câu đã lưu (${marked.length})`;
+    if (marked.length === 0) state.playMarkedOnly = false;
+  }
+
+  function toggleSentenceBookmark(sentKey, meta) {
+    const existing = state.progress.savedSentences.get(sentKey);
+    let added = false;
+    if (existing) {
+      if (!window.confirm('Bạn có chắc chắn muốn xóa dấu câu này khỏi danh sách "Câu cần ôn" không?')) {
+        return;
+      }
+      state.progress.savedSentences.delete(sentKey);
+      showToast('Đã bỏ đánh dấu câu này.');
+    } else {
+      state.progress.savedSentences.set(sentKey, {
+        id: sentKey,
+        passage_id: meta.passage_id,
+        skill: meta.skill,
+        text: String(meta.text || '').trim(),
+        para_idx: meta.para_idx ?? 0,
+        sent_idx: meta.sent_idx ?? 0,
+        start: typeof meta.start === 'number' ? meta.start : null,
+        end: typeof meta.end === 'number' ? meta.end : null,
+        audio: meta.audio || '',
+        note: '',
+        resolved: false,
+        created_at: Date.now(),
+      });
+      added = true;
+      showToast(
+        meta.skill === 'listening'
+          ? '🔖 Đã lưu câu nghe chưa kỹ vào "Câu cần ôn"!'
+          : '🔖 Đã lưu câu đọc chưa hiểu vào "Câu cần ôn"!'
+      );
+    }
+
+    saveProgress();
+    updateHeaderStats();
+    state.dirtyScreens.bookmarks = true;
+
+    // Update DOM class in place without re-rendering whole reader
+    const readerBody = document.getElementById('passage-reader-body');
+    if (readerBody) {
+      const el = readerBody.querySelector(`[data-sent-key="${CSS.escape(sentKey)}"]`);
+      if (el) el.classList.toggle('is-marked-sent', added);
+    }
+    if (meta.passage_id) syncMarkedAudioButton(meta.passage_id);
+  }
+
+  function bookmarkCurrentListeningSentence() {
+    const p = state.passagesById.get(state.audio.passageId || state.selectedPassageId);
+    if (!p || !Array.isArray(p.audio_sync) || p.audio_sync.length === 0) {
+      showToast('Không tìm thấy câu đang phát để lưu.');
+      return;
+    }
+    const audioEl = document.getElementById('listening-audio-el');
+    const idx =
+      state.audio.activeSyncIdx >= 0
+        ? state.audio.activeSyncIdx
+        : getNearestSyncIndex(p.audio_sync, audioEl ? audioEl.currentTime || 0 : 0);
+    const seg = p.audio_sync[idx];
+    if (!seg) return;
+    const [pIdx, cs, ce, st, en] = seg;
+    const para = (p.passage_text || [])[pIdx] || '';
+    const sentText = para.slice(cs, ce).trim();
+    toggleSentenceBookmark(`${p.id}|sync${idx}`, {
+      passage_id: p.id,
+      skill: 'listening',
+      text: sentText,
+      para_idx: pIdx,
+      sent_idx: idx,
+      start: st,
+      end: en,
+      audio: p.audio || '',
+    });
   }
 
   function stopListeningAudio() {
@@ -1982,7 +2547,7 @@
     }
   }
 
-  function playSyncedSentence(syncIdx) {
+  function playSyncedSentence(syncIdx, shouldScroll = false) {
     const p = state.passagesById.get(state.selectedPassageId);
     const audioEl = document.getElementById('listening-audio-el');
     if (!p || !audioEl || !Array.isArray(p.audio_sync) || !p.audio_sync[syncIdx]) return;
@@ -1994,7 +2559,7 @@
       try {
         audioEl.currentTime = targetTime;
       } catch (_) {}
-      updateActiveSyncSentence(syncIdx, false);
+      updateActiveSyncSentence(syncIdx, shouldScroll);
       audioEl.play().catch(() => {});
     };
 
@@ -2004,6 +2569,19 @@
       audioEl.addEventListener('loadedmetadata', seekAndPlay, { once: true });
       audioEl.load();
     }
+  }
+
+  function getNearestSyncIndex(audioSync, t) {
+    if (!Array.isArray(audioSync) || audioSync.length === 0) return -1;
+    let best = 0;
+    for (let i = 0; i < audioSync.length; i++) {
+      if (audioSync[i][3] <= t + 0.05) {
+        best = i;
+      } else {
+        break;
+      }
+    }
+    return best;
   }
 
   function setupListeningAudioPlayer() {
@@ -2100,6 +2678,20 @@
 
       const cur = audioEl.currentTime || 0;
 
+      // Play ONLY marked sentences loop mode
+      if (state.playMarkedOnly) {
+        const marked = getMarkedSyncIndices(p.id);
+        if (marked.length > 0 && state.audio.activeSyncIdx >= 0) {
+          const activeSeg = p.audio_sync[state.audio.activeSyncIdx];
+          if (activeSeg && cur >= activeSeg[4] + 0.12) {
+            const pos = marked.indexOf(state.audio.activeSyncIdx);
+            const nextSyncIdx = marked[(pos + 1) % marked.length];
+            playSyncedSentence(nextSyncIdx, true);
+            return;
+          }
+        }
+      }
+
       // Single-sentence loop mode (Shadowing)
       if (state.audio.loopSentence && state.audio.activeSyncIdx >= 0) {
         const activeSeg = p.audio_sync[state.audio.activeSyncIdx];
@@ -2112,6 +2704,66 @@
       const idx = findSyncIndexAtTime(p.audio_sync, cur);
       if (idx !== state.audio.activeSyncIdx) {
         updateActiveSyncSentence(idx, !audioEl.paused);
+      }
+    });
+
+    // Keyboard shortcuts for Listening player:
+    // Space = Play/Pause, ArrowLeft = Previous sentence, ArrowRight = Next sentence, ArrowUp = Replay current sentence, M = Mark sentence
+    document.addEventListener('keydown', (e) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const key = e.key;
+      if (key !== ' ' && key !== 'ArrowLeft' && key !== 'ArrowRight' && key !== 'ArrowUp' && key !== 'm' && key !== 'M') return;
+
+      // Skip when user is typing in an input/textarea/select/contenteditable
+      const activeEl = document.activeElement;
+      if (activeEl) {
+        const tag = activeEl.tagName;
+        if (tag === 'TEXTAREA' || tag === 'SELECT' || activeEl.isContentEditable) return;
+        if (tag === 'INPUT' && activeEl.id !== 'audio-seek-bar') return;
+      }
+
+      // Only active when Listening audio bar is visible on screen
+      const bar = document.getElementById('listening-audio-bar');
+      const passageView = document.getElementById('cam-passage-detail-view');
+      if (!bar || bar.classList.contains('hidden')) return;
+      if (passageView && passageView.classList.contains('hidden')) return;
+
+      const p = state.passagesById.get(state.audio.passageId);
+      if (!p || !p.audio) return;
+
+      if (key === 'm' || key === 'M') {
+        e.preventDefault();
+        bookmarkCurrentListeningSentence();
+        return;
+      }
+
+      if (key === ' ') {
+        e.preventDefault();
+        if (audioEl.paused) {
+          audioEl.play().catch(() => {});
+        } else {
+          audioEl.pause();
+        }
+        return;
+      }
+
+      const sync = Array.isArray(p.audio_sync) ? p.audio_sync : [];
+      if (sync.length === 0) return;
+
+      const curIdx =
+        state.audio.activeSyncIdx >= 0
+          ? state.audio.activeSyncIdx
+          : getNearestSyncIndex(sync, audioEl.currentTime || 0);
+
+      if (key === 'ArrowLeft') {
+        e.preventDefault();
+        playSyncedSentence(Math.max(0, curIdx - 1), true);
+      } else if (key === 'ArrowRight') {
+        e.preventDefault();
+        playSyncedSentence(Math.min(sync.length - 1, curIdx + 1), true);
+      } else if (key === 'ArrowUp') {
+        e.preventDefault();
+        playSyncedSentence(Math.max(0, curIdx), true);
       }
     });
   }
@@ -2130,7 +2782,7 @@
     const hasAudioSync = Boolean(passage.audio && Array.isArray(passage.audio_sync) && passage.audio_sync.length > 0);
     syncListeningAudioBar(passage);
 
-    const renderKey = `${passage.id}|${hasText ? 1 : 0}|${hasAudioSync ? 1 : 0}|${state.showReaderPane ? 1 : 0}|${state.highlightReaderVocab ? 1 : 0}|${state.readerFocusQuery}`;
+    const renderKey = `${passage.id}|${hasText ? 1 : 0}|${hasAudioSync ? 1 : 0}|${state.showReaderPane ? 1 : 0}|${state.hideTranscriptText ? 1 : 0}|${state.guidedMode ? 1 : 0}|${state.highlightReaderVocab ? 1 : 0}|${state.readerFocusQuery}`;
     if (state.lastReaderKey === renderKey && readerBody.childElementCount > 0) {
       return;
     }
@@ -2140,6 +2792,28 @@
     if (headingEl) {
       headingEl.textContent = isListening ? '🎧 Audio Transcript' : '📖 Nội dung bài đọc';
     }
+    const transcriptToggleBtn = document.getElementById('btn-toggle-transcript-text');
+    if (transcriptToggleBtn) {
+      transcriptToggleBtn.classList.toggle('hidden', !isListening || !hasText);
+      transcriptToggleBtn.classList.toggle('is-hidden-mode', isListening && state.hideTranscriptText);
+      transcriptToggleBtn.textContent = state.hideTranscriptText ? '👁️ Hiện chữ' : '🙈 Ẩn chữ';
+    }
+
+    const guidedBtn = document.getElementById('btn-toggle-guided-mode');
+    if (guidedBtn) {
+      const hasParas = Array.isArray(passage.paraphrases) && passage.paraphrases.length > 0;
+      guidedBtn.classList.toggle('hidden', !hasText || !hasParas);
+      guidedBtn.classList.toggle('is-guided-active', state.guidedMode);
+      guidedBtn.textContent = state.guidedMode ? '💡 Gợi ý (ON)' : '💡 Gợi ý đáp án';
+    }
+
+    const markModeBtn = document.getElementById('btn-toggle-mark-mode');
+    if (markModeBtn) {
+      markModeBtn.classList.toggle('is-mark-active', state.sentenceMarkMode);
+      markModeBtn.textContent = state.sentenceMarkMode ? '🔖 Đang đánh dấu (Bấm câu)' : '🔖 Đánh dấu câu';
+    }
+    readerBody.classList.toggle('is-mark-mode', state.sentenceMarkMode);
+    syncMarkedAudioButton(passage.id);
 
     toggleBtn.classList.toggle('hidden', !hasText);
     const studyBtn = document.getElementById('btn-study-mode');
@@ -2176,7 +2850,7 @@
         const { html, matchedFocus } =
           hasAudioSync && paraSegs && paraSegs.length > 0
             ? buildSyncedParagraphHtml(para, idx, paraSegs, passage, state.readerFocusQuery)
-            : buildPassageHighlightHtml(para, passage, state.readerFocusQuery);
+            : buildReadingSentencesHtml(para, idx, passage, state.readerFocusQuery);
         if (matchedFocus) anyMatched = true;
         return `
           <div class="reader-para ${matchedFocus ? 'is-focused' : ''}" data-para-index="${idx}" ${
@@ -2196,7 +2870,27 @@
           </div>`
         : '';
 
-    readerBody.innerHTML = paraHtml + glossaryHtml;
+    if (isListening && state.hideTranscriptText) {
+      readerBody.innerHTML = `
+        <div class="reader-transcript-placeholder">
+          <strong>🎧 Đang ẩn Audio Transcript để luyện nghe</strong>
+          <span>Nghe audio ở thanh trên và làm bài ở tab <b>📝 Câu hỏi</b>. Khi cần đối chiếu, bấm <b>👁️ Hiện chữ</b>.</span>
+        </div>
+      `;
+    } else {
+      readerBody.innerHTML = paraHtml + glossaryHtml;
+      if (state.guidedMode) {
+        applyGuidedModeHighlights(passage, readerBody);
+      }
+    }
+
+    // Sync scoped Ctrl+F passage search on passage switch or re-render
+    if (state.readerSearch.passageId !== passage.id) {
+      state.readerSearch.passageId = passage.id;
+      resetReaderSearch(false);
+    } else if (state.readerSearch.query && !(isListening && state.hideTranscriptText)) {
+      applyReaderSearch(state.readerSearch.query, { scroll: false });
+    }
 
     if (state.readerFocusQuery) {
       if (anyMatched) {
@@ -2216,6 +2910,286 @@
     } else {
       statusEl.textContent = '';
     }
+  }
+
+  // =========================================================
+  // JUMPINTO GUIDED MODE (CROSS-SPAN EVIDENCE HIGHLIGHTER)
+  // =========================================================
+
+  function buildNormalizedTextMap(rootEl) {
+    const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue) return NodeFilter.FILTER_REJECT;
+        const p = node.parentElement;
+        if (!p) return NodeFilter.FILTER_REJECT;
+        if (p.closest('.guided-q-badge, .transcript-speaker, .reader-glossary')) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      },
+    });
+    const chars = [];
+    const map = [];
+    let prevSpace = false;
+    let node;
+    while ((node = walker.nextNode())) {
+      const val = node.nodeValue;
+      for (let i = 0; i < val.length; i++) {
+        const ch = val[i];
+        const isWs = /\s/.test(ch);
+        if (isWs) {
+          if (chars.length === 0 || prevSpace) continue;
+          chars.push(' ');
+          map.push({ node, offset: i });
+          prevSpace = true;
+        } else {
+          chars.push(ch.toLowerCase());
+          map.push({ node, offset: i });
+          prevSpace = false;
+        }
+      }
+    }
+    return { text: chars.join(''), map };
+  }
+
+  function applyGuidedModeHighlights(passage, readerBody) {
+    const paras = Array.isArray(passage.paraphrases) ? passage.paraphrases : [];
+    if (paras.length === 0 || !readerBody) return;
+
+    for (const para of paras) {
+      const rawSnippet = String(para.in_passage || '').trim();
+      if (!rawSnippet) continue;
+      const snippetNorm = rawSnippet.replace(/\s+/g, ' ').toLowerCase();
+      if (snippetNorm.length < 3) continue;
+
+      const { text, map } = buildNormalizedTextMap(readerBody);
+      const startPos = text.indexOf(snippetNorm);
+      if (startPos === -1) continue;
+      const endPos = startPos + snippetNorm.length - 1;
+      if (endPos >= map.length) continue;
+
+      // Group consecutive character positions by their text node
+      const segs = [];
+      let curNode = map[startPos].node;
+      let segStart = map[startPos].offset;
+      let segEnd = map[startPos].offset + 1;
+
+      for (let i = startPos + 1; i <= endPos; i++) {
+        const entry = map[i];
+        if (entry.node === curNode) {
+          segEnd = entry.offset + 1;
+        } else {
+          segs.push({ node: curNode, start: segStart, end: segEnd });
+          curNode = entry.node;
+          segStart = entry.offset;
+          segEnd = entry.offset + 1;
+        }
+      }
+      segs.push({ node: curNode, start: segStart, end: segEnd });
+
+      const qNumRaw = String(para.question_num || '').trim();
+      const qDigits = qNumRaw.replace(/^Q/i, '').trim() || '?';
+      const qKey = /^\d/.test(qNumRaw) ? `Q${qNumRaw}` : qNumRaw.toUpperCase();
+      const tip = para.in_question
+        ? `Câu ${qDigits}: ${para.in_question} (bấm để nhảy tới câu hỏi)`
+        : `Căn cứ câu ${qDigits} (bấm để nhảy tới câu hỏi)`;
+
+      let lastMarkEl = null;
+      for (const seg of segs) {
+        const tn = seg.node;
+        const full = tn.nodeValue || '';
+        const s = Math.max(0, Math.min(full.length, seg.start));
+        const e = Math.max(s, Math.min(full.length, seg.end));
+        if (e <= s || !tn.parentNode) continue;
+
+        const frag = document.createDocumentFragment();
+        if (s > 0) frag.appendChild(document.createTextNode(full.slice(0, s)));
+        const mark = document.createElement('mark');
+        mark.className = 'guided-ev-mark';
+        mark.dataset.guidedQ = qKey;
+        mark.textContent = full.slice(s, e);
+        frag.appendChild(mark);
+        if (e < full.length) frag.appendChild(document.createTextNode(full.slice(e)));
+
+        tn.parentNode.replaceChild(frag, tn);
+        lastMarkEl = mark;
+      }
+
+      if (lastMarkEl) {
+        const badge = document.createElement('span');
+        badge.className = 'guided-q-badge';
+        badge.dataset.guidedQ = qKey;
+        badge.title = tip;
+        badge.textContent = qDigits;
+        lastMarkEl.insertAdjacentElement('afterend', badge);
+      }
+    }
+  }
+
+  // =========================================================
+  // SCOPED READING PASSAGE SEARCH (TreeWalker + Ctrl+F)
+  // =========================================================
+
+  function escapeRegExp(str) {
+    return String(str || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function clearReaderSearchHighlights() {
+    const readerBody = document.getElementById('passage-reader-body');
+    if (readerBody) {
+      const marks = readerBody.querySelectorAll('mark.reader-search-mark');
+      if (marks.length > 0) {
+        const touchedParents = new Set();
+        marks.forEach((mark) => {
+          const parent = mark.parentNode;
+          if (!parent) return;
+          parent.replaceChild(document.createTextNode(mark.textContent || ''), mark);
+          touchedParents.add(parent);
+        });
+        touchedParents.forEach((p) => {
+          try { p.normalize(); } catch (_) {}
+        });
+        try { readerBody.normalize(); } catch (_) {}
+      }
+    }
+    state.readerSearch.marks = [];
+    state.readerSearch.activeIdx = -1;
+  }
+
+  function syncReaderSearchControls() {
+    const countEl = document.getElementById('reader-search-count');
+    const prevBtn = document.getElementById('reader-search-prev');
+    const nextBtn = document.getElementById('reader-search-next');
+    const clearBtn = document.getElementById('reader-search-clear');
+    const q = state.readerSearch.query;
+    const total = state.readerSearch.marks.length;
+    const idx = state.readerSearch.activeIdx;
+
+    if (clearBtn) clearBtn.classList.toggle('hidden', !q);
+    if (prevBtn) prevBtn.disabled = total === 0;
+    if (nextBtn) nextBtn.disabled = total === 0;
+    if (countEl) {
+      if (!q) {
+        countEl.textContent = '';
+        countEl.classList.remove('is-empty');
+      } else if (total === 0) {
+        countEl.textContent = '0/0';
+        countEl.classList.add('is-empty');
+      } else {
+        countEl.textContent = `${idx + 1}/${total}`;
+        countEl.classList.remove('is-empty');
+      }
+    }
+  }
+
+  function setActiveReaderSearchMark(newIdx, scroll = true) {
+    const marks = state.readerSearch.marks;
+    if (!marks || marks.length === 0) {
+      state.readerSearch.activeIdx = -1;
+      syncReaderSearchControls();
+      return;
+    }
+    const len = marks.length;
+    const wrapped = ((newIdx % len) + len) % len;
+    if (state.readerSearch.activeIdx >= 0 && marks[state.readerSearch.activeIdx]) {
+      marks[state.readerSearch.activeIdx].classList.remove('is-active');
+    }
+    state.readerSearch.activeIdx = wrapped;
+    const activeMark = marks[wrapped];
+    if (activeMark) {
+      activeMark.classList.add('is-active');
+      if (scroll) {
+        activeMark.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+    syncReaderSearchControls();
+  }
+
+  function applyReaderSearch(rawQuery, { scroll = true } = {}) {
+    clearReaderSearchHighlights();
+    const query = String(rawQuery || '');
+    state.readerSearch.query = query;
+
+    const trimmed = query.trim();
+    if (!trimmed) {
+      syncReaderSearchControls();
+      return;
+    }
+
+    const readerBody = document.getElementById('passage-reader-body');
+    if (!readerBody) {
+      syncReaderSearchControls();
+      return;
+    }
+
+    const regex = new RegExp(escapeRegExp(trimmed), 'gi');
+    const walker = document.createTreeWalker(readerBody, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const parentTag = node.parentElement ? node.parentElement.tagName : '';
+        if (parentTag === 'SCRIPT' || parentTag === 'STYLE') return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      },
+    });
+
+    const matchedTextNodes = [];
+    let currentNode;
+    while ((currentNode = walker.nextNode())) {
+      regex.lastIndex = 0;
+      if (regex.test(currentNode.nodeValue)) {
+        matchedTextNodes.push(currentNode);
+      }
+    }
+
+    const marks = [];
+    for (const textNode of matchedTextNodes) {
+      const text = textNode.nodeValue || '';
+      regex.lastIndex = 0;
+      const frag = document.createDocumentFragment();
+      let lastIdx = 0;
+      let m;
+      while ((m = regex.exec(text)) !== null) {
+        if (m[0].length === 0) break;
+        if (m.index > lastIdx) {
+          frag.appendChild(document.createTextNode(text.slice(lastIdx, m.index)));
+        }
+        const mark = document.createElement('mark');
+        mark.className = 'reader-search-mark';
+        mark.textContent = m[0];
+        frag.appendChild(mark);
+        marks.push(mark);
+        lastIdx = m.index + m[0].length;
+      }
+      if (lastIdx < text.length) {
+        frag.appendChild(document.createTextNode(text.slice(lastIdx)));
+      }
+      if (textNode.parentNode) {
+        textNode.parentNode.replaceChild(frag, textNode);
+      }
+    }
+
+    state.readerSearch.marks = marks;
+    if (marks.length > 0) {
+      setActiveReaderSearchMark(0, scroll);
+    } else {
+      state.readerSearch.activeIdx = -1;
+      syncReaderSearchControls();
+    }
+  }
+
+  function stepReaderSearch(delta) {
+    if (state.readerSearch.marks.length === 0) return;
+    setActiveReaderSearchMark(state.readerSearch.activeIdx + delta, true);
+  }
+
+  function resetReaderSearch(clearInput = true) {
+    clearReaderSearchHighlights();
+    state.readerSearch.query = '';
+    if (clearInput) {
+      const inp = document.getElementById('reader-search-input');
+      if (inp) inp.value = '';
+    }
+    syncReaderSearchControls();
   }
 
   function syncLocateButtonsUI() {
@@ -2239,9 +3213,12 @@
     if (!p) return;
 
     const targetItem = (p.vocab || []).find(
-      (v) => canonicalVocabKey(v.word, v.pos) === vocabKey
+      (v) =>
+        resolveSenseKey('vocab', v.word, p.id) === vocabKey ||
+        canonicalVocabKey(v.word, v.pos) === vocabKey
     );
     if (!targetItem) return;
+    const resolvedCardKey = resolveSenseKey('vocab', targetItem.word, p.id);
 
     const itemCefr = String(targetItem.cefr || 'B2').toUpperCase();
     let needsRerender = false;
@@ -2261,9 +3238,9 @@
       .querySelectorAll('.entry-card.is-jump-focused')
       .forEach((el) => el.classList.remove('is-jump-focused'));
 
-    const card = document.querySelector(
-      `.entry-card[data-card-vocab-key="${vocabKey.replace(/"/g, '\\"')}"]`
-    );
+    const card =
+      document.querySelector(`.entry-card[data-card-vocab-key="${resolvedCardKey.replace(/"/g, '\\"')}"]`) ||
+      document.querySelector(`.entry-card[data-card-vocab-key="${vocabKey.replace(/"/g, '\\"')}"]`);
     if (card) {
       card.classList.add('is-jump-focused');
       // Position the card cleanly inside the visible area below sticky header + sub-tabs
@@ -2329,6 +3306,54 @@
     }
   }
 
+  function termAppearsInPassage(passage, term) {
+    const clean = String(term || '').trim();
+    if (!clean || !Array.isArray(passage?.passage_text) || passage.passage_text.length === 0) return false;
+    if (!passage._fullTextLower) {
+      passage._fullTextLower = passage.passage_text.join(' ').toLowerCase();
+    }
+    const lower = clean.toLowerCase();
+    if (passage._fullTextLower.includes(lower)) return true;
+    // Check stem (e.g. "achieve" -> "achieving", "apply" -> "applied")
+    const stem = lower.replace(/(?:e|y)$/i, '');
+    if (stem.length >= 3 && passage._fullTextLower.includes(stem)) return true;
+    return false;
+  }
+
+  function locateInQuestions(query) {
+    const p = state.passagesById.get(state.selectedPassageId);
+    if (!p) return;
+    state.passageSubTab = 'questions';
+    renderPassageDetail();
+    const tabContent = document.getElementById('passage-tab-content');
+    if (!tabContent) return;
+    const trimmed = String(query || '').trim();
+    if (!trimmed) return;
+    const stem = trimmed.replace(/(?:e|y)$/i, '');
+    const regex = new RegExp(`\\b${escapeRegExp(stem.length >= 3 ? stem : trimmed)}\\w*\\b`, 'i');
+    const walker = document.createTreeWalker(tabContent, NodeFilter.SHOW_TEXT, null);
+    let node;
+    while ((node = walker.nextNode())) {
+      const m = regex.exec(node.nodeValue || '');
+      if (m) {
+        const text = node.nodeValue || '';
+        const frag = document.createDocumentFragment();
+        if (m.index > 0) frag.appendChild(document.createTextNode(text.slice(0, m.index)));
+        const mark = document.createElement('mark');
+        mark.className = 'reader-search-mark is-active';
+        mark.textContent = m[0];
+        frag.appendChild(mark);
+        if (m.index + m[0].length < text.length) {
+          frag.appendChild(document.createTextNode(text.slice(m.index + m[0].length)));
+        }
+        node.parentNode.replaceChild(frag, node);
+        mark.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+    }
+    showToast(`Đã chuyển sang tab Câu hỏi (không tìm thấy nguyên văn "${trimmed}").`);
+  }
+
   function locateInPassage(query) {
     const p = state.passagesById.get(state.selectedPassageId);
     if (!p || !Array.isArray(p.passage_text) || p.passage_text.length === 0) return;
@@ -2340,6 +3365,7 @@
     }
 
     state.showReaderPane = true;
+    state.hideTranscriptText = false;
     state.readerFocusQuery = query;
     renderPassageReader(p);
     syncLocateButtonsUI();
@@ -2521,9 +3547,1519 @@
     `;
   }
 
+  // =========================================================
+  // JUMPINTO-STYLE INTERACTIVE QUESTIONS RENDERER & GRADER
+  // =========================================================
+
+  const QUIZ_STORAGE_KEY = 'ielts_kb_quiz_answers_v1';
+
+  function loadSavedQuizAnswers(passageId) {
+    try {
+      const raw = localStorage.getItem(QUIZ_STORAGE_KEY);
+      if (!raw) return {};
+      const all = JSON.parse(raw);
+      return all && typeof all[passageId] === 'object' && all[passageId] ? { ...all[passageId] } : {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function persistQuizAnswers(passageId, answers) {
+    try {
+      const raw = localStorage.getItem(QUIZ_STORAGE_KEY);
+      const all = raw ? JSON.parse(raw) : {};
+      all[passageId] = answers;
+      localStorage.setItem(QUIZ_STORAGE_KEY, JSON.stringify(all));
+    } catch (_) {
+      // ignore storage quota errors
+    }
+    scheduleServerSync();
+  }
+
+  function getQuizState(passageId) {
+    if (!state.quizByPassage[passageId]) {
+      state.quizByPassage[passageId] = {
+        answers: loadSavedQuizAnswers(passageId),
+        checked: false,
+        showAnswers: false,
+        showExplanations: false,
+        revealedQs: new Set(),
+        explainedQs: new Set(),
+      };
+    }
+    if (!state.quizByPassage[passageId].explainedQs) {
+      state.quizByPassage[passageId].explainedQs = new Set();
+    }
+    return state.quizByPassage[passageId];
+  }
+
+  function renderRevealBtnHtml(qKey, isRevealed) {
+    return `<button type="button" class="ji-q-reveal-btn ${isRevealed ? 'is-revealed' : ''}" data-ji-reveal="${escapeHtml(qKey)}" title="${isRevealed ? 'Ẩn đáp án câu này' : 'Hiện đáp án câu này'}" aria-label="${isRevealed ? 'Ẩn đáp án' : 'Hiện đáp án'}">${isRevealed ? '🙈' : '👁'}</button>`;
+  }
+
+  function renderExpBtnHtml(qKey, isOpen) {
+    return `<button type="button" class="ji-q-exp-btn ${isOpen ? 'is-open' : ''}" data-ji-exp="${escapeHtml(qKey)}" title="${isOpen ? 'Ẩn giải thích câu này' : 'Giải thích đáp án câu này'}" aria-label="Giải thích">💡</button>`;
+  }
+
+  function createRevealBtnEl(qKey, isRevealed) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `ji-q-reveal-btn ${isRevealed ? 'is-revealed' : ''}`;
+    btn.dataset.jiReveal = qKey;
+    btn.title = isRevealed ? 'Ẩn đáp án câu này' : 'Hiện đáp án câu này';
+    btn.setAttribute('aria-label', btn.title);
+    btn.textContent = isRevealed ? '🙈' : '👁';
+    return btn;
+  }
+
+  function createExpBtnEl(qKey, isOpen) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `ji-q-exp-btn ${isOpen ? 'is-open' : ''}`;
+    btn.dataset.jiExp = qKey;
+    btn.title = isOpen ? 'Ẩn giải thích câu này' : 'Giải thích đáp án câu này';
+    btn.setAttribute('aria-label', btn.title);
+    btn.textContent = '💡';
+    return btn;
+  }
+
+  function buildSingleQuestionExpInnerHtml(qNums, answerStr, parasByQ, hasPassageText) {
+    const numList = Array.isArray(qNums) ? qNums : [qNums];
+    const matched = [];
+    for (const qn of numList) {
+      const k = String(qn || '').trim().toUpperCase();
+      const qKey = /^\d/.test(k) ? `Q${k}` : k;
+      const arr = parasByQ && parasByQ.get(qKey);
+      if (arr && arr.length) matched.push(...arr);
+    }
+    const isNg = String(answerStr || '').trim().toUpperCase() === 'NOT GIVEN';
+    if (matched.length > 0) {
+      return matched
+        .map(
+          (mp) => `
+        <div class="q-exp-item">
+          <div class="q-exp-pair">
+            <span class="q-exp-q">${escapeHtml(mp.in_question)}</span>
+            <span class="q-exp-arrow">↔</span>
+            <span class="q-exp-p">${escapeHtml(mp.in_passage)}</span>
+          </div>
+          ${
+            hasPassageText
+              ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(mp.in_passage)}" title="Dóng đoạn này trong bài">📍 Dóng</button>`
+              : ''
+          }
+        </div>`
+        )
+        .join('');
+    }
+    if (isNg) {
+      return '<div class="q-exp-ng">Không có thông tin đề cập trong bài (NOT GIVEN).</div>';
+    }
+    return answerStr
+      ? `<div class="q-exp-ng">Đáp án chuẩn: <strong>${escapeHtml(answerStr)}</strong></div>`
+      : '<div class="q-exp-ng">Chưa có giải thích paraphrase cho câu này.</div>';
+  }
+
+  function renderInlineExpBoxHtml(qNums, answerStr, parasByQ, hasPassageText) {
+    return `<div class="ji-inline-exp">${buildSingleQuestionExpInnerHtml(qNums, answerStr, parasByQ, hasPassageText)}</div>`;
+  }
+
+  function createInlineExpBoxEl(qNums, answerStr, parasByQ, hasPassageText) {
+    const div = document.createElement('div');
+    div.className = 'ji-inline-exp';
+    div.innerHTML = buildSingleQuestionExpInnerHtml(qNums, answerStr, parasByQ, hasPassageText);
+    return div;
+  }
+
+  function stripQNumDigits(qNum) {
+    return String(qNum || '').replace(/^Q/i, '').trim();
+  }
+
+  function normalizeIeltsAnswer(str) {
+    return String(str || '')
+      .toLowerCase()
+      .replace(/[£$€%]/g, '')
+      .replace(/[’‘`]/g, "'")
+      .replace(/[“”"]/g, '')
+      .replace(/[-–—]/g, ' ')
+      .replace(/[.,;:!?]+$/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function expandOptionalParens(ans) {
+    const out = new Set();
+    const clean = String(ans || '').trim();
+    if (!clean) return [];
+    out.add(clean.replace(/[()]/g, '').replace(/\s+/g, ' ').trim());
+    if (/\([^)]+\)/.test(clean)) {
+      out.add(clean.replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim());
+    }
+    return Array.from(out).filter(Boolean);
+  }
+
+  function getAcceptedAnswerVariants(answerStr) {
+    const parts = String(answerStr || '')
+      .split(/\s*(?:\||\/|\bor\b)\s*/i)
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const variants = new Set();
+    for (const part of parts) {
+      for (const expanded of expandOptionalParens(part)) {
+        const norm = normalizeIeltsAnswer(expanded);
+        if (norm) variants.add(norm);
+      }
+    }
+    return Array.from(variants);
+  }
+
+  function checkSingleAnswer(userVal, answerStr) {
+    const normUser = normalizeIeltsAnswer(userVal);
+    if (!normUser) return false;
+    const accepted = getAcceptedAnswerVariants(answerStr);
+    return accepted.includes(normUser);
+  }
+
+  function formatDisplayAnswer(answerStr) {
+    const parts = String(answerStr || '')
+      .split(/\s*\|\s*/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+    return parts[0] || String(answerStr || '');
+  }
+
+  function formatInstructionBold(text) {
+    let html = escapeHtml(text || '');
+    const boldPatterns = [
+      /\b(ONE WORD AND\/OR A NUMBER|NO MORE THAN (?:ONE|TWO|THREE|FOUR) WORDS?(?: AND\/OR A NUMBER)?|ONE WORD ONLY|TWO WORDS ONLY|THREE WORDS ONLY|A NUMBER ONLY)\b/g,
+      /\b(TRUE|FALSE|NOT GIVEN|YES|NO)\b/g,
+      /\b(TWO|THREE|FOUR)\s+(letters?|answers?)\b/gi,
+    ];
+    for (const re of boldPatterns) {
+      html = html.replace(re, '<strong>$1</strong>');
+    }
+    return html;
+  }
+
+  function parseGroupInstruction(rawInstruction) {
+    let text = String(rawInstruction || '').trim();
+    let boxTitle = '';
+    let exampleText = '';
+    let optionList = [];
+
+    // Extract option list like "(A) ... | (B) ..." or "(i) ... | (ii) ..."
+    const optStartMatch = text.match(/(?:^|\s)(\((?:[A-Z]|[ivx]+)\)\s+[^|]+(?:\s*\|\s*\((?:[A-Z]|[ivx]+)\)\s+[^|]+)+)/i);
+    if (optStartMatch) {
+      const listRaw = optStartMatch[1].trim();
+      text = text.replace(optStartMatch[1], '').trim();
+      optionList = listRaw
+        .split(/\s*\|\s*/)
+        .map((seg) => {
+          const m = seg.trim().match(/^\(([A-Z]|[ivx]+)\)\s*(.+)$/i);
+          return m ? { code: m[1].trim(), label: m[2].trim() } : null;
+        })
+        .filter(Boolean);
+    }
+
+    // Extract trailing parenthesized title/example like "(One-day classes at Steynford College)" or "(JOB ENQUIRY — Example: ...)"
+    const parenMatch = text.match(/\(([^()]{4,140})\)\s*$/);
+    if (parenMatch) {
+      const inner = parenMatch[1].trim();
+      if (!/^(?:First|Second|1st|2nd|e\.g\.|NB)/i.test(inner)) {
+        text = text.slice(0, parenMatch.index).trim();
+        const exSplit = inner.split(/\s*[—–-]\s*Example:\s*/i);
+        if (exSplit.length === 2) {
+          boxTitle = exSplit[0].trim();
+          exampleText = exSplit[1].trim();
+        } else if (/^Example:\s*/i.test(inner)) {
+          exampleText = inner.replace(/^Example:\s*/i, '').trim();
+        } else {
+          boxTitle = inner;
+        }
+      }
+    }
+
+    // Split instruction into clean lines like JumpInto ("Complete the table below." / "Write ONE WORD...")
+    const lines = text
+      .split(/(?<=[.?])\s+(?=(?:Write|Choose|Do the|Match|Label|Complete|Answer|NB|Use|Which|Look)\b)/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+
+    return { lines, boxTitle, exampleText, optionList };
+  }
+
+  let currentJiRenderCtx = { parasByQ: new Map(), hasPassageText: false };
+
+  function renderBlankInputHtml(qNum, answerStr, qState) {
+    const digits = stripQNumDigits(qNum);
+    const val = typeof qState.answers[qNum] === 'string' ? qState.answers[qNum] : '';
+    let stateCls = '';
+    if (qState.checked) {
+      stateCls = checkSingleAnswer(val, answerStr) ? 'is-correct' : 'is-wrong';
+    }
+    const isRevealed = qState.revealedQs.has(qNum);
+    const isExpOpen = qState.explainedQs.has(qNum);
+    const showKey = (qState.checked && stateCls === 'is-wrong') || qState.showAnswers || isRevealed;
+    return `
+      <span class="ji-blank-wrap" data-q-wrap="${escapeHtml(qNum)}">
+        <span class="ji-q-circle ${stateCls}">${escapeHtml(digits)}</span>
+        <input
+          type="text"
+          class="ji-input ${stateCls}"
+          data-ji-input="text"
+          data-q="${escapeHtml(qNum)}"
+          value="${escapeHtml(val)}"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Câu ${escapeHtml(digits)}"
+        />
+        ${answerStr ? renderRevealBtnHtml(qNum, isRevealed) : ''}
+        ${renderExpBtnHtml(qNum, isExpOpen)}
+        ${showKey && answerStr ? `<span class="ji-correct-tag">✓ ${escapeHtml(formatDisplayAnswer(answerStr))}</span>` : ''}
+      </span>${isExpOpen ? renderInlineExpBoxHtml(qNum, answerStr, currentJiRenderCtx.parasByQ, currentJiRenderCtx.hasPassageText) : ''}
+    `;
+  }
+
+  function replaceBlanksWithInput(text, qNum, answerStr, qState) {
+    const str = String(text || '');
+    const blankRe = /_{2,}|\.{4,}/;
+    if (!blankRe.test(str)) {
+      return escapeHtml(str);
+    }
+    const parts = str.split(blankRe);
+    // Replace first blank with interactive input
+    const before = escapeHtml(parts[0]);
+    const after = escapeHtml(parts.slice(1).join(''));
+    return `${before}${renderBlankInputHtml(qNum, answerStr, qState)}${after}`;
+  }
+
+  function splitSentencesForBullets(text) {
+    const clean = String(text || '').trim();
+    if (!clean) return [];
+    // Split on sentence end followed by uppercase letter (avoid splitting numbers like £67.50)
+    const parts = clean.split(/(?<=[.!?])\s+(?=[A-Z])/).map((s) => s.trim()).filter(Boolean);
+    return parts.length > 0 ? parts : [clean];
+  }
+
+  function tryBuildPipeTable(grp, parsedInst, qState) {
+    const items = grp.items || [];
+    if (items.length < 2) return null;
+    // Require most items to contain " | " and "Key: Value"
+    const pipeItems = items.filter((it) => String(it.text || '').includes(' | '));
+    if (pipeItems.length < Math.ceil(items.length * 0.7)) return null;
+
+    const colOrder = [];
+    const firstColLabel = /class|course/i.test(`${parsedInst.boxTitle} ${grp.instruction}`)
+      ? 'Course'
+      : /day|date|schedule/i.test(`${parsedInst.boxTitle} ${grp.instruction}`)
+        ? 'Day'
+        : 'Topic';
+
+    const rows = [];
+    const rowByKey = new Map();
+
+    for (const item of items) {
+      const segs = String(item.text || '').split(/\s*\|\s*/).map((s) => s.trim()).filter(Boolean);
+      if (segs.length === 0) continue;
+
+      let firstVal = '';
+      let startIdx = 0;
+      if (!/^[A-Za-z][A-Za-z0-9\s/&-]{0,22}:\s*/.test(segs[0])) {
+        firstVal = segs[0];
+        startIdx = 1;
+      }
+
+      let rowObj = firstVal && rowByKey.has(firstVal.toLowerCase()) ? rowByKey.get(firstVal.toLowerCase()) : null;
+      if (!rowObj) {
+        rowObj = { first: firstVal, firstQ: null, cols: {} };
+        if (/_{2,}/.test(firstVal)) {
+          rowObj.firstQ = { num: item.num, answer: item.answer };
+        }
+        rows.push(rowObj);
+        if (firstVal && !/_{2,}/.test(firstVal)) {
+          rowByKey.set(firstVal.toLowerCase(), rowObj);
+        }
+      }
+
+      for (let i = startIdx; i < segs.length; i++) {
+        const m = segs[i].match(/^([A-Za-z][A-Za-z0-9\s/&-]{0,22}):\s*(.*)$/);
+        if (m) {
+          const colName = m[1].trim();
+          const colVal = m[2].trim();
+          if (!colOrder.includes(colName)) colOrder.push(colName);
+          if (!rowObj.cols[colName]) rowObj.cols[colName] = [];
+          rowObj.cols[colName].push({ text: colVal, num: item.num, answer: item.answer });
+        } else {
+          const fallbackCol = colOrder[colOrder.length - 1] || 'Details';
+          if (!colOrder.includes(fallbackCol)) colOrder.push(fallbackCol);
+          if (!rowObj.cols[fallbackCol]) rowObj.cols[fallbackCol] = [];
+          rowObj.cols[fallbackCol].push({ text: segs[i], num: item.num, answer: item.answer });
+        }
+      }
+    }
+
+    if (colOrder.length === 0 || rows.length === 0) return null;
+
+    const headerCells = [firstColLabel, ...colOrder]
+      .map((h) => `<th>${escapeHtml(h)}</th>`)
+      .join('');
+
+    const bodyRows = rows
+      .map((r) => {
+        const firstHtml = r.firstQ
+          ? replaceBlanksWithInput(r.first, r.firstQ.num, r.firstQ.answer, qState)
+          : escapeHtml(r.first);
+
+        const otherCells = colOrder
+          .map((colName) => {
+            const entries = r.cols[colName] || [];
+            if (entries.length === 0) return '<td></td>';
+
+            // Expand sentences for Notes/Details columns into JumpInto bullet list
+            const isNotesLike = /notes?|details?|comments?|info|activities|features|description/i.test(colName);
+            const flatBullets = [];
+            let leadPrefix = '';
+
+            for (const entry of entries) {
+              const sents = isNotesLike ? splitSentencesForBullets(entry.text) : [entry.text];
+              for (const sent of sents) {
+                if (
+                  isNotesLike &&
+                  sents.length > 1 &&
+                  /^Learn how to\s+/i.test(sent) &&
+                  !leadPrefix
+                ) {
+                  leadPrefix = 'Learn how to';
+                  flatBullets.push({
+                    text: sent.replace(/^Learn how to\s+/i, ''),
+                    num: entry.num,
+                    answer: entry.answer,
+                  });
+                } else {
+                  flatBullets.push({ text: sent, num: entry.num, answer: entry.answer });
+                }
+              }
+            }
+
+            if (isNotesLike && (flatBullets.length > 1 || leadPrefix)) {
+              const lis = flatBullets
+                .map((b) => `<li>${replaceBlanksWithInput(b.text, b.num, b.answer, qState)}</li>`)
+                .join('');
+              return `<td>${leadPrefix ? `<p class="ji-cell-lead">${escapeHtml(leadPrefix)}</p>` : ''}<ul class="ji-cell-list">${lis}</ul></td>`;
+            }
+
+            // Single entry (e.g. Date, Cost, or single Note)
+            const single = flatBullets[0];
+            return `<td>${replaceBlanksWithInput(single.text, single.num, single.answer, qState)}</td>`;
+          })
+          .join('');
+
+        return `<tr><td>${firstHtml}</td>${otherCells}</tr>`;
+      })
+      .join('');
+
+    return `
+      <div class="ji-table-wrap">
+        <table class="ji-table">
+          <thead><tr>${headerCells}</tr></thead>
+          <tbody>${bodyRows}</tbody>
+        </table>
+      </div>
+    `;
+  }
+
+  function tryBuildColonTable(grp, qState) {
+    if (!/complete the table/i.test(grp.instruction || '')) return null;
+    const items = grp.items || [];
+    if (items.length < 2) return null;
+    const colonCount = items.filter((it) => /^[^:]{2,45}:\s+/.test(String(it.text || ''))).length;
+    if (colonCount < Math.ceil(items.length * 0.7)) return null;
+
+    const rows = [];
+    const rowByKey = new Map();
+    let hasCommentCol = false;
+
+    for (const item of items) {
+      let raw = String(item.text || '').trim();
+      let commentPart = '';
+
+      const trailingComment = raw.match(/\s*\(Comment:\s*([^)]+)\)\s*$/i);
+      if (trailingComment) {
+        commentPart = trailingComment[1].trim();
+        raw = raw.slice(0, trailingComment.index).trim();
+        hasCommentCol = true;
+      }
+
+      const m = raw.match(/^([^:]{2,55}):\s*(.+)$/);
+      let subject = m ? m[1].trim() : '';
+      let detail = m ? m[2].trim() : raw;
+      let isCommentOnly = false;
+
+      if (/\(Comment\)$/i.test(subject)) {
+        subject = subject.replace(/\s*\(Comment\)$/i, '').trim();
+        isCommentOnly = true;
+        hasCommentCol = true;
+      }
+
+      const key = /_{2,}/.test(subject) ? `__blank_${item.num}` : subject.toLowerCase();
+      let rowObj = rowByKey.get(key);
+      if (!rowObj) {
+        rowObj = {
+          subject,
+          subjectItem: /_{2,}/.test(subject) ? item : null,
+          details: [],
+          comments: [],
+        };
+        rows.push(rowObj);
+        rowByKey.set(key, rowObj);
+      }
+
+      if (isCommentOnly) {
+        rowObj.comments.push({ text: detail, num: item.num, answer: item.answer });
+      } else {
+        rowObj.details.push({ text: detail, num: item.num, answer: item.answer });
+        if (commentPart) {
+          rowObj.comments.push({ text: commentPart, num: item.num, answer: item.answer });
+        }
+      }
+    }
+
+    const renderCellList = (arr) => {
+      if (arr.length === 0) return '';
+      if (arr.length === 1) return replaceBlanksWithInput(arr[0].text, arr[0].num, arr[0].answer, qState);
+      return `<ul class="ji-cell-list">${arr
+        .map((x) => `<li>${replaceBlanksWithInput(x.text, x.num, x.answer, qState)}</li>`)
+        .join('')}</ul>`;
+    };
+
+    const thead = hasCommentCol
+      ? '<thead><tr><th>Subject</th><th>Findings / Details</th><th>Comment</th></tr></thead>'
+      : '<thead><tr><th>Subject</th><th>Details</th></tr></thead>';
+
+    const tbody = rows
+      .map((r) => {
+        const subjHtml = r.subjectItem
+          ? replaceBlanksWithInput(r.subject, r.subjectItem.num, r.subjectItem.answer, qState)
+          : escapeHtml(r.subject);
+        return `<tr>
+          <td>${subjHtml}</td>
+          <td>${renderCellList(r.details)}</td>
+          ${hasCommentCol ? `<td>${renderCellList(r.comments)}</td>` : ''}
+        </tr>`;
+      })
+      .join('');
+
+    return `
+      <div class="ji-table-wrap">
+        <table class="ji-table">${thead}<tbody>${tbody}</tbody></table>
+      </div>
+    `;
+  }
+
+  function detectGroupType(grp, parsedInst) {
+    const inst = String(grp.instruction || '');
+    const items = grp.items || [];
+    if (items.length === 0) return 'empty';
+
+    const answersUpper = items.map((it) => String(it.answer || '').trim().toUpperCase());
+
+    // 1. Choose TWO / THREE letters (multi-select checkbox group)
+    const multiMatch = inst.match(/Choose\s+(TWO|THREE)\s+letters/i);
+    if (
+      multiMatch &&
+      items.length >= 2 &&
+      items.length <= 3 &&
+      answersUpper.every((a) => /^[A-H]$/.test(a)) &&
+      (parsedInst.optionList.length >= 4 || /\([A-Z]\)\s+[^|]+\|\s*\([A-Z]\)/.test(items[0].text || ''))
+    ) {
+      return 'multi_checkbox';
+    }
+
+    // 2. TRUE/FALSE/NOT GIVEN or YES/NO/NOT GIVEN
+    if (
+      answersUpper.every((a) => ['TRUE', 'FALSE', 'NOT GIVEN'].includes(a)) ||
+      /TRUE\b.*FALSE\b.*NOT GIVEN/i.test(inst)
+    ) {
+      return 'tfng';
+    }
+    if (
+      answersUpper.every((a) => ['YES', 'NO', 'NOT GIVEN'].includes(a)) ||
+      /YES\b.*NO\b.*NOT GIVEN/i.test(inst)
+    ) {
+      return 'ynng';
+    }
+
+    // 3. Single-choice Multiple Choice
+    const hasPerItemMcq = items.some(
+      (it) =>
+        (Array.isArray(it.options) && it.options.length >= 2) ||
+        /\([A-Z]\)\s+[^|]+\|\s*\([A-Z]\)/.test(String(it.text || ''))
+    );
+    if (hasPerItemMcq) return 'mcq_single';
+
+    // 4. Fill-in-the-blank (Table / Summary / Notes)
+    const hasBlanks = items.some((it) => /_{2,}|\.{4,}/.test(String(it.text || '')));
+    if (hasBlanks) {
+      if (/complete the table/i.test(inst)) return 'table_completion';
+      if (/complete the summary/i.test(inst)) return 'summary_completion';
+      return 'notes_completion';
+    }
+
+    // 5. Matching (A-I, A-G, i-x)
+    const allShortCodes = answersUpper.every((a) => /^([A-L]|[IVX]{1,4})$/i.test(a));
+    if (allShortCodes) return 'matching';
+
+    // 6. Short Answer Questions
+    return 'short_answer';
+  }
+
+  function extractMatchingCodes(grp, parsedInst) {
+    if (parsedInst.optionList.length > 0) {
+      return parsedInst.optionList.map((o) => o.code);
+    }
+    const inst = String(grp.instruction || '');
+    const letterRange = inst.match(/\b([A-L])\s*[-–—]\s*([A-L])\b/);
+    if (letterRange) {
+      const start = letterRange[1].charCodeAt(0);
+      const end = letterRange[2].charCodeAt(0);
+      if (end >= start && end - start <= 15) {
+        const out = [];
+        for (let c = start; c <= end; c++) out.push(String.fromCharCode(c));
+        return out;
+      }
+    }
+    const romanRange = inst.match(/\b(i)\s*[-–—]\s*([ivx]{1,4})\b/i);
+    if (romanRange) {
+      const romans = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii'];
+      const endIdx = romans.indexOf(romanRange[2].toLowerCase());
+      if (endIdx > 0) return romans.slice(0, endIdx + 1);
+    }
+    // Fallback: collect unique answers + expand A..maxLetter
+    const answers = (grp.items || []).map((it) => String(it.answer || '').trim()).filter(Boolean);
+    if (answers.every((a) => /^[A-L]$/i.test(a))) {
+      const maxCode = Math.max(...answers.map((a) => a.toUpperCase().charCodeAt(0)), 'E'.charCodeAt(0));
+      const out = [];
+      for (let c = 65; c <= maxCode; c++) out.push(String.fromCharCode(c));
+      return out;
+    }
+    return Array.from(new Set(answers));
+  }
+
+  function parseSingleMcqItem(item) {
+    if (Array.isArray(item.options) && item.options.length > 0) {
+      const opts = item.options.map((raw) => {
+        const m = String(raw).trim().match(/^\(?([A-Z])\)?[.)]?\s*(.+)$/i);
+        return m ? { code: m[1].toUpperCase(), label: m[2].trim() } : { code: raw, label: raw };
+      });
+      return { stem: String(item.text || '').trim(), options: opts };
+    }
+    const raw = String(item.text || '');
+    const idx = raw.search(/\([A-Z]\)\s+/);
+    if (idx === -1) return { stem: raw, options: [] };
+    const stem = raw.slice(0, idx).replace(/:\s*$/, '').trim();
+    const rest = raw.slice(idx);
+    const options = rest
+      .split(/\s*\|\s*/)
+      .map((seg) => {
+        const m = seg.trim().match(/^\(([A-Z])\)\s*(.+)$/i);
+        return m ? { code: m[1].toUpperCase(), label: m[2].trim() } : null;
+      })
+      .filter(Boolean);
+    return { stem, options };
+  }
+
+  function renderOptionBoxHtml(optionList, title = 'Options') {
+    if (!optionList || optionList.length === 0) return '';
+    return `
+      <div class="ji-option-box">
+        <div class="ji-option-box-title">${escapeHtml(title)}</div>
+        <ul class="ji-option-box-grid">
+          ${optionList
+            .map(
+              (o) => `<li><span class="ji-opt-code">${escapeHtml(o.code)}</span><span>${escapeHtml(o.label)}</span></li>`
+            )
+            .join('')}
+        </ul>
+      </div>
+    `;
+  }
+
+  function renderGroupExplanationsDrawer(grp, parasByQ, hasPassageText) {
+    const items = grp.items || [];
+    if (items.length === 0) return '';
+    return `
+      <div class="ji-exp-drawer">
+        <div class="ji-exp-drawer-title">💡 Đáp án &amp; Giải thích (Paraphrases)</div>
+        ${items
+          .map((qi) => {
+            const qKey = String(qi.num || '').toUpperCase();
+            const matched = parasByQ.get(qKey) || [];
+            const isNg = String(qi.answer || '').trim().toUpperCase() === 'NOT GIVEN';
+            return `
+              <div class="ji-exp-row">
+                <div class="ji-exp-row-main">
+                  <div class="ji-exp-row-head">
+                    <span class="q-num-badge">${escapeHtml(qi.num)}</span>
+                    ${qi.answer ? `<span class="q-answer-pill">${escapeHtml(qi.answer)}</span>` : ''}
+                  </div>
+                  ${
+                    matched.length > 0
+                      ? matched
+                          .map(
+                            (mp) => `
+                          <div class="q-exp-item">
+                            <div class="q-exp-pair">
+                              <span class="q-exp-q">${escapeHtml(mp.in_question)}</span>
+                              <span class="q-exp-arrow">↔</span>
+                              <span class="q-exp-p">${escapeHtml(mp.in_passage)}</span>
+                            </div>
+                            ${
+                              hasPassageText
+                                ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(mp.in_passage)}" title="Dóng đoạn này trong bài">📍 Dóng</button>`
+                                : ''
+                            }
+                          </div>`
+                          )
+                          .join('')
+                      : isNg
+                        ? '<div class="q-exp-ng">Không có thông tin đề cập trong bài (NOT GIVEN).</div>'
+                        : ''
+                  }
+                </div>
+              </div>
+            `;
+          })
+          .join('')}
+      </div>
+    `;
+  }
+
+  function computeQuizScore(p, qState) {
+    const qGroups = Array.isArray(p.questions) ? p.questions : [];
+    let total = 0;
+    let correct = 0;
+
+    for (let gIdx = 0; gIdx < qGroups.length; gIdx++) {
+      const grp = qGroups[gIdx];
+      const items = grp.items || [];
+      const parsedInst = parseGroupInstruction(grp.instruction);
+      const gType = detectGroupType(grp, parsedInst);
+
+      if (gType === 'multi_checkbox') {
+        const groupKey = `__multi_${gIdx}`;
+        const picked = Array.isArray(qState.answers[groupKey]) ? qState.answers[groupKey] : [];
+        const expectedSet = new Set(items.map((it) => String(it.answer || '').trim().toUpperCase()));
+        total += items.length;
+        for (const ch of picked) {
+          if (expectedSet.has(String(ch).toUpperCase())) correct++;
+        }
+      } else {
+        for (const item of items) {
+          total++;
+          const userVal = qState.answers[item.num];
+          if (checkSingleAnswer(userVal, item.answer)) correct++;
+        }
+      }
+    }
+    return { correct, total };
+  }
+
+  function renderJumpIntoGroupHtml(grp, gIdx, qState, parasByQ, hasPassageText) {
+    const parsedInst = parseGroupInstruction(grp.instruction);
+    const gType = detectGroupType(grp, parsedInst);
+    const items = grp.items || [];
+
+    const instHtml = parsedInst.lines
+      .map((line) => `<p>${formatInstructionBold(line)}</p>`)
+      .join('');
+
+    let bodyHtml = '';
+
+    if (gType === 'table_completion') {
+      const pipeTable = tryBuildPipeTable(grp, parsedInst, qState);
+      const colonTable = !pipeTable ? tryBuildColonTable(grp, qState) : null;
+      if (pipeTable) {
+        bodyHtml = pipeTable;
+      } else if (colonTable) {
+        bodyHtml = colonTable;
+      } else {
+        bodyHtml = `
+          <div class="ji-notes-box">
+            <ul class="ji-notes-list">
+              ${items.map((it) => `<li>${replaceBlanksWithInput(it.text, it.num, it.answer, qState)}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }
+    } else if (gType === 'summary_completion') {
+      let summaryTitle = parsedInst.boxTitle;
+      const sentencesHtml = items
+        .map((it, idx) => {
+          let txt = String(it.text || '').trim();
+          if (idx === 0 && !summaryTitle) {
+            const leadTitle = txt.match(/^([A-Z][^:.!?]{3,55}):\s+(.+)$/);
+            if (leadTitle) {
+              summaryTitle = leadTitle[1].trim();
+              txt = leadTitle[2].trim();
+            }
+          }
+          return replaceBlanksWithInput(txt, it.num, it.answer, qState);
+        })
+        .join(' ');
+      if (summaryTitle && !parsedInst.boxTitle) {
+        parsedInst.boxTitle = summaryTitle;
+      }
+      bodyHtml = `
+        ${parsedInst.optionList.length > 0 ? renderOptionBoxHtml(parsedInst.optionList, 'Word Bank') : ''}
+        <div class="ji-notes-box">
+          <p class="ji-summary-para">${sentencesHtml}</p>
+        </div>
+      `;
+    } else if (gType === 'notes_completion') {
+      // Group consecutive items sharing a bold prefix like "Extra benefits: ..."
+      const blocks = [];
+      let lastPrefix = null;
+      for (const it of items) {
+        const txt = String(it.text || '').trim();
+        const m = txt.match(/^([A-Za-z][A-Za-z0-9\s/&-]{2,32}):\s+(.+)$/);
+        if (m && !/_{2,}/.test(m[1])) {
+          const pref = m[1].trim();
+          const rest = m[2].trim();
+          const countSame = items.filter((x) => String(x.text || '').trim().startsWith(`${pref}:`)).length;
+          if (countSame >= 2) {
+            if (lastPrefix !== pref) {
+              blocks.push({ kind: 'subhead', text: pref });
+              lastPrefix = pref;
+            }
+            blocks.push({ kind: 'bullet', text: rest, num: it.num, answer: it.answer });
+            continue;
+          }
+        }
+        lastPrefix = null;
+        blocks.push({ kind: 'bullet', text: txt, num: it.num, answer: it.answer });
+      }
+
+      let notesInner = '';
+      let inUl = false;
+      for (const b of blocks) {
+        if (b.kind === 'subhead') {
+          if (inUl) {
+            notesInner += '</ul>';
+            inUl = false;
+          }
+          notesInner += `<div class="ji-notes-subhead">${escapeHtml(b.text)}</div>`;
+        } else {
+          if (!inUl) {
+            notesInner += '<ul class="ji-notes-list">';
+            inUl = true;
+          }
+          notesInner += `<li>${replaceBlanksWithInput(b.text, b.num, b.answer, qState)}</li>`;
+        }
+      }
+      if (inUl) notesInner += '</ul>';
+
+      bodyHtml = `
+        ${parsedInst.optionList.length > 0 ? renderOptionBoxHtml(parsedInst.optionList, 'Word Bank') : ''}
+        <div class="ji-notes-box">${notesInner}</div>
+      `;
+    } else if (gType === 'tfng' || gType === 'ynng') {
+      const choices = gType === 'tfng' ? ['TRUE', 'FALSE', 'NOT GIVEN'] : ['YES', 'NO', 'NOT GIVEN'];
+      bodyHtml = `
+        <div class="ji-q-list">
+          ${items
+            .map((it) => {
+              const digits = stripQNumDigits(it.num);
+              const val = String(qState.answers[it.num] || '').toUpperCase();
+              const correctAns = String(it.answer || '').trim().toUpperCase();
+              const isRevealed = qState.revealedQs.has(it.num);
+              const isExpOpen = qState.explainedQs.has(it.num);
+              const blockCls = qState.checked
+                ? val === correctAns
+                  ? 'is-correct'
+                  : 'is-wrong'
+                : '';
+              const showKey = (qState.checked && val !== correctAns) || qState.showAnswers || isRevealed;
+              return `
+                <div class="ji-q-block ${blockCls}">
+                  <div class="ji-q-stem">
+                    <span class="ji-q-circle ${blockCls}">${escapeHtml(digits)}</span>
+                    <div class="ji-q-stem-text">${escapeHtml(it.text)}</div>
+                    ${correctAns ? renderRevealBtnHtml(it.num, isRevealed) : ''}
+                    ${renderExpBtnHtml(it.num, isExpOpen)}
+                  </div>
+                  <div class="ji-radio-row">
+                    ${choices
+                      .map((ch) => {
+                        const isSel = val === ch;
+                        let lblCls = isSel ? 'is-selected' : '';
+                        if (qState.checked || qState.showAnswers || isRevealed) {
+                          if (ch === correctAns) lblCls = 'is-correct-choice';
+                          else if (isSel && qState.checked) lblCls = 'is-wrong-choice';
+                        }
+                        return `
+                          <label class="ji-choice-label ${lblCls}">
+                            <input
+                              type="radio"
+                              name="ji_radio_${escapeHtml(it.num)}"
+                              data-ji-input="radio"
+                              data-q="${escapeHtml(it.num)}"
+                              value="${escapeHtml(ch)}"
+                              ${isSel ? 'checked' : ''}
+                            />
+                            <span>${escapeHtml(ch)}</span>
+                          </label>
+                        `;
+                      })
+                      .join('')}
+                    ${showKey && correctAns ? `<span class="ji-correct-tag">✓ ${escapeHtml(correctAns)}</span>` : ''}
+                  </div>
+                  ${isExpOpen ? renderInlineExpBoxHtml(it.num, it.answer, parasByQ, hasPassageText) : ''}
+                </div>
+              `;
+            })
+            .join('')}
+        </div>
+      `;
+    } else if (gType === 'multi_checkbox') {
+      const groupKey = `__multi_${gIdx}`;
+      const maxPick = items.length;
+      const picked = Array.isArray(qState.answers[groupKey]) ? qState.answers[groupKey] : [];
+      const expectedSet = new Set(items.map((it) => String(it.answer || '').trim().toUpperCase()));
+      let options = parsedInst.optionList;
+      let stem = '';
+      if (options.length === 0) {
+        const parsedFirst = parseSingleMcqItem(items[0]);
+        options = parsedFirst.options;
+        stem = parsedFirst.stem.replace(/\s*\((?:First|1st)\s+(?:choice|answer)\)\s*$/i, '').trim();
+      } else {
+        stem = String(items[0].text || '')
+          .replace(/\s*\((?:First|1st)\s+(?:choice|answer)\).*$/i, '')
+          .trim();
+      }
+      const numsLabel = items.map((it) => stripQNumDigits(it.num)).join('–');
+      const isRevealed = qState.revealedQs.has(groupKey);
+      const isExpOpen = qState.explainedQs.has(groupKey);
+      const allCorrect =
+        qState.checked &&
+        picked.length === expectedSet.size &&
+        picked.every((c) => expectedSet.has(c.toUpperCase()));
+      const blockCls = qState.checked ? (allCorrect ? 'is-correct' : 'is-wrong') : '';
+      const showKey = (qState.checked && !allCorrect) || qState.showAnswers || isRevealed;
+
+      bodyHtml = `
+        <div class="ji-q-list">
+          <div class="ji-q-block ${blockCls}">
+            <div class="ji-q-stem">
+              <span class="ji-q-circle ${blockCls}">${escapeHtml(numsLabel)}</span>
+              <div class="ji-q-stem-text">${escapeHtml(stem)}</div>
+              ${renderRevealBtnHtml(groupKey, isRevealed)}
+              ${renderExpBtnHtml(groupKey, isExpOpen)}
+            </div>
+            <div class="ji-radio-col">
+              ${options
+                .map((opt) => {
+                  const code = opt.code.toUpperCase();
+                  const isSel = picked.includes(code);
+                  let lblCls = isSel ? 'is-selected' : '';
+                  if (qState.checked || qState.showAnswers || isRevealed) {
+                    if (expectedSet.has(code)) lblCls = 'is-correct-choice';
+                    else if (isSel && qState.checked) lblCls = 'is-wrong-choice';
+                  }
+                  return `
+                    <label class="ji-choice-label ${lblCls}">
+                      <input
+                        type="checkbox"
+                        data-ji-input="checkbox"
+                        data-q-group="${escapeHtml(groupKey)}"
+                        data-max-pick="${maxPick}"
+                        value="${escapeHtml(code)}"
+                        ${isSel ? 'checked' : ''}
+                      />
+                      <span><strong>${escapeHtml(code)}</strong>. ${escapeHtml(opt.label)}</span>
+                    </label>
+                  `;
+                })
+                .join('')}
+              ${
+                showKey
+                  ? `<div style="margin-top:4px;"><span class="ji-correct-tag">✓ ${escapeHtml(Array.from(expectedSet).sort().join(', '))}</span></div>`
+                  : ''
+              }
+            </div>
+            ${isExpOpen ? renderInlineExpBoxHtml(items.map((it) => it.num), Array.from(expectedSet).sort().join(', '), parasByQ, hasPassageText) : ''}
+          </div>
+        </div>
+      `;
+    } else if (gType === 'mcq_single') {
+      bodyHtml = `
+        <div class="ji-q-list">
+          ${items
+            .map((it) => {
+              const digits = stripQNumDigits(it.num);
+              const { stem, options } = parseSingleMcqItem(it);
+              const val = String(qState.answers[it.num] || '').toUpperCase();
+              const correctAns = String(it.answer || '').trim().toUpperCase();
+              const isRevealed = qState.revealedQs.has(it.num);
+              const isExpOpen = qState.explainedQs.has(it.num);
+              const blockCls = qState.checked
+                ? val === correctAns
+                  ? 'is-correct'
+                  : 'is-wrong'
+                : '';
+              const showKey = (qState.checked && val !== correctAns) || qState.showAnswers || isRevealed;
+              return `
+                <div class="ji-q-block ${blockCls}">
+                  <div class="ji-q-stem">
+                    <span class="ji-q-circle ${blockCls}">${escapeHtml(digits)}</span>
+                    <div class="ji-q-stem-text">${escapeHtml(stem)}</div>
+                    ${correctAns ? renderRevealBtnHtml(it.num, isRevealed) : ''}
+                    ${renderExpBtnHtml(it.num, isExpOpen)}
+                  </div>
+                  <div class="ji-radio-col">
+                    ${options
+                      .map((opt) => {
+                        const isSel = val === opt.code;
+                        let lblCls = isSel ? 'is-selected' : '';
+                        if (qState.checked || qState.showAnswers || isRevealed) {
+                          if (opt.code === correctAns) lblCls = 'is-correct-choice';
+                          else if (isSel && qState.checked) lblCls = 'is-wrong-choice';
+                        }
+                        return `
+                          <label class="ji-choice-label ${lblCls}">
+                            <input
+                              type="radio"
+                              name="ji_radio_${escapeHtml(it.num)}"
+                              data-ji-input="radio"
+                              data-q="${escapeHtml(it.num)}"
+                              value="${escapeHtml(opt.code)}"
+                              ${isSel ? 'checked' : ''}
+                            />
+                            <span><strong>${escapeHtml(opt.code)}</strong>. ${escapeHtml(opt.label)}</span>
+                          </label>
+                        `;
+                      })
+                      .join('')}
+                    ${showKey && correctAns ? `<div style="margin-top:4px;"><span class="ji-correct-tag">✓ ${escapeHtml(correctAns)}</span></div>` : ''}
+                  </div>
+                  ${isExpOpen ? renderInlineExpBoxHtml(it.num, it.answer, parasByQ, hasPassageText) : ''}
+                </div>
+              `;
+            })
+            .join('')}
+        </div>
+      `;
+    } else if (gType === 'matching') {
+      const codes = extractMatchingCodes(grp, parsedInst);
+      bodyHtml = `
+        ${parsedInst.optionList.length > 0 ? renderOptionBoxHtml(parsedInst.optionList, 'List of Options') : ''}
+        <div class="ji-q-list">
+          ${items
+            .map((it) => {
+              const digits = stripQNumDigits(it.num);
+              const val = String(qState.answers[it.num] || '');
+              const isRight = checkSingleAnswer(val, it.answer);
+              const isRevealed = qState.revealedQs.has(it.num);
+              const isExpOpen = qState.explainedQs.has(it.num);
+              const rowCls = qState.checked ? (isRight ? 'is-correct' : 'is-wrong') : '';
+              const showKey = (qState.checked && !isRight) || qState.showAnswers || isRevealed;
+              return `
+                <div class="ji-matching-row ${rowCls}" style="flex-wrap:wrap;">
+                  <div class="ji-matching-left">
+                    <span class="ji-q-circle ${rowCls}">${escapeHtml(digits)}</span>
+                    <span>${escapeHtml(it.text)}</span>
+                  </div>
+                  <div class="ji-matching-right">
+                    <select class="ji-select ${rowCls}" data-ji-input="select" data-q="${escapeHtml(it.num)}" aria-label="Câu ${escapeHtml(digits)}">
+                      <option value="">—</option>
+                      ${codes
+                        .map(
+                          (c) =>
+                            `<option value="${escapeHtml(c)}" ${val.toLowerCase() === c.toLowerCase() ? 'selected' : ''}>${escapeHtml(c)}</option>`
+                        )
+                        .join('')}
+                    </select>
+                    ${it.answer ? renderRevealBtnHtml(it.num, isRevealed) : ''}
+                    ${renderExpBtnHtml(it.num, isExpOpen)}
+                    ${showKey && it.answer ? `<span class="ji-correct-tag">✓ ${escapeHtml(formatDisplayAnswer(it.answer))}</span>` : ''}
+                  </div>
+                  ${isExpOpen ? `<div style="width:100%;">${renderInlineExpBoxHtml(it.num, it.answer, parasByQ, hasPassageText)}</div>` : ''}
+                </div>
+              `;
+            })
+            .join('')}
+        </div>
+      `;
+    } else {
+      // Short Answer Questions
+      bodyHtml = `
+        <div class="ji-q-list">
+          ${items
+            .map((it) => {
+              const digits = stripQNumDigits(it.num);
+              const val = typeof qState.answers[it.num] === 'string' ? qState.answers[it.num] : '';
+              const isRight = checkSingleAnswer(val, it.answer);
+              const isRevealed = qState.revealedQs.has(it.num);
+              const isExpOpen = qState.explainedQs.has(it.num);
+              const cls = qState.checked ? (isRight ? 'is-correct' : 'is-wrong') : '';
+              const showKey = (qState.checked && !isRight) || qState.showAnswers || isRevealed;
+              return `
+                <div class="ji-q-block ${cls}">
+                  <div class="ji-q-stem">
+                    <span class="ji-q-circle ${cls}">${escapeHtml(digits)}</span>
+                    <div class="ji-q-stem-text">${escapeHtml(it.text)}</div>
+                  </div>
+                  <div class="ji-short-answer-row">
+                    <input
+                      type="text"
+                      class="ji-input ${cls}"
+                      data-ji-input="text"
+                      data-q="${escapeHtml(it.num)}"
+                      value="${escapeHtml(val)}"
+                      placeholder="Nhập đáp án..."
+                      autocomplete="off"
+                      spellcheck="false"
+                    />
+                    ${it.answer ? renderRevealBtnHtml(it.num, isRevealed) : ''}
+                    ${renderExpBtnHtml(it.num, isExpOpen)}
+                    ${showKey && it.answer ? `<span class="ji-correct-tag">✓ ${escapeHtml(formatDisplayAnswer(it.answer))}</span>` : ''}
+                  </div>
+                  ${isExpOpen ? renderInlineExpBoxHtml(it.num, it.answer, parasByQ, hasPassageText) : ''}
+                </div>
+              `;
+            })
+            .join('')}
+        </div>
+      `;
+    }
+
+    return `
+      <section class="ji-group">
+        <h3 class="ji-group-heading">${escapeHtml(grp.group)}</h3>
+        ${instHtml ? `<div class="ji-instruction">${instHtml}</div>` : ''}
+        ${parsedInst.boxTitle ? `<div class="ji-box-title">${escapeHtml(parsedInst.boxTitle)}</div>` : ''}
+        ${parsedInst.exampleText ? `<div class="ji-example-banner"><strong>Example:</strong> ${escapeHtml(parsedInst.exampleText)}</div>` : ''}
+        ${bodyHtml}
+        ${qState.showExplanations ? renderGroupExplanationsDrawer(grp, parasByQ, hasPassageText) : ''}
+      </section>
+    `;
+  }
+
+  function hydrateRawJumpIntoHtml(container, p, qState) {
+    const rawRoot = container.querySelector('.ji-raw-html');
+    if (!rawRoot) return;
+
+    const qGroups = Array.isArray(p.questions) ? p.questions : [];
+    const answerByQ = new Map();
+    const groupMetaByQ = new Map();
+    const multiGroups = [];
+
+    qGroups.forEach((grp, gIdx) => {
+      const parsedInst = parseGroupInstruction(grp.instruction);
+      const gType = detectGroupType(grp, parsedInst);
+      const codes = extractMatchingCodes(grp, parsedInst);
+      if (gType === 'multi_checkbox') {
+        multiGroups.push({
+          gIdx,
+          groupKey: `__multi_${gIdx}`,
+          maxPick: (grp.items || []).length || 2,
+          nums: (grp.items || []).map((it) => stripQNumDigits(it.num)),
+          expectedSet: new Set((grp.items || []).map((it) => String(it.answer || '').trim().toUpperCase())),
+        });
+      }
+      for (const it of grp.items || []) {
+        answerByQ.set(it.num, it.answer || '');
+        groupMetaByQ.set(it.num, { grp, gIdx, gType, codes });
+      }
+    });
+
+    // 1. Style group headers ("Questions 1-10") and TFNG/YNNG legend tables
+    rawRoot.querySelectorAll('strong').forEach((st) => {
+      const txt = (st.textContent || '').trim();
+      if (/^Questions?\s+\d+/i.test(txt) && st.parentElement && st.parentElement.children.length === 1) {
+        st.parentElement.classList.add('ji-raw-group-head');
+      }
+    });
+    rawRoot.querySelectorAll('table').forEach((tbl) => {
+      const firstCell = (tbl.querySelector('td')?.textContent || '').trim().toUpperCase();
+      if (['TRUE', 'YES'].includes(firstCell) && !tbl.querySelector('th')) {
+        tbl.classList.add('ji-legend-table');
+      }
+    });
+
+    // Helper to find closest question number from preceding siblings / ancestors
+    function findNearestQNum(el) {
+      const prev = el.previousElementSibling;
+      if (prev) {
+        const pm = (prev.textContent || '').trim().match(/^(\d{1,2})$/);
+        if (pm) return `Q${Number(pm[1])}`;
+      }
+      let cur = el.parentElement;
+      for (let depth = 0; depth < 6 && cur && cur !== rawRoot; depth++) {
+        let sib = cur.previousElementSibling;
+        while (sib) {
+          const firstSpanText = (sib.querySelector('span')?.textContent || '').trim();
+          const fm = firstSpanText.match(/^(\d{1,2})(?:\s*[-–]\s*(\d{1,2}))?$/);
+          if (fm) return `Q${Number(fm[1])}`;
+          const m = (sib.textContent || '').trim().match(/^(\d{1,2})(?!\d)/);
+          if (m) return `Q${Number(m[1])}`;
+          sib = sib.previousElementSibling;
+        }
+        cur = cur.parentElement;
+      }
+      return '';
+    }
+
+    // 2. Hydrate text <input data-q="Q..."> and style its preceding circled number
+    rawRoot.querySelectorAll('input[data-q]').forEach((el) => {
+      if (el.disabled) return;
+      const qNum = el.dataset.q;
+      const ans = answerByQ.get(qNum) || '';
+      const saved = qState.answers[qNum];
+      const isRevealed = qState.revealedQs.has(qNum);
+      const isExpOpen = qState.explainedQs.has(qNum);
+      el.dataset.jiInput = 'text';
+      el.classList.add('ji-input');
+      el.value = typeof saved === 'string' ? saved : '';
+      el.setAttribute('autocomplete', 'off');
+      el.setAttribute('spellcheck', 'false');
+
+      const prev = el.previousElementSibling;
+      if (prev && /^\d{1,2}$/.test((prev.textContent || '').trim())) {
+        prev.classList.add('ji-q-circle');
+      }
+
+      let afterEl = el;
+      if (ans) {
+        const revBtn = createRevealBtnEl(qNum, isRevealed);
+        el.insertAdjacentElement('afterend', revBtn);
+        afterEl = revBtn;
+      }
+      const expBtn = createExpBtnEl(qNum, isExpOpen);
+      afterEl.insertAdjacentElement('afterend', expBtn);
+      afterEl = expBtn;
+
+      if (qState.checked) {
+        const ok = checkSingleAnswer(el.value, ans);
+        el.classList.toggle('is-correct', ok);
+        el.classList.toggle('is-wrong', !ok);
+        if (prev && prev.classList.contains('ji-q-circle')) {
+          prev.classList.toggle('is-correct', ok);
+          prev.classList.toggle('is-wrong', !ok);
+        }
+        if ((!ok || isRevealed) && ans) {
+          const tag = document.createElement('span');
+          tag.className = 'ji-correct-tag';
+          tag.textContent = `✓ ${formatDisplayAnswer(ans)}`;
+          afterEl.insertAdjacentElement('afterend', tag);
+          afterEl = tag;
+        }
+      } else if ((qState.showAnswers || isRevealed) && ans) {
+        const tag = document.createElement('span');
+        tag.className = 'ji-correct-tag';
+        tag.textContent = `✓ ${formatDisplayAnswer(ans)}`;
+        afterEl.insertAdjacentElement('afterend', tag);
+        afterEl = tag;
+      }
+      if (isExpOpen) {
+        const expBox = createInlineExpBoxEl(qNum, ans, currentJiRenderCtx.parasByQ, currentJiRenderCtx.hasPassageText);
+        afterEl.insertAdjacentElement('afterend', expBox);
+      }
+    });
+
+    // 3. Hydrate JumpInto Radix UI <button> controls (Radio, Checkbox, Dropdown)
+    const buttons = Array.from(rawRoot.querySelectorAll('button')).filter(
+      (b) => !b.classList.contains('ji-q-reveal-btn') && !b.classList.contains('ji-q-exp-btn')
+    );
+    const radioGroupsSeen = new Map();
+    const checkboxGroupCounter = new Map();
+    const stemRevealAdded = new Set();
+
+    function findStemRowFor(el) {
+      let cur = el.parentElement;
+      for (let depth = 0; depth < 6 && cur && cur !== rawRoot; depth++) {
+        let sib = cur.previousElementSibling;
+        while (sib) {
+          const firstSpanText = (sib.querySelector('span')?.textContent || '').trim();
+          if (/^\d{1,2}(?:\s*[-–]\s*\d{1,2})?$/.test(firstSpanText)) return sib;
+          sib = sib.previousElementSibling;
+        }
+        cur = cur.parentElement;
+      }
+      return null;
+    }
+
+    for (const btn of buttons) {
+      if (!btn.isConnected) continue;
+      const valAttr = (btn.getAttribute('value') || '').trim();
+      const btnText = (btn.textContent || '').trim();
+
+      // 3a. Checkbox: <button type="button" value="on"></button>
+      if (valAttr === 'on') {
+        const row = btn.parentElement;
+        const labelSpan = btn.nextElementSibling;
+        const labelText = (labelSpan?.textContent || '').trim();
+        const codeMatch = labelText.match(/^([A-H])[.)\s]/i);
+        const optCode = codeMatch ? codeMatch[1].toUpperCase() : '';
+        const listWrap = row?.parentElement;
+
+        // Match to multiGroups entry
+        let mg = null;
+        if (listWrap && checkboxGroupCounter.has(listWrap)) {
+          mg = checkboxGroupCounter.get(listWrap);
+        } else {
+          const nearQ = findNearestQNum(btn);
+          const nearDigits = stripQNumDigits(nearQ);
+          mg =
+            multiGroups.find((g) => g.nums.includes(nearDigits)) ||
+            multiGroups[checkboxGroupCounter.size] ||
+            null;
+          if (listWrap && mg) checkboxGroupCounter.set(listWrap, mg);
+        }
+        if (!mg || !optCode) continue;
+
+        const isRevealed = qState.revealedQs.has(mg.groupKey);
+        const isExpOpen = qState.explainedQs.has(mg.groupKey);
+        if (!stemRevealAdded.has(mg.groupKey)) {
+          stemRevealAdded.add(mg.groupKey);
+          const stemRow = findStemRowFor(btn);
+          if (stemRow) {
+            const revBtn = createRevealBtnEl(mg.groupKey, isRevealed);
+            stemRow.appendChild(revBtn);
+            stemRow.appendChild(createExpBtnEl(mg.groupKey, isExpOpen));
+            if (isRevealed || qState.showAnswers) {
+              const tag = document.createElement('span');
+              tag.className = 'ji-correct-tag';
+              tag.textContent = `✓ ${Array.from(mg.expectedSet).sort().join(', ')}`;
+              stemRow.appendChild(tag);
+            }
+            if (isExpOpen) {
+              const qNums = mg.nums.map((n) => `Q${n}`);
+              const expBox = createInlineExpBoxEl(
+                qNums,
+                Array.from(mg.expectedSet).sort().join(', '),
+                currentJiRenderCtx.parasByQ,
+                currentJiRenderCtx.hasPassageText
+              );
+              stemRow.insertAdjacentElement('afterend', expBox);
+            }
+          }
+        }
+
+        const picked = Array.isArray(qState.answers[mg.groupKey]) ? qState.answers[mg.groupKey] : [];
+        const isSel = picked.includes(optCode);
+        let lblCls = isSel ? 'is-selected' : '';
+        if (qState.checked || qState.showAnswers || isRevealed) {
+          if (mg.expectedSet.has(optCode)) lblCls = 'is-correct-choice';
+          else if (isSel && qState.checked) lblCls = 'is-wrong-choice';
+        }
+
+        const labelEl = document.createElement('label');
+        labelEl.className = `ji-choice-label ${lblCls}`;
+        labelEl.innerHTML = `<input type="checkbox" data-ji-input="checkbox" data-q-group="${escapeHtml(mg.groupKey)}" data-max-pick="${mg.maxPick}" value="${escapeHtml(optCode)}" ${isSel ? 'checked' : ''} />`;
+        if (labelSpan) labelEl.appendChild(labelSpan);
+        row.classList.add('ji-raw-choice-wrap');
+        btn.replaceWith(labelEl);
+        continue;
+      }
+
+      // 3b. Radio: <button type="button" value="TRUE|FALSE|NOT GIVEN|YES|NO|A..H"></button>
+      if (/^(TRUE|FALSE|NOT GIVEN|YES|NO|[A-H])$/i.test(valAttr)) {
+        const row = btn.parentElement;
+        const labelSpan = btn.nextElementSibling;
+        const groupContainer = row?.parentElement;
+        let qNum = groupContainer && radioGroupsSeen.has(groupContainer)
+          ? radioGroupsSeen.get(groupContainer)
+          : findNearestQNum(btn);
+        if (groupContainer && qNum) radioGroupsSeen.set(groupContainer, qNum);
+        if (!qNum) continue;
+
+        const ans = String(answerByQ.get(qNum) || '').trim().toUpperCase();
+        const isRevealed = qState.revealedQs.has(qNum);
+        const isExpOpen = qState.explainedQs.has(qNum);
+        if (ans && !stemRevealAdded.has(qNum)) {
+          stemRevealAdded.add(qNum);
+          const stemRow = findStemRowFor(btn);
+          if (stemRow) {
+            const revBtn = createRevealBtnEl(qNum, isRevealed);
+            stemRow.appendChild(revBtn);
+            stemRow.appendChild(createExpBtnEl(qNum, isExpOpen));
+            if (isRevealed || qState.showAnswers) {
+              const tag = document.createElement('span');
+              tag.className = 'ji-correct-tag';
+              tag.textContent = `✓ ${ans}`;
+              stemRow.appendChild(tag);
+            }
+            if (isExpOpen) {
+              const expBox = createInlineExpBoxEl(qNum, ans, currentJiRenderCtx.parasByQ, currentJiRenderCtx.hasPassageText);
+              stemRow.insertAdjacentElement('afterend', expBox);
+            }
+          }
+        }
+
+        const optVal = valAttr.toUpperCase();
+        const saved = String(qState.answers[qNum] || '').toUpperCase();
+        const isSel = saved === optVal;
+        let lblCls = isSel ? 'is-selected' : '';
+        if (qState.checked || qState.showAnswers || isRevealed) {
+          if (optVal === ans) lblCls = 'is-correct-choice';
+          else if (isSel && qState.checked) lblCls = 'is-wrong-choice';
+        }
+
+        const labelEl = document.createElement('label');
+        labelEl.className = `ji-choice-label ${lblCls}`;
+        labelEl.innerHTML = `<input type="radio" name="ji_raw_radio_${escapeHtml(qNum)}" data-ji-input="radio" data-q="${escapeHtml(qNum)}" value="${escapeHtml(optVal)}" ${isSel ? 'checked' : ''} />`;
+        if (labelSpan) labelEl.appendChild(labelSpan);
+        row.classList.add('ji-raw-choice-wrap');
+        btn.replaceWith(labelEl);
+        continue;
+      }
+
+      // 3c. Dropdown: <button type="button"><span><span>14</span></span></button> OR empty next to <span>31</span>
+      let qNum = '';
+      if (/^\d{1,2}$/.test(btnText)) {
+        qNum = `Q${Number(btnText)}`;
+      } else if (!btnText) {
+        qNum = findNearestQNum(btn);
+      }
+      if (!qNum) continue;
+
+      const prev = btn.previousElementSibling;
+      if (prev && /^\d{1,2}$/.test((prev.textContent || '').trim())) {
+        prev.classList.add('ji-q-circle');
+      }
+
+      const meta = groupMetaByQ.get(qNum);
+      const codes = meta && meta.codes && meta.codes.length > 0
+        ? meta.codes
+        : ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I'];
+      const ans = answerByQ.get(qNum) || '';
+      const isRevealed = qState.revealedQs.has(qNum);
+      const saved = String(qState.answers[qNum] || '');
+      const isRight = checkSingleAnswer(saved, ans);
+      const selCls = qState.checked ? (isRight ? 'is-correct' : 'is-wrong') : '';
+
+      const sel = document.createElement('select');
+      sel.className = `ji-select ${selCls}`;
+      sel.dataset.jiInput = 'select';
+      sel.dataset.q = qNum;
+      sel.setAttribute('aria-label', `Câu ${stripQNumDigits(qNum)}`);
+      sel.innerHTML =
+        `<option value="">${escapeHtml(stripQNumDigits(qNum))} —</option>` +
+        codes
+          .map(
+            (c) =>
+              `<option value="${escapeHtml(c)}" ${saved.toLowerCase() === c.toLowerCase() ? 'selected' : ''}>${escapeHtml(c)}</option>`
+          )
+          .join('');
+
+      btn.replaceWith(sel);
+
+      let afterSel = sel;
+      const isExpOpen = qState.explainedQs.has(qNum);
+      if (ans) {
+        const revBtn = createRevealBtnEl(qNum, isRevealed);
+        sel.insertAdjacentElement('afterend', revBtn);
+        afterSel = revBtn;
+      }
+      const expBtn = createExpBtnEl(qNum, isExpOpen);
+      afterSel.insertAdjacentElement('afterend', expBtn);
+      afterSel = expBtn;
+
+      if ((qState.checked && !isRight && ans) || ((qState.showAnswers || isRevealed) && ans)) {
+        const tag = document.createElement('span');
+        tag.className = 'ji-correct-tag';
+        tag.textContent = `✓ ${formatDisplayAnswer(ans)}`;
+        afterSel.insertAdjacentElement('afterend', tag);
+        afterSel = tag;
+      }
+      if (isExpOpen) {
+        const expBox = createInlineExpBoxEl(qNum, ans, currentJiRenderCtx.parasByQ, currentJiRenderCtx.hasPassageText);
+        afterSel.insertAdjacentElement('afterend', expBox);
+      }
+    }
+
+    // 4. Style standalone stem numbers ("6", "11-12", "14", "27") as circled badges
+    rawRoot.querySelectorAll('div > span:first-child').forEach((sp) => {
+      if (sp.classList.contains('ji-q-circle')) return;
+      const t = (sp.textContent || '').trim();
+      if (/^\d{1,2}(?:-\d{1,2})?$/.test(t) && sp.nextElementSibling) {
+        sp.classList.add('ji-q-circle');
+        sp.parentElement.classList.add('ji-raw-stem-row');
+      }
+    });
+  }
+
+  function renderQuestionsTab(p, container, hasPassageText) {
+    const qGroups = Array.isArray(p.questions) ? p.questions : [];
+    const hasRawHtml = Boolean(p.questions_html && p.questions_html.trim());
+
+    if (qGroups.length === 0 && !hasRawHtml) {
+      container.innerHTML = '<div class="empty-state"><p>Bài này chưa có bộ câu hỏi nào.</p></div>';
+      return;
+    }
+
+    const qState = getQuizState(p.id);
+    const parasByQ = new Map();
+    for (const item of p.paraphrases || []) {
+      const s = String(item.question_num ?? '').trim().toUpperCase();
+      const qKey = /^\d/.test(s) ? `Q${s}` : s;
+      if (!parasByQ.has(qKey)) parasByQ.set(qKey, []);
+      parasByQ.get(qKey).push(item);
+    }
+    currentJiRenderCtx = { parasByQ, hasPassageText };
+
+    const { correct, total } = computeQuizScore(p, qState);
+    let scoreCls = '';
+    if (qState.checked && total > 0) {
+      const ratio = correct / total;
+      scoreCls = ratio >= 0.8 ? 'is-high' : ratio >= 0.5 ? 'is-mid' : 'is-low';
+    }
+
+    const bodyContent = hasRawHtml
+      ? `<div class="ji-raw-html">${p.questions_html}</div>${
+          qState.showExplanations
+            ? qGroups.map((grp) => renderGroupExplanationsDrawer(grp, parasByQ, hasPassageText)).join('')
+            : ''
+        }`
+      : qGroups
+          .map((grp, gIdx) => renderJumpIntoGroupHtml(grp, gIdx, qState, parasByQ, hasPassageText))
+          .join('');
+
+    container.innerHTML = `
+      <div class="ji-sheet">
+        <div class="ji-toolbar">
+          <div class="ji-toolbar-left">
+            <span class="ji-toolbar-title">📝 ${escapeHtml(p.part)} — ${escapeHtml(p.title)}</span>
+            ${
+              qState.checked
+                ? `<span class="ji-score-pill ${scoreCls}">Điểm: ${correct} / ${total}</span>`
+                : `<span class="ji-score-pill">${total} câu hỏi</span>`
+            }
+          </div>
+          <div class="ji-toolbar-actions">
+            <button type="button" class="ji-btn ji-btn-primary" data-ji-action="check">✅ Chấm điểm</button>
+            <button type="button" class="ji-btn ${qState.showAnswers ? 'is-active' : ''}" data-ji-action="toggle-answers">
+              ${qState.showAnswers ? '🙈 Ẩn đáp án' : '👁️ Đáp án'}
+            </button>
+            <button type="button" class="ji-btn ${qState.showExplanations ? 'is-active' : ''}" data-ji-action="toggle-exp">
+              💡 Giải thích
+            </button>
+            <button type="button" class="ji-btn" data-ji-action="reset">🔄 Làm lại</button>
+          </div>
+        </div>
+        <div class="ji-body">${bodyContent}</div>
+      </div>
+    `;
+
+    if (hasRawHtml) {
+      hydrateRawJumpIntoHtml(container, p, qState);
+    }
+  }
+
   function renderPassageDetail() {
     const p = state.passagesById.get(state.selectedPassageId);
     if (!p) return;
+    rememberActivePassage(p.id, state.passageSubTab);
 
     if (!p._fullLoaded && !Array.isArray(p.passage_text)) {
       document.getElementById('passage-meta-badges').innerHTML = renderPassageMetaSelectors(p);
@@ -2583,6 +5119,12 @@
     document.getElementById('p-tab-count-vocab').textContent = String(p.vocab.length);
     const pvCountEl = document.getElementById('p-tab-count-phrasal-verbs');
     if (pvCountEl) pvCountEl.textContent = String(pPhrasalVerbs.length);
+    const totalQuestionsCount = (p.questions || []).reduce(
+      (sum, grp) => sum + (Array.isArray(grp.items) ? grp.items.length : 0),
+      0
+    );
+    const qCountEl = document.getElementById('p-tab-count-questions');
+    if (qCountEl) qCountEl.textContent = String(totalQuestionsCount);
     document.getElementById('p-tab-count-paraphrases').textContent = String(p.paraphrases.length);
 
     document.querySelectorAll('#passage-sub-tabs .sub-tab').forEach((btn) => {
@@ -2627,12 +5169,15 @@
         cefrBarHtml +
         `<div class="vocab-grid">${filteredVocab
         .map((item) => {
-          const key = resolveSenseKey('vocab', item.word, passage.id);
+          const key = resolveSenseKey('vocab', item.word, p.id);
           const mastered = isEntryMastered('vocab', key);
           const flagged = isEntryFlagged('vocab', key);
           const cefr = escapeHtml((item.cefr || 'B2').toUpperCase());
           const foundIn = String(item.found_in || 'passage').toLowerCase();
-          const canLocate = hasPassageText && foundIn !== 'question';
+          const inPassageNow = hasPassageText && (foundIn !== 'question' || termAppearsInPassage(p, item.word));
+          const hasQuestions = Array.isArray(p.questions) && p.questions.length > 0;
+          const itemTopics = Array.isArray(item.topics) ? item.topics : [];
+          const itemTopicsHtml = itemTopics.map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('');
 
           return `
             <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}" data-card-vocab-key="${escapeHtml(key)}">
@@ -2677,22 +5222,28 @@
                     </div>`
                   : ''
               }
+              ${renderVocabExtraHtml(key, true)}
               <div class="entry-card-footer">
                 <div class="topic-chips-row">
                   <span class="found-in-pill found-${escapeHtml(foundIn)}">${escapeHtml(formatFoundInLabel(foundIn))}</span>
-                  ${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
+                  ${renderFreqToggleBtn('vocab', key)}
+                  ${renderTopicsToggleBtn(itemTopics)}
                 </div>
                 ${
-                  canLocate
+                  inPassageNow
                     ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(item.word)}" title="Tìm và tô sáng từ này trong bài đọc">📍 Dóng trong bài</button>`
-                    : ''
+                    : hasQuestions
+                      ? `<button type="button" class="locate-btn" data-locate-question="${escapeHtml(item.word)}" title="Tìm và tô sáng từ này trong tab Câu hỏi">📍 Dóng câu hỏi</button>`
+                      : ''
                 }
               </div>
+              <div class="topic-chips-row topic-drawer hidden">${itemTopicsHtml}</div>
               ${
                 item.context
                   ? `<blockquote class="entry-context-inline">${highlightTermInContext(item.context, item.word)}</blockquote>`
                   : ''
               }
+              <div class="freq-occs-drawer hidden"></div>
             </article>
           `;
         })
@@ -2731,12 +5282,15 @@
         cefrBarHtml +
         `<div class="vocab-grid">${filteredPvs
           .map((item) => {
-            const key = resolveSenseKey('phrasal_verb', item.phrase, passage.id);
+            const key = resolveSenseKey('phrasal_verb', item.phrase, p.id);
             const mastered = isEntryMastered('phrasal_verb', key);
             const flagged = isEntryFlagged('phrasal_verb', key);
             const cefr = escapeHtml((item.cefr || 'B1').toUpperCase());
             const foundIn = String(item.found_in || 'passage').toLowerCase();
-            const canLocate = hasPassageText && foundIn !== 'question';
+            const inPassageNow = hasPassageText && (foundIn !== 'question' || termAppearsInPassage(p, item.phrase));
+            const hasQuestions = Array.isArray(p.questions) && p.questions.length > 0;
+            const pvTopics = Array.isArray(item.topics) ? item.topics : [];
+            const pvTopicsHtml = pvTopics.map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('');
 
             return `
               <article class="entry-card ${mastered ? 'is-mastered' : ''} ${flagged ? 'is-flagged' : ''}" data-card-vocab-key="${escapeHtml(key)}">
@@ -2775,23 +5329,30 @@
                 <div class="entry-card-footer">
                   <div class="topic-chips-row">
                     <span class="found-in-pill found-${escapeHtml(foundIn)}">${escapeHtml(formatFoundInLabel(foundIn))}</span>
-                    ${(item.topics || []).map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`).join('')}
+                    ${renderFreqToggleBtn('phrasal_verb', key)}
+                    ${renderTopicsToggleBtn(pvTopics)}
                   </div>
                   ${
-                    canLocate
+                    inPassageNow
                       ? `<button type="button" class="locate-btn" data-locate-text="${escapeHtml(item.phrase)}" title="Tìm và tô sáng cụm động từ này trong bài">📍 Dóng trong bài</button>`
-                      : ''
+                      : hasQuestions
+                        ? `<button type="button" class="locate-btn" data-locate-question="${escapeHtml(item.phrase)}" title="Tìm và tô sáng cụm động từ này trong tab Câu hỏi">📍 Dóng câu hỏi</button>`
+                        : ''
                   }
                 </div>
+                <div class="topic-chips-row topic-drawer hidden">${pvTopicsHtml}</div>
                 ${
                   item.context
                     ? `<blockquote class="entry-context-inline">${highlightTermInContext(item.context, item.phrase)}</blockquote>`
                     : ''
                 }
+                <div class="freq-occs-drawer hidden"></div>
               </article>
             `;
           })
           .join('')}</div>`;
+    } else if (state.passageSubTab === 'questions') {
+      renderQuestionsTab(p, container, hasPassageText);
     } else {
       const normQKey = (val) => {
         const s = String(val ?? '').trim().toUpperCase();
@@ -2949,11 +5510,587 @@
     syncLocateButtonsUI();
   }
 
+  // =========================================================
+  // QUICK VOCAB POPOVER & SRS VOCABULARY REVIEW ENGINE
+  // =========================================================
+
+  function closeQuickVocabPopover() {
+    const pop = document.getElementById('quick-vocab-popover');
+    if (pop) pop.classList.add('hidden');
+  }
+
+  function syncQuickVocabPopoverFlagBtn() {
+    const btn = document.getElementById('qvp-flag-btn');
+    if (!btn || !state.qvp.key) return;
+    const flagged = isEntryFlagged(state.qvp.type, state.qvp.key);
+    btn.classList.toggle('is-flagged-btn', flagged);
+    btn.textContent = flagged ? '★ Đã lưu ôn tập' : '☆ Lưu ôn tập';
+  }
+
+  function openQuickVocabPopover(anchorEl, senseKey) {
+    const pop = document.getElementById('quick-vocab-popover');
+    if (!pop || !anchorEl) return;
+
+    const entry =
+      state.entriesByKey.get(`vocab|${senseKey}`) ||
+      state.allEntries.find((e) => e.type === 'vocab' && e.key === senseKey);
+    if (!entry) {
+      jumpToVocabCard(senseKey);
+      return;
+    }
+
+    state.qvp = { type: 'vocab', key: entry.key, word: entry.word };
+    document.getElementById('qvp-word').textContent = entry.word;
+    document.getElementById('qvp-pos').textContent = entry.pos ? `(${entry.pos})` : '';
+    const cefrEl = document.getElementById('qvp-cefr');
+    const cefr = String(entry.cefr || 'B2').toUpperCase();
+    cefrEl.textContent = cefr;
+    cefrEl.className = `cefr-badge cefr-${cefr}`;
+    document.getElementById('qvp-ipa').textContent = entry.ipa || '';
+    document.getElementById('qvp-meaning').textContent = entry.meaning_vi || '';
+    syncQuickVocabPopoverFlagBtn();
+
+    pop.classList.remove('hidden');
+    const rect = anchorEl.getBoundingClientRect();
+    const popRect = pop.getBoundingClientRect();
+    let left = rect.left + rect.width / 2 - popRect.width / 2;
+    left = Math.max(12, Math.min(window.innerWidth - popRect.width - 12, left));
+    let top = rect.bottom + 8;
+    if (top + popRect.height > window.innerHeight - 12) {
+      top = Math.max(12, rect.top - popRect.height - 8);
+    }
+    pop.style.left = `${Math.round(left)}px`;
+    pop.style.top = `${Math.round(top)}px`;
+  }
+
+  const SRS_INTERVAL_DAYS = [3, 7, 14, 30, 60];
+  const ONE_DAY_MS = 24 * 60 * 60 * 1000;
+
+  function getDueSrsEntries(scope = state.srs.scope) {
+    if (!state.allEntries || state.allEntries.length === 0) return [];
+    const now = Date.now();
+    const srsMap = state.progress.vocabSrs || {};
+    const out = [];
+
+    for (const entry of state.allEntries) {
+      if (!isEntryFlagged(entry.type, entry.key)) continue;
+      const fullKey = `${entry.type}|${entry.key}`;
+      const rec = srsMap[fullKey];
+      const due = rec && typeof rec.due === 'number' ? rec.due : 0;
+
+      if (scope === 'due' && due > now) continue;
+      if (scope === 'listening' || scope === 'reading') {
+        const hasSkill = (entry.occurrences || []).some((o) => {
+          const p = state.passagesById.get(o.passage_id);
+          return p && String(p.skill || '').toLowerCase() === scope;
+        });
+        if (!hasSkill) continue;
+      }
+      out.push({ entry, fullKey, due, reps: rec ? rec.reps || 0 : 0, interval: rec ? rec.interval || 0 : 0 });
+    }
+
+    // Due oldest first, then higher frequency first
+    out.sort((a, b) => {
+      if (a.due !== b.due) return a.due - b.due;
+      return (b.entry.occurrences?.length || 0) - (a.entry.occurrences?.length || 0);
+    });
+    return out;
+  }
+
+  function rebuildSrsQueue() {
+    state.srs.queue = getDueSrsEntries(state.srs.scope);
+    state.srs.idx = 0;
+    state.srs.revealed = false;
+    state.srs.typedVal = '';
+    state.srs.checkResult = null;
+    state.srs.queueDirty = false;
+  }
+
+  function getSrsContextForEntry(entry) {
+    const occs = entry.occurrences || [];
+    for (const o of occs) {
+      const p = state.passagesById.get(o.passage_id);
+      if (p && p._fullLoaded) {
+        const list = entry.type === 'phrasal_verb' ? p.phrasal_verbs || [] : p.vocab || [];
+        const term = (entry.word || entry.phrase || '').toLowerCase();
+        const found = list.find((x) => String(x.word || x.phrase || '').toLowerCase() === term && x.context);
+        if (found) return { context: found.context, passage: p };
+      }
+    }
+    // Kick off lazy-load of first occurrence passage so context appears automatically
+    if (occs.length > 0) {
+      const firstPid = occs[0].passage_id;
+      const firstP = state.passagesById.get(firstPid);
+      if (firstP && !firstP._fullLoaded) {
+        ensurePassageLoaded(firstPid).then(() => {
+          if (state.activeScreen === 'bookmarks' && state.reviewSubTab === 'vocab_srs') {
+            renderSrsVocabPanel();
+          }
+        });
+      }
+      return { context: '', passage: firstP || null };
+    }
+    return { context: '', passage: null };
+  }
+
+  function maskTermInSentence(context, term) {
+    const safe = escapeHtml(context || '');
+    const clean = String(term || '').trim();
+    if (!clean || !safe) return safe;
+    const stem = clean.replace(/e$/i, '');
+    const esc = escapeHtml(stem).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const hint = `${clean[0]}${'_'.repeat(Math.max(2, Math.min(7, clean.length - 1)))}`;
+    try {
+      const re = new RegExp(`\\b${esc}\\w*\\b`, 'gi');
+      if (re.test(safe)) {
+        return safe.replace(re, `<span class="srs-cloze-blank">${escapeHtml(hint)}</span>`);
+      }
+    } catch (_) {}
+    return safe;
+  }
+
+  function rateCurrentSrsCard(rating) {
+    const item = state.srs.queue[state.srs.idx];
+    if (!item) return;
+    const now = Date.now();
+    if (!state.progress.vocabSrs) state.progress.vocabSrs = {};
+    const prev = state.progress.vocabSrs[item.fullKey] || { interval: 0, reps: 0, due: 0 };
+
+    if (rating === 'again') {
+      state.progress.vocabSrs[item.fullKey] = { interval: 0, reps: 0, due: now, last: now };
+      // Re-insert 2 cards later in current session
+      const insertAt = Math.min(state.srs.queue.length, state.srs.idx + 3);
+      state.srs.queue.splice(insertAt, 0, { ...item, reps: 0, interval: 0, due: now });
+      state.srs.idx++;
+    } else if (rating === 'hard') {
+      state.progress.vocabSrs[item.fullKey] = {
+        interval: 1,
+        reps: Math.max(1, prev.reps),
+        due: now + ONE_DAY_MS,
+        last: now,
+      };
+      state.srs.idx++;
+      state.srs.sessionDone++;
+    } else if (rating === 'good') {
+      const nextReps = (prev.reps || 0) + 1;
+      const days = SRS_INTERVAL_DAYS[Math.min(nextReps - 1, SRS_INTERVAL_DAYS.length - 1)];
+      state.progress.vocabSrs[item.fullKey] = {
+        interval: days,
+        reps: nextReps,
+        due: now + days * ONE_DAY_MS,
+        last: now,
+      };
+      state.srs.idx++;
+      state.srs.sessionDone++;
+    } else if (rating === 'easy') {
+      // Graduate word: mark mastered & unflag so it stops nagging
+      if (item.entry.type === 'phrasal_verb') {
+        state.progress.masteredPhrasalVerbs.add(item.entry.key);
+        state.progress.flaggedPhrasalVerbs.delete(item.entry.key);
+      } else {
+        state.progress.masteredVocab.add(item.entry.key);
+        state.progress.flaggedVocab.delete(item.entry.key);
+      }
+      delete state.progress.vocabSrs[item.fullKey];
+      state.srs.idx++;
+      state.srs.sessionDone++;
+      showToast(`⚡ "${item.entry.word || item.entry.phrase}" đã chuyển sang Đã thuộc!`);
+    }
+
+    state.srs.revealed = false;
+    state.srs.typedVal = '';
+    state.srs.checkResult = null;
+    saveProgress();
+    updateHeaderStats();
+    renderSrsVocabPanel();
+  }
+
+  function checkSrsTypedAnswer() {
+    const item = state.srs.queue[state.srs.idx];
+    if (!item) return;
+    const inp = document.getElementById('srs-type-input');
+    const val = inp ? inp.value.trim() : state.srs.typedVal.trim();
+    state.srs.typedVal = val;
+    const target = String(item.entry.word || item.entry.phrase || '').trim().toLowerCase();
+    const normVal = val.toLowerCase().replace(/\s+/g, ' ');
+    state.srs.checkResult = normVal === target ? 'correct' : 'wrong';
+    state.srs.revealed = true;
+    renderSrsVocabPanel();
+  }
+
+  function renderSrsVocabPanel() {
+    const stage = document.getElementById('srs-stage');
+    const pill = document.getElementById('srs-progress-pill');
+    if (!stage) return;
+
+    if (state.srs.queueDirty) {
+      rebuildSrsQueue();
+    }
+
+    const total = state.srs.queue.length;
+    const remaining = Math.max(0, total - state.srs.idx);
+    if (pill) {
+      pill.textContent =
+        remaining > 0
+          ? `Còn ${remaining} từ • Đã ôn phiên này: ${state.srs.sessionDone}`
+          : `Đã ôn xong phiên này (${state.srs.sessionDone} từ)`;
+    }
+
+    if (remaining === 0) {
+      const totalFlagged = state.progress.flaggedVocab.size + state.progress.flaggedPhrasalVerbs.size;
+      stage.innerHTML = `
+        <div class="srs-done-box">
+          <h2>${totalFlagged === 0 ? 'Chưa có từ vựng nào được đánh dấu ★' : '🎉 Tuyệt vời! Bạn đã ôn hết từ đến hạn hôm nay!'}</h2>
+          <p>${
+            totalFlagged === 0
+              ? 'Khi đang đọc Reading hoặc xem transcript Listening, chỉ cần bấm trực tiếp vào bất kỳ từ tô sáng nào rồi bấm <strong>☆ Lưu ôn tập</strong> (hoặc bấm nút <strong>☆ Lưu ý</strong> trên thẻ từ).'
+              : `Hiện bạn có tổng cộng <strong>${totalFlagged}</strong> từ đang gắn ★ Lưu ý. Bạn có thể đổi bộ lọc "Nguồn từ" sang <strong>Tất cả từ ★ Lưu ý</strong> nếu muốn ôn thêm.`
+          }</p>
+          ${
+            totalFlagged > 0 && state.srs.scope === 'due'
+              ? '<button type="button" class="btn btn-primary" data-srs-action="switch-all">Ôn tất cả từ ★ Lưu ý</button>'
+              : ''
+          }
+        </div>
+      `;
+      return;
+    }
+
+    const item = state.srs.queue[state.srs.idx];
+    const e = item.entry;
+    const term = e.word || e.phrase || '';
+    const cefr = String(e.cefr || 'B2').toUpperCase();
+    const { context, passage } = getSrsContextForEntry(e);
+    const mode = state.srs.mode;
+    const nextGoodDays = SRS_INTERVAL_DAYS[Math.min(item.reps || 0, SRS_INTERVAL_DAYS.length - 1)];
+
+    const extra = (state.vocabExtra && state.vocabExtra[e.key]) || null;
+    const savedNote = (state.progress.vocabNotes && state.progress.vocabNotes[item.fullKey]) || '';
+    const renderContextBox = (innerHtml, allowSpeak = true) => `
+      <div class="srs-context-box">
+        ${allowSpeak ? `<button type="button" class="speak-btn srs-ctx-speak-btn" data-srs-speak-ctx="${escapeHtml(context)}" title="Nghe cả câu ví dụ">🔊</button>` : ''}
+        <div class="srs-context-text">${innerHtml}</div>
+      </div>
+    `;
+
+    let promptHtml = '';
+    if (mode === 'flashcard') {
+      promptHtml = `
+        <div class="srs-main-word">
+          <button type="button" class="speak-btn" data-srs-speak="1" title="Nghe phát âm">🔊</button>
+          <span>${escapeHtml(term)}</span>
+          ${e.pos ? `<span class="entry-pos">(${escapeHtml(e.pos)})</span>` : ''}
+        </div>
+        ${e.ipa ? `<div class="srs-ipa-line">${escapeHtml(e.ipa)}</div>` : ''}
+        ${context ? renderContextBox(highlightTermInContext(context, term), true) : ''}
+      `;
+    } else if (mode === 'cloze') {
+      promptHtml = `
+        <div class="srs-hint-meaning">${escapeHtml(e.meaning_vi || '')} ${e.pos ? `<span class="entry-pos">(${escapeHtml(e.pos)})</span>` : ''}</div>
+        ${
+          context
+            ? renderContextBox(
+                state.srs.revealed ? highlightTermInContext(context, term) : maskTermInSentence(context, term),
+                state.srs.revealed
+              )
+            : `<div class="srs-context-box"><div class="srs-context-text">Gợi ý chữ cái đầu: <span class="srs-cloze-blank">${escapeHtml(term[0] || '')}${'_'.repeat(Math.max(2, term.length - 1))}</span></div></div>`
+        }
+        <div class="srs-type-row">
+          <input
+            type="text"
+            id="srs-type-input"
+            class="srs-type-input ${state.srs.checkResult === 'correct' ? 'is-correct' : state.srs.checkResult === 'wrong' ? 'is-wrong' : ''}"
+            value="${escapeHtml(state.srs.typedVal)}"
+            placeholder="Gõ từ tiếng Anh rồi nhấn Enter..."
+            autocomplete="off"
+            spellcheck="false"
+            ${state.srs.revealed ? 'readonly' : ''}
+          />
+          ${!state.srs.revealed ? '<button type="button" class="btn btn-primary" data-srs-action="check-type">Kiểm tra</button>' : ''}
+        </div>
+      `;
+    } else {
+      // Audio Recall mode
+      promptHtml = `
+        <button type="button" class="srs-audio-big-btn" data-srs-speak="1">🔊 Nghe phát âm (${state.accent === 'en-US' ? 'US' : 'UK'})</button>
+        <div class="srs-hint-meaning">${escapeHtml(e.meaning_vi || '')} ${e.pos ? `<span class="entry-pos">(${escapeHtml(e.pos)})</span>` : ''}</div>
+        <div class="srs-type-row">
+          <input
+            type="text"
+            id="srs-type-input"
+            class="srs-type-input ${state.srs.checkResult === 'correct' ? 'is-correct' : state.srs.checkResult === 'wrong' ? 'is-wrong' : ''}"
+            value="${escapeHtml(state.srs.typedVal)}"
+            placeholder="Nghe và gõ lại từ tiếng Anh..."
+            autocomplete="off"
+            spellcheck="false"
+            ${state.srs.revealed ? 'readonly' : ''}
+          />
+          ${!state.srs.revealed ? '<button type="button" class="btn btn-primary" data-srs-action="check-type">Kiểm tra</button>' : ''}
+        </div>
+      `;
+    }
+
+    const srsExtraBlockHtml = renderVocabExtraHtml(e.key, false);
+
+    const answerHtml = state.srs.revealed
+      ? `
+        <div class="srs-answer-panel">
+          ${
+            mode !== 'flashcard'
+              ? `<div class="srs-main-word" style="justify-content:center;font-size:24px;">
+                  <button type="button" class="speak-btn" data-srs-speak="1">🔊</button>
+                  <span>${escapeHtml(term)}</span>
+                  ${e.ipa ? `<span class="srs-ipa-line">${escapeHtml(e.ipa)}</span>` : ''}
+                </div>`
+              : ''
+          }
+          <div class="srs-meaning-vi">${escapeHtml(e.meaning_vi || '')}</div>
+          ${srsExtraBlockHtml}
+          ${mode === 'audio' && context ? renderContextBox(highlightTermInContext(context, term), true) : ''}
+          ${
+            Array.isArray(e.word_family) && e.word_family.length > 0
+              ? `<div class="srs-wf-row">${e.word_family
+                  .slice(0, 6)
+                  .map((wf) => `<span class="wf-chip">${escapeHtml(wf)}</span>`)
+                  .join('')}</div>`
+              : ''
+          }
+          <div class="srs-note-wrap">
+            <input
+              type="text"
+              class="srs-note-input"
+              data-srs-note="${escapeHtml(item.fullKey)}"
+              value="${escapeHtml(savedNote)}"
+              placeholder="✏️ Mẹo nhớ / ghi chú riêng của bạn cho từ này (tự đồng bộ VPS)..."
+            />
+          </div>
+          <div class="srs-rating-grid">
+            <button type="button" class="srs-rate-btn rate-again" data-srs-rate="again"><span>😵 Quên</span><small>Hỏi lại ngay (1)</small></button>
+            <button type="button" class="srs-rate-btn rate-hard" data-srs-rate="hard"><span>🤔 Hơi nhớ</span><small>1 ngày (2)</small></button>
+            <button type="button" class="srs-rate-btn rate-good" data-srs-rate="good"><span>🙂 Nhớ</span><small>${nextGoodDays} ngày (3)</small></button>
+            <button type="button" class="srs-rate-btn rate-easy" data-srs-rate="easy"><span>⚡ Thuộc hẳn</span><small>Hoàn thành (4)</small></button>
+          </div>
+        </div>
+      `
+      : `
+        <div class="srs-reveal-wrap">
+          <button type="button" class="btn btn-primary" data-srs-action="reveal">👁️ Hiện đáp án (Space)</button>
+        </div>
+      `;
+
+    stage.innerHTML = `
+      <div class="srs-card">
+        <div class="srs-card-top">
+          <div class="srs-card-meta">
+            <span class="cefr-badge cefr-${cefr}">${cefr}</span>
+            <span>${e.type === 'phrasal_verb' ? 'Phrasal Verb' : 'Từ vựng'}</span>
+            <span>• Xuất hiện ×${e.occurrences?.length || 1} bài</span>
+            ${passage ? `<span>• Cam ${passage.book} T${passage.test} (${passage.part})</span>` : ''}
+          </div>
+          <span class="srs-card-meta">Thẻ ${state.srs.idx + 1} / ${total}</span>
+        </div>
+        <div class="srs-prompt-area">${promptHtml}</div>
+        ${answerHtml}
+      </div>
+    `;
+
+    if (mode === 'audio' && !state.srs.revealed) {
+      speakText(term);
+    }
+    if ((mode === 'cloze' || mode === 'audio') && !state.srs.revealed) {
+      const inp = document.getElementById('srs-type-input');
+      if (inp) inp.focus();
+    }
+  }
+
+  // =========================================================
+  // SCREEN 4: ÔN TẬP (BOOKMARKED SENTENCES & SRS VOCAB)
+  // =========================================================
+
+  function populateBookmarkBookFilter() {
+    const sel = document.getElementById('bm-filter-book');
+    if (!sel || sel.options.length > 1) return;
+    for (let b = 1; b <= 21; b++) {
+      const opt = document.createElement('option');
+      opt.value = String(b);
+      opt.textContent = `Cambridge ${b}`;
+      sel.appendChild(opt);
+    }
+  }
+
+  function stopBookmarkClip() {
+    const clipEl = document.getElementById('bm-clip-audio');
+    if (clipEl) {
+      try { clipEl.pause(); } catch (_) {}
+    }
+    state.bmClip.activeId = '';
+    document.querySelectorAll('.bm-clip-btn.is-playing').forEach((b) => {
+      b.classList.remove('is-playing');
+      b.textContent = '▶ Nghe câu này';
+    });
+  }
+
+  function playBookmarkClip(item, btnEl) {
+    const clipEl = document.getElementById('bm-clip-audio');
+    if (!clipEl || !item || !item.audio || typeof item.start !== 'number') return;
+
+    if (state.bmClip.activeId === item.id && !clipEl.paused) {
+      stopBookmarkClip();
+      return;
+    }
+
+    stopBookmarkClip();
+    state.bmClip.activeId = item.id;
+    state.bmClip.start = item.start;
+    state.bmClip.end = typeof item.end === 'number' ? item.end : item.start + 6;
+
+    const src = `./${item.audio.replace(/^\.\//, '')}`;
+    const startPlay = () => {
+      clipEl.playbackRate = state.bmClip.speed || 1;
+      clipEl.currentTime = state.bmClip.start;
+      clipEl.play().catch(() => {});
+    };
+
+    if (clipEl.dataset.src !== src) {
+      clipEl.dataset.src = src;
+      clipEl.src = src;
+      clipEl.addEventListener('loadedmetadata', startPlay, { once: true });
+      clipEl.load();
+    } else {
+      startPlay();
+    }
+
+    if (btnEl) {
+      btnEl.classList.add('is-playing');
+      btnEl.textContent = '⏹ Đang phát...';
+    }
+  }
+
+  function renderBookmarksScreen() {
+    document.querySelectorAll('#review-sub-tabs .sub-tab').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.reviewTab === state.reviewSubTab);
+    });
+    const vocabPanel = document.getElementById('review-vocab-panel');
+    const sentPanel = document.getElementById('review-sentences-panel');
+    if (vocabPanel) vocabPanel.classList.toggle('hidden', state.reviewSubTab !== 'vocab_srs');
+    if (sentPanel) sentPanel.classList.toggle('hidden', state.reviewSubTab !== 'sentences');
+
+    if (state.reviewSubTab === 'vocab_srs') {
+      renderSrsVocabPanel();
+      return;
+    }
+
+    populateBookmarkBookFilter();
+    const listEl = document.getElementById('bookmarks-list');
+    const emptyEl = document.getElementById('bookmarks-empty');
+    const summaryEl = document.getElementById('bm-result-summary');
+    if (!listEl) return;
+
+    let items = Array.from(state.progress.savedSentences.values());
+    if (state.bmSkillFilter !== 'all') {
+      items = items.filter((it) => it.skill === state.bmSkillFilter);
+    }
+    if (state.bmStatusFilter === 'unresolved') {
+      items = items.filter((it) => !it.resolved);
+    } else if (state.bmStatusFilter === 'resolved') {
+      items = items.filter((it) => Boolean(it.resolved));
+    }
+    if (state.bmBookFilter !== 'all') {
+      const targetBook = Number(state.bmBookFilter);
+      items = items.filter((it) => {
+        const p = state.passagesById.get(it.passage_id);
+        return p && p.book === targetBook;
+      });
+    }
+    const q = (state.bmQuickSearch || '').trim().toLowerCase();
+    if (q) {
+      items = items.filter((it) => {
+        const p = state.passagesById.get(it.passage_id);
+        const hay = `${it.text || ''} ${it.note || ''} ${p ? p.title : ''}`.toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    items.sort((a, b) => (b.created_at || 0) - (a.created_at || 0));
+    if (summaryEl) summaryEl.textContent = `Hiển thị ${items.length} câu cần ôn`;
+
+    if (items.length === 0) {
+      listEl.innerHTML = '';
+      if (emptyEl) emptyEl.classList.remove('hidden');
+      return;
+    }
+    if (emptyEl) emptyEl.classList.add('hidden');
+
+    listEl.innerHTML = items
+      .map((it) => {
+        const p = state.passagesById.get(it.passage_id);
+        const isListening = it.skill === 'listening';
+        const sourceLabel = p
+          ? `Cam ${p.book} • Test ${p.test} • ${p.part} — ${p.title}`
+          : it.passage_id;
+        const hasClip = isListening && it.audio && typeof it.start === 'number';
+        const isPlaying = state.bmClip.activeId === it.id;
+
+        return `
+          <article class="bm-card ${isListening ? 'is-listening' : 'is-reading'} ${it.resolved ? 'is-resolved' : ''}" data-bm-id="${escapeHtml(it.id)}">
+            <div class="bm-card-head">
+              <div class="bm-card-meta">
+                <span class="bm-skill-badge ${isListening ? 'is-listening' : 'is-reading'}">
+                  ${isListening ? '🎧 Nghe chưa kỹ' : '📖 Đọc chưa hiểu'}
+                </span>
+                <button type="button" class="bm-source-link" data-bm-jump="${escapeHtml(it.id)}" title="Mở đúng vị trí câu này trong bài gốc">
+                  ${escapeHtml(sourceLabel)} &rarr;
+                </button>
+              </div>
+              <div class="bm-card-actions">
+                <button type="button" class="btn btn-sm ${it.resolved ? 'btn-secondary' : 'btn-primary'}" data-bm-resolve="${escapeHtml(it.id)}">
+                  ${it.resolved ? '↩ Ôn lại' : isListening ? '✓ Đã nghe rõ' : '✓ Đã hiểu'}
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm" data-bm-delete="${escapeHtml(it.id)}" title="Xóa câu này khỏi danh sách">
+                  🗑
+                </button>
+              </div>
+            </div>
+            <blockquote class="bm-sentence-text">${escapeHtml(it.text)}</blockquote>
+            ${
+              hasClip
+                ? `<div class="bm-clip-bar">
+                    <button type="button" class="bm-clip-btn ${isPlaying ? 'is-playing' : ''}" data-bm-play="${escapeHtml(it.id)}">
+                      ${isPlaying ? '⏹ Đang phát...' : '▶ Nghe câu này'}
+                    </button>
+                    <select class="audio-speed-select" data-bm-speed="1" title="Tốc độ phát">
+                      <option value="0.75" ${state.bmClip.speed === 0.75 ? 'selected' : ''}>0.75x</option>
+                      <option value="0.9" ${state.bmClip.speed === 0.9 ? 'selected' : ''}>0.9x</option>
+                      <option value="1" ${state.bmClip.speed === 1 ? 'selected' : ''}>1.0x</option>
+                    </select>
+                    <button type="button" class="audio-toggle-btn ${state.bmClip.loop ? 'is-active' : ''}" data-bm-loop="1" title="Lặp lại câu này">
+                      🔁 Lặp
+                    </button>
+                    <span class="bm-clip-time">${formatAudioTime(it.start)} – ${formatAudioTime(it.end || it.start)}</span>
+                  </div>`
+                : ''
+            }
+            <div class="bm-note-row">
+              <input
+                type="text"
+                class="bm-note-input"
+                data-bm-note="${escapeHtml(it.id)}"
+                value="${escapeHtml(it.note || '')}"
+                placeholder="${isListening ? 'Ghi chú: nghe trượt từ gì, nối âm chỗ nào...' : 'Ghi chú: cấu trúc ngữ pháp, nghĩa khó hiểu...'}"
+              />
+            </div>
+          </article>
+        `;
+      })
+      .join('');
+  }
+
   function renderAll() {
     updateHeaderStats();
     state.dirtyScreens.topics = true;
     state.dirtyScreens.paraphrases = true;
     state.dirtyScreens.cambridge = true;
+    state.dirtyScreens.bookmarks = true;
     switchScreen(state.activeScreen, true);
   }
 
@@ -3258,6 +6395,62 @@
         return;
       }
 
+      const topicToggleBtn = e.target.closest('[data-toggle-topics-drawer]');
+      if (topicToggleBtn) {
+        const card = topicToggleBtn.closest('.entry-card');
+        const drawer = card ? card.querySelector('.topic-drawer') : null;
+        if (!drawer) return;
+        const willOpen = drawer.classList.contains('hidden');
+        drawer.classList.toggle('hidden', !willOpen);
+        topicToggleBtn.classList.toggle('is-open', willOpen);
+        topicToggleBtn.setAttribute('aria-expanded', String(willOpen));
+        const caret = topicToggleBtn.querySelector('.freq-caret');
+        if (caret) caret.textContent = willOpen ? '▴' : '▾';
+        return;
+      }
+
+      const freqBtn = e.target.closest('[data-toggle-freq-occs]');
+      if (freqBtn) {
+        const card = freqBtn.closest('.entry-card');
+        const drawer = card ? card.querySelector('.freq-occs-drawer') : null;
+        if (!drawer) return;
+        const willOpen = drawer.classList.contains('hidden');
+        if (willOpen && !drawer.dataset.populated) {
+          const eType = freqBtn.dataset.entryType;
+          const eKey = freqBtn.dataset.entryKey;
+          const globalEntry = state.entriesByKey.get(`${eType}|${eKey}`);
+          const occs = globalEntry && Array.isArray(globalEntry.occurrences) ? globalEntry.occurrences : [];
+          const chipsHtml = occs
+            .map((occ, idx) => {
+              const isCur = state.activeScreen === 'cambridge' && occ.passage_id === state.selectedPassageId;
+              return `
+                <button
+                  type="button"
+                  class="source-tag ${isCur ? 'is-current-passage' : ''}"
+                  data-entry-type="${escapeHtml(eType)}"
+                  data-entry-key="${escapeHtml(eKey)}"
+                  data-occ-index="${idx}"
+                  title="Xem câu ngữ cảnh trong ${escapeHtml(occ.title || occ.passage_id)}"
+                >
+                  ${escapeHtml(formatSourceLabel(occ))}${isCur ? ' (đang xem)' : ''}
+                </button>
+              `;
+            })
+            .join('');
+          drawer.innerHTML = `
+            <div class="freq-occs-title">Xuất hiện trong ${occs.length} bài Cambridge (bấm vào bài để xem câu ngữ cảnh hoặc mở bài):</div>
+            <div class="freq-occs-list">${chipsHtml}</div>
+          `;
+          drawer.dataset.populated = '1';
+        }
+        drawer.classList.toggle('hidden', !willOpen);
+        freqBtn.classList.toggle('is-open', willOpen);
+        freqBtn.setAttribute('aria-expanded', String(willOpen));
+        const caret = freqBtn.querySelector('.freq-caret');
+        if (caret) caret.textContent = willOpen ? '▴' : '▾';
+        return;
+      }
+
       const sourceBtn = e.target.closest('.source-tag[data-entry-key]');
       if (sourceBtn) {
         openContextModal(
@@ -3299,16 +6492,60 @@
       }
 
       const jumpVocabEl = e.target.closest('[data-jump-vocab]');
-      if (jumpVocabEl) {
+      if (jumpVocabEl && !state.sentenceMarkMode && !e.altKey) {
         e.stopPropagation();
-        jumpToVocabCard(jumpVocabEl.dataset.jumpVocab);
+        const key = jumpVocabEl.dataset.jumpVocab;
+        if (state.passageSubTab !== 'questions') {
+          jumpToVocabCard(key);
+        }
+        openQuickVocabPopover(jumpVocabEl, key);
         return;
       }
 
       const syncSentEl = e.target.closest('.sync-sent[data-sync-idx]');
       if (syncSentEl) {
         e.stopPropagation();
-        playSyncedSentence(Number(syncSentEl.dataset.syncIdx));
+        const sIdx = Number(syncSentEl.dataset.syncIdx);
+        if (state.sentenceMarkMode || e.altKey) {
+          const p = state.passagesById.get(state.selectedPassageId);
+          if (p) {
+            const seg = (p.audio_sync || [])[sIdx];
+            const paraIdx = seg ? seg[0] : 0;
+            const para = (p.passage_text || [])[paraIdx] || '';
+            const sentText = seg ? para.slice(seg[1], seg[2]).trim() : syncSentEl.textContent.trim();
+            toggleSentenceBookmark(syncSentEl.dataset.sentKey || `${p.id}|sync${sIdx}`, {
+              passage_id: p.id,
+              skill: 'listening',
+              text: sentText,
+              para_idx: paraIdx,
+              sent_idx: sIdx,
+              start: seg ? seg[3] : Number(syncSentEl.dataset.start),
+              end: seg ? seg[4] : Number(syncSentEl.dataset.end),
+              audio: p.audio || '',
+            });
+          }
+          return;
+        }
+        playSyncedSentence(sIdx);
+        return;
+      }
+
+      const readerSentEl = e.target.closest('.reader-sent[data-sent-key]');
+      if (readerSentEl && (state.sentenceMarkMode || e.altKey)) {
+        e.stopPropagation();
+        const p = state.passagesById.get(state.selectedPassageId);
+        if (p) {
+          toggleSentenceBookmark(readerSentEl.dataset.sentKey, {
+            passage_id: p.id,
+            skill: p.skill || 'reading',
+            text: readerSentEl.textContent.trim(),
+            para_idx: Number(readerSentEl.dataset.paraIdx) || 0,
+            sent_idx: Number(readerSentEl.dataset.sentIdx) || 0,
+            start: null,
+            end: null,
+            audio: '',
+          });
+        }
         return;
       }
 
@@ -3321,6 +6558,12 @@
       const locateBtn = e.target.closest('[data-locate-text]');
       if (locateBtn) {
         locateInPassage(locateBtn.dataset.locateText);
+        return;
+      }
+
+      const locateQBtn = e.target.closest('[data-locate-question]');
+      if (locateQBtn) {
+        locateInQuestions(locateQBtn.dataset.locateQuestion);
         return;
       }
 
@@ -3413,6 +6656,944 @@
       renderPassageDetail();
     });
 
+    const transcriptToggleBtn = document.getElementById('btn-toggle-transcript-text');
+    if (transcriptToggleBtn) {
+      transcriptToggleBtn.addEventListener('click', () => {
+        state.hideTranscriptText = !state.hideTranscriptText;
+        const p = state.passagesById.get(state.selectedPassageId);
+        if (p) renderPassageReader(p);
+      });
+    }
+
+    const guidedModeBtn = document.getElementById('btn-toggle-guided-mode');
+    if (guidedModeBtn) {
+      guidedModeBtn.addEventListener('click', () => {
+        state.guidedMode = !state.guidedMode;
+        if (state.guidedMode) {
+          state.hideTranscriptText = false;
+        }
+        const p = state.passagesById.get(state.selectedPassageId);
+        if (p) renderPassageReader(p);
+      });
+    }
+
+    // Clicking a green Guided Mode badge (e.g. [3]) jumps to that question in Questions tab
+    document.addEventListener('click', (e) => {
+      const badge = e.target.closest('.guided-q-badge[data-guided-q]');
+      if (!badge) return;
+      e.stopPropagation();
+      const qKey = badge.dataset.guidedQ;
+      if (!qKey) return;
+      if (state.passageSubTab !== 'questions') {
+        state.passageSubTab = 'questions';
+        renderPassageDetail();
+      }
+      const target =
+        document.querySelector(`#passage-tab-content [data-q="${CSS.escape(qKey)}"]`) ||
+        document.querySelector(`#passage-tab-content [data-ji-reveal="${CSS.escape(qKey)}"]`);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        target.classList.add('ji-guided-pulse');
+        setTimeout(() => target.classList.remove('ji-guided-pulse'), 1400);
+        if (target.tagName === 'INPUT' || target.tagName === 'SELECT') {
+          try { target.focus({ preventScroll: true }); } catch (_) {}
+        }
+      }
+    });
+
+    const markModeBtn = document.getElementById('btn-toggle-mark-mode');
+    if (markModeBtn) {
+      markModeBtn.addEventListener('click', () => {
+        state.sentenceMarkMode = !state.sentenceMarkMode;
+        markModeBtn.classList.toggle('is-mark-active', state.sentenceMarkMode);
+        markModeBtn.textContent = state.sentenceMarkMode ? '🔖 Đang đánh dấu (Bấm câu)' : '🔖 Đánh dấu câu';
+        const rb = document.getElementById('passage-reader-body');
+        if (rb) rb.classList.toggle('is-mark-mode', state.sentenceMarkMode);
+        if (state.sentenceMarkMode) {
+          showToast('Đã bật chế độ đánh dấu: bấm vào bất kỳ câu nào để lưu vào "Câu cần ôn".');
+        }
+      });
+    }
+
+    const markCurrentAudioBtn = document.getElementById('audio-btn-mark-current');
+    if (markCurrentAudioBtn) {
+      markCurrentAudioBtn.addEventListener('click', () => {
+        bookmarkCurrentListeningSentence();
+      });
+    }
+
+    const playMarkedAudioBtn = document.getElementById('audio-btn-play-marked');
+    if (playMarkedAudioBtn) {
+      playMarkedAudioBtn.addEventListener('click', () => {
+        const p = state.passagesById.get(state.selectedPassageId);
+        if (!p) return;
+        const marked = getMarkedSyncIndices(p.id);
+        if (marked.length === 0) return;
+        state.playMarkedOnly = !state.playMarkedOnly;
+        syncMarkedAudioButton(p.id);
+        if (state.playMarkedOnly) {
+          playSyncedSentence(marked[0], true);
+          showToast(`Đang phát lặp ${marked.length} câu đã đánh dấu trong bài.`);
+        }
+      });
+    }
+
+    // Scoped Reading Passage Search (Ctrl+F) event bindings
+    const readerSearchInput = document.getElementById('reader-search-input');
+    const readerSearchPrev = document.getElementById('reader-search-prev');
+    const readerSearchNext = document.getElementById('reader-search-next');
+    const readerSearchClear = document.getElementById('reader-search-clear');
+
+    if (readerSearchInput) {
+      readerSearchInput.addEventListener('input', (e) => {
+        applyReaderSearch(e.target.value, { scroll: true });
+      });
+
+      readerSearchInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          if (state.readerSearch.marks.length > 0) {
+            stepReaderSearch(e.shiftKey ? -1 : 1);
+          } else if (readerSearchInput.value.trim()) {
+            applyReaderSearch(readerSearchInput.value, { scroll: true });
+          }
+        } else if (e.key === 'Escape') {
+          e.preventDefault();
+          resetReaderSearch(true);
+          readerSearchInput.blur();
+        }
+      });
+    }
+
+    if (readerSearchPrev) {
+      readerSearchPrev.addEventListener('click', () => stepReaderSearch(-1));
+    }
+    if (readerSearchNext) {
+      readerSearchNext.addEventListener('click', () => stepReaderSearch(1));
+    }
+    if (readerSearchClear) {
+      readerSearchClear.addEventListener('click', () => {
+        resetReaderSearch(true);
+        if (readerSearchInput) readerSearchInput.focus();
+      });
+    }
+
+    // Intercept Ctrl+F / Cmd+F when viewing a passage -> focus & select scoped passage search input
+    document.addEventListener('keydown', (e) => {
+      if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
+      if (String(e.key || '').toLowerCase() !== 'f') return;
+      const passageView = document.getElementById('cam-passage-detail-view');
+      if (state.activeScreen !== 'cambridge' || !passageView || passageView.classList.contains('hidden')) {
+        return;
+      }
+      const p = state.passagesById.get(state.selectedPassageId);
+      if (!p || !Array.isArray(p.passage_text) || p.passage_text.length === 0) return;
+
+      e.preventDefault();
+      if (!state.showReaderPane || state.hideTranscriptText) {
+        state.showReaderPane = true;
+        state.hideTranscriptText = false;
+        renderPassageReader(p);
+      }
+      if (readerSearchInput) {
+        readerSearchInput.focus();
+        readerSearchInput.select();
+      }
+    });
+
+    // IELTS Computer-Delivered Text Highlighter + Note (Reading Passage + Questions)
+    const hlToolbar = document.getElementById('ielts-hl-toolbar');
+    const notePopover = document.getElementById('ielts-note-popover');
+    if (hlToolbar) {
+      let pendingRange = null;
+      let activeHlGroupId = '';
+      let noteGroupId = '';
+      let hlSeq = 0;
+      const hlNotesByGroup = new Map();
+
+      const removeOneBtn = document.getElementById('hl-remove-one-btn');
+      const clearAllBtn = document.getElementById('hl-clear-all-btn');
+      const removeSep = document.getElementById('hl-remove-sep');
+      const inpQuote = document.getElementById('inp-quote');
+      const inpTextarea = document.getElementById('inp-textarea');
+      const inpDeleteBtn = document.getElementById('inp-delete-btn');
+
+      const hideHlToolbar = () => {
+        hlToolbar.classList.add('hidden');
+        pendingRange = null;
+        activeHlGroupId = '';
+      };
+
+      const hideNotePopover = () => {
+        if (notePopover) notePopover.classList.add('hidden');
+        noteGroupId = '';
+      };
+
+      const positionFloatingBox = (el, rect, preferAbove = true) => {
+        el.classList.remove('hidden');
+        const tr = el.getBoundingClientRect();
+        let left = rect.left + rect.width / 2 - tr.width / 2;
+        left = Math.max(10, Math.min(window.innerWidth - tr.width - 10, left));
+        let top = preferAbove ? rect.top - tr.height - 8 : rect.bottom + 8;
+        if (top < 10) top = rect.bottom + 8;
+        if (top + tr.height > window.innerHeight - 10) {
+          top = Math.max(10, window.innerHeight - tr.height - 10);
+        }
+        el.style.left = `${Math.round(left)}px`;
+        el.style.top = `${Math.round(top)}px`;
+      };
+
+      const positionHlToolbar = (rect) => positionFloatingBox(hlToolbar, rect, true);
+
+      const syncGroupNoteUI = (groupId) => {
+        const marks = Array.from(
+          document.querySelectorAll(`#passage-workspace mark.user-hl[data-hl-group="${CSS.escape(groupId)}"]`)
+        );
+        document
+          .querySelectorAll(`#passage-workspace .user-hl-note-dot[data-hl-group="${CSS.escape(groupId)}"]`)
+          .forEach((d) => d.remove());
+        const noteText = (hlNotesByGroup.get(groupId) || '').trim();
+        marks.forEach((m) => {
+          m.classList.toggle('has-note', Boolean(noteText));
+          if (noteText) m.title = `📝 Note: ${noteText}`;
+          else m.removeAttribute('title');
+        });
+        if (noteText && marks.length > 0) {
+          const lastMark = marks[marks.length - 1];
+          const dot = document.createElement('span');
+          dot.className = 'user-hl-note-dot';
+          dot.dataset.hlGroup = groupId;
+          dot.title = `📝 Note: ${noteText} (bấm để xem/sửa)`;
+          dot.textContent = '📝';
+          lastMark.insertAdjacentElement('afterend', dot);
+        }
+      };
+
+      const openNotePopoverForGroup = (groupId) => {
+        if (!notePopover || !groupId) return;
+        const marks = Array.from(
+          document.querySelectorAll(`#passage-workspace mark.user-hl[data-hl-group="${CSS.escape(groupId)}"]`)
+        );
+        if (marks.length === 0) return;
+        noteGroupId = groupId;
+        const quoteText = marks.map((m) => m.textContent).join(' ').replace(/\s+/g, ' ').trim();
+        const existing = hlNotesByGroup.get(groupId) || '';
+        if (inpQuote) inpQuote.textContent = `"${quoteText.slice(0, 140)}${quoteText.length > 140 ? '…' : ''}"`;
+        if (inpTextarea) inpTextarea.value = existing;
+        if (inpDeleteBtn) inpDeleteBtn.classList.toggle('hidden', !existing);
+        hideHlToolbar();
+        positionFloatingBox(notePopover, marks[marks.length - 1].getBoundingClientRect(), false);
+        if (inpTextarea) inpTextarea.focus();
+      };
+
+      const unwrapHighlightMarks = (marks) => {
+        const parents = new Set();
+        const groupIds = new Set();
+        marks.forEach((m) => {
+          if (m.dataset.hlGroup) groupIds.add(m.dataset.hlGroup);
+          const p = m.parentNode;
+          if (!p) return;
+          while (m.firstChild) p.insertBefore(m.firstChild, m);
+          p.removeChild(m);
+          parents.add(p);
+        });
+        groupIds.forEach((gid) => {
+          hlNotesByGroup.delete(gid);
+          document
+            .querySelectorAll(`#passage-workspace .user-hl-note-dot[data-hl-group="${CSS.escape(gid)}"]`)
+            .forEach((d) => d.remove());
+        });
+        parents.forEach((p) => {
+          try { p.normalize(); } catch (_) {}
+        });
+      };
+
+      const applyRangeHighlight = (range, color) => {
+        if (!range || range.collapsed) return '';
+        const ancestor =
+          range.commonAncestorContainer.nodeType === 1
+            ? range.commonAncestorContainer
+            : range.commonAncestorContainer.parentElement;
+        if (!ancestor) return '';
+
+        const walker = document.createTreeWalker(ancestor, NodeFilter.SHOW_TEXT, {
+          acceptNode(node) {
+            if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+            const pTag = node.parentElement ? node.parentElement.tagName : '';
+            if (pTag === 'SCRIPT' || pTag === 'STYLE' || pTag === 'INPUT' || pTag === 'TEXTAREA' || pTag === 'SELECT' || pTag === 'BUTTON') {
+              return NodeFilter.FILTER_REJECT;
+            }
+            try {
+              return range.intersectsNode(node) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+            } catch (_) {
+              return NodeFilter.FILTER_REJECT;
+            }
+          },
+        });
+
+        const nodes = [];
+        let cur;
+        while ((cur = walker.nextNode())) nodes.push(cur);
+        if (nodes.length === 0) return '';
+
+        const groupId = `hl_${Date.now()}_${++hlSeq}`;
+        for (const textNode of nodes) {
+          let start = 0;
+          let end = textNode.nodeValue.length;
+          if (textNode === range.startContainer) start = range.startOffset;
+          if (textNode === range.endContainer) end = range.endOffset;
+          if (end <= start) continue;
+
+          const text = textNode.nodeValue;
+          const frag = document.createDocumentFragment();
+          if (start > 0) frag.appendChild(document.createTextNode(text.slice(0, start)));
+          const mark = document.createElement('mark');
+          mark.className = `user-hl user-hl-${color}`;
+          mark.dataset.hlGroup = groupId;
+          mark.textContent = text.slice(start, end);
+          frag.appendChild(mark);
+          if (end < text.length) frag.appendChild(document.createTextNode(text.slice(end)));
+
+          if (textNode.parentNode) {
+            textNode.parentNode.replaceChild(frag, textNode);
+          }
+        }
+        try { window.getSelection()?.removeAllRanges(); } catch (_) {}
+        return groupId;
+      };
+
+      const checkSelectionForHighlight = (e) => {
+        if (hlToolbar.contains(e.target) || (notePopover && notePopover.contains(e.target))) return;
+        const tag = e.target?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || tag === 'BUTTON') return;
+
+        setTimeout(() => {
+          const sel = window.getSelection();
+          if (!sel || sel.isCollapsed || sel.rangeCount === 0) return;
+          const text = sel.toString().trim();
+          if (text.length < 1) return;
+
+          const range = sel.getRangeAt(0);
+          const anchorEl =
+            range.commonAncestorContainer.nodeType === 1
+              ? range.commonAncestorContainer
+              : range.commonAncestorContainer.parentElement;
+          const inScope =
+            anchorEl &&
+            (anchorEl.closest('#passage-reader-body') || anchorEl.closest('#passage-tab-content'));
+          if (!inScope) return;
+
+          const rect = range.getBoundingClientRect();
+          if (!rect || (rect.width === 0 && rect.height === 0)) return;
+
+          pendingRange = range.cloneRange();
+          activeHlGroupId = '';
+          hideNotePopover();
+          const hasAnyMarks = document.querySelectorAll('#passage-workspace mark.user-hl').length > 0;
+          if (removeOneBtn) removeOneBtn.classList.remove('hidden');
+          if (clearAllBtn) clearAllBtn.classList.toggle('hidden', !hasAnyMarks);
+          if (removeSep) removeSep.classList.remove('hidden');
+          positionHlToolbar(rect);
+        }, 15);
+      };
+
+      document.addEventListener('mouseup', checkSelectionForHighlight);
+      document.addEventListener('touchend', checkSelectionForHighlight);
+
+      // Click on 📝 note dot opens note directly; click on highlight opens toolbar
+      document.addEventListener('click', (e) => {
+        const noteDot = e.target.closest('#passage-workspace .user-hl-note-dot[data-hl-group]');
+        if (noteDot) {
+          e.stopPropagation();
+          openNotePopoverForGroup(noteDot.dataset.hlGroup);
+          return;
+        }
+        const hlMark = e.target.closest('#passage-workspace mark.user-hl[data-hl-group]');
+        if (!hlMark) return;
+        const sel = window.getSelection();
+        if (sel && !sel.isCollapsed) return;
+        if (state.sentenceMarkMode || e.altKey) return;
+
+        e.stopPropagation();
+        pendingRange = null;
+        activeHlGroupId = hlMark.dataset.hlGroup;
+        if (removeOneBtn) removeOneBtn.classList.remove('hidden');
+        if (clearAllBtn) clearAllBtn.classList.remove('hidden');
+        if (removeSep) removeSep.classList.remove('hidden');
+        positionHlToolbar(hlMark.getBoundingClientRect());
+      });
+
+      hlToolbar.addEventListener('mousedown', (e) => e.preventDefault());
+
+      hlToolbar.addEventListener('click', (e) => {
+        if (e.target.closest('#hl-note-btn')) {
+          let gid = activeHlGroupId;
+          if (!gid && pendingRange) {
+            gid = applyRangeHighlight(pendingRange, 'yellow');
+          }
+          if (gid) openNotePopoverForGroup(gid);
+          return;
+        }
+
+        const swatch = e.target.closest('[data-hl-color]');
+        if (swatch) {
+          const color = swatch.dataset.hlColor || 'yellow';
+          if (activeHlGroupId) {
+            document
+              .querySelectorAll(`#passage-workspace mark.user-hl[data-hl-group="${CSS.escape(activeHlGroupId)}"]`)
+              .forEach((m) => {
+                const hadNote = m.classList.contains('has-note');
+                m.className = `user-hl user-hl-${color}${hadNote ? ' has-note' : ''}`;
+              });
+          } else if (pendingRange) {
+            applyRangeHighlight(pendingRange, color);
+          }
+          hideHlToolbar();
+          return;
+        }
+
+        if (e.target.closest('#hl-remove-one-btn')) {
+          if (activeHlGroupId) {
+            const marks = Array.from(
+              document.querySelectorAll(
+                `#passage-workspace mark.user-hl[data-hl-group="${CSS.escape(activeHlGroupId)}"]`
+              )
+            );
+            unwrapHighlightMarks(marks);
+          } else if (pendingRange) {
+            const marks = Array.from(document.querySelectorAll('#passage-workspace mark.user-hl')).filter((m) => {
+              try { return pendingRange.intersectsNode(m); } catch (_) { return false; }
+            });
+            if (marks.length > 0) unwrapHighlightMarks(marks);
+            try { window.getSelection()?.removeAllRanges(); } catch (_) {}
+          }
+          hideHlToolbar();
+          return;
+        }
+
+        if (e.target.closest('#hl-clear-all-btn')) {
+          const allMarks = Array.from(document.querySelectorAll('#passage-workspace mark.user-hl'));
+          if (allMarks.length > 0 && window.confirm('Bạn có chắc chắn muốn xóa toàn bộ bút tô sáng & ghi chú trên trang này không?')) {
+            unwrapHighlightMarks(allMarks);
+          }
+          hideHlToolbar();
+        }
+      });
+
+      if (notePopover) {
+        const saveCurrentNote = () => {
+          if (!noteGroupId || !inpTextarea) return;
+          const val = inpTextarea.value.trim();
+          if (val) hlNotesByGroup.set(noteGroupId, val);
+          else hlNotesByGroup.delete(noteGroupId);
+          syncGroupNoteUI(noteGroupId);
+          hideNotePopover();
+          if (val) showToast('📝 Đã lưu ghi chú!');
+        };
+
+        document.getElementById('inp-save-btn')?.addEventListener('click', saveCurrentNote);
+        document.getElementById('inp-close-btn')?.addEventListener('click', hideNotePopover);
+        inpDeleteBtn?.addEventListener('click', () => {
+          if (!noteGroupId) return;
+          if (!window.confirm('Bạn có chắc chắn muốn xóa ghi chú (Note) này không?')) return;
+          hlNotesByGroup.delete(noteGroupId);
+          syncGroupNoteUI(noteGroupId);
+          hideNotePopover();
+          showToast('Đã xóa ghi chú.');
+        });
+        inpTextarea?.addEventListener('keydown', (e) => {
+          if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+            e.preventDefault();
+            saveCurrentNote();
+          }
+        });
+      }
+
+      document.addEventListener('mousedown', (e) => {
+        if (!hlToolbar.classList.contains('hidden') && !hlToolbar.contains(e.target) && !e.target.closest('mark.user-hl')) {
+          hideHlToolbar();
+        }
+        if (
+          notePopover &&
+          !notePopover.classList.contains('hidden') &&
+          !notePopover.contains(e.target) &&
+          !e.target.closest('.user-hl-note-dot') &&
+          !e.target.closest('#hl-note-btn')
+        ) {
+          hideNotePopover();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (!hlToolbar.classList.contains('hidden')) hideHlToolbar();
+          if (notePopover && !notePopover.classList.contains('hidden')) hideNotePopover();
+        }
+      });
+    }
+
+    // Floating Return-to-Passage Portal events
+    document.getElementById('btn-return-passage')?.addEventListener('click', () => {
+      if (!state.lastActivePassageId) return;
+      jumpToPassage(state.lastActivePassageId, state.lastActivePassageTab || state.passageSubTab || 'vocab');
+    });
+    document.getElementById('btn-dismiss-portal')?.addEventListener('click', () => {
+      state.portalDismissed = true;
+      syncReturnPassagePortal();
+    });
+
+    async function ensurePortalAudioReady() {
+      const pid = state.lastActivePassageId;
+      if (!pid) return null;
+      const p = await ensurePassageLoaded(pid);
+      if (!p || !p.audio) return null;
+      if (state.audio.passageId !== p.id) {
+        syncListeningAudioBar(p);
+      }
+      return document.getElementById('listening-audio-el');
+    }
+
+    document.getElementById('portal-audio-play')?.addEventListener('click', async () => {
+      const audioEl = await ensurePortalAudioReady();
+      if (!audioEl) return;
+      if (audioEl.paused) audioEl.play().catch(() => {});
+      else audioEl.pause();
+      syncPortalAudioUI();
+    });
+
+    document.getElementById('portal-audio-back')?.addEventListener('click', async () => {
+      const audioEl = await ensurePortalAudioReady();
+      if (!audioEl) return;
+      audioEl.currentTime = Math.max(0, (audioEl.currentTime || 0) - 5);
+      syncPortalAudioUI();
+    });
+
+    document.getElementById('portal-audio-fwd')?.addEventListener('click', async () => {
+      const audioEl = await ensurePortalAudioReady();
+      if (!audioEl) return;
+      const dur = Number.isFinite(audioEl.duration) ? audioEl.duration : (audioEl.currentTime || 0) + 5;
+      audioEl.currentTime = Math.min(dur, (audioEl.currentTime || 0) + 5);
+      syncPortalAudioUI();
+    });
+
+    const portalAudioEl = document.getElementById('listening-audio-el');
+    if (portalAudioEl) {
+      portalAudioEl.addEventListener('play', syncPortalAudioUI);
+      portalAudioEl.addEventListener('pause', syncPortalAudioUI);
+      portalAudioEl.addEventListener('timeupdate', syncPortalAudioUI);
+      portalAudioEl.addEventListener('loadedmetadata', syncPortalAudioUI);
+    }
+
+    // Quick Vocab Popover events
+    const qvpEl = document.getElementById('quick-vocab-popover');
+    if (qvpEl) {
+      document.getElementById('qvp-close-btn')?.addEventListener('click', closeQuickVocabPopover);
+      document.getElementById('qvp-speak-btn')?.addEventListener('click', () => {
+        if (state.qvp.word) speakText(state.qvp.word);
+      });
+      document.getElementById('qvp-flag-btn')?.addEventListener('click', () => {
+        if (!state.qvp.key) return;
+        const changed = toggleFlagged(state.qvp.type, state.qvp.key);
+        if (changed === false) return;
+        syncQuickVocabPopoverFlagBtn();
+        const flagged = isEntryFlagged(state.qvp.type, state.qvp.key);
+        showToast(
+          flagged
+            ? `★ Đã lưu "${state.qvp.word}" vào mục Từ vựng cần ôn (SRS)!`
+            : `Đã bỏ "${state.qvp.word}" khỏi danh sách ôn tập.`
+        );
+      });
+      document.getElementById('qvp-jump-btn')?.addEventListener('click', () => {
+        const key = state.qvp.key;
+        closeQuickVocabPopover();
+        if (key) jumpToVocabCard(key);
+      });
+      document.addEventListener('click', (e) => {
+        if (!qvpEl.classList.contains('hidden') && !qvpEl.contains(e.target) && !e.target.closest('[data-jump-vocab]')) {
+          closeQuickVocabPopover();
+        }
+      });
+    }
+
+    // Screen 4 Sub-tabs (SRS Vocab vs Saved Sentences)
+    const reviewSubTabs = document.getElementById('review-sub-tabs');
+    if (reviewSubTabs) {
+      reviewSubTabs.addEventListener('click', (e) => {
+        const tab = e.target.closest('[data-review-tab]');
+        if (!tab) return;
+        state.reviewSubTab = tab.dataset.reviewTab;
+        if (state.reviewSubTab === 'vocab_srs') state.srs.queueDirty = true;
+        renderBookmarksScreen();
+      });
+    }
+
+    const srsModeSeg = document.getElementById('srs-mode-seg');
+    if (srsModeSeg) {
+      srsModeSeg.addEventListener('click', (e) => {
+        const btn = e.target.closest('.seg-btn');
+        if (!btn) return;
+        srsModeSeg.querySelectorAll('.seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        state.srs.mode = btn.dataset.value || 'flashcard';
+        state.srs.revealed = false;
+        state.srs.typedVal = '';
+        state.srs.checkResult = null;
+        renderSrsVocabPanel();
+      });
+    }
+
+    const srsScopeSel = document.getElementById('srs-scope-select');
+    if (srsScopeSel) {
+      srsScopeSel.addEventListener('change', (e) => {
+        state.srs.scope = e.target.value;
+        state.srs.queueDirty = true;
+        renderSrsVocabPanel();
+      });
+    }
+
+    const srsStageEl = document.getElementById('srs-stage');
+    if (srsStageEl) {
+      srsStageEl.addEventListener('click', (e) => {
+        const ctxSpeakBtn = e.target.closest('[data-srs-speak-ctx]');
+        if (ctxSpeakBtn) {
+          speakText(ctxSpeakBtn.dataset.srsSpeakCtx || '');
+          return;
+        }
+        const speakBtn = e.target.closest('[data-srs-speak]');
+        if (speakBtn) {
+          const item = state.srs.queue[state.srs.idx];
+          if (item) speakText(item.entry.word || item.entry.phrase || '');
+          return;
+        }
+        const rateBtn = e.target.closest('[data-srs-rate]');
+        if (rateBtn) {
+          rateCurrentSrsCard(rateBtn.dataset.srsRate);
+          return;
+        }
+        const actBtn = e.target.closest('[data-srs-action]');
+        if (!actBtn) return;
+        const act = actBtn.dataset.srsAction;
+        if (act === 'reveal') {
+          state.srs.revealed = true;
+          renderSrsVocabPanel();
+        } else if (act === 'check-type') {
+          checkSrsTypedAnswer();
+        } else if (act === 'switch-all') {
+          state.srs.scope = 'all_flagged';
+          if (srsScopeSel) srsScopeSel.value = 'all_flagged';
+          state.srs.queueDirty = true;
+          renderSrsVocabPanel();
+        }
+      });
+
+      srsStageEl.addEventListener('input', (e) => {
+        const noteInp = e.target.closest('[data-srs-note]');
+        if (!noteInp) return;
+        const fullKey = noteInp.dataset.srsNote;
+        if (!state.progress.vocabNotes) state.progress.vocabNotes = {};
+        const val = noteInp.value;
+        if (val.trim()) state.progress.vocabNotes[fullKey] = val;
+        else delete state.progress.vocabNotes[fullKey];
+        saveProgress();
+      });
+
+      srsStageEl.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && e.target && e.target.id === 'srs-type-input' && !state.srs.revealed) {
+          e.preventDefault();
+          checkSrsTypedAnswer();
+        }
+      });
+    }
+
+    // SRS global keyboard shortcuts (Space to flip, 1-4 to rate) & Esc to close Quick Popover
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeQuickVocabPopover();
+        return;
+      }
+      if (state.activeScreen !== 'bookmarks' || state.reviewSubTab !== 'vocab_srs') return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const activeTag = document.activeElement?.tagName;
+      if (activeTag === 'INPUT' || activeTag === 'TEXTAREA' || activeTag === 'SELECT') return;
+      if (!state.srs.queue[state.srs.idx]) return;
+
+      if (e.key === ' ' && !state.srs.revealed) {
+        e.preventDefault();
+        state.srs.revealed = true;
+        renderSrsVocabPanel();
+      } else if (state.srs.revealed) {
+        if (e.key === '1') { e.preventDefault(); rateCurrentSrsCard('again'); }
+        else if (e.key === '2') { e.preventDefault(); rateCurrentSrsCard('hard'); }
+        else if (e.key === '3') { e.preventDefault(); rateCurrentSrsCard('good'); }
+        else if (e.key === '4') { e.preventDefault(); rateCurrentSrsCard('easy'); }
+      }
+    });
+
+    // Screen 4: Bookmarks filters, clip player & actions
+    const bmSkillWrap = document.getElementById('bm-filter-skill');
+    if (bmSkillWrap) {
+      bmSkillWrap.addEventListener('click', (e) => {
+        const btn = e.target.closest('.seg-btn');
+        if (!btn) return;
+        bmSkillWrap.querySelectorAll('.seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        state.bmSkillFilter = btn.dataset.value || 'all';
+        renderBookmarksScreen();
+      });
+    }
+    const bmStatusSel = document.getElementById('bm-filter-status');
+    if (bmStatusSel) {
+      bmStatusSel.addEventListener('change', (e) => {
+        state.bmStatusFilter = e.target.value;
+        renderBookmarksScreen();
+      });
+    }
+    const bmBookSel = document.getElementById('bm-filter-book');
+    if (bmBookSel) {
+      bmBookSel.addEventListener('change', (e) => {
+        state.bmBookFilter = e.target.value;
+        renderBookmarksScreen();
+      });
+    }
+    const bmSearchInput = document.getElementById('bm-quick-search');
+    if (bmSearchInput) {
+      bmSearchInput.addEventListener('input', (e) => {
+        state.bmQuickSearch = e.target.value;
+        renderBookmarksScreen();
+      });
+    }
+
+    const bmClipEl = document.getElementById('bm-clip-audio');
+    if (bmClipEl) {
+      bmClipEl.addEventListener('timeupdate', () => {
+        if (!state.bmClip.activeId) return;
+        if (bmClipEl.currentTime >= state.bmClip.end + 0.12) {
+          if (state.bmClip.loop) {
+            bmClipEl.currentTime = state.bmClip.start;
+          } else {
+            stopBookmarkClip();
+          }
+        }
+      });
+    }
+
+    const bmListEl = document.getElementById('bookmarks-list');
+    if (bmListEl) {
+      bmListEl.addEventListener('click', (e) => {
+        const playBtn = e.target.closest('[data-bm-play]');
+        if (playBtn) {
+          const item = state.progress.savedSentences.get(playBtn.dataset.bmPlay);
+          if (item) playBookmarkClip(item, playBtn);
+          return;
+        }
+        const loopBtn = e.target.closest('[data-bm-loop]');
+        if (loopBtn) {
+          state.bmClip.loop = !state.bmClip.loop;
+          bmListEl.querySelectorAll('[data-bm-loop]').forEach((b) => b.classList.toggle('is-active', state.bmClip.loop));
+          return;
+        }
+        const resolveBtn = e.target.closest('[data-bm-resolve]');
+        if (resolveBtn) {
+          const item = state.progress.savedSentences.get(resolveBtn.dataset.bmResolve);
+          if (item) {
+            item.resolved = !item.resolved;
+            saveProgress();
+            updateHeaderStats();
+            renderBookmarksScreen();
+            showToast(item.resolved ? '✓ Đã chuyển sang mục Đã hiểu / Đã nghe rõ.' : '↩ Đã đưa lại vào danh sách cần ôn.');
+          }
+          return;
+        }
+        const delBtn = e.target.closest('[data-bm-delete]');
+        if (delBtn) {
+          if (!window.confirm('Bạn có chắc chắn muốn xóa câu này khỏi danh sách "Câu cần ôn" không?')) {
+            return;
+          }
+          const id = delBtn.dataset.bmDelete;
+          if (state.bmClip.activeId === id) stopBookmarkClip();
+          state.progress.savedSentences.delete(id);
+          saveProgress();
+          updateHeaderStats();
+          state.lastReaderKey = '';
+          renderBookmarksScreen();
+          showToast('Đã xóa câu khỏi danh sách cần ôn.');
+          return;
+        }
+        const jumpBtn = e.target.closest('[data-bm-jump]');
+        if (jumpBtn) {
+          const item = state.progress.savedSentences.get(jumpBtn.dataset.bmJump);
+          if (!item) return;
+          stopBookmarkClip();
+          state.showReaderPane = true;
+          state.hideTranscriptText = false;
+          jumpToPassage(item.passage_id, 'vocab');
+          setTimeout(() => {
+            const target = document.querySelector(`[data-sent-key="${CSS.escape(item.id)}"]`);
+            if (target) {
+              target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              if (item.skill === 'listening' && typeof item.sent_idx === 'number') {
+                playSyncedSentence(item.sent_idx, false);
+              }
+            }
+          }, 500);
+        }
+      });
+
+      bmListEl.addEventListener('change', (e) => {
+        const speedSel = e.target.closest('[data-bm-speed]');
+        if (speedSel) {
+          state.bmClip.speed = Number(speedSel.value) || 1;
+          if (bmClipEl) bmClipEl.playbackRate = state.bmClip.speed;
+          bmListEl.querySelectorAll('[data-bm-speed]').forEach((s) => { s.value = String(state.bmClip.speed); });
+        }
+      });
+
+      bmListEl.addEventListener('input', (e) => {
+        const noteInp = e.target.closest('[data-bm-note]');
+        if (!noteInp) return;
+        const item = state.progress.savedSentences.get(noteInp.dataset.bmNote);
+        if (item) {
+          item.note = noteInp.value;
+          saveProgress();
+        }
+      });
+    }
+
+    // Interactive JumpInto Questions tab event delegation
+    const tabContentEl = document.getElementById('passage-tab-content');
+    if (tabContentEl) {
+      tabContentEl.addEventListener('input', (e) => {
+        const inp = e.target.closest('[data-ji-input="text"]');
+        if (!inp || !state.selectedPassageId) return;
+        const qNum = inp.dataset.q;
+        if (!qNum) return;
+        const qState = getQuizState(state.selectedPassageId);
+        qState.answers[qNum] = inp.value;
+        persistQuizAnswers(state.selectedPassageId, qState.answers);
+      });
+
+      tabContentEl.addEventListener('change', (e) => {
+        if (!state.selectedPassageId) return;
+        const qState = getQuizState(state.selectedPassageId);
+
+        const sel = e.target.closest('[data-ji-input="select"]');
+        if (sel && sel.dataset.q) {
+          qState.answers[sel.dataset.q] = sel.value;
+          persistQuizAnswers(state.selectedPassageId, qState.answers);
+          return;
+        }
+
+        const radio = e.target.closest('[data-ji-input="radio"]');
+        if (radio && radio.dataset.q) {
+          qState.answers[radio.dataset.q] = radio.value;
+          persistQuizAnswers(state.selectedPassageId, qState.answers);
+          const groupParent = radio.closest('.ji-radio-row, .ji-radio-col');
+          if (groupParent) {
+            groupParent.querySelectorAll('.ji-choice-label').forEach((lbl) => {
+              lbl.classList.toggle('is-selected', lbl.contains(radio));
+            });
+          }
+          return;
+        }
+
+        const chk = e.target.closest('[data-ji-input="checkbox"]');
+        if (chk && chk.dataset.qGroup) {
+          const groupKey = chk.dataset.qGroup;
+          const maxPick = Number(chk.dataset.maxPick) || 2;
+          const cur = Array.isArray(qState.answers[groupKey]) ? [...qState.answers[groupKey]] : [];
+          const val = String(chk.value || '').toUpperCase();
+          if (chk.checked) {
+            if (!cur.includes(val)) {
+              if (cur.length >= maxPick) {
+                chk.checked = false;
+                showToast(`Chỉ chọn tối đa ${maxPick} đáp án cho nhóm câu hỏi này.`);
+                return;
+              }
+              cur.push(val);
+            }
+          } else {
+            const idx = cur.indexOf(val);
+            if (idx !== -1) cur.splice(idx, 1);
+          }
+          cur.sort();
+          qState.answers[groupKey] = cur;
+          persistQuizAnswers(state.selectedPassageId, qState.answers);
+          const lbl = chk.closest('.ji-choice-label');
+          if (lbl) lbl.classList.toggle('is-selected', chk.checked);
+        }
+      });
+
+      tabContentEl.addEventListener('click', (e) => {
+        const expBtn = e.target.closest('[data-ji-exp]');
+        if (expBtn && state.selectedPassageId) {
+          const qKey = expBtn.dataset.jiExp;
+          const qState = getQuizState(state.selectedPassageId);
+          if (qState.explainedQs.has(qKey)) {
+            qState.explainedQs.delete(qKey);
+          } else {
+            qState.explainedQs.add(qKey);
+          }
+          const scrollY = window.scrollY;
+          const paneScroll = tabContentEl.scrollTop;
+          renderPassageDetail();
+          tabContentEl.scrollTop = paneScroll;
+          window.scrollTo(0, scrollY);
+          return;
+        }
+
+        const revealBtn = e.target.closest('[data-ji-reveal]');
+        if (revealBtn && state.selectedPassageId) {
+          const qKey = revealBtn.dataset.jiReveal;
+          const qState = getQuizState(state.selectedPassageId);
+          if (qState.revealedQs.has(qKey)) {
+            qState.revealedQs.delete(qKey);
+          } else {
+            qState.revealedQs.add(qKey);
+          }
+          const scrollY = window.scrollY;
+          const paneScroll = tabContentEl.scrollTop;
+          renderPassageDetail();
+          tabContentEl.scrollTop = paneScroll;
+          window.scrollTo(0, scrollY);
+          return;
+        }
+
+        const actionBtn = e.target.closest('[data-ji-action]');
+        if (!actionBtn || !state.selectedPassageId) return;
+        const p = state.passagesById.get(state.selectedPassageId);
+        if (!p) return;
+        const qState = getQuizState(p.id);
+        const action = actionBtn.dataset.jiAction;
+
+        if (action === 'check') {
+          qState.checked = true;
+          const { correct, total } = computeQuizScore(p, qState);
+          showToast(`Kết quả: đúng ${correct} / ${total} câu!`);
+          renderPassageDetail();
+        } else if (action === 'toggle-answers') {
+          qState.showAnswers = !qState.showAnswers;
+          renderPassageDetail();
+        } else if (action === 'toggle-exp') {
+          qState.showExplanations = !qState.showExplanations;
+          renderPassageDetail();
+        } else if (action === 'reset') {
+          const hasWork =
+            Object.keys(qState.answers || {}).length > 0 ||
+            qState.checked ||
+            qState.revealedQs.size > 0;
+          if (hasWork && !window.confirm('Bạn có chắc chắn muốn xóa toàn bộ bài làm của bài này để làm lại từ đầu không?')) {
+            return;
+          }
+          qState.answers = {};
+          qState.checked = false;
+          qState.showAnswers = false;
+          qState.revealedQs.clear();
+          qState.explainedQs.clear();
+          persistQuizAnswers(p.id, {});
+          showToast('Đã xóa bài làm để làm lại từ đầu.');
+          renderPassageDetail();
+        }
+      });
+    }
+
     document.getElementById('btn-toggle-passage-done').addEventListener('click', () => {
       if (state.selectedPassageId) {
         togglePassageDone(state.selectedPassageId);
@@ -3472,8 +7653,12 @@
       };
 
       const applyDesktopSplit = (pct) => {
-        ws.style.setProperty('--split-left-fr', `${pct.toFixed(2)}fr`);
-        ws.style.setProperty('--split-right-fr', `${(100 - pct).toFixed(2)}fr`);
+        const clamped = Math.min(100, Math.max(0, pct));
+        const snapped = clamped <= 4 ? 0 : clamped >= 96 ? 100 : clamped;
+        ws.classList.toggle('is-collapse-left', snapped === 0);
+        ws.classList.toggle('is-collapse-right', snapped === 100);
+        ws.style.setProperty('--split-left-fr', `${snapped.toFixed(2)}fr`);
+        ws.style.setProperty('--split-right-fr', `${(100 - snapped).toFixed(2)}fr`);
       };
       const applyMobileSplit = (pct) => {
         ws.style.setProperty('--split-mobile-top', `${pct.toFixed(2)}%`);
@@ -3485,7 +7670,7 @@
 
       // Restore saved ratios if present
       const savedDesktop = parseFloat(localStorage.getItem(STORAGE_KEYS.desktop));
-      if (!Number.isNaN(savedDesktop) && savedDesktop >= 25 && savedDesktop <= 80) {
+      if (!Number.isNaN(savedDesktop) && savedDesktop >= 0 && savedDesktop <= 100) {
         applyDesktopSplit(savedDesktop);
       }
       const savedMobile = parseFloat(localStorage.getItem(STORAGE_KEYS.mobile));
@@ -3512,6 +7697,7 @@
         const mode = getCurrentMode();
         localStorage.removeItem(STORAGE_KEYS[mode]);
         if (mode === 'desktop') {
+          ws.classList.remove('is-collapse-left', 'is-collapse-right');
           ws.style.removeProperty('--split-left-fr');
           ws.style.removeProperty('--split-right-fr');
         } else if (mode === 'mobile') {
@@ -3540,7 +7726,9 @@
         const rect = ws.getBoundingClientRect();
         if (dragMode === 'desktop') {
           if (rect.width <= 0) return;
-          pendingPct = Math.min(80, Math.max(25, ((clientX - rect.left) / rect.width) * 100));
+          const rawPct = ((clientX - rect.left) / rect.width) * 100;
+          const clamped = Math.min(100, Math.max(0, rawPct));
+          pendingPct = clamped <= 4 ? 0 : clamped >= 96 ? 100 : clamped;
         } else if (dragMode === 'mobile') {
           if (rect.height <= 0) return;
           pendingPct = Math.min(82, Math.max(18, ((clientY - rect.top) / rect.height) * 100));
@@ -3869,12 +8057,61 @@
       }
 
       syncNavQuickJump();
+      loadRememberedPassage();
       populatePassageFilters();
       populateFrequencyFilter();
       populateParaphraseFilters();
       setupListeningAudioPlayer();
       loadingEl.classList.add('hidden');
       renderAll();
+
+      // Auto-sync progress from Node server / VPS across all devices
+      syncPullFromServer({ silent: true });
+
+      // Optional central Collocations / Synonyms / Breakdown dictionary
+      fetch('./data/vocab-extra.json')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((extra) => {
+          if (extra && typeof extra === 'object') {
+            state.vocabExtra = extra;
+            state.dirtyScreens.topics = true;
+            state.dirtyScreens.cambridge = true;
+            state.dirtyScreens.bookmarks = true;
+            if (state.activeScreen === 'topics') renderVocabGrid();
+            else if (state.activeScreen === 'cambridge' && state.selectedPassageId) renderPassageDetail();
+            else if (state.activeScreen === 'bookmarks' && state.reviewSubTab === 'vocab_srs') renderSrsVocabPanel();
+          }
+        })
+        .catch(() => {});
+
+      const syncPillBtn = document.getElementById('sync-status-pill');
+      if (syncPillBtn) {
+        syncPillBtn.addEventListener('click', async () => {
+          if (syncState.locked) {
+            const pin = window.prompt('Nhập mã đồng bộ (SYNC_PIN) của VPS:');
+            if (pin !== null) {
+              setSavedSyncPin(pin.trim());
+              await syncPullFromServer({ silent: false });
+              if (!syncState.locked) showToast('✓ Đã kết nối đồng bộ dữ liệu!');
+            }
+          } else {
+            await syncPushToServer();
+            showToast('☁️ Đã đồng bộ dữ liệu lên server!');
+          }
+        });
+      }
+
+      document.addEventListener('visibilitychange', () => {
+        if (
+          document.visibilityState === 'visible' &&
+          syncState.enabled &&
+          !syncState.locked &&
+          !syncState.timer &&
+          Date.now() - syncState.lastPullAt > 10000
+        ) {
+          syncPullFromServer({ silent: true });
+        }
+      });
 
       // Build normalized search index during idle time so first keystroke is instant
       if (typeof requestIdleCallback === 'function') {

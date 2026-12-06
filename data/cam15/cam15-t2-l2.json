@@ -721,7 +721,7 @@
       "word": "housing",
       "ipa": "/ˈhaʊ.zɪŋ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Society & Demographics"
@@ -955,7 +955,7 @@
       "word": "locally",
       "ipa": "/ˈləʊ.kəl.i/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Society & Demographics"
@@ -1099,7 +1099,7 @@
       "word": "retain",
       "ipa": "/rɪˈteɪn/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "History & Archaeology"
@@ -1331,7 +1331,7 @@
       "word": "boundary",
       "ipa": "/ˈbaʊn.dər.i/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "Environment & Nature"
@@ -1642,7 +1642,7 @@
       "word": "maze",
       "ipa": "/meɪz/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Travel, Leisure & Sports",
         "Urbanization & Architecture"
@@ -1791,7 +1791,7 @@
       "word": "double",
       "ipa": "/ˈdʌb.əl/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -2045,7 +2045,7 @@
       "word": "campaign",
       "ipa": "/kæmˈpeɪn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Law, Crime & Governance"
@@ -2173,6 +2173,324 @@
       ],
       "found_in": "question",
       "context": "Label the map below."
+    },
+    {
+      "word": "gate",
+      "ipa": "/ɡeɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "cổng",
+      "word_family": [
+        "gate (v.)",
+        "gated (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ap.You'll see the familiar outline of the park, with the river forming the northern boundary, and a gate in each of the other three walls.The statue of Diane Gosforth has been moved.It used to be close to the south gate, but it's now immediately to t…"
+    },
+    {
+      "word": "organized",
+      "ipa": "/ˈɔːɡənaɪzd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career"
+      ],
+      "meaning_vi": "ngăn nắp, có tổ chức, khoa học",
+      "word_family": [
+        "organize (v.)",
+        "organization (n.)",
+        "organizational (adj.)",
+        "organizationally (adv.)",
+        "organizer (n.)",
+        "disorganize (v.)",
+        "disorganization (n.)",
+        "disorganized (adj.)",
+        "unorganized (adj.)",
+        "reorganize (v.)",
+        "reorganization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…the park is in a densely populated residential area.Diane Gosforth was one of those people, and she organized petitions and demonstrations, which eventually made the council change its mind about the future of the land.Soon after this, the First Worl…"
+    },
+    {
+      "word": "path",
+      "ipa": "/pɑːθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "lối đi, đường mòn",
+      "word_family": [
+        "pathless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…t much more visible.There's a new area of wooden sculptures, which are on the river bank, where the path from the east gate makes a sharp bend.There are two areas that are particularly intended for children.The playground has been enlarged and improv…"
+    },
+    {
+      "word": "planned",
+      "ipa": "/plænd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "được quy hoạch, có kế hoạch",
+      "word_family": [
+        "plan (n.)",
+        "plan (v.)",
+        "planner (n.)",
+        "planning (n.)",
+        "unplanned (adj.)",
+        "replan (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…h, who played a key role in the history of the park.Once the council had become the legal owner, it planned to sell the land for housing.Many local people wanted it to remain a place that everyone could go to, to enjoy the fresh air and natural envir…"
+    },
+    {
+      "word": "pleased",
+      "ipa": "/pliːzd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hài lòng, vui mừng",
+      "word_family": [
+        "please (v.)",
+        "pleasing (adj.)",
+        "pleasingly (adv.)",
+        "displease (v.)",
+        "displeased (adj.)",
+        "displeasing (adj.)",
+        "pleasant (adj.)",
+        "unpleasant (adj.)",
+        "pleasantly (adv.)",
+        "pleasure (n.)",
+        "displeasure (n.)",
+        "pleasurable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I'm very pleased to welcome this evening's guest speaker, Mark Logan, who's going to tell us about the recent transformation of Minster Park.Over to you, Mark."
+    },
+    {
+      "word": "public",
+      "ipa": "/ˈpʌb.lɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "công chúng, người dân",
+      "word_family": [
+        "public (adj.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicity (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…ouncil for most of that time.What perhaps isn't so well known is the origin of the park.Unlike many public parks that started in private ownership, as the garden of a large house for instance, Minster was some waste land, which people living nearby s…"
+    },
+    {
+      "word": "separated",
+      "ipa": "/ˈsepəreɪtɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "bị lạc nhau, bị tách rời",
+      "word_family": [
+        "separate (adj./v.)",
+        "separately (adv.)",
+        "separateness (n.)",
+        "separation (n.)",
+        "separable (adj.)",
+        "inseparable (adj.)",
+        "inseparably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…the path that leads from the pond to the river.Then there's a new maze, a circular series of paths separated by low hedges.That's near the west gate.You go north from there towards the river.And then turn left to reach it.There have been tennis cour…"
+    },
+    {
+      "word": "speaker",
+      "ipa": "/ˈspiː.kər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "người nói, diễn giả",
+      "word_family": [
+        "speak (v.)",
+        "speakable (adj.)",
+        "unspeakable (adj.)",
+        "unspeakably (adv.)",
+        "speech (n.)",
+        "speechless (adj.)",
+        "speechlessly (adv.)",
+        "speechlessness (n.)",
+        "spoken (adj.)",
+        "unspoken (adj.)",
+        "outspoken (adj.)",
+        "outspokenly (adv.)",
+        "outspokenness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I'm very pleased to welcome this evening's guest speaker, Mark Logan, who's going to tell us about the recent transformation of Minster Park.Over to you, Mark."
+    },
+    {
+      "word": "drawn",
+      "ipa": "/drɔːn/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "bị thu hút, bị lôi cuốn",
+      "word_family": [
+        "draw (n.)",
+        "draw (v.)",
+        "drawing (n.)",
+        "drawer (n.)",
+        "undrawn (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…t had been before 1914 and continued almost unchanged until recently.Plans for transforming it were drawn up at various times, most recently in 2013, though they were revised in 2015 before any work had started.The changes finally got going in 2016 a…"
+    },
+    {
+      "word": "intended",
+      "ipa": "/ɪnˈten.dɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "dự định, dự kiến",
+      "word_family": [
+        "intend (v.)",
+        "unintended (adj.)",
+        "intention (n.)",
+        "intentional (adj.)",
+        "unintentional (adj.)",
+        "intentionally (adv.)",
+        "unintentionally (adv.)",
+        "intentionality (n.)",
+        "intent (n.)",
+        "intent (adj.)",
+        "intently (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…ank, where the path from the east gate makes a sharp bend.There are two areas that are particularly intended for children.The playground has been enlarged and improved, and that's between the river and the path that leads from the pond to the river.T…"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "both",
+      "context": "…ome of the changes that have been made, and some things that have been retained.If you look at this map.You'll see the familiar outline of the park, with the river forming the northern boundary, and a gate in each of the other three walls.The statue…"
+    },
+    {
+      "word": "planting",
+      "ipa": "/ˈplɑːn.tɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "việc trồng cây, thảm cây trồng",
+      "word_family": [
+        "plant (n.)",
+        "plant (v.)",
+        "plantation (n.)",
+        "planter (n.)",
+        "replant (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…rden of a large house for instance, Minster was some waste land, which people living nearby started planting with flowers in 1892.It was unclear who actually owned the land.And this wasn't settled until 20 years later, when the council took possessio…"
+    },
+    {
+      "word": "revised",
+      "ipa": "/rɪˈvaɪzd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "được hiệu đính, chỉnh sửa lại",
+      "word_family": [
+        "revise (v.)",
+        "revision (n.)",
+        "unrevised (adj.)",
+        "reviser (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…y.Plans for transforming it were drawn up at various times, most recently in 2013, though they were revised in 2015 before any work had started.The changes finally got going in 2016 and were finished on schedule last year."
+    },
+    {
+      "word": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thực thi, sử dụng (quyền lợi, quyền lực)",
+      "word_family": [
+        "exercise (n.)",
+        "exercisable (adj.)",
+        "exerciser (n.)",
+        "unexercised (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…with vegetables,which were sold locally, at one stage, the army considered taking it over for troop exercises, and got as far as contacting the city council, then decided the park was too small to be of use.There were occasional public meetings durin…"
     }
   ],
   "phrasal_verbs": [
@@ -2198,7 +2516,7 @@
     },
     {
       "phrase": "dig up",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Environment & Nature"
@@ -2231,7 +2549,7 @@
     },
     {
       "phrase": "draw up",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "Work & Career"
@@ -2341,5 +2659,332 @@
         "Health & Medicine"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam15/cam15-t2-l2.mp3",
+  "audio_duration": 423.14,
+  "audio_sync": [
+    [
+      0,
+      10,
+      17,
+      0,
+      0.88
+    ],
+    [
+      0,
+      17,
+      85,
+      2.43,
+      7.13
+    ],
+    [
+      0,
+      85,
+      141,
+      8.75,
+      12.89
+    ],
+    [
+      0,
+      141,
+      192,
+      43.33,
+      47.71
+    ],
+    [
+      1,
+      6,
+      147,
+      50.92,
+      59.82
+    ],
+    [
+      1,
+      147,
+      165,
+      60.6,
+      61.6
+    ],
+    [
+      2,
+      5,
+      15,
+      61.6,
+      62.8
+    ],
+    [
+      2,
+      15,
+      62,
+      63.86,
+      66.78
+    ],
+    [
+      2,
+      62,
+      193,
+      67.62,
+      75.7
+    ],
+    [
+      2,
+      193,
+      252,
+      76.67,
+      81.09
+    ],
+    [
+      2,
+      252,
+      451,
+      82.66,
+      99.08
+    ],
+    [
+      2,
+      451,
+      494,
+      100.41,
+      103.01
+    ],
+    [
+      2,
+      494,
+      579,
+      103.77,
+      109.67
+    ],
+    [
+      2,
+      579,
+      637,
+      110.72,
+      114.18
+    ],
+    [
+      2,
+      637,
+      710,
+      114.98,
+      120.48
+    ],
+    [
+      2,
+      710,
+      795,
+      121.56,
+      126.68
+    ],
+    [
+      2,
+      795,
+      915,
+      128.03,
+      135.75
+    ],
+    [
+      2,
+      915,
+      977,
+      136.77,
+      141.07
+    ],
+    [
+      2,
+      977,
+      1144,
+      141.64,
+      154.94
+    ],
+    [
+      2,
+      1144,
+      1451,
+      156.64,
+      181.87
+    ],
+    [
+      2,
+      1451,
+      1548,
+      183.14,
+      189.5
+    ],
+    [
+      2,
+      1548,
+      1678,
+      190.84,
+      201.94
+    ],
+    [
+      2,
+      1678,
+      1820,
+      203.51,
+      215.53
+    ],
+    [
+      2,
+      1820,
+      1898,
+      216.92,
+      223.72
+    ],
+    [
+      3,
+      10,
+      97,
+      226.9,
+      232.84
+    ],
+    [
+      3,
+      97,
+      138,
+      263.29,
+      267.41
+    ],
+    [
+      4,
+      5,
+      112,
+      270.8,
+      277.62
+    ],
+    [
+      4,
+      112,
+      136,
+      278.54,
+      280.12
+    ],
+    [
+      4,
+      136,
+      271,
+      280.64,
+      290.42
+    ],
+    [
+      4,
+      271,
+      315,
+      290.42,
+      294.67
+    ],
+    [
+      4,
+      315,
+      477,
+      295.78,
+      306.68
+    ],
+    [
+      4,
+      477,
+      600,
+      308.73,
+      316.53
+    ],
+    [
+      4,
+      600,
+      664,
+      318.26,
+      321.76
+    ],
+    [
+      4,
+      664,
+      791,
+      321.76,
+      331.1
+    ],
+    [
+      4,
+      791,
+      867,
+      333.33,
+      339.53
+    ],
+    [
+      4,
+      867,
+      893,
+      340.11,
+      342.13
+    ],
+    [
+      4,
+      893,
+      935,
+      342.97,
+      345.33
+    ],
+    [
+      4,
+      935,
+      966,
+      345.33,
+      348.11
+    ],
+    [
+      4,
+      966,
+      1068,
+      349.72,
+      356.64
+    ],
+    [
+      4,
+      1068,
+      1119,
+      357.85,
+      360.31
+    ],
+    [
+      4,
+      1119,
+      1167,
+      360.63,
+      364.84
+    ],
+    [
+      4,
+      1168,
+      1227,
+      364.84,
+      368.52
+    ],
+    [
+      4,
+      1227,
+      1298,
+      369.32,
+      373.7
+    ],
+    [
+      4,
+      1298,
+      1409,
+      375.19,
+      382.49
+    ],
+    [
+      5,
+      10,
+      36,
+      385.56,
+      387.72
+    ],
+    [
+      5,
+      36,
+      92,
+      389.28,
+      393.26
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-14</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Minster</span><span> </span><span>Park</span></span></div><div><div><div><span><span>11</span></span><span><span>The</span><span> </span><span>park</span><span> </span><span>was</span><span> </span><span>originally</span><span> </span><span>established</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>as</span><span> </span><span>an</span><span> </span><span>amenity</span><span> </span><span>provided</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>city</span><span> </span><span>council</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>as</span><span> </span><span>land</span><span> </span><span>belonging</span><span> </span><span>to</span><span> </span><span>a</span><span> </span><span>private</span><span> </span><span>house</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>as</span><span> </span><span>a</span><span> </span><span>shared</span><span> </span><span>area</span><span> </span><span>set</span><span> </span><span>up</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>local</span><span> </span><span>community</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>Why</span><span> </span><span>is</span><span> </span><span>there</span><span> </span><span>a</span><span> </span><span>statue</span><span> </span><span>of</span><span> </span><span>Diane</span><span> </span><span>Gosforth</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>park</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>She</span><span> </span><span>was</span><span> </span><span>a</span><span> </span><span>resident</span><span> </span><span>who</span><span> </span><span>helped</span><span> </span><span>to</span><span> </span><span>lead</span><span> </span><span>a</span><span> </span><span>campaign</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>She</span><span> </span><span>was</span><span> </span><span>a</span><span> </span><span>council</span><span> </span><span>member</span><span> </span><span>responsible</span><span> </span><span>for</span><span> </span><span>giving</span><span> </span><span>the</span><span> </span><span>public</span><span> </span><span>access</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>She</span><span> </span><span>was</span><span> </span><span>a</span><span> </span><span>senior</span><span> </span><span>worker</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>park</span><span> </span><span>for</span><span> </span><span>many</span><span> </span><span>years</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>During</span><span> </span><span>the</span><span> </span><span>First</span><span> </span><span>World</span><span> </span><span>War</span><span>, </span><span>the</span><span> </span><span>park</span><span> </span><span>was</span><span> </span><span>mainly</span><span> </span><span>used</span><span> </span><span>for</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>exercises</span><span> </span><span>by</span><span> </span><span>troops</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>growing</span><span> </span><span>vegetables</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>public</span><span> </span><span>meetings</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>14</span></span><span><span>When</span><span> </span><span>did</span><span> </span><span>the</span><span> </span><span>physical</span><span> </span><span>transformation</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>park</span><span> </span><span>begin</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>2013</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>2015</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>2016</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 15-20</strong></div><div><div><p>Label the map below.</p><p>Choose the correct letter, <strong>A-I</strong>, next to Questions 15-20.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam15-t2-l2-qimg-1.jpg\"></div><div><div><span><span>15</span></span><span><span>statue</span><span> </span><span>of</span><span> </span><span>Diane</span><span> </span><span>Gosforth</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>wooden</span><span> </span><span>sculptures</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>playground</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>maze</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>tennis</span><span> </span><span>courts</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>fitness</span><span> </span><span>area</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

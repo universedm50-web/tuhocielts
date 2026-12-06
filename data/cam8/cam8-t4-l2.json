@@ -180,7 +180,7 @@
       "word": "suburb",
       "ipa": "/ˈsʌbɜːb/",
       "pos": "n.",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -289,7 +289,7 @@
       "word": "concern",
       "ipa": "/kənˈsɜːn/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -309,7 +309,7 @@
       "word": "concerned",
       "ipa": "/kənˈsɜːnd/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -445,7 +445,7 @@
       "word": "rate",
       "ipa": "/reɪt/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Law, Crime & Governance"
@@ -468,7 +468,7 @@
       "word": "bear",
       "ipa": "/beə(r)/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy"
       ],
@@ -1096,7 +1096,7 @@
       "word": "install",
       "ipa": "/ɪnˈstɔːl/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Technology & Innovation"
@@ -1285,7 +1285,7 @@
       "word": "extend",
       "ipa": "/ɪkˈstend/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Transport & Infrastructure"
@@ -1424,6 +1424,220 @@
       ],
       "found_in": "question",
       "context": "coloured road surface"
+    },
+    {
+      "word": "artist",
+      "ipa": "/ˈɑːtɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nghệ sĩ",
+      "word_family": [
+        "art (n.)",
+        "artistic (adj.)",
+        "artistically (adv.)",
+        "artistry (n.)",
+        "arty (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "We're going to get school children in the area to research a local story, the life of a local sports hero perhaps, and an artist will incorporate that story into paintings on the wall of a building on the other side of Hill Street from the supermarket."
+    },
+    {
+      "word": "clearly",
+      "ipa": "/ˈklɪəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "rõ ràng",
+      "word_family": [
+        "clear (adj.)",
+        "clear (v.)",
+        "clear (adv.)",
+        "clearness (n.)",
+        "clearance (n.)",
+        "clearing (n.)",
+        "clarify (v.)",
+        "clarification (n.)",
+        "clarity (n.)",
+        "unclear (adj.)",
+        "unclearly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "This should mark it more clearly, and act as a signal for traffic to slow down."
+    },
+    {
+      "word": "extra",
+      "ipa": "/ˈek.strə/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm, phụ trội",
+      "word_family": [
+        "extra (n.)",
+        "extra (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "This is wonderful news, as the council now has some extra funds for us to put into other things like tree planting and artwork."
+    },
+    {
+      "word": "increasing",
+      "ipa": "/ɪnˈkriː.sɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Science & Space",
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "ngày càng tăng",
+      "word_family": [
+        "increase (v.)",
+        "increase (n.)",
+        "increased (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "People we've heard from are mainly worried about traffic in the area, and in particular the increasing speed of cars near schools."
+    },
+    {
+      "word": "mainly",
+      "ipa": "/ˈmeɪn.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "chủ yếu",
+      "word_family": [
+        "main (adj.)",
+        "main (n.)"
+      ],
+      "found_in": "both",
+      "context": "People we've heard from are mainly worried about traffic in the area, and in particular the increasing speed of cars near schools."
+    },
+    {
+      "word": "rat",
+      "ipa": "/ræt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "con chuột (chuột cống/chuột đồng lớn)",
+      "word_family": [
+        "rat (v.)",
+        "ratty (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But will that mean an increase in rates for the local businesses in that area?"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "both",
+      "context": "We've also put together a map, which we sent out to all the residents in the area, and on the map we've marked the proposed changes."
+    },
+    {
+      "word": "planting",
+      "ipa": "/ˈplɑːn.tɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "việc trồng cây, thảm cây trồng",
+      "word_family": [
+        "plant (n.)",
+        "plant (v.)",
+        "plantation (n.)",
+        "planter (n.)",
+        "replant (v.)"
+      ],
+      "found_in": "passage",
+      "context": "This is wonderful news, as the council now has some extra funds for us to put into other things like tree planting and artwork."
+    },
+    {
+      "word": "marked",
+      "ipa": "/mɑːkt/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Business & Economy",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "rõ rệt, đáng kể",
+      "word_family": [
+        "mark (n.)",
+        "mark (v.)",
+        "unmarked (adj.)",
+        "markedly (adv.)",
+        "marker (n.)",
+        "marking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We've also put together a map, which we sent out to all the residents in the area, and on the map we've marked the proposed changes."
+    },
+    {
+      "word": "spoke",
+      "ipa": "/spəʊk/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "nan hoa (bánh xe)",
+      "word_family": [
+        "spoked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "These are very old, and a lot of people we spoke to asked if something could be done about them."
     }
   ],
   "phrasal_verbs": [
@@ -1472,7 +1686,7 @@
     },
     {
       "phrase": "put together",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Urbanization & Architecture"
@@ -1621,5 +1835,297 @@
         "Travel, Leisure & Sports"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam8/cam8-t4-l2.mp3",
+  "audio_duration": 331.8,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      0.08,
+      1.4
+    ],
+    [
+      0,
+      22,
+      124,
+      2.72,
+      9.48
+    ],
+    [
+      0,
+      125,
+      181,
+      11.18,
+      15.34
+    ],
+    [
+      0,
+      182,
+      234,
+      40.72,
+      45.36
+    ],
+    [
+      1,
+      7,
+      58,
+      48.96,
+      52.44
+    ],
+    [
+      1,
+      59,
+      128,
+      53.59,
+      58.95
+    ],
+    [
+      1,
+      129,
+      211,
+      58.95,
+      63.01
+    ],
+    [
+      1,
+      212,
+      256,
+      63.57,
+      65.25
+    ],
+    [
+      2,
+      8,
+      27,
+      65.39,
+      65.97
+    ],
+    [
+      3,
+      7,
+      101,
+      66.79,
+      72.21
+    ],
+    [
+      4,
+      8,
+      89,
+      72.71,
+      76.81
+    ],
+    [
+      4,
+      90,
+      220,
+      77.47,
+      84.99
+    ],
+    [
+      4,
+      221,
+      330,
+      85.88,
+      90.74
+    ],
+    [
+      4,
+      331,
+      375,
+      91.46,
+      94
+    ],
+    [
+      4,
+      376,
+      428,
+      95.15,
+      98.01
+    ],
+    [
+      4,
+      429,
+      525,
+      98.57,
+      103.35
+    ],
+    [
+      4,
+      526,
+      645,
+      104.11,
+      111.89
+    ],
+    [
+      4,
+      646,
+      724,
+      112.92,
+      116.88
+    ],
+    [
+      5,
+      7,
+      32,
+      116.88,
+      118.6
+    ],
+    [
+      5,
+      33,
+      111,
+      119.56,
+      123.56
+    ],
+    [
+      6,
+      8,
+      123,
+      124.24,
+      129.84
+    ],
+    [
+      6,
+      124,
+      251,
+      130.79,
+      137.91
+    ],
+    [
+      7,
+      11,
+      103,
+      141.84,
+      147.86
+    ],
+    [
+      7,
+      104,
+      145,
+      183.11,
+      187.21
+    ],
+    [
+      8,
+      8,
+      140,
+      191.7,
+      198.18
+    ],
+    [
+      8,
+      141,
+      259,
+      199.17,
+      205.69
+    ],
+    [
+      8,
+      260,
+      376,
+      206.86,
+      212.64
+    ],
+    [
+      8,
+      377,
+      447,
+      213.78,
+      217.2
+    ],
+    [
+      8,
+      448,
+      622,
+      218.31,
+      227.61
+    ],
+    [
+      8,
+      623,
+      702,
+      228.6,
+      232.44
+    ],
+    [
+      8,
+      703,
+      800,
+      234.02,
+      238.54
+    ],
+    [
+      8,
+      801,
+      926,
+      239.26,
+      246.7
+    ],
+    [
+      8,
+      927,
+      1087,
+      247.44,
+      255.8
+    ],
+    [
+      8,
+      1088,
+      1195,
+      256.95,
+      262.53
+    ],
+    [
+      8,
+      1196,
+      1448,
+      263.23,
+      276.59
+    ],
+    [
+      8,
+      1449,
+      1607,
+      277.71,
+      285.89
+    ],
+    [
+      9,
+      7,
+      17,
+      286.55,
+      286.91
+    ],
+    [
+      9,
+      18,
+      49,
+      287.89,
+      289.97
+    ],
+    [
+      10,
+      8,
+      36,
+      289.97,
+      295.8
+    ],
+    [
+      11,
+      11,
+      40,
+      295.8,
+      298.02
+    ],
+    [
+      11,
+      41,
+      90,
+      299.21,
+      301.77
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-13</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Improvements</span><span> </span><span>to</span><span> </span><span>Red</span><span> </span><span>Hill</span><span> </span><span>Suburb</span></span></div><div><div><div><span><span>11</span></span><span><span>Community</span><span> </span><span>groups</span><span> </span><span>are</span><span> </span><span>mainly</span><span> </span><span>concerned</span><span> </span><span>about</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>pedestrian</span><span> </span><span>safety</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>traffic</span><span> </span><span>jams</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>increased</span><span> </span><span>pollution</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>It</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>decided</span><span> </span><span>that</span><span> </span><span>the</span><span> </span><span>overhead</span><span> </span><span>power</span><span> </span><span>lines</span><span> </span><span>will</span><span> </span><span>be</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>extended</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>buried</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>repaired</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>The</span><span> </span><span>expenses</span><span> </span><span>related</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>power</span><span> </span><span>lines</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>paid</span><span> </span><span>for</span><span> </span><span>by</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>council</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>power</span><span> </span><span>company</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>local</span><span> </span><span>businesses</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 14-20</strong></div><div><div><p>Label the map below.</p><p>Choose the correct letter, <strong>A-H</strong>, next to Questions 14-20.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam8-t4-l2-qimg-1.jpg\"></div><div><div><span><span>14</span></span><span><span>trees</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><span>15</span></span><span><span>wider</span><span> </span><span>footpaths</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>coloured</span><span> </span><span>road</span><span> </span><span>surface</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>new</span><span> </span><span>sign</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>traffic</span><span> </span><span>lights</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>artwork</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>children</span><span>'</span><span>s</span><span> </span><span>playground</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

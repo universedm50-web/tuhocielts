@@ -380,7 +380,7 @@
       "word": "insight",
       "ipa": "/ˈɪn.saɪt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology",
         "Education & Learning"
@@ -578,7 +578,7 @@
       "word": "humanity",
       "ipa": "/hjuːˈmæn.ə.ti/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics",
         "History & Archaeology"
@@ -653,7 +653,7 @@
       "word": "focus",
       "ipa": "/ˈfəʊ.kəs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Education & Learning"
@@ -712,7 +712,7 @@
       "word": "elderly",
       "ipa": "/ˈel.dəl.i/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Health & Medicine"
@@ -749,7 +749,7 @@
       "word": "arthritis",
       "ipa": "/ɑːˈθraɪ.tɪs/",
       "pos": "n",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Health & Medicine"
       ],
@@ -949,7 +949,7 @@
       "word": "basically",
       "ipa": "/ˈbeɪ.sɪ.kəl.i/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -987,7 +987,7 @@
       "word": "fire",
       "ipa": "/faɪər/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "C1",
       "topics": [
         "Culture, Art & Language",
         "Technology & Innovation"
@@ -1231,7 +1231,7 @@
       "word": "bear",
       "ipa": "/beər/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Media & Communication"
       ],
@@ -1364,7 +1364,7 @@
       "word": "shape",
       "ipa": "/ʃeɪp/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -1834,7 +1834,7 @@
       "word": "nature",
       "ipa": "/ˈneɪ.tʃər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -2115,6 +2115,344 @@
       ],
       "found_in": "question",
       "context": "Some are available for use by participants."
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…y, it's also good exercise for hands and wrists.And helps with arthritis, and of course, it's a fun activity for children, because it's so messy.Here at Edelman Pottery we show you some of the basic pottery techniques, so that you can use these to cr…"
+    },
+    {
+      "word": "apart",
+      "ipa": "/əˈpɑːt/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Media & Communication"
+      ],
+      "meaning_vi": "ngoài ra, tách biệt (apart from: ngoại trừ)",
+      "word_family": [
+        "apart (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ssible, but domestic ovens don't really get hot enough, and eventually the clay will crack and fall apart.Some people fire pottery in a fire pit outside, but bear in mind that can be dangerous.You also need to know about safety procedures for kilns.A…"
+    },
+    {
+      "word": "cloth",
+      "ipa": "/klɒθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "vải vóc",
+      "word_family": [
+        "clothe (v.)",
+        "clothed (adj.)",
+        "clothes (n.)",
+        "clothing (n.)",
+        "unclothed (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…mewhere safe.If you have long hair, do tie it back now.We'll provide aprons later, but I trust your clothes are old but comfortable.Not your favorite T-shirt or jeans."
+    },
+    {
+      "word": "comfortable",
+      "ipa": "/ˈkʌm.fə.tə.bəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "thoải mái, dễ chịu",
+      "word_family": [
+        "comfort (n.)",
+        "comfort (v.)",
+        "comfortably (adv.)",
+        "comforting (adj.)",
+        "comfortingly (adv.)",
+        "discomfort (n.)",
+        "discomfort (v.)",
+        "uncomfortable (adj.)",
+        "uncomfortably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…have long hair, do tie it back now.We'll provide aprons later, but I trust your clothes are old but comfortable.Not your favorite T-shirt or jeans."
+    },
+    {
+      "word": "concerned",
+      "ipa": "/kənˈsɜːnd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Work & Career",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "quan tâm, lo ngại",
+      "word_family": [
+        "concern (n./v.)",
+        "concernedly (adv.)",
+        "unconcerned (adj.)",
+        "concerning (adj.)",
+        "concerning (prep.)"
+      ],
+      "found_in": "passage",
+      "context": "…years after their death.Of course, you will all have your own reasons for coming here.As far as I'm concerned, what I love most is the concentration you need to make a good pot.That focus takes you away from the stresses of everyday life.If you're el…"
+    },
+    {
+      "word": "degree",
+      "ipa": "/dɪˈɡriː/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "mức độ",
+      "word_family": [
+        "degreed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…n temperature control.Basically, a kiln removes the water from clay.At temperatures of around 1,000 degrees Celsius.This allows anything you've made to set permanently in shape.It's a pretty ugly, heavy object that's hard to keep in a house or flat,…"
+    },
+    {
+      "word": "depend",
+      "ipa": "/dɪˈpend/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Work & Career",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "phụ thuộc vào",
+      "word_family": [
+        "dependable (adj.)",
+        "dependably (adv.)",
+        "dependability (n.)",
+        "dependence (n.)",
+        "dependency (n.)",
+        "dependent (adj.)",
+        "dependent (n.)",
+        "dependant (n.)",
+        "independence (n.)",
+        "independent (adj.)",
+        "independent (n.)",
+        "independently (adv.)",
+        "interdependence (n.)",
+        "interdependent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…tiple items to be produced in a day.Lastly, there are a number of different tools that potters use, depending on what they want to make.When you start, your hands can make all kinds of shapes and curves without relying on a sculpting tool.However, th…"
+    },
+    {
+      "word": "gift",
+      "ipa": "/ɡɪft/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "món quà, quà tặng",
+      "word_family": [
+        "gift (v.)",
+        "gifted (adj.)",
+        "giftedness (n.)",
+        "ungifted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…you some of the basic pottery techniques, so that you can use these to create whatever you wish, a gift for a friend perhaps, like nearly everyone who comes here.I'm sure this is the first time you will have tried the art, so we'll keep things simpl…"
+    },
+    {
+      "word": "pot",
+      "ipa": "/pɒt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "chậu (trồng cây)",
+      "word_family": [
+        "pot (v.)",
+        "potted (adj.)",
+        "potter (n.)",
+        "pottery (n.)",
+        "potting (n.)"
+      ],
+      "found_in": "both",
+      "context": "Part 2.You will hear a potter, Heather McCallum speaking to a group of people who are visiting a pottery, a place where people make pots and other objects from clay.First, you have some time to look at questions 11 to 16.Now listen carefully and answer questions 11 to 16."
+    },
+    {
+      "word": "rely",
+      "ipa": "/rɪˈlaɪ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Work & Career",
+        "Science & Space",
+        "Society & Demographics",
+        "Business & Economy",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Media & Communication",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "dựa vào, phụ thuộc vào",
+      "word_family": [
+        "reliable (adj.)",
+        "reliably (adv.)",
+        "reliability (n.)",
+        "unreliable (adj.)",
+        "unreliably (adv.)",
+        "unreliability (n.)",
+        "reliance (n.)",
+        "reliant (adj.)",
+        "self-reliance (n.)",
+        "self-reliant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…n what they want to make.When you start, your hands can make all kinds of shapes and curves without relying on a sculpting tool.However, there are some basic tools that you will need to handle the clay on the wheel.Some look very strange and have eve…"
+    },
+    {
+      "word": "spending",
+      "ipa": "/ˈspendɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "chi tiêu, mức chi tiêu",
+      "word_family": [
+        "spend (v.)",
+        "spend (n.)",
+        "spender (n.)",
+        "overspend (v.)",
+        "overspending (n.)",
+        "underspend (v.)",
+        "underspending (n.)",
+        "unspent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…em all now, I'll just name a few tools as we go along.We can provide these.And I wouldn't recommend spending money on them yet.So, let's try making a pot of your own...If you sit down..."
+    },
+    {
+      "word": "ugly",
+      "ipa": "/ˈʌɡ.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "xấu xí",
+      "word_family": [
+        "ugliness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…nd 1,000 degrees Celsius.This allows anything you've made to set permanently in shape.It's a pretty ugly, heavy object that's hard to keep in a house or flat, so most people don't have one.You may think, 'can't I use my oven?'Well, that's possible, b…"
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…ght say something about humanity many years after their death.Of course, you will all have your own reasons for coming here.As far as I'm concerned, what I love most is the concentration you need to make a good pot.That focus takes you away from the…"
+    },
+    {
+      "word": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thực thi, sử dụng (quyền lợi, quyền lực)",
+      "word_family": [
+        "exercise (n.)",
+        "exercisable (adj.)",
+        "exerciser (n.)",
+        "unexercised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…pot.That focus takes you away from the stresses of everyday life.If you're elderly, it's also good exercise for hands and wrists.And helps with arthritis, and of course, it's a fun activity for children, because it's so messy.Here at Edelman Pottery…"
     }
   ],
   "phrasal_verbs": [
@@ -2215,7 +2553,7 @@
     },
     {
       "phrase": "rely on",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Technology & Innovation"
@@ -2359,5 +2697,472 @@
         "Culture, Art & Language"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam20/cam20-t1-l2.mp3",
+  "audio_duration": 511.58,
+  "audio_sync": [
+    [
+      0,
+      10,
+      17,
+      0,
+      1.04
+    ],
+    [
+      0,
+      17,
+      175,
+      2.74,
+      13.06
+    ],
+    [
+      0,
+      175,
+      231,
+      14.34,
+      19
+    ],
+    [
+      0,
+      231,
+      282,
+      64.61,
+      69.21
+    ],
+    [
+      1,
+      17,
+      36,
+      72.67,
+      74.31
+    ],
+    [
+      1,
+      36,
+      124,
+      75.25,
+      81.43
+    ],
+    [
+      1,
+      124,
+      208,
+      82.48,
+      87.94
+    ],
+    [
+      1,
+      208,
+      290,
+      88.7,
+      94.16
+    ],
+    [
+      1,
+      290,
+      441,
+      95.08,
+      107.56
+    ],
+    [
+      1,
+      441,
+      530,
+      108.52,
+      115.14
+    ],
+    [
+      1,
+      530,
+      637,
+      115.14,
+      123.92
+    ],
+    [
+      1,
+      637,
+      744,
+      125.4,
+      133.96
+    ],
+    [
+      1,
+      744,
+      788,
+      134.83,
+      137.71
+    ],
+    [
+      1,
+      788,
+      934,
+      137.71,
+      150.07
+    ],
+    [
+      1,
+      934,
+      990,
+      150.88,
+      155.61
+    ],
+    [
+      1,
+      990,
+      1114,
+      157.21,
+      166.67
+    ],
+    [
+      1,
+      1114,
+      1186,
+      167.07,
+      172.83
+    ],
+    [
+      1,
+      1186,
+      1294,
+      173.33,
+      182.01
+    ],
+    [
+      1,
+      1294,
+      1356,
+      183.26,
+      187.48
+    ],
+    [
+      1,
+      1356,
+      1447,
+      188.1,
+      194.92
+    ],
+    [
+      1,
+      1447,
+      1508,
+      195.94,
+      200.64
+    ],
+    [
+      1,
+      1508,
+      1572,
+      201.34,
+      206.28
+    ],
+    [
+      1,
+      1572,
+      1669,
+      206.28,
+      213.66
+    ],
+    [
+      1,
+      1669,
+      1863,
+      214.73,
+      229.19
+    ],
+    [
+      1,
+      1863,
+      1958,
+      229.57,
+      235.43
+    ],
+    [
+      1,
+      1958,
+      2030,
+      236.99,
+      241.81
+    ],
+    [
+      1,
+      2030,
+      2103,
+      242.53,
+      248.77
+    ],
+    [
+      1,
+      2103,
+      2131,
+      248.77,
+      251.03
+    ],
+    [
+      1,
+      2131,
+      2173,
+      251.93,
+      255.81
+    ],
+    [
+      1,
+      2173,
+      2250,
+      256.49,
+      262.01
+    ],
+    [
+      1,
+      2250,
+      2285,
+      262.61,
+      264.89
+    ],
+    [
+      2,
+      10,
+      97,
+      268.57,
+      275.23
+    ],
+    [
+      2,
+      97,
+      138,
+      295.54,
+      299.52
+    ],
+    [
+      3,
+      17,
+      46,
+      303.09,
+      305.29
+    ],
+    [
+      3,
+      46,
+      65,
+      305.93,
+      306.87
+    ],
+    [
+      3,
+      65,
+      88,
+      307.39,
+      309.11
+    ],
+    [
+      3,
+      88,
+      146,
+      309.71,
+      313.59
+    ],
+    [
+      3,
+      146,
+      232,
+      314.27,
+      321.49
+    ],
+    [
+      3,
+      232,
+      250,
+      323.18,
+      325.28
+    ],
+    [
+      3,
+      250,
+      309,
+      325.88,
+      330.1
+    ],
+    [
+      3,
+      309,
+      362,
+      330.86,
+      334.4
+    ],
+    [
+      3,
+      362,
+      446,
+      334.78,
+      340.72
+    ],
+    [
+      3,
+      446,
+      492,
+      341.42,
+      345.1
+    ],
+    [
+      3,
+      492,
+      540,
+      345.1,
+      349.58
+    ],
+    [
+      3,
+      540,
+      601,
+      350.44,
+      355.18
+    ],
+    [
+      3,
+      601,
+      704,
+      356.18,
+      363.86
+    ],
+    [
+      3,
+      704,
+      740,
+      364.7,
+      368.1
+    ],
+    [
+      3,
+      740,
+      862,
+      368.94,
+      378.26
+    ],
+    [
+      3,
+      862,
+      949,
+      379.35,
+      387.67
+    ],
+    [
+      3,
+      949,
+      1005,
+      388.74,
+      392.54
+    ],
+    [
+      3,
+      1005,
+      1050,
+      392.54,
+      395.98
+    ],
+    [
+      3,
+      1050,
+      1086,
+      397.91,
+      400.89
+    ],
+    [
+      3,
+      1086,
+      1185,
+      401.93,
+      410.55
+    ],
+    [
+      3,
+      1185,
+      1284,
+      411.78,
+      419.98
+    ],
+    [
+      3,
+      1284,
+      1384,
+      421.19,
+      428.23
+    ],
+    [
+      3,
+      1384,
+      1487,
+      429.09,
+      436.31
+    ],
+    [
+      3,
+      1487,
+      1574,
+      437.13,
+      443.39
+    ],
+    [
+      3,
+      1574,
+      1623,
+      444.34,
+      448.76
+    ],
+    [
+      3,
+      1623,
+      1658,
+      448.76,
+      451.26
+    ],
+    [
+      3,
+      1658,
+      1737,
+      452.19,
+      458.01
+    ],
+    [
+      3,
+      1737,
+      1758,
+      458.61,
+      460.13
+    ],
+    [
+      3,
+      1758,
+      1810,
+      460.47,
+      463.57
+    ],
+    [
+      3,
+      1810,
+      1851,
+      464.96,
+      468.14
+    ],
+    [
+      3,
+      1851,
+      1869,
+      468.14,
+      473.54
+    ],
+    [
+      4,
+      10,
+      36,
+      473.54,
+      475.76
+    ],
+    [
+      4,
+      36,
+      94,
+      476.54,
+      481.08
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-16</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>11</span></span><span><span>Heather</span><span> </span><span>says</span><span> </span><span>pottery</span><span> </span><span>differs</span><span> </span><span>from</span><span> </span><span>other</span><span> </span><span>art</span><span> </span><span>forms</span><span> </span><span>because</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>it</span><span> </span><span>lasts</span><span> </span><span>longer</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>ground</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>it</span><span> </span><span>is</span><span> </span><span>practised</span><span> </span><span>by</span><span> </span><span>more</span><span> </span><span>people</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>it</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>repaired</span><span> </span><span>more</span><span> </span><span>easily</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>Archaeologists</span><span> </span><span>sometimes</span><span> </span><span>identify</span><span> </span><span>the</span><span> </span><span>use</span><span> </span><span>of</span><span> </span><span>ancient</span><span> </span><span>pottery</span><span> </span><span>from</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>clay</span><span> </span><span>it</span><span> </span><span>was</span><span> </span><span>made</span><span> </span><span>with</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>marks</span><span> </span><span>that</span><span> </span><span>are</span><span> </span><span>on</span><span> </span><span>it</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>the</span><span> </span><span>basic</span><span> </span><span>shape</span><span> </span><span>of</span><span> </span><span>it</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>Some</span><span> </span><span>people</span><span> </span><span>join</span><span> </span><span>Heather</span><span>'</span><span>s</span><span> </span><span>pottery</span><span> </span><span>class</span><span> </span><span>because</span><span> </span><span>they</span><span> </span><span>want</span><span> </span><span>to</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>create</span><span> </span><span>an</span><span> </span><span>item</span><span> </span><span>that</span><span> </span><span>looks</span><span> </span><span>very</span><span> </span><span>old</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>find</span><span> </span><span>something</span><span> </span><span>that</span><span> </span><span>they</span><span> </span><span>are</span><span> </span><span>good</span><span> </span><span>at</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>make</span><span> </span><span>something</span><span> </span><span>that</span><span> </span><span>will</span><span> </span><span>outlive</span><span> </span><span>them</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>14</span></span><span><span>What</span><span> </span><span>does</span><span> </span><span>Heather</span><span> </span><span>value</span><span> </span><span>most</span><span> </span><span>about</span><span> </span><span>being</span><span> </span><span>a</span><span> </span><span>potter</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>its</span><span> </span><span>calming</span><span> </span><span>effect</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>its</span><span> </span><span>messy</span><span> </span><span>nature</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>its</span><span> </span><span>physical</span><span> </span><span>benefits</span></span></span></span></div></div></div></div><div><div><span><span>15</span></span><span><span>Most</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>visitors</span><span> </span><span>to</span><span> </span><span>Edelman</span><span> </span><span>Pottery</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>bring</span><span> </span><span>friends</span><span> </span><span>to</span><span> </span><span>join</span><span> </span><span>courses</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>have</span><span> </span><span>never</span><span> </span><span>made</span><span> </span><span>a</span><span> </span><span>pot</span><span> </span><span>before</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>try</span><span> </span><span>to</span><span> </span><span>learn</span><span> </span><span>techniques</span><span> </span><span>too</span><span> </span><span>quickly</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>16</span></span><span><span>Heather</span><span> </span><span>reminds</span><span> </span><span>her</span><span> </span><span>visitors</span><span> </span><span>that</span><span> </span><span>they</span><span> </span><span>should</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>put</span><span> </span><span>on</span><span> </span><span>their</span><span> </span><span>aprons</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>change</span><span> </span><span>their</span><span> </span><span>clothes</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>take</span><span> </span><span>off</span><span> </span><span>their</span><span> </span><span>jewellery</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 17 and 18</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>17-18</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>things</span><span> </span><span>does</span><span> </span><span>Heather</span><span> </span><span>explain</span><span> </span><span>about</span><span> </span><span>kilns</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>what</span><span> </span><span>their</span><span> </span><span>function</span><span> </span><span>is</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>when</span><span> </span><span>they</span><span> </span><span>were</span><span> </span><span>invented</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>ways</span><span> </span><span>of</span><span> </span><span>keeping</span><span> </span><span>them</span><span> </span><span>safe</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>where</span><span> </span><span>to</span><span> </span><span>put</span><span> </span><span>one</span><span> </span><span>in</span><span> </span><span>your</span><span> </span><span>home</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>what</span><span> </span><span>some</span><span> </span><span>people</span><span> </span><span>use</span><span> </span><span>instead</span><span> </span><span>of</span><span> </span><span>one</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 19 and 20</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>19-20</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>points</span><span> </span><span>does</span><span> </span><span>Heather</span><span> </span><span>make</span><span> </span><span>about</span><span> </span><span>a</span><span> </span><span>potter</span><span>'</span><span>s</span><span> </span><span>tools</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>Some</span><span> </span><span>are</span><span> </span><span>hard</span><span> </span><span>to</span><span> </span><span>hold</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>Some</span><span> </span><span>are</span><span> </span><span>worth</span><span> </span><span>buying</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>Some</span><span> </span><span>are</span><span> </span><span>essential</span><span> </span><span>items</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>Some</span><span> </span><span>have</span><span> </span><span>memorable</span><span> </span><span>names</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>Some</span><span> </span><span>are</span><span> </span><span>available</span><span> </span><span>for</span><span> </span><span>use</span><span> </span><span>by</span><span> </span><span>participants</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

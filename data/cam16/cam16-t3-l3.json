@@ -256,7 +256,7 @@
       "word": "track",
       "ipa": "/træk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -420,7 +420,7 @@
       "word": "accurate",
       "ipa": "/ˈæk.jər.ət/",
       "pos": "adj",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Education & Learning"
@@ -904,7 +904,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Health & Medicine"
@@ -1077,7 +1077,7 @@
       "word": "escalator",
       "ipa": "/ˈes.kə.leɪ.tər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Urbanization & Architecture"
@@ -1094,7 +1094,7 @@
       "word": "width",
       "ipa": "/wɪdθ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Transport & Infrastructure"
@@ -1161,7 +1161,7 @@
       "word": "influence",
       "ipa": "/ˈɪn.flu.əns/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1199,7 +1199,7 @@
       "word": "modification",
       "ipa": "/ˌmɒd.ɪ.fɪˈkeɪ.ʃən/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "Technology & Innovation"
@@ -1238,7 +1238,7 @@
       "word": "focus",
       "ipa": "/ˈfəʊ.kəs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1276,7 +1276,7 @@
       "word": "tutor",
       "ipa": "/ˈtʃuː.tər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1386,7 +1386,7 @@
       "word": "slide",
       "ipa": "/slaɪd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -1556,7 +1556,7 @@
       "word": "option",
       "ipa": "/ˈɒp.ʃən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Business & Economy"
@@ -1701,7 +1701,7 @@
       "word": "refer",
       "ipa": "/rɪˈfɜːr/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -1804,7 +1804,7 @@
       "word": "mobility",
       "ipa": "/məʊˈbɪl.ə.ti/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Transport & Infrastructure"
@@ -1906,7 +1906,7 @@
       "word": "reference",
       "ipa": "/ˈref.ər.əns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -1948,6 +1948,311 @@
       ],
       "found_in": "question",
       "context": "decide on its content and organisation."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, but actually I'm not sure if we should be talking about exercise in our presentation."
+    },
+    {
+      "word": "especially",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đặc biệt là",
+      "word_family": [
+        "especial (adj.)",
+        "special (adj.)",
+        "special (n.)",
+        "specialist (adj./n.)",
+        "specialize (v.)",
+        "specialization (n.)",
+        "specialty (n.)",
+        "specially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It took me ages to decide exactly how I'd organize it, especially how I could make sure that people didn't know which drink I was giving them."
+    },
+    {
+      "word": "exactly",
+      "ipa": "/ɪɡˈzæktli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "chính xác, đích xác",
+      "word_family": [
+        "exact (adj.)",
+        "exact (v.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It took me ages to decide exactly how I'd organize it, especially how I could make sure that people didn't know which drink I was giving them."
+    },
+    {
+      "word": "include",
+      "ipa": "/ɪnˈkluːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "bao gồm, tính cả",
+      "word_family": [
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Let's think about what we're going to include, and what will go where."
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tăng, làm tăng lên",
+      "word_family": [
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "If people reach the stairs before they reach the escalator when they're leaving the station, they're more likely to take the stairs, and if you increase the width of the stairs."
+    },
+    {
+      "word": "item",
+      "ipa": "/ˈaɪtəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Education & Learning",
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Agriculture & Food",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "món đồ, vật phẩm",
+      "word_family": [
+        "itemise (v.)",
+        "itemize (v.)",
+        "itemised (adj.)",
+        "itemized (adj.)",
+        "itemisation (n.)",
+        "itemization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I read that the items at the start of a menu and the items at the end of a menu are much more likely to be chosen than the items in the middle."
+    },
+    {
+      "word": "likely",
+      "ipa": "/ˈlaɪk.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "có khả năng xảy ra",
+      "word_family": [
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I read that the items at the start of a menu and the items at the end of a menu are much more likely to be chosen than the items in the middle."
+    },
+    {
+      "word": "mixed",
+      "ipa": "/mɪkst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics",
+        "Education & Learning"
+      ],
+      "meaning_vi": "pha trộn, hỗn hợp",
+      "word_family": [
+        "mix (n.)",
+        "mix (v.)",
+        "mixer (n.)",
+        "mixture (n.)",
+        "mixing (n.)",
+        "unmixed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The one where you ground up the nuts and mixed them with a chemical to absorb the fat."
+    },
+    {
+      "word": "plenty",
+      "ipa": "/ˈplenti/",
+      "pos": "pron",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "rất nhiều, dồi dào",
+      "word_family": [
+        "plenty (n.)",
+        "plenty (adv.)",
+        "plentiful (adj.)",
+        "plentifully (adv.)",
+        "plentifulness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And we've got plenty of information about that."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Yes, my results were a bit problematic."
+    },
+    {
+      "word": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thực thi, sử dụng (quyền lợi, quyền lực)",
+      "word_family": [
+        "exercise (n.)",
+        "exercisable (adj.)",
+        "exerciser (n.)",
+        "unexercised (adj.)"
+      ],
+      "found_in": "both",
+      "context": "I suppose another approach to this problem is to get people to exercise more."
+    },
+    {
+      "word": "quarter",
+      "ipa": "/ˈkwɔːtə(r)/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khoảng cách gần (trong cụm at close quarters)",
+      "word_family": [
+        "quarter (v.)",
+        "quarterly (adj.)",
+        "quarterly (adv.)",
+        "quarterly (n.)",
+        "quarters (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They'll give you the calories per quarter pizza, and you think oh that's not too bad, but who's going to eat a quarter pizza?"
     }
   ],
   "phrasal_verbs": [
@@ -2134,5 +2439,451 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam16/cam16-t3-l3.mp3",
+  "audio_duration": 410.71,
+  "audio_sync": [
+    [
+      0,
+      11,
+      138,
+      0,
+      9.77
+    ],
+    [
+      0,
+      139,
+      195,
+      10.94,
+      15.26
+    ],
+    [
+      0,
+      196,
+      247,
+      35.59,
+      40.07
+    ],
+    [
+      1,
+      6,
+      16,
+      43.59,
+      44.53
+    ],
+    [
+      1,
+      17,
+      98,
+      44.97,
+      49.19
+    ],
+    [
+      2,
+      7,
+      12,
+      49.75,
+      50.31
+    ],
+    [
+      3,
+      6,
+      44,
+      51.21,
+      53.23
+    ],
+    [
+      3,
+      45,
+      131,
+      53.23,
+      57.89
+    ],
+    [
+      4,
+      7,
+      126,
+      58.27,
+      64.63
+    ],
+    [
+      5,
+      6,
+      11,
+      64.89,
+      65.29
+    ],
+    [
+      5,
+      12,
+      154,
+      65.49,
+      74.05
+    ],
+    [
+      5,
+      155,
+      191,
+      74.65,
+      76.67
+    ],
+    [
+      5,
+      192,
+      307,
+      77.17,
+      84.43
+    ],
+    [
+      6,
+      7,
+      49,
+      84.69,
+      86.97
+    ],
+    [
+      7,
+      6,
+      11,
+      87.53,
+      87.91
+    ],
+    [
+      7,
+      12,
+      79,
+      88.33,
+      91.77
+    ],
+    [
+      8,
+      7,
+      148,
+      92.31,
+      101.75
+    ],
+    [
+      9,
+      6,
+      92,
+      102.15,
+      106.93
+    ],
+    [
+      10,
+      7,
+      46,
+      107.33,
+      110.25
+    ],
+    [
+      10,
+      47,
+      130,
+      111.09,
+      115.71
+    ],
+    [
+      10,
+      131,
+      178,
+      116.43,
+      118.81
+    ],
+    [
+      10,
+      179,
+      245,
+      119.51,
+      122.95
+    ],
+    [
+      10,
+      246,
+      325,
+      123.61,
+      127.59
+    ],
+    [
+      10,
+      326,
+      379,
+      128.25,
+      131.01
+    ],
+    [
+      11,
+      11,
+      104,
+      134.94,
+      140.94
+    ],
+    [
+      11,
+      105,
+      146,
+      186.44,
+      190.28
+    ],
+    [
+      12,
+      6,
+      61,
+      193.86,
+      197.12
+    ],
+    [
+      12,
+      62,
+      139,
+      197.76,
+      201.54
+    ],
+    [
+      12,
+      140,
+      283,
+      202.54,
+      210.68
+    ],
+    [
+      12,
+      284,
+      458,
+      211.46,
+      222.1
+    ],
+    [
+      13,
+      7,
+      76,
+      223,
+      227.32
+    ],
+    [
+      14,
+      6,
+      10,
+      227.7,
+      227.92
+    ],
+    [
+      15,
+      7,
+      225,
+      228.62,
+      242.6
+    ],
+    [
+      16,
+      6,
+      64,
+      243.04,
+      246.2
+    ],
+    [
+      16,
+      65,
+      190,
+      246.84,
+      255
+    ],
+    [
+      17,
+      7,
+      15,
+      255,
+      256.4
+    ],
+    [
+      18,
+      6,
+      83,
+      256.4,
+      261.46
+    ],
+    [
+      19,
+      7,
+      13,
+      261.8,
+      262.04
+    ],
+    [
+      19,
+      14,
+      94,
+      262.9,
+      267.72
+    ],
+    [
+      19,
+      95,
+      109,
+      267.72,
+      269.04
+    ],
+    [
+      19,
+      110,
+      268,
+      270.03,
+      281.37
+    ],
+    [
+      19,
+      269,
+      352,
+      282.05,
+      288.87
+    ],
+    [
+      20,
+      6,
+      49,
+      288.87,
+      292.07
+    ],
+    [
+      21,
+      7,
+      62,
+      292.85,
+      296.69
+    ],
+    [
+      22,
+      6,
+      76,
+      297.43,
+      302.43
+    ],
+    [
+      22,
+      77,
+      254,
+      303.25,
+      313.83
+    ],
+    [
+      22,
+      255,
+      306,
+      314.09,
+      317.13
+    ],
+    [
+      22,
+      307,
+      394,
+      317.75,
+      323.27
+    ],
+    [
+      23,
+      7,
+      13,
+      323.27,
+      324.09
+    ],
+    [
+      23,
+      14,
+      92,
+      325.01,
+      329.85
+    ],
+    [
+      24,
+      6,
+      96,
+      330.13,
+      335.25
+    ],
+    [
+      25,
+      7,
+      56,
+      335.89,
+      338.59
+    ],
+    [
+      26,
+      6,
+      154,
+      339.03,
+      348.89
+    ],
+    [
+      27,
+      7,
+      24,
+      348.89,
+      350.53
+    ],
+    [
+      27,
+      25,
+      72,
+      351.23,
+      353.79
+    ],
+    [
+      27,
+      73,
+      104,
+      354.41,
+      356.95
+    ],
+    [
+      28,
+      6,
+      30,
+      357.65,
+      359.41
+    ],
+    [
+      28,
+      31,
+      84,
+      359.85,
+      362.55
+    ],
+    [
+      29,
+      7,
+      77,
+      363.09,
+      366.71
+    ],
+    [
+      29,
+      78,
+      117,
+      367.33,
+      369.37
+    ],
+    [
+      30,
+      6,
+      15,
+      369.85,
+      370.67
+    ],
+    [
+      31,
+      11,
+      37,
+      374.43,
+      376.13
+    ],
+    [
+      31,
+      38,
+      97,
+      376.97,
+      380.81
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21 and 22</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>21-22</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>points</span><span> </span><span>does</span><span> </span><span>Adam</span><span> </span><span>make</span><span> </span><span>about</span><span> </span><span>his</span><span> </span><span>experiment</span><span> </span><span>on</span><span> </span><span>artificial</span><span> </span><span>sweeteners</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>The</span><span> </span><span>results</span><span> </span><span>were</span><span> </span><span>what</span><span> </span><span>he</span><span> </span><span>had</span><span> </span><span>predicted</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>The</span><span> </span><span>experiment</span><span> </span><span>was</span><span> </span><span>simple</span><span> </span><span>to</span><span> </span><span>set</span><span> </span><span>up</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>A</span><span> </span><span>large</span><span> </span><span>sample</span><span> </span><span>of</span><span> </span><span>people</span><span> </span><span>was</span><span> </span><span>tested</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>The</span><span> </span><span>subjects</span><span> </span><span>were</span><span> </span><span>unaware</span><span> </span><span>of</span><span> </span><span>what</span><span> </span><span>they</span><span> </span><span>were</span><span> </span><span>drinking</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>The</span><span> </span><span>test</span><span> </span><span>was</span><span> </span><span>repeated</span><span> </span><span>several</span><span> </span><span>times</span><span> </span><span>for</span><span> </span><span>each</span><span> </span><span>person</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 23 and 24</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>23-24</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>problems</span><span> </span><span>did</span><span> </span><span>Rosie</span><span> </span><span>have</span><span> </span><span>when</span><span> </span><span>measuring</span><span> </span><span>the</span><span> </span><span>fat</span><span> </span><span>content</span><span> </span><span>of</span><span> </span><span>nuts</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>She</span><span> </span><span>used</span><span> </span><span>the</span><span> </span><span>wrong</span><span> </span><span>sort</span><span> </span><span>of</span><span> </span><span>nuts</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>She</span><span> </span><span>used</span><span> </span><span>an</span><span> </span><span>unsuitable</span><span> </span><span>chemical</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>She</span><span> </span><span>did</span><span> </span><span>not</span><span> </span><span>grind</span><span> </span><span>the</span><span> </span><span>nuts</span><span> </span><span>finely</span><span> </span><span>enough</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>The</span><span> </span><span>information</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>nut</span><span> </span><span>package</span><span> </span><span>was</span><span> </span><span>incorrect</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>The</span><span> </span><span>weighing</span><span> </span><span>scales</span><span> </span><span>may</span><span> </span><span>have</span><span> </span><span>been</span><span> </span><span>unsuitable</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 25-30</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>25</span></span><span><span>Adam</span><span> </span><span>suggests</span><span> </span><span>that</span><span> </span><span>restaurants</span><span> </span><span>could</span><span> </span><span>reduce</span><span> </span><span>obesity</span><span> </span><span>if</span><span> </span><span>their</span><span> </span><span>menus</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>offered</span><span> </span><span>fewer</span><span> </span><span>options</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>had</span><span> </span><span>more</span><span> </span><span>low-calorie</span><span> </span><span>foods</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>were</span><span> </span><span>organised</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>particular</span><span> </span><span>way</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>26</span></span><span><span>The</span><span> </span><span>students</span><span> </span><span>agree</span><span> </span><span>that</span><span> </span><span>food</span><span> </span><span>manufacturers</span><span> </span><span>deliberately</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>make</span><span> </span><span>calorie</span><span> </span><span>counts</span><span> </span><span>hard</span><span> </span><span>to</span><span> </span><span>understand</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>fail</span><span> </span><span>to</span><span> </span><span>provide</span><span> </span><span>accurate</span><span> </span><span>calorie</span><span> </span><span>counts</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>use</span><span> </span><span>ineffective</span><span> </span><span>methods</span><span> </span><span>to</span><span> </span><span>reduce</span><span> </span><span>calories</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>27</span></span><span><span>What</span><span> </span><span>does</span><span> </span><span>Rosie</span><span> </span><span>say</span><span> </span><span>about</span><span> </span><span>levels</span><span> </span><span>of</span><span> </span><span>exercise</span><span> </span><span>in</span><span> </span><span>England</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>The</span><span> </span><span>amount</span><span> </span><span>recommended</span><span> </span><span>is</span><span> </span><span>much</span><span> </span><span>too</span><span> </span><span>low</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>Most</span><span> </span><span>people</span><span> </span><span>overestimate</span><span> </span><span>how</span><span> </span><span>much</span><span> </span><span>they</span><span> </span><span>do</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>Women</span><span> </span><span>now</span><span> </span><span>exercise</span><span> </span><span>more</span><span> </span><span>than</span><span> </span><span>they</span><span> </span><span>used</span><span> </span><span>to</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>28</span></span><span><span>Adam</span><span> </span><span>refers</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>location</span><span> </span><span>and</span><span> </span><span>width</span><span> </span><span>of</span><span> </span><span>stairs</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>train</span><span> </span><span>station</span><span> </span><span>to</span><span> </span><span>illustrate</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>practical</span><span> </span><span>changes</span><span> </span><span>that</span><span> </span><span>can</span><span> </span><span>influence</span><span> </span><span>people</span><span>'</span><span>s</span><span> </span><span>behaviour</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>methods</span><span> </span><span>of</span><span> </span><span>helping</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>have</span><span> </span><span>mobility</span><span> </span><span>problems</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>ways</span><span> </span><span>of</span><span> </span><span>preventing</span><span> </span><span>accidents</span><span> </span><span>by</span><span> </span><span>controlling</span><span> </span><span>crowd</span><span> </span><span>movement</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>29</span></span><span><span>What</span><span> </span><span>do</span><span> </span><span>the</span><span> </span><span>students</span><span> </span><span>agree</span><span> </span><span>about</span><span> </span><span>including</span><span> </span><span>reference</span><span> </span><span>to</span><span> </span><span>exercise</span><span> </span><span>in</span><span> </span><span>their</span><span> </span><span>presentation</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>They</span><span> </span><span>should</span><span> </span><span>probably</span><span> </span><span>leave</span><span> </span><span>it</span><span> </span><span>out</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>They</span><span> </span><span>need</span><span> </span><span>to</span><span> </span><span>do</span><span> </span><span>more</span><span> </span><span>research</span><span> </span><span>on</span><span> </span><span>it</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>They</span><span> </span><span>should</span><span> </span><span>discuss</span><span> </span><span>this</span><span> </span><span>with</span><span> </span><span>their</span><span> </span><span>tutor</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>30</span></span><span><span>What</span><span> </span><span>are</span><span> </span><span>the</span><span> </span><span>students</span><span> </span><span>going</span><span> </span><span>to</span><span> </span><span>do</span><span> </span><span>next</span><span> </span><span>for</span><span> </span><span>their</span><span> </span><span>presentation</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>prepare</span><span> </span><span>some</span><span> </span><span>slides</span><span> </span><span>for</span><span> </span><span>it</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>find</span><span> </span><span>out</span><span> </span><span>how</span><span> </span><span>long</span><span> </span><span>they</span><span> </span><span>have</span><span> </span><span>for</span><span> </span><span>it</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>decide</span><span> </span><span>on</span><span> </span><span>its</span><span> </span><span>content</span><span> </span><span>and</span><span> </span><span>organisation</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

@@ -415,7 +415,7 @@
       "word": "emotional",
       "ipa": "/ɪˈməʊʃənl/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Society & Demographics"
@@ -437,7 +437,7 @@
       "word": "response",
       "ipa": "/rɪˈspɒns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -1103,7 +1103,7 @@
       "word": "register",
       "ipa": "/ˈredʒɪstə(r)/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -1330,7 +1330,7 @@
       "word": "perceive",
       "ipa": "/pəˈsiːv/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -1936,7 +1936,7 @@
       "word": "acceptable",
       "ipa": "/əkˈseptəbl/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language",
         "Society & Demographics"
@@ -2040,7 +2040,7 @@
       "word": "attach",
       "ipa": "/əˈtætʃ/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language",
         "Society & Demographics"
@@ -2281,7 +2281,7 @@
       "word": "reject",
       "ipa": "/rɪˈdʒekt/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Society & Demographics"
@@ -2365,7 +2365,7 @@
       "word": "accurate",
       "ipa": "/ˈækjərət/",
       "pos": "adj.",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Education & Learning"
@@ -2540,6 +2540,1435 @@
       ],
       "found_in": "question",
       "context": "The sense of smell may involve response to chemicals which do not smell, in addition to obvious odours."
+    },
+    {
+      "word": "adult",
+      "ipa": "/ˈædʌlt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dành cho người lớn, trưởng thành",
+      "word_family": [
+        "adult (n.)",
+        "adulthood (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In fact, infants recognise the odours of their mothers soon after birth and adults can often identify their children or spouses by scent."
+    },
+    {
+      "word": "affect",
+      "ipa": "/əˈfekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "ảnh hưởng đến, tác động đến",
+      "word_family": [
+        "affect (n.)",
+        "affected (adj.)",
+        "unaffected (adj.)",
+        "affectedly (adv.)",
+        "affecting (adj.)",
+        "affectingly (adv.)",
+        "affection (n.)",
+        "affectionate (adj.)",
+        "affectionately (adv.)",
+        "affective (adj.)",
+        "affectively (adv.)",
+        "disaffected (adj.)",
+        "disaffection (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Odours affect us on a physical, psychological and social level."
+    },
+    {
+      "word": "breathe",
+      "ipa": "/briːð/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hít thở",
+      "word_family": [
+        "breath (n.)",
+        "breathable (adj.)",
+        "unbreathable (adj.)",
+        "breather (n.)",
+        "breathing (n.)",
+        "breathless (adj.)",
+        "breathlessly (adv.)",
+        "breathlessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "For the most part, however, we breathe in the aromas which surround us without being consciously aware of their importance to us."
+    },
+    {
+      "word": "certain",
+      "ipa": "/ˈsɜː.tən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Business & Economy",
+        "Media & Communication",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "nhất định, nào đó",
+      "word_family": [
+        "certainly (adv.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "both",
+      "context": "While it is true that the olfactory powers of humans are nothing like as fine as those possessed by certain animals, they are still remarkably acute."
+    },
+    {
+      "word": "clothing",
+      "ipa": "/ˈkləʊ.ðɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "quần áo, trang phục",
+      "word_family": [
+        "cloth (n.)",
+        "clothe (v.)",
+        "clothed (adj.)",
+        "clothes (n.)",
+        "unclothed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In one well-known test, women and men were able to distinguish by smell alone clothing worn by their marriage partners from similar clothing worn by other people."
+    },
+    {
+      "word": "comment",
+      "ipa": "/ˈkɒm.ent/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "nhận xét, bình luận",
+      "word_family": [
+        "comment (v.)",
+        "commentary (n.)",
+        "commentate (v.)",
+        "commentator (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A survey conducted by Anthony Synott at Montreal's Concordia University asked participants to comment on how important smell was to them in their lives."
+    },
+    {
+      "word": "consider",
+      "ipa": "/kənˈsɪd.ər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "xem xét, cân nhắc, cho rằng",
+      "word_family": [
+        "considerable (adj.)",
+        "considerably (adv.)",
+        "inconsiderable (adj.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "consideration (n.)",
+        "considering (prep.)",
+        "considering (conj.)",
+        "considered (adj.)",
+        "unconsidered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Such associations can be powerful enough so that odours that we would generally label unpleasant become agreeable, and those that we would generally consider fragrant become disagreeable for particular individuals."
+    },
+    {
+      "word": "cultural",
+      "ipa": "/ˈkʌl.tʃər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thuộc văn hóa",
+      "word_family": [
+        "culture (n./v.)",
+        "cultured (adj.)",
+        "uncultured (adj.)",
+        "culturally (adv.)",
+        "multicultural (adj.)",
+        "multiculturalism (n.)",
+        "intercultural (adj.)",
+        "subculture (n.)",
+        "subcultural (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Smell is cultural, hence it is a social and historical phenomenon."
+    },
+    {
+      "word": "culture",
+      "ipa": "/ˈkʌltʃə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "văn hóa",
+      "word_family": [
+        "culture (v.)",
+        "cultural (adj.)",
+        "culturally (adv.)",
+        "cultured (adj.)",
+        "uncultured (adj.)",
+        "multicultural (adj.)",
+        "multiculturalism (n.)",
+        "intercultural (adj.)",
+        "subculture (n.)",
+        "subcultural (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In spite of its importance to our emotional and sensory lives, smell is probably the most undervalued sense in many cultures."
+    },
+    {
+      "word": "describe",
+      "ipa": "/dɪˈskraɪb/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "mô tả, diễn tả",
+      "word_family": [
+        "description (n.)",
+        "descriptive (adj.)",
+        "descriptively (adv.)",
+        "describable (adj.)",
+        "indescribable (adj.)",
+        "indescribably (adv.)"
+      ],
+      "found_in": "both",
+      "context": "'It smells like...,' we have to say when describing an odour, struggling to express our olfactory experience."
+    },
+    {
+      "word": "description",
+      "ipa": "/dɪˈskrɪp.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "sự mô tả, lời miêu tả",
+      "word_family": [
+        "describe (v.)",
+        "descriptive (adj.)",
+        "descriptively (adv.)",
+        "describable (adj.)",
+        "indescribable (adj.)",
+        "indescribably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In the realm of olfaction, we must make do with descriptions and recollections."
+    },
+    {
+      "word": "dislike",
+      "ipa": "/dɪsˈlaɪk/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "không thích",
+      "word_family": [
+        "dislike (n.)",
+        "like (v.)",
+        "like (n.)",
+        "liking (n.)",
+        "likeable (adj.)",
+        "unlikeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Respondents to the survey noted that many of their olfactory likes and dislikes were based on emotional associations."
+    },
+    {
+      "word": "emotion",
+      "ipa": "/ɪˈməʊ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Media & Communication",
+        "Health & Medicine",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "cảm xúc",
+      "word_family": [
+        "emotional (adj.)",
+        "emotionally (adv.)",
+        "unemotional (adj.)",
+        "unemotionally (adv.)",
+        "emotionless (adj.)",
+        "emotive (adj.)",
+        "emotively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The perception of smell, therefore, consists not only of the sensation of the odours themselves, but of the experiences and emotions associated with them."
+    },
+    {
+      "word": "exist",
+      "ipa": "/ɪɡˈzɪst/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Business & Economy",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "tồn tại",
+      "word_family": [
+        "existence (n.)",
+        "existent (adj.)",
+        "existing (adj.)",
+        "non-existent (adj.)",
+        "non-existence (n.)",
+        "existential (adj.)",
+        "existentially (adv.)",
+        "existentialism (n.)",
+        "existentialist (n.)",
+        "existentialist (adj.)",
+        "coexist (v.)",
+        "coexistence (n.)",
+        "coexistent (adj.)",
+        "pre-exist (v.)",
+        "pre-existence (n.)",
+        "pre-existing (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Odours, unlike colours, for instance, cannot be named in many languages because the specific vocabulary simply doesn't exist."
+    },
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪə.ri.əns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "kinh nghiệm, trải nghiệm",
+      "word_family": [
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
+      "found_in": "both",
+      "context": "A scent associated with a good experience can bring a rush of joy, while a foul odour or one associated with a bad memory may make us grimace with disgust."
+    },
+    {
+      "word": "express",
+      "ipa": "/ɪkˈspres/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Science & Space"
+      ],
+      "meaning_vi": "bày tỏ, thể hiện",
+      "word_family": [
+        "express (adj.)",
+        "express (n.)",
+        "express (adv.)",
+        "expression (n.)",
+        "expressive (adj.)",
+        "expressively (adv.)",
+        "expressiveness (n.)",
+        "expressionless (adj.)",
+        "expressionism (n.)",
+        "expressionist (n.)",
+        "expressionist (adj.)",
+        "expressible (adj.)",
+        "inexpressible (adj.)",
+        "inexpressibly (adv.)",
+        "expressly (adv.)",
+        "unexpressed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "'It smells like...,' we have to say when describing an odour, struggling to express our olfactory experience."
+    },
+    {
+      "word": "extremely",
+      "ipa": "/ɪkˈstriːmli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Media & Communication",
+        "Environment & Nature",
+        "Business & Economy",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "vô cùng, cực kỳ",
+      "word_family": [
+        "extreme (adj.)",
+        "extreme (n.)",
+        "extremism (n.)",
+        "extremist (n.)",
+        "extremist (adj.)",
+        "extremity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Our noses are able to recognise thousands of smells, and to perceive odours which are present only in extremely small quantities."
+    },
+    {
+      "word": "generally",
+      "ipa": "/ˈdʒen.ər.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Health & Medicine",
+        "Work & Career",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Science & Space",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "nhìn chung, thông thường",
+      "word_family": [
+        "general (adj.)",
+        "general (n.)",
+        "generalise (v.)",
+        "generalize (v.)",
+        "generalisation (n.)",
+        "generalization (n.)",
+        "generalised (adj.)",
+        "generalized (adj.)",
+        "generality (n.)",
+        "generalist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Such associations can be powerful enough so that odours that we would generally label unpleasant become agreeable, and those that we would generally consider fragrant become disagreeable for particular individuals."
+    },
+    {
+      "word": "historical",
+      "ipa": "/hɪˈstɒrɪkl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "thuộc về lịch sử",
+      "word_family": [
+        "history (n.)",
+        "historian (n.)",
+        "historic (adj.)",
+        "historically (adv.)",
+        "prehistory (n.)",
+        "prehistoric (adj.)",
+        "unhistorical (adj.)",
+        "ahistorical (adj.)",
+        "historicity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Smell is cultural, hence it is a social and historical phenomenon."
+    },
+    {
+      "word": "importance",
+      "ipa": "/ɪmˈpɔː.təns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Work & Career",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Business & Economy",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "tầm quan trọng",
+      "word_family": [
+        "important (adj.)",
+        "importantly (adv.)",
+        "unimportant (adj.)"
+      ],
+      "found_in": "both",
+      "context": "For the most part, however, we breathe in the aromas which surround us without being consciously aware of their importance to us."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Questions like these mean that interest in the psychology of smell is inevitably set to play an increasingly important role for researchers."
+    },
+    {
+      "word": "marriage",
+      "ipa": "/ˈmærɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "cuộc hôn nhân",
+      "word_family": [
+        "marry (v.)",
+        "married (adj.)",
+        "unmarried (adj.)",
+        "marriageable (adj.)",
+        "remarry (v.)",
+        "remarriage (n.)",
+        "intermarry (v.)",
+        "intermarriage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In one well-known test, women and men were able to distinguish by smell alone clothing worn by their marriage partners from similar clothing worn by other people."
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "both",
+      "context": "Most of the subjects would probably never have given much thought to odour as a cue for identifying family members before being involved in the test, but as the experiment revealed, even when not consciously considered, smells register."
+    },
+    {
+      "word": "memory",
+      "ipa": "/ˈmem.ər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "trí nhớ, ký ức",
+      "word_family": [
+        "memorable (adj.)",
+        "memorably (adv.)",
+        "unmemorable (adj.)",
+        "memorial (n.)",
+        "memorial (adj.)",
+        "memorialise (v.)",
+        "memorialize (v.)",
+        "memorise (v.)",
+        "memorize (v.)",
+        "memorisation (n.)",
+        "memorization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A scent associated with a good experience can bring a rush of joy, while a foul odour or one associated with a bad memory may make us grimace with disgust."
+    },
+    {
+      "word": "nature",
+      "ipa": "/ˈneɪ.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bản chất, tính chất",
+      "word_family": [
+        "natural (adj.)",
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Most of the research on smell undertaken to date has been of a physical scientific nature."
+    },
+    {
+      "word": "partner",
+      "ipa": "/ˈpɑːtnə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Society & Demographics",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đối tác, thành viên hợp danh",
+      "word_family": [
+        "partner (v.)",
+        "partnership (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In one well-known test, women and men were able to distinguish by smell alone clothing worn by their marriage partners from similar clothing worn by other people."
+    },
+    {
+      "word": "perfectly",
+      "ipa": "/ˈpɜːfɪktli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "hoàn toàn",
+      "word_family": [
+        "perfect (adj.)",
+        "perfect (v.)",
+        "perfection (n.)",
+        "imperfect (adj.)",
+        "imperfectly (adv.)",
+        "imperfection (n.)",
+        "perfectionism (n.)",
+        "perfectionist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Odours are invested with cultural values: smells that are considered to be offensive in some cultures may be perfectly acceptable in others."
+    },
+    {
+      "word": "personal",
+      "ipa": "/ˈpɜːsənl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "cá nhân, riêng tư",
+      "word_family": [
+        "person (n.)",
+        "persona (n.)",
+        "personality (n.)",
+        "personalize (v.)",
+        "personalise (v.)",
+        "personalization (n.)",
+        "personalisation (n.)",
+        "personalized (adj.)",
+        "personalised (adj.)",
+        "personally (adv.)",
+        "personify (v.)",
+        "personification (n.)",
+        "impersonal (adj.)",
+        "impersonally (adv.)",
+        "impersonality (n.)",
+        "impersonate (v.)",
+        "impersonation (n.)",
+        "impersonator (n.)",
+        "interpersonal (adj.)",
+        "personnel (n.)"
+      ],
+      "found_in": "both",
+      "context": "Different smells can provide us with intimate and emotionally charged experiences and the value that we attach to these experiences is interiorised by the members of society in a deeply personal way."
+    },
+    {
+      "word": "physical",
+      "ipa": "/ˈfɪzɪkl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Science & Space",
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Education & Learning",
+        "History & Archaeology",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về thể chất, thực thể",
+      "word_family": [
+        "physical (n.)",
+        "physically (adv.)",
+        "physics (n.)",
+        "physicist (n.)",
+        "physique (n.)",
+        "physicality (n.)"
+      ],
+      "found_in": "both",
+      "context": "Odours affect us on a physical, psychological and social level."
+    },
+    {
+      "word": "powerful",
+      "ipa": "/ˈpaʊəfl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Business & Economy",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Education & Learning"
+      ],
+      "meaning_vi": "mạnh mẽ, có năng lực xử lý lớn",
+      "word_family": [
+        "power (n.)",
+        "power (v.)",
+        "powerfully (adv.)",
+        "powerfulness (n.)",
+        "powerless (adj.)",
+        "powerlessly (adv.)",
+        "powerlessness (n.)",
+        "powered (adj.)",
+        "empower (v.)",
+        "empowering (adj.)",
+        "empowered (adj.)",
+        "empowerment (n.)",
+        "overpower (v.)",
+        "overpowering (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The sense of smell, or olfaction, is powerful."
+    },
+    {
+      "word": "proper",
+      "ipa": "/ˈprɒpə(r)/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "đúng quy cách, đàng hoàng, bài bản",
+      "word_family": [
+        "properly (adv.)",
+        "improper (adj.)",
+        "improperly (adv.)",
+        "propriety (n.)",
+        "impropriety (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Researchers have still to decide whether smell is one sense or two - one responding to odours proper and the other registering odourless chemicals in the air."
+    },
+    {
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cung cấp, bố trí sẵn",
+      "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Different smells can provide us with intimate and emotionally charged experiences and the value that we attach to these experiences is interiorised by the members of society in a deeply personal way."
+    },
+    {
+      "word": "realise",
+      "ipa": "/ˈrɪə.laɪz/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space"
+      ],
+      "meaning_vi": "nhận ra",
+      "word_family": [
+        "real (adj.)",
+        "really (adv.)",
+        "realisable (adj.)",
+        "unrealisable (adj.)",
+        "realisation (n.)",
+        "realised (adj.)",
+        "unrealised (adj.)",
+        "realism (n.)",
+        "realist (n.)",
+        "realistic (adj.)",
+        "unrealistic (adj.)",
+        "realistically (adv.)",
+        "reality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It is only when the faculty of smell is impaired for some reason that we begin to realise the essential role the sense of smell plays in our sense of well-being."
+    },
+    {
+      "word": "research",
+      "ipa": "/rɪˈsɜːtʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Media & Communication",
+        "Health & Medicine",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nghiên cứu",
+      "word_family": [
+        "research (v.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
+      "found_in": "both",
+      "context": "This has implications for olfactory research."
+    },
+    {
+      "word": "researcher",
+      "ipa": "/rɪˈsɜː.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Health & Medicine",
+        "Technology & Innovation",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "nhà nghiên cứu",
+      "word_family": [
+        "research (n.)",
+        "research (v.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Questions like these mean that interest in the psychology of smell is inevitably set to play an increasingly important role for researchers."
+    },
+    {
+      "word": "role",
+      "ipa": "/rəʊl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Education & Learning",
+        "History & Archaeology",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vai trò",
+      "word_family": [],
+      "found_in": "both",
+      "context": "It is only when the faculty of smell is impaired for some reason that we begin to realise the essential role the sense of smell plays in our sense of well-being."
+    },
+    {
+      "word": "scientific",
+      "ipa": "/ˌsaɪənˈtɪfɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Education & Learning"
+      ],
+      "meaning_vi": "thuộc khoa học",
+      "word_family": [
+        "science (n.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)",
+        "scientist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Most of the research on smell undertaken to date has been of a physical scientific nature."
+    },
+    {
+      "word": "similar",
+      "ipa": "/ˈsɪm.ɪ.lər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tương tự, gần giống nhau",
+      "word_family": [
+        "similarity (n.)",
+        "similarly (adv.)",
+        "dissimilar (adj.)",
+        "dissimilarity (n.)",
+        "dissimilarly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "In one well-known test, women and men were able to distinguish by smell alone clothing worn by their marriage partners from similar clothing worn by other people."
+    },
+    {
+      "word": "social",
+      "ipa": "/ˈsəʊ.ʃəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thuộc xã hội, giao tiếp xã hội",
+      "word_family": [
+        "social (n.)",
+        "socially (adv.)",
+        "socialize (v.)",
+        "socialise (v.)",
+        "socialization (n.)",
+        "socialisation (n.)",
+        "socialism (n.)",
+        "socialist (n.)",
+        "socialist (adj.)",
+        "socialistic (adj.)",
+        "socialite (n.)",
+        "sociable (adj.)",
+        "sociability (n.)",
+        "sociably (adv.)",
+        "unsociable (adj.)",
+        "unsocial (adj.)",
+        "antisocial (adj.)",
+        "antisocially (adv.)",
+        "asocial (adj.)",
+        "society (n.)",
+        "societal (adj.)",
+        "societally (adv.)",
+        "sociology (n.)",
+        "sociologist (n.)",
+        "sociological (adj.)",
+        "sociologically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Odours affect us on a physical, psychological and social level."
+    },
+    {
+      "word": "society",
+      "ipa": "/səˈsaɪ.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "xã hội",
+      "word_family": [
+        "societal (adj.)",
+        "societally (adv.)",
+        "social (adj.)",
+        "social (n.)",
+        "socially (adv.)",
+        "socialize (v.)",
+        "socialise (v.)",
+        "socialization (n.)",
+        "socialisation (n.)",
+        "sociable (adj.)",
+        "sociability (n.)",
+        "unsociable (adj.)",
+        "unsocial (adj.)",
+        "antisocial (adj.)",
+        "asocial (adj.)",
+        "socialism (n.)",
+        "socialist (n.)",
+        "socialist (adj.)",
+        "sociology (n.)",
+        "sociologist (n.)",
+        "sociological (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Different smells can provide us with intimate and emotionally charged experiences and the value that we attach to these experiences is interiorised by the members of society in a deeply personal way."
+    },
+    {
+      "word": "therefore",
+      "ipa": "/ˈðeə.fɔːr/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space"
+      ],
+      "meaning_vi": "do đó, vì vậy",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "The perception of smell, therefore, consists not only of the sensation of the odours themselves, but of the experiences and emotions associated with them."
+    },
+    {
+      "word": "unlike",
+      "ipa": "/ʌnˈlaɪk/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "không giống như, khác với",
+      "word_family": [
+        "unlike (adj.)",
+        "like (prep.)",
+        "like (adj.)",
+        "like (conj.)",
+        "likely (adj.)",
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)",
+        "likeness (n.)",
+        "alike (adj.)",
+        "alike (adv.)",
+        "likewise (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Odours, unlike colours, for instance, cannot be named in many languages because the specific vocabulary simply doesn't exist."
+    },
+    {
+      "word": "well-known",
+      "ipa": "/ˌwel ˈnəʊn/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nổi tiếng, được nhiều người biết đến",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "In one well-known test, women and men were able to distinguish by smell alone clothing worn by their marriage partners from similar clothing worn by other people."
+    },
+    {
+      "word": "commonly",
+      "ipa": "/ˈkɒm.ən.li/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Health & Medicine",
+        "Media & Communication",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phổ biến, thường thấy",
+      "word_family": [
+        "common (adj.)",
+        "common (n.)",
+        "commonality (n.)",
+        "commonness (n.)",
+        "commonplace (adj.)",
+        "commonplace (n.)",
+        "uncommon (adj.)",
+        "uncommonly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Importantly, our commonly held feelings about smells can help distinguish us from other cultures."
+    },
+    {
+      "word": "deeply",
+      "ipa": "/ˈdiːpli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sâu sắc",
+      "word_family": [
+        "deep (adj.)",
+        "deep (adv.)",
+        "deep (n.)",
+        "deepen (v.)",
+        "deepness (n.)",
+        "depth (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Different smells can provide us with intimate and emotionally charged experiences and the value that we attach to these experiences is interiorised by the members of society in a deeply personal way."
+    },
+    {
+      "word": "emotionally",
+      "ipa": "/ɪˈməʊ.ʃən.əl.i/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "về mặt tình cảm, cảm xúc",
+      "word_family": [
+        "emotion (n.)",
+        "emotional (adj.)",
+        "unemotional (adj.)",
+        "unemotionally (adv.)",
+        "emotionless (adj.)",
+        "emotive (adj.)",
+        "emotively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Different smells can provide us with intimate and emotionally charged experiences and the value that we attach to these experiences is interiorised by the members of society in a deeply personal way."
+    },
+    {
+      "word": "instance",
+      "ipa": "/ˈɪnstəns/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature",
+        "Technology & Innovation",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "trường hợp, ví dụ",
+      "word_family": [
+        "instance (v.)",
+        "instantiate (v.)",
+        "instantiation (n.)",
+        "instant (adj.)",
+        "instant (n.)",
+        "instantly (adv.)",
+        "instantaneous (adj.)",
+        "instantaneously (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Odours, unlike colours, for instance, cannot be named in many languages because the specific vocabulary simply doesn't exist."
+    },
+    {
+      "word": "joy",
+      "ipa": "/dʒɔɪ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "niềm vui sướng",
+      "word_family": [
+        "joyful (adj.)",
+        "joyfully (adv.)",
+        "joyfulness (n.)",
+        "joyous (adj.)",
+        "joyously (adv.)",
+        "joyousness (n.)",
+        "joyless (adj.)",
+        "joylessly (adv.)",
+        "joylessness (n.)",
+        "enjoy (v.)",
+        "enjoyable (adj.)",
+        "enjoyably (adv.)",
+        "enjoyment (n.)",
+        "overjoyed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "A scent associated with a good experience can bring a rush of joy, while a foul odour or one associated with a bad memory may make us grimace with disgust."
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It is only when the faculty of smell is impaired for some reason that we begin to realise the essential role the sense of smell plays in our sense of well-being."
+    },
+    {
+      "word": "spite",
+      "ipa": "/spaɪt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "mặc dù (trong cụm 'in spite of')",
+      "word_family": [
+        "spite (v.)",
+        "spiteful (adj.)",
+        "spitefully (adv.)",
+        "spitefulness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In spite of its importance to our emotional and sensory lives, smell is probably the most undervalued sense in many cultures."
+    },
+    {
+      "word": "struggling",
+      "ipa": "/ˈstrʌɡlɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đang gặp khó khăn, vật lộn để sống",
+      "word_family": [
+        "struggle (n.)",
+        "struggle (v.)",
+        "struggler (n.)"
+      ],
+      "found_in": "passage",
+      "context": "'It smells like...,' we have to say when describing an odour, struggling to express our olfactory experience."
+    },
+    {
+      "word": "worn",
+      "ipa": "/wɔːn/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "bị mòn, sờn cũ",
+      "word_family": [
+        "wear (v.)",
+        "wear (n.)",
+        "wearable (adj.)",
+        "unworn (adj.)",
+        "worn-out (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In one well-known test, women and men were able to distinguish by smell alone clothing worn by their marriage partners from similar clothing worn by other people."
+    },
+    {
+      "word": "impaired",
+      "ipa": "/ɪmˈpeəd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "bị suy giảm chức năng, khiếm khuyết",
+      "word_family": [
+        "impair (v.)",
+        "unimpaired (adj.)",
+        "impairment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It is only when the faculty of smell is impaired for some reason that we begin to realise the essential role the sense of smell plays in our sense of well-being."
+    },
+    {
+      "word": "measured",
+      "ipa": "/ˈmeʒəd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space"
+      ],
+      "meaning_vi": "có cân nhắc, thận trọng",
+      "word_family": [
+        "measure (n.)",
+        "measure (v.)",
+        "measurement (n.)",
+        "measurable (adj.)",
+        "measurably (adv.)",
+        "immeasurable (adj.)",
+        "immeasurably (adv.)",
+        "unmeasured (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Other unanswered questions are whether the nose is the only part of the body affected by odours, and how smells can be measured objectively given the nonphysical components."
     }
   ],
   "phrasal_verbs": [
@@ -2689,5 +4118,6 @@
         "Society & Demographics"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 27-32</strong></div><div><div><p>Reading Passage 3 has six paragraphs, A-F.</p><p>Choose the correct heading for each paragraph from the list of headings below.</p><p>Choose the correct number, <strong>i-viii</strong>, in boxes 27-32 on your answer sheet.</p></div><div><div><div><span><span>List</span><span> </span><span>of</span><span> </span><span>Headings</span></span></div><ul><li><span>i.</span><span><span>The</span><span> </span><span>difficulties</span><span> </span><span>of</span><span> </span><span>talking</span><span> </span><span>about</span><span> </span><span>smells</span></span></li><li><span>ii.</span><span><span>The</span><span> </span><span>role</span><span> </span><span>of</span><span> </span><span>smell</span><span> </span><span>in</span><span> </span><span>personal</span><span> </span><span>relationships</span></span></li><li><span>iii.</span><span><span>Future</span><span> </span><span>studies</span><span> </span><span>into</span><span> </span><span>smell</span></span></li><li><span>iv.</span><span><span>The</span><span> </span><span>relationship</span><span> </span><span>between</span><span> </span><span>the</span><span> </span><span>brain</span><span> </span><span>and</span><span> </span><span>the</span><span> </span><span>nose</span></span></li><li><span>v.</span><span><span>The</span><span> </span><span>interpretation</span><span> </span><span>of</span><span> </span><span>smells</span><span> </span><span>as</span><span> </span><span>a</span><span> </span><span>factor</span><span> </span><span>in</span><span> </span><span>defining</span><span> </span><span>groups</span></span></li><li><span>vi.</span><span><span>Why</span><span> </span><span>our</span><span> </span><span>sense</span><span> </span><span>of</span><span> </span><span>smell</span><span> </span><span>is</span><span> </span><span>not</span><span> </span><span>appreciated</span></span></li><li><span>vii.</span><span><span>Smell</span><span> </span><span>is</span><span> </span><span>our</span><span> </span><span>superior</span><span> </span><span>sense</span></span></li><li><span>viii.</span><span><span>The</span><span> </span><span>relationship</span><span> </span><span>between</span><span> </span><span>smell</span><span> </span><span>and</span><span> </span><span>feelings</span></span></li></ul></div><div><div><span><span>27</span></span><span><span>Paragraph</span><span> </span><span>A</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div><div><span><span>28</span></span><span><span>Paragraph</span><span> </span><span>B</span><span><button type=\"button\"><span><span>28</span></span></button></span></span></div><div><span><span>29</span></span><span><span>Paragraph</span><span> </span><span>C</span><span><button type=\"button\"><span><span>29</span></span></button></span></span></div><div><span><span>30</span></span><span><span>Paragraph</span><span> </span><span>D</span><span><button type=\"button\"><span><span>30</span></span></button></span></span></div><div><span><span>31</span></span><span><span>Paragraph</span><span> </span><span>E</span><span><button type=\"button\"><span><span>31</span></span></button></span></span></div><div><span><span>32</span></span><span><span>Paragraph</span><span> </span><span>F</span><span><button type=\"button\"><span><span>32</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 33-36</strong></div><div><div><p>Choose the correct letter, <strong>A, B, C or D</strong>.</p></div><div><div><div><div><span><span>33</span></span><span><span>According</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>introduction</span><span>, </span><span>we</span><span> </span><span>become</span><span> </span><span>aware</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>importance</span><span> </span><span>of</span><span> </span><span>smell</span><span> </span><span>when</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>we</span><span> </span><span>discover</span><span> </span><span>a</span><span> </span><span>new</span><span> </span><span>smell</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>we</span><span> </span><span>experience</span><span> </span><span>a</span><span> </span><span>powerful</span><span> </span><span>smell</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>our</span><span> </span><span>ability</span><span> </span><span>to</span><span> </span><span>smell</span><span> </span><span>is</span><span> </span><span>damaged</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>we</span><span> </span><span>are</span><span> </span><span>surrounded</span><span> </span><span>by</span><span> </span><span>odours</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>34</span></span><span><span>The</span><span> </span><span>experiment</span><span> </span><span>described</span><span> </span><span>in</span><span> </span><span>paragraph</span><span> </span><span>B</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>shows</span><span> </span><span>how</span><span> </span><span>we</span><span> </span><span>make</span><span> </span><span>use</span><span> </span><span>of</span><span> </span><span>smell</span><span> </span><span>without</span><span> </span><span>realising</span><span> </span><span>it</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>demonstrates</span><span> </span><span>that</span><span> </span><span>family</span><span> </span><span>members</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>similar</span><span> </span><span>smell</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>proves</span><span> </span><span>that</span><span> </span><span>a</span><span> </span><span>sense</span><span> </span><span>of</span><span> </span><span>smell</span><span> </span><span>is</span><span> </span><span>learnt</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>compares</span><span> </span><span>the</span><span> </span><span>sense</span><span> </span><span>of</span><span> </span><span>smell</span><span> </span><span>in</span><span> </span><span>males</span><span> </span><span>and</span><span> </span><span>females</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>35</span></span><span><span>What</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>writer</span><span> </span><span>doing</span><span> </span><span>in</span><span> </span><span>paragraph</span><span> </span><span>C</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>supporting</span><span> </span><span>other</span><span> </span><span>research</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>making</span><span> </span><span>a</span><span> </span><span>proposal</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>rejecting</span><span> </span><span>a</span><span> </span><span>common</span><span> </span><span>belief</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>describing</span><span> </span><span>limitations</span></span></span></span></div></div></div></div><div><div><span><span>36</span></span><span><span>What</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>writer</span><span> </span><span>suggest</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>study</span><span> </span><span>of</span><span> </span><span>smell</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>atmosphere</span><span> </span><span>in</span><span> </span><span>paragraph</span><span> </span><span>E</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>The</span><span> </span><span>measurement</span><span> </span><span>of</span><span> </span><span>smell</span><span> </span><span>is</span><span> </span><span>becoming</span><span> </span><span>more</span><span> </span><span>accurate</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>Researchers</span><span> </span><span>believe</span><span> </span><span>smell</span><span> </span><span>is</span><span> </span><span>a</span><span> </span><span>purely</span><span> </span><span>physical</span><span> </span><span>reaction</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>Most</span><span> </span><span>smells</span><span> </span><span>are</span><span> </span><span>inoffensive</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>Smell</span><span> </span><span>is</span><span> </span><span>yet</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>defined</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 37-40</strong></div><div><div><p>Complete the sentences below.</p><p>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.</p><p>Write your answers in boxes 37-40 on your answer sheet.</p></div><div><div><div><span><span>37</span></span><span><span>Tests</span><span> </span><span>have</span><span> </span><span>shown</span><span> </span><span>that</span><span> </span><span>odours</span><span> </span><span>can</span><span> </span><span>help</span><span> </span><span>people</span><span> </span><span>recognise</span><span> </span><span>the</span><span><input placeholder=\"37\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>belonging</span><span> </span><span>to</span><span> </span><span>their</span><span> </span><span>husbands</span><span> </span><span>and</span><span> </span><span>wives</span><span>.</span></span></div><div><span><span>38</span></span><span><span>Certain</span><span> </span><span>linguistic</span><span> </span><span>groups</span><span> </span><span>may</span><span> </span><span>have</span><span> </span><span>difficulty</span><span> </span><span>describing</span><span> </span><span>smell</span><span> </span><span>because</span><span> </span><span>they</span><span> </span><span>lack</span><span> </span><span>the</span><span> </span><span>appropriate</span><span><input placeholder=\"38\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>.</span></span></div><div><span><span>39</span></span><span><span>The</span><span> </span><span>sense</span><span> </span><span>of</span><span> </span><span>smell</span><span> </span><span>may</span><span> </span><span>involve</span><span> </span><span>response</span><span> </span><span>to</span><span><input placeholder=\"39\" type=\"text\" value=\"\" data-q=\"Q39\"></span><span>which</span><span> </span><span>do</span><span> </span><span>not</span><span> </span><span>smell</span><span>, </span><span>in</span><span> </span><span>addition</span><span> </span><span>to</span><span> </span><span>obvious</span><span> </span><span>odours</span><span>.</span></span></div><div><span><span>40</span></span><span><span>Odours</span><span> </span><span>regarded</span><span> </span><span>as</span><span> </span><span>unpleasant</span><span> </span><span>in</span><span> </span><span>certain</span><span><input placeholder=\"40\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>are</span><span> </span><span>not</span><span> </span><span>regarded</span><span> </span><span>as</span><span> </span><span>unpleasant</span><span> </span><span>in</span><span> </span><span>others</span><span>.</span></span></div></div></div></div></div>"
 }

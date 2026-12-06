@@ -638,7 +638,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -772,7 +772,7 @@
       "word": "industrial",
       "ipa": "/ɪnˈdʌs.tri.əl/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -952,7 +952,7 @@
       "word": "basis",
       "ipa": "/ˈbeɪ.sɪs/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -1182,7 +1182,7 @@
       "word": "whistle",
       "ipa": "/ˈwɪs.əl/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -1200,7 +1200,7 @@
       "word": "tide",
       "ipa": "/taɪd/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1620,7 +1620,7 @@
       "word": "evidence",
       "ipa": "/ˈev.ɪ.dəns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology",
         "Science & Space"
@@ -1662,7 +1662,7 @@
       "word": "inland",
       "ipa": "/ˌɪnˈlænd/",
       "pos": "adj.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "Transport & Infrastructure"
@@ -1992,7 +1992,7 @@
       "word": "sort",
       "ipa": "/sɔːt/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Business & Economy"
@@ -2161,7 +2161,7 @@
       "word": "retain",
       "ipa": "/rɪˈteɪn/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "History & Archaeology"
@@ -2181,7 +2181,7 @@
       "word": "commercial",
       "ipa": "/kəˈmɜː.ʃəl/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -2205,7 +2205,7 @@
       "word": "administrative",
       "ipa": "/ədˈmɪn.ɪ.strə.tɪv/",
       "pos": "adj.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Law, Crime & Governance",
         "Urbanization & Architecture"
@@ -2256,7 +2256,7 @@
       "word": "expand",
       "ipa": "/ɪkˈspænd/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Business & Economy"
@@ -2359,7 +2359,7 @@
       "word": "infrastructure",
       "ipa": "/ˈɪn.frəˌstrʌk.tʃər/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Transport & Infrastructure",
         "Urbanization & Architecture"
@@ -2570,7 +2570,7 @@
       "word": "claim",
       "ipa": "/kleɪm/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Education & Learning"
@@ -2597,7 +2597,7 @@
       "word": "contradict",
       "ipa": "/ˌkɒn.trəˈdɪkt/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Media & Communication",
         "Education & Learning"
@@ -2709,6 +2709,1006 @@
       ],
       "found_in": "question",
       "context": "Ports have to establish a common language of trade."
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "No city can be simply a port but must be involved in a variety of other activities."
+    },
+    {
+      "word": "advantage",
+      "ipa": "/ədˈvɑːntɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "lợi thế, ưu điểm",
+      "word_family": [
+        "advantage (v.)",
+        "advantaged (adj.)",
+        "advantageous (adj.)",
+        "advantageously (adv.)",
+        "disadvantage (n.)",
+        "disadvantage (v.)",
+        "disadvantaged (adj.)",
+        "disadvantageous (adj.)",
+        "disadvantageously (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Ports take advantage of the need for breaking up the bulk material where water and land transport meet and where loading and unloading costs can be minimised by refining raw materials or turning them into finished goods."
+    },
+    {
+      "word": "clothing",
+      "ipa": "/ˈkləʊ.ðɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "quần áo, trang phục",
+      "word_family": [
+        "cloth (n.)",
+        "clothe (v.)",
+        "clothed (adj.)",
+        "clothes (n.)",
+        "unclothed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But each basic worker requires food, housing, clothing and other such services."
+    },
+    {
+      "word": "connection",
+      "ipa": "/kəˈnekʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Media & Communication",
+        "Health & Medicine",
+        "Education & Learning",
+        "History & Archaeology",
+        "Transport & Infrastructure",
+        "Business & Economy"
+      ],
+      "meaning_vi": "mối liên hệ, sự kết nối",
+      "word_family": [
+        "connect (v.)",
+        "connected (adj.)",
+        "connectedness (n.)",
+        "unconnected (adj.)",
+        "connectivity (n.)",
+        "connector (n.)",
+        "connective (adj.)",
+        "disconnect (v.)",
+        "disconnected (adj.)",
+        "disconnection (n.)",
+        "reconnect (v.)",
+        "reconnection (n.)",
+        "interconnect (v.)",
+        "interconnected (adj.)",
+        "interconnection (n.)"
+      ],
+      "found_in": "both",
+      "context": "Port cities become industrial, financial and service centres and political capitals because of their water connections and the urban concentration which arises there and later draws to it railways, highways and air routes."
+    },
+    {
+      "word": "cultural",
+      "ipa": "/ˈkʌl.tʃər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thuộc văn hóa",
+      "word_family": [
+        "culture (n./v.)",
+        "cultured (adj.)",
+        "uncultured (adj.)",
+        "culturally (adv.)",
+        "multicultural (adj.)",
+        "multiculturalism (n.)",
+        "intercultural (adj.)",
+        "subculture (n.)",
+        "subcultural (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "We understand a port as a centre of land-sea exchange, and as a major source of livelihood and a major force for cultural mixing."
+    },
+    {
+      "word": "culture",
+      "ipa": "/ˈkʌltʃə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "văn hóa",
+      "word_family": [
+        "culture (v.)",
+        "cultural (adj.)",
+        "culturally (adv.)",
+        "cultured (adj.)",
+        "uncultured (adj.)",
+        "multicultural (adj.)",
+        "multiculturalism (n.)",
+        "intercultural (adj.)",
+        "subculture (n.)",
+        "subcultural (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In it races, cultures, and ideas, as well as goods from a variety of places, jostle, mix and enrich each other and the life of the city."
+    },
+    {
+      "word": "goods",
+      "ipa": "/ɡʊdz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "hàng hóa",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "The port city provides a fascinating and rich understanding of the movement of people and goods around the world."
+    },
+    {
+      "word": "housing",
+      "ipa": "/ˈhaʊzɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "nhà ở, chỗ ở",
+      "word_family": [
+        "house (n.)",
+        "house (v.)",
+        "household (n.)",
+        "household (adj.)",
+        "householder (n.)",
+        "rehouse (v.)",
+        "unhoused (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But each basic worker requires food, housing, clothing and other such services."
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Poor harbours can be improved with breakwaters and dredging if there is a demand for a port."
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tăng, làm tăng lên",
+      "word_family": [
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Sea ports have been transformed by the advent of powered vessels, whose size and draught have increased."
+    },
+    {
+      "word": "link",
+      "ipa": "/lɪŋk/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Technology & Innovation",
+        "Science & Space",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Media & Communication",
+        "History & Archaeology",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "liên kết, gắn liền",
+      "word_family": [
+        "link (n.)",
+        "linkage (n.)",
+        "linked (adj.)",
+        "unlinked (adj.)",
+        "unlink (v.)",
+        "interlink (v.)",
+        "interlinked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The smell of the sea and the harbour, the sound of boat whistles or the moving tides are symbols of their multiple links with a wide world, samples of which are present in microcosm within their own urban areas."
+    },
+    {
+      "word": "mainly",
+      "ipa": "/ˈmeɪn.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "chủ yếu",
+      "word_family": [
+        "main (adj.)",
+        "main (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Calcutta traded mainly with other parts of India and so on."
+    },
+    {
+      "word": "major",
+      "ipa": "/ˈmeɪdʒər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Work & Career",
+        "Health & Medicine",
+        "Science & Space",
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chính, chuyên ngành chính",
+      "word_family": [
+        "major (v.)",
+        "major (n.)",
+        "majority (n.)",
+        "majorly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "We understand a port as a centre of land-sea exchange, and as a major source of livelihood and a major force for cultural mixing."
+    },
+    {
+      "word": "movement",
+      "ipa": "/ˈmuːvmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "trào lưu, phong trào; sự di chuyển",
+      "word_family": [
+        "move (v.)",
+        "move (n.)",
+        "movable (adj.)",
+        "moveable (adj.)",
+        "immovable (adj.)",
+        "immovably (adv.)",
+        "moving (adj.)",
+        "movingly (adv.)",
+        "moved (adj.)",
+        "unmoved (adj.)",
+        "unmoving (adj.)",
+        "mover (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The port city provides a fascinating and rich understanding of the movement of people and goods around the world."
+    },
+    {
+      "word": "period",
+      "ipa": "/ˈpɪəriəd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "giai đoạn, khoảng thời gian",
+      "word_family": [
+        "periodic (adj.)",
+        "periodical (adj.)",
+        "periodical (n.)",
+        "periodically (adv.)",
+        "periodicity (n.)",
+        "aperiodic (adj.)",
+        "periodize (v.)",
+        "periodization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "What evidence we have suggests that domestic trade was greater at all periods than external trade."
+    },
+    {
+      "word": "population",
+      "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "dân số, quần thể",
+      "word_family": [
+        "populate (v.)",
+        "populated (adj.)",
+        "unpopulated (adj.)",
+        "populous (adj.)",
+        "populace (n.)",
+        "overpopulate (v.)",
+        "overpopulated (adj.)",
+        "overpopulation (n.)",
+        "underpopulated (adj.)",
+        "depopulate (v.)",
+        "depopulation (n.)",
+        "repopulate (v.)",
+        "repopulation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Most of any city's population is engaged in providing goods and services for the city itself."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "But do ports all produce a range of common urban characteristics which justify classifying port cities together under a single generic label?"
+    },
+    {
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cung cấp, bố trí sẵn",
+      "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The port city provides a fascinating and rich understanding of the movement of people and goods around the world."
+    },
+    {
+      "word": "railway",
+      "ipa": "/ˈreɪlweɪ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "History & Archaeology",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đường sắt",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Port cities become industrial, financial and service centres and political capitals because of their water connections and the urban concentration which arises there and later draws to it railways, highways and air routes."
+    },
+    {
+      "word": "receive",
+      "ipa": "/rɪˈsiːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhận được",
+      "word_family": [
+        "receipt (n.)",
+        "received (adj.)",
+        "receiver (n.)",
+        "receivership (n.)",
+        "reception (n.)",
+        "receptionist (n.)",
+        "receptive (adj.)",
+        "receptively (adv.)",
+        "receptiveness (n.)",
+        "receptivity (n.)",
+        "recipient (n.)"
+      ],
+      "found_in": "passage",
+      "context": "All ports handle, unload, sort, alter, process, repack, and reship most of what they receive."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Many formerly important ports have become economically and physically less accessible as a result."
+    },
+    {
+      "word": "service",
+      "ipa": "/ˈsɜː.vɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "dịch vụ, phòng hỗ trợ",
+      "word_family": [
+        "service (v.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "serviceable (adj.)",
+        "unserviceable (adj.)",
+        "servicing (n.)",
+        "serving (n.)",
+        "serving (adj.)",
+        "disservice (n.)"
+      ],
+      "found_in": "both",
+      "context": "Port cities become industrial, financial and service centres and political capitals because of their water connections and the urban concentration which arises there and later draws to it railways, highways and air routes."
+    },
+    {
+      "word": "source",
+      "ipa": "/sɔːs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Science & Space",
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Work & Career",
+        "Business & Economy"
+      ],
+      "meaning_vi": "nguồn (thông tin, tài liệu)",
+      "word_family": [
+        "source (v.)",
+        "sourcing (n.)",
+        "outsource (v.)",
+        "outsourcing (n.)",
+        "resource (n.)",
+        "resource (v.)",
+        "resourceful (adj.)",
+        "resourcefully (adv.)",
+        "resourcefulness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We understand a port as a centre of land-sea exchange, and as a major source of livelihood and a major force for cultural mixing."
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "đề nghị, gợi ý",
+      "word_family": [
+        "suggestion (n.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "What evidence we have suggests that domestic trade was greater at all periods than external trade."
+    },
+    {
+      "word": "transport",
+      "ipa": "/trænˈspɔːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Technology & Innovation",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "vận chuyển, chuyên chở",
+      "word_family": [
+        "transport (n.)",
+        "transportation (n.)",
+        "transporter (n.)",
+        "transportable (adj.)",
+        "transportability (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Water transport means cheap access, the chief basis of all port cities."
+    },
+    {
+      "word": "variety",
+      "ipa": "/vəˈraɪ.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Work & Career",
+        "Environment & Nature",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "sự đa dạng, nhiều loại",
+      "word_family": [
+        "vary (v.)",
+        "variable (adj.)",
+        "variable (n.)",
+        "variability (n.)",
+        "variably (adv.)",
+        "invariable (adj.)",
+        "invariably (adv.)",
+        "variant (n.)",
+        "variant (adj.)",
+        "variation (n.)",
+        "varied (adj.)",
+        "unvaried (adj.)",
+        "various (adj.)",
+        "variously (adv.)",
+        "varying (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In it races, cultures, and ideas, as well as goods from a variety of places, jostle, mix and enrich each other and the life of the city."
+    },
+    {
+      "word": "visitor",
+      "ipa": "/ˈvɪzɪtə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du khách, khách tham quan",
+      "word_family": [
+        "visit (v.)",
+        "visit (n.)",
+        "visiting (adj.)",
+        "visitation (n.)",
+        "revisit (v.)",
+        "unvisited (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Even a casual visitor cannot mistake them as anything but port cities."
+    },
+    {
+      "word": "account",
+      "ipa": "/əˈkaʊnt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Media & Communication",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning"
+      ],
+      "meaning_vi": "bản tường thuật, lời kể; sổ sách kế toán",
+      "word_family": [
+        "account (v.)",
+        "accountable (adj.)",
+        "unaccountable (adj.)",
+        "unaccountably (adv.)",
+        "accountability (n.)",
+        "accountant (n.)",
+        "accountancy (n.)",
+        "accounting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They remain different kinds of places from non-port cities and their port functions account for that difference."
+    },
+    {
+      "word": "capital",
+      "ipa": "/ˈkæp.ɪ.təl/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "nguồn vốn, tiền vốn",
+      "word_family": [
+        "capital (adj.)",
+        "capitalism (n.)",
+        "capitalist (n.)",
+        "capitalist (adj.)",
+        "capitalistic (adj.)",
+        "capitalize (v.)",
+        "capitalise (v.)",
+        "capitalization (n.)",
+        "capitalisation (n.)",
+        "recapitalize (v.)",
+        "recapitalization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Port cities become industrial, financial and service centres and political capitals because of their water connections and the urban concentration which arises there and later draws to it railways, highways and air routes."
+    },
+    {
+      "word": "commonly",
+      "ipa": "/ˈkɒm.ən.li/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Health & Medicine",
+        "Media & Communication",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phổ biến, thường thấy",
+      "word_family": [
+        "common (adj.)",
+        "common (n.)",
+        "commonality (n.)",
+        "commonness (n.)",
+        "commonplace (adj.)",
+        "commonplace (n.)",
+        "uncommon (adj.)",
+        "uncommonly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The major examples here are oil refining and ore refining, which are commonly located at ports."
+    },
+    {
+      "word": "engaged",
+      "ipa": "/ɪnˈɡeɪdʒd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "bị cuốn hút, hứng thú tham gia",
+      "word_family": [
+        "engage (v.)",
+        "engagement (n.)",
+        "engaging (adj.)",
+        "engagingly (adv.)",
+        "disengage (v.)",
+        "disengagement (n.)",
+        "disengaged (adj.)",
+        "unengaged (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Most of any city's population is engaged in providing goods and services for the city itself."
+    },
+    {
+      "word": "expanded",
+      "ipa": "/ɪkˈspændɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning"
+      ],
+      "meaning_vi": "được mở rộng",
+      "word_family": [
+        "expand (v.)",
+        "expandable (adj.)",
+        "expanding (adj.)",
+        "expanse (n.)",
+        "expansion (n.)",
+        "expansionary (adj.)",
+        "expansionism (n.)",
+        "expansionist (n.)",
+        "expansionist (adj.)",
+        "expansive (adj.)",
+        "expansively (adv.)",
+        "expansiveness (n.)",
+        "unexpanded (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ncial, and administrative centres are still grouped around their harbours even though each city has expanded into a metropolis."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Water transport means cheap access, the chief basis of all port cities."
+    },
+    {
+      "word": "distinguished",
+      "ipa": "/dɪˈstɪŋɡwɪʃt/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "lỗi lạc, xuất chúng, danh tiếng",
+      "word_family": [
+        "distinguish (v.)",
+        "distinguishable (adj.)",
+        "indistinguishable (adj.)",
+        "undistinguished (adj.)",
+        "distinguishing (adj.)",
+        "distinct (adj.)",
+        "distinctly (adv.)",
+        "distinction (n.)",
+        "distinctive (adj.)",
+        "distinctively (adv.)",
+        "distinctiveness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A port must be distinguished from a harbour."
+    },
+    {
+      "word": "distinguishing",
+      "ipa": "/dɪˈstɪŋɡwɪʃɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "đặc trưng, dùng để phân biệt hoặc nhận dạng",
+      "word_family": [
+        "distinguish (v.)",
+        "distinguishable (adj.)",
+        "indistinguishable (adj.)",
+        "distinguished (adj.)",
+        "undistinguished (adj.)",
+        "distinct (adj.)",
+        "distinctly (adv.)",
+        "distinction (n.)",
+        "distinctive (adj.)",
+        "distinctively (adv.)",
+        "distinctiveness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Do they have enough in common to warrant distinguishing them from other kinds of cities?"
+    },
+    {
+      "word": "dredging",
+      "ipa": "/ˈdredʒ.ɪŋ/",
+      "pos": "n",
+      "cefr": "C2",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "việc nạo vét đáy biển",
+      "word_family": [
+        "dredge (n.)",
+        "dredge (v.)",
+        "dredger (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Poor harbours can be improved with breakwaters and dredging if there is a demand for a port."
     }
   ],
   "phrasal_verbs": [
@@ -2861,5 +3861,6 @@
         "Urbanization & Architecture"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 27-30</strong></div><div><div><p>Reading Passage 3 has seven paragraphs, A-G.</p><p>From the list of headings below choose the most suitable headings for paragraphs B-E.</p><p>Choose the correct number, <strong>i-viii</strong>, in boxes 27-30 on your answer sheet.</p></div><div><div><div><span><span>List</span><span> </span><span>of</span><span> </span><span>Headings</span></span></div><ul><li><span>i.</span><span><span>A</span><span> </span><span>truly</span><span> </span><span>international</span><span> </span><span>environment</span></span></li><li><span>ii.</span><span><span>Once</span><span> </span><span>a</span><span> </span><span>port</span><span> </span><span>city</span><span>, </span><span>always</span><span> </span><span>a</span><span> </span><span>port</span><span> </span><span>city</span></span></li><li><span>iii.</span><span><span>Good</span><span> </span><span>ports</span><span> </span><span>make</span><span> </span><span>huge</span><span> </span><span>profits</span></span></li><li><span>iv.</span><span><span>How</span><span> </span><span>the</span><span> </span><span>port</span><span> </span><span>changes</span><span> </span><span>a</span><span> </span><span>city</span><span>'</span><span>s</span><span> </span><span>infrastructure</span></span></li><li><span>v.</span><span><span>Reasons</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>decline</span><span> </span><span>of</span><span> </span><span>ports</span></span></li><li><span>vi.</span><span><span>Relative</span><span> </span><span>significance</span><span> </span><span>of</span><span> </span><span>trade</span><span> </span><span>and</span><span> </span><span>service</span><span> </span><span>industry</span></span></li><li><span>vii.</span><span><span>Ports</span><span> </span><span>and</span><span> </span><span>harbours</span></span></li><li><span>viii.</span><span><span>The</span><span> </span><span>demands</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>oil</span><span> </span><span>industry</span></span></li></ul></div><div><div><span><em> (Example) </em><span><span>Paragraph</span><span> </span><span>A</span><span><button type=\"button\" disabled=\"\"><span><span>vii</span></span></button></span></span></span></div><div><span><span>27</span></span><span><span>Paragraph</span><span> </span><span>B</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div><div><span><span>28</span></span><span><span>Paragraph</span><span> </span><span>C</span><span><button type=\"button\"><span><span>28</span></span></button></span></span></div><div><span><span>29</span></span><span><span>Paragraph</span><span> </span><span>D</span><span><button type=\"button\"><span><span>29</span></span></button></span></span></div><div><span><span>30</span></span><span><span>Paragraph</span><span> </span><span>E</span><span><button type=\"button\"><span><span>30</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 31-34</strong></div><div><div><p>Look at the following descriptions (Questions 31-34) of some port cities mentioned in Reading Passage 3.</p><p>Match the pairs of cities (A-H) listed below, with the descriptions.</p><p>Choose the correct letter, <strong>A-H</strong>, next to Questions 31-34.</p></div><div><div><ul><li><span>A.</span><span><span>Bombay</span><span> </span><span>and</span><span> </span><span>Buenos</span><span> </span><span>Aires</span></span></li><li><span>B.</span><span><span>Hong</span><span> </span><span>Kong</span><span> </span><span>and</span><span> </span><span>Salem</span></span></li><li><span>C.</span><span><span>Istanbul</span><span> </span><span>and</span><span> </span><span>Jakarta</span></span></li><li><span>D.</span><span><span>Madras</span><span> </span><span>and</span><span> </span><span>Colombo</span></span></li><li><span>E.</span><span><span>New</span><span> </span><span>York</span><span> </span><span>and</span><span> </span><span>Bristol</span></span></li><li><span>F.</span><span><span>Plymouth</span><span> </span><span>and</span><span> </span><span>Melaka</span></span></li><li><span>G.</span><span><span>Singapore</span><span> </span><span>and</span><span> </span><span>Yokohama</span></span></li><li><span>H.</span><span><span>Surat</span><span> </span><span>and</span><span> </span><span>London</span></span></li></ul></div><div><div><span><span>31</span></span><span><span>required</span><span> </span><span>considerable</span><span> </span><span>harbour</span><span> </span><span>development</span><span><button type=\"button\"><span><span>31</span></span></button></span></span></div><div><span><span>32</span></span><span><span>began</span><span> </span><span>as</span><span> </span><span>ports</span><span> </span><span>but</span><span> </span><span>other</span><span> </span><span>facilities</span><span> </span><span>later</span><span> </span><span>dominated</span><span><button type=\"button\"><span><span>32</span></span></button></span></span></div><div><span><span>33</span></span><span><span>lost</span><span> </span><span>their</span><span> </span><span>prominence</span><span> </span><span>when</span><span> </span><span>large</span><span> </span><span>ships</span><span> </span><span>could</span><span> </span><span>not</span><span> </span><span>be</span><span> </span><span>accommodated</span><span><button type=\"button\"><span><span>33</span></span></button></span></span></div><div><span><span>34</span></span><span><span>maintain</span><span> </span><span>their</span><span> </span><span>business</span><span> </span><span>centres</span><span> </span><span>near</span><span> </span><span>the</span><span> </span><span>port</span><span> </span><span>waterfront</span><span><button type=\"button\"><span><span>34</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 35-40</strong></div><div><div><p>Do the following statements agree with the claims of the writer in Reading Passage 3?</p><p>In boxes 35-40 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>YES</strong></em></td><td><em>if the statement agrees with the claims of the writer</em></td></tr><tr><td><em><strong>NO</strong></em></td><td><em>if the statement contradicts the claims of the writer</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if it is impossible to say what the writer thinks about this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>35</span></span><span><span>Cities</span><span> </span><span>cease</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>port</span><span> </span><span>cities</span><span> </span><span>when</span><span> </span><span>other</span><span> </span><span>functions</span><span> </span><span>dominate</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>36</span></span><span><span>In</span><span> </span><span>the</span><span> </span><span>past</span><span>, </span><span>many</span><span> </span><span>port</span><span> </span><span>cities</span><span> </span><span>did</span><span> </span><span>more</span><span> </span><span>trade</span><span> </span><span>within</span><span> </span><span>their</span><span> </span><span>own</span><span> </span><span>country</span><span> </span><span>than</span><span> </span><span>with</span><span> </span><span>overseas</span><span> </span><span>ports</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>37</span></span><span><span>Most</span><span> </span><span>people</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>port</span><span> </span><span>city</span><span> </span><span>are</span><span> </span><span>engaged</span><span> </span><span>in</span><span> </span><span>international</span><span> </span><span>trade</span><span> </span><span>and</span><span> </span><span>finance</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>38</span></span><span><span>Ports</span><span> </span><span>attract</span><span> </span><span>many</span><span> </span><span>subsidiary</span><span> </span><span>and</span><span> </span><span>independent</span><span> </span><span>industries</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>39</span></span><span><span>Ports</span><span> </span><span>have</span><span> </span><span>to</span><span> </span><span>establish</span><span> </span><span>a</span><span> </span><span>common</span><span> </span><span>language</span><span> </span><span>of</span><span> </span><span>trade</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>40</span></span><span><span>Ports</span><span> </span><span>often</span><span> </span><span>have</span><span> </span><span>river</span><span> </span><span>connections</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div>"
 }

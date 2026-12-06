@@ -107,7 +107,7 @@
       "word": "landscape",
       "ipa": "/ˈlænd.skeɪp/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Environment & Nature"
@@ -144,7 +144,7 @@
       "word": "focus",
       "ipa": "/ˈfəʊ.kəs/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -163,7 +163,7 @@
       "word": "vegetation",
       "ipa": "/ˌvedʒ.ɪˈteɪ.ʃən/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -320,7 +320,7 @@
       "word": "impact",
       "ipa": "/ˈɪm.pækt/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Urbanization & Architecture"
@@ -358,7 +358,7 @@
       "word": "inland",
       "ipa": "/ˈɪn.lənd/",
       "pos": "adj.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Urbanization & Architecture"
@@ -558,7 +558,7 @@
       "word": "mechanism",
       "ipa": "/ˈmek.ə.nɪ.zəm/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Technology & Innovation"
@@ -582,7 +582,7 @@
       "word": "regulate",
       "ipa": "/ˈreɡ.jə.leɪt/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -630,7 +630,7 @@
       "word": "evaporate",
       "ipa": "/ɪˈvæp.ə.reɪt/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -759,7 +759,7 @@
       "word": "exploit",
       "ipa": "/ɪkˈsplɔɪt/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Urbanization & Architecture"
@@ -781,7 +781,7 @@
       "word": "force",
       "ipa": "/fɔːs/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -812,7 +812,7 @@
       "word": "filter",
       "ipa": "/ˈfɪl.tər/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1198,7 +1198,7 @@
       "word": "canyon",
       "ipa": "/ˈkæn.jən/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "Environment & Nature"
@@ -1227,7 +1227,7 @@
       "word": "enclose",
       "ipa": "/ɪnˈkləʊz/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1348,6 +1348,198 @@
       ],
       "found_in": "question",
       "context": "trees require a lot of sunlight, water and space to grow"
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…, and much less windy.In fact, trees and planting of various kinds can be used to make city streets actually less dangerous in particular areas.How do trees do all that, you ask?Well, the main difference between a tree and a building is a tree has go…"
+    },
+    {
+      "word": "chance",
+      "ipa": "/tʃɑːns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "cơ hội, khả năng",
+      "word_family": [
+        "chance (v.)",
+        "chancy (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…water to grow, they also need some sunlight to grow, and you need room to put them.If you have the chance of knocking buildings down and replacing them.Then suddenly you can start looking at different ways to design the streets and to introduce..."
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…y sweat.This means that they can humidify the air and cool it, a property which can be exploited to improve the local climate.Trees can also help break the force of winds.The reason that high buildings make it windier at ground level is that as the w…"
+    },
+    {
+      "word": "knock",
+      "ipa": "/nɒk/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "va chạm, đụng vào",
+      "word_family": [
+        "knock (n.)",
+        "knocker (n.)",
+        "knocking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…grow, they also need some sunlight to grow, and you need room to put them.If you have the chance of knocking buildings down and replacing them.Then suddenly you can start looking at different ways to design the streets and to introduce..."
+    },
+    {
+      "word": "suddenly",
+      "ipa": "/ˈsʌdənli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đột ngột, bất ngờ",
+      "word_family": [
+        "sudden (adj.)",
+        "sudden (n.)",
+        "suddenness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…you need room to put them.If you have the chance of knocking buildings down and replacing them.Then suddenly you can start looking at different ways to design the streets and to introduce..."
+    },
+    {
+      "word": "temperature",
+      "ipa": "/ˈtem.prə.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nhiệt độ",
+      "word_family": [],
+      "found_in": "both",
+      "context": "…e main difference between a tree and a building is a tree has got an internal mechanism to keep the temperature regulated.It evaporates water through its leaves, and that means that the temperature of the leaves is never very far from our own body te…"
+    },
+    {
+      "word": "enclosed",
+      "ipa": "/ɪnˈkləʊzd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "kín, khép kín, chật hẹp",
+      "word_family": [
+        "enclose (v.)",
+        "enclosure (n.)",
+        "unenclosed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…e is not a great deal you can do if you have what we call a street canyon.A whole set of high rises enclosed in a narrow street.Trees need water to grow, they also need some sunlight to grow, and you need room to put them.If you have the chance of kn…"
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ternal mechanism to keep the temperature regulated.It evaporates water through its leaves, and that means that the temperature of the leaves is never very far from our own body temperature.The temperature of a building surface on a hot sunny day can…"
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…hich can be exploited to improve the local climate.Trees can also help break the force of winds.The reason that high buildings make it windier at ground level is that as the wind goes higher and higher, it goes faster and faster.When the wind hits th…"
     }
   ],
   "phrasal_verbs": [
@@ -1417,7 +1609,7 @@
     },
     {
       "phrase": "build up",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1449,7 +1641,7 @@
     },
     {
       "phrase": "take up",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1577,5 +1769,283 @@
         "Urbanization & Architecture"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam4/cam4-t1-l4.mp3",
+  "audio_duration": 337.49,
+  "audio_sync": [
+    [
+      0,
+      10,
+      78,
+      0,
+      4.98
+    ],
+    [
+      0,
+      78,
+      134,
+      6.12,
+      10.06
+    ],
+    [
+      0,
+      134,
+      185,
+      50.22,
+      54.24
+    ],
+    [
+      1,
+      8,
+      39,
+      57.58,
+      58.72
+    ],
+    [
+      1,
+      39,
+      104,
+      59.48,
+      63.04
+    ],
+    [
+      1,
+      104,
+      162,
+      63.98,
+      67.22
+    ],
+    [
+      1,
+      162,
+      335,
+      67.9,
+      79.56
+    ],
+    [
+      1,
+      335,
+      385,
+      80.65,
+      83.15
+    ],
+    [
+      1,
+      385,
+      481,
+      84.26,
+      90.36
+    ],
+    [
+      1,
+      481,
+      624,
+      91.14,
+      100.58
+    ],
+    [
+      1,
+      624,
+      771,
+      101.78,
+      113.7
+    ],
+    [
+      1,
+      771,
+      893,
+      114.65,
+      123.37
+    ],
+    [
+      1,
+      893,
+      927,
+      124.61,
+      126.83
+    ],
+    [
+      1,
+      927,
+      1057,
+      128.9,
+      137.96
+    ],
+    [
+      1,
+      1057,
+      1195,
+      138.94,
+      148.04
+    ],
+    [
+      1,
+      1195,
+      1303,
+      149.05,
+      156.47
+    ],
+    [
+      1,
+      1304,
+      1378,
+      157.94,
+      162.68
+    ],
+    [
+      1,
+      1378,
+      1496,
+      164,
+      171.6
+    ],
+    [
+      1,
+      1496,
+      1541,
+      171.6,
+      180.13
+    ],
+    [
+      1,
+      1541,
+      1674,
+      181.39,
+      190.41
+    ],
+    [
+      1,
+      1674,
+      1730,
+      191.26,
+      194.56
+    ],
+    [
+      1,
+      1730,
+      1860,
+      195.28,
+      203.46
+    ],
+    [
+      1,
+      1860,
+      1900,
+      204.5,
+      206.38
+    ],
+    [
+      1,
+      1900,
+      2036,
+      207.96,
+      216.88
+    ],
+    [
+      1,
+      2036,
+      2125,
+      218.74,
+      224.64
+    ],
+    [
+      1,
+      2125,
+      2275,
+      225.74,
+      235.06
+    ],
+    [
+      1,
+      2275,
+      2403,
+      236.96,
+      243.96
+    ],
+    [
+      1,
+      2403,
+      2493,
+      245.1,
+      250.24
+    ],
+    [
+      1,
+      2493,
+      2592,
+      251.53,
+      257.73
+    ],
+    [
+      1,
+      2592,
+      2627,
+      258.87,
+      260.73
+    ],
+    [
+      1,
+      2627,
+      2667,
+      260.73,
+      263.61
+    ],
+    [
+      1,
+      2667,
+      2735,
+      264.43,
+      268.17
+    ],
+    [
+      1,
+      2735,
+      2813,
+      269.23,
+      273.47
+    ],
+    [
+      1,
+      2813,
+      2867,
+      274.13,
+      277.83
+    ],
+    [
+      1,
+      2867,
+      2961,
+      279.62,
+      286.44
+    ],
+    [
+      1,
+      2961,
+      3030,
+      287.52,
+      291.18
+    ],
+    [
+      1,
+      3030,
+      3125,
+      291.72,
+      297.9
+    ],
+    [
+      2,
+      10,
+      39,
+      301.46,
+      303.74
+    ],
+    [
+      2,
+      39,
+      88,
+      304.51,
+      307.45
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN TWO WORDS</strong> for each answer.</p></div><div><div><div><span><span>THE</span><span> </span><span>URBAN</span><span> </span><span>LANDSCAPE</span></span></div><div><div><strong><span><span>Two</span><span> </span><span>areas</span><span> </span><span>of</span><span> </span><span>focus</span><span>:</span></span></strong><ul><li><span><span>the</span><span> </span><span>effect</span><span> </span><span>of</span><span> </span><span>vegetation</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>urban</span><span> </span><span>climate</span></span></li><li><span><span>ways</span><span> </span><span>of</span><span> </span><span>planning</span><span> </span><span>our</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span><span>better</span></span></li></ul></div><div><strong><span><span>Large-scale</span><span> </span><span>impact</span><span> </span><span>of</span><span> </span><span>trees</span><span>:</span></span></strong><ul><li><span><span>they</span><span> </span><span>can</span><span> </span><span>make</span><span> </span><span>cities</span><span> </span><span>more</span><span> </span><span>or</span><span> </span><span>less</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span></span></li><li><span><span>in</span><span> </span><span>summer</span><span> </span><span>they</span><span> </span><span>can</span><span> </span><span>make</span><span> </span><span>cities</span><span> </span><span>cooler</span></span></li><li><span><span>they</span><span> </span><span>can</span><span> </span><span>make</span><span> </span><span>inland</span><span> </span><span>cities</span><span> </span><span>more</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span></span></li></ul></div><div><strong><span><span>Local</span><span> </span><span>impact</span><span> </span><span>of</span><span> </span><span>trees</span><span>:</span></span></strong><ul><li><div><span><span>they</span><span> </span><span>can</span><span> </span><span>make</span><span> </span><span>local</span><span> </span><span>areas</span></span></div><ul><li><span><span>more</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span></span></li><li><span><span>cooler</span></span></li><li><span><span>more</span><span> </span><span>humid</span></span></li><li><span><span>less</span><span> </span><span>windy</span></span></li><li><span><span>less</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span></span></li></ul></li></ul></div><div><span><span>Comparing</span><span> </span><span>trees</span><span> </span><span>and</span><span> </span><span>buildings</span></span></div><div><strong><span><span>Temperature</span><span> </span><span>regulation</span><span>:</span></span></strong><ul><li><span><span>trees</span><span> </span><span>evaporate</span><span> </span><span>water</span><span> </span><span>through</span><span> </span><span>their</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span></span></li><li><span><span>building</span><span> </span><span>surfaces</span><span> </span><span>may</span><span> </span><span>reach</span><span> </span><span>high</span><span> </span><span>temperatures</span></span></li></ul></div><div><strong><span><span>Wind</span><span> </span><span>force</span><span>:</span></span></strong><ul><li><span><span>tall</span><span> </span><span>buildings</span><span> </span><span>cause</span><span> </span><span>more</span><span> </span><span>wind</span><span> </span><span>at</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>level</span></span></li><li><span><span>trees</span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>the</span><span> </span><span>wind</span><span> </span><span>force</span></span></li></ul></div><div><strong><span><span>Noise</span><span>:</span></span></strong><ul><li><span><span>trees</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>small</span><span> </span><span>effect</span><span> </span><span>on</span><span> </span><span>traffic</span><span> </span><span>noise</span></span></li><li><span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span><span>frequency</span><span> </span><span>noise</span><span> </span><span>passes</span><span> </span><span>through</span><span> </span><span>trees</span></span></li></ul></div><div><strong><span><span>Important</span><span> </span><span>points</span><span> </span><span>to</span><span> </span><span>consider</span><span>:</span></span></strong><ul><li><span><span>trees</span><span> </span><span>require</span><span> </span><span>a</span><span> </span><span>lot</span><span> </span><span>of</span><span> </span><span>sunlight</span><span>, </span><span>water</span><span> </span><span>and</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>to</span><span> </span><span>grow</span></span></li></ul></div></div></div></div></div>"
 }

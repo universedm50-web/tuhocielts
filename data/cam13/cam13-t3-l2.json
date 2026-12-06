@@ -289,7 +289,7 @@
       "word": "incredibly",
       "ipa": "/ɪnˈkredəbli/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -324,7 +324,7 @@
       "word": "accessible",
       "ipa": "/əkˈsesəbl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Travel, Leisure & Sports",
         "Society & Demographics"
@@ -680,7 +680,7 @@
       "word": "surprisingly",
       "ipa": "/səˈpraɪzɪŋli/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -988,7 +988,7 @@
       "word": "permanent",
       "ipa": "/ˈpɜːmənənt/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1028,7 +1028,7 @@
       "word": "membership",
       "ipa": "/ˈmembəʃɪp/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Business & Economy"
@@ -1241,7 +1241,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1303,7 +1303,7 @@
       "word": "experience",
       "ipa": "/ɪkˈspɪəriəns/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1464,7 +1464,7 @@
       "word": "enjoyable",
       "ipa": "/ɪnˈdʒɔɪəbl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1504,7 +1504,7 @@
       "word": "injury",
       "ipa": "/ˈɪndʒəri/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Travel, Leisure & Sports"
@@ -1524,7 +1524,7 @@
       "word": "unimportant",
       "ipa": "/ˌʌnɪmˈpɔːtnt/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1595,7 +1595,7 @@
       "word": "lack",
       "ipa": "/læk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1611,7 +1611,7 @@
       "word": "confidence",
       "ipa": "/ˈkɒnfɪdəns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Education & Learning"
@@ -1718,7 +1718,7 @@
       "word": "achievable",
       "ipa": "/əˈtʃiːvəbl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -1781,7 +1781,7 @@
       "word": "reward",
       "ipa": "/rɪˈwɔːd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Work & Career"
@@ -1818,6 +1818,374 @@
       ],
       "found_in": "question",
       "context": "(E) challenge yourself"
+    },
+    {
+      "word": "boring",
+      "ipa": "/ˈbɔːrɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "nhàm chán",
+      "word_family": [
+        "bore (n.)",
+        "bore (v.)",
+        "bored (adj.)",
+        "boredom (n.)",
+        "boringly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "On the other hand, it can be quite boring or solitary."
+    },
+    {
+      "word": "chance",
+      "ipa": "/tʃɑːns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "cơ hội, khả năng",
+      "word_family": [
+        "chance (v.)",
+        "chancy (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "And with the right instructor, there's less chance of hurting yourself than with other more active sports."
+    },
+    {
+      "word": "chat",
+      "ipa": "/tʃæt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "trò chuyện, nói chuyện thân mật",
+      "word_family": [
+        "chat (n.)",
+        "chatter (v.)",
+        "chatter (n.)",
+        "chatty (adj.)",
+        "chattily (adv.)",
+        "chattiness (n.)",
+        "chatterbox (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's hard to chat to people while you're swimming lengths."
+    },
+    {
+      "word": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sự lựa chọn",
+      "word_family": [
+        "choice (adj.)",
+        "choose (v.)",
+        "choosy (adj.)",
+        "choosiness (n.)",
+        "chosen (adj.)",
+        "chooser (n.)",
+        "unchosen (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yoga is a good choice for those of you looking for exercise, which focuses on developing both a healthy mind and body."
+    },
+    {
+      "word": "crowded",
+      "ipa": "/ˈkraʊdɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "đông đúc, chật cứng",
+      "word_family": [
+        "crowd (n./v.)",
+        "uncrowded (adj.)",
+        "overcrowded (adj.)",
+        "overcrowd (v.)",
+        "crowding (n.)",
+        "overcrowding (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You often have to go very early or late, as some gyms can get very crowded."
+    },
+    {
+      "word": "hardly",
+      "ipa": "/ˈhɑːdli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Education & Learning",
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "hầu như không",
+      "word_family": [
+        "hard (adj.)",
+        "hard (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "So many people waste lots of money by signing up for membership, and then hardly ever go."
+    },
+    {
+      "word": "hurt",
+      "ipa": "/hɜːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "làm đau, bị thương",
+      "word_family": [
+        "hurt (n.)",
+        "hurt (adj.)",
+        "hurtful (adj.)",
+        "hurtfully (adv.)",
+        "hurtfulness (n.)",
+        "unhurt (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "And with the right instructor, there's less chance of hurting yourself than with other more active sports."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I think people lose interest when they don't think they're making enough progress."
+    },
+    {
+      "word": "program",
+      "ipa": "/ˈprəʊɡræm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "chương trình (đào tạo, huấn luyện)",
+      "word_family": [
+        "program (v.)",
+        "programme (n.)",
+        "programme (v.)",
+        "programmer (n.)",
+        "programming (n.)",
+        "programmable (adj.)",
+        "programmatic (adj.)",
+        "programmatically (adv.)",
+        "reprogram (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Getting a personal trainer is a good way to start your fitness program."
+    },
+    {
+      "word": "suddenly",
+      "ipa": "/ˈsʌdənli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đột ngột, bất ngờ",
+      "word_family": [
+        "sudden (adj.)",
+        "sudden (n.)",
+        "suddenness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I don't think people suddenly stop caring about improving their fitness, or decide they have more important things to do."
+    },
+    {
+      "word": "training",
+      "ipa": "/ˈtreɪ.nɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự đào tạo, huấn luyện",
+      "word_family": [
+        "train (v.)",
+        "trained (adj.)",
+        "untrained (adj.)",
+        "trainable (adj.)",
+        "trainee (n.)",
+        "trainer (n.)",
+        "retrain (v.)",
+        "retraining (n.)"
+      ],
+      "found_in": "both",
+      "context": "The first question to ask yourself is whether you would enjoy training in a gym."
+    },
+    {
+      "word": "unless",
+      "ipa": "/ənˈles/",
+      "pos": "conj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "trừ khi, nếu không",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Whatever you do, don't join a gym, unless you're sure you'll make good use of it."
+    },
+    {
+      "word": "worth",
+      "ipa": "/wɜːθ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "có giá trị bằng, đáng giá",
+      "word_family": [
+        "worth (n.)",
+        "worthy (adj.)",
+        "worthily (adv.)",
+        "worthiness (n.)",
+        "unworthy (adj.)",
+        "unworthily (adv.)",
+        "unworthiness (n.)",
+        "worthless (adj.)",
+        "worthlessly (adv.)",
+        "worthlessness (n.)",
+        "worthwhile (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It's worth investing in a high quality pair, and they don't come cheap."
+    },
+    {
+      "word": "caring",
+      "ipa": "/ˈkeərɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "chu đáo, biết quan tâm chăm sóc",
+      "word_family": [
+        "care (n.)",
+        "care (v.)",
+        "careful (adj.)",
+        "carefully (adv.)",
+        "carefulness (n.)",
+        "careless (adj.)",
+        "carelessly (adv.)",
+        "carelessness (n.)",
+        "uncaring (adj.)",
+        "carer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I don't think people suddenly stop caring about improving their fitness, or decide they have more important things to do."
+    },
+    {
+      "word": "meter",
+      "ipa": "/ˈmiːtə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "máy đo, đồng hồ đo",
+      "word_family": [
+        "meter (v.)",
+        "metered (adj.)",
+        "metric (adj.)",
+        "metrical (adj.)",
+        "metrically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Anyone can run, even if you could only run a few meters to begin with, but make sure you get the right shoes."
+    },
+    {
+      "word": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thực thi, sử dụng (quyền lợi, quyền lực)",
+      "word_family": [
+        "exercise (n.)",
+        "exercisable (adj.)",
+        "exerciser (n.)",
+        "unexercised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "That's probably got a lot to do with the fact that it's a very accessible form of exercise."
     }
   ],
   "phrasal_verbs": [
@@ -2039,5 +2407,346 @@
         "Travel, Leisure & Sports"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam13/cam13-t3-l2.mp3",
+  "audio_duration": 373.26,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      0,
+      1.08
+    ],
+    [
+      0,
+      22,
+      114,
+      2.76,
+      8.32
+    ],
+    [
+      0,
+      115,
+      171,
+      10.17,
+      14.45
+    ],
+    [
+      0,
+      172,
+      223,
+      44.92,
+      49.38
+    ],
+    [
+      1,
+      9,
+      186,
+      53.13,
+      63.79
+    ],
+    [
+      1,
+      187,
+      267,
+      65.36,
+      69.94
+    ],
+    [
+      1,
+      268,
+      360,
+      71.23,
+      76.81
+    ],
+    [
+      1,
+      361,
+      436,
+      77.43,
+      82.69
+    ],
+    [
+      1,
+      437,
+      528,
+      83.7,
+      88.94
+    ],
+    [
+      1,
+      529,
+      583,
+      90.32,
+      93.96
+    ],
+    [
+      1,
+      584,
+      675,
+      94.72,
+      99.82
+    ],
+    [
+      1,
+      676,
+      785,
+      100.54,
+      107.92
+    ],
+    [
+      1,
+      786,
+      857,
+      108.7,
+      112.78
+    ],
+    [
+      1,
+      858,
+      942,
+      114.34,
+      119.12
+    ],
+    [
+      1,
+      943,
+      992,
+      119.12,
+      122.74
+    ],
+    [
+      1,
+      993,
+      1046,
+      125.01,
+      127.79
+    ],
+    [
+      1,
+      1047,
+      1132,
+      128.58,
+      134.46
+    ],
+    [
+      1,
+      1133,
+      1187,
+      135.46,
+      138.7
+    ],
+    [
+      1,
+      1188,
+      1246,
+      139.42,
+      142.16
+    ],
+    [
+      1,
+      1247,
+      1311,
+      143.96,
+      147.46
+    ],
+    [
+      1,
+      1312,
+      1458,
+      147.46,
+      157.28
+    ],
+    [
+      1,
+      1459,
+      1546,
+      158,
+      163.16
+    ],
+    [
+      1,
+      1547,
+      1665,
+      165.06,
+      172.6
+    ],
+    [
+      1,
+      1666,
+      1703,
+      172.6,
+      175.54
+    ],
+    [
+      1,
+      1704,
+      1810,
+      176.1,
+      181.98
+    ],
+    [
+      1,
+      1811,
+      1880,
+      183.1,
+      187.56
+    ],
+    [
+      1,
+      1881,
+      1928,
+      188.08,
+      190.34
+    ],
+    [
+      1,
+      1929,
+      2000,
+      192.33,
+      196.35
+    ],
+    [
+      1,
+      2001,
+      2165,
+      197.17,
+      207.47
+    ],
+    [
+      1,
+      2166,
+      2274,
+      208.49,
+      214.81
+    ],
+    [
+      2,
+      11,
+      107,
+      218.08,
+      224.22
+    ],
+    [
+      2,
+      108,
+      149,
+      244.64,
+      248.34
+    ],
+    [
+      3,
+      9,
+      90,
+      250.9,
+      257
+    ],
+    [
+      3,
+      91,
+      180,
+      257.73,
+      263.43
+    ],
+    [
+      3,
+      181,
+      219,
+      264.48,
+      266.38
+    ],
+    [
+      3,
+      220,
+      341,
+      267.41,
+      274.85
+    ],
+    [
+      3,
+      342,
+      424,
+      275.57,
+      280.73
+    ],
+    [
+      3,
+      425,
+      508,
+      281.51,
+      286.77
+    ],
+    [
+      3,
+      509,
+      654,
+      288.71,
+      299.01
+    ],
+    [
+      3,
+      655,
+      709,
+      299.65,
+      302.53
+    ],
+    [
+      3,
+      710,
+      822,
+      304.39,
+      312.59
+    ],
+    [
+      3,
+      823,
+      914,
+      314.23,
+      319.49
+    ],
+    [
+      3,
+      915,
+      988,
+      320.57,
+      324.91
+    ],
+    [
+      3,
+      989,
+      1040,
+      325.67,
+      328.93
+    ],
+    [
+      3,
+      1041,
+      1056,
+      329.69,
+      330.69
+    ],
+    [
+      3,
+      1057,
+      1106,
+      331.39,
+      333.73
+    ],
+    [
+      4,
+      11,
+      40,
+      337.12,
+      339
+    ],
+    [
+      4,
+      41,
+      90,
+      339,
+      343.3
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-16</strong></div><div><div><p>What advantage does the speaker mention for each of the following physical activities?</p><p>Choose the correct letter, <strong>A-G</strong>, next to Questions 11-16.</p></div><div><div><div><span><span>Advantages</span></span></div><ul><li><span>A.</span><span><span>not</span><span> </span><span>dependent</span><span> </span><span>on</span><span> </span><span>season</span></span></li><li><span>B.</span><span><span>enjoyable</span></span></li><li><span>C.</span><span><span>low</span><span> </span><span>risk</span><span> </span><span>of</span><span> </span><span>injury</span></span></li><li><span>D.</span><span><span>fitness</span><span> </span><span>level</span><span> </span><span>unimportant</span></span></li><li><span>E.</span><span><span>sociable</span></span></li><li><span>F.</span><span><span>fast</span><span> </span><span>results</span></span></li><li><span>G.</span><span><span>motivating</span></span></li></ul></div><div><div><span><span>Physical</span><span> </span><span>activities</span></span></div><div><span><span>11</span></span><span><span>using</span><span> </span><span>a</span><span> </span><span>gym</span><span><button type=\"button\"><span><span>11</span></span></button></span></span></div><div><span><span>12</span></span><span><span>running</span><span><button type=\"button\"><span><span>12</span></span></button></span></span></div><div><span><span>13</span></span><span><span>swimming</span><span><button type=\"button\"><span><span>13</span></span></button></span></span></div><div><span><span>14</span></span><span><span>cycling</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><span>15</span></span><span><span>doing</span><span> </span><span>yoga</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>training</span><span> </span><span>with</span><span> </span><span>a</span><span> </span><span>personal</span><span> </span><span>trainer</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 17 and 18</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>17-18</span></span><span><span>For</span><span> </span><span>which</span><span> </span><span>TWO</span><span> </span><span>reasons</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>speaker</span><span> </span><span>say</span><span> </span><span>people</span><span> </span><span>give</span><span> </span><span>up</span><span> </span><span>going</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>gym</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>lack</span><span> </span><span>of</span><span> </span><span>time</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>loss</span><span> </span><span>of</span><span> </span><span>confidence</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>too</span><span> </span><span>much</span><span> </span><span>effort</span><span> </span><span>required</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>high</span><span> </span><span>costs</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>feeling</span><span> </span><span>less</span><span> </span><span>successful</span><span> </span><span>than</span><span> </span><span>others</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 19 and 20</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>19-20</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>pieces</span><span> </span><span>of</span><span> </span><span>advice</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>speaker</span><span> </span><span>give</span><span> </span><span>for</span><span> </span><span>setting</span><span> </span><span>goals</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>write</span><span> </span><span>goals</span><span> </span><span>down</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>have</span><span> </span><span>achievable</span><span> </span><span>aims</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>set</span><span> </span><span>a</span><span> </span><span>time</span><span> </span><span>limit</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>give</span><span> </span><span>yourself</span><span> </span><span>rewards</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>challenge</span><span> </span><span>yourself</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

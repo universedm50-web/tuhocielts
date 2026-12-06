@@ -316,7 +316,7 @@
       "word": "geographical",
       "ipa": "/ˌdʒi.əˈɡræf.ɪ.kəl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Education & Learning"
@@ -871,7 +871,7 @@
       "word": "literacy",
       "ipa": "/ˈlɪt.ər.ə.si/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -1140,7 +1140,7 @@
       "word": "overhead",
       "ipa": "/ˌəʊvəˈhed/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "Transport & Infrastructure"
@@ -1274,7 +1274,7 @@
       "word": "statistic",
       "ipa": "/stəˈtɪstɪk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Society & Demographics"
@@ -1349,6 +1349,69 @@
       ],
       "found_in": "passage",
       "context": "JULIE:Tell you what, there's a very clear map of Santiago in that tourist brochure I showed you last week.Don't you remember it?"
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thảo luận, bàn bạc",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 3.You will hear two students discussing a geography presentation they're going to give.You have some time to look at questions 21 to 26.Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "word": "rat",
+      "ipa": "/ræt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "con chuột (chuột cống/chuột đồng lớn)",
+      "word_family": [
+        "rat (v.)",
+        "ratty (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "We also need statistics on several different things.Literacy rates, yes, and school places."
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "both",
+      "context": "Well we'll need a map of course."
     }
   ],
   "phrasal_verbs": [
@@ -1494,5 +1557,521 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam7/cam7-t4-l3.mp3",
+  "audio_duration": 303.49,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0,
+      1.16
+    ],
+    [
+      0,
+      20,
+      105,
+      2.38,
+      6.94
+    ],
+    [
+      0,
+      105,
+      154,
+      8.64,
+      12.74
+    ],
+    [
+      0,
+      154,
+      205,
+      43.45,
+      47.93
+    ],
+    [
+      1,
+      6,
+      54,
+      51.91,
+      54.15
+    ],
+    [
+      2,
+      7,
+      36,
+      54.85,
+      56.83
+    ],
+    [
+      3,
+      6,
+      26,
+      57.09,
+      58.63
+    ],
+    [
+      4,
+      7,
+      50,
+      59.19,
+      61.77
+    ],
+    [
+      5,
+      6,
+      37,
+      61.77,
+      63.75
+    ],
+    [
+      6,
+      7,
+      41,
+      64.89,
+      66.33
+    ],
+    [
+      7,
+      6,
+      68,
+      67.01,
+      70.73
+    ],
+    [
+      8,
+      7,
+      21,
+      70.95,
+      71.79
+    ],
+    [
+      9,
+      6,
+      49,
+      72.78,
+      75.02
+    ],
+    [
+      10,
+      7,
+      70,
+      75.54,
+      78.64
+    ],
+    [
+      11,
+      6,
+      29,
+      79.3,
+      80.86
+    ],
+    [
+      11,
+      29,
+      48,
+      81,
+      81.84
+    ],
+    [
+      12,
+      7,
+      81,
+      82.1,
+      86.56
+    ],
+    [
+      12,
+      81,
+      135,
+      86.96,
+      89.48
+    ],
+    [
+      13,
+      6,
+      14,
+      89.48,
+      90.9
+    ],
+    [
+      13,
+      14,
+      39,
+      91.84,
+      93.06
+    ],
+    [
+      14,
+      7,
+      31,
+      93.36,
+      94.76
+    ],
+    [
+      14,
+      31,
+      121,
+      95.38,
+      103.26
+    ],
+    [
+      15,
+      6,
+      51,
+      104,
+      106.04
+    ],
+    [
+      15,
+      51,
+      105,
+      106.76,
+      109.9
+    ],
+    [
+      16,
+      7,
+      68,
+      110.24,
+      113.56
+    ],
+    [
+      17,
+      6,
+      56,
+      113.94,
+      116.06
+    ],
+    [
+      17,
+      56,
+      113,
+      116.06,
+      119.18
+    ],
+    [
+      18,
+      7,
+      56,
+      119.62,
+      121.78
+    ],
+    [
+      18,
+      56,
+      91,
+      122.16,
+      123.54
+    ],
+    [
+      19,
+      6,
+      43,
+      123.82,
+      128.72
+    ],
+    [
+      20,
+      7,
+      17,
+      129.7,
+      130.3
+    ],
+    [
+      20,
+      17,
+      55,
+      130.92,
+      132.86
+    ],
+    [
+      21,
+      6,
+      10,
+      132.86,
+      133.48
+    ],
+    [
+      21,
+      11,
+      76,
+      133.48,
+      137.16
+    ],
+    [
+      22,
+      7,
+      20,
+      137.54,
+      138.12
+    ],
+    [
+      23,
+      6,
+      15,
+      138.12,
+      139.64
+    ],
+    [
+      24,
+      7,
+      69,
+      139.64,
+      144.18
+    ],
+    [
+      25,
+      10,
+      103,
+      149.37,
+      155.99
+    ],
+    [
+      25,
+      103,
+      144,
+      176.58,
+      180.38
+    ],
+    [
+      26,
+      6,
+      45,
+      184.01,
+      186.25
+    ],
+    [
+      26,
+      45,
+      173,
+      187.07,
+      192.97
+    ],
+    [
+      27,
+      7,
+      64,
+      193.51,
+      196.01
+    ],
+    [
+      28,
+      6,
+      17,
+      196.39,
+      197.13
+    ],
+    [
+      28,
+      17,
+      52,
+      197.43,
+      198.89
+    ],
+    [
+      28,
+      52,
+      77,
+      198.89,
+      200.81
+    ],
+    [
+      29,
+      7,
+      39,
+      201.45,
+      202.95
+    ],
+    [
+      30,
+      6,
+      10,
+      202.95,
+      203.65
+    ],
+    [
+      30,
+      11,
+      80,
+      203.65,
+      208.11
+    ],
+    [
+      30,
+      80,
+      120,
+      208.77,
+      210.71
+    ],
+    [
+      30,
+      120,
+      154,
+      211.15,
+      212.49
+    ],
+    [
+      31,
+      7,
+      47,
+      212.73,
+      214.59
+    ],
+    [
+      31,
+      47,
+      90,
+      215.61,
+      217.75
+    ],
+    [
+      32,
+      6,
+      106,
+      218.45,
+      223.97
+    ],
+    [
+      32,
+      106,
+      128,
+      224.31,
+      225.15
+    ],
+    [
+      33,
+      7,
+      30,
+      225.29,
+      226.51
+    ],
+    [
+      33,
+      30,
+      67,
+      226.51,
+      229.37
+    ],
+    [
+      34,
+      6,
+      58,
+      229.75,
+      233.17
+    ],
+    [
+      34,
+      58,
+      97,
+      233.67,
+      235.93
+    ],
+    [
+      35,
+      7,
+      34,
+      236.37,
+      237.21
+    ],
+    [
+      36,
+      6,
+      33,
+      237.21,
+      239.73
+    ],
+    [
+      37,
+      7,
+      10,
+      239.73,
+      240.59
+    ],
+    [
+      37,
+      11,
+      41,
+      240.59,
+      242.59
+    ],
+    [
+      38,
+      6,
+      33,
+      243.21,
+      244.91
+    ],
+    [
+      39,
+      7,
+      42,
+      245.51,
+      247.43
+    ],
+    [
+      40,
+      6,
+      39,
+      247.61,
+      250.25
+    ],
+    [
+      41,
+      7,
+      69,
+      250.95,
+      254.13
+    ],
+    [
+      42,
+      6,
+      10,
+      254.13,
+      254.55
+    ],
+    [
+      42,
+      11,
+      25,
+      254.55,
+      255.21
+    ],
+    [
+      43,
+      7,
+      55,
+      255.21,
+      258.61
+    ],
+    [
+      43,
+      55,
+      83,
+      259.29,
+      260.37
+    ],
+    [
+      43,
+      83,
+      131,
+      260.91,
+      263.23
+    ],
+    [
+      44,
+      10,
+      39,
+      263.23,
+      279.81
+    ],
+    [
+      44,
+      39,
+      88,
+      279.81,
+      303.49
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21 and 22</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><div><span><span>The</span><span> </span><span>presentation</span><span> </span><span>will</span><span> </span><span>last</span><span> </span><span>15</span><span> </span><span>minutes</span><span>.</span></span></div><div><span><span>There</span><span> </span><span>will</span><span> </span><span>be</span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span><span>minutes</span><span> </span><span>for</span><span> </span><span>questions</span><span>.</span></span></div><div><span><span>The</span><span> </span><span>presentation</span><span> </span><span>will</span><span> </span><span>not</span><span> </span><span>be</span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span><span>.</span></span></div></div></div></div></div></div><div><div><strong>Questions 23-26</strong></div><div><div><p>What do the students decide about each topic for the geography presentation?</p><p>Choose the correct letter, <strong>A-C</strong>, next to Questions 23-26.</p></div><div><div><ul><li><span>A.</span><span><span>They</span><span> </span><span>will</span><span> </span><span>definitely</span><span> </span><span>include</span><span> </span><span>this</span><span> </span><span>topic</span><span>.</span></span></li><li><span>B.</span><span><span>They</span><span> </span><span>might</span><span> </span><span>include</span><span> </span><span>this</span><span> </span><span>topic</span><span>.</span></span></li><li><span>C.</span><span><span>They</span><span> </span><span>will</span><span> </span><span>not</span><span> </span><span>include</span><span> </span><span>this</span><span> </span><span>topic</span><span>.</span></span></li></ul></div><div><div><span><span>23</span></span><span><span>Geographical</span><span> </span><span>Location</span><span><button type=\"button\"><span><span>23</span></span></button></span></span></div><div><span><span>24</span></span><span><span>Economy</span><span><button type=\"button\"><span><span>24</span></span></button></span></span></div><div><span><span>25</span></span><span><span>Overview</span><span> </span><span>of</span><span> </span><span>Education</span><span> </span><span>System</span><span><button type=\"button\"><span><span>25</span></span></button></span></span></div><div><span><span>26</span></span><span><span>Role</span><span> </span><span>of</span><span> </span><span>English</span><span> </span><span>Language</span><span><button type=\"button\"><span><span>26</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 27-30</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN TWO WORDS</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Information</span><span>/</span><span>visual</span><span> </span><span>aid</span></span></th><th><span><span>Where</span><span> </span><span>from</span><span>?</span></span></th></tr><tr><td><span><span>Overhead</span><span> </span><span>projector</span></span></td><td><span><span>the</span><span><span><span>27</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q27\"></span></span></td></tr><tr><td><span><span>Map</span><span> </span><span>of</span><span> </span><span>West</span><span> </span><span>Africa</span></span></td><td><span><span>the</span><span><span><span>28</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q28\"></span></span></td></tr><tr><td><span><span>Map</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>islands</span></span></td><td><span><span>a</span><span> </span><span>tourist</span><span> </span><span>brochure</span></span></td></tr><tr><td><span><span>Literacy</span><span> </span><span>figures</span></span></td><td><span><span>the</span><span><span><span>29</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q29\"></span></span></td></tr><tr><td><span><span><span><span>30</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q30\"></span><span>on</span><span> </span><span>school</span><span> </span><span>places</span></span></td><td><span><span>as</span><span> </span><span>above</span></span></td></tr></tbody></table></div></div></div>"
 }

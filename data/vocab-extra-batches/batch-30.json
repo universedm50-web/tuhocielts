@@ -1,0 +1,1609 @@
+{
+  "asthma": {
+    "patterns": [
+      "suffer from asthma",
+      "trigger/worsen asthma"
+    ],
+    "collocations": [
+      "childhood asthma",
+      "severe asthma",
+      "asthma attack",
+      "asthma symptoms"
+    ],
+    "example_en": "Long-term exposure to urban air pollution can trigger severe asthma attacks in young children.",
+    "example_vi": "Việc tiếp xúc lâu dài với ô nhiễm không khí đô thị có thể kích phát các cơn hen suyễn nghiêm trọng ở trẻ nhỏ."
+  },
+  "atom": {
+    "patterns": [
+      "split an atom",
+      "consist of atoms"
+    ],
+    "collocations": [
+      "carbon atom",
+      "atomic structure",
+      "individual atom"
+    ],
+    "example_en": "Every molecule of water consists of two hydrogen atoms bonded to a single oxygen atom.",
+    "example_vi": "Mỗi phân tử nước bao gồm hai nguyên tử hydro liên kết với một nguyên tử oxy duy nhất."
+  },
+  "auditorium": {
+    "patterns": [
+      "in the auditorium",
+      "fill the auditorium"
+    ],
+    "collocations": [
+      "main auditorium",
+      "packed auditorium",
+      "concert auditorium",
+      "acoustics of the auditorium"
+    ],
+    "syn": [
+      "concert hall",
+      "lecture hall"
+    ],
+    "breakdown": "aud- (nghe) + -itorium (nơi chốn)",
+    "example_en": "More than five hundred delegates gathered in the main auditorium for the opening keynote lecture.",
+    "example_vi": "Hơn năm trăm đại biểu đã tập trung tại khán phòng chính để dự bài giảng khai mạc."
+  },
+  "auditory": {
+    "patterns": [
+      "auditory + noun"
+    ],
+    "collocations": [
+      "auditory cortex",
+      "auditory processing",
+      "auditory nerve",
+      "auditory learners"
+    ],
+    "syn": [
+      "acoustic",
+      "aural"
+    ],
+    "ant": [
+      "visual"
+    ],
+    "breakdown": "audit- (nghe) + -ory (thuộc về)",
+    "example_en": "Researchers found that musical training significantly enhances auditory processing skills in early childhood.",
+    "example_vi": "Các nhà nghiên cứu phát hiện rằng việc đào tạo âm nhạc cải thiện đáng kể kỹ năng xử lý thính giác ở tuổi thơ."
+  },
+  "automated": {
+    "patterns": [
+      "be automated",
+      "fully/partially automated"
+    ],
+    "collocations": [
+      "automated system",
+      "automated manufacturing",
+      "automated checkout",
+      "automated process"
+    ],
+    "syn": [
+      "mechanized",
+      "computerized"
+    ],
+    "ant": [
+      "manual"
+    ],
+    "breakdown": "auto- (tự động) + mat- (vận hành) + -ed (tính từ)",
+    "example_en": "Many modern warehouses now rely on fully automated systems to sort and dispatch online orders.",
+    "example_vi": "Nhiều nhà kho hiện đại ngày nay dựa vào các hệ thống tự động hóa hoàn toàn để phân loại và gửi đơn hàng trực tuyến."
+  },
+  "autonomous": {
+    "patterns": [
+      "autonomous + noun",
+      "be autonomous from sth"
+    ],
+    "collocations": [
+      "autonomous vehicle",
+      "autonomous region",
+      "autonomous decision-making",
+      "autonomous learning"
+    ],
+    "syn": [
+      "independent",
+      "self-governing"
+    ],
+    "ant": [
+      "dependent",
+      "controlled"
+    ],
+    "breakdown": "auto- (tự) + nom- (luật lệ) + -ous (tính từ)",
+    "example_en": "Engineers are testing autonomous vehicles on public roads to evaluate their safety in complex traffic.",
+    "example_vi": "Các kỹ sư đang thử nghiệm xe tự hành trên đường công cộng để đánh giá độ an toàn trong giao thông phức tạp."
+  },
+  "awful": {
+    "patterns": [
+      "be awful at sth",
+      "feel awful about sth"
+    ],
+    "collocations": [
+      "awful weather",
+      "awful experience",
+      "awful conditions",
+      "awful smell"
+    ],
+    "syn": [
+      "terrible",
+      "dreadful",
+      "appalling"
+    ],
+    "ant": [
+      "wonderful",
+      "excellent"
+    ],
+    "example_en": "Due to the awful weather conditions, the outdoor archaeology dig had to be postponed until Friday.",
+    "example_vi": "Do điều kiện thời tiết tồi tệ, buổi khai quật khảo cổ ngoài trời đã phải hoãn lại đến thứ Sáu."
+  },
+  "bacterium": {
+    "patterns": [
+      "a type/strain of bacterium",
+      "be caused by a bacterium"
+    ],
+    "collocations": [
+      "harmful bacterium",
+      "beneficial bacterium",
+      "gut bacteria",
+      "antibiotic-resistant bacteria"
+    ],
+    "syn": [
+      "microbe",
+      "microorganism"
+    ],
+    "example_en": "Scientists discovered a rare bacterium capable of breaking down plastic waste in marine environments.",
+    "example_vi": "Các nhà khoa học đã phát hiện một loại vi khuẩn hiếm có khả năng phân hủy rác thải nhựa trong môi trường biển."
+  },
+  "balanced": {
+    "patterns": [
+      "well-balanced + noun",
+      "strike a balanced approach"
+    ],
+    "collocations": [
+      "balanced diet",
+      "balanced view",
+      "balanced approach",
+      "balanced ecosystem"
+    ],
+    "syn": [
+      "well-proportioned",
+      "impartial",
+      "equitable"
+    ],
+    "ant": [
+      "unbalanced",
+      "biased"
+    ],
+    "example_en": "Nutritionists emphasize that maintaining a balanced diet is essential for preventing chronic health conditions.",
+    "example_vi": "Các chuyên gia dinh dưỡng nhấn mạnh rằng duy trì chế độ ăn cân bằng là điều thiết yếu để ngăn ngừa các bệnh mãn tính."
+  },
+  "balcony": {
+    "patterns": [
+      "on the balcony",
+      "overlook sth from a balcony"
+    ],
+    "collocations": [
+      "private balcony",
+      "balcony view",
+      "balcony garden",
+      "upper balcony"
+    ],
+    "example_en": "Each apartment in the new eco-friendly complex features a spacious balcony designed for growing herbs.",
+    "example_vi": "Mỗi căn hộ trong khu phức hợp thân thiện với môi trường mới đều có một ban công rộng rãi được thiết kế để trồng thảo mộc."
+  },
+  "bamboo": {
+    "patterns": [
+      "made of bamboo",
+      "grow bamboo"
+    ],
+    "collocations": [
+      "bamboo forest",
+      "bamboo shoots",
+      "bamboo scaffolding",
+      "sustainable bamboo"
+    ],
+    "example_en": "Architects increasingly favor bamboo as a sustainable building material because it grows remarkably fast.",
+    "example_vi": "Các kiến trúc sư ngày càng ưa chuộng cây tre làm vật liệu xây dựng bền vững vì nó sinh trưởng cực kỳ nhanh."
+  },
+  "base#2": {
+    "patterns": [
+      "be based in [place]",
+      "base sth in [place]"
+    ],
+    "collocations": [
+      "internationally based",
+      "locally based",
+      "based in London",
+      "research team based at"
+    ],
+    "syn": [
+      "locate",
+      "headquarter",
+      "station"
+    ],
+    "example_en": "The marine conservation charity is based in Sydney but operates research stations across the Pacific.",
+    "example_vi": "Tổ chức từ thiện bảo tồn biển đặt trụ sở tại Sydney nhưng vận hành các trạm nghiên cứu khắp Thái Bình Dương."
+  },
+  "beetle": {
+    "patterns": [
+      "species of beetle"
+    ],
+    "collocations": [
+      "dung beetle",
+      "bark beetle",
+      "beetle species",
+      "beetle larvae"
+    ],
+    "example_en": "The dung beetle plays a vital ecological role by recycling nutrients back into agricultural soil.",
+    "example_vi": "Bọ cánh cứng ăn phân đóng vai trò sinh thái thiết yếu bằng cách tái chế chất dinh dưỡng trở lại đất nông nghiệp."
+  },
+  "behalf": {
+    "patterns": [
+      "on behalf of sb",
+      "on sb's behalf"
+    ],
+    "collocations": [
+      "act on behalf of",
+      "speak on behalf of",
+      "negotiate on behalf of"
+    ],
+    "example_en": "The environmental lawyer spoke on behalf of local residents affected by the proposed motorway expansion.",
+    "example_vi": "Luật sư môi trường đã phát biểu thay mặt cho cư dân địa phương bị ảnh hưởng bởi dự án mở rộng đường cao tốc."
+  },
+  "birth": {
+    "patterns": [
+      "give birth to sb/sth",
+      "at birth",
+      "the birth of sth"
+    ],
+    "collocations": [
+      "birth rate",
+      "premature birth",
+      "date of birth",
+      "birth of modern science"
+    ],
+    "syn": [
+      "childbirth",
+      "origin",
+      "emergence"
+    ],
+    "ant": [
+      "death",
+      "demise"
+    ],
+    "example_en": "Declining birth rates in many developed nations have raised serious concerns about future workforce shortages.",
+    "example_vi": "Tỷ lệ sinh giảm ở nhiều quốc gia phát triển đã làm dấy lên lo ngại nghiêm trọng về tình trạng thiếu hụt lao động tương lai."
+  },
+  "blueprint": {
+    "patterns": [
+      "a blueprint for sth",
+      "draw up a blueprint"
+    ],
+    "collocations": [
+      "architectural blueprint",
+      "economic blueprint",
+      "detailed blueprint",
+      "serve as a blueprint"
+    ],
+    "syn": [
+      "plan",
+      "master plan",
+      "design"
+    ],
+    "breakdown": "blue (xanh lam) + print (bản in) -> bản vẽ kỹ thuật màu xanh",
+    "example_en": "The city council published a detailed blueprint for transforming the old industrial port into green parkland.",
+    "example_vi": "Hội đồng thành phố đã công bố một bản thiết kế chi tiết nhằm biến cảng công nghiệp cũ thành công viên xanh."
+  },
+  "captivity": {
+    "patterns": [
+      "in captivity",
+      "breed/keep sth in captivity",
+      "release from captivity"
+    ],
+    "collocations": [
+      "born in captivity",
+      "captivity breeding program",
+      "animals in captivity"
+    ],
+    "syn": [
+      "confinement",
+      "imprisonment"
+    ],
+    "ant": [
+      "freedom",
+      "the wild"
+    ],
+    "breakdown": "capt- (bắt giữ) + -ive + -ity (tình trạng)",
+    "example_en": "Although endangered pandas can breed in captivity, reintroducing them into the wild remains challenging.",
+    "example_vi": "Mặc dù gấu trúc có nguy cơ tuyệt chủng có thể sinh sản trong điều kiện nuôi nhốt, việc thả chúng về tự nhiên vẫn đầy thách thức."
+  },
+  "capture#3": {
+    "patterns": [
+      "capture sth (on film/camera)",
+      "capture the essence/mood of sth"
+    ],
+    "collocations": [
+      "capture the essence",
+      "capture a moment",
+      "capture the imagination",
+      "capture subtle details"
+    ],
+    "syn": [
+      "depict",
+      "portray",
+      "convey"
+    ],
+    "example_en": "The documentary successfully captures the daily struggles faced by nomadic herders in northern Mongolia.",
+    "example_vi": "Bộ phim tài liệu đã thể hiện chính xác những khó khăn hằng ngày mà người chăn nuôi du mục ở miền bắc Mông Cổ phải đối mặt."
+  },
+  "carefully": {
+    "patterns": [
+      "verb + carefully",
+      "carefully + past participle"
+    ],
+    "collocations": [
+      "carefully planned",
+      "carefully monitored",
+      "consider carefully",
+      "examine carefully"
+    ],
+    "syn": [
+      "thoroughly",
+      "meticulously",
+      "cautiously"
+    ],
+    "ant": [
+      "carelessly",
+      "recklessly"
+    ],
+    "example_en": "Every archaeological artifact must be carefully documented before it is removed from the excavation site.",
+    "example_vi": "Mọi hiện vật khảo cổ đều phải được ghi chép cẩn thận trước khi được đưa ra khỏi địa điểm khai quật."
+  },
+  "celebration": {
+    "patterns": [
+      "in celebration of sth",
+      "hold a celebration"
+    ],
+    "collocations": [
+      "annual celebration",
+      "traditional celebration",
+      "public celebration",
+      "birthday celebration"
+    ],
+    "syn": [
+      "festivity",
+      "commemoration"
+    ],
+    "example_en": "The town holds an annual harvest celebration featuring traditional music, street markets, and local crafts.",
+    "example_vi": "Thị trấn tổ chức một lễ kỷ niệm mùa màng hằng năm với âm nhạc truyền thống, chợ đường phố và đồ thủ công địa phương."
+  },
+  "challenge#2": {
+    "patterns": [
+      "challenge sth",
+      "challenge sb to do sth"
+    ],
+    "collocations": [
+      "challenge an assumption",
+      "challenge conventional wisdom",
+      "challenge a theory",
+      "challenge a decision"
+    ],
+    "syn": [
+      "question",
+      "dispute",
+      "contest"
+    ],
+    "ant": [
+      "accept",
+      "confirm"
+    ],
+    "example_en": "Recent fossil discoveries in Africa have challenged long-held theories about early human migration routes.",
+    "example_vi": "Những phát hiện hóa thạch gần đây ở châu Phi đã đặt nghi vấn đối với các học thuyết lâu đời về tuyến đường di cư của người cổ đại."
+  },
+  "chamber": {
+    "patterns": [
+      "a chamber of sth",
+      "inside a chamber"
+    ],
+    "collocations": [
+      "burial chamber",
+      "underground chamber",
+      "echo chamber",
+      "combustion chamber"
+    ],
+    "syn": [
+      "compartment",
+      "cavity",
+      "vault"
+    ],
+    "example_en": "Archaeologists used ground-penetrating radar to locate a hidden burial chamber beneath the ancient temple.",
+    "example_vi": "Các nhà khảo cổ đã sử dụng radar xuyên đất để định vị một căn buồng mai táng ẩn giấu bên dưới ngôi đền cổ."
+  },
+  "chronic": {
+    "patterns": [
+      "chronic + noun",
+      "suffer from chronic sth"
+    ],
+    "collocations": [
+      "chronic disease",
+      "chronic pain",
+      "chronic shortage",
+      "chronic stress"
+    ],
+    "syn": [
+      "persistent",
+      "long-term",
+      "prolonged"
+    ],
+    "ant": [
+      "acute",
+      "temporary"
+    ],
+    "breakdown": "chron- (thời gian) + -ic (tính từ) -> kéo dài theo thời gian",
+    "example_en": "A chronic shortage of affordable housing has forced many young workers to commute from distant suburbs.",
+    "example_vi": "Tình trạng thiếu hụt nhà ở giá rẻ kéo dài đã buộc nhiều lao động trẻ phải đi làm từ các vùng ngoại ô xa xôi."
+  },
+  "circle": {
+    "patterns": [
+      "circle sth (on a page/map)"
+    ],
+    "collocations": [
+      "circle the correct answer",
+      "circle the date",
+      "circle the key words"
+    ],
+    "syn": [
+      "encircle",
+      "ring"
+    ],
+    "example_en": "Students were instructed to circle the correct letter on their answer sheets using a dark pencil.",
+    "example_vi": "Học sinh được hướng dẫn khoanh tròn chữ cái đúng trên phiếu trả lời bằng bút chì đậm."
+  },
+  "civilization": {
+    "patterns": [
+      "the rise/fall of a civilization"
+    ],
+    "collocations": [
+      "ancient civilization",
+      "human civilization",
+      "western civilization",
+      "collapse of a civilization"
+    ],
+    "syn": [
+      "society",
+      "culture"
+    ],
+    "breakdown": "civil (công dân, thành thị) + -ize + -ation (sự hình thành)",
+    "example_en": "Prolonged droughts are believed to have contributed to the sudden collapse of several ancient civilizations.",
+    "example_vi": "Các đợt hạn hán kéo dài được cho là đã góp phần gây ra sự sụp đổ đột ngột của nhiều nền văn minh cổ đại."
+  },
+  "clarity": {
+    "patterns": [
+      "with clarity",
+      "lack clarity",
+      "clarity of sth"
+    ],
+    "collocations": [
+      "greater clarity",
+      "visual clarity",
+      "clarity of expression",
+      "lack of clarity"
+    ],
+    "syn": [
+      "clearness",
+      "lucidity",
+      "transparency"
+    ],
+    "ant": [
+      "ambiguity",
+      "obscurity"
+    ],
+    "breakdown": "clar- (rõ ràng) + -ity (danh từ)",
+    "example_en": "Academic essays are judged not only on the depth of research but also on clarity of expression.",
+    "example_vi": "Các bài luận học thuật không chỉ được đánh giá qua chiều sâu nghiên cứu mà còn ở sự rõ ràng trong cách diễn đạt."
+  },
+  "clear": {
+    "patterns": [
+      "clear land/forests (for sth)",
+      "clear sth of sth"
+    ],
+    "collocations": [
+      "clear land for farming",
+      "clear tropical rainforest",
+      "clear vegetation",
+      "clear an area"
+    ],
+    "syn": [
+      "deforest",
+      "strip",
+      "remove"
+    ],
+    "example_en": "Vast areas of tropical rainforest have been cleared to create grazing land for commercial cattle farming.",
+    "example_vi": "Những vùng rừng mưa nhiệt đới rộng lớn đã bị phát quang để tạo bãi chăn thả cho hoạt động chăn nuôi gia súc thương mại."
+  },
+  "cluster": {
+    "patterns": [
+      "a cluster of sth",
+      "in clusters"
+    ],
+    "collocations": [
+      "cluster of islands",
+      "cluster of stars",
+      "tight cluster",
+      "research cluster"
+    ],
+    "syn": [
+      "group",
+      "bunch",
+      "concentration"
+    ],
+    "example_en": "A dense cluster of technology startups has emerged around the university's new engineering campus.",
+    "example_vi": "Một cụm dày đặc các công ty khởi nghiệp công nghệ đã xuất hiện xung quanh khuôn viên kỹ thuật mới của trường đại học."
+  },
+  "coach#2": {
+    "patterns": [
+      "a coach for/of sth",
+      "work with a coach"
+    ],
+    "collocations": [
+      "head coach",
+      "athletics coach",
+      "personal coach",
+      "qualified coach"
+    ],
+    "syn": [
+      "trainer",
+      "instructor",
+      "mentor"
+    ],
+    "example_en": "Under the guidance of an experienced athletics coach, the swimmer improved her personal record significantly.",
+    "example_vi": "Dưới sự hướng dẫn của một huấn luyện viên điền kinh giàu kinh nghiệm, vận động viên bơi lội đã cải thiện đáng kể kỷ lục cá nhân."
+  },
+  "collaborate": {
+    "patterns": [
+      "collaborate with sb (on sth)",
+      "collaborate to do sth"
+    ],
+    "collocations": [
+      "collaborate closely",
+      "collaborate on a project",
+      "collaborate internationally"
+    ],
+    "syn": [
+      "cooperate",
+      "work together",
+      "partner"
+    ],
+    "ant": [
+      "compete"
+    ],
+    "breakdown": "col- (cùng nhau) + labor (lao động) + -ate (động từ)",
+    "example_en": "Climate scientists from twelve universities collaborated on a decade-long study of melting Arctic glaciers.",
+    "example_vi": "Các nhà khoa học khí hậu từ mười hai trường đại học đã hợp tác trong một nghiên cứu kéo dài một thập kỷ về băng tan ở Bắc Cực."
+  },
+  "collaboration": {
+    "patterns": [
+      "in collaboration with sb",
+      "collaboration between A and B"
+    ],
+    "collocations": [
+      "close collaboration",
+      "international collaboration",
+      "research collaboration",
+      "foster collaboration"
+    ],
+    "syn": [
+      "cooperation",
+      "partnership",
+      "teamwork"
+    ],
+    "ant": [
+      "competition",
+      "rivalry"
+    ],
+    "breakdown": "col- (cùng nhau) + labor (lao động) + -ation (sự việc)",
+    "example_en": "The exhibition was organized in collaboration with the National Museum to celebrate indigenous textile art.",
+    "example_vi": "Cuộc triển lãm được tổ chức với sự hợp tác của Bảo tàng Quốc gia nhằm tôn vinh nghệ thuật dệt may bản địa."
+  },
+  "collate": {
+    "patterns": [
+      "collate sth (from sth)"
+    ],
+    "collocations": [
+      "collate data",
+      "collate information",
+      "collate findings",
+      "collate survey responses"
+    ],
+    "syn": [
+      "compile",
+      "assemble",
+      "gather"
+    ],
+    "breakdown": "col- (cùng nhau) + lat- (mang lại) -> gom lại để đối chiếu",
+    "example_en": "The research assistant spent three weeks collating questionnaire responses from over two thousand hospital patients.",
+    "example_vi": "Trợ lý nghiên cứu đã dành ba tuần để tổng hợp các câu trả lời bảng hỏi từ hơn hai nghìn bệnh nhân bệnh viện."
+  },
+  "comment#2": {
+    "patterns": [
+      "comment on sth",
+      "comment that + clause"
+    ],
+    "collocations": [
+      "refuse to comment",
+      "comment favorably",
+      "comment on the findings"
+    ],
+    "syn": [
+      "remark",
+      "observe",
+      "note"
+    ],
+    "example_en": "Several reviewers commented on the originality of the experimental design in their final assessment reports.",
+    "example_vi": "Một số nhà phản biện đã nhận xét về tính độc đáo của thiết kế thí nghiệm trong báo cáo đánh giá cuối cùng."
+  },
+  "communal": {
+    "patterns": [
+      "communal + noun"
+    ],
+    "collocations": [
+      "communal space",
+      "communal garden",
+      "communal kitchen",
+      "communal living"
+    ],
+    "syn": [
+      "shared",
+      "collective",
+      "community"
+    ],
+    "ant": [
+      "private",
+      "individual"
+    ],
+    "breakdown": "commune (cộng đồng) + -al (thuộc về)",
+    "example_en": "Modern co-housing developments often include a large communal kitchen where residents can share evening meals.",
+    "example_vi": "Các khu nhà ở chung hiện đại thường có một nhà bếp cộng đồng lớn nơi cư dân có thể cùng nhau dùng bữa tối."
+  },
+  "compass": {
+    "patterns": [
+      "use/read a compass",
+      "by compass"
+    ],
+    "collocations": [
+      "magnetic compass",
+      "compass needle",
+      "compass bearing",
+      "points of the compass"
+    ],
+    "example_en": "Before satellite navigation was invented, sailors relied heavily on the magnetic compass to cross open oceans.",
+    "example_vi": "Trước khi định vị vệ tinh được phát minh, các thủy thủ phụ thuộc rất nhiều vào la bàn từ để vượt đại dương."
+  },
+  "compelling": {
+    "patterns": [
+      "compelling + noun",
+      "find sth compelling"
+    ],
+    "collocations": [
+      "compelling evidence",
+      "compelling argument",
+      "compelling reason",
+      "compelling story"
+    ],
+    "syn": [
+      "convincing",
+      "persuasive",
+      "captivating"
+    ],
+    "ant": [
+      "unconvincing",
+      "weak"
+    ],
+    "example_en": "The study presents compelling evidence that regular physical exercise reduces the risk of cognitive decline.",
+    "example_vi": "Nghiên cứu đưa ra bằng chứng thuyết phục rằng việc tập thể dục thường xuyên làm giảm nguy cơ suy giảm nhận thức."
+  },
+  "complementary": {
+    "patterns": [
+      "be complementary to sth",
+      "complementary + noun"
+    ],
+    "collocations": [
+      "complementary skills",
+      "complementary medicine",
+      "complementary roles",
+      "complementary colors"
+    ],
+    "syn": [
+      "mutually supportive",
+      "supplementary",
+      "compatible"
+    ],
+    "ant": [
+      "conflicting",
+      "incompatible"
+    ],
+    "breakdown": "complement (phần bổ sung) + -ary (tính từ)",
+    "example_en": "Effective project teams usually bring together specialists with complementary skills in engineering, design, and finance.",
+    "example_vi": "Các nhóm dự án hiệu quả thường quy tụ những chuyên gia có kỹ năng bổ trợ lẫn nhau về kỹ thuật, thiết kế và tài chính."
+  },
+  "complete#2": {
+    "patterns": [
+      "be complete",
+      "complete with sth"
+    ],
+    "collocations": [
+      "complete set",
+      "complete list",
+      "complete picture",
+      "nearly complete"
+    ],
+    "syn": [
+      "finished",
+      "whole",
+      "entire"
+    ],
+    "ant": [
+      "incomplete",
+      "partial"
+    ],
+    "example_en": "The restoration of the historic railway station is now complete, and public tours begin next month.",
+    "example_vi": "Việc trùng tu nhà ga xe lửa lịch sử hiện đã hoàn thành và các chuyến tham quan công cộng sẽ bắt đầu vào tháng tới."
+  },
+  "completion": {
+    "patterns": [
+      "on/upon completion of sth",
+      "near completion"
+    ],
+    "collocations": [
+      "successful completion",
+      "completion date",
+      "nearing completion",
+      "course completion"
+    ],
+    "syn": [
+      "finish",
+      "finalization",
+      "fulfillment"
+    ],
+    "ant": [
+      "commencement",
+      "start"
+    ],
+    "example_en": "Participants receive an official certificate upon successful completion of the twelve-week laboratory training course.",
+    "example_vi": "Người tham gia sẽ nhận được chứng chỉ chính thức khi hoàn thành xuất sắc khóa đào tạo phòng thí nghiệm kéo dài mười hai tuần."
+  },
+  "compose": {
+    "patterns": [
+      "be composed of sth",
+      "compose sth"
+    ],
+    "collocations": [
+      "composed mainly of",
+      "composed entirely of",
+      "chemically composed of"
+    ],
+    "syn": [
+      "consist of",
+      "comprise",
+      "make up"
+    ],
+    "breakdown": "com- (cùng nhau) + pose (đặt) -> cấu tạo nên",
+    "example_en": "Earth's atmosphere is composed primarily of nitrogen and oxygen, along with trace amounts of other gases.",
+    "example_vi": "Bầu khí quyển của Trái Đất được cấu thành chủ yếu từ nitơ và oxy, cùng với một lượng nhỏ các khí khác."
+  },
+  "compose#2": {
+    "patterns": [
+      "compose sth (for sb/sth)"
+    ],
+    "collocations": [
+      "compose music",
+      "compose a symphony",
+      "compose a photograph",
+      "compose a formal letter"
+    ],
+    "syn": [
+      "write",
+      "create",
+      "arrange"
+    ],
+    "example_en": "During his stay in Vienna, the young musician composed several string quartets for the royal court.",
+    "example_vi": "Trong thời gian ở Vienna, nhạc sĩ trẻ đã sáng tác một số bản tứ tấu đàn dây cho triều đình."
+  },
+  "concerned#2": {
+    "patterns": [
+      "as far as sb/sth is concerned",
+      "be concerned with sth"
+    ],
+    "collocations": [
+      "as far as I am concerned",
+      "those concerned",
+      "primarily concerned with"
+    ],
+    "syn": [
+      "involved",
+      "related",
+      "dealing with"
+    ],
+    "example_en": "As far as urban planners are concerned, expanding public transit is the most practical way to reduce congestion.",
+    "example_vi": "Xét theo quan điểm của các nhà quy hoạch đô thị, mở rộng giao thông công cộng là cách thiết thực nhất để giảm ùn tắc."
+  },
+  "concrete": {
+    "patterns": [
+      "made of concrete",
+      "pour/lay concrete"
+    ],
+    "collocations": [
+      "reinforced concrete",
+      "concrete slab",
+      "concrete structure",
+      "concrete production"
+    ],
+    "example_en": "Scientists are developing low-carbon alternatives to traditional concrete to cut greenhouse gas emissions from construction.",
+    "example_vi": "Các nhà khoa học đang phát triển các vật liệu thay thế ít carbon cho bê tông truyền thống nhằm giảm phát thải khí nhà kính trong xây dựng."
+  },
+  "conservative": {
+    "patterns": [
+      "conservative + noun",
+      "be conservative about/in sth"
+    ],
+    "collocations": [
+      "conservative estimate",
+      "conservative approach",
+      "conservative attitude",
+      "socially conservative"
+    ],
+    "syn": [
+      "cautious",
+      "traditional",
+      "conventional"
+    ],
+    "ant": [
+      "progressive",
+      "radical"
+    ],
+    "example_en": "Even a conservative estimate suggests that coastal restoration will require over fifty million dollars in funding.",
+    "example_vi": "Ngay cả một ước tính thận trọng cũng cho thấy việc phục hồi vùng ven biển sẽ cần hơn năm mươi triệu đô la kinh phí."
+  },
+  "consultation": {
+    "patterns": [
+      "in consultation with sb",
+      "hold a consultation"
+    ],
+    "collocations": [
+      "public consultation",
+      "medical consultation",
+      "close consultation",
+      "consultation process"
+    ],
+    "syn": [
+      "discussion",
+      "deliberation",
+      "dialogue"
+    ],
+    "example_en": "The new national parks policy was drafted in close consultation with local farmers and conservation groups.",
+    "example_vi": "Chính sách vườn quốc gia mới được soạn thảo thông qua sự tham vấn chặt chẽ với nông dân địa phương và các nhóm bảo tồn."
+  },
+  "contact#3": {
+    "patterns": [
+      "in contact with sth/sb",
+      "come into contact with sth",
+      "avoid contact with sth"
+    ],
+    "collocations": [
+      "direct contact",
+      "physical contact",
+      "eye contact",
+      "close contact"
+    ],
+    "syn": [
+      "touch",
+      "exposure",
+      "interaction"
+    ],
+    "example_en": "Laboratory technicians must wear protective gloves whenever they come into direct contact with corrosive chemicals.",
+    "example_vi": "Kỹ thuật viên phòng thí nghiệm phải đeo găng tay bảo hộ bất cứ khi nào tiếp xúc trực tiếp với hóa chất ăn mòn."
+  },
+  "continuity": {
+    "patterns": [
+      "continuity of sth",
+      "ensure/maintain continuity"
+    ],
+    "collocations": [
+      "historical continuity",
+      "cultural continuity",
+      "business continuity",
+      "sense of continuity"
+    ],
+    "syn": [
+      "persistence",
+      "uninterruptedness",
+      "coherence"
+    ],
+    "ant": [
+      "discontinuity",
+      "disruption"
+    ],
+    "breakdown": "continue (tiếp tục) + -ity (tính chất)",
+    "example_en": "Retaining senior teachers during the curriculum reform helped maintain a strong sense of continuity for students.",
+    "example_vi": "Việc giữ lại các giáo viên kỳ cựu trong quá trình cải cách chương trình giảng dạy đã giúp duy trì tính liên tục vững chắc cho học sinh."
+  },
+  "continuously": {
+    "patterns": [
+      "verb + continuously",
+      "continuously + verb"
+    ],
+    "collocations": [
+      "monitor continuously",
+      "operate continuously",
+      "evolve continuously",
+      "run continuously"
+    ],
+    "syn": [
+      "constantly",
+      "incessantly",
+      "uninterruptedly"
+    ],
+    "ant": [
+      "intermittently",
+      "sporadically"
+    ],
+    "example_en": "Automated weather buoys monitor ocean temperatures continuously and transmit real-time data via satellite.",
+    "example_vi": "Các phao thời tiết tự động theo dõi nhiệt độ đại dương liên tục và truyền dữ liệu thời gian thực qua vệ tinh."
+  },
+  "conviction": {
+    "patterns": [
+      "with conviction",
+      "a conviction that + clause",
+      "hold a conviction"
+    ],
+    "collocations": [
+      "deep conviction",
+      "firm conviction",
+      "personal conviction",
+      "speak with conviction"
+    ],
+    "syn": [
+      "belief",
+      "certainty",
+      "persuasion"
+    ],
+    "ant": [
+      "doubt",
+      "uncertainty"
+    ],
+    "example_en": "The founder acted on her firm conviction that every rural child deserves access to digital learning tools.",
+    "example_vi": "Người sáng lập đã hành động dựa trên niềm tin vững chắc rằng mọi trẻ em nông thôn đều xứng đáng tiếp cận công cụ học tập kỹ thuật số."
+  },
+  "cooperative": {
+    "patterns": [
+      "be cooperative",
+      "cooperative + noun"
+    ],
+    "collocations": [
+      "cooperative effort",
+      "cooperative learning",
+      "cooperative behavior",
+      "cooperative relationship"
+    ],
+    "syn": [
+      "collaborative",
+      "supportive",
+      "helpful"
+    ],
+    "ant": [
+      "uncooperative",
+      "competitive"
+    ],
+    "breakdown": "co- (cùng) + operate (hoạt động) + -ive (tính từ)",
+    "example_en": "Biologists observed highly cooperative hunting behavior among pods of killer whales in the North Pacific.",
+    "example_vi": "Các nhà sinh vật học đã quan sát thấy hành vi săn mồi mang tính hợp tác cao ở các đàn cá voi sát thủ tại Bắc Thái Bình Dương."
+  },
+  "coordinator": {
+    "patterns": [
+      "a coordinator of/for sth"
+    ],
+    "collocations": [
+      "project coordinator",
+      "event coordinator",
+      "volunteer coordinator",
+      "program coordinator"
+    ],
+    "syn": [
+      "organizer",
+      "manager",
+      "facilitator"
+    ],
+    "breakdown": "co- (cùng) + ordin- (sắp xếp) + -ator (người thực hiện)",
+    "example_en": "The volunteer coordinator assigned each student team to a different section of the coastal clean-up.",
+    "example_vi": "Điều phối viên tình nguyện đã phân công mỗi nhóm sinh viên phụ trách một khu vực khác nhau trong chiến dịch dọn sạch bờ biển."
+  },
+  "covering": {
+    "patterns": [
+      "a covering of sth",
+      "floor/wall covering"
+    ],
+    "collocations": [
+      "floor covering",
+      "protective covering",
+      "thick covering",
+      "outer covering"
+    ],
+    "syn": [
+      "layer",
+      "coating",
+      "surface"
+    ],
+    "example_en": "Cork is gaining popularity as an eco-friendly floor covering because it provides natural thermal insulation.",
+    "example_vi": "Gỗ bần đang ngày càng phổ biến như một vật liệu lát sàn thân thiện với môi trường vì nó có khả năng cách nhiệt tự nhiên."
+  },
+  "creation": {
+    "patterns": [
+      "the creation of sth",
+      "lead to the creation of sth"
+    ],
+    "collocations": [
+      "job creation",
+      "wealth creation",
+      "creation of jobs",
+      "creation of a reserve"
+    ],
+    "syn": [
+      "establishment",
+      "formation",
+      "generation"
+    ],
+    "ant": [
+      "destruction",
+      "abolition"
+    ],
+    "example_en": "Investment in renewable energy infrastructure has stimulated the creation of thousands of skilled technical jobs.",
+    "example_vi": "Đầu tư vào cơ sở hạ tầng năng lượng tái tạo đã thúc đẩy việc tạo ra hàng nghìn việc làm kỹ thuật có tay nghề cao."
+  },
+  "creation#2": {
+    "patterns": [
+      "artistic/literary creation",
+      "a creation of sb"
+    ],
+    "collocations": [
+      "artistic creation",
+      "original creation",
+      "culinary creation",
+      "act of creation"
+    ],
+    "syn": [
+      "invention",
+      "work",
+      "masterpiece"
+    ],
+    "example_en": "The museum gallery showcases the intricate glass creations of contemporary artisans from across Northern Europe.",
+    "example_vi": "Phòng trưng bày của bảo tàng giới thiệu những tác phẩm sáng tạo bằng thủy tinh tinh xảo của các nghệ nhân đương đại khắp Bắc Âu."
+  },
+  "critical#2": {
+    "patterns": [
+      "be critical of sth/sb",
+      "critical + noun"
+    ],
+    "collocations": [
+      "critical thinking",
+      "critical analysis",
+      "critical evaluation",
+      "critical acclaim"
+    ],
+    "syn": [
+      "analytical",
+      "evaluative",
+      "discerning"
+    ],
+    "ant": [
+      "uncritical",
+      "superficial"
+    ],
+    "example_en": "University seminars are specifically designed to foster critical thinking rather than rote memorization of facts.",
+    "example_vi": "Các buổi hội thảo đại học được thiết kế riêng để nuôi dưỡng tư duy phản biện thay vì học thuộc lòng các dữ kiện."
+  },
+  "curriculum": {
+    "patterns": [
+      "on/in the curriculum",
+      "follow/design a curriculum"
+    ],
+    "collocations": [
+      "national curriculum",
+      "school curriculum",
+      "core curriculum",
+      "curriculum reform"
+    ],
+    "syn": [
+      "syllabus",
+      "course of study"
+    ],
+    "example_en": "Many educators argue that basic financial literacy should be integrated into the secondary school curriculum.",
+    "example_vi": "Nhiều nhà giáo dục cho rằng kiến thức tài chính cơ bản nên được tích hợp vào chương trình giảng dạy trung học."
+  },
+  "curtain": {
+    "patterns": [
+      "draw/open/close the curtains"
+    ],
+    "collocations": [
+      "heavy curtain",
+      "stage curtain",
+      "curtain fabric",
+      "behind the curtain"
+    ],
+    "syn": [
+      "drape",
+      "drapery"
+    ],
+    "example_en": "Installing thick thermal curtains over large windows can significantly reduce heat loss during winter nights.",
+    "example_vi": "Lắp đặt rèm cửa cách nhiệt dày trên các cửa sổ lớn có thể giảm đáng kể sự thất thoát nhiệt vào những đêm mùa đông."
+  },
+  "cycle#2": {
+    "patterns": [
+      "cycle to [place]",
+      "cycle along/through sth"
+    ],
+    "collocations": [
+      "cycle to work",
+      "cycle safely",
+      "cycle along the river",
+      "cycle daily"
+    ],
+    "syn": [
+      "bike",
+      "pedal"
+    ],
+    "example_en": "Building dedicated bike lanes has encouraged far more commuters to cycle to work instead of driving.",
+    "example_vi": "Việc xây dựng làn đường dành riêng cho xe đạp đã khuyến khích nhiều người đi làm đạp xe thay vì lái ô tô."
+  },
+  "dam": {
+    "patterns": [
+      "build/construct a dam",
+      "a dam across a river"
+    ],
+    "collocations": [
+      "hydroelectric dam",
+      "flood-control dam",
+      "dam construction",
+      "dam reservoir"
+    ],
+    "example_en": "While hydroelectric dams generate clean electricity, they can disrupt fish migration and alter downstream ecosystems.",
+    "example_vi": "Mặc dù các đập thủy điện tạo ra nguồn điện sạch, chúng có thể làm gián đoạn sự di cư của cá và thay đổi hệ sinh thái hạ lưu."
+  },
+  "damp": {
+    "patterns": [
+      "be/feel damp",
+      "damp + noun"
+    ],
+    "collocations": [
+      "damp climate",
+      "damp conditions",
+      "damp air",
+      "damp soil"
+    ],
+    "syn": [
+      "moist",
+      "humid",
+      "clammy"
+    ],
+    "ant": [
+      "dry",
+      "arid"
+    ],
+    "example_en": "Certain species of moss thrive in damp, shaded woodland environments where direct sunlight rarely penetrates.",
+    "example_vi": "Một số loài rêu phát triển mạnh trong môi trường rừng ẩm ướt, râm mát nơi ánh sáng mặt trời trực tiếp hiếm khi chiếu tới."
+  },
+  "dangerous": {
+    "patterns": [
+      "be dangerous to/for sb/sth",
+      "it is dangerous to do sth"
+    ],
+    "collocations": [
+      "dangerous levels",
+      "dangerous conditions",
+      "dangerous chemicals",
+      "potentially dangerous"
+    ],
+    "syn": [
+      "hazardous",
+      "risky",
+      "perilous"
+    ],
+    "ant": [
+      "safe",
+      "harmless"
+    ],
+    "example_en": "Without proper ventilation, indoor air pollutants can quickly reach dangerous levels in tightly sealed buildings.",
+    "example_vi": "Nếu không có hệ thống thông gió phù hợp, các chất ô nhiễm không khí trong nhà có thể nhanh chóng đạt mức nguy hiểm trong các tòa nhà kín."
+  },
+  "debris": {
+    "patterns": [
+      "clear/remove debris",
+      "covered in debris"
+    ],
+    "collocations": [
+      "space debris",
+      "marine debris",
+      "floating debris",
+      "storm debris"
+    ],
+    "syn": [
+      "rubble",
+      "wreckage",
+      "fragments"
+    ],
+    "example_en": "Orbiting space debris from defunct satellites poses an increasing collision hazard for active spacecraft.",
+    "example_vi": "Các mảnh vỡ không gian quay quanh quỹ đạo từ những vệ tinh hỏng đang gây ra nguy cơ va chạm ngày càng lớn cho tàu vũ trụ đang hoạt động."
+  },
+  "decoration": {
+    "patterns": [
+      "for decoration",
+      "interior decoration"
+    ],
+    "collocations": [
+      "interior decoration",
+      "elaborate decoration",
+      "festive decoration",
+      "wall decoration"
+    ],
+    "syn": [
+      "ornamentation",
+      "adornment",
+      "embellishment"
+    ],
+    "example_en": "The ceramic vessels unearthed at the site featured geometric decorations painted with natural mineral pigments.",
+    "example_vi": "Những bình gốm được khai quật tại di chỉ có các chi tiết trang trí hình học được vẽ bằng bột màu khoáng tự nhiên."
+  },
+  "dedicated": {
+    "patterns": [
+      "be dedicated to sth/doing sth",
+      "dedicated + noun"
+    ],
+    "collocations": [
+      "dedicated team",
+      "dedicated teacher",
+      "dedicated to research",
+      "dedicated professional"
+    ],
+    "syn": [
+      "devoted",
+      "committed",
+      "loyal"
+    ],
+    "ant": [
+      "indifferent",
+      "apathetic"
+    ],
+    "example_en": "The wildlife sanctuary relies on a dedicated team of veterinarians who work tirelessly to rehabilitate injured birds.",
+    "example_vi": "Khu bảo tồn động vật hoang dã dựa vào một đội ngũ bác sĩ thú y tận tụy làm việc không mệt mỏi để phục hồi cho các loài chim bị thương."
+  },
+  "defence": {
+    "patterns": [
+      "defence against sth",
+      "build/strengthen defences"
+    ],
+    "collocations": [
+      "flood defences",
+      "coastal defences",
+      "sea defences",
+      "natural defence"
+    ],
+    "syn": [
+      "protection",
+      "barrier",
+      "fortification"
+    ],
+    "example_en": "Coastal towns are investing heavily in upgraded sea defences to protect low-lying homes from rising tides.",
+    "example_vi": "Các thị trấn ven biển đang đầu tư mạnh vào việc nâng cấp đê chắn sóng để bảo vệ những ngôi nhà vùng trũng khỏi thủy triều dâng."
+  },
+  "deforestation": {
+    "patterns": [
+      "halt/combat/reduce deforestation",
+      "rate of deforestation"
+    ],
+    "collocations": [
+      "tropical deforestation",
+      "widespread deforestation",
+      "illegal deforestation",
+      "causes of deforestation"
+    ],
+    "ant": [
+      "reforestation",
+      "afforestation"
+    ],
+    "breakdown": "de- (loại bỏ) + forest (rừng) + -ation (sự việc)",
+    "example_en": "Rapid deforestation in the Amazon basin accelerates biodiversity loss and weakens the planet's capacity to absorb carbon.",
+    "example_vi": "Nạn phá rừng nhanh chóng ở lưu vực Amazon làm gia tăng sự mất đa dạng sinh học và làm suy yếu khả năng hấp thụ carbon của hành tinh."
+  },
+  "delivery": {
+    "patterns": [
+      "on delivery",
+      "take/accept delivery of sth"
+    ],
+    "collocations": [
+      "home delivery",
+      "same-day delivery",
+      "delivery service",
+      "delivery truck"
+    ],
+    "syn": [
+      "dispatch",
+      "shipment",
+      "distribution"
+    ],
+    "example_en": "The surge in next-day home delivery services has noticeably increased commercial van traffic in residential neighborhoods.",
+    "example_vi": "Sự bùng nổ của dịch vụ giao hàng tận nhà trong ngày hôm sau đã làm tăng đáng kể lưu lượng xe tải nhỏ tại các khu dân cư."
+  },
+  "democratic": {
+    "patterns": [
+      "democratic + noun"
+    ],
+    "collocations": [
+      "democratic society",
+      "democratic process",
+      "democratic institution",
+      "democratic right"
+    ],
+    "syn": [
+      "representative",
+      "egalitarian"
+    ],
+    "ant": [
+      "authoritarian",
+      "autocratic"
+    ],
+    "breakdown": "demo- (nhân dân) + crat- (quyền lực) + -ic (tính từ)",
+    "example_en": "An independent press is widely regarded as an essential pillar of any healthy democratic society.",
+    "example_vi": "Một nền báo chí độc lập được xem rộng rãi là trụ cột thiết yếu của bất kỳ xã hội dân chủ lành mạnh nào."
+  },
+  "demographic": {
+    "patterns": [
+      "demographic + noun"
+    ],
+    "collocations": [
+      "demographic shift",
+      "demographic change",
+      "demographic trend",
+      "demographic data"
+    ],
+    "breakdown": "demo- (dân số) + graph- (ghi chép) + -ic (thuộc về)",
+    "example_en": "Policymakers must study demographic trends carefully to plan future healthcare and pension budgets accurately.",
+    "example_vi": "Các nhà hoạch định chính sách phải nghiên cứu kỹ lưỡng các xu hướng nhân khẩu học để lập kế hoạch ngân sách y tế và lương hưu tương lai chính xác."
+  },
+  "demonstration": {
+    "patterns": [
+      "a demonstration of sth",
+      "give/watch a demonstration"
+    ],
+    "collocations": [
+      "live demonstration",
+      "practical demonstration",
+      "cooking demonstration",
+      "clear demonstration"
+    ],
+    "syn": [
+      "display",
+      "exhibition",
+      "illustration"
+    ],
+    "example_en": "Visitors at the science museum enjoyed a live demonstration showing how static electricity works.",
+    "example_vi": "Khách tham quan bảo tàng khoa học rất thích thú với buổi trình diễn thí nghiệm trực tiếp cho thấy tĩnh điện hoạt động như thế nào."
+  },
+  "departure": {
+    "patterns": [
+      "departure from [place]",
+      "on/prior to departure"
+    ],
+    "collocations": [
+      "departure time",
+      "departure lounge",
+      "scheduled departure",
+      "delayed departure"
+    ],
+    "syn": [
+      "leaving",
+      "exit",
+      "setting off"
+    ],
+    "ant": [
+      "arrival"
+    ],
+    "example_en": "Passengers are advised to check in at least two hours prior to their scheduled flight departure.",
+    "example_vi": "Hành khách được khuyên nên làm thủ tục ít nhất hai giờ trước giờ khởi hành chuyến bay dự kiến."
+  },
+  "dependence": {
+    "patterns": [
+      "dependence on sth/sb",
+      "reduce/end dependence on sth"
+    ],
+    "collocations": [
+      "heavy dependence",
+      "economic dependence",
+      "dependence on fossil fuels",
+      "growing dependence"
+    ],
+    "syn": [
+      "reliance",
+      "dependency"
+    ],
+    "ant": [
+      "independence",
+      "self-sufficiency"
+    ],
+    "example_en": "Expanding solar and wind power is critical for reducing national dependence on imported fossil fuels.",
+    "example_vi": "Mở rộng điện mặt trời và điện gió đóng vai trò then chốt trong việc giảm sự phụ thuộc của quốc gia vào nhiên liệu hóa thạch nhập khẩu."
+  },
+  "deplete": {
+    "patterns": [
+      "deplete sth",
+      "be severely/rapidly depleted"
+    ],
+    "collocations": [
+      "deplete natural resources",
+      "deplete the ozone layer",
+      "deplete fish stocks",
+      "deplete energy reserves"
+    ],
+    "syn": [
+      "exhaust",
+      "drain",
+      "use up"
+    ],
+    "ant": [
+      "replenish",
+      "restore"
+    ],
+    "breakdown": "de- (làm cạn) + plet- (đầy) -> làm vơi cạn",
+    "example_en": "Intensive groundwater pumping for irrigation has severely depleted underground aquifers across several arid regions.",
+    "example_vi": "Việc bơm nước ngầm ồ ạt cho tưới tiêu đã làm cạn kiệt nghiêm trọng các tầng chứa nước ngầm ở nhiều vùng khô hạn."
+  },
+  "descendant": {
+    "patterns": [
+      "a descendant of sb/sth",
+      "direct descendant"
+    ],
+    "collocations": [
+      "direct descendant",
+      "modern descendant",
+      "evolutionary descendant"
+    ],
+    "syn": [
+      "offspring",
+      "successor",
+      "progeny"
+    ],
+    "ant": [
+      "ancestor",
+      "forebear"
+    ],
+    "breakdown": "de- (xuống) + scend- (đi) + -ant (người/vật) -> thế hệ truyền xuống",
+    "example_en": "Paleontologists now widely agree that modern birds are the direct evolutionary descendants of small feathered dinosaurs.",
+    "example_vi": "Các nhà cổ sinh vật học hiện nay đồng thuận rộng rãi rằng các loài chim hiện đại là hậu duệ tiến hóa trực tiếp của loài khủng long nhỏ có lông vũ."
+  },
+  "desperate": {
+    "patterns": [
+      "be desperate for sth",
+      "be desperate to do sth",
+      "in desperate need of sth"
+    ],
+    "collocations": [
+      "desperate situation",
+      "desperate measures",
+      "desperate need",
+      "desperate attempt"
+    ],
+    "syn": [
+      "hopeless",
+      "urgent",
+      "dire"
+    ],
+    "ant": [
+      "hopeful",
+      "confident"
+    ],
+    "example_en": "Many rural hospitals are in desperate need of additional funding to replace outdated diagnostic equipment.",
+    "example_vi": "Nhiều bệnh viện nông thôn đang rất cần thêm kinh phí để thay thế các thiết bị chẩn đoán đã lỗi thời."
+  },
+  "deteriorate": {
+    "patterns": [
+      "deteriorate rapidly/steadily",
+      "deteriorate into sth"
+    ],
+    "collocations": [
+      "deteriorate rapidly",
+      "air quality deteriorates",
+      "health deteriorates",
+      "relations deteriorate"
+    ],
+    "syn": [
+      "worsen",
+      "decline",
+      "degrade"
+    ],
+    "ant": [
+      "improve",
+      "recover"
+    ],
+    "example_en": "Without regular maintenance, the structural integrity of historic stone bridges can deteriorate surprisingly quickly.",
+    "example_vi": "Nếu không được bảo trì thường xuyên, kết cấu vững chắc của những cây cầu đá lịch sử có thể xuống cấp nhanh đến bất ngờ."
+  },
+  "developmental": {
+    "patterns": [
+      "developmental + noun"
+    ],
+    "collocations": [
+      "developmental stage",
+      "developmental psychology",
+      "developmental delay",
+      "developmental milestone"
+    ],
+    "breakdown": "develop (phát triển) + -ment + -al (thuộc về)",
+    "example_en": "Early childhood is a crucial developmental stage during which language and social skills advance rapidly.",
+    "example_vi": "Tuổi thơ ấu là một giai đoạn phát triển quan trọng, trong đó các kỹ năng ngôn ngữ và xã hội tiến bộ nhanh chóng."
+  },
+  "digital": {
+    "patterns": [
+      "digital + noun",
+      "go digital"
+    ],
+    "collocations": [
+      "digital technology",
+      "digital divide",
+      "digital archive",
+      "digital literacy"
+    ],
+    "syn": [
+      "electronic",
+      "computerized"
+    ],
+    "ant": [
+      "analog",
+      "physical"
+    ],
+    "example_en": "National libraries are creating digital archives so scholars worldwide can examine fragile manuscripts online.",
+    "example_vi": "Các thư viện quốc gia đang xây dựng kho lưu trữ kỹ thuật số để học giả toàn cầu có thể nghiên cứu bản thảo dễ hư hại trực tuyến."
+  },
+  "disease#2": {
+    "patterns": [
+      "contract/catch a disease",
+      "prevent/cure a disease",
+      "spread of disease"
+    ],
+    "collocations": [
+      "infectious disease",
+      "heart disease",
+      "chronic disease",
+      "disease prevention"
+    ],
+    "syn": [
+      "illness",
+      "ailment",
+      "disorder"
+    ],
+    "ant": [
+      "health"
+    ],
+    "example_en": "Access to clean drinking water remains one of the most effective ways to prevent waterborne diseases.",
+    "example_vi": "Việc tiếp cận nguồn nước uống sạch vẫn là một trong những cách hiệu quả nhất để ngăn ngừa các dịch bệnh lây truyền qua đường nước."
+  },
+  "dispute": {
+    "patterns": [
+      "in dispute",
+      "dispute over/about sth",
+      "settle/resolve a dispute"
+    ],
+    "collocations": [
+      "legal dispute",
+      "industrial dispute",
+      "territorial dispute",
+      "bitter dispute"
+    ],
+    "syn": [
+      "conflict",
+      "disagreement",
+      "controversy"
+    ],
+    "ant": [
+      "agreement",
+      "consensus"
+    ],
+    "example_en": "An independent mediator was appointed to help resolve the longstanding land dispute between the two communities.",
+    "example_vi": "Một hòa giải viên độc lập đã được bổ nhiệm để giúp giải quyết tranh chấp đất đai kéo dài giữa hai cộng đồng."
+  }
+}

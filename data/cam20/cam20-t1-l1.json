@@ -689,7 +689,7 @@
       "word": "impressed",
       "ipa": "/ɪmˈprest/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -788,7 +788,7 @@
       "word": "limited",
       "ipa": "/ˈlɪmɪtɪd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food"
       ],
@@ -811,7 +811,7 @@
       "word": "lively",
       "ipa": "/ˈlaɪvli/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Society & Demographics"
@@ -1045,7 +1045,7 @@
       "word": "press",
       "ipa": "/pres/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1112,7 +1112,7 @@
       "word": "reasonable",
       "ipa": "/ˈriːznəbl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1391,7 +1391,7 @@
       "word": "supposed",
       "ipa": "/səˈpəʊzd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1408,7 +1408,7 @@
       "word": "tend",
       "ipa": "/tend/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1534,6 +1534,52 @@
       ],
       "found_in": "passage",
       "context": "Definitely, obviously it's worth going there just for the view."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "If you like fish,it's probably the best restaurant in town for that.It's always really fresh, and there are lots of interesting dishes to choose from, but all the food is good there."
+    },
+    {
+      "word": "pound",
+      "ipa": "/paʊnd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "pao (đơn vị đo trọng lượng/lực, khoảng 0,454 kg)",
+      "word_family": [
+        "pound (v.)",
+        "pounding (n.)",
+        "pounding (adj.)",
+        "poundage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yeah, there's a lively atmosphere, and the waiters are really friendly.The only thing is that you need to pay a 50 pound deposit to book a table."
     }
   ],
   "phrasal_verbs": [
@@ -1559,7 +1605,7 @@
     },
     {
       "phrase": "close down",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1580,7 +1626,7 @@
     },
     {
       "phrase": "go for",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Travel, Leisure & Sports"
@@ -1744,5 +1790,612 @@
         "Agriculture & Food"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam20/cam20-t1-l1.mp3",
+  "audio_duration": 436.22,
+  "audio_sync": [
+    [
+      0,
+      10,
+      17,
+      0.66,
+      1.7
+    ],
+    [
+      0,
+      17,
+      86,
+      3.14,
+      7.24
+    ],
+    [
+      0,
+      86,
+      140,
+      8.71,
+      13.07
+    ],
+    [
+      0,
+      140,
+      189,
+      33.34,
+      37.7
+    ],
+    [
+      1,
+      6,
+      69,
+      41.03,
+      44.43
+    ],
+    [
+      1,
+      69,
+      201,
+      45.23,
+      53.53
+    ],
+    [
+      2,
+      4,
+      17,
+      53.53,
+      54.03
+    ],
+    [
+      2,
+      17,
+      76,
+      54.61,
+      57.63
+    ],
+    [
+      2,
+      76,
+      102,
+      58.33,
+      59.55
+    ],
+    [
+      2,
+      102,
+      129,
+      60.03,
+      61.67
+    ],
+    [
+      3,
+      6,
+      24,
+      62.05,
+      63.07
+    ],
+    [
+      3,
+      24,
+      41,
+      63.31,
+      64.11
+    ],
+    [
+      4,
+      4,
+      72,
+      65.01,
+      69.33
+    ],
+    [
+      5,
+      6,
+      22,
+      69.79,
+      70.79
+    ],
+    [
+      5,
+      22,
+      112,
+      71.39,
+      76.51
+    ],
+    [
+      6,
+      4,
+      82,
+      77.35,
+      82.71
+    ],
+    [
+      6,
+      82,
+      101,
+      83.23,
+      84.79
+    ],
+    [
+      6,
+      102,
+      170,
+      85.67,
+      90.55
+    ],
+    [
+      6,
+      170,
+      284,
+      91.25,
+      98.81
+    ],
+    [
+      7,
+      6,
+      29,
+      99.31,
+      100.59
+    ],
+    [
+      8,
+      4,
+      76,
+      101.59,
+      106.55
+    ],
+    [
+      8,
+      76,
+      104,
+      107.35,
+      108.85
+    ],
+    [
+      8,
+      104,
+      166,
+      109.51,
+      113.67
+    ],
+    [
+      8,
+      166,
+      214,
+      114.49,
+      117.65
+    ],
+    [
+      8,
+      214,
+      262,
+      118.37,
+      121.49
+    ],
+    [
+      9,
+      6,
+      23,
+      121.49,
+      123.19
+    ],
+    [
+      9,
+      23,
+      63,
+      123.89,
+      126.13
+    ],
+    [
+      9,
+      63,
+      103,
+      126.83,
+      129.01
+    ],
+    [
+      10,
+      4,
+      73,
+      129.01,
+      134.83
+    ],
+    [
+      11,
+      6,
+      19,
+      135.57,
+      136.03
+    ],
+    [
+      11,
+      19,
+      41,
+      136.45,
+      137.35
+    ],
+    [
+      12,
+      4,
+      23,
+      137.67,
+      138.81
+    ],
+    [
+      12,
+      23,
+      97,
+      139.43,
+      143.49
+    ],
+    [
+      12,
+      97,
+      151,
+      144.45,
+      148.03
+    ],
+    [
+      13,
+      6,
+      40,
+      148.53,
+      150.99
+    ],
+    [
+      13,
+      40,
+      64,
+      151.67,
+      152.93
+    ],
+    [
+      14,
+      4,
+      19,
+      152.93,
+      154.49
+    ],
+    [
+      14,
+      19,
+      86,
+      155.15,
+      158.67
+    ],
+    [
+      14,
+      86,
+      135,
+      159.68,
+      162.82
+    ],
+    [
+      14,
+      135,
+      176,
+      163.56,
+      165.88
+    ],
+    [
+      15,
+      6,
+      49,
+      166.48,
+      168.98
+    ],
+    [
+      16,
+      4,
+      105,
+      169.48,
+      175.98
+    ],
+    [
+      17,
+      6,
+      10,
+      175.98,
+      176.9
+    ],
+    [
+      17,
+      10,
+      31,
+      176.9,
+      178.02
+    ],
+    [
+      18,
+      4,
+      75,
+      178.02,
+      182.84
+    ],
+    [
+      18,
+      75,
+      149,
+      184,
+      188.62
+    ],
+    [
+      19,
+      6,
+      53,
+      189.1,
+      191.16
+    ],
+    [
+      19,
+      53,
+      138,
+      192,
+      196.4
+    ],
+    [
+      19,
+      138,
+      186,
+      197.08,
+      199.72
+    ],
+    [
+      20,
+      4,
+      68,
+      200.44,
+      204.16
+    ],
+    [
+      21,
+      10,
+      104,
+      207.6,
+      214.34
+    ],
+    [
+      21,
+      104,
+      144,
+      244.84,
+      248.56
+    ],
+    [
+      22,
+      4,
+      38,
+      252.04,
+      253.68
+    ],
+    [
+      22,
+      38,
+      66,
+      254.4,
+      255.9
+    ],
+    [
+      23,
+      6,
+      39,
+      256.3,
+      258.64
+    ],
+    [
+      23,
+      39,
+      54,
+      259.3,
+      260.26
+    ],
+    [
+      24,
+      4,
+      11,
+      260.26,
+      265.84
+    ],
+    [
+      24,
+      11,
+      37,
+      265.84,
+      267.14
+    ],
+    [
+      24,
+      37,
+      78,
+      267.36,
+      269.32
+    ],
+    [
+      25,
+      6,
+      63,
+      269.68,
+      272.84
+    ],
+    [
+      25,
+      63,
+      86,
+      273.66,
+      275.24
+    ],
+    [
+      26,
+      4,
+      60,
+      276.18,
+      280.44
+    ],
+    [
+      27,
+      6,
+      54,
+      280.82,
+      283.86
+    ],
+    [
+      28,
+      4,
+      25,
+      284.22,
+      285.74
+    ],
+    [
+      28,
+      25,
+      157,
+      286.56,
+      295.48
+    ],
+    [
+      29,
+      6,
+      23,
+      296.14,
+      297.86
+    ],
+    [
+      30,
+      4,
+      19,
+      297.86,
+      299
+    ],
+    [
+      30,
+      19,
+      78,
+      299.72,
+      303.84
+    ],
+    [
+      31,
+      6,
+      56,
+      304.68,
+      307.36
+    ],
+    [
+      32,
+      4,
+      114,
+      308.2,
+      315.59
+    ],
+    [
+      33,
+      6,
+      62,
+      316.13,
+      319.95
+    ],
+    [
+      34,
+      4,
+      8,
+      320.27,
+      320.57
+    ],
+    [
+      34,
+      8,
+      124,
+      321.25,
+      328.91
+    ],
+    [
+      35,
+      6,
+      45,
+      329.51,
+      331.77
+    ],
+    [
+      36,
+      4,
+      41,
+      332.61,
+      334.89
+    ],
+    [
+      36,
+      41,
+      104,
+      335.65,
+      340.33
+    ],
+    [
+      36,
+      104,
+      154,
+      341.02,
+      344.24
+    ],
+    [
+      37,
+      6,
+      73,
+      345.44,
+      350
+    ],
+    [
+      37,
+      73,
+      139,
+      350.72,
+      354.22
+    ],
+    [
+      37,
+      139,
+      158,
+      354.22,
+      355.88
+    ],
+    [
+      38,
+      4,
+      50,
+      356.8,
+      359.22
+    ],
+    [
+      38,
+      50,
+      78,
+      359.86,
+      361.96
+    ],
+    [
+      39,
+      6,
+      29,
+      362.8,
+      364.22
+    ],
+    [
+      39,
+      29,
+      38,
+      364.22,
+      369.28
+    ],
+    [
+      40,
+      10,
+      36,
+      369.28,
+      371.08
+    ],
+    [
+      40,
+      36,
+      92,
+      371.76,
+      375.88
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Name</span><span> </span><span>of</span><span> </span><span>restaurant</span></span></th><th><span><span>Location</span></span></th><th><span><span>Reason</span><span> </span><span>for</span><span> </span><span>recommendation</span></span></th><th><span><span>Other</span><span> </span><span>comments</span></span></th></tr><tr><td><span><span>The</span><span> </span><span>Junction</span></span></td><td><span><span>Greyson</span><span> </span><span>Street</span><span>, </span><span>near</span><span> </span><span>the</span><span> </span><span>station</span></span></td><td><span><span>Good</span><span> </span><span>for</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>are</span><span> </span><span>especially</span><span> </span><span>keen</span><span> </span><span>on</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></td><td><ul><li><span><span>Quite</span><span> </span><span>expensive</span></span></li><li><span><span>The</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>is</span><span> </span><span>a</span><span> </span><span>good</span><span> </span><span>place</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>drink</span></span></li></ul></td></tr><tr><td><span><span>Paloma</span></span></td><td><span><span>In</span><span> </span><span>Bow</span><span> </span><span>Street</span><span> </span><span>next</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>cinema</span></span></td><td><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>food</span><span>, </span><span>good</span><span> </span><span>for</span><span> </span><span>sharing</span></span></td><td><ul><li><span><span>Staff</span><span> </span><span>are</span><span> </span><span>very</span><span> </span><span>friendly</span></span></li><li><span><span>Need</span><span> </span><span>to</span><span> </span><span>pay</span><span> £</span><span>50</span><span> </span><span>deposit</span></span></li><li><span><span>A</span><span> </span><span>limited</span><span> </span><span>selection</span><span> </span><span>of</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>food</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>menu</span></span></li></ul></td></tr><tr><td><span><span>The</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td><td><span><span>At</span><span> </span><span>the</span><span> </span><span>top</span><span> </span><span>of</span><span> </span><span>a</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td><td><ul><li><span><span>A</span><span> </span><span>famous</span><span> </span><span>chef</span></span></li><li><span><span>All</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>are</span><span> </span><span>very</span><span> </span><span>good</span></span></li><li><span><span>Only</span><span> </span><span>uses</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>ingredients</span></span></li></ul></td><td><ul><li><span><span>Set</span><span> </span><span>lunch</span><span> </span><span>costs</span><span> £</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>per</span><span> </span><span>person</span></span></li><li><span><span>Portions</span><span> </span><span>probably</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>size</span></span></li></ul></td></tr></tbody></table></div></div>"
 }

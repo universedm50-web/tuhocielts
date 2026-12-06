@@ -144,7 +144,7 @@
       "word": "alternative",
       "ipa": "/ɔːlˈtɜː.nə.tɪv/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Technology & Innovation"
@@ -202,7 +202,7 @@
       "word": "basically",
       "ipa": "/ˈbeɪ.sɪ.kəl.i/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Technology & Innovation"
@@ -288,7 +288,7 @@
       "word": "concern",
       "ipa": "/kənˈsɜːn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Society & Demographics"
@@ -381,7 +381,7 @@
       "word": "cultivate",
       "ipa": "/ˈkʌl.tɪ.veɪt/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Agriculture & Food"
       ],
@@ -453,7 +453,7 @@
       "word": "decrease",
       "ipa": "/dɪˈkriːs/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -471,7 +471,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Agriculture & Food"
@@ -697,7 +697,7 @@
       "word": "extreme",
       "ipa": "/ɪkˈstriːm/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Transport & Infrastructure"
@@ -878,7 +878,7 @@
       "word": "industrial",
       "ipa": "/ɪnˈdʌs.tri.əl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Business & Economy"
@@ -980,7 +980,7 @@
       "word": "insufficient",
       "ipa": "/ˌɪn.səˈfɪʃ.ənt/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Business & Economy"
@@ -1001,7 +1001,7 @@
       "word": "investigate",
       "ipa": "/ɪnˈves.tɪ.ɡeɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Technology & Innovation"
@@ -1180,7 +1180,7 @@
       "word": "mixture",
       "ipa": "/ˈmɪks.tʃər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Science & Space"
@@ -1200,7 +1200,7 @@
       "word": "native",
       "ipa": "/ˈneɪ.tɪv/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Agriculture & Food"
@@ -2031,7 +2031,7 @@
       "word": "trunk",
       "ipa": "/trʌŋk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Agriculture & Food"
@@ -2132,7 +2132,7 @@
       "word": "vulnerable",
       "ipa": "/ˈvʌl.nər.ə.bəl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Health & Medicine"
@@ -2191,7 +2191,7 @@
       "word": "worldwide",
       "ipa": "/ˌwɜːldˈwaɪd/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Business & Economy"
@@ -2204,6 +2204,716 @@
       ],
       "found_in": "passage",
       "context": "The most dangerous threat is a fungus which destroyed large numbers of rubber trees in Brazil, and which could cause devastation to plantations worldwide."
+    },
+    {
+      "word": "ahead",
+      "ipa": "/əˈhed/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Work & Career"
+      ],
+      "meaning_vi": "phía trước, đi trước",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "With most crops, farmers don't have to think very far ahead."
+    },
+    {
+      "word": "amount",
+      "ipa": "/əˈmaʊnt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "số lượng, khoản (tiền)",
+      "word_family": [
+        "amount (v.)"
+      ],
+      "found_in": "passage",
+      "context": "It needs the right temperature, the right amount of rainfall, and the right altitude, not too high and not too low."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The most dangerous threat is a fungus which destroyed large numbers of rubber trees in Brazil, and which could cause devastation to plantations worldwide."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Are descended from just a small number of seeds brought from Brazil in the nineteenth century."
+    },
+    {
+      "word": "compare",
+      "ipa": "/kəmˈpeər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "so sánh",
+      "word_family": [
+        "comparison (n.)",
+        "comparable (adj.)",
+        "comparably (adv.)",
+        "comparability (n.)",
+        "incomparable (adj.)",
+        "incomparably (adv.)",
+        "comparative (adj.)",
+        "comparative (n.)",
+        "comparatively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "But compared with natural rubber, it's not anything like as strong, and this means it can't replace natural rubber in other products."
+    },
+    {
+      "word": "continue",
+      "ipa": "/kənˈtɪnjuː/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tiếp tục",
+      "word_family": [
+        "continual (adj.)",
+        "continually (adv.)",
+        "continued (adj.)",
+        "continuing (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuous (adj.)",
+        "continuously (adv.)",
+        "continuum (n.)",
+        "discontinue (v.)",
+        "discontinuation (n.)",
+        "discontinuity (n.)",
+        "discontinuous (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "And this looks likely to continue in the future."
+    },
+    {
+      "word": "exactly",
+      "ipa": "/ɪɡˈzæktli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "chính xác, đích xác",
+      "word_family": [
+        "exact (adj.)",
+        "exact (v.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
+      ],
+      "found_in": "passage",
+      "context": "So, what exactly is limiting the supply of natural rubber?"
+    },
+    {
+      "word": "fuel",
+      "ipa": "/ˈfjuːəl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Technology & Innovation",
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Science & Space"
+      ],
+      "meaning_vi": "nhiên liệu",
+      "word_family": [
+        "fuel (v.)",
+        "biofuel (n.)",
+        "refuel (v.)",
+        "refuelling (n.)",
+        "refueling (n.)",
+        "unfuelled (adj.)",
+        "unfueled (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Another is fossil fuels, which we need to power those machines."
+    },
+    {
+      "word": "likely",
+      "ipa": "/ˈlaɪk.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "có khả năng xảy ra",
+      "word_family": [
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And this looks likely to continue in the future."
+    },
+    {
+      "word": "link",
+      "ipa": "/lɪŋk/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Technology & Innovation",
+        "Science & Space",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Media & Communication",
+        "History & Archaeology",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "liên kết, gắn liền",
+      "word_family": [
+        "link (n.)",
+        "linkage (n.)",
+        "linked (adj.)",
+        "unlinked (adj.)",
+        "unlink (v.)",
+        "interlink (v.)",
+        "interlinked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "One problem is linked to the fact that nearly all the rubber trees in Southeast Asia."
+    },
+    {
+      "word": "normally",
+      "ipa": "/ˈnɔːməli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Health & Medicine",
+        "Work & Career",
+        "Science & Space"
+      ],
+      "meaning_vi": "thông thường, như thường lệ",
+      "word_family": [
+        "norm (n.)",
+        "normal (adj.)",
+        "normal (n.)",
+        "normality (n.)",
+        "normalcy (n.)",
+        "normalize (v.)",
+        "normalise (v.)",
+        "normalization (n.)",
+        "normalisation (n.)",
+        "normative (adj.)",
+        "normatively (adv.)",
+        "abnormal (adj.)",
+        "abnormally (adv.)",
+        "abnormality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's a wild plant with yellow flowers that we normally regard as a weed when we see it in our gardens."
+    },
+    {
+      "word": "pot",
+      "ipa": "/pɒt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "chậu (trồng cây)",
+      "word_family": [
+        "pot (v.)",
+        "potted (adj.)",
+        "potter (n.)",
+        "pottery (n.)",
+        "potting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "This works very well for some purposes, for example making engine parts or silicone pots and pans used for cooking."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It can take eight to ten years for a tree to start producing rubber."
+    },
+    {
+      "word": "product",
+      "ipa": "/ˈprɒdʌkt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Agriculture & Food",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sản phẩm",
+      "word_family": [
+        "produce (n./v.)",
+        "producer (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "It's now used in over 40,000 products from waterproof footwear."
+    },
+    {
+      "word": "project",
+      "ipa": "/ˈprɒdʒ.ekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dự án",
+      "word_family": [
+        "project (v.)",
+        "projected (adj.)",
+        "projection (n.)",
+        "projector (n.)",
+        "projectile (n.)",
+        "projectile (adj.)",
+        "projectionist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "So at present, there are several projects underway investigating the possibility of using dandelions as a source of rubber."
+    },
+    {
+      "word": "recent",
+      "ipa": "/ˈriː.sənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
+      "meaning_vi": "gần đây, mới đây",
+      "word_family": [
+        "recently (adv.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And finally, in recent years, Southeast Asia, like other parts of the world, has been repeatedly hit by extreme types of weather."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The result is that it can't be grown in the northern or southern parts of the globe, only around the equator."
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà khoa học",
+      "word_family": [
+        "science (n.)",
+        "scientific (adj.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "So, for some time, scientists have been looking for alternative sources of natural rubber."
+    },
+    {
+      "word": "temperature",
+      "ipa": "/ˈtem.prə.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nhiệt độ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "It needs the right temperature, the right amount of rainfall, and the right altitude, not too high and not too low."
+    },
+    {
+      "word": "unlike",
+      "ipa": "/ʌnˈlaɪk/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "không giống như, khác với",
+      "word_family": [
+        "unlike (adj.)",
+        "like (prep.)",
+        "like (adj.)",
+        "like (conj.)",
+        "likely (adj.)",
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)",
+        "likeness (n.)",
+        "alike (adj.)",
+        "alike (adv.)",
+        "likewise (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "But unlike rubber trees, they're very adaptable."
+    },
+    {
+      "word": "wild",
+      "ipa": "/waɪld/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "hoang dã",
+      "word_family": [
+        "wild (n.)",
+        "wild (adv.)",
+        "wildly (adv.)",
+        "wildness (n.)",
+        "wilderness (n.)",
+        "wildlife (n.)",
+        "wildfire (n.)"
+      ],
+      "found_in": "both",
+      "context": "It's a wild plant with yellow flowers that we normally regard as a weed when we see it in our gardens."
+    },
+    {
+      "word": "descend",
+      "ipa": "/dɪˈsend/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space",
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "bắt nguồn từ, là hậu duệ của",
+      "word_family": [
+        "descendant (n.)",
+        "descent (n.)",
+        "descending (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Are descended from just a small number of seeds brought from Brazil in the nineteenth century."
+    },
+    {
+      "word": "fossil",
+      "ipa": "/ˈfɒs.əl/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hóa thạch",
+      "word_family": [
+        "fossil (adj.)",
+        "fossilize (v.)",
+        "fossilise (v.)",
+        "fossilization (n.)",
+        "fossilisation (n.)",
+        "fossilized (adj.)",
+        "fossilised (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Another is fossil fuels, which we need to power those machines."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This means that there's very little genetic diversity among the trees."
+    },
+    {
+      "word": "palm",
+      "ipa": "/pɑːm/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "cây cọ, cây dừa",
+      "word_family": [
+        "palm (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Another problem is that farmers in Southeast Asia are increasingly turning to the cultivation of palm oil, which is easier and more profitable for them."
+    },
+    {
+      "word": "regard",
+      "ipa": "/rɪˈɡɑːd/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Society & Demographics",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Work & Career",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "coi là, xem như",
+      "word_family": [
+        "regard (n.)",
+        "regarding (prep.)",
+        "regardless (adj.)",
+        "regardless (adv.)",
+        "disregard (v.)",
+        "disregard (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's a wild plant with yellow flowers that we normally regard as a weed when we see it in our gardens."
+    },
+    {
+      "word": "absorber",
+      "ipa": "/əbˈzɔːbər/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "bộ phận hấp thụ (âm thanh), bộ tiêu âm",
+      "word_family": [
+        "absorb (v.)",
+        "absorbed (adj.)",
+        "absorbing (adj.)",
+        "absorbent (adj.)",
+        "absorbent (n.)",
+        "absorption (n.)",
+        "absorptive (adj.)",
+        "unabsorbed (adj.)",
+        "reabsorb (v.)",
+        "reabsorption (n.)"
+      ],
+      "found_in": "passage",
+      "context": "With belts and pipes and shock absorbers, and that is rubber."
+    },
+    {
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "khum tay lại thành hình cái cốc",
+      "word_family": [
+        "cup (n.)",
+        "cupful (n.)",
+        "cupped (adj.)",
+        "cupping (n.)"
+      ],
+      "found_in": "passage",
+      "context": "By making small cuts in the trunk of the tree, and putting a little cup there to catch the latex, as the rubber is called."
+    },
+    {
+      "word": "limiting",
+      "ipa": "/ˈlɪm.ɪ.tɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space"
+      ],
+      "meaning_vi": "gây hạn chế, cản trở",
+      "word_family": [
+        "limit (n.)",
+        "limit (v.)",
+        "limitation (n.)",
+        "limited (adj.)",
+        "unlimited (adj.)",
+        "limitless (adj.)",
+        "limiter (n.)"
+      ],
+      "found_in": "passage",
+      "context": "So, what exactly is limiting the supply of natural rubber?"
     }
   ],
   "phrasal_verbs": [
@@ -2231,7 +2941,7 @@
     },
     {
       "phrase": "descend from",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -2242,7 +2952,7 @@
     },
     {
       "phrase": "lead to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Agriculture & Food"
@@ -2448,5 +3158,430 @@
         "Agriculture & Food"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam21/cam21-t1-l4.mp3",
+  "audio_duration": 530.37,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0,
+      0.82
+    ],
+    [
+      0,
+      21,
+      95,
+      1.91,
+      6.73
+    ],
+    [
+      0,
+      96,
+      149,
+      8.36,
+      13.7
+    ],
+    [
+      0,
+      150,
+      199,
+      64.27,
+      69.27
+    ],
+    [
+      1,
+      4,
+      145,
+      73.01,
+      83.01
+    ],
+    [
+      1,
+      146,
+      227,
+      84.01,
+      89.05
+    ],
+    [
+      1,
+      228,
+      250,
+      90.24,
+      91.84
+    ],
+    [
+      1,
+      251,
+      287,
+      92.52,
+      94.86
+    ],
+    [
+      1,
+      288,
+      310,
+      94.86,
+      96.6
+    ],
+    [
+      1,
+      311,
+      374,
+      98.07,
+      102.59
+    ],
+    [
+      1,
+      375,
+      474,
+      103.61,
+      109.75
+    ],
+    [
+      1,
+      475,
+      536,
+      109.75,
+      115.77
+    ],
+    [
+      1,
+      537,
+      600,
+      116.67,
+      121.77
+    ],
+    [
+      1,
+      601,
+      620,
+      121.77,
+      123.51
+    ],
+    [
+      1,
+      621,
+      675,
+      124.85,
+      129.15
+    ],
+    [
+      1,
+      676,
+      748,
+      129.85,
+      135.53
+    ],
+    [
+      1,
+      749,
+      842,
+      136.62,
+      144.14
+    ],
+    [
+      1,
+      843,
+      946,
+      145.21,
+      152.41
+    ],
+    [
+      1,
+      947,
+      1005,
+      153.49,
+      158.01
+    ],
+    [
+      1,
+      1006,
+      1071,
+      159.25,
+      164.03
+    ],
+    [
+      1,
+      1072,
+      1140,
+      164.87,
+      170.05
+    ],
+    [
+      1,
+      1141,
+      1214,
+      170.05,
+      176.33
+    ],
+    [
+      1,
+      1215,
+      1275,
+      177.11,
+      181.55
+    ],
+    [
+      1,
+      1276,
+      1421,
+      181.55,
+      193.07
+    ],
+    [
+      1,
+      1422,
+      1492,
+      193.95,
+      198.87
+    ],
+    [
+      1,
+      1493,
+      1555,
+      200.01,
+      204.63
+    ],
+    [
+      1,
+      1556,
+      1671,
+      205.33,
+      213.81
+    ],
+    [
+      1,
+      1672,
+      1781,
+      214.62,
+      222.78
+    ],
+    [
+      1,
+      1782,
+      1896,
+      224.34,
+      232.12
+    ],
+    [
+      1,
+      1897,
+      1916,
+      232.12,
+      234.14
+    ],
+    [
+      1,
+      1917,
+      2039,
+      234.5,
+      243.6
+    ],
+    [
+      1,
+      2040,
+      2067,
+      244.24,
+      246.18
+    ],
+    [
+      1,
+      2068,
+      2134,
+      246.18,
+      251.28
+    ],
+    [
+      1,
+      2135,
+      2233,
+      252.22,
+      259.72
+    ],
+    [
+      1,
+      2234,
+      2353,
+      260.5,
+      269.36
+    ],
+    [
+      1,
+      2354,
+      2441,
+      271.15,
+      276.77
+    ],
+    [
+      1,
+      2442,
+      2527,
+      277.51,
+      283.51
+    ],
+    [
+      1,
+      2528,
+      2622,
+      283.51,
+      291.01
+    ],
+    [
+      1,
+      2623,
+      2693,
+      292.06,
+      297.04
+    ],
+    [
+      1,
+      2694,
+      2746,
+      297.56,
+      301.3
+    ],
+    [
+      1,
+      2747,
+      2901,
+      302.92,
+      314.52
+    ],
+    [
+      1,
+      2902,
+      3054,
+      316.07,
+      327.31
+    ],
+    [
+      1,
+      3055,
+      3184,
+      328.38,
+      338.42
+    ],
+    [
+      1,
+      3185,
+      3233,
+      338.42,
+      341.96
+    ],
+    [
+      1,
+      3234,
+      3324,
+      347.19,
+      354.11
+    ],
+    [
+      1,
+      3325,
+      3440,
+      355.05,
+      364.09
+    ],
+    [
+      1,
+      3441,
+      3574,
+      365.28,
+      375.66
+    ],
+    [
+      1,
+      3575,
+      3768,
+      376.1,
+      392.86
+    ],
+    [
+      1,
+      3769,
+      3859,
+      394.54,
+      400.64
+    ],
+    [
+      1,
+      3860,
+      3949,
+      401.6,
+      407.83
+    ],
+    [
+      1,
+      3950,
+      4052,
+      408.83,
+      416.29
+    ],
+    [
+      1,
+      4053,
+      4077,
+      417.19,
+      418.41
+    ],
+    [
+      1,
+      4078,
+      4135,
+      418.41,
+      423.43
+    ],
+    [
+      1,
+      4136,
+      4223,
+      424.36,
+      431.42
+    ],
+    [
+      1,
+      4224,
+      4272,
+      431.84,
+      435.5
+    ],
+    [
+      1,
+      4273,
+      4340,
+      436.32,
+      441.6
+    ],
+    [
+      1,
+      4341,
+      4464,
+      442.38,
+      451.6
+    ],
+    [
+      1,
+      4465,
+      4546,
+      452.93,
+      462.62
+    ],
+    [
+      2,
+      10,
+      39,
+      462.62,
+      465.14
+    ],
+    [
+      2,
+      40,
+      99,
+      466.24,
+      470.44
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Sources</span><span> </span><span>of</span><span> </span><span>rubber</span></span></div><div><div><div><span><span>Three</span><span> </span><span>resources</span><span> </span><span>which</span><span> </span><span>are</span><span> </span><span>essential</span><span> </span><span>for</span><span> </span><span>industrial</span><span> </span><span>civilisation</span></span></div><ul><li><span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span></span></li><li><span><span>fossil</span><span> </span><span>fuels</span></span></li><li><span><span>rubber</span></span></li></ul></div><div><strong><span><span>Natural</span><span> </span><span>rubber</span></span></strong><div><span><span>This</span><span> </span><span>mainly</span><span> </span><span>comes</span><span> </span><span>from</span><span> </span><span>the</span><span> </span><span>Pará</span><span> </span><span>rubber</span><span> </span><span>tree</span><span>, </span><span>now</span><span> </span><span>cultivated</span><span> </span><span>in</span><span> </span><span>South-East</span><span> </span><span>Asia</span><span>. </span><span>The</span><span> </span><span>supply</span><span> </span><span>is</span><span> </span><span>limited</span><span> </span><span>because</span></span></div><ul><li><span><span>the</span><span> </span><span>growth</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>tree</span><span> </span><span>is</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span></span></li><li><span><span>production</span><span> </span><span>cannot</span><span> </span><span>easily</span><span> </span><span>be</span><span> </span><span>adjusted</span><span> </span><span>because</span><span> </span><span>of</span><span> </span><span>increasing</span><span> </span><span>or</span><span> </span><span>decreasing</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span></span></li><li><span><span>the</span><span> </span><span>tree</span><span> </span><span>only</span><span> </span><span>grows</span><span> </span><span>near</span><span> </span><span>the</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span></span></li><li><span><span>extracting</span><span> </span><span>the</span><span> </span><span>latex</span><span> (</span><span>rubber</span><span>) </span><span>is</span><span> </span><span>labour-intensive</span></span></li><li><span><span>it</span><span> </span><span>is</span><span> </span><span>very</span><span> </span><span>difficult</span><span> </span><span>to</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>rubber</span><span> </span><span>after</span><span> </span><span>production</span><span>.</span></span></li></ul></div><div><strong><span><span>New</span><span> </span><span>threats</span><span> </span><span>include</span></span></strong><ul><li><span><span>lack</span><span> </span><span>of</span><span> </span><span>genetic</span><span> </span><span>diversity</span><span>, </span><span>leading</span><span> </span><span>to</span><span> </span><span>danger</span><span> </span><span>of</span><span> </span><span>disease</span><span> </span><span>caused</span><span> </span><span>by</span><span> </span><span>a</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span></span></li><li><span><span>a</span><span> </span><span>shift</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>cultivation</span><span> </span><span>of</span><span> </span><span>palm</span><span> </span><span>oil</span></span></li><li><span><span>extreme</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>events</span><span>.</span></span></li></ul></div><div><strong><span><span>Synthetic</span><span> </span><span>rubber</span></span></strong><ul><li><span><span>may</span><span> </span><span>be</span><span> </span><span>used</span><span> </span><span>for</span><span> </span><span>engine</span><span> </span><span>parts</span><span> </span><span>and</span><span> </span><span>cooking</span><span> </span><span>utensils</span></span></li><li><span><span>is</span><span> </span><span>less</span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>than</span><span> </span><span>natural</span><span> </span><span>rubber</span></span></li><li><span><span>is</span><span> </span><span>unsuitable</span><span> </span><span>for</span><span> </span><span>many</span><span> </span><span>purposes</span><span> </span><span>e</span><span>.</span><span>g</span><span>. </span><span>the</span><span> </span><span>tyres</span><span> </span><span>of</span><span> </span><span>aircraft</span><span>.</span></span></li></ul></div><div><strong><span><span>An</span><span> </span><span>alternative</span><span> </span><span>source</span><span> </span><span>of</span><span> </span><span>natural</span><span> </span><span>rubber</span></span></strong><ul><li><span><span>A</span><span> </span><span>wild</span><span> </span><span>flower</span><span> (</span><span>a</span><span> </span><span>type</span><span> </span><span>of</span><span> </span><span>dandelion</span><span>) </span><span>has</span><span> </span><span>rubber</span><span> </span><span>in</span><span> </span><span>its</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span><span>.</span></span></li><li><span><span>It</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>grown</span><span> </span><span>in</span><span> </span><span>many</span><span> </span><span>locations</span><span> </span><span>and</span><span> </span><span>does</span><span> </span><span>not</span><span> </span><span>require</span><span> </span><span>good</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>.</span></span></li></ul></div></div></div></div></div>"
 }

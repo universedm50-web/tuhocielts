@@ -150,7 +150,7 @@
       "word": "solar",
       "ipa": "/ˈsəʊlə(r)/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Technology & Innovation"
@@ -208,7 +208,7 @@
       "word": "decade",
       "ipa": "/ˈdekeɪd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology"
       ],
@@ -1195,7 +1195,7 @@
       "word": "performance",
       "ipa": "/pəˈfɔːməns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation"
       ],
@@ -1221,7 +1221,7 @@
       "word": "transmit",
       "ipa": "/trænzˈmɪt/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Media & Communication"
@@ -1264,7 +1264,7 @@
       "word": "analysis",
       "ipa": "/əˈnæləsɪs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Education & Learning"
@@ -1332,7 +1332,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1576,7 +1576,7 @@
       "word": "commercial",
       "ipa": "/kəˈmɜːʃl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1615,7 +1615,7 @@
       "word": "operation",
       "ipa": "/ˌɒpəˈreɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Business & Economy"
@@ -1680,7 +1680,7 @@
       "word": "twofold",
       "ipa": "/ˈtuːfəʊld/",
       "pos": "adj",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Business & Economy"
       ],
@@ -2064,7 +2064,7 @@
       "word": "application",
       "ipa": "/ˌæplɪˈkeɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation"
       ],
@@ -2407,7 +2407,7 @@
       "word": "alternative",
       "ipa": "/ɔːlˈtɜːnətɪv/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation"
       ],
@@ -2469,7 +2469,7 @@
       "word": "primary",
       "ipa": "/ˈpraɪməri/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -2570,12 +2570,1350 @@
       ],
       "found_in": "question",
       "context": "A screen displays the performance of the device"
+    },
+    {
+      "word": "aim",
+      "ipa": "/eɪm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Business & Economy",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "mục đích, mục tiêu",
+      "word_family": [
+        "aim (v.)",
+        "aimless (adj.)",
+        "aimlessly (adv.)",
+        "aimlessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The device is aimed at a wide variety of users - from homeowners in the developing world who do not have a constant supply of water to people living off the grid in rural parts of the US."
+    },
+    {
+      "word": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Agriculture & Food",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "có sẵn, sẵn sàng để sử dụng",
+      "word_family": [
+        "avail (v.)",
+        "avail (n.)",
+        "availability (n.)",
+        "unavailable (adj.)",
+        "unavailability (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It is particularly valuable in regions where natural groundwater reserves have been polluted, or where seawater is the only water source available."
+    },
+    {
+      "word": "basic",
+      "ipa": "/ˈbeɪ.sɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cơ bản, căn bản",
+      "word_family": [
+        "basic (n.)",
+        "base (n.)",
+        "base (v.)",
+        "based (adj.)",
+        "baseless (adj.)",
+        "basement (n.)",
+        "basically (adv.)",
+        "basics (n.)",
+        "basis (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was absorbed by a plate and then used to heat water for domestic use."
+    },
+    {
+      "word": "basis",
+      "ipa": "/ˈbeɪsɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "cơ sở, nền tảng, định kỳ",
+      "word_family": [
+        "base (n.)",
+        "base (v.)",
+        "based (adj.)",
+        "baseless (adj.)",
+        "basement (n.)",
+        "basic (adj.)",
+        "basic (n.)",
+        "basically (adv.)",
+        "basics (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They would put the Desolenator on their roof and hook it up to their municipal supply and they would get very reliable drinking water on a daily basis,\" Janssen says."
+    },
+    {
+      "word": "battery",
+      "ipa": "/ˈbæt.ər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "pin, ắc quy",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "The warm water flows into a small boiler (heated by a solar-powered battery) where it is converted to steam."
+    },
+    {
+      "word": "camp",
+      "ipa": "/kæmp/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Education & Learning"
+      ],
+      "meaning_vi": "trại hè, khóa học dã ngoại",
+      "word_family": [
+        "camp (v.)",
+        "camper (n.)",
+        "camping (n.)",
+        "encamp (v.)",
+        "encampment (n.)",
+        "decamp (v.)"
+      ],
+      "found_in": "passage",
+      "context": "In the developed world, it is aimed at niche markets where tap water is unavailable - for camping, on boats, or for the military, for instance."
+    },
+    {
+      "word": "certain",
+      "ipa": "/ˈsɜː.tən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Business & Economy",
+        "Media & Communication",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "nhất định, nào đó",
+      "word_family": [
+        "certainly (adv.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Janssen says that by 2030 half of the world's population will be living with water stress - where the demand exceeds the supply over a certain period of time."
+    },
+    {
+      "word": "depend",
+      "ipa": "/dɪˈpend/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Work & Career",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "phụ thuộc vào",
+      "word_family": [
+        "dependable (adj.)",
+        "dependably (adv.)",
+        "dependability (n.)",
+        "dependence (n.)",
+        "dependency (n.)",
+        "dependent (adj.)",
+        "dependent (n.)",
+        "dependant (n.)",
+        "independence (n.)",
+        "independent (adj.)",
+        "independent (n.)",
+        "independently (adv.)",
+        "interdependence (n.)",
+        "interdependent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In the developing world, the price will depend on what deal aid organisations can negotiate."
+    },
+    {
+      "word": "double",
+      "ipa": "/ˈdʌbl/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tăng gấp đôi",
+      "word_family": [
+        "double (n.)",
+        "double (adj.)",
+        "double (adv.)",
+        "doubly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Water enters through a pipe, and flows as a thin film between a sheet of double glazing and the surface of a solar panel, where it is heated by the sun."
+    },
+    {
+      "word": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Science & Space",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "năng lượng, nhiệt huyết",
+      "word_family": [
+        "energetic (adj.)",
+        "energetically (adv.)",
+        "energize (v.)",
+        "energise (v.)",
+        "energizing (adj.)",
+        "energising (adj.)",
+        "energized (adj.)",
+        "energizer (n.)",
+        "energiser (n.)"
+      ],
+      "found_in": "both",
+      "context": "Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was absorbed by a plate and then used to heat water for domestic use."
+    },
+    {
+      "word": "enter",
+      "ipa": "/ˈen.tər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đi vào, bước vào",
+      "word_family": [
+        "entrance (n.)",
+        "entrant (n.)",
+        "entry (n.)",
+        "re-enter (v.)",
+        "re-entry (n.)"
+      ],
+      "found_in": "both",
+      "context": "Water enters through a pipe, and flows as a thin film between a sheet of double glazing and the surface of a solar panel, where it is heated by the sun."
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lĩnh vực, ngành",
+      "word_family": [
+        "field (v.)",
+        "fielder (n.)",
+        "fieldwork (n.)",
+        "fieldworker (n.)",
+        "infield (n.)",
+        "outfield (n.)",
+        "outfielder (n.)",
+        "midfield (n.)",
+        "midfielder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The first commercial versions of the Desolenator are expected to be in operation in India early next year, after field tests are carried out."
+    },
+    {
+      "word": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tủ lạnh",
+      "word_family": [
+        "refrigerate (v.)",
+        "refrigeration (n.)",
+        "refrigerator (n.)",
+        "refrigerated (adj.)",
+        "refrigerant (n.)",
+        "refrigerant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"People in India don't pay for a fridge outright; they pay for it over six months."
+    },
+    {
+      "word": "heated",
+      "ipa": "/ˈhiːtɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "được làm nóng, có hệ thống sưởi",
+      "word_family": [
+        "heat (n.)",
+        "heat (v.)",
+        "heatedly (adv.)",
+        "heater (n.)",
+        "heating (n.)",
+        "unheated (adj.)",
+        "overheat (v.)",
+        "reheat (v.)",
+        "preheat (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Water enters through a pipe, and flows as a thin film between a sheet of double glazing and the surface of a solar panel, where it is heated by the sun."
+    },
+    {
+      "word": "heating",
+      "ipa": "/ˈhiːtɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "hệ thống sưởi, việc sưởi ấm",
+      "word_family": [
+        "heat (n.)",
+        "heat (v.)",
+        "heated (adj.)",
+        "heatedly (adv.)",
+        "heater (n.)",
+        "unheated (adj.)",
+        "overheat (v.)",
+        "reheat (v.)",
+        "preheat (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was absorbed by a plate and then used to heat water for domestic use."
+    },
+    {
+      "word": "impressed",
+      "ipa": "/ɪmˈprest/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "ấn tượng",
+      "word_family": [
+        "unimpressed (adj.)",
+        "impress (v.)",
+        "impression (n.)",
+        "impressionable (adj.)",
+        "impressive (adj.)",
+        "unimpressive (adj.)",
+        "impressively (adv.)",
+        "impressiveness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was absorbed by a plate and then used to heat water for domestic use."
+    },
+    {
+      "word": "likely",
+      "ipa": "/ˈlaɪk.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "có khả năng xảy ra",
+      "word_family": [
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In developed countries, it is likely to come in at $1,000 (£685) a unit, said Janssen, \"We are a venture with a social mission."
+    },
+    {
+      "word": "litre",
+      "ipa": "/ˈliː.tər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "lít (đơn vị đo dung tích)",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "The Desolenator can produce 15 litres of drinking water per day, enough to sustain a family for cooking and drinking."
+    },
+    {
+      "word": "mainly",
+      "ipa": "/ˈmeɪn.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "chủ yếu",
+      "word_family": [
+        "main (adj.)",
+        "main (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We are aware that the product we have envisioned is mainly finding application in the developing world and humanitarian sector and that this is the way we will proceed."
+    },
+    {
+      "word": "mobile",
+      "ipa": "/ˈməʊbaɪl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Media & Communication",
+        "Work & Career",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "di động, lưu động",
+      "word_family": [
+        "mobile (n.)",
+        "mobility (n.)",
+        "mobilize (v.)",
+        "mobilise (v.)",
+        "mobilization (n.)",
+        "mobilisation (n.)",
+        "immobile (adj.)",
+        "immobility (n.)",
+        "immobilize (v.)",
+        "immobilise (v.)",
+        "immobilization (n.)",
+        "immobilisation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The Desolenator operates as a mobile desalination unit that can take water from different places, such as the sea, rivers, boreholes and rain, and purify it for human consumption."
+    },
+    {
+      "word": "nation",
+      "ipa": "/ˈneɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "quốc gia, dân tộc",
+      "word_family": [
+        "national (adj.)",
+        "national (n.)",
+        "nationally (adv.)",
+        "nationality (n.)",
+        "nationalism (n.)",
+        "nationalist (n.)",
+        "nationalist (adj.)",
+        "nationalistic (adj.)",
+        "nationalize (v.)",
+        "nationalization (n.)",
+        "nationwide (adj.)",
+        "nationwide (adv.)",
+        "international (adj.)",
+        "internationally (adv.)",
+        "multinational (adj.)",
+        "multinational (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"I was confronted with the enormous carbon footprint that the Gulf nations have because of all of the desalination that they do,\" he says."
+    },
+    {
+      "word": "natural",
+      "ipa": "/ˈnætʃ.ər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về tự nhiên",
+      "word_family": [
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "nature (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It is particularly valuable in regions where natural groundwater reserves have been polluted, or where seawater is the only water source available."
+    },
+    {
+      "word": "necessary",
+      "ipa": "/ˈnesəsəri/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Law, Crime & Governance",
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cần thiết, bắt buộc",
+      "word_family": [
+        "necessarily (adv.)",
+        "necessitate (v.)",
+        "necessity (n.)",
+        "unnecessary (adj.)",
+        "unnecessarily (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The performance of the unit is shown on an LCD screen and transmitted to the company which provides servicing when necessary."
+    },
+    {
+      "word": "organisation",
+      "ipa": "/ˌɔː.ɡə.naɪˈzeɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "cấu trúc tổ chức, sự sắp xếp",
+      "word_family": [
+        "organise (v.)",
+        "organisational (adj.)",
+        "organisationally (adv.)",
+        "organised (adj.)",
+        "organiser (n.)",
+        "disorganise (v.)",
+        "disorganisation (n.)",
+        "disorganised (adj.)",
+        "unorganised (adj.)",
+        "reorganise (v.)",
+        "reorganisation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In the developing world, the price will depend on what deal aid organisations can negotiate."
+    },
+    {
+      "word": "period",
+      "ipa": "/ˈpɪəriəd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "giai đoạn, khoảng thời gian",
+      "word_family": [
+        "periodic (adj.)",
+        "periodical (adj.)",
+        "periodical (n.)",
+        "periodically (adv.)",
+        "periodicity (n.)",
+        "aperiodic (adj.)",
+        "periodize (v.)",
+        "periodization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Janssen says that by 2030 half of the world's population will be living with water stress - where the demand exceeds the supply over a certain period of time."
+    },
+    {
+      "word": "polluted",
+      "ipa": "/pəˈluːtɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "bị ô nhiễm",
+      "word_family": [
+        "pollute (v.)",
+        "pollution (n.)",
+        "pollutant (n.)",
+        "polluter (n.)",
+        "unpolluted (adj.)",
+        "polluting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It is particularly valuable in regions where natural groundwater reserves have been polluted, or where seawater is the only water source available."
+    },
+    {
+      "word": "population",
+      "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "dân số, quần thể",
+      "word_family": [
+        "populate (v.)",
+        "populated (adj.)",
+        "unpopulated (adj.)",
+        "populous (adj.)",
+        "populace (n.)",
+        "overpopulate (v.)",
+        "overpopulated (adj.)",
+        "overpopulation (n.)",
+        "underpopulated (adj.)",
+        "depopulate (v.)",
+        "depopulation (n.)",
+        "repopulate (v.)",
+        "repopulation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A recent analysis found that at least two-thirds of the world's population lives with severe water scarcity for at least a month every year."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The Desolenator can produce 15 litres of drinking water per day, enough to sustain a family for cooking and drinking."
+    },
+    {
+      "word": "product",
+      "ipa": "/ˈprɒdʌkt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Agriculture & Food",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sản phẩm",
+      "word_family": [
+        "produce (n./v.)",
+        "producer (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "We are aware that the product we have envisioned is mainly finding application in the developing world and humanitarian sector and that this is the way we will proceed."
+    },
+    {
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cung cấp, bố trí sẵn",
+      "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The performance of the unit is shown on an LCD screen and transmitted to the company which provides servicing when necessary."
+    },
+    {
+      "word": "realise",
+      "ipa": "/ˈrɪə.laɪz/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space"
+      ],
+      "meaning_vi": "nhận ra",
+      "word_family": [
+        "real (adj.)",
+        "really (adv.)",
+        "realisable (adj.)",
+        "unrealisable (adj.)",
+        "realisation (n.)",
+        "realised (adj.)",
+        "unrealised (adj.)",
+        "realism (n.)",
+        "realist (n.)",
+        "realistic (adj.)",
+        "unrealistic (adj.)",
+        "realistically (adv.)",
+        "reality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We do realise, though, that to be a viable company there is a bottom line to keep in mind,\" he says."
+    },
+    {
+      "word": "recent",
+      "ipa": "/ˈriː.sənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
+      "meaning_vi": "gần đây, mới đây",
+      "word_family": [
+        "recently (adv.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A recent analysis found that at least two-thirds of the world's population lives with severe water scarcity for at least a month every year."
+    },
+    {
+      "word": "roof",
+      "ipa": "/ruːf/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "mái nhà, mái vòm",
+      "word_family": [
+        "roof (v.)",
+        "roofing (n.)",
+        "roofer (n.)",
+        "rooftop (n.)",
+        "rooftop (adj.)",
+        "roofed (adj.)",
+        "roofless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They would put the Desolenator on their roof and hook it up to their municipal supply and they would get very reliable drinking water on a daily basis,\" Janssen says."
+    },
+    {
+      "word": "screen",
+      "ipa": "/skriːn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation",
+        "Media & Communication"
+      ],
+      "meaning_vi": "màn hình, phòng chiếu phim",
+      "word_family": [
+        "screen (v.)",
+        "screening (n.)",
+        "unscreened (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The performance of the unit is shown on an LCD screen and transmitted to the company which provides servicing when necessary."
+    },
+    {
+      "word": "sheet",
+      "ipa": "/ʃiːt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "tờ giấy, phiếu (bài tập)",
+      "word_family": [
+        "sheeting (n.)"
+      ],
+      "found_in": "both",
+      "context": "Water enters through a pipe, and flows as a thin film between a sheet of double glazing and the surface of a solar panel, where it is heated by the sun."
+    },
+    {
+      "word": "situation",
+      "ipa": "/ˌsɪtʃuˈeɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tình huống, hoàn cảnh",
+      "word_family": [
+        "situate (v.)",
+        "situated (adj.)",
+        "situational (adj.)",
+        "situationally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "They don't have the money to operate them, they are very maintenance intensive, and they don't have the money to buy the diesel to run the desalination plants, so it is a really bad situation.\""
+    },
+    {
+      "word": "social",
+      "ipa": "/ˈsəʊ.ʃəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thuộc xã hội, giao tiếp xã hội",
+      "word_family": [
+        "social (n.)",
+        "socially (adv.)",
+        "socialize (v.)",
+        "socialise (v.)",
+        "socialization (n.)",
+        "socialisation (n.)",
+        "socialism (n.)",
+        "socialist (n.)",
+        "socialist (adj.)",
+        "socialistic (adj.)",
+        "socialite (n.)",
+        "sociable (adj.)",
+        "sociability (n.)",
+        "sociably (adv.)",
+        "unsociable (adj.)",
+        "unsocial (adj.)",
+        "antisocial (adj.)",
+        "antisocially (adv.)",
+        "asocial (adj.)",
+        "society (n.)",
+        "societal (adj.)",
+        "societally (adv.)",
+        "sociology (n.)",
+        "sociologist (n.)",
+        "sociological (adj.)",
+        "sociologically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In developed countries, it is likely to come in at $1,000 (£685) a unit, said Janssen, \"We are a venture with a social mission."
+    },
+    {
+      "word": "sunlight",
+      "ipa": "/ˈsʌn.laɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "ánh sáng mặt trời",
+      "word_family": [
+        "sun (n.)",
+        "sunny (adj.)",
+        "sunlit (adj.)",
+        "light (n./v.)"
+      ],
+      "found_in": "both",
+      "context": "Its main selling point is that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight."
+    },
+    {
+      "word": "system",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hệ thống",
+      "word_family": [
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Travelling around Thailand in the 1990s, William Janssen was impressed with the basic rooftop solar heating systems that were on many homes, where energy from the sun was absorbed by a plate and then used to heat water for domestic use."
+    },
+    {
+      "word": "unlike",
+      "ipa": "/ʌnˈlaɪk/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "không giống như, khác với",
+      "word_family": [
+        "unlike (adj.)",
+        "like (prep.)",
+        "like (adj.)",
+        "like (conj.)",
+        "likely (adj.)",
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)",
+        "likeness (n.)",
+        "alike (adj.)",
+        "alike (adv.)",
+        "likewise (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Its main selling point is that unlike standard desalination techniques, it doesn't require a generated power supply: just sunlight."
+    },
+    {
+      "word": "user",
+      "ipa": "/ˈjuː.zər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "người dùng, người sử dụng",
+      "word_family": [
+        "use (v.)",
+        "use (n.)",
+        "usage (n.)",
+        "usable (adj.)",
+        "unusable (adj.)",
+        "usability (n.)",
+        "useful (adj.)",
+        "usefully (adv.)",
+        "usefulness (n.)",
+        "useless (adj.)",
+        "uselessly (adv.)",
+        "uselessness (n.)",
+        "used (adj.)",
+        "unused (adj.)",
+        "reuse (v.)",
+        "reusable (adj.)",
+        "misuse (v.)",
+        "misuse (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The device is aimed at a wide variety of users - from homeowners in the developing world who do not have a constant supply of water to people living off the grid in rural parts of the US."
+    },
+    {
+      "word": "carbon",
+      "ipa": "/ˈkɑːbən/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "cacbon",
+      "word_family": [
+        "carbonic (adj.)",
+        "carbonize (v.)",
+        "carbonise (v.)",
+        "carbonization (n.)",
+        "carbonisation (n.)",
+        "carbonate (n.)",
+        "carbonate (v.)",
+        "carbonated (adj.)",
+        "decarbonize (v.)",
+        "decarbonise (v.)",
+        "decarbonization (n.)",
+        "decarbonisation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"I was confronted with the enormous carbon footprint that the Gulf nations have because of all of the desalination that they do,\" he says."
+    },
+    {
+      "word": "chief",
+      "ipa": "/tʃiːf/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "History & Archaeology",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "chính, chủ yếu",
+      "word_family": [
+        "chief (n.)",
+        "chiefly (adv.)",
+        "chieftain (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The company itself is based at Imperial College London, although Janssen, its chief executive, still lives in the UAE."
+    },
+    {
+      "word": "executive",
+      "ipa": "/ɪɡˈzek.jʊ.tɪv/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Business & Economy"
+      ],
+      "meaning_vi": "người điều hành, giám đốc điều hành",
+      "word_family": [
+        "executive (adj.)",
+        "execute (v.)",
+        "execution (n.)",
+        "executioner (n.)",
+        "non-executive (adj.)",
+        "non-executive (n.)",
+        "executable (adj.)",
+        "executable (n.)",
+        "executor (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The company itself is based at Imperial College London, although Janssen, its chief executive, still lives in the UAE."
+    },
+    {
+      "word": "finding",
+      "ipa": "/ˈfaɪn.dɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "phát hiện, kết quả nghiên cứu",
+      "word_family": [
+        "find (v.)",
+        "find (n.)",
+        "finder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We are aware that the product we have envisioned is mainly finding application in the developing world and humanitarian sector and that this is the way we will proceed."
+    },
+    {
+      "word": "footprint",
+      "ipa": "/ˈfʊt.prɪnt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "dấu chân",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "\"I was confronted with the enormous carbon footprint that the Gulf nations have because of all of the desalination that they do,\" he says."
+    },
+    {
+      "word": "grid",
+      "ipa": "/ɡrɪd/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "mạng lưới (điện)",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "The device is aimed at a wide variety of users - from homeowners in the developing world who do not have a constant supply of water to people living off the grid in rural parts of the US."
+    },
+    {
+      "word": "hook",
+      "ipa": "/hʊk/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cái móc treo",
+      "word_family": [
+        "hook (v.)",
+        "hooked (adj.)",
+        "unhook (v.)",
+        "unhooked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They would put the Desolenator on their roof and hook it up to their municipal supply and they would get very reliable drinking water on a daily basis,\" Janssen says."
+    },
+    {
+      "word": "instance",
+      "ipa": "/ˈɪnstəns/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature",
+        "Technology & Innovation",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "trường hợp, ví dụ",
+      "word_family": [
+        "instance (v.)",
+        "instantiate (v.)",
+        "instantiation (n.)",
+        "instant (adj.)",
+        "instant (n.)",
+        "instantly (adv.)",
+        "instantaneous (adj.)",
+        "instantaneously (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In the developed world, it is aimed at niche markets where tap water is unavailable - for camping, on boats, or for the military, for instance."
+    },
+    {
+      "word": "seawater",
+      "ipa": "/ˈsiːwɔːtə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "nước biển",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "It is particularly valuable in regions where natural groundwater reserves have been polluted, or where seawater is the only water source available."
+    },
+    {
+      "word": "glaze",
+      "ipa": "/ɡleɪz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "tráng men (đồ gốm)",
+      "word_family": [
+        "glaze (n.)",
+        "glazed (adj.)",
+        "glazer (n.)",
+        "glazier (n.)",
+        "glazing (n.)",
+        "unglazed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Water enters through a pipe, and flows as a thin film between a sheet of double glazing and the surface of a solar panel, where it is heated by the sun."
+    },
+    {
+      "word": "thin",
+      "ipa": "/θɪn/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tỉa thưa (rừng, cây trồng)",
+      "word_family": [
+        "thin (adj.)",
+        "thin (adv.)",
+        "thinly (adv.)",
+        "thinness (n.)",
+        "thinner (n.)",
+        "thinning (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Water enters through a pipe, and flows as a thin film between a sheet of double glazing and the surface of a solar panel, where it is heated by the sun."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "aim at",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy"
       ],
@@ -2585,7 +3923,7 @@
     },
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Science & Space"
@@ -2745,5 +4083,6 @@
         "Technology & Innovation"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 14-20</strong></div><div><div><p>Reading Passage 2 has seven sections, A-G.</p><p>Choose the correct heading for each section from the list of headings below.</p><p>Choose the correct number, <strong>i-x</strong>, in boxes 14-20 on your answer sheet.</p></div><div><div><div><span><span>List</span><span> </span><span>of</span><span> </span><span>Headings</span></span></div><ul><li><span>i.</span><span><span>Getting</span><span> </span><span>the</span><span> </span><span>finance</span><span> </span><span>for</span><span> </span><span>production</span></span></li><li><span>ii.</span><span><span>An</span><span> </span><span>unexpected</span><span> </span><span>benefit</span></span></li><li><span>iii.</span><span><span>From</span><span> </span><span>initial</span><span> </span><span>inspiration</span><span> </span><span>to</span><span> </span><span>new</span><span> </span><span>product</span></span></li><li><span>iv.</span><span><span>The</span><span> </span><span>range</span><span> </span><span>of</span><span> </span><span>potential</span><span> </span><span>customers</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>device</span></span></li><li><span>v.</span><span><span>What</span><span> </span><span>makes</span><span> </span><span>the</span><span> </span><span>device</span><span> </span><span>different</span><span> </span><span>from</span><span> </span><span>alternatives</span></span></li><li><span>vi.</span><span><span>Cleaning</span><span> </span><span>water</span><span> </span><span>from</span><span> </span><span>a</span><span> </span><span>range</span><span> </span><span>of</span><span> </span><span>sources</span></span></li><li><span>vii.</span><span><span>Overcoming</span><span> </span><span>production</span><span> </span><span>difficulties</span></span></li><li><span>viii.</span><span><span>Profit</span><span> </span><span>not</span><span> </span><span>the</span><span> </span><span>primary</span><span> </span><span>goal</span></span></li><li><span>ix.</span><span><span>A</span><span> </span><span>warm</span><span> </span><span>welcome</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>device</span></span></li><li><span>x.</span><span><span>The</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>people</span><span> </span><span>affected</span><span> </span><span>by</span><span> </span><span>water</span><span> </span><span>shortages</span></span></li></ul></div><div><div><span><span>14</span></span><span><span>Section</span><span> </span><span>A</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><span>15</span></span><span><span>Section</span><span> </span><span>B</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>Section</span><span> </span><span>C</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Section</span><span> </span><span>D</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>Section</span><span> </span><span>E</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>Section</span><span> </span><span>F</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>Section</span><span> </span><span>G</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 21-26</strong></div><div><div><p>Complete the summary below.</p><p>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.</p><p>Write your answers in boxes 21-26 on your answer sheet.</p></div><div><div><div><span><span>How</span><span> </span><span>the</span><span> </span><span>Desolenator</span><span> </span><span>works</span></span></div><div><span><span>The</span><span> </span><span>energy</span><span> </span><span>required</span><span> </span><span>to</span><span> </span><span>operate</span><span> </span><span>the</span><span> </span><span>Desolenator</span><span> </span><span>comes</span><span> </span><span>from</span><span> </span><span>sunlight</span><span>. </span><span>The</span><span> </span><span>device</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>used</span><span> </span><span>in</span><span> </span><span>different</span><span> </span><span>locations</span><span>, </span><span>as</span><span> </span><span>it</span><span> </span><span>has</span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span><span>. </span><span>Water</span><span> </span><span>is</span><span> </span><span>fed</span><span> </span><span>into</span><span> </span><span>a</span><span> </span><span>pipe</span><span>, </span><span>and</span><span> </span><span>a</span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span><span>of</span><span> </span><span>water</span><span> </span><span>flows</span><span> </span><span>over</span><span> </span><span>a</span><span> </span><span>solar</span><span> </span><span>panel</span><span>. </span><span>The</span><span> </span><span>water</span><span> </span><span>then</span><span> </span><span>enters</span><span> </span><span>a</span><span> </span><span>boiler</span><span>, </span><span>where</span><span> </span><span>it</span><span> </span><span>turns</span><span> </span><span>into</span><span> </span><span>steam</span><span>. </span><span>Any</span><span> </span><span>particles</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>water</span><span> </span><span>are</span><span> </span><span>caught</span><span> </span><span>in</span><span> </span><span>a</span><span><span><span>23</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q23\"></span><span>. </span><span>The</span><span> </span><span>purified</span><span> </span><span>water</span><span> </span><span>comes</span><span> </span><span>out</span><span> </span><span>through</span><span> </span><span>one</span><span> </span><span>tube</span><span>, </span><span>and</span><span> </span><span>all</span><span> </span><span>types</span><span> </span><span>of</span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span><span>come</span><span> </span><span>out</span><span> </span><span>through</span><span> </span><span>another</span><span>. </span><span>A</span><span> </span><span>screen</span><span> </span><span>displays</span><span> </span><span>the</span><span><span><span>25</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q25\"></span><span>of</span><span> </span><span>the</span><span> </span><span>device</span><span>, </span><span>and</span><span> </span><span>transmits</span><span> </span><span>the</span><span> </span><span>information</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>company</span><span> </span><span>so</span><span> </span><span>that</span><span> </span><span>they</span><span> </span><span>know</span><span> </span><span>when</span><span> </span><span>the</span><span> </span><span>Desolenator</span><span> </span><span>requires</span><span><span><span>26</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q26\"></span><span>.</span></span></div></div></div></div></div>"
 }

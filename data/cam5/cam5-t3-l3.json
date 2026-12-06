@@ -148,7 +148,7 @@
       "word": "age",
       "ipa": "/eɪdʒ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -214,7 +214,7 @@
       "word": "assignment",
       "ipa": "/əˈsaɪnmənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -447,7 +447,7 @@
       "word": "criterion",
       "ipa": "/kraɪˈtɪəriən/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -985,7 +985,7 @@
       "word": "nor",
       "ipa": "/nɔː(r)/",
       "pos": "conj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -1251,7 +1251,7 @@
       "word": "standard",
       "ipa": "/ˈstændəd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1520,6 +1520,74 @@
       ],
       "found_in": "both",
       "context": "Yeah, but I'm not so sure about the written work."
+    },
+    {
+      "word": "mine",
+      "ipa": "/maɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "mỏ (khoáng sản); khai thác mỏ",
+      "word_family": [
+        "mine (v.)",
+        "miner (n.)",
+        "mining (n.)",
+        "mineral (n.)",
+        "mineral (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, if you want, we can do it together.I've got mine here."
+    },
+    {
+      "word": "supposed",
+      "ipa": "/səˈpəʊzd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Science & Space",
+        "Work & Career"
+      ],
+      "meaning_vi": "được cho là, có nhiệm vụ phải",
+      "word_family": [
+        "suppose (v.)",
+        "supposedly (adv.)",
+        "supposition (n.)"
+      ],
+      "found_in": "passage",
+      "context": "There just weren't enough copies on reserve in the library.And if you can't get the key text before the session, how are you supposed to do the reading?Yeah, and not enough computers, you have to wait ages to get one."
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "giải quyết, đề cập đến (một vấn đề)",
+      "word_family": [
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, I thought all the handouts were good, actually, and some were great with website addresses and everything."
     }
   ],
   "phrasal_verbs": [
@@ -1719,5 +1787,759 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam5/cam5-t3-l3.mp3",
+  "audio_duration": 384.71,
+  "audio_sync": [
+    [
+      0,
+      10,
+      87,
+      0,
+      5.96
+    ],
+    [
+      0,
+      87,
+      143,
+      7.34,
+      12.06
+    ],
+    [
+      0,
+      143,
+      194,
+      32.49,
+      37.31
+    ],
+    [
+      1,
+      6,
+      71,
+      40.95,
+      45.85
+    ],
+    [
+      2,
+      4,
+      7,
+      45.85,
+      46.59
+    ],
+    [
+      3,
+      6,
+      20,
+      46.59,
+      47.23
+    ],
+    [
+      4,
+      4,
+      29,
+      47.43,
+      48.59
+    ],
+    [
+      5,
+      6,
+      46,
+      48.91,
+      51.25
+    ],
+    [
+      5,
+      46,
+      65,
+      51.75,
+      52.81
+    ],
+    [
+      6,
+      4,
+      15,
+      52.81,
+      53.69
+    ],
+    [
+      7,
+      6,
+      11,
+      54.05,
+      54.19
+    ],
+    [
+      8,
+      4,
+      31,
+      55.39,
+      57.67
+    ],
+    [
+      8,
+      31,
+      53,
+      57.67,
+      58.77
+    ],
+    [
+      9,
+      6,
+      34,
+      59.43,
+      61.17
+    ],
+    [
+      9,
+      34,
+      67,
+      61.73,
+      64.55
+    ],
+    [
+      10,
+      4,
+      39,
+      64.55,
+      67.47
+    ],
+    [
+      11,
+      6,
+      9,
+      67.91,
+      68.45
+    ],
+    [
+      11,
+      9,
+      72,
+      69.99,
+      74.85
+    ],
+    [
+      12,
+      4,
+      43,
+      74.85,
+      79.53
+    ],
+    [
+      13,
+      6,
+      10,
+      79.53,
+      80.07
+    ],
+    [
+      13,
+      11,
+      21,
+      80.07,
+      80.57
+    ],
+    [
+      13,
+      21,
+      35,
+      81.51,
+      82.85
+    ],
+    [
+      13,
+      35,
+      53,
+      83.53,
+      84.25
+    ],
+    [
+      13,
+      53,
+      142,
+      84.83,
+      90.73
+    ],
+    [
+      14,
+      4,
+      46,
+      91.03,
+      92.73
+    ],
+    [
+      15,
+      6,
+      78,
+      92.95,
+      99.13
+    ],
+    [
+      16,
+      4,
+      34,
+      99.13,
+      102.35
+    ],
+    [
+      16,
+      35,
+      64,
+      102.65,
+      103.87
+    ],
+    [
+      16,
+      64,
+      86,
+      104.29,
+      105.07
+    ],
+    [
+      16,
+      86,
+      153,
+      105.97,
+      109.01
+    ],
+    [
+      16,
+      153,
+      178,
+      109.79,
+      111.13
+    ],
+    [
+      16,
+      178,
+      202,
+      111.85,
+      112.99
+    ],
+    [
+      16,
+      202,
+      220,
+      113.81,
+      114.31
+    ],
+    [
+      17,
+      6,
+      9,
+      114.31,
+      115.57
+    ],
+    [
+      17,
+      10,
+      35,
+      115.57,
+      117.67
+    ],
+    [
+      18,
+      4,
+      45,
+      117.97,
+      119.91
+    ],
+    [
+      19,
+      6,
+      10,
+      119.91,
+      121.11
+    ],
+    [
+      20,
+      4,
+      46,
+      121.11,
+      122.93
+    ],
+    [
+      21,
+      6,
+      9,
+      122.93,
+      123.95
+    ],
+    [
+      21,
+      10,
+      98,
+      123.95,
+      128.89
+    ],
+    [
+      21,
+      98,
+      146,
+      129.27,
+      131.71
+    ],
+    [
+      22,
+      4,
+      9,
+      131.71,
+      132.63
+    ],
+    [
+      23,
+      6,
+      143,
+      132.63,
+      141.11
+    ],
+    [
+      23,
+      143,
+      188,
+      141.53,
+      143.69
+    ],
+    [
+      24,
+      4,
+      9,
+      143.83,
+      144.11
+    ],
+    [
+      25,
+      6,
+      170,
+      144.53,
+      153.83
+    ],
+    [
+      26,
+      4,
+      45,
+      154.01,
+      155.83
+    ],
+    [
+      26,
+      45,
+      69,
+      156.99,
+      158.59
+    ],
+    [
+      26,
+      69,
+      93,
+      159.31,
+      160.15
+    ],
+    [
+      27,
+      6,
+      25,
+      160.95,
+      162.13
+    ],
+    [
+      27,
+      25,
+      106,
+      162.95,
+      167.01
+    ],
+    [
+      27,
+      106,
+      256,
+      167.69,
+      175.89
+    ],
+    [
+      28,
+      4,
+      22,
+      176.05,
+      177.13
+    ],
+    [
+      28,
+      22,
+      42,
+      177.13,
+      177.85
+    ],
+    [
+      28,
+      42,
+      85,
+      177.85,
+      180.61
+    ],
+    [
+      29,
+      6,
+      129,
+      182.19,
+      190.85
+    ],
+    [
+      30,
+      4,
+      10,
+      190.91,
+      191.13
+    ],
+    [
+      31,
+      6,
+      96,
+      191.49,
+      196.33
+    ],
+    [
+      32,
+      10,
+      103,
+      200.05,
+      206.05
+    ],
+    [
+      32,
+      103,
+      144,
+      226.4,
+      230.32
+    ],
+    [
+      33,
+      6,
+      40,
+      234.18,
+      236.4
+    ],
+    [
+      34,
+      4,
+      63,
+      236.94,
+      240.1
+    ],
+    [
+      35,
+      6,
+      117,
+      240.78,
+      247.12
+    ],
+    [
+      36,
+      4,
+      8,
+      247.12,
+      247.9
+    ],
+    [
+      36,
+      9,
+      61,
+      247.9,
+      250.8
+    ],
+    [
+      37,
+      6,
+      10,
+      251.22,
+      251.58
+    ],
+    [
+      37,
+      11,
+      70,
+      252.12,
+      255.04
+    ],
+    [
+      37,
+      70,
+      163,
+      255.62,
+      260.48
+    ],
+    [
+      37,
+      163,
+      228,
+      260.48,
+      265.34
+    ],
+    [
+      38,
+      4,
+      31,
+      265.48,
+      267.62
+    ],
+    [
+      38,
+      31,
+      50,
+      268.92,
+      269.48
+    ],
+    [
+      38,
+      50,
+      109,
+      269.54,
+      272.04
+    ],
+    [
+      39,
+      6,
+      30,
+      272.32,
+      273.88
+    ],
+    [
+      39,
+      30,
+      59,
+      274.24,
+      275.84
+    ],
+    [
+      39,
+      59,
+      82,
+      276.18,
+      278.06
+    ],
+    [
+      39,
+      82,
+      121,
+      278.68,
+      281.18
+    ],
+    [
+      40,
+      4,
+      60,
+      281.54,
+      284.78
+    ],
+    [
+      40,
+      61,
+      127,
+      284.78,
+      287.68
+    ],
+    [
+      41,
+      6,
+      18,
+      288.2,
+      288.78
+    ],
+    [
+      41,
+      18,
+      75,
+      289.36,
+      292.22
+    ],
+    [
+      41,
+      75,
+      163,
+      292.72,
+      298.5
+    ],
+    [
+      42,
+      4,
+      57,
+      298.6,
+      301.94
+    ],
+    [
+      42,
+      57,
+      105,
+      301.94,
+      304.6
+    ],
+    [
+      42,
+      105,
+      127,
+      304.92,
+      305.9
+    ],
+    [
+      43,
+      6,
+      25,
+      306.48,
+      307.7
+    ],
+    [
+      43,
+      25,
+      102,
+      308.2,
+      311.88
+    ],
+    [
+      44,
+      4,
+      28,
+      312.24,
+      313.22
+    ],
+    [
+      44,
+      29,
+      44,
+      313.42,
+      314.34
+    ],
+    [
+      45,
+      6,
+      33,
+      314.34,
+      316.82
+    ],
+    [
+      45,
+      34,
+      60,
+      316.82,
+      318.22
+    ],
+    [
+      45,
+      60,
+      82,
+      318.44,
+      319.56
+    ],
+    [
+      45,
+      82,
+      110,
+      320.2,
+      321.86
+    ],
+    [
+      46,
+      4,
+      34,
+      322.12,
+      323.54
+    ],
+    [
+      46,
+      34,
+      60,
+      323.54,
+      324.74
+    ],
+    [
+      47,
+      6,
+      10,
+      324.74,
+      326.28
+    ],
+    [
+      47,
+      11,
+      34,
+      326.28,
+      327.84
+    ],
+    [
+      48,
+      4,
+      44,
+      328.66,
+      330.94
+    ],
+    [
+      49,
+      6,
+      22,
+      331.32,
+      333.36
+    ],
+    [
+      49,
+      22,
+      32,
+      334.72,
+      334.94
+    ],
+    [
+      49,
+      32,
+      47,
+      336.38,
+      336.92
+    ],
+    [
+      50,
+      4,
+      39,
+      337.62,
+      339.56
+    ],
+    [
+      51,
+      6,
+      18,
+      339.56,
+      340.48
+    ],
+    [
+      51,
+      18,
+      37,
+      341.24,
+      342.86
+    ],
+    [
+      51,
+      37,
+      49,
+      343.48,
+      344.02
+    ],
+    [
+      52,
+      4,
+      17,
+      344.02,
+      345.54
+    ],
+    [
+      53,
+      10,
+      39,
+      349.29,
+      351.07
+    ],
+    [
+      53,
+      39,
+      88,
+      351.96,
+      354.64
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 21-30</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Feedback</span><span> </span><span>Form</span></span></div><div><div><span><span>Course</span><span>: </span><span>Communication</span><span> </span><span>in</span><span> </span><span>Business</span></span></div><div><span><span>Course</span><span> </span><span>code</span><span>: </span><span>CB162</span></span></div><div><span><span>Dates</span><span>: </span><span>From</span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span><span>to</span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span></span></div><div><span><span>Please</span><span> </span><span>give</span><span> </span><span>your</span><span> </span><span>comments</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>following</span><span> </span><span>aspects</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>course</span><span>:</span></span></div><div><table><tbody><tr><th><span></span></th><th><span><span>Good</span><span> </span><span>Points</span></span></th><th><span><span>Suggestions</span><span> </span><span>for</span><span> </span><span>Improvement</span></span></th></tr><tr><td><span><span>Course</span><span> </span><span>organisation</span></span></td><td><ul><li><span><span><span><span>23</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q23\"></span></span></li><li><span><span>useful</span><span> </span><span>to</span><span> </span><span>have</span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span><span>at</span><span> </span><span>beginning</span><span> </span><span>of</span><span> </span><span>course</span></span></li></ul></td><td><ul><li><span><span>too</span><span> </span><span>much</span><span> </span><span>work</span><span> </span><span>in</span><span><span><span>25</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q25\"></span><span>of</span><span> </span><span>the</span><span> </span><span>course</span><span> - </span><span>could</span><span> </span><span>be</span><span> </span><span>more</span><span> </span><span>evenly</span><span> </span><span>balanced</span></span></li></ul></td></tr><tr><td><span><span>Course</span><span> </span><span>delivery</span></span></td><td><ul><li><span><span>good</span><span><span><span>26</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q26\"></span></span></li></ul></td><td><ul><li><span><span>some</span><span><span><span>27</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q27\"></span><span>sessions</span><span> </span><span>went</span><span> </span><span>on</span><span> </span><span>too</span><span> </span><span>long</span></span></li></ul></td></tr><tr><td><span><span>Materials</span><span> </span><span>and</span><span> </span><span>equipment</span></span></td><td><ul><li><span><span>good</span><span><span><span>28</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q28\"></span></span></li></ul></td><td><ul><li><span><span>not</span><span> </span><span>enough</span><span> </span><span>copies</span><span> </span><span>of</span><span> </span><span>key</span><span> </span><span>texts</span><span> </span><span>available</span></span></li><li><span><span>need</span><span> </span><span>more</span><span> </span><span>computers</span></span></li></ul></td></tr><tr><td><span><span>Testing</span><span> </span><span>and</span><span> </span><span>evaluation</span></span></td><td><ul><li><span><span>quick</span><span> </span><span>feedback</span><span> </span><span>from</span><span> </span><span>oral</span><span> </span><span>presentations</span></span></li><li><span><span>marking</span><span> </span><span>criteria</span><span> </span><span>for</span><span> </span><span>oral</span><span> </span><span>presentations</span><span> </span><span>known</span></span></li></ul></td><td><ul><li><span><span>too</span><span> </span><span>much</span><span><span><span>29</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q29\"></span></span></li><li><span><span>can</span><span> </span><span>we</span><span> </span><span>know</span><span> </span><span>criteria</span><span> </span><span>for</span><span> </span><span>marking</span><span> </span><span>final</span><span> </span><span>exams</span><span>?</span></span></li></ul></td></tr><tr><td><span><span>Other</span><span> </span><span>comments</span></span></td><td><ul><li><span><span>excellent</span><span><span><span>30</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q30\"></span></span></li></ul></td><td><span></span></td></tr></tbody></table></div></div></div></div></div>"
 }

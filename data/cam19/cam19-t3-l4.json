@@ -102,7 +102,7 @@
       "word": "impact",
       "ipa": "/ˈɪm.pækt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -192,7 +192,7 @@
       "word": "millimeter",
       "ipa": "/ˈmɪl.ɪˌmiː.tər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -638,7 +638,7 @@
       "word": "particle",
       "ipa": "/ˈpɑː.tɪ.kəl/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -985,7 +985,7 @@
       "word": "digestive",
       "ipa": "/daɪˈdʒes.tɪv/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -1420,7 +1420,7 @@
       "word": "facial",
       "ipa": "/ˈfeɪ.ʃəl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine"
       ],
@@ -1531,7 +1531,7 @@
       "word": "deposit",
       "ipa": "/dɪˈpɒz.ɪt/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1605,7 +1605,7 @@
       "word": "earthworm",
       "ipa": "/ˈɜːθ.wɜːm/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Agriculture & Food"
@@ -1751,7 +1751,7 @@
       "word": "fertile",
       "ipa": "/ˈfɜː.taɪl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Agriculture & Food",
         "Environment & Nature"
@@ -1836,7 +1836,7 @@
       "word": "subsequent",
       "ipa": "/ˈsʌb.sɪ.kwənt/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space"
       ],
@@ -2181,7 +2181,7 @@
       "word": "germinate",
       "ipa": "/ˈdʒɜː.mɪ.neɪt/",
       "pos": "v",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Agriculture & Food",
         "Environment & Nature"
@@ -2824,7 +2824,7 @@
       "word": "action",
       "ipa": "/ˈæk.ʃən/",
       "pos": "n",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Transport & Infrastructure"
@@ -3010,7 +3010,7 @@
       "word": "rise",
       "ipa": "/raɪz/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -3074,6 +3074,371 @@
       ],
       "found_in": "question",
       "context": "Soil should be seen as an important natural process."
+    },
+    {
+      "word": "amount",
+      "ipa": "/əˈmaʊnt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "số lượng, khoản (tiền)",
+      "word_family": [
+        "amount (v.)"
+      ],
+      "found_in": "passage",
+      "context": "The amount of plastic waste in the oceans has received widespread attention, but far less is known about the effects of microplastics in fresh water."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "However, it's important to underline that there is not yet conclusive proof that microplastics cause significant harm to people."
+    },
+    {
+      "word": "factory",
+      "ipa": "/ˈfæktri/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nhà máy, xí nghiệp",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "On a larger scale, factory waste is another route, as are tyres, which wear down as cars, lorries, and so on, travel along road surfaces."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The conclusions of the study make for very interesting reading."
+    },
+    {
+      "word": "mainly",
+      "ipa": "/ˈmeɪn.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "chủ yếu",
+      "word_family": [
+        "main (adj.)",
+        "main (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The team also discovered that there was an increase in the amount of acid found in the soil, and this was attributed mainly to the microplastic particles from conventional HDPE plastic."
+    },
+    {
+      "word": "normal",
+      "ipa": "/ˈnɔː.məl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Education & Learning",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "bình thường, thông lệ",
+      "word_family": [
+        "norm (n.)",
+        "normal (n.)",
+        "normally (adv.)",
+        "normality (n.)",
+        "normalcy (n.)",
+        "normalize (v.)",
+        "normalise (v.)",
+        "normalization (n.)",
+        "normalisation (n.)",
+        "normative (adj.)",
+        "normatively (adv.)",
+        "abnormal (adj.)",
+        "abnormally (adv.)",
+        "abnormality (n.)",
+        "subnormal (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "What's more, a lower percentage than normal of the ryegrass seeds germinated."
+    },
+    {
+      "word": "plastic",
+      "ipa": "/ˈplæs.tɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "bằng nhựa",
+      "word_family": [
+        "plastic (n.)",
+        "plasticity (n.)",
+        "plastically (adv.)",
+        "plasticise (v.)",
+        "plasticize (v.)",
+        "plasticiser (n.)",
+        "plasticizer (n.)"
+      ],
+      "found_in": "both",
+      "context": "Microplastics are tiny pieces of plastic smaller than 5 millimeters in size."
+    },
+    {
+      "word": "receive",
+      "ipa": "/rɪˈsiːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhận được",
+      "word_family": [
+        "receipt (n.)",
+        "received (adj.)",
+        "receiver (n.)",
+        "receivership (n.)",
+        "reception (n.)",
+        "receptionist (n.)",
+        "receptive (adj.)",
+        "receptively (adv.)",
+        "receptiveness (n.)",
+        "receptivity (n.)",
+        "recipient (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The amount of plastic waste in the oceans has received widespread attention, but far less is known about the effects of microplastics in fresh water."
+    },
+    {
+      "word": "worm",
+      "ipa": "/wɜːm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "giun, sâu",
+      "word_family": [
+        "worm (v.)",
+        "wormy (adj.)"
+      ],
+      "found_in": "both",
+      "context": "These worms, which live in topsoil, are an essential component of our agricultural system."
+    },
+    {
+      "word": "damaging",
+      "ipa": "/ˈdæm.ɪ.dʒɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "gây hại, có hại",
+      "word_family": [
+        "damage (n./v.)",
+        "damages (n.)",
+        "damaged (adj.)",
+        "undamaged (adj.)",
+        "damagingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Such as by damaging their mouths or by impairing their ability to feed, for example, when microplastics get lodged in their digestive system."
+    },
+    {
+      "word": "dead",
+      "ipa": "/ded/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cực kỳ, rất (khẩu ngữ)",
+      "word_family": [
+        "dead (adj.)",
+        "dead (n.)",
+        "deadly (adj.)",
+        "deadly (adv.)",
+        "deaden (v.)",
+        "deadness (n.)",
+        "death (n.)",
+        "deathly (adj.)",
+        "deathly (adv.)",
+        "die (v.)",
+        "undead (adj.)",
+        "undead (n.)"
+      ],
+      "found_in": "passage",
+      "context": "This means we should accept the implications of soil being dependent on decaying and dead matter."
+    },
+    {
+      "word": "detached",
+      "ipa": "/dɪˈtætʃt/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "(nhà) biệt lập, không chung tường với nhà khác",
+      "word_family": [
+        "detach (v.)",
+        "detachable (adj.)",
+        "detachment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Threads and microfibers detached from synthetic clothing every time they're put in a washing machine, and these find their way into the water system."
+    },
+    {
+      "word": "feeding",
+      "ipa": "/ˈfiː.dɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sự kiếm ăn, tập tính ăn uống",
+      "word_family": [
+        "feed (n.)",
+        "feed (v.)",
+        "feeder (n.)",
+        "feeding (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "By feeding on soil, they mix nutrients into it, thereby making it more fertile."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This means we should accept the implications of soil being dependent on decaying and dead matter."
+    },
+    {
+      "word": "shower",
+      "ipa": "/ˈʃaʊər/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "phun mưa, tưới phun nhẹ",
+      "word_family": [
+        "shower (n.)",
+        "showery (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In many countries, including here in the UK, there is legislation which prevents manufacturers from adding plastic microbeads to shower gels, facial cleansers and toothpaste."
+    },
+    {
+      "word": "impoverished",
+      "ipa": "/ɪmˈpɒv.ər.ɪʃt/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Culture, Art & Language",
+        "Education & Learning"
+      ],
+      "meaning_vi": "nghèo nàn, bị làm suy kiệt",
+      "word_family": [
+        "impoverish (v.)",
+        "impoverishment (n.)",
+        "poverty (n.)"
+      ],
+      "found_in": "passage",
+      "context": "That is when soil becomes impoverished by the presence of microplastics, not only ecosystems but also the whole of society are negatively impacted."
     }
   ],
   "phrasal_verbs": [
@@ -3173,7 +3538,7 @@
     },
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space"
       ],
@@ -3344,5 +3709,339 @@
         "Society & Demographics"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam19/cam19-t3-l4.mp3",
+  "audio_duration": 450.55,
+  "audio_sync": [
+    [
+      0,
+      11,
+      94,
+      0,
+      6.79
+    ],
+    [
+      0,
+      95,
+      151,
+      7.83,
+      12.53
+    ],
+    [
+      0,
+      152,
+      203,
+      62.98,
+      67.5
+    ],
+    [
+      1,
+      9,
+      73,
+      71.06,
+      75.34
+    ],
+    [
+      1,
+      74,
+      150,
+      77.1,
+      82.6
+    ],
+    [
+      1,
+      151,
+      257,
+      83.56,
+      89.76
+    ],
+    [
+      1,
+      258,
+      277,
+      90.04,
+      91
+    ],
+    [
+      1,
+      278,
+      427,
+      92.29,
+      102.25
+    ],
+    [
+      1,
+      428,
+      453,
+      102.25,
+      104.71
+    ],
+    [
+      1,
+      454,
+      528,
+      106.86,
+      111.6
+    ],
+    [
+      1,
+      529,
+      678,
+      112.4,
+      122.46
+    ],
+    [
+      1,
+      679,
+      836,
+      123.98,
+      134.38
+    ],
+    [
+      1,
+      837,
+      974,
+      136.03,
+      146.29
+    ],
+    [
+      2,
+      0,
+      105,
+      148.44,
+      155.46
+    ],
+    [
+      2,
+      106,
+      185,
+      156.5,
+      162.2
+    ],
+    [
+      2,
+      186,
+      327,
+      162.72,
+      172.92
+    ],
+    [
+      2,
+      328,
+      398,
+      175.07,
+      179.19
+    ],
+    [
+      2,
+      399,
+      495,
+      179.91,
+      185.37
+    ],
+    [
+      2,
+      496,
+      547,
+      185.79,
+      188.19
+    ],
+    [
+      2,
+      548,
+      638,
+      189.25,
+      195.65
+    ],
+    [
+      2,
+      639,
+      767,
+      197.45,
+      205.51
+    ],
+    [
+      2,
+      768,
+      942,
+      206.92,
+      219.08
+    ],
+    [
+      3,
+      0,
+      130,
+      220.56,
+      229.18
+    ],
+    [
+      3,
+      131,
+      174,
+      229.86,
+      232.38
+    ],
+    [
+      3,
+      175,
+      209,
+      232.38,
+      234.88
+    ],
+    [
+      3,
+      210,
+      304,
+      235.84,
+      243
+    ],
+    [
+      3,
+      305,
+      453,
+      248.34,
+      257.37
+    ],
+    [
+      3,
+      454,
+      544,
+      258.74,
+      265.04
+    ],
+    [
+      3,
+      545,
+      624,
+      266.35,
+      272.61
+    ],
+    [
+      3,
+      625,
+      795,
+      274.03,
+      283.95
+    ],
+    [
+      3,
+      796,
+      832,
+      283.95,
+      287.01
+    ],
+    [
+      3,
+      833,
+      866,
+      287.79,
+      289.59
+    ],
+    [
+      4,
+      0,
+      76,
+      290.53,
+      294.67
+    ],
+    [
+      4,
+      77,
+      109,
+      295.17,
+      297.65
+    ],
+    [
+      4,
+      110,
+      277,
+      298.63,
+      309.83
+    ],
+    [
+      4,
+      278,
+      328,
+      310.68,
+      313.4
+    ],
+    [
+      4,
+      329,
+      406,
+      314.34,
+      318.3
+    ],
+    [
+      4,
+      407,
+      555,
+      318.72,
+      327.74
+    ],
+    [
+      4,
+      556,
+      741,
+      329.06,
+      340.9
+    ],
+    [
+      5,
+      0,
+      63,
+      342.72,
+      346.38
+    ],
+    [
+      5,
+      64,
+      144,
+      347.02,
+      350.76
+    ],
+    [
+      5,
+      145,
+      264,
+      352.15,
+      359.89
+    ],
+    [
+      5,
+      265,
+      362,
+      360.75,
+      366.69
+    ],
+    [
+      5,
+      363,
+      420,
+      366.69,
+      369.79
+    ],
+    [
+      5,
+      421,
+      568,
+      370.57,
+      380.87
+    ],
+    [
+      6,
+      11,
+      37,
+      384.59,
+      386.27
+    ],
+    [
+      6,
+      38,
+      94,
+      386.95,
+      390.61
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Microplastics</span></span></div><div><div><strong><span><span>Where</span><span> </span><span>microplastics</span><span> </span><span>come</span><span> </span><span>from</span></span></strong><ul><li><span><span>fibres</span><span> </span><span>from</span><span> </span><span>some</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span><span>during</span><span> </span><span>washing</span></span></li><li><span><span>the</span><span> </span><span>breakdown</span><span> </span><span>of</span><span> </span><span>large</span><span> </span><span>pieces</span><span> </span><span>of</span><span> </span><span>plastic</span></span></li><li><span><span>waste</span><span> </span><span>from</span><span> </span><span>industry</span></span></li><li><span><span>the</span><span> </span><span>action</span><span> </span><span>of</span><span> </span><span>vehicle</span><span> </span><span>tyres</span><span> </span><span>on</span><span> </span><span>roads</span></span></li></ul></div><div><strong><span><span>Effects</span><span> </span><span>of</span><span> </span><span>microplastics</span></span></strong><ul><li><span><span>They</span><span> </span><span>cause</span><span> </span><span>injuries</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span><span>of</span><span> </span><span>wildlife</span><span> </span><span>and</span><span> </span><span>affect</span><span> </span><span>their</span><span> </span><span>digestive</span><span> </span><span>systems</span><span>.</span></span></li><li><span><span>They</span><span> </span><span>enter</span><span> </span><span>the</span><span> </span><span>food</span><span> </span><span>chain</span><span>, </span><span>e</span><span>.</span><span>g</span><span>., </span><span>in</span><span> </span><span>bottled</span><span> </span><span>and</span><span> </span><span>tap</span><span> </span><span>water</span><span>,</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span><span>and</span><span> </span><span>seafood</span><span>.</span></span></li><li><span><span>They</span><span> </span><span>may</span><span> </span><span>not</span><span> </span><span>affect</span><span> </span><span>human</span><span> </span><span>health</span><span>,</span><span>but</span><span> </span><span>they</span><span> </span><span>are</span><span> </span><span>already</span><span> </span><span>banned</span><span> </span><span>in</span><span> </span><span>skin</span><span> </span><span>cleaning</span><span> </span><span>products</span><span> </span><span>and</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span><span>in</span><span> </span><span>some</span><span> </span><span>countries</span><span>.</span></span></li><li><span><span>Microplastics</span><span> </span><span>enter</span><span> </span><span>the</span><span> </span><span>soil</span><span> </span><span>through</span><span> </span><span>the</span><span> </span><span>air</span><span>, </span><span>rain</span><span> </span><span>and</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>.</span></span></li></ul></div><div><strong><span><span>Microplastics</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>soil</span><span> - </span><span>a</span><span> </span><span>study</span><span> </span><span>by</span><span> </span><span>Anglia</span><span> </span><span>Ruskin</span><span> </span><span>University</span></span></strong><ul><li><span><span>Earthworms</span><span> </span><span>are</span><span> </span><span>important</span><span> </span><span>because</span><span> </span><span>they</span><span> </span><span>add</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span><span>to</span><span> </span><span>the</span><span> </span><span>soil</span><span>.</span></span></li><li><span><span>The</span><span> </span><span>study</span><span> </span><span>aimed</span><span> </span><span>to</span><span> </span><span>find</span><span> </span><span>whether</span><span> </span><span>microplastics</span><span> </span><span>in</span><span> </span><span>earthworms</span><span> </span><span>affect</span><span> </span><span>the</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>of</span><span> </span><span>plants</span><span>.</span></span></li><li><div><span><span>The</span><span> </span><span>study</span><span> </span><span>found</span><span> </span><span>that</span><span> </span><span>microplastics</span><span> </span><span>caused</span><span>:</span></span></div><ul><li><span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>loss</span><span> </span><span>in</span><span> </span><span>earthworms</span></span></li><li><span><span>fewer</span><span> </span><span>seeds</span><span> </span><span>to</span><span> </span><span>germinate</span></span></li><li><span><span>a</span><span> </span><span>rise</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>level</span><span> </span><span>of</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span><span>in</span><span> </span><span>the</span><span> </span><span>soil</span><span>.</span></span></li></ul></li><li><div><span><span>The</span><span> </span><span>study</span><span> </span><span>concluded</span><span>:</span></span></div><ul><li><span><span>soil</span><span> </span><span>should</span><span> </span><span>be</span><span> </span><span>seen</span><span> </span><span>as</span><span> </span><span>an</span><span> </span><span>important</span><span> </span><span>natural</span><span> </span><span>process</span><span>.</span></span></li><li><span><span>changes</span><span> </span><span>to</span><span> </span><span>soil</span><span> </span><span>damage</span><span> </span><span>both</span><span> </span><span>ecosystems</span><span> </span><span>and</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>.</span></span></li></ul></li></ul></div></div></div></div></div>"
 }

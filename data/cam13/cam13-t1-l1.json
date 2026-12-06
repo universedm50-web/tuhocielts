@@ -195,7 +195,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -322,7 +322,7 @@
       "word": "focus",
       "ipa": "/ˈfəʊkəs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -488,7 +488,7 @@
       "word": "client",
       "ipa": "/ˈklaɪənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -718,7 +718,7 @@
       "word": "calorie",
       "ipa": "/ˈkæləri/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Agriculture & Food"
@@ -979,7 +979,7 @@
       "word": "specialize",
       "ipa": "/ˈspeʃəlaɪz/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Agriculture & Food"
@@ -1181,7 +1181,7 @@
       "word": "chop",
       "ipa": "/tʃɒp/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food"
       ],
@@ -1232,12 +1232,86 @@
       ],
       "found_in": "passage",
       "context": "It gets booked up quickly though, so you'd need to check it was available."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Another one you might be interested in is Bond's Cookery School."
+    },
+    {
+      "word": "tourist",
+      "ipa": "/ˈtʊərɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "khách du lịch",
+      "word_family": [
+        "tour (n.)",
+        "tour (v.)",
+        "touring (adj.)",
+        "touring (n.)",
+        "tourism (n.)",
+        "touristy (adj.)",
+        "touristic (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "You will hear a telephone conversation between a woman who wants to attend a cookery class, and an official at a tourist information center."
+    },
+    {
+      "word": "booked",
+      "ipa": "/bʊkt/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "đã kín lịch, đã có hẹn",
+      "word_family": [
+        "book (n.)",
+        "book (v.)",
+        "bookable (adj.)",
+        "unbooked (adj.)",
+        "booking (n.)",
+        "booklet (n.)",
+        "bookish (adj.)",
+        "rebook (v.)",
+        "overbook (v.)",
+        "overbooked (adj.)",
+        "overbooking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It gets booked up quickly though, so you'd need to check it was available."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1291,7 +1365,7 @@
     },
     {
       "phrase": "build up",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1450,5 +1524,556 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam13/cam13-t1-l1.mp3",
+  "audio_duration": 377.82,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      1.26,
+      2.34
+    ],
+    [
+      0,
+      22,
+      162,
+      4.01,
+      12.85
+    ],
+    [
+      0,
+      163,
+      217,
+      15.01,
+      19.03
+    ],
+    [
+      0,
+      218,
+      283,
+      49.53,
+      53.19
+    ],
+    [
+      0,
+      284,
+      362,
+      54.28,
+      59.4
+    ],
+    [
+      1,
+      10,
+      44,
+      62.73,
+      64.97
+    ],
+    [
+      1,
+      45,
+      59,
+      65.31,
+      65.77
+    ],
+    [
+      1,
+      60,
+      79,
+      66.11,
+      66.87
+    ],
+    [
+      2,
+      7,
+      14,
+      67.54,
+      68.16
+    ],
+    [
+      2,
+      15,
+      58,
+      68.64,
+      71.02
+    ],
+    [
+      2,
+      59,
+      113,
+      71.68,
+      74.3
+    ],
+    [
+      3,
+      10,
+      74,
+      75.04,
+      78.2
+    ],
+    [
+      3,
+      75,
+      128,
+      79.14,
+      81.3
+    ],
+    [
+      3,
+      129,
+      199,
+      82.24,
+      86.48
+    ],
+    [
+      4,
+      11,
+      98,
+      86.48,
+      96.35
+    ],
+    [
+      4,
+      99,
+      118,
+      98.64,
+      99.48
+    ],
+    [
+      4,
+      119,
+      220,
+      101.04,
+      106.94
+    ],
+    [
+      4,
+      221,
+      267,
+      109.32,
+      113.18
+    ],
+    [
+      5,
+      10,
+      44,
+      116.56,
+      118.64
+    ],
+    [
+      5,
+      45,
+      59,
+      118.96,
+      119.42
+    ],
+    [
+      5,
+      60,
+      79,
+      119.76,
+      120.54
+    ],
+    [
+      6,
+      7,
+      14,
+      120.54,
+      121.24
+    ],
+    [
+      6,
+      15,
+      58,
+      122.13,
+      124.77
+    ],
+    [
+      6,
+      59,
+      113,
+      125.31,
+      128.03
+    ],
+    [
+      7,
+      10,
+      74,
+      128.83,
+      131.87
+    ],
+    [
+      7,
+      75,
+      128,
+      132.83,
+      134.99
+    ],
+    [
+      7,
+      129,
+      199,
+      135.99,
+      140.15
+    ],
+    [
+      7,
+      200,
+      321,
+      140.83,
+      147.65
+    ],
+    [
+      8,
+      7,
+      31,
+      147.65,
+      149.63
+    ],
+    [
+      8,
+      32,
+      56,
+      150.19,
+      151.23
+    ],
+    [
+      9,
+      10,
+      59,
+      152.07,
+      154.47
+    ],
+    [
+      10,
+      7,
+      46,
+      155.35,
+      157.19
+    ],
+    [
+      11,
+      10,
+      21,
+      157.65,
+      158.29
+    ],
+    [
+      11,
+      22,
+      35,
+      158.81,
+      159.43
+    ],
+    [
+      11,
+      36,
+      61,
+      160.53,
+      162.45
+    ],
+    [
+      11,
+      62,
+      171,
+      163.05,
+      167.73
+    ],
+    [
+      12,
+      7,
+      33,
+      168.23,
+      169.69
+    ],
+    [
+      13,
+      10,
+      136,
+      170.13,
+      176.85
+    ],
+    [
+      14,
+      7,
+      51,
+      176.85,
+      180.17
+    ],
+    [
+      15,
+      10,
+      23,
+      180.81,
+      181.21
+    ],
+    [
+      15,
+      24,
+      88,
+      182.15,
+      184.97
+    ],
+    [
+      15,
+      89,
+      107,
+      185.29,
+      185.99
+    ],
+    [
+      15,
+      108,
+      177,
+      186.45,
+      189.49
+    ],
+    [
+      15,
+      178,
+      282,
+      190.05,
+      196.07
+    ],
+    [
+      16,
+      7,
+      66,
+      196.98,
+      200.42
+    ],
+    [
+      16,
+      67,
+      109,
+      201.02,
+      202.96
+    ],
+    [
+      17,
+      10,
+      90,
+      202.96,
+      208.16
+    ],
+    [
+      17,
+      91,
+      254,
+      208.9,
+      218.02
+    ],
+    [
+      18,
+      7,
+      13,
+      218.68,
+      219.08
+    ],
+    [
+      18,
+      14,
+      56,
+      219.72,
+      222.56
+    ],
+    [
+      18,
+      57,
+      94,
+      223.3,
+      224.96
+    ],
+    [
+      19,
+      10,
+      65,
+      225.56,
+      229.06
+    ],
+    [
+      19,
+      66,
+      164,
+      229.72,
+      234.04
+    ],
+    [
+      19,
+      165,
+      237,
+      234.38,
+      238.08
+    ],
+    [
+      19,
+      238,
+      315,
+      238.86,
+      242
+    ],
+    [
+      20,
+      11,
+      104,
+      245.53,
+      251.93
+    ],
+    [
+      20,
+      105,
+      145,
+      272.32,
+      275.88
+    ],
+    [
+      21,
+      10,
+      64,
+      279.08,
+      281.81
+    ],
+    [
+      21,
+      65,
+      98,
+      282.5,
+      284.44
+    ],
+    [
+      21,
+      99,
+      130,
+      284.92,
+      287.36
+    ],
+    [
+      21,
+      131,
+      154,
+      288.32,
+      293.4
+    ],
+    [
+      21,
+      155,
+      194,
+      293.4,
+      296.04
+    ],
+    [
+      21,
+      195,
+      283,
+      296.9,
+      302.22
+    ],
+    [
+      22,
+      7,
+      13,
+      302.22,
+      303.18
+    ],
+    [
+      22,
+      14,
+      68,
+      303.78,
+      306.78
+    ],
+    [
+      22,
+      69,
+      113,
+      307.46,
+      309.52
+    ],
+    [
+      22,
+      114,
+      167,
+      310.12,
+      312.94
+    ],
+    [
+      22,
+      168,
+      193,
+      313.52,
+      314.8
+    ],
+    [
+      23,
+      10,
+      23,
+      315.3,
+      315.9
+    ],
+    [
+      23,
+      24,
+      81,
+      316.52,
+      318.9
+    ],
+    [
+      23,
+      82,
+      106,
+      319.3,
+      320.12
+    ],
+    [
+      23,
+      107,
+      175,
+      321,
+      325.06
+    ],
+    [
+      23,
+      176,
+      258,
+      325.72,
+      330.34
+    ],
+    [
+      23,
+      259,
+      333,
+      330.34,
+      334.18
+    ],
+    [
+      24,
+      7,
+      40,
+      335.18,
+      336.86
+    ],
+    [
+      24,
+      41,
+      68,
+      337.28,
+      338.12
+    ],
+    [
+      25,
+      11,
+      40,
+      341.36,
+      343.22
+    ],
+    [
+      25,
+      41,
+      90,
+      344.82,
+      347.78
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>COOKERY</span><span> </span><span>CLASSES</span></span></div></caption><tbody><tr><th><span><span>Cookery</span><span> </span><span>Class</span></span></th><th><span><span>Focus</span></span></th><th><span><span>Other</span><span> </span><span>Information</span></span></th></tr><tr><td><span><em> (Example) </em><span><span>The</span><span> </span><span>Food</span><span><input disabled=\"disabled\" placeholder=\"Studio\" type=\"text\" value=\"\"></span></span></span></td><td><span><span>how</span><span> </span><span>to</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>and</span><span> </span><span>cook</span><span> </span><span>with</span><span> </span><span>seasonal</span><span> </span><span>products</span></span></td><td><ul><li><span><span>small</span><span> </span><span>classes</span></span></li><li><span><span>also</span><span> </span><span>offers</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>classes</span></span></li><li><span><span>clients</span><span> </span><span>who</span><span> </span><span>return</span><span> </span><span>get</span><span> </span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>discount</span></span></li></ul></td></tr><tr><td><span><span>Bond</span><span>'</span><span>s</span><span> </span><span>Cookery</span><span> </span><span>School</span></span></td><td><span><span>food</span><span> </span><span>that</span><span> </span><span>is</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></td><td><ul><li><span><span>includes</span><span> </span><span>recipes</span><span> </span><span>to</span><span> </span><span>strengthen</span><span> </span><span>your</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>they</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>free</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>every</span><span> </span><span>Thursday</span></span></li></ul></td></tr><tr><td><span><span>The</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>Centre</span></span></td><td><span><span>mainly</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>food</span></span></td><td><ul><li><span><span>located</span><span> </span><span>near</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>a</span><span> </span><span>special</span><span> </span><span>course</span><span> </span><span>in</span><span> </span><span>skills</span><span> </span><span>with</span><span> </span><span>a</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>sometimes</span><span> </span><span>available</span></span></li></ul></td></tr></tbody></table></div></div>"
 }

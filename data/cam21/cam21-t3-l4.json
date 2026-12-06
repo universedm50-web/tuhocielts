@@ -96,7 +96,7 @@
       "word": "accidentally",
       "ipa": "/ˌæksɪˈdentəli/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -517,7 +517,7 @@
       "word": "database",
       "ipa": "/ˈdeɪtəbeɪs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Science & Space"
@@ -685,7 +685,7 @@
       "word": "ecologist",
       "ipa": "/iˈkɒlədʒɪst/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -735,7 +735,7 @@
       "word": "effective",
       "ipa": "/ɪˈfektɪv/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1045,7 +1045,7 @@
       "word": "impact",
       "ipa": "/ˈɪmpækt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1360,7 +1360,7 @@
       "word": "non-native",
       "ipa": "/ˌnɒn ˈneɪtɪv/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -1507,7 +1507,7 @@
       "word": "poisonous",
       "ipa": "/ˈpɔɪzənəs/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Health & Medicine"
@@ -1556,7 +1556,7 @@
       "word": "pose",
       "ipa": "/pəʊz/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -1974,7 +1974,7 @@
       "word": "source",
       "ipa": "/sɔːs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -2239,7 +2239,7 @@
       "word": "virus",
       "ipa": "/ˈvaɪrəs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -2323,7 +2323,7 @@
       "word": "wild",
       "ipa": "/waɪld/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -2399,6 +2399,591 @@
       ],
       "found_in": "passage",
       "context": "An important question for ecologists worldwide is What can we do to tackle the problem of invasive species?"
+    },
+    {
+      "word": "action",
+      "ipa": "/ˈækʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hành động, biện pháp xử lý",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "activity (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And take whatever action's needed."
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Without a doubt, the biggest cause is human activity."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Species invasions are one of the biggest causes of damage in an ecosystem, actually putting its survival at risk."
+    },
+    {
+      "word": "beyond",
+      "ipa": "/bɪˈjɒnd/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "vượt ra ngoài, ở phía ngoài",
+      "word_family": [
+        "beyond (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In some cases, invasive species have changed the natural world beyond recognition."
+    },
+    {
+      "word": "block",
+      "ipa": "/blɒk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "tòa nhà, khối nhà",
+      "word_family": [
+        "block (v.)",
+        "blockage (n.)",
+        "blocked (adj.)",
+        "unblocked (adj.)",
+        "blocking (n.)",
+        "unblock (v.)"
+      ],
+      "found_in": "passage",
+      "context": "But they're now seen as harmful because they block out so much light that native wild flowers can't grow beneath them."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Species invasions are one of the biggest causes of damage in an ecosystem, actually putting its survival at risk."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Gardeners in the nineteenth century considered it a beautiful ornamental plant, which it is when it's kept under control."
+    },
+    {
+      "word": "cloth",
+      "ipa": "/klɒθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "vải vóc",
+      "word_family": [
+        "clothe (v.)",
+        "clothed (adj.)",
+        "clothes (n.)",
+        "clothing (n.)",
+        "unclothed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Or it could be accidental, such as when people who've been on holiday in another country come back with, say, the seeds of plants on their clothes or shoes."
+    },
+    {
+      "word": "doubt",
+      "ipa": "/daʊt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Science & Space",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Education & Learning"
+      ],
+      "meaning_vi": "sự nghi ngờ, hoài nghi",
+      "word_family": [
+        "doubt (v.)",
+        "doubtful (adj.)",
+        "doubtfully (adv.)",
+        "doubtfulness (n.)",
+        "doubtless (adj.)",
+        "doubtless (adv.)",
+        "undoubted (adj.)",
+        "undoubtedly (adv.)",
+        "doubter (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Without a doubt, the biggest cause is human activity."
+    },
+    {
+      "word": "especially",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đặc biệt là",
+      "word_family": [
+        "especial (adj.)",
+        "special (adj.)",
+        "special (n.)",
+        "specialist (adj./n.)",
+        "specialize (v.)",
+        "specialization (n.)",
+        "specialty (n.)",
+        "specially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Plants and animals, especially insects, arrive in or on the cargo of ships, and then escape into their new home."
+    },
+    {
+      "word": "extremely",
+      "ipa": "/ɪkˈstriːmli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Media & Communication",
+        "Environment & Nature",
+        "Business & Economy",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "vô cùng, cực kỳ",
+      "word_family": [
+        "extreme (adj.)",
+        "extreme (n.)",
+        "extremism (n.)",
+        "extremist (n.)",
+        "extremist (adj.)",
+        "extremity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Including some that are extremely common."
+    },
+    {
+      "word": "natural",
+      "ipa": "/ˈnætʃ.ər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về tự nhiên",
+      "word_family": [
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "nature (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In some cases, invasive species have changed the natural world beyond recognition."
+    },
+    {
+      "word": "pet",
+      "ipa": "/pet/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "thú cưng, vật nuôi trong nhà",
+      "word_family": [
+        "pet (v.)",
+        "pet (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Or to be pets."
+    },
+    {
+      "word": "public",
+      "ipa": "/ˈpʌb.lɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "công chúng, người dân",
+      "word_family": [
+        "public (adj.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicity (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
+      ],
+      "found_in": "both",
+      "context": "But the public also have a vital role to play in this process."
+    },
+    {
+      "word": "risk",
+      "ipa": "/rɪsk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Health & Medicine",
+        "Business & Economy",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Work & Career",
+        "Science & Space",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "rủi ro, nguy cơ",
+      "word_family": [
+        "risk (v.)",
+        "risky (adj.)",
+        "riskily (adv.)",
+        "riskiness (n.)",
+        "high-risk (adj.)",
+        "low-risk (adj.)",
+        "risk-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Species invasions are one of the biggest causes of damage in an ecosystem, actually putting its survival at risk."
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà khoa học",
+      "word_family": [
+        "science (n.)",
+        "scientific (adj.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "At first, just a handful of toads were released by scientists into Queensland."
+    },
+    {
+      "word": "breeding",
+      "ipa": "/ˈbriːdɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sự nhân giống, gây giống",
+      "word_family": [
+        "breed (n.)",
+        "breed (v.)",
+        "breeder (n.)",
+        "inbreed (v.)",
+        "inbred (adj.)",
+        "inbreeding (n.)",
+        "interbreed (v.)",
+        "interbreeding (n.)"
+      ],
+      "found_in": "passage",
+      "context": "This can go very wrong if those animals and plants move into wild settings, and start breeding or begin growing in ways that weren't predicted."
+    },
+    {
+      "word": "cycle",
+      "ipa": "/ˈsaɪ.kəl/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "chu trình, vòng tuần hoàn",
+      "word_family": [
+        "cycle (v.)",
+        "cyclic (adj.)",
+        "cyclical (adj.)",
+        "cyclically (adv.)",
+        "cycling (n.)",
+        "cyclist (n.)",
+        "bicycle (n.)",
+        "bicycle (v.)",
+        "bicyclist (n.)",
+        "tricycle (n.)",
+        "unicycle (n.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "recycled (adj.)",
+        "recycling (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The toads are poisonous at every stage of their life cycle, and anything that eats them will die."
+    },
+    {
+      "word": "recognition",
+      "ipa": "/ˌrek.əɡˈnɪʃ.ən/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Technology & Innovation",
+        "Work & Career",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "sự công nhận, nhận thức",
+      "word_family": [
+        "recognise (v.)",
+        "recognize (v.)",
+        "recognisable (adj.)",
+        "recognizable (adj.)",
+        "unrecognisable (adj.)",
+        "unrecognizable (adj.)",
+        "recognisably (adv.)",
+        "recognizably (adv.)",
+        "recognised (adj.)",
+        "recognized (adj.)",
+        "unrecognised (adj.)",
+        "unrecognized (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In some cases, invasive species have changed the natural world beyond recognition."
+    },
+    {
+      "word": "remains",
+      "ipa": "/rɪˈmeɪnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "di tích, dấu tích còn sót lại",
+      "word_family": [
+        "remain (v.)",
+        "remainder (n.)",
+        "remaining (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But it soon spread into the countryside, and remains a problem even to this day, as it's so hard to eradicate."
+    },
+    {
+      "word": "grey",
+      "ipa": "/ɡreɪ/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "già hóa (dân số)",
+      "word_family": [
+        "grey (adj.)",
+        "grey (n.)",
+        "greyish (adj.)",
+        "greyness (n.)",
+        "greying (adj.)"
+      ],
+      "found_in": "both",
+      "context": "It was hoped that the toads would eat the grey-backed beetles responsible for destroying crops of sugar on many of the plantations."
+    },
+    {
+      "word": "hop",
+      "ipa": "/hɒp/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "hoa bia",
+      "word_family": [
+        "hop (v.)",
+        "hopper (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It was hoped that the toads would eat the grey-backed beetles responsible for destroying crops of sugar on many of the plantations."
+    },
+    {
+      "word": "marina",
+      "ipa": "/məˈriː.nə/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bến du thuyền, bến tàu nhỏ",
+      "word_family": [
+        "marine (adj.)",
+        "marine (n.)",
+        "mariner (n.)",
+        "maritime (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Rhinella marina is a species of toad that was deliberately introduced from Hawaii in 1935, as a form of biological control."
     }
   ],
   "phrasal_verbs": [
@@ -2424,7 +3009,7 @@
     },
     {
       "phrase": "come across",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -2595,5 +3180,430 @@
         "Society & Demographics"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam21/cam21-t3-l4.mp3",
+  "audio_duration": 546.14,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0,
+      0.84
+    ],
+    [
+      0,
+      21,
+      107,
+      1.67,
+      7.69
+    ],
+    [
+      0,
+      108,
+      161,
+      9.58,
+      14.74
+    ],
+    [
+      0,
+      162,
+      211,
+      65.27,
+      70.33
+    ],
+    [
+      1,
+      6,
+      54,
+      73.89,
+      77.13
+    ],
+    [
+      1,
+      55,
+      125,
+      78.03,
+      83.43
+    ],
+    [
+      1,
+      126,
+      263,
+      84.53,
+      94.01
+    ],
+    [
+      1,
+      264,
+      336,
+      95.37,
+      100.07
+    ],
+    [
+      1,
+      337,
+      421,
+      101.22,
+      107.92
+    ],
+    [
+      1,
+      422,
+      504,
+      109.38,
+      115.3
+    ],
+    [
+      1,
+      505,
+      565,
+      115.3,
+      119.44
+    ],
+    [
+      1,
+      566,
+      715,
+      120.97,
+      132.71
+    ],
+    [
+      1,
+      716,
+      755,
+      132.71,
+      135.63
+    ],
+    [
+      1,
+      756,
+      884,
+      136.88,
+      146.78
+    ],
+    [
+      1,
+      885,
+      998,
+      148.33,
+      155.88
+    ],
+    [
+      1,
+      999,
+      1033,
+      157.95,
+      160.71
+    ],
+    [
+      1,
+      1034,
+      1087,
+      161.62,
+      165.54
+    ],
+    [
+      1,
+      1088,
+      1114,
+      166.68,
+      168.24
+    ],
+    [
+      1,
+      1115,
+      1271,
+      168.24,
+      180.24
+    ],
+    [
+      1,
+      1272,
+      1384,
+      181.86,
+      191.24
+    ],
+    [
+      1,
+      1385,
+      1456,
+      193.12,
+      198.14
+    ],
+    [
+      1,
+      1457,
+      1508,
+      198.86,
+      202.4
+    ],
+    [
+      1,
+      1509,
+      1523,
+      202.4,
+      204.7
+    ],
+    [
+      1,
+      1524,
+      1667,
+      205.68,
+      215.86
+    ],
+    [
+      1,
+      1668,
+      1738,
+      218.27,
+      222.81
+    ],
+    [
+      1,
+      1739,
+      1862,
+      224.6,
+      235.16
+    ],
+    [
+      1,
+      1863,
+      1994,
+      236.48,
+      244.9
+    ],
+    [
+      1,
+      1995,
+      2073,
+      246.99,
+      252.13
+    ],
+    [
+      1,
+      2074,
+      2130,
+      252.95,
+      257.35
+    ],
+    [
+      1,
+      2131,
+      2200,
+      258.66,
+      264.64
+    ],
+    [
+      1,
+      2201,
+      2349,
+      266.01,
+      276.05
+    ],
+    [
+      1,
+      2350,
+      2447,
+      277.63,
+      284.67
+    ],
+    [
+      1,
+      2448,
+      2515,
+      290.25,
+      294.99
+    ],
+    [
+      1,
+      2516,
+      2575,
+      296.21,
+      300.69
+    ],
+    [
+      1,
+      2576,
+      2617,
+      300.69,
+      304.15
+    ],
+    [
+      1,
+      2618,
+      2714,
+      305.65,
+      313.03
+    ],
+    [
+      1,
+      2715,
+      2836,
+      314.98,
+      322.94
+    ],
+    [
+      1,
+      2837,
+      2947,
+      323.94,
+      332.14
+    ],
+    [
+      1,
+      2948,
+      3034,
+      334.23,
+      340.65
+    ],
+    [
+      1,
+      3035,
+      3073,
+      341.92,
+      345.24
+    ],
+    [
+      1,
+      3074,
+      3192,
+      346.16,
+      353.58
+    ],
+    [
+      1,
+      3193,
+      3307,
+      355.28,
+      362.9
+    ],
+    [
+      1,
+      3308,
+      3355,
+      364.31,
+      366.67
+    ],
+    [
+      1,
+      3356,
+      3466,
+      366.67,
+      376.53
+    ],
+    [
+      1,
+      3467,
+      3532,
+      378.57,
+      383.27
+    ],
+    [
+      1,
+      3533,
+      3643,
+      383.64,
+      390.82
+    ],
+    [
+      1,
+      3644,
+      3758,
+      392.52,
+      399.8
+    ],
+    [
+      1,
+      3759,
+      3866,
+      401.09,
+      409.33
+    ],
+    [
+      1,
+      3867,
+      3984,
+      410.77,
+      418.27
+    ],
+    [
+      1,
+      3985,
+      4120,
+      419.83,
+      428.39
+    ],
+    [
+      1,
+      4121,
+      4219,
+      430.15,
+      436.69
+    ],
+    [
+      1,
+      4220,
+      4300,
+      437.74,
+      443.38
+    ],
+    [
+      1,
+      4301,
+      4335,
+      443.38,
+      446.08
+    ],
+    [
+      1,
+      4336,
+      4398,
+      447.62,
+      451.54
+    ],
+    [
+      1,
+      4399,
+      4494,
+      452.78,
+      458.94
+    ],
+    [
+      1,
+      4495,
+      4550,
+      460.14,
+      464.12
+    ],
+    [
+      1,
+      4551,
+      4629,
+      465.69,
+      471.01
+    ],
+    [
+      1,
+      4630,
+      4667,
+      472.98,
+      475.44
+    ],
+    [
+      2,
+      10,
+      39,
+      478.85,
+      480.89
+    ],
+    [
+      2,
+      40,
+      99,
+      482.07,
+      486.21
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Invasive</span><span> </span><span>species</span></span></div><div><div><div><span><span>Definition</span><span>: </span><span>an</span><span> </span><span>animal</span><span> </span><span>or</span><span> </span><span>plant</span><span> </span><span>that</span><span> </span><span>causes</span><span> </span><span>harm</span><span> </span><span>to</span><span> </span><span>an</span><span> </span><span>environment</span><span> </span><span>after</span><span> </span><span>being</span><span> </span><span>introduced</span><span> </span><span>by</span><span> </span><span>humans</span></span></div></div><div><strong><span><span>An</span><span> </span><span>invasive</span><span> </span><span>species</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>a</span><span> </span><span>problem</span><span> </span><span>when</span><span> </span><span>it</span><span>:</span></span></strong><ul><li><span><span>eats</span><span> </span><span>native</span><span> </span><span>species</span><span>.</span></span></li><li><span><span>introduces</span><span> </span><span>a</span><span> </span><span>new</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span><span>.</span></span></li><li><span><span>takes</span><span> </span><span>food</span><span> </span><span>from</span><span> </span><span>native</span><span> </span><span>species</span><span>.</span></span></li><li><span><span>threatens</span><span> </span><span>an</span><span> </span><span>entire</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span><span>.</span></span></li></ul></div><div><strong><span><span>How</span><span> </span><span>invasive</span><span> </span><span>species</span><span> </span><span>spread</span></span></strong><ul><li><div><span><span>accidentally</span><span> </span><span>e</span><span>.</span><span>g</span><span>. </span><span>via</span><span> </span><span>people</span><span> </span><span>returning</span><span> </span><span>from</span><span> </span><span>their</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span><span>or</span><span> </span><span>on</span><span> </span><span>cargo</span><span> </span><span>ships</span></span></div></li><li><div><span><span>intentionally</span><span> </span><span>e</span><span>.</span><span>g</span><span>. </span><span>for</span><span> </span><span>pest</span><span> </span><span>control</span><span>, </span><span>or</span><span> </span><span>as</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span></span></div></li></ul></div><div><strong><span><span>Examples</span><span> </span><span>of</span><span> </span><span>invasive</span><span> </span><span>species</span></span></strong><ul><li><div><span><span>Rhinella</span><span> </span><span>marina</span><span> (</span><span>toads</span><span>)</span></span></div><ul><li><span><span>were</span><span> </span><span>introduced</span><span> </span><span>to</span><span> </span><span>Australia</span><span> </span><span>from</span><span> </span><span>Hawaii</span><span> </span><span>in</span><span> </span><span>1935</span><span> </span><span>to</span><span> </span><span>eat</span><span> </span><span>a</span><span> </span><span>type</span><span> </span><span>of</span><span> </span><span>insect</span><span> </span><span>that</span><span> </span><span>was</span><span> </span><span>damaging</span><span> </span><span>the</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>plantations</span><span>.</span></span></li><li><span><span>failed</span><span> </span><span>to</span><span> </span><span>solve</span><span> </span><span>the</span><span> </span><span>problem</span><span> </span><span>and</span><span> </span><span>became</span><span> </span><span>widespread</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>north</span><span> </span><span>of</span><span> </span><span>Australia</span><span>.</span></span></li><li><span><span>are</span><span> </span><span>poisonous</span><span> </span><span>for</span><span> </span><span>any</span><span> </span><span>species</span><span> </span><span>that</span><span> </span><span>eats</span><span> </span><span>them</span><span> </span><span>and</span><span> </span><span>reduce</span><span> </span><span>the</span><span> </span><span>food</span><span> </span><span>available</span><span> </span><span>for</span><span> </span><span>native</span><span> </span><span>frogs</span><span>.</span></span></li></ul></li><li><span><span>Japanese</span><span> </span><span>knotweed</span><span> </span><span>plants</span><span> </span><span>were</span><span> </span><span>popular</span><span> </span><span>among</span><span> </span><span>19th-century</span><span> </span><span>gardeners</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>UK</span><span>.</span></span></li><li><span><span>Rhododendron</span><span> </span><span>plants</span><span> </span><span>prevent</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span><span>from</span><span> </span><span>reaching</span><span> </span><span>native</span><span> </span><span>plants</span><span>.</span></span></li><li><span><span>Grey</span><span> </span><span>squirrels</span><span> </span><span>from</span><span> </span><span>N</span><span>. </span><span>America</span><span> </span><span>reduce</span><span> </span><span>sources</span><span> </span><span>of</span><span> </span><span>food</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>UK</span><span>'</span><span>s</span><span> </span><span>native</span><span> </span><span>red</span><span> </span><span>squirrels</span><span> </span><span>and</span><span> </span><span>spread</span><span> </span><span>a</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>that</span><span> </span><span>kills</span><span> </span><span>red</span><span> </span><span>squirrels</span><span>.</span></span></li></ul></div><div><strong><span><span>Tackling</span><span> </span><span>invasive</span><span> </span><span>species</span></span></strong><ul><li><span><span>Monitoring</span><span> </span><span>helps</span><span> </span><span>us</span><span> </span><span>to</span><span> </span><span>understand</span><span> </span><span>the</span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>of</span><span> </span><span>invasive</span><span> </span><span>species</span><span> </span><span>and</span><span> </span><span>the</span><span> </span><span>impact</span><span> </span><span>they</span><span> </span><span>have</span><span>.</span></span></li><li><span><span>Setting</span><span> </span><span>up</span><span> </span><span>a</span><span> </span><span>national</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span><span>makes</span><span> </span><span>it</span><span> </span><span>easier</span><span> </span><span>to</span><span> </span><span>track</span><span> </span><span>them</span><span>.</span></span></li><li><span><span>Asking</span><span> </span><span>the</span><span> </span><span>public</span><span> </span><span>to</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>and</span><span> </span><span>report</span><span> </span><span>them</span><span> </span><span>helps</span><span> </span><span>with</span><span> </span><span>monitoring</span><span>.</span></span></li></ul></div></div></div></div></div>"
 }

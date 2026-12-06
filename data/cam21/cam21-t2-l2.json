@@ -94,7 +94,7 @@
       "word": "regional",
       "ipa": "/ˈriː.dʒən.əl/",
       "pos": "adj",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Travel, Leisure & Sports",
         "Society & Demographics"
@@ -191,7 +191,7 @@
       "word": "former",
       "ipa": "/ˈfɔː.mər/",
       "pos": "adj",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology"
       ],
@@ -818,7 +818,7 @@
       "word": "beyond",
       "ipa": "/biˈjɒnd/",
       "pos": "prep",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1184,7 +1184,7 @@
       "word": "access",
       "ipa": "/ˈæk.ses/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Transport & Infrastructure"
@@ -1218,7 +1218,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Urbanization & Architecture"
@@ -1401,7 +1401,7 @@
       "word": "rocky",
       "ipa": "/ˈrɒk.i/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Travel, Leisure & Sports"
@@ -1455,7 +1455,7 @@
       "word": "structure",
       "ipa": "/ˈstrʌk.tʃər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "History & Archaeology"
@@ -1492,6 +1492,607 @@
       "word_family": [],
       "found_in": "question",
       "context": "There are far-reaching views the whole way."
+    },
+    {
+      "word": "borrow",
+      "ipa": "/ˈbɒr.əʊ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Education & Learning",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Work & Career"
+      ],
+      "meaning_vi": "mượn",
+      "word_family": [
+        "borrower (n.)",
+        "borrowing (n.)",
+        "borrowed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "And where you can borrow raincoats."
+    },
+    {
+      "word": "castle",
+      "ipa": "/ˈkɑːsl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "lâu đài",
+      "word_family": [
+        "castle (v.)",
+        "castellated (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "At one point, the route goes inland slightly, and passes a castle built in the 1400s, near to a now vanished market town."
+    },
+    {
+      "word": "certain",
+      "ipa": "/ˈsɜː.tən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Business & Economy",
+        "Media & Communication",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "nhất định, nào đó",
+      "word_family": [
+        "certainly (adv.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "both",
+      "context": "At certain times of the year, people come here from far and wide."
+    },
+    {
+      "word": "climb",
+      "ipa": "/klaɪm/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tăng lên, leo thang",
+      "word_family": [
+        "climb (n.)",
+        "climber (n.)",
+        "climbing (n.)",
+        "climbable (adj.)",
+        "unclimbable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The Marsden Coastal Walk is suitable for all the family, as there are no strenuous climbs."
+    },
+    {
+      "word": "complete",
+      "ipa": "/kəmˈpliːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hoàn thành, điền đầy đủ",
+      "word_family": [
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They can be completed in less than a day, and also be combined with a visit to Melby, a former coal mine."
+    },
+    {
+      "word": "completely",
+      "ipa": "/kəmˈpliːtli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Science & Space",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "hoàn toàn, triệt để",
+      "word_family": [
+        "complete (adj.)",
+        "complete (v.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In the daytime, it's completely different."
+    },
+    {
+      "word": "continue",
+      "ipa": "/kənˈtɪnjuː/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tiếp tục",
+      "word_family": [
+        "continual (adj.)",
+        "continually (adv.)",
+        "continued (adj.)",
+        "continuing (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuous (adj.)",
+        "continuously (adv.)",
+        "continuum (n.)",
+        "discontinue (v.)",
+        "discontinuation (n.)",
+        "discontinuity (n.)",
+        "discontinuous (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The route continues along the tops of the hills, and brings you back down to the starting point, the car park at Melby Coal Mine."
+    },
+    {
+      "word": "education",
+      "ipa": "/ˌedʒuˈkeɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "giáo dục, việc học hành",
+      "word_family": [
+        "educate (v.)",
+        "educated (adj.)",
+        "uneducated (adj.)",
+        "educational (adj.)",
+        "educationally (adv.)",
+        "educationalist (n.)",
+        "educationist (n.)",
+        "educative (adj.)",
+        "educator (n.)"
+      ],
+      "found_in": "both",
+      "context": "The other building to mention is the education centre."
+    },
+    {
+      "word": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Science & Space",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "năng lượng, nhiệt huyết",
+      "word_family": [
+        "energetic (adj.)",
+        "energetically (adv.)",
+        "energize (v.)",
+        "energise (v.)",
+        "energizing (adj.)",
+        "energising (adj.)",
+        "energized (adj.)",
+        "energizer (n.)",
+        "energiser (n.)"
+      ],
+      "found_in": "passage",
+      "context": "At the highest point, you can stop to take in the views, and those with lots of energy can climb the tower that's situated where there was once a seventeenth-century hunting lodge."
+    },
+    {
+      "word": "especially",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đặc biệt là",
+      "word_family": [
+        "especial (adj.)",
+        "special (adj.)",
+        "special (n.)",
+        "specialist (adj./n.)",
+        "specialize (v.)",
+        "specialization (n.)",
+        "specialty (n.)",
+        "specially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The Melby Heritage Walk is a great place to take photos, especially of the night sky."
+    },
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪə.ri.əns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "kinh nghiệm, trải nghiệm",
+      "word_family": [
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Melby Coal Mine has been open to the public for twenty years, and has won awards for its visitor experience."
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lĩnh vực, ngành",
+      "word_family": [
+        "field (v.)",
+        "fielder (n.)",
+        "fieldwork (n.)",
+        "fieldworker (n.)",
+        "infield (n.)",
+        "outfield (n.)",
+        "outfielder (n.)",
+        "midfield (n.)",
+        "midfielder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "There is a field with ponies which are always popular with children on the north-eastern boundary of the site, not approached via a covered walkway."
+    },
+    {
+      "word": "gift",
+      "ipa": "/ɡɪft/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "món quà, quà tặng",
+      "word_family": [
+        "gift (v.)",
+        "gifted (adj.)",
+        "giftedness (n.)",
+        "ungifted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This is where school groups go when they visit the mine, but it's also accessible to the public, as it contains a library and small gift shop."
+    },
+    {
+      "word": "hunting",
+      "ipa": "/ˈhʌntɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "sự săn bắn, săn mồi",
+      "word_family": [
+        "hunt (n.)",
+        "hunt (v.)",
+        "hunter (n.)",
+        "hunted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "At the highest point, you can stop to take in the views, and those with lots of energy can climb the tower that's situated where there was once a seventeenth-century hunting lodge."
+    },
+    {
+      "word": "nature",
+      "ipa": "/ˈneɪ.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bản chất, tính chất",
+      "word_family": [
+        "natural (adj.)",
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "You will hear some recorded information for visitors to a region about history and nature walks there, and about a particular visitor attraction."
+    },
+    {
+      "word": "path",
+      "ipa": "/pɑːθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "lối đi, đường mòn",
+      "word_family": [
+        "pathless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The walk covers part of the coastal path trail."
+    },
+    {
+      "word": "public",
+      "ipa": "/ˈpʌb.lɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "công chúng, người dân",
+      "word_family": [
+        "public (adj.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicity (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Now open to the public."
+    },
+    {
+      "word": "southwest",
+      "ipa": "/ˌsaʊθˈwest/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hướng tây nam, vùng tây nam",
+      "word_family": [
+        "southwest (adv.)",
+        "southwest (adj.)",
+        "southwestern (adj.)",
+        "southwesterly (adj.)",
+        "southwesterly (adv.)",
+        "southwestward (adj.)",
+        "southwestward (adv.)",
+        "southwestwards (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The vehicle shed, where you can find wagons of different sizes, along with some of the hi-tech cutting machines that were in use until the mine closed, is in the southwest corner of the site."
+    },
+    {
+      "word": "tool",
+      "ipa": "/tuːl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Technology & Innovation",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "công cụ",
+      "word_family": [
+        "tool (v.)",
+        "tooling (n.)",
+        "retool (v.)"
+      ],
+      "found_in": "both",
+      "context": "There is a display of early mining tools from the days before mechanisation."
+    },
+    {
+      "word": "tower",
+      "ipa": "/ˈtaʊə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "tòa tháp",
+      "word_family": [
+        "tower (v.)",
+        "towering (adj.)"
+      ],
+      "found_in": "both",
+      "context": "At the highest point, you can stop to take in the views, and those with lots of energy can climb the tower that's situated where there was once a seventeenth-century hunting lodge."
+    },
+    {
+      "word": "visitor",
+      "ipa": "/ˈvɪzɪtə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du khách, khách tham quan",
+      "word_family": [
+        "visit (v.)",
+        "visit (n.)",
+        "visiting (adj.)",
+        "visitation (n.)",
+        "revisit (v.)",
+        "unvisited (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "You will hear some recorded information for visitors to a region about history and nature walks there, and about a particular visitor attraction."
+    },
+    {
+      "word": "woods",
+      "ipa": "/wʊdz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "khu rừng nhỏ",
+      "word_family": [
+        "wood (n.)",
+        "wooded (adj.)",
+        "wooden (adj.)",
+        "woodland (n.)",
+        "woody (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "As you hike through the dense woods in the valley bottom."
+    },
+    {
+      "word": "combined",
+      "ipa": "/kəmˈbaɪnd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Science & Space",
+        "Education & Learning"
+      ],
+      "meaning_vi": "kết hợp, hợp lực",
+      "word_family": [
+        "combination (n.)",
+        "combinatorial (adj.)",
+        "combine (v.)"
+      ],
+      "found_in": "passage",
+      "context": "They can be completed in less than a day, and also be combined with a visit to Melby, a former coal mine."
+    },
+    {
+      "word": "lodge",
+      "ipa": "/lɒdʒ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "nhà nghỉ nhỏ (thường ở vùng quê hoặc trong rừng)",
+      "word_family": [
+        "lodge (v.)",
+        "lodger (n.)",
+        "lodging (n.)",
+        "lodgement (n.)",
+        "lodgment (n.)",
+        "dislodge (v.)",
+        "dislodgement (n.)",
+        "dislodgment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "At the highest point, you can stop to take in the views, and those with lots of energy can climb the tower that's situated where there was once a seventeenth-century hunting lodge."
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "both",
+      "context": "As there are clear signposts all along the way, you don't even need to take a map with you."
     }
   ],
   "phrasal_verbs": [
@@ -1659,5 +2260,339 @@
         "Urbanization & Architecture"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam21/cam21-t2-l2.mp3",
+  "audio_duration": 368.07,
+  "audio_sync": [
+    [
+      0,
+      10,
+      19,
+      0,
+      0.88
+    ],
+    [
+      0,
+      20,
+      165,
+      1.74,
+      11.8
+    ],
+    [
+      0,
+      166,
+      219,
+      13.12,
+      17.8
+    ],
+    [
+      0,
+      220,
+      271,
+      38.09,
+      43.07
+    ],
+    [
+      1,
+      4,
+      74,
+      46.54,
+      50.72
+    ],
+    [
+      1,
+      75,
+      180,
+      51.44,
+      58.1
+    ],
+    [
+      1,
+      181,
+      204,
+      58.1,
+      59.68
+    ],
+    [
+      1,
+      205,
+      295,
+      61.38,
+      67.3
+    ],
+    [
+      1,
+      296,
+      404,
+      68.16,
+      74.78
+    ],
+    [
+      1,
+      405,
+      431,
+      75.24,
+      76.44
+    ],
+    [
+      1,
+      432,
+      479,
+      77.34,
+      80.12
+    ],
+    [
+      1,
+      480,
+      571,
+      80.66,
+      85.8
+    ],
+    [
+      1,
+      572,
+      693,
+      86.76,
+      95.56
+    ],
+    [
+      1,
+      694,
+      838,
+      96.56,
+      105.18
+    ],
+    [
+      1,
+      839,
+      895,
+      105.72,
+      108.94
+    ],
+    [
+      1,
+      896,
+      981,
+      110.11,
+      116.27
+    ],
+    [
+      1,
+      982,
+      1047,
+      117.17,
+      121.23
+    ],
+    [
+      1,
+      1048,
+      1115,
+      121.87,
+      125.39
+    ],
+    [
+      1,
+      1116,
+      1158,
+      126.41,
+      129.03
+    ],
+    [
+      1,
+      1159,
+      1216,
+      129.65,
+      132.27
+    ],
+    [
+      1,
+      1217,
+      1281,
+      132.75,
+      136.25
+    ],
+    [
+      1,
+      1282,
+      1462,
+      136.25,
+      148.69
+    ],
+    [
+      1,
+      1463,
+      1592,
+      149.9,
+      157.64
+    ],
+    [
+      2,
+      10,
+      110,
+      161.24,
+      168.82
+    ],
+    [
+      2,
+      111,
+      150,
+      199.24,
+      203.54
+    ],
+    [
+      3,
+      4,
+      112,
+      207.37,
+      213.77
+    ],
+    [
+      3,
+      113,
+      170,
+      214.83,
+      217.49
+    ],
+    [
+      3,
+      171,
+      214,
+      217.49,
+      220.59
+    ],
+    [
+      3,
+      215,
+      321,
+      221.83,
+      227.55
+    ],
+    [
+      3,
+      322,
+      409,
+      228.19,
+      234.11
+    ],
+    [
+      3,
+      410,
+      497,
+      234.93,
+      239.65
+    ],
+    [
+      3,
+      498,
+      533,
+      239.65,
+      242.03
+    ],
+    [
+      3,
+      534,
+      569,
+      242.83,
+      244.97
+    ],
+    [
+      3,
+      570,
+      653,
+      246.12,
+      250.8
+    ],
+    [
+      3,
+      654,
+      729,
+      251.78,
+      255.94
+    ],
+    [
+      3,
+      730,
+      817,
+      256.68,
+      261.66
+    ],
+    [
+      3,
+      818,
+      894,
+      263.1,
+      267.22
+    ],
+    [
+      3,
+      895,
+      993,
+      268.18,
+      273.56
+    ],
+    [
+      3,
+      994,
+      1083,
+      274.34,
+      280.16
+    ],
+    [
+      3,
+      1084,
+      1275,
+      281.27,
+      292.83
+    ],
+    [
+      3,
+      1276,
+      1318,
+      292.83,
+      296.25
+    ],
+    [
+      3,
+      1319,
+      1467,
+      297.88,
+      306.66
+    ],
+    [
+      3,
+      1468,
+      1522,
+      307.97,
+      310.95
+    ],
+    [
+      3,
+      1523,
+      1665,
+      311.63,
+      320.47
+    ],
+    [
+      3,
+      1666,
+      1750,
+      321.28,
+      326.64
+    ],
+    [
+      4,
+      10,
+      38,
+      330.15,
+      332.07
+    ],
+    [
+      4,
+      39,
+      97,
+      333.02,
+      337.6
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11 and 12</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>11-12</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>pieces</span><span> </span><span>of</span><span> </span><span>advice</span><span> </span><span>are</span><span> </span><span>given</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>Marsden</span><span> </span><span>Coastal</span><span> </span><span>Walk</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>Stop</span><span> </span><span>for</span><span> </span><span>lunch</span><span> </span><span>in</span><span> </span><span>an</span><span> </span><span>ancient</span><span> </span><span>town</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>Don</span><span>'</span><span>t</span><span> </span><span>miss</span><span> </span><span>the</span><span> </span><span>ruins</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>certain</span><span> </span><span>building</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>Catch</span><span> </span><span>a</span><span> </span><span>boat</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>start</span><span> </span><span>of</span><span> </span><span>this</span><span> </span><span>walk</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>Be</span><span> </span><span>careful</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>steep</span><span> </span><span>and</span><span> </span><span>rocky</span><span> </span><span>paths</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>Don</span><span>'</span><span>t</span><span> </span><span>worry</span><span> </span><span>about</span><span> </span><span>getting</span><span> </span><span>lost</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 13 and 14</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>13-14</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>things</span><span> </span><span>are</span><span> </span><span>said</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>Melby</span><span> </span><span>Heritage</span><span> </span><span>Walk</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>This</span><span> </span><span>walk</span><span> </span><span>is</span><span> </span><span>mostly</span><span> </span><span>downhill</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>The</span><span> </span><span>paths</span><span> </span><span>can</span><span> </span><span>get</span><span> </span><span>busy</span><span> </span><span>during</span><span> </span><span>the</span><span> </span><span>day</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>This</span><span> </span><span>is</span><span> </span><span>a</span><span> </span><span>circular</span><span> </span><span>walk</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>A</span><span> </span><span>tower</span><span> </span><span>stands</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>site</span><span> </span><span>of</span><span> </span><span>an</span><span> </span><span>older</span><span> </span><span>structure</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>There</span><span> </span><span>are</span><span> </span><span>far-reaching</span><span> </span><span>views</span><span> </span><span>the</span><span> </span><span>whole</span><span> </span><span>way</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 15-20</strong></div><div><div><p>Label the map below.</p><p>Choose the correct letter, <strong>A-I</strong>, next to Questions 15-20.</p></div><div><div><span><span>Melby</span><span> </span><span>Coal</span><span> </span><span>Mine</span></span></div><div><img alt=\"diagram\" src=\"./images/questions/cam21-t2-l2-qimg-1.jpg\"></div><div><div><span><span>15</span></span><span><span>Exhibition</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>Baths</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Tools</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>Vehicles</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>Ponies</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>Education</span><span> </span><span>centre</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

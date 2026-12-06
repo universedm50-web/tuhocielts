@@ -1,0 +1,630 @@
+{
+  "rather": {
+    "patterns": ["rather + adj./adv.", "rather a/an + adj. + noun", "a rather + adj. + noun"],
+    "collocations": ["rather complex", "rather unexpected", "rather limited", "rather unusual"],
+    "syn": ["fairly", "somewhat", "quite"],
+    "ant": ["extremely", "barely"],
+    "example_en": "The initial results of the archaeological excavation proved to be rather unexpected.",
+    "example_vi": "Những kết quả ban đầu của cuộc khai quật khảo cổ học hóa ra khá bất ngờ."
+  },
+  "reasonable": {
+    "patterns": ["be reasonable to do sth", "within reasonable limits"],
+    "collocations": ["reasonable price", "reasonable doubt", "reasonable assumption", "reasonable explanation"],
+    "syn": ["sensible", "logical", "fair"],
+    "ant": ["unreasonable", "absurd"],
+    "breakdown": "reason (lý do, lý trí) + -able (có thể, mang tính)",
+    "example_en": "It seems reasonable to assume that urban air quality will improve with stricter regulations.",
+    "example_vi": "Có vẻ hợp lý khi giả định rằng chất lượng không khí đô thị sẽ cải thiện nhờ các quy định chặt chẽ hơn."
+  },
+  "regarding": {
+    "patterns": ["regarding + noun/V-ing"],
+    "collocations": ["questions regarding", "concerns regarding", "policies regarding", "information regarding"],
+    "syn": ["concerning", "respecting", "about"],
+    "example_en": "The committee released a detailed statement regarding the proposed changes to university tuition fees.",
+    "example_vi": "Ủy ban đã công bố một bản tuyên bố chi tiết liên quan đến những thay đổi đề xuất về học phí đại học."
+  },
+  "relation": {
+    "patterns": ["in relation to sth", "relations between A and B", "relations with sb"],
+    "collocations": ["industrial relations", "international relations", "public relations", "diplomatic relations"],
+    "syn": ["relationship", "connection", "link"],
+    "breakdown": "relate (liên hệ) + -ion (danh từ hóa)",
+    "example_en": "Constructive industrial relations between management and trade unions are essential for long-term economic stability.",
+    "example_vi": "Mối quan hệ lao động mang tính xây dựng giữa ban quản lý và công đoàn rất cần thiết cho sự ổn định kinh tế lâu dài."
+  },
+  "restore": {
+    "patterns": ["restore sth to sth", "restore sth"],
+    "collocations": ["restore a historic building", "restore confidence", "restore ecosystems", "restore order"],
+    "syn": ["renovate", "rehabilitate", "revive"],
+    "ant": ["damage", "demolish"],
+    "breakdown": "re- (lại) + store (lưu giữ, dựng lại)",
+    "example_en": "Local conservationists spent five years working to restore the medieval cathedral to its original splendour.",
+    "example_vi": "Các nhà bảo tồn địa phương đã dành năm năm để trùng tu nhà thờ thời trung cổ về đúng vẻ lộng lẫy nguyên bản."
+  },
+  "specifically": {
+    "patterns": ["specifically designed for/to", "more specifically"],
+    "collocations": ["specifically tailored", "specifically mentioned", "specifically targeted", "designed specifically"],
+    "syn": ["particularly", "explicitly", "precisely"],
+    "ant": ["generally", "vaguely"],
+    "breakdown": "specific (cụ thể) + -ally (trạng từ)",
+    "example_en": "This training software was developed specifically to assist elderly patients with memory loss.",
+    "example_vi": "Phần mềm rèn luyện này được phát triển cụ thể nhằm hỗ trợ các bệnh nhân cao tuổi bị suy giảm trí nhớ."
+  },
+  "substance": {
+    "patterns": ["a substance that...", "exposure to a substance"],
+    "collocations": ["toxic substance", "chemical substance", "harmful substance", "organic substance"],
+    "syn": ["material", "compound", "matter"],
+    "example_en": "Strict laboratory protocols prevent researchers from inhaling any hazardous chemical substance during experiments.",
+    "example_vi": "Các quy trình phòng thí nghiệm nghiêm ngặt ngăn các nhà nghiên cứu hít phải bất kỳ chất hóa học nguy hại nào trong lúc thí nghiệm."
+  },
+  "superior": {
+    "patterns": ["be superior to sth/sb"],
+    "collocations": ["superior quality", "superior performance", "technologically superior", "far superior"],
+    "syn": ["better", "preferable", "outstanding"],
+    "ant": ["inferior", "substandard"],
+    "example_en": "Many consumers believe that handcrafted leather goods are far superior to mass-produced synthetic alternatives.",
+    "example_vi": "Nhiều người tiêu dùng tin rằng đồ da thủ công vượt trội hơn hẳn so với các sản phẩm tổng hợp sản xuất hàng loạt."
+  },
+  "transportation": {
+    "patterns": ["means/mode of transportation", "transportation of sth"],
+    "collocations": ["public transportation", "transportation system", "transportation network", "freight transportation"],
+    "syn": ["transport", "transit", "conveyance"],
+    "breakdown": "trans- (xuyên qua) + port (mang, chở) + -ation (sự)",
+    "example_en": "Heavy investment in public transportation is widely considered the most effective way to curb urban congestion.",
+    "example_vi": "Đầu tư mạnh vào giao thông công cộng được xem rộng rãi là cách hiệu quả nhất để kiềm chế ùn tắc đô thị."
+  },
+  "trigger": {
+    "patterns": ["trigger sth", "be triggered by sth"],
+    "collocations": ["trigger a reaction", "trigger a crisis", "trigger an allergic response", "trigger widespread debate"],
+    "syn": ["spark", "provoke", "initiate"],
+    "ant": ["prevent", "suppress"],
+    "example_en": "Sudden fluctuations in global oil prices can easily trigger a severe economic recession.",
+    "example_vi": "Những biến động đột ngột của giá dầu toàn cầu có thể dễ dàng châm ngòi cho một cuộc suy thoái kinh tế nghiêm trọng."
+  },
+  "version": {
+    "patterns": ["a version of sth", "in the latest version"],
+    "collocations": ["updated version", "original version", "digital version", "modified version"],
+    "syn": ["edition", "variant", "adaptation"],
+    "example_en": "The museum recently acquired a rare first-edition version of the explorer's nineteenth-century diary.",
+    "example_vi": "Bảo tàng gần đây đã mua được một phiên bản in lần đầu quý hiếm cuốn nhật ký thế kỷ 19 của nhà thám hiểm."
+  },
+  "willing": {
+    "patterns": ["be willing to do sth"],
+    "collocations": ["willing participant", "perfectly willing", "willing to compromise", "willing to invest"],
+    "syn": ["ready", "prepared", "eager"],
+    "ant": ["unwilling", "reluctant"],
+    "example_en": "Survey data indicates that younger consumers are increasingly willing to pay more for eco-friendly packaging.",
+    "example_vi": "Dữ liệu khảo sát cho thấy người tiêu dùng trẻ ngày càng sẵn lòng trả nhiều tiền hơn cho bao bì thân thiện với môi trường."
+  },
+  "account": {
+    "patterns": ["give an account of sth", "by all accounts", "keep accounts"],
+    "collocations": ["eyewitness account", "detailed account", "first-hand account", "financial accounts"],
+    "syn": ["report", "narrative", "record"],
+    "example_en": "Historians rely heavily on first-hand accounts written by merchants to reconstruct ancient trade routes.",
+    "example_vi": "Các nhà sử học dựa rất nhiều vào những bản tường thuật trực tiếp do các thương nhân viết để tái dựng những tuyến đường thương mại cổ đại."
+  },
+  "ambitious": {
+    "patterns": ["be ambitious for sth", "an ambitious plan/project to do sth"],
+    "collocations": ["ambitious project", "ambitious target", "highly ambitious", "ambitious reform"],
+    "syn": ["aspiring", "grand", "determined"],
+    "ant": ["modest", "unambitious"],
+    "breakdown": "ambition (tham vọng) + -ous (đầy, có tính chất)",
+    "example_en": "The government has unveiled an ambitious plan to generate eighty percent of its electricity from renewables.",
+    "example_vi": "Chính phủ đã công bố một kế hoạch đầy tham vọng nhằm tạo ra tám mươi phần trăm điện năng từ nguồn năng lượng tái tạo."
+  },
+  "article": {
+    "patterns": ["an article on/about sth", "publish an article in sth"],
+    "collocations": ["academic article", "newspaper article", "feature article", "peer-reviewed article"],
+    "syn": ["paper", "essay", "report"],
+    "example_en": "Her latest research article on coral reef resilience was published in a leading marine science journal.",
+    "example_vi": "Bài viết nghiên cứu mới nhất của cô về khả năng phục hồi của rạn san hô đã được đăng trên một tạp chí khoa học biển hàng đầu."
+  },
+  "attempt#2": {
+    "patterns": ["attempt to do sth", "attempt sth"],
+    "collocations": ["attempt a climb", "attempt to solve", "attempt to explain", "attempt to escape"],
+    "syn": ["try", "endeavour", "strive"],
+    "example_en": "Several research teams have attempted to replicate the experiment, yet none have achieved identical outcomes.",
+    "example_vi": "Một số nhóm nghiên cứu đã cố gắng lặp lại thí nghiệm, nhưng chưa nhóm nào đạt được kết quả giống hệt."
+  },
+  "behave": {
+    "patterns": ["behave + adv.", "behave towards sb", "behave as if/like"],
+    "collocations": ["behave responsibly", "behave aggressively", "behave appropriately", "behave differently"],
+    "syn": ["act", "conduct oneself", "react"],
+    "example_en": "Field biologists carefully observe how wild primates behave when competing for scarce food resources.",
+    "example_vi": "Các nhà sinh vật học thực địa quan sát cẩn thận cách các loài linh trưởng hoang dã hành xử khi cạnh tranh nguồn thức ăn khan hiếm."
+  },
+  "biological": {
+    "patterns": ["biological + noun"],
+    "collocations": ["biological diversity", "biological clock", "biological process", "biological control"],
+    "syn": ["organic", "living"],
+    "breakdown": "bio- (sự sống) + logy (học thuyết) + -ical (thuộc về)",
+    "example_en": "Disrupting the human biological clock through night-shift work can lead to chronic sleep disorders.",
+    "example_vi": "Làm rối loạn đồng hồ sinh học của con người thông qua làm việc ca đêm có thể dẫn đến các chứng rối loạn giấc ngủ mạn tính."
+  },
+  "cause": {
+    "patterns": ["the cause of sth", "root/underlying cause of sth"],
+    "collocations": ["leading cause", "underlying cause", "root cause", "primary cause"],
+    "syn": ["reason", "origin", "source"],
+    "ant": ["effect", "consequence"],
+    "example_en": "Deforestation remains one of the primary causes of habitat loss across tropical regions.",
+    "example_vi": "Nạn phá rừng vẫn là một trong những nguyên nhân hàng đầu gây mất môi trường sống trên khắp các khu vực nhiệt đới."
+  },
+  "chemical#2": {
+    "patterns": ["exposure to chemicals", "release chemicals into sth"],
+    "collocations": ["toxic chemicals", "hazardous chemicals", "industrial chemicals", "agricultural chemicals"],
+    "syn": ["compound", "substance"],
+    "example_en": "Excessive use of agricultural chemicals can contaminate nearby groundwater supplies and harm aquatic life.",
+    "example_vi": "Việc lạm dụng hóa chất nông nghiệp có thể làm ô nhiễm nguồn nước ngầm lân cận và gây hại cho sinh vật thủy sinh."
+  },
+  "compete": {
+    "patterns": ["compete with/against sb (for sth)", "compete in sth"],
+    "collocations": ["compete fiercely", "compete globally", "compete for funding", "compete on price"],
+    "syn": ["contend", "rival", "vie"],
+    "ant": ["cooperate", "collaborate"],
+    "example_en": "Small independent retailers often struggle to compete with multinational corporations on pricing and delivery speed.",
+    "example_vi": "Các nhà bán lẻ độc lập nhỏ thường chật vật cạnh tranh với các tập đoàn đa quốc gia về giá cả và tốc độ giao hàng."
+  },
+  "confirm": {
+    "patterns": ["confirm that + clause", "confirm sth", "confirm sb's suspicions/fears"],
+    "collocations": ["confirm a hypothesis", "confirm a booking", "officially confirm", "confirm findings"],
+    "syn": ["verify", "validate", "corroborate"],
+    "ant": ["deny", "refute"],
+    "breakdown": "con- (hoàn toàn) + firm (vững chắc)",
+    "example_en": "Recent satellite imagery has confirmed that the glacier is retreating faster than previously predicted.",
+    "example_vi": "Hình ảnh vệ tinh gần đây đã xác nhận rằng sông băng đang rút lùi nhanh hơn so với dự đoán trước đó."
+  },
+  "continent": {
+    "patterns": ["across the continent", "the continent of + name"],
+    "collocations": ["entire continent", "remote continent", "southern continent", "submerged continent"],
+    "syn": ["landmass", "mainland"],
+    "example_en": "Migratory birds travel thousands of kilometres across the continent every autumn in search of warmer climates.",
+    "example_vi": "Các loài chim di cư bay hàng nghìn ki-lô-mét xuyên lục địa mỗi mùa thu để tìm kiếm khí hậu ấm áp hơn."
+  },
+  "control#2": {
+    "patterns": ["control sth", "control how/what/whether + clause"],
+    "collocations": ["control emissions", "control inflation", "control pests", "control spending"],
+    "syn": ["regulate", "manage", "restrain"],
+    "example_en": "Central banks frequently adjust interest rates to control inflation and stabilize national currencies.",
+    "example_vi": "Các ngân hàng trung ương thường xuyên điều chỉnh lãi suất để kiểm soát lạm phát và ổn định đồng tiền quốc gia."
+  },
+  "creativity": {
+    "patterns": ["foster/encourage/stifle creativity"],
+    "collocations": ["artistic creativity", "spark creativity", "stifle creativity", "unleash creativity"],
+    "syn": ["imagination", "originality", "inventiveness"],
+    "breakdown": "create (tạo ra) + -ive + -ity (danh từ chỉ tính chất)",
+    "example_en": "Critics argue that excessive standardized testing can stifle children's natural curiosity and creativity.",
+    "example_vi": "Các nhà phê bình cho rằng việc kiểm tra chuẩn hóa quá mức có thể kìm hãm sự tò mò tự nhiên và óc sáng tạo của trẻ em."
+  },
+  "display#2": {
+    "patterns": ["display sth", "be displayed in/at sth"],
+    "collocations": ["display artefacts", "display symptoms", "display behaviour", "display remarkable skill"],
+    "syn": ["exhibit", "demonstrate", "showcase"],
+    "ant": ["conceal", "hide"],
+    "example_en": "Young chimpanzees frequently display complex social behaviour similar to that observed in human toddlers.",
+    "example_vi": "Tinh tinh non thường xuyên thể hiện những hành vi xã hội phức tạp tương tự như ở trẻ nhỏ."
+  },
+  "drought": {
+    "patterns": ["suffer from drought", "a prolonged/severe drought"],
+    "collocations": ["severe drought", "prolonged drought", "drought conditions", "drought-resistant crops"],
+    "syn": ["dry spell", "aridity"],
+    "ant": ["flood", "deluge"],
+    "example_en": "Prolonged drought across the region has forced farmers to adopt drought-resistant crop varieties.",
+    "example_vi": "Hạn hán kéo dài trên khắp khu vực đã buộc nông dân phải chuyển sang các giống cây trồng chịu hạn."
+  },
+  "education": {
+    "patterns": ["access to education", "invest in education"],
+    "collocations": ["higher education", "compulsory education", "vocational education", "formal education"],
+    "syn": ["schooling", "tuition", "learning"],
+    "breakdown": "educate (giáo dục) + -ion (sự)",
+    "example_en": "Equal access to quality higher education plays a vital role in reducing long-term socioeconomic inequality.",
+    "example_vi": "Quyền tiếp cận bình đẳng với giáo dục đại học chất lượng đóng vai trò thiết yếu trong việc giảm bất bình đẳng kinh tế xã hội lâu dài."
+  },
+  "educational": {
+    "patterns": ["educational + noun"],
+    "collocations": ["educational attainment", "educational institution", "educational background", "educational value"],
+    "syn": ["academic", "pedagogical", "instructive"],
+    "breakdown": "education (giáo dục) + -al (thuộc về)",
+    "example_en": "Interactive museum exhibits offer considerable educational value for primary school students.",
+    "example_vi": "Các khu trưng bày tương tác trong bảo tàng mang lại giá trị giáo dục đáng kể cho học sinh tiểu học."
+  },
+  "evaluate": {
+    "patterns": ["evaluate sth", "evaluate how/whether + clause"],
+    "collocations": ["evaluate performance", "evaluate effectiveness", "critically evaluate", "evaluate the impact"],
+    "syn": ["assess", "appraise", "judge"],
+    "breakdown": "e- (ra) + value (giá trị) + -ate (động từ)",
+    "example_en": "Independent auditors were hired to evaluate the long-term effectiveness of the public health campaign.",
+    "example_vi": "Các kiểm toán viên độc lập đã được thuê để đánh giá hiệu quả lâu dài của chiến dịch y tế công cộng."
+  },
+  "expense": {
+    "patterns": ["at the expense of sth", "at great/considerable expense", "cover/meet expenses"],
+    "collocations": ["living expenses", "operating expenses", "travel expenses", "unnecessary expense"],
+    "syn": ["cost", "expenditure", "outlay"],
+    "ant": ["income", "revenue"],
+    "example_en": "Rapid industrial expansion should not be pursued at the expense of irreversible environmental degradation.",
+    "example_vi": "Sự mở rộng công nghiệp nhanh chóng không nên được theo đuổi bằng cái giá là sự suy thoái môi trường không thể đảo ngược."
+  },
+  "external": {
+    "patterns": ["external to sth", "external + noun"],
+    "collocations": ["external factors", "external funding", "external trade", "external environment"],
+    "syn": ["outside", "outer", "exterior"],
+    "ant": ["internal", "domestic"],
+    "example_en": "Export-oriented economies remain highly vulnerable to external shocks such as sudden global recessions.",
+    "example_vi": "Các nền kinh tế hướng về xuất khẩu vẫn rất dễ bị tổn thương trước những cú sốc bên ngoài như các cuộc suy thoái toàn cầu đột ngột."
+  },
+  "extract": {
+    "patterns": ["extract sth from sth"],
+    "collocations": ["extract oil", "extract honey", "extract minerals", "extract data"],
+    "syn": ["obtain", "derive", "withdraw"],
+    "ant": ["insert", "inject"],
+    "breakdown": "ex- (ra ngoài) + tract (kéo)",
+    "example_en": "Modern centrifugal machines allow beekeepers to extract pure honey without damaging the delicate wax combs.",
+    "example_vi": "Máy ly tâm hiện đại cho phép người nuôi ong quay lấy mật nguyên chất mà không làm hỏng các tầng sáp mỏng manh."
+  },
+  "frequency": {
+    "patterns": ["the frequency of sth", "with increasing/alarming frequency"],
+    "collocations": ["high frequency", "low frequency", "increasing frequency", "frequency of occurrence"],
+    "syn": ["rate", "regularity", "prevalence"],
+    "breakdown": "frequent (thường xuyên) + -cy (danh từ)",
+    "example_en": "Climate scientists warn that extreme heatwaves are occurring with alarming frequency across southern Europe.",
+    "example_vi": "Các nhà khoa học khí hậu cảnh báo rằng các đợt nắng nóng cực đoan đang xảy ra với tần suất đáng báo động trên khắp Nam Âu."
+  },
+  "frequent": {
+    "patterns": ["frequent + noun", "be frequent in sth"],
+    "collocations": ["frequent visitor", "frequent delays", "frequent contact", "frequent intervals"],
+    "syn": ["regular", "repeated", "recurrent"],
+    "ant": ["infrequent", "rare"],
+    "example_en": "Frequent disruptions to commuter rail services have prompted calls for urgent infrastructure upgrades.",
+    "example_vi": "Những gián đoạn thường xuyên đối với dịch vụ đường sắt đi làm đã làm dấy lên lời kêu gọi nâng cấp cơ sở hạ tầng khẩn cấp."
+  },
+  "hold": {
+    "patterns": ["hold sth (in/at + place)", "be held + time/place"],
+    "collocations": ["hold a conference", "hold an election", "hold a meeting", "hold an exhibition"],
+    "syn": ["host", "organize", "stage"],
+    "ant": ["cancel", "postpone"],
+    "example_en": "The international summit on marine conservation will be held in Lisbon next November.",
+    "example_vi": "Hội nghị thượng đỉnh quốc tế về bảo tồn biển sẽ được tổ chức tại Lisbon vào tháng Mười Một tới."
+  },
+  "indigenous": {
+    "patterns": ["be indigenous to + place", "indigenous + noun"],
+    "collocations": ["indigenous communities", "indigenous species", "indigenous knowledge", "indigenous culture"],
+    "syn": ["native", "aboriginal", "local"],
+    "ant": ["foreign", "non-native"],
+    "example_en": "Botanists are documenting indigenous knowledge of medicinal plants before these oral traditions disappear.",
+    "example_vi": "Các nhà thực vật học đang ghi chép lại tri thức bản địa về cây thuốc trước khi những truyền thống truyền miệng này biến mất."
+  },
+  "install": {
+    "patterns": ["install sth (in/on sth)"],
+    "collocations": ["install solar panels", "install software", "install equipment", "install security cameras"],
+    "syn": ["set up", "fit", "mount"],
+    "ant": ["uninstall", "remove"],
+    "example_en": "The municipal council plans to install rooftop solar panels on all public libraries by 2028.",
+    "example_vi": "Hội đồng thành phố có kế hoạch lắp đặt các tấm pin mặt trời trên mái của tất cả các thư viện công cộng trước năm 2028."
+  },
+  "instruction": {
+    "patterns": ["under the instruction of sb", "follow instructions", "instruction in sth"],
+    "collocations": ["clear instructions", "formal instruction", "classroom instruction", "safety instructions"],
+    "syn": ["guidance", "tuition", "direction"],
+    "breakdown": "instruct (hướng dẫn) + -ion (sự)",
+    "example_en": "Beginners receive intensive practical instruction in laboratory safety before handling any biological samples.",
+    "example_vi": "Người mới bắt đầu được hướng dẫn thực hành chuyên sâu về an toàn phòng thí nghiệm trước khi xử lý bất kỳ mẫu sinh học nào."
+  },
+  "intensive": {
+    "patterns": ["intensive + noun"],
+    "collocations": ["intensive farming", "intensive course", "labour-intensive", "intensive care"],
+    "syn": ["concentrated", "thorough", "rigorous"],
+    "ant": ["extensive", "superficial"],
+    "breakdown": "intense (mãnh liệt, cao độ) + -ive (tính từ)",
+    "example_en": "Decades of intensive farming have depleted soil nutrients and reduced local insect populations.",
+    "example_vi": "Nhiều thập kỷ canh tác thâm canh đã làm cạn kiệt chất dinh dưỡng trong đất và làm suy giảm quần thể côn trùng địa phương."
+  },
+  "interaction": {
+    "patterns": ["interaction between A and B", "interaction with sb/sth"],
+    "collocations": ["social interaction", "face-to-face interaction", "complex interaction", "human-computer interaction"],
+    "syn": ["communication", "interplay", "engagement"],
+    "breakdown": "inter- (giữa, lẫn nhau) + action (hành động)",
+    "example_en": "Psychologists emphasize that regular face-to-face interaction is crucial for healthy emotional development.",
+    "example_vi": "Các nhà tâm lý học nhấn mạnh rằng sự tương tác trực tiếp thường xuyên đóng vai trò thiết yếu cho sự phát triển cảm xúc lành mạnh."
+  },
+  "last": {
+    "patterns": ["last (for) + duration", "last until + time"],
+    "collocations": ["last for decades", "last indefinitely", "last a lifetime", "last several hours"],
+    "syn": ["continue", "endure", "persist"],
+    "ant": ["end", "cease"],
+    "example_en": "The archaeological field school lasts six weeks and includes hands-on training in artefact preservation.",
+    "example_vi": "Khóa học thực địa khảo cổ học kéo dài sáu tuần và bao gồm đào tạo thực hành về bảo quản hiện vật."
+  },
+  "leisure": {
+    "patterns": ["at your leisure", "leisure + noun"],
+    "collocations": ["leisure time", "leisure activities", "leisure facilities", "leisure industry"],
+    "syn": ["free time", "recreation", "relaxation"],
+    "ant": ["work", "labour"],
+    "example_en": "Rising disposable incomes have fuelled rapid growth in the tourism and commercial leisure industry.",
+    "example_vi": "Thu nhập khả dụng gia tăng đã thúc đẩy sự tăng trưởng nhanh chóng của ngành du lịch và giải trí thương mại."
+  },
+  "marine": {
+    "patterns": ["marine + noun"],
+    "collocations": ["marine ecosystems", "marine life", "marine biology", "marine pollution"],
+    "syn": ["oceanic", "maritime", "aquatic"],
+    "ant": ["terrestrial"],
+    "example_en": "Plastic waste entering coastal waters poses a devastating threat to vulnerable marine ecosystems.",
+    "example_vi": "Rác thải nhựa đổ vào vùng biển ven bờ gây ra mối đe dọa tàn khốc đối với các hệ sinh thái biển dễ bị tổn thương."
+  },
+  "material#2": {
+    "patterns": ["material on/for sth"],
+    "collocations": ["reading material", "teaching materials", "reference material", "archival material"],
+    "syn": ["documents", "resources", "content"],
+    "example_en": "The university library has digitized thousands of pages of rare archival material for remote scholars.",
+    "example_vi": "Thư viện đại học đã số hóa hàng nghìn trang tư liệu lưu trữ quý hiếm để phục vụ các học giả từ xa."
+  },
+  "measure#2": {
+    "patterns": ["take/adopt/introduce measures (to do sth)"],
+    "collocations": ["preventive measures", "stringent measures", "safety measures", "emergency measures"],
+    "syn": ["step", "action", "initiative"],
+    "example_en": "City authorities have introduced stringent measures to reduce traffic emissions near primary schools.",
+    "example_vi": "Chính quyền thành phố đã ban hành các biện pháp nghiêm ngặt nhằm giảm khí thải giao thông gần các trường tiểu học."
+  },
+  "mechanism": {
+    "patterns": ["a mechanism for (doing) sth", "the mechanism of sth"],
+    "collocations": ["defence mechanism", "coping mechanism", "funding mechanism", "regulatory mechanism"],
+    "syn": ["system", "process", "apparatus"],
+    "example_en": "Biologists recently uncovered the cellular mechanism that allows Arctic fish to survive freezing temperatures.",
+    "example_vi": "Các nhà sinh vật học gần đây đã khám phá ra cơ chế tế bào giúp cá Bắc Cực sống sót trong nhiệt độ đóng băng."
+  },
+  "modern": {
+    "patterns": ["modern + noun"],
+    "collocations": ["modern technology", "modern society", "modern architecture", "modern medicine"],
+    "syn": ["contemporary", "current", "up-to-date"],
+    "ant": ["ancient", "traditional"],
+    "example_en": "Modern medical imaging allows doctors to detect life-threatening conditions far earlier than in previous decades.",
+    "example_vi": "Chẩn đoán hình ảnh y khoa hiện đại cho phép bác sĩ phát hiện các bệnh lý nguy hiểm sớm hơn nhiều so với các thập kỷ trước."
+  },
+  "movement#2": {
+    "patterns": ["the movement of sth", "track/monitor movement"],
+    "collocations": ["eye movement", "body movement", "tectonic movement", "freedom of movement"],
+    "syn": ["motion", "shift", "displacement"],
+    "ant": ["stillness", "immobility"],
+    "breakdown": "move (di chuyển) + -ment (sự)",
+    "example_en": "GPS collars enable wildlife researchers to track the seasonal movement of elephants across national borders.",
+    "example_vi": "Vòng cổ GPS cho phép các nhà nghiên cứu động vật hoang dã theo dõi sự di chuyển theo mùa của voi qua biên giới quốc gia."
+  },
+  "occupy": {
+    "patterns": ["occupy + space/area/position"],
+    "collocations": ["occupy space", "occupy a central position", "occupy land", "occupy a building"],
+    "syn": ["inhabit", "fill", "take up"],
+    "ant": ["vacate", "abandon"],
+    "example_en": "The new botanical conservatory occupies nearly three hectares in the northern section of the park.",
+    "example_vi": "Nhà kính thực vật mới chiếm gần ba héc-ta ở khu vực phía bắc của công viên."
+  },
+  "outdoor": {
+    "patterns": ["outdoor + noun"],
+    "collocations": ["outdoor activities", "outdoor recreation", "outdoor space", "outdoor enthusiasts"],
+    "syn": ["open-air", "outside", "exterior"],
+    "ant": ["indoor"],
+    "breakdown": "out (ngoài) + door (cửa)",
+    "example_en": "Regular outdoor exercise in green spaces has been shown to lower stress levels significantly.",
+    "example_vi": "Tập thể dục ngoài trời thường xuyên trong các không gian xanh đã được chứng minh là giúp giảm đáng kể mức độ căng thẳng."
+  },
+  "participate": {
+    "patterns": ["participate in sth"],
+    "collocations": ["actively participate", "participate in a study", "participate in discussions", "participate in community events"],
+    "syn": ["take part", "engage", "join"],
+    "ant": ["withdraw", "abstain"],
+    "example_en": "More than two thousand volunteers agreed to participate in the longitudinal study on dietary habits.",
+    "example_vi": "Hơn hai nghìn tình nguyện viên đã đồng ý tham gia vào nghiên cứu dài hạn về thói quen ăn uống."
+  },
+  "prepared": {
+    "patterns": ["be prepared for sth", "be prepared to do sth"],
+    "collocations": ["well prepared", "fully prepared", "mentally prepared", "adequately prepared"],
+    "syn": ["ready", "equipped", "willing"],
+    "ant": ["unprepared", "unready"],
+    "example_en": "Coastal towns must ensure they are adequately prepared for increasingly frequent storm surges.",
+    "example_vi": "Các thị trấn ven biển phải đảm bảo rằng họ đã chuẩn bị đầy đủ cho những đợt triều cường ngày càng thường xuyên."
+  },
+  "program": {
+    "patterns": ["a program for/in sth", "enrol in a program"],
+    "collocations": ["training program", "exchange program", "mentoring program", "rehabilitation program"],
+    "syn": ["scheme", "course", "curriculum"],
+    "example_en": "The company launched a graduate training program to equip new recruits with essential leadership skills.",
+    "example_vi": "Công ty đã triển khai một chương trình đào tạo sau đại học nhằm trang bị cho nhân viên mới các kỹ năng lãnh đạo thiết yếu."
+  },
+  "proposal": {
+    "patterns": ["a proposal for sth", "a proposal to do sth", "put forward/reject a proposal"],
+    "collocations": ["research proposal", "funding proposal", "policy proposal", "submit a proposal"],
+    "syn": ["suggestion", "plan", "recommendation"],
+    "breakdown": "propose (đề xuất) + -al (danh từ)",
+    "example_en": "Residents voiced strong opposition to the council's proposal to build a multi-storey car park downtown.",
+    "example_vi": "Người dân bày tỏ sự phản đối mạnh mẽ trước đề xuất xây dựng bãi đỗ xe nhiều tầng ở trung tâm thành phố của hội đồng."
+  },
+  "reality": {
+    "patterns": ["in reality", "the reality of sth", "become a reality"],
+    "collocations": ["harsh reality", "virtual reality", "economic reality", "face reality"],
+    "syn": ["actuality", "truth", "fact"],
+    "ant": ["illusion", "fantasy"],
+    "breakdown": "real (thực) + -ity (danh từ)",
+    "example_en": "Although the project looked promising on paper, the economic reality forced organizers to scale it back.",
+    "example_vi": "Mặc dù dự án trông đầy hứa hẹn trên giấy tờ, thực tế kinh tế đã buộc ban tổ chức phải thu hẹp quy mô."
+  },
+  "related": {
+    "patterns": ["be related to sth/sb", "closely/directly related"],
+    "collocations": ["closely related", "stress-related", "age-related", "related fields"],
+    "syn": ["connected", "linked", "associated"],
+    "ant": ["unrelated", "unconnected"],
+    "example_en": "Medical records indicate that poor indoor ventilation is directly related to rising rates of childhood asthma.",
+    "example_vi": "Hồ sơ y tế cho thấy hệ thống thông gió trong nhà kém có liên quan trực tiếp đến tỷ lệ hen suyễn ở trẻ em ngày càng tăng."
+  },
+  "reputation": {
+    "patterns": ["have a reputation for (doing) sth", "build/damage a reputation"],
+    "collocations": ["international reputation", "solid reputation", "tarnish a reputation", "earn a reputation"],
+    "syn": ["standing", "prestige", "renown"],
+    "example_en": "The university has earned an international reputation for pioneering research in renewable battery storage.",
+    "example_vi": "Trường đại học này đã tạo dựng được danh tiếng quốc tế nhờ các nghiên cứu tiên phong về lưu trữ pin năng lượng tái tạo."
+  },
+  "sophisticated": {
+    "patterns": ["sophisticated + noun"],
+    "collocations": ["sophisticated technology", "sophisticated equipment", "sophisticated algorithms", "highly sophisticated"],
+    "syn": ["advanced", "complex", "refined"],
+    "ant": ["primitive", "basic"],
+    "example_en": "Astronomers now rely on highly sophisticated optical sensors to detect faint planets orbiting distant stars.",
+    "example_vi": "Các nhà thiên văn học hiện dựa vào các cảm biến quang học cực kỳ tinh vi để phát hiện những hành tinh mờ nhạt quay quanh các ngôi sao xa xôi."
+  },
+  "subtle": {
+    "patterns": ["subtle + noun"],
+    "collocations": ["subtle difference", "subtle shift", "subtle nuance", "subtle hint"],
+    "syn": ["delicate", "understated", "faint"],
+    "ant": ["obvious", "blatant"],
+    "example_en": "Experienced linguists can detect subtle regional variations in pronunciation after hearing just a few sentences.",
+    "example_vi": "Các nhà ngôn ngữ học giàu kinh nghiệm có thể nhận ra những biến thể phát âm vùng miền tinh tế chỉ sau khi nghe vài câu."
+  },
+  "summary": {
+    "patterns": ["in summary", "a summary of sth"],
+    "collocations": ["brief summary", "executive summary", "concise summary", "provide a summary"],
+    "syn": ["overview", "synopsis", "outline"],
+    "example_en": "Every grant application must begin with a concise executive summary outlining the project's primary objectives.",
+    "example_vi": "Mọi hồ sơ xin tài trợ đều phải bắt đầu bằng một bản tóm tắt điều hành ngắn gọn nêu rõ các mục tiêu chính của dự án."
+  },
+  "talent": {
+    "patterns": ["a talent for (doing) sth", "nurture/attract talent"],
+    "collocations": ["natural talent", "artistic talent", "top talent", "talent shortage"],
+    "syn": ["aptitude", "gift", "flair"],
+    "ant": ["inability", "incompetence"],
+    "example_en": "Innovative technology firms offer flexible working conditions to attract and retain top engineering talent.",
+    "example_vi": "Các công ty công nghệ đổi mới sáng tạo đưa ra điều kiện làm việc linh hoạt để thu hút và giữ chân những tài năng kỹ thuật hàng đầu."
+  },
+  "altogether": {
+    "patterns": ["stop/disappear/avoid sth altogether", "altogether + adj."],
+    "collocations": ["disappear altogether", "stop altogether", "avoid altogether", "a different matter altogether"],
+    "syn": ["completely", "entirely", "wholly"],
+    "ant": ["partially", "partly"],
+    "breakdown": "all (tất cả) + together (cùng nhau)",
+    "example_en": "Without urgent conservation funding, several endangered amphibian species could vanish from the wild altogether.",
+    "example_vi": "Nếu không có nguồn tài trợ bảo tồn khẩn cấp, một số loài lưỡng cư có nguy cơ tuyệt chủng có thể biến mất hoàn toàn khỏi tự nhiên."
+  },
+  "application#2": {
+    "patterns": ["submit/make an application for sth", "application to do sth"],
+    "collocations": ["job application", "visa application", "application form", "application process"],
+    "syn": ["request", "submission", "petition"],
+    "example_en": "Candidates must submit their scholarship application forms along with two academic references before Friday.",
+    "example_vi": "Ứng viên phải nộp đơn xin học bổng kèm theo hai thư giới thiệu học thuật trước thứ Sáu."
+  },
+  "average#2": {
+    "patterns": ["on average", "above/below (the) average"],
+    "collocations": ["national average", "global average", "below average", "above average"],
+    "syn": ["mean", "norm", "standard"],
+    "example_en": "Global surface temperatures last year rose significantly above the twentieth-century average.",
+    "example_vi": "Nhiệt độ bề mặt toàn cầu năm ngoái đã tăng cao hơn đáng kể so với mức trung bình của thế kỷ hai mươi."
+  },
+  "barrier": {
+    "patterns": ["a barrier to sth", "overcome/remove/break down a barrier"],
+    "collocations": ["language barrier", "trade barrier", "cultural barrier", "physical barrier"],
+    "syn": ["obstacle", "hurdle", "impediment"],
+    "ant": ["incentive", "aid"],
+    "example_en": "High upfront installation costs remain the biggest barrier to widespread household adoption of heat pumps.",
+    "example_vi": "Chi phí lắp đặt ban đầu cao vẫn là rào cản lớn nhất đối với việc phổ biến máy bơm nhiệt trong các hộ gia đình."
+  },
+  "case": {
+    "patterns": ["in the case of sth", "in some/most cases", "case study"],
+    "collocations": ["isolated case", "extreme case", "typical case", "case study"],
+    "syn": ["instance", "situation", "example"],
+    "example_en": "In most cases, early intervention significantly improves reading outcomes for children with dyslexia.",
+    "example_vi": "Trong hầu hết các trường hợp, can thiệp sớm cải thiện đáng kể kết quả đọc hiểu cho trẻ mắc chứng khó đọc."
+  },
+  "chance": {
+    "patterns": ["a chance of (doing) sth", "a chance to do sth", "stand a chance"],
+    "collocations": ["slim chance", "high chance", "equal chance", "increase the chances"],
+    "syn": ["opportunity", "likelihood", "possibility"],
+    "ant": ["certainty", "impossibility"],
+    "example_en": "Maintaining a balanced diet and regular exercise greatly reduces the chance of developing heart disease.",
+    "example_vi": "Duy trì chế độ ăn uống cân bằng và tập thể dục đều đặn làm giảm đáng kể khả năng mắc bệnh tim."
+  },
+  "cognitive": {
+    "patterns": ["cognitive + noun"],
+    "collocations": ["cognitive development", "cognitive decline", "cognitive skills", "cognitive function"],
+    "syn": ["mental", "intellectual", "perceptual"],
+    "breakdown": "cognit- (nhận biết) + -ive (thuộc về)",
+    "example_en": "Learning a second language in adulthood has been linked to slower age-related cognitive decline.",
+    "example_vi": "Việc học ngôn ngữ thứ hai khi trưởng thành có liên hệ với tốc độ suy giảm nhận thức theo tuổi tác chậm hơn."
+  },
+  "conclude": {
+    "patterns": ["conclude that + clause", "conclude from sth that..."],
+    "collocations": ["conclude a study", "logically conclude", "conclude from the evidence", "reasonably conclude"],
+    "syn": ["deduce", "infer", "determine"],
+    "example_en": "After analyzing ten years of census records, demographers concluded that rural depopulation is accelerating.",
+    "example_vi": "Sau khi phân tích mười năm dữ liệu điều tra dân số, các nhà nhân khẩu học kết luận rằng tình trạng suy giảm dân số nông thôn đang tăng tốc."
+  },
+  "confident": {
+    "patterns": ["be confident that + clause", "be confident of/about sth"],
+    "collocations": ["quietly confident", "confident outlook", "feel confident", "confident prediction"],
+    "syn": ["assured", "certain", "self-assured"],
+    "ant": ["doubtful", "uncertain"],
+    "example_en": "Engineers are confident that the newly reinforced levee will withstand even a once-in-a-century flood.",
+    "example_vi": "Các kỹ sư tin chắc rằng con đê mới được gia cố sẽ chịu được ngay cả trận lũ trăm năm có một."
+  },
+  "constant": {
+    "patterns": ["constant + noun", "remain constant"],
+    "collocations": ["constant pressure", "constant monitoring", "constant stream", "constant reminder"],
+    "syn": ["continuous", "incessant", "steady"],
+    "ant": ["intermittent", "occasional"],
+    "example_en": "Exposure to constant background traffic noise can gradually impair concentration and raise blood pressure.",
+    "example_vi": "Việc tiếp xúc với tiếng ồn giao thông nền liên tục có thể dần làm suy giảm khả năng tập trung và tăng huyết áp."
+  },
+  "constantly": {
+    "patterns": ["be constantly + V-ing", "constantly + verb"],
+    "collocations": ["constantly evolving", "constantly changing", "constantly monitored", "constantly adapting"],
+    "syn": ["continually", "perpetually", "incessantly"],
+    "ant": ["rarely", "occasionally"],
+    "breakdown": "constant (liên tục) + -ly (trạng từ)",
+    "example_en": "Cybersecurity specialists must constantly update their defences to counter increasingly sophisticated online threats.",
+    "example_vi": "Các chuyên gia an ninh mạng phải liên tục cập nhật hệ thống phòng thủ để đối phó với các mối đe dọa trực tuyến ngày càng tinh vi."
+  },
+  "contrast": {
+    "patterns": ["in contrast to/with sth", "by contrast", "a sharp/stark contrast between A and B"],
+    "collocations": ["stark contrast", "sharp contrast", "striking contrast", "marked contrast"],
+    "syn": ["difference", "disparity", "distinction"],
+    "ant": ["similarity", "resemblance"],
+    "example_en": "There is a stark contrast between the region's booming coastal cities and its impoverished inland villages.",
+    "example_vi": "Có một sự tương phản rõ rệt giữa các thành phố ven biển đang bùng nổ của khu vực và những ngôi làng nội địa nghèo khó."
+  },
+  "craft": {
+    "patterns": ["traditional crafts", "practise/master a craft"],
+    "collocations": ["traditional crafts", "local crafts", "handcrafted goods", "arts and crafts"],
+    "syn": ["handicraft", "artisanry", "trade"],
+    "example_en": "Cultural tourism has helped revitalize traditional pottery and weaving crafts across rural communities.",
+    "example_vi": "Du lịch văn hóa đã giúp hồi sinh các nghề thủ công làm gốm và dệt truyền thống tại nhiều cộng đồng nông thôn."
+  },
+  "crisis": {
+    "patterns": ["a crisis in sth", "resolve/avert/trigger a crisis"],
+    "collocations": ["financial crisis", "housing crisis", "climate crisis", "humanitarian crisis"],
+    "syn": ["emergency", "catastrophe", "predicament"],
+    "ant": ["stability", "prosperity"],
+    "example_en": "Policymakers are under mounting pressure to address the urban housing crisis through subsidized construction.",
+    "example_vi": "Các nhà hoạch định chính sách đang chịu áp lực ngày càng lớn trong việc giải quyết cuộc khủng hoảng nhà ở đô thị thông qua xây dựng được trợ cấp."
+  },
+  "criterion": {
+    "patterns": ["meet/fulfil a criterion", "strict/key criteria (pl.) for sth"],
+    "collocations": ["selection criteria", "strict criteria", "eligibility criteria", "assessment criteria"],
+    "syn": ["standard", "benchmark", "yardstick"],
+    "example_en": "Academic excellence is not the sole criterion used by employers when shortlisting university graduates.",
+    "example_vi": "Thành tích học tập xuất sắc không phải là tiêu chí duy nhất mà nhà tuyển dụng sử dụng khi sàng lọc sinh viên tốt nghiệp đại học."
+  },
+  "depict": {
+    "patterns": ["depict sb/sth as sth", "depict sth"],
+    "collocations": ["accurately depict", "vividly depict", "depict daily life", "depict historical events"],
+    "syn": ["portray", "illustrate", "represent"],
+    "example_en": "Ancient cave paintings in the region vividly depict hunting scenes and extinct megafauna.",
+    "example_vi": "Những bức tranh hang động cổ đại trong khu vực khắc họa sống động các cảnh săn bắn và những loài động vật khổng lồ đã tuyệt chủng."
+  },
+  "devote": {
+    "patterns": ["devote sth (time/energy/resources) to (doing) sth", "devote oneself to sth"],
+    "collocations": ["devote resources to", "devote time to", "devote considerable effort", "devote a career to"],
+    "syn": ["dedicate", "allocate", "commit"],
+    "example_en": "Universities should devote greater funding to interdisciplinary research on sustainable urban agriculture.",
+    "example_vi": "Các trường đại học nên dành nguồn kinh phí lớn hơn cho nghiên cứu liên ngành về nông nghiệp đô thị bền vững."
+  },
+  "diverse": {
+    "patterns": ["diverse + noun", "culturally/ethnically/biologically diverse"],
+    "collocations": ["diverse range", "culturally diverse", "diverse background", "diverse workforce"],
+    "syn": ["varied", "assorted", "multifaceted"],
+    "ant": ["uniform", "homogeneous"],
+    "example_en": "Research consistently demonstrates that a culturally diverse workforce fosters stronger problem-solving and innovation.",
+    "example_vi": "Các nghiên cứu luôn chứng minh rằng một lực lượng lao động đa dạng về văn hóa thúc đẩy khả năng giải quyết vấn đề và đổi mới sáng tạo tốt hơn."
+  }
+}

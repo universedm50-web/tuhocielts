@@ -180,7 +180,7 @@
       "word": "adjustable",
       "ipa": "/əˈdʒʌstəbl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Urbanization & Architecture"
@@ -295,7 +295,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Transport & Infrastructure"
@@ -452,7 +452,7 @@
       "word": "canal",
       "ipa": "/kəˈnæl/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Urbanization & Architecture"
@@ -696,7 +696,7 @@
       "word": "context",
       "ipa": "/ˈkɒntekst/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Society & Demographics"
@@ -744,7 +744,7 @@
       "word": "criticize",
       "ipa": "/ˈkrɪtɪsaɪz/",
       "pos": "v",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Culture, Art & Language",
         "Media & Communication"
@@ -1093,7 +1093,7 @@
       "word": "factor",
       "ipa": "/ˈfæktə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Education & Learning"
@@ -1220,7 +1220,7 @@
       "word": "high-rise",
       "ipa": "/ˈhaɪ raɪz/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1534,7 +1534,7 @@
       "word": "landscape",
       "ipa": "/ˈlændskeɪp/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Urbanization & Architecture"
@@ -1778,7 +1778,7 @@
       "word": "movable",
       "ipa": "/ˈmuːvəbl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Urbanization & Architecture"
@@ -2286,7 +2286,7 @@
       "word": "refer",
       "ipa": "/rɪˈfɜː(r)/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -2308,7 +2308,7 @@
       "word": "reflect",
       "ipa": "/rɪˈflekt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Culture, Art & Language"
@@ -2329,7 +2329,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Urbanization & Architecture"
@@ -2353,7 +2353,7 @@
       "word": "relation",
       "ipa": "/rɪˈleɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Society & Demographics"
@@ -2495,7 +2495,7 @@
       "word": "significance",
       "ipa": "/sɪɡˈnɪfɪkəns/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics",
         "Urbanization & Architecture"
@@ -2899,6 +2899,143 @@
       ],
       "found_in": "passage",
       "context": "that the person approaching is intrigued, and wonders what will be inside."
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thảo luận, bàn bạc",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We've been discussing the factors the architect has to consider when designing domestic buildings."
+    },
+    {
+      "word": "empty",
+      "ipa": "/ˈempti/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "trống rỗng, hụt hẫng",
+      "word_family": [
+        "empty (v.)",
+        "emptiness (n.)",
+        "emptily (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It was occupied by a factory that had been empty for some years."
+    },
+    {
+      "word": "occupied",
+      "ipa": "/ˈɒk.jʊ.paɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đã bị chiếm giữ, đầy chỗ",
+      "word_family": [
+        "occupy (v.)",
+        "occupancy (n.)",
+        "occupant (n.)",
+        "occupier (n.)",
+        "occupation (n.)",
+        "occupational (adj.)",
+        "occupationally (adv.)",
+        "unoccupied (adj.)",
+        "reoccupy (v.)",
+        "preoccupy (v.)",
+        "preoccupied (adj.)",
+        "preoccupation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It was occupied by a factory that had been empty for some years."
+    },
+    {
+      "word": "bridge",
+      "ipa": "/brɪdʒ/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thu hẹp, lấp đầy (khoảng trống)",
+      "word_family": [
+        "bridge (n.)",
+        "bridgeable (adj.)",
+        "unbridgeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "As people approach the entrance, they therefore have to cross over a bridge."
+    },
+    {
+      "word": "spite",
+      "ipa": "/spaɪt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "mặc dù (trong cụm 'in spite of')",
+      "word_family": [
+        "spite (v.)",
+        "spiteful (adj.)",
+        "spitefully (adv.)",
+        "spitefulness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In spite of Harrison's efforts to use local materials, they criticize the style of the design as being international, rather than local, and say it doesn't reflect features of the landscape or society for which it is built."
+    },
+    {
+      "word": "intrigued",
+      "ipa": "/ɪnˈtriːɡd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "bị cuốn hút, tò mò thích thú",
+      "word_family": [
+        "intrigue (n./v.)",
+        "intriguing (adj.)",
+        "intriguingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "But it supports Harrison's concept of the building, that the person approaching is intrigued, and wonders what will be inside."
+    },
+    {
+      "word": "rundown",
+      "ipa": "/ˈrʌndaʊn/",
+      "pos": "n",
+      "cefr": "C2",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "bản tóm tắt nhanh, phần trình bày sơ lược",
+      "word_family": [
+        "run-down (adj.)",
+        "run down (phr.)"
+      ],
+      "found_in": "passage",
+      "context": "The location chosen was a site in a rundown district that has been ignored in previous redevelopment plans."
     }
   ],
   "phrasal_verbs": [
@@ -3144,5 +3281,374 @@
         "Culture, Art & Language"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam11/cam11-t2-l4.mp3",
+  "audio_duration": 423.97,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      0.24,
+      1.6
+    ],
+    [
+      0,
+      22,
+      120,
+      3.58,
+      10.56
+    ],
+    [
+      0,
+      121,
+      177,
+      12.53,
+      17.79
+    ],
+    [
+      0,
+      178,
+      229,
+      83.36,
+      88.5
+    ],
+    [
+      1,
+      9,
+      107,
+      92.17,
+      98.43
+    ],
+    [
+      1,
+      108,
+      176,
+      98.43,
+      103.57
+    ],
+    [
+      1,
+      177,
+      294,
+      104.37,
+      111.81
+    ],
+    [
+      1,
+      295,
+      327,
+      113.05,
+      115.41
+    ],
+    [
+      1,
+      328,
+      426,
+      115.95,
+      121.81
+    ],
+    [
+      1,
+      427,
+      485,
+      121.81,
+      126.29
+    ],
+    [
+      1,
+      486,
+      526,
+      127.23,
+      130.01
+    ],
+    [
+      1,
+      527,
+      610,
+      131.54,
+      136.48
+    ],
+    [
+      1,
+      611,
+      714,
+      137.22,
+      144.16
+    ],
+    [
+      1,
+      715,
+      759,
+      144.66,
+      147.16
+    ],
+    [
+      1,
+      760,
+      895,
+      147.41,
+      157.69
+    ],
+    [
+      1,
+      896,
+      965,
+      158.29,
+      162.51
+    ],
+    [
+      1,
+      966,
+      1035,
+      163.9,
+      167.96
+    ],
+    [
+      1,
+      1036,
+      1143,
+      168.9,
+      175.72
+    ],
+    [
+      1,
+      1144,
+      1208,
+      175.72,
+      180.02
+    ],
+    [
+      1,
+      1209,
+      1328,
+      181.26,
+      187.98
+    ],
+    [
+      1,
+      1329,
+      1369,
+      188.4,
+      191.3
+    ],
+    [
+      1,
+      1370,
+      1525,
+      192.32,
+      201.3
+    ],
+    [
+      1,
+      1526,
+      1580,
+      203.52,
+      206.36
+    ],
+    [
+      1,
+      1581,
+      1709,
+      207.13,
+      215.16
+    ],
+    [
+      1,
+      1710,
+      1890,
+      216.18,
+      228.9
+    ],
+    [
+      1,
+      1891,
+      1942,
+      229.58,
+      232.42
+    ],
+    [
+      1,
+      1943,
+      2000,
+      233.75,
+      237.37
+    ],
+    [
+      1,
+      2001,
+      2068,
+      238.29,
+      242.73
+    ],
+    [
+      1,
+      2069,
+      2122,
+      242.73,
+      246.37
+    ],
+    [
+      1,
+      2123,
+      2199,
+      247.46,
+      251.82
+    ],
+    [
+      1,
+      2200,
+      2247,
+      252.7,
+      255.02
+    ],
+    [
+      1,
+      2248,
+      2314,
+      255.02,
+      259.54
+    ],
+    [
+      1,
+      2315,
+      2422,
+      259.57,
+      266.05
+    ],
+    [
+      1,
+      2423,
+      2529,
+      267.44,
+      274.78
+    ],
+    [
+      1,
+      2530,
+      2563,
+      274.78,
+      277.2
+    ],
+    [
+      1,
+      2564,
+      2690,
+      277.5,
+      285.32
+    ],
+    [
+      1,
+      2691,
+      2735,
+      286.27,
+      289.29
+    ],
+    [
+      1,
+      2736,
+      2845,
+      289.79,
+      297.65
+    ],
+    [
+      1,
+      2846,
+      2886,
+      302.79,
+      305.89
+    ],
+    [
+      1,
+      2887,
+      2928,
+      306.67,
+      309.59
+    ],
+    [
+      1,
+      2929,
+      3018,
+      310.43,
+      315.67
+    ],
+    [
+      1,
+      3019,
+      3066,
+      315.67,
+      318.67
+    ],
+    [
+      1,
+      3067,
+      3162,
+      319.4,
+      325.5
+    ],
+    [
+      1,
+      3163,
+      3290,
+      326.7,
+      334.6
+    ],
+    [
+      1,
+      3291,
+      3325,
+      335.75,
+      337.43
+    ],
+    [
+      1,
+      3326,
+      3488,
+      337.43,
+      347.86
+    ],
+    [
+      1,
+      3489,
+      3615,
+      348.2,
+      356.92
+    ],
+    [
+      1,
+      3616,
+      3691,
+      359.13,
+      362.67
+    ],
+    [
+      1,
+      3692,
+      3759,
+      363.39,
+      367.87
+    ],
+    [
+      1,
+      3760,
+      3983,
+      368.63,
+      384.17
+    ],
+    [
+      2,
+      11,
+      40,
+      387.84,
+      389.82
+    ],
+    [
+      2,
+      41,
+      90,
+      390.82,
+      394.02
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>DESIGNING</span><span> </span><span>A</span><span> </span><span>PUBLIC</span><span> </span><span>BUILDING</span><span>: </span><span>THE</span><span> </span><span>TAYLOR</span><span> </span><span>CONCERT</span><span> </span><span>HALL</span></span></div><div><div><strong><span><span>Introduction</span><span>: </span><span>The</span><span> </span><span>designer</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>public</span><span> </span><span>building</span><span> </span><span>may</span><span> </span><span>need</span><span> </span><span>to</span><span> </span><span>consider</span><span> </span><span>the</span><span> </span><span>building</span><span>'</span><span>s</span></span></strong><ul><li><span><span>function</span></span></li><li><span><span>physical</span><span> </span><span>and</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span><span>context</span></span></li><li><span><span>symbolic</span><span> </span><span>meaning</span></span></li></ul></div><div><strong><span><span>Location</span><span> </span><span>and</span><span> </span><span>concept</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Concert</span><span> </span><span>Hall</span></span></strong><ul><li><span><span>On</span><span> </span><span>the</span><span> </span><span>site</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>disused</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span></span></li><li><span><span>Beside</span><span> </span><span>a</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span></span></li><li><span><span>The</span><span> </span><span>design</span><span> </span><span>is</span><span> </span><span>based</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>concept</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>mystery</span></span></li></ul></div><div><strong><span><span>Building</span><span> </span><span>design</span></span></strong><ul><li><span><span>It</span><span>'</span><span>s</span><span> </span><span>approached</span><span> </span><span>by</span><span> </span><span>a</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span><span>for</span><span> </span><span>pedestrians</span></span></li><li><span><span>The</span><span> </span><span>building</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>shape</span><span> </span><span>of</span><span> </span><span>a</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span></span></li><li><span><span>One</span><span> </span><span>exterior</span><span> </span><span>wall</span><span> </span><span>acts</span><span> </span><span>as</span><span> </span><span>a</span><span> </span><span>large</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span></span></li><li><div><span><span>In</span><span> </span><span>the</span><span> </span><span>auditorium</span><span>:</span></span></div><ul><li><span><span>The</span><span> </span><span>floor</span><span> </span><span>is</span><span> </span><span>built</span><span> </span><span>on</span><span> </span><span>huge</span><span> </span><span>pads</span><span> </span><span>made</span><span> </span><span>of</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span></span></li><li><span><span>the</span><span> </span><span>walls</span><span> </span><span>are</span><span> </span><span>made</span><span> </span><span>of</span><span> </span><span>local</span><span> </span><span>wood</span><span> </span><span>and</span><span> </span><span>are</span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>in</span><span> </span><span>shape</span></span></li><li><span><span>ceiling</span><span> </span><span>panels</span><span> </span><span>and</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span><span>on</span><span> </span><span>walls</span><span> </span><span>allow</span><span> </span><span>adjustment</span><span> </span><span>of</span><span> </span><span>acoustics</span></span></li></ul></li></ul></div><div><strong><span><span>Evaluation</span></span></strong><ul><li><span><span>Some</span><span> </span><span>critics</span><span> </span><span>say</span><span> </span><span>the</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>style</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>building</span><span> </span><span>is</span><span> </span><span>inappropriate</span></span></li></ul></div></div></div></div></div>"
 }

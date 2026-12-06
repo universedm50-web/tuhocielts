@@ -280,7 +280,7 @@
       "word": "ceramics",
       "ipa": "/səˈræm.ɪks/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -727,7 +727,7 @@
       "word": "limited",
       "ipa": "/ˈlɪm.ɪ.tɪd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Travel, Leisure & Sports"
@@ -1273,7 +1273,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -1322,7 +1322,7 @@
       "word": "represent",
       "ipa": "/ˌrep.rɪˈzent/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Society & Demographics"
@@ -1417,7 +1417,7 @@
       "word": "sculpture",
       "ipa": "/ˈskʌlp.tʃər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -1534,7 +1534,7 @@
       "word": "standard",
       "ipa": "/ˈstæn.dəd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1784,6 +1784,164 @@
       "word_family": [],
       "found_in": "passage",
       "context": "It's very shallow, and there's a life guard on duty whenever it's open."
+    },
+    {
+      "word": "guard",
+      "ipa": "/ɡɑːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Business & Economy",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bảo vệ, ngăn ngừa",
+      "word_family": [
+        "guard (n.)",
+        "guarded (adj.)",
+        "guardedly (adv.)",
+        "guardedness (n.)",
+        "unguarded (adj.)",
+        "unguardedly (adv.)",
+        "guardian (n.)",
+        "guardianship (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's very shallow, and there's a life guard on duty whenever it's open."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "That sounds interesting."
+    },
+    {
+      "word": "lake",
+      "ipa": "/leɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hồ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "There is a lake there, as well as a river."
+    },
+    {
+      "word": "parking",
+      "ipa": "/ˈpɑːkɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "chỗ đỗ xe, việc đỗ xe",
+      "word_family": [
+        "park (n.)",
+        "park (v.)",
+        "parked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "About 20 minutes, but parking is very limited, so it's usually much easier to go by bus, and it takes about the same time."
+    },
+    {
+      "word": "repeated",
+      "ipa": "/rɪˈpiː.tɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning"
+      ],
+      "meaning_vi": "lặp đi lặp lại",
+      "word_family": [
+        "repeat (v.)",
+        "repeat (n.)",
+        "repeatedly (adv.)",
+        "repetition (n.)",
+        "repetitive (adj.)",
+        "repetitively (adv.)",
+        "repetitiveness (n.)",
+        "repetitious (adj.)",
+        "repeatable (adj.)",
+        "unrepeatable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It's being repeated several times in different places."
+    },
+    {
+      "word": "theater",
+      "ipa": "/ˈθɪə.tər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "rạp hát, rạp chiếu phim",
+      "word_family": [
+        "theatrical (adj.)",
+        "theatrically (adv.)",
+        "theatricality (n.)",
+        "theatrics (n.)",
+        "theatergoer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They're performing in the Central Library at 1 o'clock, then at 4 it's in the City Museum, and in the evening at 7.30 there's a longer concert in the theater."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It means that next year, they'll be representing the region in the national championship."
     }
   ],
   "phrasal_verbs": [
@@ -1864,7 +2022,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Education & Learning"
@@ -2005,5 +2163,556 @@
         "Travel, Leisure & Sports"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam11/cam11-t3-l1.mp3",
+  "audio_duration": 414.13,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      0,
+      1.16
+    ],
+    [
+      0,
+      22,
+      102,
+      3.32,
+      9.2
+    ],
+    [
+      0,
+      103,
+      157,
+      11.11,
+      15.73
+    ],
+    [
+      0,
+      158,
+      223,
+      46.41,
+      50.39
+    ],
+    [
+      0,
+      224,
+      302,
+      51.36,
+      57
+    ],
+    [
+      1,
+      8,
+      70,
+      60.88,
+      63.34
+    ],
+    [
+      2,
+      5,
+      15,
+      63.34,
+      64.54
+    ],
+    [
+      2,
+      16,
+      120,
+      65.14,
+      71.4
+    ],
+    [
+      2,
+      121,
+      284,
+      72.1,
+      84.76
+    ],
+    [
+      3,
+      8,
+      23,
+      84.92,
+      85.58
+    ],
+    [
+      4,
+      11,
+      70,
+      89.4,
+      94.16
+    ],
+    [
+      4,
+      71,
+      104,
+      94.9,
+      97.6
+    ],
+    [
+      4,
+      105,
+      124,
+      99.73,
+      100.53
+    ],
+    [
+      4,
+      125,
+      226,
+      102.04,
+      108.26
+    ],
+    [
+      4,
+      227,
+      273,
+      110.39,
+      114.89
+    ],
+    [
+      5,
+      8,
+      70,
+      118.51,
+      121.07
+    ],
+    [
+      6,
+      5,
+      15,
+      121.63,
+      122.07
+    ],
+    [
+      6,
+      16,
+      120,
+      122.77,
+      129.11
+    ],
+    [
+      6,
+      121,
+      284,
+      130.05,
+      142.47
+    ],
+    [
+      7,
+      8,
+      27,
+      142.69,
+      144.05
+    ],
+    [
+      7,
+      28,
+      93,
+      144.67,
+      147.45
+    ],
+    [
+      7,
+      94,
+      229,
+      148.15,
+      154.83
+    ],
+    [
+      8,
+      5,
+      29,
+      154.83,
+      156.49
+    ],
+    [
+      8,
+      30,
+      54,
+      157.05,
+      158.21
+    ],
+    [
+      9,
+      8,
+      89,
+      158.79,
+      164.19
+    ],
+    [
+      9,
+      90,
+      121,
+      164.19,
+      165.79
+    ],
+    [
+      9,
+      122,
+      221,
+      165.79,
+      170.87
+    ],
+    [
+      9,
+      222,
+      338,
+      171.71,
+      177.17
+    ],
+    [
+      9,
+      339,
+      494,
+      178.11,
+      185.13
+    ],
+    [
+      10,
+      5,
+      30,
+      186.29,
+      187.55
+    ],
+    [
+      10,
+      31,
+      71,
+      187.55,
+      190.49
+    ],
+    [
+      11,
+      8,
+      50,
+      191.03,
+      192.53
+    ],
+    [
+      12,
+      5,
+      13,
+      193.05,
+      193.55
+    ],
+    [
+      13,
+      8,
+      101,
+      194.35,
+      198.99
+    ],
+    [
+      13,
+      102,
+      205,
+      199.71,
+      204.87
+    ],
+    [
+      14,
+      5,
+      37,
+      205.6,
+      207.3
+    ],
+    [
+      14,
+      38,
+      56,
+      207.66,
+      208.56
+    ],
+    [
+      15,
+      8,
+      62,
+      208.56,
+      211.48
+    ],
+    [
+      15,
+      63,
+      221,
+      212.22,
+      221.26
+    ],
+    [
+      16,
+      5,
+      56,
+      221.72,
+      224.62
+    ],
+    [
+      17,
+      8,
+      83,
+      225.04,
+      228.12
+    ],
+    [
+      18,
+      5,
+      36,
+      228.74,
+      230.66
+    ],
+    [
+      19,
+      8,
+      98,
+      231.2,
+      236
+    ],
+    [
+      19,
+      99,
+      191,
+      236.64,
+      240.82
+    ],
+    [
+      20,
+      5,
+      27,
+      241.44,
+      242.62
+    ],
+    [
+      21,
+      8,
+      62,
+      243.16,
+      246.1
+    ],
+    [
+      21,
+      63,
+      148,
+      246.98,
+      251.18
+    ],
+    [
+      21,
+      149,
+      199,
+      251.72,
+      253.72
+    ],
+    [
+      21,
+      200,
+      289,
+      254.44,
+      258.34
+    ],
+    [
+      22,
+      11,
+      105,
+      261.9,
+      268.72
+    ],
+    [
+      22,
+      106,
+      146,
+      289.66,
+      293.62
+    ],
+    [
+      23,
+      5,
+      59,
+      297.27,
+      300.33
+    ],
+    [
+      23,
+      60,
+      115,
+      300.87,
+      304.03
+    ],
+    [
+      24,
+      8,
+      41,
+      304.25,
+      305.65
+    ],
+    [
+      24,
+      42,
+      84,
+      306.4,
+      308.18
+    ],
+    [
+      24,
+      85,
+      186,
+      308.7,
+      313.56
+    ],
+    [
+      24,
+      187,
+      262,
+      313.56,
+      317.4
+    ],
+    [
+      24,
+      263,
+      300,
+      317.98,
+      319.68
+    ],
+    [
+      24,
+      301,
+      332,
+      320.42,
+      321.74
+    ],
+    [
+      25,
+      5,
+      11,
+      322.5,
+      322.6
+    ],
+    [
+      25,
+      12,
+      63,
+      323.12,
+      325.8
+    ],
+    [
+      26,
+      8,
+      160,
+      326.3,
+      333.44
+    ],
+    [
+      27,
+      5,
+      63,
+      333.44,
+      337.68
+    ],
+    [
+      28,
+      8,
+      84,
+      338.16,
+      341.56
+    ],
+    [
+      28,
+      85,
+      156,
+      341.56,
+      345.38
+    ],
+    [
+      28,
+      157,
+      211,
+      346,
+      348.7
+    ],
+    [
+      29,
+      5,
+      82,
+      349.5,
+      353.4
+    ],
+    [
+      29,
+      83,
+      138,
+      354.42,
+      357.26
+    ],
+    [
+      30,
+      8,
+      12,
+      357.26,
+      357.88
+    ],
+    [
+      30,
+      13,
+      135,
+      357.88,
+      365.16
+    ],
+    [
+      31,
+      5,
+      11,
+      365.58,
+      365.9
+    ],
+    [
+      31,
+      12,
+      71,
+      366.56,
+      369.54
+    ],
+    [
+      31,
+      72,
+      107,
+      369.54,
+      371.92
+    ],
+    [
+      32,
+      8,
+      23,
+      372.22,
+      372.54
+    ],
+    [
+      33,
+      5,
+      13,
+      372.54,
+      375.12
+    ],
+    [
+      34,
+      8,
+      12,
+      375.12,
+      377.7
+    ],
+    [
+      35,
+      11,
+      40,
+      377.7,
+      379.42
+    ],
+    [
+      35,
+      41,
+      90,
+      380.86,
+      384.16
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Free</span><span> </span><span>activities</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>Burnham</span><span> </span><span>area</span></span></div><div><div><div><span><span>1</span></span><span><span>The</span><span> '</span><span>Family</span><span> </span><span>Welcome</span><span>' </span><span>event</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>art</span><span> </span><span>gallery</span><span> </span><span>begins</span><span> </span><span>at</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>10</span><span> </span><span>am</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>10</span><span>.</span><span>30</span><span> </span><span>am</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>2</span><span> </span><span>pm</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>2</span></span><span><span>The</span><span> </span><span>film</span><span> </span><span>that</span><span> </span><span>is</span><span> </span><span>now</span><span> </span><span>shown</span><span> </span><span>in</span><span> </span><span>the</span><span> '</span><span>Family</span><span> </span><span>Welcome</span><span>' </span><span>event</span><span> </span><span>is</span><span> </span><span>about</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>sculpture</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>painting</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>ceramics</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>3</span></span><span><span>When</span><span> </span><span>do</span><span> </span><span>most</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>free</span><span> </span><span>concerts</span><span> </span><span>take</span><span> </span><span>place</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>in</span><span> </span><span>the</span><span> </span><span>morning</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>at</span><span> </span><span>lunchtime</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>in</span><span> </span><span>the</span><span> </span><span>evening</span></span></span></span></div></div></div></div><div><div><span><span>4</span></span><span><span>Where</span><span> </span><span>will</span><span> </span><span>the</span><span> </span><span>4</span><span> </span><span>pm</span><span> </span><span>concert</span><span> </span><span>of</span><span> </span><span>Latin</span><span> </span><span>American</span><span> </span><span>music</span><span> </span><span>take</span><span> </span><span>place</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>in</span><span> </span><span>a</span><span> </span><span>museum</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>in</span><span> </span><span>a</span><span> </span><span>theatre</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>in</span><span> </span><span>a</span><span> </span><span>library</span></span></span></span></div></div></div></div><div><div><span><span>5</span></span><span><span>The</span><span> </span><span>boat</span><span> </span><span>race</span><span> </span><span>begins</span><span> </span><span>at</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>Summer</span><span> </span><span>Pool</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>Charlesworth</span><span> </span><span>Bridge</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>Offord</span><span> </span><span>Marina</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>6</span></span><span><span>One</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>boat</span><span> </span><span>race</span><span> </span><span>teams</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>won</span><span> </span><span>a</span><span> </span><span>regional</span><span> </span><span>competition</span><span> </span><span>earlier</span><span> </span><span>this</span><span> </span><span>year</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>has</span><span> </span><span>represented</span><span> </span><span>the</span><span> </span><span>region</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>national</span><span> </span><span>competition</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>has</span><span> </span><span>won</span><span> </span><span>several</span><span> </span><span>regional</span><span> </span><span>competitions</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><span><span>Paxton</span><span> </span><span>Nature</span><span> </span><span>Reserve</span></span></div><div><div><span><span>7</span></span><span><span>Paxton</span><span> </span><span>is</span><span> </span><span>a</span><span> </span><span>good</span><span> </span><span>place</span><span> </span><span>for</span><span> </span><span>seeing</span><span> </span><span>rare</span><span><input placeholder=\"7\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>all</span><span> </span><span>year</span><span> </span><span>round</span><span>.</span></span></div><div><span><span>8</span></span><span><span>This</span><span> </span><span>is</span><span> </span><span>a</span><span> </span><span>particularly</span><span> </span><span>good</span><span> </span><span>time</span><span> </span><span>for</span><span> </span><span>seeing</span><span> </span><span>certain</span><span> </span><span>unusual</span><span><input placeholder=\"8\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>.</span></span></div><div><span><span>9</span></span><span><span>Visitors</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>able</span><span> </span><span>to</span><span> </span><span>learn</span><span> </span><span>about</span><span><input placeholder=\"9\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>and</span><span> </span><span>then</span><span> </span><span>collect</span><span> </span><span>some</span><span>.</span></span></div><div><span><span>10</span></span><span><span>Part</span><span> </span><span>of</span><span> </span><span>the</span><span><input placeholder=\"10\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>has</span><span> </span><span>been</span><span> </span><span>made</span><span> </span><span>suitable</span><span> </span><span>for</span><span> </span><span>swimming</span><span>.</span></span></div></div></div></div></div>"
 }

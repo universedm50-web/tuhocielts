@@ -219,7 +219,7 @@
       "word": "millennium",
       "ipa": "/mɪˈleniəm/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology"
       ],
@@ -472,7 +472,7 @@
       "word": "depth",
       "ipa": "/depθ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Urbanization & Architecture"
@@ -493,7 +493,7 @@
       "word": "determine",
       "ipa": "/dɪˈtɜːmɪn/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Urbanization & Architecture"
@@ -574,7 +574,7 @@
       "word": "alternative",
       "ipa": "/ɔːlˈtɜːnətɪv/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Urbanization & Architecture"
@@ -671,7 +671,7 @@
       "word": "geological",
       "ipa": "/ˌdʒiːəˈlɒdʒɪkl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -810,7 +810,7 @@
       "word": "aqueduct",
       "ipa": "/ˈækwɪdʌkt/",
       "pos": "n",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "History & Archaeology",
         "Transport & Infrastructure"
@@ -824,7 +824,7 @@
       "word": "lateral",
       "ipa": "/ˈlætərəl/",
       "pos": "adj",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Urbanization & Architecture",
         "Transport & Infrastructure"
@@ -853,7 +853,7 @@
       "word": "corridor",
       "ipa": "/ˈkɒrɪdɔː(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Transport & Infrastructure"
@@ -1068,7 +1068,7 @@
       "word": "employ",
       "ipa": "/ɪmˈplɔɪ/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Work & Career"
@@ -1279,6 +1279,1667 @@
       ],
       "found_in": "question",
       "context": "What type of mineral were the Dolaucothi mines in Wales built to extract?"
+    },
+    {
+      "word": "advanced",
+      "ipa": "/ədˈvɑːnst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "trình độ cao, nâng cao",
+      "word_family": [
+        "advance (n.)",
+        "advance (v.)",
+        "advancement (n.)",
+        "advancing (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This method required greater planning and advanced knowledge of surveying, mathematics and geometry as both ends of a tunnel had to meet correctly at the center of the mountain."
+    },
+    {
+      "word": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "cho phép",
+      "word_family": [
+        "allowance (n.)",
+        "allowable (adj.)",
+        "allowably (adv.)",
+        "allowed (adj.)",
+        "unallowed (adj.)",
+        "disallow (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Once the tunnel was completed, it allowed water to flow from the top of a hillside down towards a canal, which supplied water for human use."
+    },
+    {
+      "word": "ancient",
+      "ipa": "/ˈeɪn.ʃənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "cổ đại, xưa cũ",
+      "word_family": [
+        "anciently (adv.)",
+        "antiquity (n.)"
+      ],
+      "found_in": "both",
+      "context": "…1.4-kilometer Çevlik tunnel in Turkey, built to divert the floodwater threatening the harbor of the ancient city of Seleuceia Pieria, had inscriptions on the entrance, still visible today, that also indicate that the tunnel was started in 69 CE and w…"
+    },
+    {
+      "word": "appear",
+      "ipa": "/əˈpɪər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dường như, có vẻ",
+      "word_family": [
+        "appearance (n.)",
+        "disappear (v.)",
+        "disappearance (n.)",
+        "reappear (v.)",
+        "reappearance (n.)",
+        "apparent (adj.)",
+        "apparently (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "By the 6th century BCE, a second method of tunnel construction appeared called the counter-excavation method, in which the tunnel was constructed from both ends."
+    },
+    {
+      "word": "builder",
+      "ipa": "/ˈbɪldə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Work & Career"
+      ],
+      "meaning_vi": "thợ xây, nhà thầu xây dựng",
+      "word_family": [
+        "build (n.)",
+        "build (v.)",
+        "building (n.)",
+        "built (adj.)",
+        "unbuilt (adj.)",
+        "rebuild (v.)",
+        "rebuilding (n.)"
+      ],
+      "found_in": "both",
+      "context": "Adjustments to the direction of the tunnel also had to be made whenever builders encountered geological problems or when it deviated from its set path."
+    },
+    {
+      "word": "centimeter",
+      "ipa": "/ˈsen.tɪˌmiː.tər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "xăng-ti-mét",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Construction marks left on a Roman tunnel in Bologna show that the rate of advance through solid rock was 30 centimeters per day."
+    },
+    {
+      "word": "central",
+      "ipa": "/ˈsen.trəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trung tâm, ở giữa",
+      "word_family": [
+        "centre (n.)",
+        "centre (v.)",
+        "center (n.)",
+        "center (v.)",
+        "centrally (adv.)",
+        "centrality (n.)",
+        "centralise (v.)",
+        "centralize (v.)",
+        "centralisation (n.)",
+        "centralization (n.)",
+        "centralised (adj.)",
+        "centralized (adj.)",
+        "decentralise (v.)",
+        "decentralize (v.)",
+        "decentralisation (n.)",
+        "decentralization (n.)",
+        "centralism (n.)",
+        "centralist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The 5.6-kilometer-long Claudius tunnel, built in 41 CE to drain the Fucine Lake in central Italy, had shafts that were up to 122 meters deep, took 11 years to build and involved approximately 30,000 workers."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "both",
+      "context": "By the 6th century BCE, a second method of tunnel construction appeared called the counter-excavation method, in which the tunnel was constructed from both ends."
+    },
+    {
+      "word": "climb",
+      "ipa": "/klaɪm/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tăng lên, leo thang",
+      "word_family": [
+        "climb (n.)",
+        "climber (n.)",
+        "climbing (n.)",
+        "climbable (adj.)",
+        "unclimbable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The shafts were equipped with handholds and footholds to help those climbing in and out of them and were covered with a wooden or stone lid."
+    },
+    {
+      "word": "complete",
+      "ipa": "/kəmˈpliːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hoàn thành, điền đầy đủ",
+      "word_family": [
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
+      "found_in": "both",
+      "context": "Once the tunnel was completed, it allowed water to flow from the top of a hillside down towards a canal, which supplied water for human use."
+    },
+    {
+      "word": "contrast",
+      "ipa": "/ˈkɒntrɑːst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Media & Communication",
+        "History & Archaeology",
+        "Technology & Innovation",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "sự tương phản, trái ngược",
+      "word_family": [
+        "contrast (v.)",
+        "contrasting (adj.)",
+        "contrastingly (adv.)",
+        "contrastive (adj.)",
+        "contrastively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In contrast, the rate of advance of the Claudius tunnel can be calculated at 1.4 meters per day."
+    },
+    {
+      "word": "correct",
+      "ipa": "/kəˈrekt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "chính xác, đúng",
+      "word_family": [
+        "correct (v.)",
+        "correction (n.)",
+        "corrective (adj.)",
+        "correctively (adv.)",
+        "correctly (adv.)",
+        "correctness (n.)",
+        "correctable (adj.)",
+        "corrector (n.)",
+        "incorrect (adj.)",
+        "incorrectly (adv.)",
+        "incorrectness (n.)",
+        "uncorrected (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…each other in the mountain and how the later construction of a lateral link between both corridors corrected the initial error."
+    },
+    {
+      "word": "correctly",
+      "ipa": "/kəˈrektli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "một cách chính xác, đúng đắn",
+      "word_family": [
+        "correct (adj.)",
+        "correct (v.)",
+        "correction (n.)",
+        "corrective (adj.)",
+        "correctively (adv.)",
+        "correctness (n.)",
+        "correctable (adj.)",
+        "corrector (n.)",
+        "incorrect (adj.)",
+        "incorrectly (adv.)",
+        "incorrectness (n.)",
+        "uncorrected (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This method required greater planning and advanced knowledge of surveying, mathematics and geometry as both ends of a tunnel had to meet correctly at the center of the mountain."
+    },
+    {
+      "word": "decade",
+      "ipa": "/ˈdekeɪd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Environment & Nature",
+        "Science & Space",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thập kỷ (10 năm)",
+      "word_family": [
+        "decadal (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Progress through hard rock could be very slow, and it was not uncommon for tunnels to take years, if not decades, to be built."
+    },
+    {
+      "word": "depend",
+      "ipa": "/dɪˈpend/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Work & Career",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "phụ thuộc vào",
+      "word_family": [
+        "dependable (adj.)",
+        "dependably (adv.)",
+        "dependability (n.)",
+        "dependence (n.)",
+        "dependency (n.)",
+        "dependent (adj.)",
+        "dependent (n.)",
+        "dependant (n.)",
+        "independence (n.)",
+        "independent (adj.)",
+        "independent (n.)",
+        "independently (adv.)",
+        "interdependence (n.)",
+        "interdependent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The length of time it took to construct a tunnel depended on the method being used and the type of rock being excavated."
+    },
+    {
+      "word": "describe",
+      "ipa": "/dɪˈskraɪb/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "mô tả, diễn tả",
+      "word_family": [
+        "description (n.)",
+        "descriptive (adj.)",
+        "descriptively (adv.)",
+        "describable (adj.)",
+        "indescribable (adj.)",
+        "indescribably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…428-meter tunnel, built by the Romans as part of the Saldae aqueduct system in modern-day Algeria, describes how the two teams of builders missed each other in the mountain and how the later construction of a lateral link between both corridors corr…"
+    },
+    {
+      "word": "determined",
+      "ipa": "/dɪˈtɜː.mɪnd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "quyết tâm",
+      "word_family": [
+        "determine (v.)",
+        "determination (n.)",
+        "determinedly (adv.)",
+        "determining (adj.)",
+        "determinant (n.)",
+        "undetermined (adj.)",
+        "predetermined (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "When the sole purpose of a tunnel was mineral extraction, construction required less planning, as the tunnel route was determined by the mineral vein."
+    },
+    {
+      "word": "direction",
+      "ipa": "/dəˈrekʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "định hướng, phương hướng",
+      "word_family": [
+        "direct (adj.)",
+        "direct (adv.)",
+        "direct (v.)",
+        "directed (adj.)",
+        "directional (adj.)",
+        "directionless (adj.)",
+        "directive (n.)",
+        "directive (adj.)",
+        "directly (adv.)",
+        "directness (n.)",
+        "director (n.)",
+        "directorate (n.)",
+        "directorial (adj.)",
+        "directorship (n.)",
+        "directory (n.)",
+        "indirect (adj.)",
+        "indirectly (adv.)",
+        "misdirect (v.)",
+        "misdirection (n.)",
+        "redirect (v.)",
+        "redirection (n.)",
+        "bidirectional (adj.)",
+        "unidirectional (adj.)",
+        "omnidirectional (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Adjustments to the direction of the tunnel also had to be made whenever builders encountered geological problems or when it deviated from its set path."
+    },
+    {
+      "word": "employed",
+      "ipa": "/ɪmˈplɔɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career"
+      ],
+      "meaning_vi": "có việc làm, đang đi làm",
+      "word_family": [
+        "employ (v.)",
+        "employ (n.)",
+        "employee (n.)",
+        "employer (n.)",
+        "employment (n.)",
+        "employable (adj.)",
+        "employability (n.)",
+        "unemployable (adj.)",
+        "unemployed (adj.)",
+        "unemployment (n.)"
+      ],
+      "found_in": "both",
+      "context": "When the rock was hard, the Romans employed a technique called fire quenching which consisted of heating the rock with fire, and then suddenly cooling it with cold water so that it would crack."
+    },
+    {
+      "word": "entrance",
+      "ipa": "/ˈentrəns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "lối vào, cửa vào",
+      "word_family": [
+        "enter (v.)",
+        "entrant (n.)",
+        "entry (n.)",
+        "re-enter (v.)",
+        "re-entry (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…floodwater threatening the harbor of the ancient city of Seleuceia Pieria, had inscriptions on the entrance, still visible today, that also indicate that the tunnel was started in 69 CE and was completed in 81 CE."
+    },
+    {
+      "word": "error",
+      "ipa": "/ˈer.ər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Technology & Innovation",
+        "Science & Space",
+        "Transport & Infrastructure",
+        "Work & Career"
+      ],
+      "meaning_vi": "lỗi sai",
+      "word_family": [
+        "err (v.)",
+        "erroneous (adj.)",
+        "erroneously (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…ntain and how the later construction of a lateral link between both corridors corrected the initial error."
+    },
+    {
+      "word": "heating",
+      "ipa": "/ˈhiːtɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "hệ thống sưởi, việc sưởi ấm",
+      "word_family": [
+        "heat (n.)",
+        "heat (v.)",
+        "heated (adj.)",
+        "heatedly (adv.)",
+        "heater (n.)",
+        "unheated (adj.)",
+        "overheat (v.)",
+        "reheat (v.)",
+        "preheat (v.)"
+      ],
+      "found_in": "passage",
+      "context": "When the rock was hard, the Romans employed a technique called fire quenching which consisted of heating the rock with fire, and then suddenly cooling it with cold water so that it would crack."
+    },
+    {
+      "word": "indicate",
+      "ipa": "/ˈɪndɪkeɪt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Science & Space",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chỉ ra, biểu thị",
+      "word_family": [
+        "indication (n.)",
+        "indicative (adj.)",
+        "indicatively (adv.)",
+        "indicator (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…ancient city of Seleuceia Pieria, had inscriptions on the entrance, still visible today, that also indicate that the tunnel was started in 69 CE and was completed in 81 CE."
+    },
+    {
+      "word": "influence",
+      "ipa": "/ˈɪnfluəns/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Work & Career",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "ảnh hưởng, tác động đến",
+      "word_family": [
+        "influence (n.)",
+        "influencer (n.)",
+        "influential (adj.)",
+        "influentially (adv.)",
+        "influenced (adj.)",
+        "uninfluenced (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The type of rock could also influence construction times."
+    },
+    {
+      "word": "introduce",
+      "ipa": "/ˌɪntrəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Business & Economy",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Law, Crime & Governance",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du nhập, đưa vào",
+      "word_family": [
+        "introduction (n.)",
+        "introductory (adj.)",
+        "reintroduce (v.)",
+        "reintroduction (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In the early first millennium BCE, they introduced the qanat method of tunnel construction, which consisted of placing posts over a hill in a straight line, to ensure that the tunnel kept to its route, and then digging vertical shafts down into the ground at regular intervals."
+    },
+    {
+      "word": "knowledge",
+      "ipa": "/ˈnɒlɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space"
+      ],
+      "meaning_vi": "kiến thức, sự hiểu biết",
+      "word_family": [
+        "know (v.)",
+        "knowing (adj.)",
+        "knowingly (adv.)",
+        "unknowing (adj.)",
+        "unknowingly (adv.)",
+        "known (adj.)",
+        "unknown (adj.)",
+        "knowledgeable (adj.)",
+        "knowledgeably (adv.)",
+        "unknowledgeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They later passed on their knowledge to the Romans, who also used the qanat method to construct water-supply tunnels for agriculture."
+    },
+    {
+      "word": "length",
+      "ipa": "/leŋθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Media & Communication",
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chiều dài, độ dài",
+      "word_family": [
+        "lengthen (v.)",
+        "lengthy (adj.)",
+        "lengthily (adv.)",
+        "lengthiness (n.)",
+        "lengthways (adv.)",
+        "lengthwise (adv.)",
+        "lengthwise (adj.)",
+        "long (adj.)",
+        "long (adv.)",
+        "longish (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The length of time it took to construct a tunnel depended on the method being used and the type of rock being excavated."
+    },
+    {
+      "word": "link",
+      "ipa": "/lɪŋk/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Technology & Innovation",
+        "Science & Space",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Media & Communication",
+        "History & Archaeology",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "liên kết, gắn liền",
+      "word_family": [
+        "link (n.)",
+        "linkage (n.)",
+        "linked (adj.)",
+        "unlinked (adj.)",
+        "unlink (v.)",
+        "interlink (v.)",
+        "interlinked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…two teams of builders missed each other in the mountain and how the later construction of a lateral link between both corridors corrected the initial error."
+    },
+    {
+      "word": "mathematics",
+      "ipa": "/ˌmæθˈmæt.ɪks/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "toán học",
+      "word_family": [
+        "mathematical (adj.)",
+        "mathematically (adv.)",
+        "mathematician (n.)"
+      ],
+      "found_in": "passage",
+      "context": "This method required greater planning and advanced knowledge of surveying, mathematics and geometry as both ends of a tunnel had to meet correctly at the center of the mountain."
+    },
+    {
+      "word": "method",
+      "ipa": "/ˈmeθəd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Science & Space",
+        "Education & Learning",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương pháp, cách thức",
+      "word_family": [
+        "methodical (adj.)",
+        "methodically (adv.)",
+        "unmethodical (adj.)",
+        "methodology (n.)",
+        "methodological (adj.)",
+        "methodologically (adv.)",
+        "methodologist (n.)"
+      ],
+      "found_in": "both",
+      "context": "In the early first millennium BCE, they introduced the qanat method of tunnel construction, which consisted of placing posts over a hill in a straight line, to ensure that the tunnel kept to its route, and then digging vertical shafts down into the ground at regular intervals."
+    },
+    {
+      "word": "mine",
+      "ipa": "/maɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "mỏ (khoáng sản); khai thác mỏ",
+      "word_family": [
+        "mine (v.)",
+        "miner (n.)",
+        "mining (n.)",
+        "mineral (n.)",
+        "mineral (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Traces of such tunnels used to mine gold can still be found at the Dolaucothi mines in Wales."
+    },
+    {
+      "word": "necessary",
+      "ipa": "/ˈnesəsəri/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Law, Crime & Governance",
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cần thiết, bắt buộc",
+      "word_family": [
+        "necessarily (adv.)",
+        "necessitate (v.)",
+        "necessity (n.)",
+        "unnecessary (adj.)",
+        "unnecessarily (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "They constantly checked the tunnel's advancing direction, for example, by looking back at the light that penetrated through the tunnel mouth, and made corrections whenever necessary."
+    },
+    {
+      "word": "path",
+      "ipa": "/pɑːθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "lối đi, đường mòn",
+      "word_family": [
+        "pathless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Adjustments to the direction of the tunnel also had to be made whenever builders encountered geological problems or when it deviated from its set path."
+    },
+    {
+      "word": "planned",
+      "ipa": "/plænd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "được quy hoạch, có kế hoạch",
+      "word_family": [
+        "plan (n.)",
+        "plan (v.)",
+        "planner (n.)",
+        "planning (n.)",
+        "unplanned (adj.)",
+        "replan (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Roman tunnel projects were carefully planned and carried out."
+    },
+    {
+      "word": "practical",
+      "ipa": "/ˈpræk.tɪ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Education & Learning",
+        "Work & Career",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "History & Archaeology",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "thiết thực, thực tế",
+      "word_family": [
+        "impractical (adj.)",
+        "impracticality (n.)",
+        "impractically (adv.)",
+        "practicality (n.)",
+        "practically (adv.)",
+        "practice (n.)",
+        "practice (v.)",
+        "practise (v.)",
+        "practised (adj.)",
+        "practiced (adj.)",
+        "practising (adj.)",
+        "practicing (adj.)",
+        "practitioner (n.)",
+        "practicable (adj.)",
+        "impracticable (adj.)",
+        "practicability (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It was used to cut through high mountains when the qanat method was not a practical alternative."
+    },
+    {
+      "word": "project",
+      "ipa": "/ˈprɒdʒ.ekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dự án",
+      "word_family": [
+        "project (v.)",
+        "projected (adj.)",
+        "projection (n.)",
+        "projector (n.)",
+        "projectile (n.)",
+        "projectile (adj.)",
+        "projectionist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Roman tunnel projects were carefully planned and carried out."
+    },
+    {
+      "word": "purpose",
+      "ipa": "/ˈpɜːpəs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Work & Career",
+        "Science & Space",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "mục đích",
+      "word_family": [
+        "purpose (v.)",
+        "purposeful (adj.)",
+        "purposefully (adv.)",
+        "purposefulness (n.)",
+        "purposeless (adj.)",
+        "purposelessly (adv.)",
+        "purposelessness (n.)",
+        "purposely (adv.)",
+        "purposive (adj.)",
+        "purposively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "When the sole purpose of a tunnel was mineral extraction, construction required less planning, as the tunnel route was determined by the mineral vein."
+    },
+    {
+      "word": "regular",
+      "ipa": "/ˈreɡ.jə.lər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Health & Medicine",
+        "Business & Economy",
+        "Transport & Infrastructure",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đều đặn, định kỳ",
+      "word_family": [
+        "regular (n.)",
+        "regularly (adv.)",
+        "regularity (n.)",
+        "regularise (v.)",
+        "regularisation (n.)",
+        "irregular (adj.)",
+        "irregularly (adv.)",
+        "irregularity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In the early first millennium BCE, they introduced the qanat method of tunnel construction, which consisted of placing posts over a hill in a straight line, to ensure that the tunnel kept to its route, and then digging vertical shafts down into the ground at regular intervals."
+    },
+    {
+      "word": "remove",
+      "ipa": "/rɪˈmuːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Environment & Nature",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đào thải, loại bỏ",
+      "word_family": [
+        "remove (n.)",
+        "removal (n.)",
+        "removable (adj.)",
+        "irremovable (adj.)",
+        "remover (n.)",
+        "removed (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Underground, workers removed the earth from between the ends of the shafts, creating a tunnel."
+    },
+    {
+      "word": "require",
+      "ipa": "/rɪˈkwaɪə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Urbanization & Architecture",
+        "Health & Medicine",
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Technology & Innovation",
+        "Science & Space",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đòi hỏi, cần đến",
+      "word_family": [
+        "requirement (n.)",
+        "required (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This method required greater planning and advanced knowledge of surveying, mathematics and geometry as both ends of a tunnel had to meet correctly at the center of the mountain."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Large deviations could happen, and they could result in one end of the tunnel not being usable."
+    },
+    {
+      "word": "route",
+      "ipa": "/ruːt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "History & Archaeology",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tuyến đường, lộ trình",
+      "word_family": [
+        "route (v.)",
+        "reroute (v.)",
+        "router (n.)",
+        "routing (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In the early first millennium BCE, they introduced the qanat method of tunnel construction, which consisted of placing posts over a hill in a straight line, to ensure that the tunnel kept to its route, and then digging vertical shafts down into the ground at regular intervals."
+    },
+    {
+      "word": "soil",
+      "ipa": "/sɔɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đất trồng",
+      "word_family": [
+        "soil (v.)",
+        "soiled (adj.)",
+        "unsoiled (adj.)",
+        "soilless (adj.)",
+        "subsoil (n.)",
+        "topsoil (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The excavated soil was taken up to the surface using the shafts, which also provided ventilation during the work."
+    },
+    {
+      "word": "solid",
+      "ipa": "/ˈsɒl.ɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Science & Space",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "rắn chắc, vững chắc",
+      "word_family": [
+        "solid (n.)",
+        "solidly (adv.)",
+        "solidity (n.)",
+        "solidness (n.)",
+        "solidify (v.)",
+        "solidification (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Construction marks left on a Roman tunnel in Bologna show that the rate of advance through solid rock was 30 centimeters per day."
+    },
+    {
+      "word": "suddenly",
+      "ipa": "/ˈsʌdənli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đột ngột, bất ngờ",
+      "word_family": [
+        "sudden (adj.)",
+        "sudden (n.)",
+        "suddenness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When the rock was hard, the Romans employed a technique called fire quenching which consisted of heating the rock with fire, and then suddenly cooling it with cold water so that it would crack."
+    },
+    {
+      "word": "system",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hệ thống",
+      "word_family": [
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
+      ],
+      "found_in": "both",
+      "context": "…ption written on the side of a 428-meter tunnel, built by the Romans as part of the Saldae aqueduct system in modern-day Algeria, describes how the two teams of builders missed each other in the mountain and how the later construction of a lateral li…"
+    },
+    {
+      "word": "technique",
+      "ipa": "/tekˈniːk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Science & Space",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Health & Medicine",
+        "History & Archaeology",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "kỹ thuật, phương pháp",
+      "word_family": [
+        "technical (adj.)",
+        "technicality (n.)",
+        "technically (adv.)",
+        "technician (n.)",
+        "nontechnical (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The Romans, who once controlled areas of Europe, North Africa and Asia Minor, adopted the construction techniques of other civilizations to build tunnels in their territories"
+    },
+    {
+      "word": "tunnel",
+      "ipa": "/ˈtʌn.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đường hầm",
+      "word_family": [
+        "tunnel (v.)",
+        "tunnelling (n.)",
+        "tunneling (n.)",
+        "tunneller (n.)",
+        "tunneler (n.)"
+      ],
+      "found_in": "both",
+      "context": "The Romans, who once controlled areas of Europe, North Africa and Asia Minor, adopted the construction techniques of other civilizations to build tunnels in their territories"
+    },
+    {
+      "word": "underground",
+      "ipa": "/ˌʌn.dəˈɡraʊnd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "ngầm, dưới lòng đất",
+      "word_family": [
+        "underground (n.)",
+        "underground (adv.)",
+        "ground (n./v.)",
+        "grounded (adj.)",
+        "grounding (n.)",
+        "groundless (adj.)",
+        "overground (adj.)",
+        "overground (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Miners would locate a mineral vein and then pursue it with shafts and tunnels underground."
+    },
+    {
+      "word": "whenever",
+      "ipa": "/wenˈevər/",
+      "pos": "conj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bất cứ khi nào",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Adjustments to the direction of the tunnel also had to be made whenever builders encountered geological problems or when it deviated from its set path."
+    },
+    {
+      "word": "wooden",
+      "ipa": "/ˈwʊd.ən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "bằng gỗ",
+      "word_family": [
+        "wood (n.)",
+        "wooded (adj.)",
+        "woodenly (adv.)",
+        "woodenness (n.)",
+        "woodland (n.)",
+        "woody (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The shafts were equipped with handholds and footholds to help those climbing in and out of them and were covered with a wooden or stone lid."
+    },
+    {
+      "word": "construct",
+      "ipa": "/kənˈstrʌkt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "xây dựng, thi công",
+      "word_family": [
+        "construct (n.)",
+        "construction (n.)",
+        "constructive (adj.)",
+        "constructively (adv.)",
+        "constructiveness (n.)",
+        "unconstructive (adj.)",
+        "constructor (n.)",
+        "constructivism (n.)",
+        "constructivist (adj.)",
+        "constructivist (n.)",
+        "reconstruct (v.)",
+        "reconstruction (n.)",
+        "reconstructive (adj.)",
+        "deconstruct (v.)",
+        "deconstruction (n.)"
+      ],
+      "found_in": "both",
+      "context": "They later passed on their knowledge to the Romans, who also used the qanat method to construct water-supply tunnels for agriculture."
+    },
+    {
+      "word": "construction",
+      "ipa": "/kənˈstrʌkʃn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "History & Archaeology",
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Education & Learning"
+      ],
+      "meaning_vi": "việc xây dựng, ngành xây dựng",
+      "word_family": [
+        "construct (v.)",
+        "construct (n.)",
+        "constructive (adj.)",
+        "constructively (adv.)",
+        "constructiveness (n.)",
+        "unconstructive (adj.)",
+        "constructor (n.)",
+        "constructivism (n.)",
+        "constructivist (adj.)",
+        "constructivist (n.)",
+        "reconstruct (v.)",
+        "reconstruction (n.)",
+        "reconstructive (adj.)",
+        "deconstruct (v.)",
+        "deconstruction (n.)"
+      ],
+      "found_in": "both",
+      "context": "The Romans, who once controlled areas of Europe, North Africa and Asia Minor, adopted the construction techniques of other civilizations to build tunnels in their territories"
+    },
+    {
+      "word": "controlled",
+      "ipa": "/kənˈtrəʊld/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning"
+      ],
+      "meaning_vi": "có kiểm soát",
+      "word_family": [
+        "control (n.)",
+        "control (v.)",
+        "uncontrolled (adj.)",
+        "controllable (adj.)",
+        "uncontrollable (adj.)",
+        "uncontrollably (adv.)",
+        "controlling (adj.)",
+        "controller (n.)",
+        "self-control (n.)",
+        "self-controlled (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The Romans, who once controlled areas of Europe, North Africa and Asia Minor, adopted the construction techniques of other civilizations to build tunnels in their territories"
+    },
+    {
+      "word": "cooling",
+      "ipa": "/ˈkuː.lɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "sự làm mát, sự hạ nhiệt",
+      "word_family": [
+        "cool (v.)",
+        "cool (adj.)",
+        "cool (n.)",
+        "cooling (adj.)",
+        "coolant (n.)",
+        "cooler (n.)",
+        "coolness (n.)",
+        "coolly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "When the rock was hard, the Romans employed a technique called fire quenching which consisted of heating the rock with fire, and then suddenly cooling it with cold water so that it would crack."
+    },
+    {
+      "word": "correction",
+      "ipa": "/kəˈrekʃn/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "sự sửa chữa, hiệu chỉnh",
+      "word_family": [
+        "correct (adj.)",
+        "correct (v.)",
+        "corrective (adj.)",
+        "correctively (adv.)",
+        "correctly (adv.)",
+        "correctness (n.)",
+        "correctable (adj.)",
+        "corrector (n.)",
+        "incorrect (adj.)",
+        "incorrectly (adv.)",
+        "incorrectness (n.)",
+        "uncorrected (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They constantly checked the tunnel's advancing direction, for example, by looking back at the light that penetrated through the tunnel mouth, and made corrections whenever necessary."
+    },
+    {
+      "word": "floodwater",
+      "ipa": "/ˈflʌdwɔːtə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "nước lũ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "For example, the 1.4-kilometer Çevlik tunnel in Turkey, built to divert the floodwater threatening the harbor of the ancient city of Seleuceia Pieria, had inscriptions on the entrance, still visible today, that also indicate t…"
+    },
+    {
+      "word": "hillside",
+      "ipa": "/ˈhɪlsaɪd/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sườn đồi",
+      "word_family": [
+        "hill (n.)",
+        "hilltop (n.)",
+        "hilly (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Once the tunnel was completed, it allowed water to flow from the top of a hillside down towards a canal, which supplied water for human use."
+    },
+    {
+      "word": "meter",
+      "ipa": "/ˈmiːtə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "máy đo, đồng hồ đo",
+      "word_family": [
+        "meter (v.)",
+        "metered (adj.)",
+        "metric (adj.)",
+        "metrical (adj.)",
+        "metrically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Roman qanat tunnels were constructed with vertical shafts dug at intervals of between 30 and 60 meters."
+    },
+    {
+      "word": "modern-day",
+      "ipa": "/ˌmɒdn ˈdeɪ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thời hiện đại, ngày nay",
+      "word_family": [
+        "modern (adj.)",
+        "modernity (n.)",
+        "day (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…ten on the side of a 428-meter tunnel, built by the Romans as part of the Saldae aqueduct system in modern-day Algeria, describes how the two teams of builders missed each other in the mountain and how the later construction of a lateral link between…"
+    },
+    {
+      "word": "present-day",
+      "ipa": "/ˌpreznt ˈdeɪ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "ngày nay, hiện nay",
+      "word_family": [
+        "present day (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The Persians, who lived in present-day Iran, were one of the first civilizations to build tunnels that provided a reliable supply of water to human settlements in dry areas."
+    },
+    {
+      "word": "usable",
+      "ipa": "/ˈjuː.zə.bəl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Business & Economy",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "có thể sử dụng được",
+      "word_family": [
+        "use (v.)",
+        "use (n.)",
+        "used (adj.)",
+        "unused (adj.)",
+        "unusable (adj.)",
+        "usability (n.)",
+        "usage (n.)",
+        "user (n.)",
+        "useful (adj.)",
+        "usefully (adv.)",
+        "usefulness (n.)",
+        "useless (adj.)",
+        "uselessly (adv.)",
+        "uselessness (n.)",
+        "reuse (v.)",
+        "reusable (adj.)",
+        "misuse (v.)",
+        "misuse (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Large deviations could happen, and they could result in one end of the tunnel not being usable."
+    },
+    {
+      "word": "visible",
+      "ipa": "/ˈvɪzəbl/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Environment & Nature",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Law, Crime & Governance",
+        "Science & Space",
+        "History & Archaeology",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "có thể thấy rõ, hiển hiện",
+      "word_family": [
+        "visibility (n.)",
+        "visibly (adv.)",
+        "invisible (adj.)",
+        "invisibly (adv.)",
+        "invisibility (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…atening the harbor of the ancient city of Seleuceia Pieria, had inscriptions on the entrance, still visible today, that also indicate that the tunnel was started in 69 CE and was completed in 81 CE."
+    },
+    {
+      "word": "calculated",
+      "ipa": "/ˈkælkjuleɪtɪd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy"
+      ],
+      "meaning_vi": "được tính toán kỹ lưỡng",
+      "word_family": [
+        "calculate (v.)",
+        "calculation (n.)",
+        "calculator (n.)",
+        "calculable (adj.)",
+        "incalculable (adj.)",
+        "incalculably (adv.)",
+        "calculatedly (adv.)",
+        "uncalculated (adj.)",
+        "calculating (adj.)",
+        "calculatingly (adv.)",
+        "miscalculate (v.)",
+        "miscalculation (n.)",
+        "recalculate (v.)",
+        "recalculation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In contrast, the rate of advance of the Claudius tunnel can be calculated at 1.4 meters per day."
     }
   ],
   "paraphrases": [
@@ -1387,5 +3048,6 @@
         "Transport & Infrastructure"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Label the diagrams below.</p><p>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.</p><p>Write your answers in boxes 1-6 on your answer sheet.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam16-t4-r1-qimg-1.jpg\"></div><div><div><strong><span><span>The</span><span> </span><span>Persian</span><span> </span><span>Qanat</span><span> </span><span>Method</span></span></strong><ul><li><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>to</span><span> </span><span>direct</span><span> </span><span>the</span><span> </span><span>tunnelling</span></span></li><li><span><span>water</span><span> </span><span>runs</span><span> </span><span>into</span><span> </span><span>a</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>used</span><span> </span><span>by</span><span> </span><span>local</span><span> </span><span>people</span></span></li><li><span><span>vertical</span><span> </span><span>shafts</span><span> </span><span>to</span><span> </span><span>remove</span><span> </span><span>earth</span><span> </span><span>and</span><span> </span><span>for</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></div><div><strong><span><span>Cross-section</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>Roman</span><span> </span><span>Qanat</span><span> </span><span>Shaft</span></span></strong><ul><li><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>made</span><span> </span><span>of</span><span> </span><span>wood</span><span> </span><span>or</span><span> </span><span>stone</span></span></li><li><span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>attached</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>plumb</span><span> </span><span>line</span></span></li><li><span><span>handholds</span><span> </span><span>and</span><span> </span><span>footholds</span><span> </span><span>used</span><span> </span><span>for</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Do the following statements agree with the information given in Reading Passage 1?</p><p>In boxes 7-10 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>TRUE</strong></em></td><td><em>if the statement agrees with the information</em></td></tr><tr><td><em><strong>FALSE</strong></em></td><td><em>if the statement contradicts the information</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if there is no information on this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>7</span></span><span><span>The</span><span> </span><span>counter-excavation</span><span> </span><span>method</span><span> </span><span>completely</span><span> </span><span>replaced</span><span> </span><span>the</span><span> </span><span>qanat</span><span> </span><span>method</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>6th</span><span> </span><span>century</span><span> </span><span>BCE</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>8</span></span><span><span>Only</span><span> </span><span>experienced</span><span> </span><span>builders</span><span> </span><span>were</span><span> </span><span>employed</span><span> </span><span>to</span><span> </span><span>construct</span><span> </span><span>a</span><span> </span><span>tunnel</span><span> </span><span>using</span><span> </span><span>the</span><span> </span><span>counter-excavation</span><span> </span><span>method</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>9</span></span><span><span>The</span><span> </span><span>information</span><span> </span><span>about</span><span> </span><span>a</span><span> </span><span>problem</span><span> </span><span>that</span><span> </span><span>occurred</span><span> </span><span>during</span><span> </span><span>the</span><span> </span><span>construction</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Saldae</span><span> </span><span>aqueduct</span><span> </span><span>system</span><span> </span><span>was</span><span> </span><span>found</span><span> </span><span>in</span><span> </span><span>an</span><span> </span><span>ancient</span><span> </span><span>book</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>10</span></span><span><span>The</span><span> </span><span>mistake</span><span> </span><span>made</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>builders</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Saldae</span><span> </span><span>aqueduct</span><span> </span><span>system</span><span> </span><span>was</span><span> </span><span>that</span><span> </span><span>the</span><span> </span><span>two</span><span> </span><span>parts</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>tunnel</span><span> </span><span>failed</span><span> </span><span>to</span><span> </span><span>meet</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 11-13</strong></div><div><div><p>Answer the questions below.</p><p>Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.</p><p>Write your answers in boxes 11-13 on your answer sheet.</p></div><div><div><div><div><span><span>What</span><span> </span><span>type</span><span> </span><span>of</span><span> </span><span>mineral</span><span> </span><span>were</span><span> </span><span>the</span><span> </span><span>Dolaucothi</span><span> </span><span>mines</span><span> </span><span>in</span><span> </span><span>Wales</span><span> </span><span>built</span><span> </span><span>to</span><span> </span><span>extract</span><span>?</span></span></div><div><span><span><span><span>11</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q11\"></span></span></div></div><div><div><span><span>In</span><span> </span><span>addition</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>patron</span><span>, </span><span>whose</span><span> </span><span>name</span><span> </span><span>might</span><span> </span><span>be</span><span> </span><span>carved</span><span> </span><span>onto</span><span> </span><span>a</span><span> </span><span>tunnel</span><span>?</span></span></div><div><span><span><span><span>12</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q12\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>part</span><span> </span><span>of</span><span> </span><span>Seleuceia</span><span> </span><span>Pieria</span><span> </span><span>was</span><span> </span><span>the</span><span> </span><span>Çevlik</span><span> </span><span>tunnel</span><span> </span><span>built</span><span> </span><span>to</span><span> </span><span>protect</span><span>?</span></span></div><div><span><span><span><span>13</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q13\"></span></span></div></div></div></div></div></div>"
 }

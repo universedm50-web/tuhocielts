@@ -902,7 +902,7 @@
       "word": "indicate",
       "ipa": "/ˈɪndɪkeɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -1030,7 +1030,7 @@
       "word": "replenish",
       "ipa": "/rɪˈplenɪʃ/",
       "pos": "v",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1434,7 +1434,7 @@
       "word": "industrial",
       "ipa": "/ɪnˈdʌstriəl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Environment & Nature"
@@ -1560,7 +1560,7 @@
       "word": "mercury",
       "ipa": "/ˈmɜːkjəri/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -1957,7 +1957,7 @@
       "word": "impact",
       "ipa": "/ˈɪmpækt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Society & Demographics"
@@ -2058,7 +2058,7 @@
       "word": "waterway",
       "ipa": "/ˈwɔːtəweɪ/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Transport & Infrastructure",
         "Environment & Nature"
@@ -2102,7 +2102,7 @@
       "word": "alternative",
       "ipa": "/ɔːlˈtɜːnətɪv/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Environment & Nature"
@@ -2147,7 +2147,7 @@
       "word": "desalination",
       "ipa": "/ˌdiːsælɪˈneɪʃn/",
       "pos": "n",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Technology & Innovation",
         "Environment & Nature"
@@ -2394,7 +2394,7 @@
       "word": "fertility",
       "ipa": "/fəˈtɪləti/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Agriculture & Food",
         "Environment & Nature"
@@ -2485,6 +2485,1073 @@
       ],
       "found_in": "question",
       "context": "contained in the silt deposited in the Nile delta."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "So very little of it actually reaches the coastline to replace what is being washed away by the Mediterranean currents."
+    },
+    {
+      "word": "affect",
+      "ipa": "/əˈfekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "ảnh hưởng đến, tác động đến",
+      "word_family": [
+        "affect (n.)",
+        "affected (adj.)",
+        "unaffected (adj.)",
+        "affectedly (adv.)",
+        "affecting (adj.)",
+        "affectingly (adv.)",
+        "affection (n.)",
+        "affectionate (adj.)",
+        "affectionately (adv.)",
+        "affective (adj.)",
+        "affectively (adv.)",
+        "disaffected (adj.)",
+        "disaffection (n.)"
+      ],
+      "found_in": "passage",
+      "context": "These poisons can easily enter the food chain, affecting the productivity of fishing and farming."
+    },
+    {
+      "word": "amount",
+      "ipa": "/əˈmaʊnt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "số lượng, khoản (tiền)",
+      "word_family": [
+        "amount (v.)"
+      ],
+      "found_in": "both",
+      "context": "He says, however, that in the long term an alternative process such as desalination may have to be used to increase the amount of water available."
+    },
+    {
+      "word": "appear",
+      "ipa": "/əˈpɪər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dường như, có vẻ",
+      "word_family": [
+        "appearance (n.)",
+        "disappear (v.)",
+        "disappearance (n.)",
+        "reappear (v.)",
+        "reappearance (n.)",
+        "apparent (adj.)",
+        "apparently (adv.)"
+      ],
+      "found_in": "both",
+      "context": "It appears that the sediment-free water emerging from the Aswan dams picks up silt and sand as it erodes the river bed and banks on the 800-kilometre trip to Cairo."
+    },
+    {
+      "word": "attention",
+      "ipa": "/əˈtenʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "sự chú ý",
+      "word_family": [
+        "attend (v.)",
+        "attendance (n.)",
+        "attendant (n.)",
+        "attendee (n.)",
+        "attentive (adj.)",
+        "attentively (adv.)",
+        "attentiveness (n.)",
+        "inattention (n.)",
+        "inattentive (adj.)",
+        "inattentively (adv.)",
+        "inattentiveness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "According to Siegel, international environmental organisations are beginning to pay closer attention to the region, partly because of the problems of erosion and pollution of the Nile delta, but principally because they fear the impact this…"
+    },
+    {
+      "word": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Agriculture & Food",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "có sẵn, sẵn sàng để sử dụng",
+      "word_family": [
+        "avail (v.)",
+        "avail (n.)",
+        "availability (n.)",
+        "unavailable (adj.)",
+        "unavailability (n.)"
+      ],
+      "found_in": "both",
+      "context": "He says, however, that in the long term an alternative process such as desalination may have to be used to increase the amount of water available."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But when the Aswan dams were constructed in the 20th century to provide electricity and irrigation, and to protect the huge population centre of Cairo and its surrounding areas from annual flooding and d…"
+    },
+    {
+      "word": "chain",
+      "ipa": "/tʃeɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Law, Crime & Governance",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chuỗi (khách sạn, cửa hàng)",
+      "word_family": [
+        "chain (v.)",
+        "unchain (v.)",
+        "unchained (adj.)",
+        "enchain (v.)"
+      ],
+      "found_in": "passage",
+      "context": "These poisons can easily enter the food chain, affecting the productivity of fishing and farming."
+    },
+    {
+      "word": "development",
+      "ipa": "/dɪˈveləpmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "khu dự án xây dựng, sự phát triển",
+      "word_family": [
+        "develop (v.)",
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdevelopment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"In Manzalah Lagoon, for example, the increase in mercury, lead, copper and zinc coincided with the building of the High Dam at Aswan, the availability of cheap electricity, and the development of major power-based industries,\" he says."
+    },
+    {
+      "word": "effect",
+      "ipa": "/ɪˈfekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Work & Career"
+      ],
+      "meaning_vi": "hiệu ứng, tác động, ấn tượng",
+      "word_family": [
+        "effect (v.)",
+        "effective (adj.)",
+        "ineffective (adj.)",
+        "effectively (adv.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Another problem is that agricultural wastes include fertilizers which stimulate increases in plant growth in the lagoons and upset the ecology of the area, with serious effects on the fishing industry."
+    },
+    {
+      "word": "electricity",
+      "ipa": "/ɪˌlekˈtrɪs.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "điện năng",
+      "word_family": [
+        "electric (adj.)",
+        "electric (n.)",
+        "electrical (adj.)",
+        "electrically (adv.)",
+        "electrician (n.)",
+        "electrics (n.)",
+        "electrify (v.)",
+        "electrification (n.)",
+        "electrifying (adj.)",
+        "electrified (adj.)",
+        "electron (n.)",
+        "electronic (adj.)",
+        "electronically (adv.)",
+        "electronics (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But when the Aswan dams were constructed in the 20th century to provide electricity and irrigation, and to protect the huge population centre of Cairo and its surrounding areas from annual flooding and drought, most of the…"
+    },
+    {
+      "word": "enter",
+      "ipa": "/ˈen.tər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đi vào, bước vào",
+      "word_family": [
+        "entrance (n.)",
+        "entrant (n.)",
+        "entry (n.)",
+        "re-enter (v.)",
+        "re-entry (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…anley of the Smithsonian Institute noticed that water samples taken in Cairo, just before the river enters the delta, indicated that the river sometimes carries more than 850 grams of sediment per cubic metre of water - almost half of what it carried…"
+    },
+    {
+      "word": "fear",
+      "ipa": "/fɪə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Media & Communication"
+      ],
+      "meaning_vi": "nỗi sợ hãi, lo ngại",
+      "word_family": [
+        "fear (v.)",
+        "fearful (adj.)",
+        "fearfully (adv.)",
+        "fearfulness (n.)",
+        "fearless (adj.)",
+        "fearlessly (adv.)",
+        "fearlessness (n.)",
+        "fearsome (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ly because of the problems of erosion and pollution of the Nile delta, but principally because they fear the impact this situation could have on the whole Mediterranean coastal ecosystem."
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lĩnh vực, ngành",
+      "word_family": [
+        "field (v.)",
+        "fielder (n.)",
+        "fieldwork (n.)",
+        "fieldworker (n.)",
+        "infield (n.)",
+        "outfield (n.)",
+        "outfielder (n.)",
+        "midfield (n.)",
+        "midfielder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The sediment sinks to the bottom of the canals and then is added to fields by farmers or pumped with the water into the four large freshwater lagoons that are located near the outer edges of the delta."
+    },
+    {
+      "word": "growth",
+      "ipa": "/ɡrəʊθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Business & Economy",
+        "Science & Space",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure",
+        "Education & Learning"
+      ],
+      "meaning_vi": "sự sinh trưởng, sự phát triển",
+      "word_family": [
+        "grow (v.)",
+        "grower (n.)",
+        "growing (adj.)",
+        "grown (adj.)",
+        "outgrow (v.)",
+        "overgrow (v.)",
+        "overgrown (adj.)",
+        "overgrowth (n.)",
+        "regrow (v.)",
+        "regrowth (n.)",
+        "undergrowth (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Another problem is that agricultural wastes include fertilizers which stimulate increases in plant growth in the lagoons and upset the ecology of the area, with serious effects on the fishing industry."
+    },
+    {
+      "word": "huge",
+      "ipa": "/hjuːdʒ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "rất lớn, khổng lồ",
+      "word_family": [
+        "hugely (adv.)",
+        "hugeness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Before the dams were built, the Nile flowed freely, carrying huge quantities of sediment north from Africa's interior to be deposited on the Nile delta."
+    },
+    {
+      "word": "include",
+      "ipa": "/ɪnˈkluːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "bao gồm, tính cả",
+      "word_family": [
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Another problem is that agricultural wastes include fertilizers which stimulate increases in plant growth in the lagoons and upset the ecology of the area, with serious effects on the fishing industry."
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tăng, làm tăng lên",
+      "word_family": [
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "\"In Manzalah Lagoon, for example, the increase in mercury, lead, copper and zinc coincided with the building of the High Dam at Aswan, the availability of cheap electricity, and the development of major power-based industries,\" he says."
+    },
+    {
+      "word": "industry",
+      "ipa": "/ˈɪndəstri/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "History & Archaeology",
+        "Environment & Nature",
+        "Work & Career",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "ngành công nghiệp, lĩnh vực",
+      "word_family": [
+        "industrial (adj.)",
+        "industrialist (n.)",
+        "industrialism (n.)",
+        "industrialize (v.)",
+        "industrialise (v.)",
+        "industrialized (adj.)",
+        "industrialised (adj.)",
+        "industrialization (n.)",
+        "industrialisation (n.)",
+        "industrially (adv.)",
+        "industrious (adj.)",
+        "industriously (adv.)",
+        "industriousness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"In Manzalah Lagoon, for example, the increase in mercury, lead, copper and zinc coincided with the building of the High Dam at Aswan, the availability of cheap electricity, and the development of major power-based industries,\" he says."
+    },
+    {
+      "word": "international",
+      "ipa": "/ˌɪntəˈnæʃnəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career",
+        "Science & Space",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "quốc tế",
+      "word_family": [
+        "international (n.)",
+        "internationally (adv.)",
+        "internationalize (v.)",
+        "internationalise (v.)",
+        "internationalization (n.)",
+        "internationalisation (n.)",
+        "internationalism (n.)",
+        "internationalist (n.)",
+        "nation (n.)",
+        "national (adj.)",
+        "nationality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "According to Siegel, international environmental organisations are beginning to pay closer attention to the region, partly because of the problems of erosion and pollution…"
+    },
+    {
+      "word": "major",
+      "ipa": "/ˈmeɪdʒər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Work & Career",
+        "Health & Medicine",
+        "Science & Space",
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chính, chuyên ngành chính",
+      "word_family": [
+        "major (v.)",
+        "major (n.)",
+        "majority (n.)",
+        "majorly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"In Manzalah Lagoon, for example, the increase in mercury, lead, copper and zinc coincided with the building of the High Dam at Aswan, the availability of cheap electricity, and the development of major power-based industries,\" he says."
+    },
+    {
+      "word": "natural",
+      "ipa": "/ˈnætʃ.ər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về tự nhiên",
+      "word_family": [
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "nature (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "both",
+      "context": "…of Cairo and its surrounding areas from annual flooding and drought, most of the sediment with its natural fertilizer accumulated up above the dam in the southern, upstream half of Lake Nasser, instead of passing down to the delta."
+    },
+    {
+      "word": "organisation",
+      "ipa": "/ˌɔː.ɡə.naɪˈzeɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "cấu trúc tổ chức, sự sắp xếp",
+      "word_family": [
+        "organise (v.)",
+        "organisational (adj.)",
+        "organisationally (adv.)",
+        "organised (adj.)",
+        "organiser (n.)",
+        "disorganise (v.)",
+        "disorganisation (n.)",
+        "disorganised (adj.)",
+        "unorganised (adj.)",
+        "reorganise (v.)",
+        "reorganisation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "According to Siegel, international environmental organisations are beginning to pay closer attention to the region, partly because of the problems of erosion and pollution of the Nile delta, but prin…"
+    },
+    {
+      "word": "pollution",
+      "ipa": "/pəˈluː.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "sự ô nhiễm",
+      "word_family": [
+        "pollute (v.)",
+        "pollutant (n.)",
+        "polluter (n.)",
+        "polluted (adj.)",
+        "unpolluted (adj.)",
+        "polluting (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…are beginning to pay closer attention to the region, partly because of the problems of erosion and pollution of the Nile delta, but principally because they fear the impact this situation could have on the whole Mediterranean coastal ecosystem."
+    },
+    {
+      "word": "population",
+      "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "dân số, quần thể",
+      "word_family": [
+        "populate (v.)",
+        "populated (adj.)",
+        "unpopulated (adj.)",
+        "populous (adj.)",
+        "populace (n.)",
+        "overpopulate (v.)",
+        "overpopulated (adj.)",
+        "overpopulation (n.)",
+        "underpopulated (adj.)",
+        "depopulate (v.)",
+        "depopulation (n.)",
+        "repopulate (v.)",
+        "repopulation (n.)"
+      ],
+      "found_in": "both",
+      "context": "…were constructed in the 20th century to provide electricity and irrigation, and to protect the huge population centre of Cairo and its surrounding areas from annual flooding and drought, most of the sediment with its natural fertilizer accumulated up…"
+    },
+    {
+      "word": "protect",
+      "ipa": "/prəˈtekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "bảo vệ",
+      "word_family": [
+        "protected (adj.)",
+        "unprotected (adj.)",
+        "protection (n.)",
+        "protectionism (n.)",
+        "protectionist (n.)",
+        "protectionist (adj.)",
+        "protective (adj.)",
+        "protectively (adv.)",
+        "protectiveness (n.)",
+        "protector (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…n the Aswan dams were constructed in the 20th century to provide electricity and irrigation, and to protect the huge population centre of Cairo and its surrounding areas from annual flooding and drought, most of the sediment with its natural fertiliz…"
+    },
+    {
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cung cấp, bố trí sẵn",
+      "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "But when the Aswan dams were constructed in the 20th century to provide electricity and irrigation, and to protect the huge population centre of Cairo and its surrounding areas from annual flooding and drought, mos…"
+    },
+    {
+      "word": "sand",
+      "ipa": "/sænd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "cát, bãi cát",
+      "word_family": [
+        "sand (v.)",
+        "sandy (adj.)",
+        "sandiness (n.)",
+        "sanding (n.)",
+        "sander (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It appears that the sediment-free water emerging from the Aswan dams picks up silt and sand as it erodes the river bed and banks on the 800-kilometre trip to Cairo."
+    },
+    {
+      "word": "serious",
+      "ipa": "/ˈsɪəriəs/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "nghiêm trọng",
+      "word_family": [
+        "seriously (adv.)",
+        "seriousness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Another problem is that agricultural wastes include fertilizers which stimulate increases in plant growth in the lagoons and upset the ecology of the area, with serious effects on the fishing industry."
+    },
+    {
+      "word": "situation",
+      "ipa": "/ˌsɪtʃuˈeɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tình huống, hoàn cảnh",
+      "word_family": [
+        "situate (v.)",
+        "situated (adj.)",
+        "situational (adj.)",
+        "situationally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…blems of erosion and pollution of the Nile delta, but principally because they fear the impact this situation could have on the whole Mediterranean coastal ecosystem."
+    },
+    {
+      "word": "solution",
+      "ipa": "/səˈluː.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "dung dịch; giải pháp",
+      "word_family": [
+        "solve (v.)",
+        "solver (n.)",
+        "solvable (adj.)",
+        "unsolvable (adj.)",
+        "unsolved (adj.)",
+        "soluble (adj.)",
+        "insoluble (adj.)",
+        "solubility (n.)",
+        "insolubility (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But there are no easy solutions."
+    },
+    {
+      "word": "bed",
+      "ipa": "/bed/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đáy (hồ, sông, biển)",
+      "word_family": [
+        "bed (v.)",
+        "bedded (adj.)",
+        "bedding (n.)",
+        "embed (v.)",
+        "embedded (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It appears that the sediment-free water emerging from the Aswan dams picks up silt and sand as it erodes the river bed and banks on the 800-kilometre trip to Cairo."
+    },
+    {
+      "word": "covering",
+      "ipa": "/ˈkʌv.ər.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "lớp phủ, vật liệu lát (sàn nhà)",
+      "word_family": [
+        "cover (n.)",
+        "cover (v.)",
+        "coverage (n.)",
+        "covered (adj.)",
+        "uncovered (adj.)",
+        "covering (adj.)",
+        "uncover (v.)"
+      ],
+      "found_in": "passage",
+      "context": "This continued for 7,000 years, eventually covering a region of over 22,000 square kilometres with layers of fertile silt ."
+    },
+    {
+      "word": "emerging",
+      "ipa": "/ɪˈmɜːdʒɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "mới nổi, đang phát triển",
+      "word_family": [
+        "emerge (v.)",
+        "emergence (n.)",
+        "emergent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It appears that the sediment-free water emerging from the Aswan dams picks up silt and sand as it erodes the river bed and banks on the 800-kilometre trip to Cairo."
+    },
+    {
+      "word": "flooding",
+      "ipa": "/ˈflʌd.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "lũ lụt, sự ngập lụt",
+      "word_family": [
+        "flood (n.)",
+        "flood (v.)",
+        "flooded (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Annual flooding brought in new, nutrient-rich soil to the delta region, replacing what had been washed away by the sea, and dispensing with the need for fertilizers in Egypt's richest food-growing area."
+    },
+    {
+      "word": "freely",
+      "ipa": "/ˈfriː.li/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tự do, không bị vướng mắc",
+      "word_family": [
+        "free (adj.)",
+        "free (v.)",
+        "free (adv.)",
+        "freedom (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Before the dams were built, the Nile flowed freely, carrying huge quantities of sediment north from Africa's interior to be deposited on the Nile delta."
+    },
+    {
+      "word": "partly",
+      "ipa": "/ˈpɑːt.li/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "một phần",
+      "word_family": [
+        "part (n.)",
+        "part (v.)",
+        "partial (adj.)",
+        "partially (adv.)",
+        "partiality (n.)",
+        "impartial (adj.)",
+        "impartially (adv.)",
+        "impartiality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…gel, international environmental organisations are beginning to pay closer attention to the region, partly because of the problems of erosion and pollution of the Nile delta, but principally because they fear the impact this situation could have on t…"
+    },
+    {
+      "word": "nutrient-rich",
+      "ipa": "/ˈnjuː.tri.ənt rɪtʃ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "giàu chất dinh dưỡng",
+      "word_family": [
+        "nutrient (n.)",
+        "nutrient (adj.)",
+        "nutrition (n.)",
+        "nutritional (adj.)",
+        "nutritionally (adv.)",
+        "nutritionist (n.)",
+        "nutritious (adj.)",
+        "malnutrition (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Annual flooding brought in new, nutrient-rich soil to the delta region, replacing what had been washed away by the sea, and dispensing with the need for fertilizers in Egypt's richest food-growing area."
+    },
+    {
+      "word": "passing",
+      "ipa": "/ˈpɑːsɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nhất thời, thoáng qua",
+      "word_family": [
+        "pass (n.)",
+        "pass (v.)",
+        "passing (n.)",
+        "passingly (adv.)",
+        "passage (n.)",
+        "passable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…l fertilizer accumulated up above the dam in the southern, upstream half of Lake Nasser, instead of passing down to the delta."
+    },
+    {
+      "word": "leaded",
+      "ipa": "/ˈledɪd/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "có khung chì (kính), có pha chì",
+      "word_family": [
+        "lead (n.)",
+        "unleaded (adj.)",
+        "leaden (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Lead from engines that use leaded fuels and from other industrial sources has also increased dramatically."
     }
   ],
   "paraphrases": [
@@ -2585,5 +3652,6 @@
         "Environment & Nature"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 14-17</strong></div><div><div><p>Reading Passage 2 has six paragraphs, A-F.</p><p>Choose the correct heading for each paragraph from the list of headings below.</p><p>Choose the correct number, <strong>i-viii</strong>, in boxes 14-17 on your answer sheet.</p></div><div><div><div><span><span>List</span><span> </span><span>of</span><span> </span><span>Headings</span></span></div><ul><li><span>i.</span><span><span>Effects</span><span> </span><span>of</span><span> </span><span>irrigation</span><span> </span><span>on</span><span> </span><span>sedimentation</span></span></li><li><span>ii.</span><span><span>The</span><span> </span><span>danger</span><span> </span><span>of</span><span> </span><span>flooding</span><span> </span><span>the</span><span> </span><span>Cairo</span><span> </span><span>area</span></span></li><li><span>iii.</span><span><span>Causing</span><span> </span><span>pollution</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>Mediterranean</span></span></li><li><span>iv.</span><span><span>Interrupting</span><span> </span><span>a</span><span> </span><span>natural</span><span> </span><span>process</span></span></li><li><span>v.</span><span><span>The</span><span> </span><span>threat</span><span> </span><span>to</span><span> </span><span>food</span><span> </span><span>production</span></span></li><li><span>vi.</span><span><span>Less</span><span> </span><span>valuable</span><span> </span><span>sediment</span><span> </span><span>than</span><span> </span><span>before</span></span></li><li><span>vii.</span><span><span>Egypt</span><span>'</span><span>s</span><span> </span><span>disappearing</span><span> </span><span>coastline</span></span></li><li><span>viii.</span><span><span>Looking</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>long-term</span><span> </span><span>impact</span></span></li></ul></div><div><div><span><em> (Example) </em><span><span>Paragraph</span><span> </span><span>A</span><span><button type=\"button\" disabled=\"\"><span><span>vii</span></span></button></span></span></span></div><div><span><span>14</span></span><span><span>Paragraph</span><span> </span><span>B</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><em> (Example) </em><span><span>Paragraph</span><span> </span><span>C</span><span><button type=\"button\" disabled=\"\"><span><span>vi</span></span></button></span></span></span></div><div><span><span>15</span></span><span><span>Paragraph</span><span> </span><span>D</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>Paragraph</span><span> </span><span>E</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Paragraph</span><span> </span><span>F</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 18-23</strong></div><div><div><p>Do the following statements agree with the claims of the writer in Reading Passage 2?</p><p>In boxes 18-23 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>YES</strong></em></td><td><em>if the statement agrees with the claims of the writer</em></td></tr><tr><td><em><strong>NO</strong></em></td><td><em>if the statement contradicts the claims of the writer</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if it is impossible to say what the writer thinks about this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>18</span></span><span><span>Coastal</span><span> </span><span>erosion</span><span> </span><span>occurred</span><span> </span><span>along</span><span> </span><span>Egypt</span><span>'</span><span>s</span><span> </span><span>Mediterranean</span><span> </span><span>coast</span><span> </span><span>before</span><span> </span><span>the</span><span> </span><span>building</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Aswan</span><span> </span><span>dams</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>19</span></span><span><span>Some</span><span> </span><span>people</span><span> </span><span>predicted</span><span> </span><span>that</span><span> </span><span>the</span><span> </span><span>Aswan</span><span> </span><span>dams</span><span> </span><span>would</span><span> </span><span>cause</span><span> </span><span>land</span><span> </span><span>loss</span><span> </span><span>before</span><span> </span><span>they</span><span> </span><span>were</span><span> </span><span>built</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>20</span></span><span><span>The</span><span> </span><span>Aswan</span><span> </span><span>dams</span><span> </span><span>were</span><span> </span><span>built</span><span> </span><span>to</span><span> </span><span>increase</span><span> </span><span>the</span><span> </span><span>fertility</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Nile</span><span> </span><span>delta</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>21</span></span><span><span>Stanley</span><span> </span><span>found</span><span> </span><span>that</span><span> </span><span>the</span><span> </span><span>levels</span><span> </span><span>of</span><span> </span><span>sediment</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>river</span><span> </span><span>water</span><span> </span><span>in</span><span> </span><span>Cairo</span><span> </span><span>were</span><span> </span><span>relatively</span><span> </span><span>high</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>22</span></span><span><span>Sediment</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>irrigation</span><span> </span><span>canals</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>Nile</span><span> </span><span>delta</span><span> </span><span>causes</span><span> </span><span>flooding</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>23</span></span><span><span>Water</span><span> </span><span>is</span><span> </span><span>pumped</span><span> </span><span>from</span><span> </span><span>the</span><span> </span><span>irrigation</span><span> </span><span>canals</span><span> </span><span>into</span><span> </span><span>the</span><span> </span><span>lagoons</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 24-26</strong></div><div><div><div><div>Complete the summary of paragraphs E and F with the list of words A-H below.</div></div><div><p>Choose the correct letter, <strong>A-H</strong>, in boxes 24-26 on your answer sheet.</p></div></div><div><div><ul><li><span>A.</span><span><span>artificial</span><span> </span><span>floods</span></span></li><li><span>B.</span><span><span>desalination</span></span></li><li><span>C.</span><span><span>delta</span><span> </span><span>waterways</span></span></li><li><span>D.</span><span><span>natural</span><span> </span><span>floods</span></span></li><li><span>E.</span><span><span>nutrients</span></span></li><li><span>F.</span><span><span>pollutants</span></span></li><li><span>G.</span><span><span>population</span><span> </span><span>control</span></span></li><li><span>H.</span><span><span>sediment</span></span></li></ul></div><div><div><p><span><span>In</span><span> </span><span>addition</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>problem</span><span> </span><span>of</span><span> </span><span>coastal</span><span> </span><span>erosion</span><span>, </span><span>there</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>a</span><span> </span><span>marked</span><span> </span><span>increase</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>level</span><span> </span><span>of</span><span><span><span>24</span></span><button type=\"button\"><span><span></span></span></button></span><span>contained</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>silt</span><span> </span><span>deposited</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>Nile</span><span> </span><span>delta</span><span>. </span><span>To</span><span> </span><span>deal</span><span> </span><span>with</span><span> </span><span>this</span><span>, </span><span>Stanley</span><span> </span><span>suggests</span><span> </span><span>the</span><span> </span><span>use</span><span> </span><span>of</span><span><span><span>25</span></span><button type=\"button\"><span><span></span></span></button></span><span>in</span><span> </span><span>the</span><span> </span><span>short</span><span> </span><span>term</span><span>, </span><span>and</span><span> </span><span>increasing</span><span> </span><span>the</span><span> </span><span>amount</span><span> </span><span>of</span><span> </span><span>water</span><span> </span><span>available</span><span> </span><span>through</span><span><span><span>26</span></span><button type=\"button\"><span><span></span></span></button></span><span>in</span><span> </span><span>the</span><span> </span><span>longer</span><span> </span><span>term</span><span>.</span></span></p></div></div></div></div></div>"
 }

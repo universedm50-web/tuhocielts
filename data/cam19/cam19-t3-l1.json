@@ -190,7 +190,7 @@
       "word": "settle",
       "ipa": "/ˈsetl/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1167,7 +1167,7 @@
       "word": "dozen",
       "ipa": "/ˈdʌzn/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Business & Economy"
@@ -1211,6 +1211,71 @@
       "word_family": [],
       "found_in": "question",
       "context": "Bakery: a brown loaf"
+    },
+    {
+      "word": "bridge",
+      "ipa": "/brɪdʒ/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thu hẹp, lấp đầy (khoảng trống)",
+      "word_family": [
+        "bridge (n.)",
+        "bridgeable (adj.)",
+        "unbridgeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It's at the far end of Kite Place.So you have to go over the bridge, and then it's on the right."
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, OK, I'll find that on the map.Thanks."
+    },
+    {
+      "word": "grey",
+      "ipa": "/ɡreɪ/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "già hóa (dân số)",
+      "word_family": [
+        "grey (adj.)",
+        "grey (n.)",
+        "greyish (adj.)",
+        "greyness (n.)",
+        "greying (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Well, as you reach the market, you'll see a big grey building on your left.I think it used to be a warehouse.Anyway, now it's a restaurant upstairs, but the ground floor has 2 shops either side of the entrance.And it's the one on the left."
     }
   ],
   "collocations": [
@@ -1579,5 +1644,647 @@
         "Agriculture & Food"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam19/cam19-t3-l1.mp3",
+  "audio_duration": 405.89,
+  "audio_sync": [
+    [
+      0,
+      10,
+      109,
+      0.08,
+      7.57
+    ],
+    [
+      0,
+      109,
+      162,
+      8.7,
+      12.42
+    ],
+    [
+      0,
+      162,
+      211,
+      42.89,
+      46.73
+    ],
+    [
+      1,
+      5,
+      17,
+      50.37,
+      51.15
+    ],
+    [
+      1,
+      17,
+      57,
+      51.73,
+      53.75
+    ],
+    [
+      2,
+      8,
+      28,
+      54.37,
+      55.43
+    ],
+    [
+      3,
+      5,
+      41,
+      55.99,
+      57.33
+    ],
+    [
+      4,
+      8,
+      18,
+      57.93,
+      59.19
+    ],
+    [
+      4,
+      18,
+      98,
+      59.71,
+      64.13
+    ],
+    [
+      5,
+      5,
+      10,
+      64.71,
+      64.80999999999999
+    ],
+    [
+      5,
+      10,
+      63,
+      64.95,
+      68.43
+    ],
+    [
+      5,
+      63,
+      91,
+      69.19,
+      70.99
+    ],
+    [
+      6,
+      8,
+      49,
+      71.79,
+      75.77
+    ],
+    [
+      7,
+      5,
+      42,
+      76.57,
+      78.49
+    ],
+    [
+      8,
+      8,
+      64,
+      79.15,
+      82.55
+    ],
+    [
+      9,
+      5,
+      51,
+      83.21,
+      85.89
+    ],
+    [
+      10,
+      8,
+      18,
+      86.13,
+      86.63
+    ],
+    [
+      10,
+      18,
+      38,
+      87.47,
+      88.51
+    ],
+    [
+      11,
+      5,
+      39,
+      89.15,
+      91.59
+    ],
+    [
+      11,
+      39,
+      101,
+      92.35,
+      96.23
+    ],
+    [
+      12,
+      8,
+      31,
+      97,
+      99.52
+    ],
+    [
+      13,
+      5,
+      73,
+      100.26,
+      105.24
+    ],
+    [
+      13,
+      73,
+      104,
+      105.56,
+      107.4
+    ],
+    [
+      14,
+      8,
+      40,
+      107.74,
+      109.34
+    ],
+    [
+      15,
+      5,
+      57,
+      109.98,
+      113.82
+    ],
+    [
+      15,
+      57,
+      94,
+      114.58,
+      117.06
+    ],
+    [
+      16,
+      8,
+      14,
+      117.06,
+      117.5
+    ],
+    [
+      17,
+      5,
+      39,
+      118.88,
+      120.54
+    ],
+    [
+      18,
+      8,
+      79,
+      121.1,
+      125.22
+    ],
+    [
+      19,
+      5,
+      52,
+      126.02,
+      128.9
+    ],
+    [
+      19,
+      52,
+      73,
+      129.62,
+      130.96
+    ],
+    [
+      19,
+      73,
+      99,
+      131.92,
+      133.22
+    ],
+    [
+      19,
+      99,
+      116,
+      134.19,
+      135.67
+    ],
+    [
+      20,
+      8,
+      31,
+      136.01,
+      137.23
+    ],
+    [
+      21,
+      5,
+      62,
+      137.53,
+      141.19
+    ],
+    [
+      22,
+      8,
+      25,
+      141.53,
+      142.29
+    ],
+    [
+      23,
+      5,
+      80,
+      142.75,
+      147.47
+    ],
+    [
+      23,
+      80,
+      114,
+      148.27,
+      149.87
+    ],
+    [
+      23,
+      114,
+      215,
+      150.61,
+      158.09
+    ],
+    [
+      23,
+      215,
+      244,
+      158.55,
+      160.19
+    ],
+    [
+      24,
+      8,
+      32,
+      160.51,
+      161.69
+    ],
+    [
+      25,
+      5,
+      23,
+      162.05,
+      162.95
+    ],
+    [
+      25,
+      23,
+      89,
+      163.45,
+      168.23
+    ],
+    [
+      26,
+      8,
+      13,
+      168.23,
+      169.17
+    ],
+    [
+      26,
+      13,
+      81,
+      170.26,
+      173.86
+    ],
+    [
+      27,
+      5,
+      57,
+      174.74,
+      177.86
+    ],
+    [
+      27,
+      57,
+      124,
+      178.5,
+      182.52
+    ],
+    [
+      27,
+      124,
+      159,
+      182.92,
+      186.08
+    ],
+    [
+      28,
+      8,
+      29,
+      186.88,
+      188.66
+    ],
+    [
+      29,
+      10,
+      104,
+      192.51,
+      198.35
+    ],
+    [
+      29,
+      104,
+      144,
+      218.68,
+      222.06
+    ],
+    [
+      30,
+      5,
+      52,
+      225.56,
+      228.22
+    ],
+    [
+      30,
+      52,
+      102,
+      228.8,
+      232.2
+    ],
+    [
+      31,
+      8,
+      43,
+      233.06,
+      234.9
+    ],
+    [
+      31,
+      43,
+      79,
+      235.28,
+      237.94
+    ],
+    [
+      32,
+      5,
+      34,
+      238.36,
+      239.66
+    ],
+    [
+      32,
+      34,
+      67,
+      239.82,
+      243.44
+    ],
+    [
+      33,
+      8,
+      24,
+      243.44,
+      244.76
+    ],
+    [
+      34,
+      5,
+      28,
+      245.32,
+      247.24
+    ],
+    [
+      34,
+      28,
+      79,
+      248.34,
+      251.66
+    ],
+    [
+      34,
+      79,
+      94,
+      252.16,
+      252.68
+    ],
+    [
+      35,
+      8,
+      29,
+      253.2,
+      255.1
+    ],
+    [
+      35,
+      29,
+      49,
+      255.78,
+      256.76
+    ],
+    [
+      36,
+      5,
+      19,
+      257.22,
+      267.12
+    ],
+    [
+      37,
+      8,
+      59,
+      267.12,
+      269.9
+    ],
+    [
+      38,
+      5,
+      10,
+      270.14,
+      270.56
+    ],
+    [
+      39,
+      8,
+      108,
+      271.48,
+      277.98
+    ],
+    [
+      40,
+      5,
+      23,
+      278.96,
+      279.76
+    ],
+    [
+      41,
+      8,
+      21,
+      280.48,
+      281.58
+    ],
+    [
+      41,
+      21,
+      45,
+      282.32,
+      283.68
+    ],
+    [
+      41,
+      45,
+      81,
+      284.34,
+      286.94
+    ],
+    [
+      42,
+      5,
+      15,
+      287.48,
+      288.1
+    ],
+    [
+      42,
+      15,
+      58,
+      289.1,
+      292.28
+    ],
+    [
+      42,
+      58,
+      111,
+      292.72,
+      296.34
+    ],
+    [
+      43,
+      8,
+      32,
+      296.9,
+      298.36
+    ],
+    [
+      43,
+      32,
+      49,
+      299.02,
+      299.86
+    ],
+    [
+      44,
+      5,
+      16,
+      299.86,
+      300.92
+    ],
+    [
+      45,
+      8,
+      50,
+      301.64,
+      304.2
+    ],
+    [
+      45,
+      50,
+      89,
+      304.58,
+      307.56
+    ],
+    [
+      46,
+      5,
+      72,
+      307.56,
+      312.08
+    ],
+    [
+      46,
+      72,
+      102,
+      313.04,
+      314.66
+    ],
+    [
+      47,
+      8,
+      25,
+      314.66,
+      316.38
+    ],
+    [
+      48,
+      5,
+      38,
+      316.38,
+      318.86
+    ],
+    [
+      49,
+      8,
+      19,
+      319.24,
+      320.04
+    ],
+    [
+      49,
+      19,
+      45,
+      320.04,
+      322.62
+    ],
+    [
+      50,
+      5,
+      66,
+      322.98,
+      327.44
+    ],
+    [
+      50,
+      66,
+      103,
+      327.92,
+      331.22
+    ],
+    [
+      51,
+      8,
+      16,
+      331.92,
+      332.02000000000004
+    ],
+    [
+      51,
+      16,
+      69,
+      332.92,
+      335.68
+    ],
+    [
+      52,
+      10,
+      36,
+      339.63,
+      341.15
+    ],
+    [
+      52,
+      36,
+      92,
+      341.94,
+      345.6
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Local</span><span> </span><span>food</span><span> </span><span>shops</span></span></div><div><div><strong><span><span>Where</span><span> </span><span>to</span><span> </span><span>go</span></span></strong><ul><li><span><span>Kite</span><span> </span><span>Place</span><span> - </span><span>near</span><span> </span><span>the</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li></ul></div><div><strong><span><span>Fish</span><span> </span><span>market</span></span></strong><ul><li><span><span>cross</span><span> </span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>and</span><span> </span><span>turn</span><span> </span><span>right</span></span></li><li><span><span>best</span><span> </span><span>to</span><span> </span><span>go</span><span> </span><span>before</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>pm</span><span>, </span><span>earlier</span><span> </span><span>than</span><span> </span><span>closing</span><span> </span><span>time</span></span></li></ul></div><div><strong><span><span>Organic</span><span> </span><span>shop</span></span></strong><ul><li><span><span>called</span><span> '</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>'</span></span></li><li><span><span>below</span><span> </span><span>a</span><span> </span><span>restaurant</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>large</span><span>, </span><span>grey</span><span> </span><span>building</span></span></li><li><span><span>look</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>large</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>outside</span></span></li></ul></div><div><strong><span><span>Supermarket</span></span></strong><ul><li><span><span>take</span><span> </span><span>a</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>minibus</span><span>, </span><span>number</span><span> </span><span>289</span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><table><caption><div><span><span>Shopping</span></span></div></caption><tbody><tr><th><span></span></th><th><span><span>To</span><span> </span><span>buy</span></span></th><th><span><span>Other</span><span> </span><span>ideas</span></span></th></tr><tr><td><strong><span><span>Fish</span><span> </span><span>market</span></span></strong></td><td><span><span>a</span><span> </span><span>dozen</span><span> </span><span>prawns</span></span></td><td><span><span>a</span><span> </span><span>handful</span><span> </span><span>of</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>(</span><span>type</span><span> </span><span>of</span><span> </span><span>seaweed</span><span>)</span></span></td></tr><tr><td><strong><span><span>Organic</span><span> </span><span>shop</span></span></strong></td><td><span><span>beans</span><span> </span><span>and</span><span> </span><span>a</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>for</span><span> </span><span>dessert</span></span></td><td><span><span>spices</span><span> </span><span>and</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></td></tr><tr><td><strong><span><span>Bakery</span></span></strong></td><td><span><span>a</span><span> </span><span>brown</span><span> </span><span>loaf</span></span></td><td><span><span>a</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>tart</span></span></td></tr></tbody></table></div></div></div>"
 }

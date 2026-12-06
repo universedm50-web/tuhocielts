@@ -378,7 +378,7 @@
       "word": "cholera",
       "ipa": "/ˈkɒlərə/",
       "pos": "n",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Health & Medicine"
       ],
@@ -446,7 +446,7 @@
       "word": "epidemic",
       "ipa": "/ˌepɪˈdemɪk/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine"
       ],
@@ -578,7 +578,7 @@
       "word": "factor",
       "ipa": "/ˈfæktər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Education & Learning"
@@ -696,7 +696,7 @@
       "word": "lecturer",
       "ipa": "/ˈlektʃərər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -756,7 +756,7 @@
       "word": "focus",
       "ipa": "/ˈfəʊkəs/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1110,7 +1110,7 @@
       "word": "outskirts",
       "ipa": "/ˈaʊtskɜːts/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1278,7 +1278,7 @@
       "word": "industrial",
       "ipa": "/ɪnˈdʌstriəl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -1905,7 +1905,7 @@
       "word": "vague",
       "ipa": "/veɪɡ/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Media & Communication",
         "Education & Learning"
@@ -2055,7 +2055,7 @@
       "word": "housing",
       "ipa": "/ˈhaʊzɪŋ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Society & Demographics"
@@ -2322,7 +2322,7 @@
       "word": "attempt",
       "ipa": "/əˈtempt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -2485,6 +2485,311 @@
       ],
       "found_in": "question",
       "context": "(C) how much of it has actually been built."
+    },
+    {
+      "word": "boring",
+      "ipa": "/ˈbɔːrɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "nhàm chán",
+      "word_family": [
+        "bore (n.)",
+        "bore (v.)",
+        "bored (adj.)",
+        "boredom (n.)",
+        "boringly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "That would be all about population density and migration and so on, lots of facts and statistics, maybe a bit boring."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Suppose so, how about health?I'd never thought about the links between that and geography until Professor Lee gave us that lecture on cholera.How in the 19th century, a physician used street plans and plans of water supplies to find the source of a cholera epidemic."
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Yeah, the same with mine.But it's meant a lot of the shops in the city center are closing down, but the outskirts are ideal for buildings that need a lot of space, like for conferences.They've opened a couple of big ones."
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thảo luận, bàn bạc",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
+      "found_in": "both",
+      "context": "Part 3.You will hear two students called Rosie and Colin discussing their human Geography assignment.First, you have some time to look at questions 21 to 25.Now listen carefully and answer questions 21 to 25."
+    },
+    {
+      "word": "discussion",
+      "ipa": "/dɪˈskʌʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "cuộc thảo luận",
+      "word_family": [
+        "discuss (v.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.Now listen and answer questions 26 to 30."
+    },
+    {
+      "word": "mine",
+      "ipa": "/maɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "mỏ (khoáng sản); khai thác mỏ",
+      "word_family": [
+        "mine (v.)",
+        "miner (n.)",
+        "mining (n.)",
+        "mineral (n.)",
+        "mineral (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yeah, the same with mine.But it's meant a lot of the shops in the city center are closing down, but the outskirts are ideal for buildings that need a lot of space, like for conferences.They've opened a couple of big ones."
+    },
+    {
+      "word": "recycling",
+      "ipa": "/ˌriːˈsaɪ.klɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "sự tái chế",
+      "word_family": [
+        "cycle (n./v.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "unrecyclable (adj.)",
+        "recycled (adj.)",
+        "recycler (n.)"
+      ],
+      "found_in": "both",
+      "context": "Yes, and they had big plans for recycling to reduce waste to the lowest possible level.But let's stick to talking about power sources."
+    },
+    {
+      "word": "serious",
+      "ipa": "/ˈsɪəriəs/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "nghiêm trọng",
+      "word_family": [
+        "seriously (adv.)",
+        "seriousness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, but where I come from that's linked to another more serious issue, which is that a lot of people don't have jobs.That's getting worse and worse, and we also still have quite a lot of people who are homeless, though that's not quite so bad as it was."
+    },
+    {
+      "word": "topic",
+      "ipa": "/ˈtɒpɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "chủ đề, đề tài",
+      "word_family": [
+        "topical (adj.)",
+        "topically (adv.)",
+        "topicality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Colin, I'm really struggling to think of a topic for our human geography assignment."
+    },
+    {
+      "word": "transport",
+      "ipa": "/trænˈspɔːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Technology & Innovation",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "vận chuyển, chuyên chở",
+      "word_family": [
+        "transport (n.)",
+        "transportation (n.)",
+        "transporter (n.)",
+        "transportable (adj.)",
+        "transportability (n.)"
+      ],
+      "found_in": "both",
+      "context": "Yes, we should say something about that.It was designed to be totally pedestrianized too, wasn't it?With the transport underground."
+    },
+    {
+      "word": "usual",
+      "ipa": "/ˈjuːʒuəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "thông thường, như thường lệ",
+      "word_family": [
+        "usually (adv.)",
+        "unusual (adj.)",
+        "unusually (adv.)",
+        "unusualness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Then there's that ecotown in England, Greenhill Abbots.It set out to conform to the usual principles, sustainability and so on.A lot of people were against it at first.They said the plans were unrealistic.I'm not sure how far they've got with it.um I'll check."
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You mean the information gets changed for political reasons?"
+    },
+    {
+      "word": "statistics",
+      "ipa": "/stəˈtɪs.tɪks/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning"
+      ],
+      "meaning_vi": "số liệu thống kê",
+      "word_family": [
+        "statistic (n.)",
+        "statistical (adj.)",
+        "statistically (adv.)",
+        "statistician (n.)"
+      ],
+      "found_in": "both",
+      "context": "That would be all about population density and migration and so on, lots of facts and statistics, maybe a bit boring."
+    },
+    {
+      "word": "struggling",
+      "ipa": "/ˈstrʌɡlɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đang gặp khó khăn, vật lộn để sống",
+      "word_family": [
+        "struggle (n.)",
+        "struggle (v.)",
+        "struggler (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Colin, I'm really struggling to think of a topic for our human geography assignment."
+    },
+    {
+      "word": "pedestrianized",
+      "ipa": "/pəˈdes.tri.ə.naɪzd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "dành riêng cho người đi bộ",
+      "word_family": [
+        "pedestrian (n.)",
+        "pedestrian (adj.)",
+        "pedestrianize (v.)",
+        "pedestrianization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, we should say something about that.It was designed to be totally pedestrianized too, wasn't it?With the transport underground."
     }
   ],
   "phrasal_verbs": [
@@ -2561,7 +2866,7 @@
     },
     {
       "phrase": "clear away",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Urbanization & Architecture"
@@ -2722,5 +3027,542 @@
         "Urbanization & Architecture"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam20/cam20-t2-l3.mp3",
+  "audio_duration": 391.89,
+  "audio_sync": [
+    [
+      0,
+      10,
+      17,
+      0,
+      1.04
+    ],
+    [
+      0,
+      17,
+      111,
+      2.7,
+      8.94
+    ],
+    [
+      0,
+      111,
+      167,
+      10.26,
+      15.02
+    ],
+    [
+      0,
+      167,
+      218,
+      40.46,
+      45.38
+    ],
+    [
+      1,
+      6,
+      90,
+      48.85,
+      53.39
+    ],
+    [
+      2,
+      6,
+      20,
+      53.39,
+      54.75
+    ],
+    [
+      2,
+      20,
+      164,
+      55.17,
+      63.25
+    ],
+    [
+      3,
+      6,
+      9,
+      63.63,
+      63.89
+    ],
+    [
+      3,
+      9,
+      37,
+      64.45,
+      65.83
+    ],
+    [
+      3,
+      38,
+      155,
+      66.55,
+      73.29
+    ],
+    [
+      4,
+      6,
+      62,
+      73.73,
+      76.85
+    ],
+    [
+      5,
+      6,
+      35,
+      77.55,
+      79.67
+    ],
+    [
+      5,
+      35,
+      148,
+      80.43,
+      85.61
+    ],
+    [
+      5,
+      148,
+      272,
+      86.15,
+      93.05
+    ],
+    [
+      6,
+      6,
+      34,
+      93.47,
+      95.25
+    ],
+    [
+      6,
+      34,
+      87,
+      95.97,
+      99.61
+    ],
+    [
+      7,
+      6,
+      85,
+      100.21,
+      103.61
+    ],
+    [
+      8,
+      6,
+      11,
+      103.89,
+      104.25
+    ],
+    [
+      9,
+      6,
+      67,
+      104.75,
+      106.95
+    ],
+    [
+      10,
+      6,
+      13,
+      107.35,
+      107.77
+    ],
+    [
+      11,
+      6,
+      53,
+      108.11,
+      110.73
+    ],
+    [
+      12,
+      6,
+      49,
+      110.73,
+      114.61
+    ],
+    [
+      12,
+      49,
+      107,
+      115.17,
+      118.93
+    ],
+    [
+      13,
+      6,
+      36,
+      119.21,
+      120.51
+    ],
+    [
+      13,
+      36,
+      108,
+      120.95,
+      124.69
+    ],
+    [
+      14,
+      6,
+      36,
+      125.09,
+      127.11
+    ],
+    [
+      14,
+      36,
+      60,
+      127.47,
+      128.59
+    ],
+    [
+      15,
+      6,
+      17,
+      128.75,
+      129.29
+    ],
+    [
+      16,
+      6,
+      74,
+      129.87,
+      133.97
+    ],
+    [
+      17,
+      6,
+      163,
+      134.21,
+      141.67
+    ],
+    [
+      18,
+      6,
+      66,
+      142.31,
+      145.55
+    ],
+    [
+      19,
+      6,
+      30,
+      146.01,
+      146.97
+    ],
+    [
+      20,
+      10,
+      103,
+      150.66,
+      157.06
+    ],
+    [
+      20,
+      103,
+      144,
+      192.3,
+      196.02
+    ],
+    [
+      21,
+      6,
+      48,
+      199.46,
+      201.44
+    ],
+    [
+      21,
+      48,
+      188,
+      202.1,
+      210.02
+    ],
+    [
+      21,
+      188,
+      212,
+      210.62,
+      211.5
+    ],
+    [
+      22,
+      6,
+      27,
+      212.3,
+      213.64
+    ],
+    [
+      22,
+      27,
+      41,
+      214.04,
+      214.72
+    ],
+    [
+      23,
+      6,
+      68,
+      215.1,
+      217.86
+    ],
+    [
+      24,
+      6,
+      36,
+      218.32,
+      220.08
+    ],
+    [
+      25,
+      6,
+      124,
+      220.5,
+      227
+    ],
+    [
+      25,
+      124,
+      260,
+      227.68,
+      234.64
+    ],
+    [
+      26,
+      6,
+      125,
+      235.18,
+      242.04
+    ],
+    [
+      27,
+      6,
+      77,
+      242.4,
+      245.94
+    ],
+    [
+      28,
+      6,
+      31,
+      246.32,
+      247.5
+    ],
+    [
+      28,
+      31,
+      191,
+      247.98,
+      257.58
+    ],
+    [
+      28,
+      191,
+      227,
+      258.32,
+      259.78
+    ],
+    [
+      29,
+      6,
+      30,
+      260.1,
+      261.5
+    ],
+    [
+      29,
+      30,
+      136,
+      262.14,
+      267.72
+    ],
+    [
+      30,
+      6,
+      22,
+      268.1,
+      269
+    ],
+    [
+      31,
+      6,
+      75,
+      269.7,
+      273.06
+    ],
+    [
+      31,
+      75,
+      163,
+      273.68,
+      277.82
+    ],
+    [
+      32,
+      6,
+      65,
+      278.16,
+      281.74
+    ],
+    [
+      33,
+      6,
+      17,
+      282.4,
+      283.02
+    ],
+    [
+      33,
+      17,
+      193,
+      283.66,
+      293.16
+    ],
+    [
+      34,
+      6,
+      31,
+      293.16,
+      295.02
+    ],
+    [
+      34,
+      31,
+      69,
+      295.48,
+      297.24
+    ],
+    [
+      35,
+      6,
+      19,
+      297.54,
+      297.94
+    ],
+    [
+      36,
+      6,
+      38,
+      298.68,
+      300.34
+    ],
+    [
+      37,
+      6,
+      19,
+      300.82,
+      301.32
+    ],
+    [
+      37,
+      19,
+      70,
+      301.96,
+      305.22
+    ],
+    [
+      37,
+      70,
+      162,
+      305.72,
+      310.56
+    ],
+    [
+      38,
+      6,
+      46,
+      311.02,
+      313.28
+    ],
+    [
+      38,
+      46,
+      106,
+      313.8,
+      317.84
+    ],
+    [
+      38,
+      106,
+      137,
+      317.84,
+      319.76
+    ],
+    [
+      39,
+      6,
+      93,
+      320.46,
+      325.06
+    ],
+    [
+      39,
+      93,
+      140,
+      325.86,
+      327.76
+    ],
+    [
+      40,
+      6,
+      61,
+      328.54,
+      332.1
+    ],
+    [
+      40,
+      61,
+      133,
+      332.72,
+      337.72
+    ],
+    [
+      40,
+      133,
+      174,
+      338.14,
+      340.5
+    ],
+    [
+      40,
+      174,
+      211,
+      340.96,
+      342.5
+    ],
+    [
+      40,
+      211,
+      266,
+      343.4,
+      347.28
+    ],
+    [
+      41,
+      6,
+      81,
+      347.28,
+      354.56
+    ],
+    [
+      42,
+      10,
+      36,
+      354.56,
+      356.56
+    ],
+    [
+      42,
+      36,
+      92,
+      357.43,
+      361.43
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21-25</strong></div><div><div><p>What is Rosie and Colin's opinion about each of the following aspects of human geography?</p><p>Choose the correct letter, <strong>A-G</strong>, next to Questions 21-25.</p></div><div><div><div><span><span>Opinions</span></span></div><ul><li><span>A.</span><span><span>The</span><span> </span><span>information</span><span> </span><span>given</span><span> </span><span>about</span><span> </span><span>this</span><span> </span><span>was</span><span> </span><span>too</span><span> </span><span>vague</span><span>.</span></span></li><li><span>B.</span><span><span>This</span><span> </span><span>may</span><span> </span><span>not</span><span> </span><span>be</span><span> </span><span>relevant</span><span> </span><span>to</span><span> </span><span>their</span><span> </span><span>course</span><span>.</span></span></li><li><span>C.</span><span><span>This</span><span> </span><span>will</span><span> </span><span>involve</span><span> </span><span>only</span><span> </span><span>a</span><span> </span><span>small</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>statistics</span><span>.</span></span></li><li><span>D.</span><span><span>It</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>easy</span><span> </span><span>to</span><span> </span><span>find</span><span> </span><span>facts</span><span> </span><span>about</span><span> </span><span>this</span><span>.</span></span></li><li><span>E.</span><span><span>The</span><span> </span><span>facts</span><span> </span><span>about</span><span> </span><span>this</span><span> </span><span>may</span><span> </span><span>not</span><span> </span><span>be</span><span> </span><span>reliable</span><span>.</span></span></li><li><span>F.</span><span><span>No</span><span> </span><span>useful</span><span> </span><span>research</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>done</span><span> </span><span>on</span><span> </span><span>this</span><span>.</span></span></li><li><span>G.</span><span><span>The</span><span> </span><span>information</span><span> </span><span>provided</span><span> </span><span>about</span><span> </span><span>this</span><span> </span><span>was</span><span> </span><span>interesting</span><span>.</span></span></li></ul></div><div><div><span><span>Aspects</span><span> </span><span>of</span><span> </span><span>human</span><span> </span><span>geography</span></span></div><div><span><span>21</span></span><span><span>Population</span><span><button type=\"button\"><span><span>21</span></span></button></span></span></div><div><span><span>22</span></span><span><span>Health</span><span><button type=\"button\"><span><span>22</span></span></button></span></span></div><div><span><span>23</span></span><span><span>Economies</span><span><button type=\"button\"><span><span>23</span></span></button></span></span></div><div><span><span>24</span></span><span><span>Culture</span><span><button type=\"button\"><span><span>24</span></span></button></span></span></div><div><span><span>25</span></span><span><span>Poverty</span><span><button type=\"button\"><span><span>25</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 26-30</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>26</span></span><span><span>Rosie</span><span> </span><span>says</span><span> </span><span>that</span><span> </span><span>in</span><span> </span><span>her</span><span> </span><span>own</span><span> </span><span>city</span><span> </span><span>the</span><span> </span><span>main</span><span> </span><span>problem</span><span> </span><span>is</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>crime</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>housing</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>unemployment</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>27</span></span><span><span>What</span><span> </span><span>recent</span><span> </span><span>additions</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>outskirts</span><span> </span><span>of</span><span> </span><span>their</span><span> </span><span>cities</span><span> </span><span>are</span><span> </span><span>both</span><span> </span><span>students</span><span> </span><span>happy</span><span> </span><span>about</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>conference</span><span> </span><span>centres</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>sports</span><span> </span><span>centres</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>retail</span><span> </span><span>centres</span></span></span></span></div></div></div></div><div><div><span><span>28</span></span><span><span>The</span><span> </span><span>students</span><span> </span><span>agree</span><span> </span><span>that</span><span> </span><span>developing</span><span> </span><span>disused</span><span> </span><span>industrial</span><span> </span><span>sites</span><span> </span><span>may</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>have</span><span> </span><span>unexpected</span><span> </span><span>costs</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>damage</span><span> </span><span>the</span><span> </span><span>urban</span><span> </span><span>environment</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>destroy</span><span> </span><span>valuable</span><span> </span><span>historical</span><span> </span><span>buildings</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>29</span></span><span><span>The</span><span> </span><span>students</span><span> </span><span>will</span><span> </span><span>mention</span><span> </span><span>Masdar</span><span> </span><span>City</span><span> </span><span>as</span><span> </span><span>an</span><span> </span><span>example</span><span> </span><span>of</span><span> </span><span>an</span><span> </span><span>attempt</span><span> </span><span>to</span><span> </span><span>achieve</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>daily</span><span> </span><span>collections</span><span> </span><span>for</span><span> </span><span>waste</span><span> </span><span>recycling</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>sustainable</span><span> </span><span>energy</span><span> </span><span>use</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>free</span><span> </span><span>transport</span><span> </span><span>for</span><span> </span><span>everyone</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>30</span></span><span><span>When</span><span> </span><span>discussing</span><span> </span><span>the</span><span> </span><span>ecotown</span><span> </span><span>of</span><span> </span><span>Greenhill</span><span> </span><span>Abbots</span><span>, </span><span>Colin</span><span> </span><span>is</span><span> </span><span>uncertain</span><span> </span><span>about</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>what</span><span> </span><span>its</span><span> </span><span>objectives</span><span> </span><span>were</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>why</span><span> </span><span>there</span><span> </span><span>was</span><span> </span><span>opposition</span><span> </span><span>to</span><span> </span><span>it</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>how</span><span> </span><span>much</span><span> </span><span>of</span><span> </span><span>it</span><span> </span><span>has</span><span> </span><span>actually</span><span> </span><span>been</span><span> </span><span>built</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

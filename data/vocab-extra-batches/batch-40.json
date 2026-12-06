@@ -1,0 +1,613 @@
+{
+  "tunnel": {
+    "patterns": [
+      "a tunnel through/under sth",
+      "build/dig a tunnel"
+    ],
+    "collocations": [
+      "underground tunnel",
+      "railway tunnel",
+      "wind tunnel",
+      "tunnel network"
+    ],
+    "syn": [
+      "underpass",
+      "passageway"
+    ],
+    "example_en": "Engineers spent five years constructing a railway tunnel beneath the mountain range to cut travel times.",
+    "example_vi": "Các kỹ sư đã mất năm năm để xây dựng một đường hầm đường sắt bên dưới dãy núi nhằm rút ngắn thời gian di chuyển."
+  },
+  "uncomfortable": {
+    "patterns": [
+      "feel uncomfortable about sth/doing sth",
+      "be uncomfortable with sth"
+    ],
+    "collocations": [
+      "uncomfortable truth",
+      "uncomfortable silence",
+      "feel deeply uncomfortable",
+      "uncomfortable seating"
+    ],
+    "syn": [
+      "uneasy",
+      "awkward",
+      "unpleasant"
+    ],
+    "ant": [
+      "comfortable",
+      "at ease"
+    ],
+    "breakdown": "un- (không) + comfort (sự thoải mái) + -able (có thể)",
+    "example_en": "Many consumers feel uncomfortable about sharing their personal biometric data with private technology companies.",
+    "example_vi": "Nhiều người tiêu dùng cảm thấy không thoải mái khi chia sẻ dữ liệu sinh trắc học cá nhân với các công ty công nghệ tư nhân."
+  },
+  "undermine": {
+    "patterns": [
+      "undermine sth",
+      "severely/gradually undermine sth"
+    ],
+    "collocations": [
+      "undermine public trust",
+      "undermine confidence",
+      "undermine the credibility of",
+      "undermine stability"
+    ],
+    "syn": [
+      "weaken",
+      "erode",
+      "sabotage"
+    ],
+    "ant": [
+      "strengthen",
+      "bolster"
+    ],
+    "breakdown": "under- (bên dưới) + mine (đào hầm) → đào rỗng bên dưới làm suy yếu",
+    "example_en": "Widespread misinformation on social media can seriously undermine public trust in scientific institutions.",
+    "example_vi": "Thông tin sai lệch tràn lan trên mạng xã hội có thể làm suy yếu nghiêm trọng niềm tin của công chúng vào các cơ quan khoa học."
+  },
+  "underpin": {
+    "patterns": [
+      "underpin sth",
+      "be underpinned by sth"
+    ],
+    "collocations": [
+      "underpin economic growth",
+      "theoretical principles that underpin",
+      "underpin the argument",
+      "underpin policy decisions"
+    ],
+    "syn": [
+      "support",
+      "substantiate",
+      "reinforce"
+    ],
+    "ant": [
+      "undermine",
+      "weaken"
+    ],
+    "breakdown": "under- (bên dưới) + pin (chống đỡ, ghim giữ) → làm nền tảng chống đỡ",
+    "example_en": "A strong public education system underpins long-term economic growth and social mobility.",
+    "example_vi": "Một hệ thống giáo dục công vững mạnh làm nền tảng cho tăng trưởng kinh tế dài hạn và sự dịch chuyển xã hội."
+  },
+  "underway": {
+    "patterns": [
+      "be underway",
+      "get underway"
+    ],
+    "collocations": [
+      "well underway",
+      "already underway",
+      "construction is underway",
+      "negotiations are underway"
+    ],
+    "syn": [
+      "in progress",
+      "ongoing",
+      "in motion"
+    ],
+    "ant": [
+      "completed",
+      "halted"
+    ],
+    "breakdown": "under (đang trong) + way (hành trình, tiến trình)",
+    "example_en": "Major renovations to the historic central library are already underway and should finish next autumn.",
+    "example_vi": "Các đợt cải tạo lớn đối với thư viện trung tâm lịch sử hiện đang được tiến hành và dự kiến hoàn thành vào mùa thu tới."
+  },
+  "unemployed": {
+    "patterns": [
+      "be/become unemployed",
+      "the unemployed (plural noun)"
+    ],
+    "collocations": [
+      "long-term unemployed",
+      "unemployed workers",
+      "remain unemployed",
+      "unemployed graduates"
+    ],
+    "syn": [
+      "jobless",
+      "out of work"
+    ],
+    "ant": [
+      "employed",
+      "in work"
+    ],
+    "breakdown": "un- (không) + employ (thuê làm) + -ed",
+    "example_en": "The government launched a retraining scheme to help unemployed factory workers enter the renewable energy sector.",
+    "example_vi": "Chính phủ đã triển khai một chương trình đào tạo lại nhằm giúp các công nhân nhà máy thất nghiệp gia nhập ngành năng lượng tái tạo."
+  },
+  "unprecedented": {
+    "patterns": [
+      "on an unprecedented scale",
+      "at an unprecedented rate"
+    ],
+    "collocations": [
+      "unprecedented scale",
+      "unprecedented rate",
+      "unprecedented demand",
+      "unprecedented level"
+    ],
+    "syn": [
+      "unparalleled",
+      "unheard-of",
+      "extraordinary"
+    ],
+    "ant": [
+      "precedented",
+      "commonplace"
+    ],
+    "breakdown": "un- (không) + precedent (tiền lệ) + -ed",
+    "example_en": "Global temperatures have risen at an unprecedented rate over the past three decades due to carbon emissions.",
+    "example_vi": "Nhiệt độ toàn cầu đã tăng với tốc độ chưa từng có tiền lệ trong ba thập kỷ qua do lượng khí thải carbon."
+  },
+  "unrelated": {
+    "patterns": [
+      "be unrelated to sth",
+      "seemingly unrelated"
+    ],
+    "collocations": [
+      "completely unrelated",
+      "seemingly unrelated",
+      "unrelated factors",
+      "unrelated incidents"
+    ],
+    "syn": [
+      "unconnected",
+      "separate",
+      "irrelevant"
+    ],
+    "ant": [
+      "related",
+      "connected"
+    ],
+    "breakdown": "un- (không) + relate (liên hệ) + -ed",
+    "example_en": "The two medical conditions appeared unrelated at first, yet researchers eventually discovered a shared genetic trigger.",
+    "example_vi": "Hai tình trạng bệnh lý ban đầu có vẻ không liên quan đến nhau, nhưng các nhà nghiên cứu cuối cùng đã phát hiện ra một yếu tố di truyền chung."
+  },
+  "unwanted": {
+    "patterns": [
+      "unwanted + noun",
+      "dispose of/remove unwanted sth"
+    ],
+    "collocations": [
+      "unwanted side effects",
+      "unwanted attention",
+      "unwanted items",
+      "unwanted consequences"
+    ],
+    "syn": [
+      "undesirable",
+      "unwelcome",
+      "surplus"
+    ],
+    "ant": [
+      "wanted",
+      "desired"
+    ],
+    "breakdown": "un- (không) + want (mong muốn) + -ed",
+    "example_en": "Local charities encourage residents to donate unwanted clothing rather than sending it to landfill sites.",
+    "example_vi": "Các tổ chức từ thiện địa phương khuyến khích cư dân quyên góp quần áo không dùng đến thay vì vứt ra bãi rác."
+  },
+  "usual": {
+    "patterns": [
+      "as usual",
+      "than usual",
+      "it is usual for sb to do sth"
+    ],
+    "collocations": [
+      "usual practice",
+      "usual routine",
+      "business as usual",
+      "higher than usual"
+    ],
+    "syn": [
+      "typical",
+      "customary",
+      "standard"
+    ],
+    "ant": [
+      "unusual",
+      "exceptional"
+    ],
+    "example_en": "Because of the severe winter storm, commuter trains experienced much longer delays than usual.",
+    "example_vi": "Do cơn bão mùa đông khắc nghiệt, các chuyến tàu đi làm hàng ngày đã bị trễ lâu hơn nhiều so với thường lệ."
+  },
+  "variation#2": {
+    "patterns": [
+      "variation in sth",
+      "regional/seasonal variation"
+    ],
+    "collocations": [
+      "seasonal variation",
+      "wide variation",
+      "genetic variation",
+      "regional variation"
+    ],
+    "syn": [
+      "fluctuation",
+      "difference",
+      "change"
+    ],
+    "ant": [
+      "uniformity",
+      "constancy"
+    ],
+    "breakdown": "vary (thay đổi) + -ation (danh từ)",
+    "example_en": "The chart reveals significant seasonal variation in household electricity consumption across northern European countries.",
+    "example_vi": "Biểu đồ cho thấy sự biến thiên đáng kể theo mùa trong mức tiêu thụ điện hộ gia đình ở các nước Bắc Âu."
+  },
+  "vegan": {
+    "patterns": [
+      "follow/adopt a vegan diet",
+      "vegan + noun"
+    ],
+    "collocations": [
+      "vegan diet",
+      "vegan lifestyle",
+      "vegan alternatives",
+      "vegan products"
+    ],
+    "syn": [
+      "plant-based",
+      "animal-free"
+    ],
+    "ant": [
+      "carnivorous",
+      "omnivorous"
+    ],
+    "example_en": "Adopting a vegan diet can substantially reduce an individual's dietary carbon footprint and water usage.",
+    "example_vi": "Áp dụng chế độ ăn thuần chay có thể làm giảm đáng kể lượng khí thải carbon và mức tiêu thụ nước từ thực phẩm của một cá nhân."
+  },
+  "ventilation": {
+    "patterns": [
+      "adequate/poor ventilation",
+      "ventilation system"
+    ],
+    "collocations": [
+      "natural ventilation",
+      "ventilation system",
+      "proper ventilation",
+      "poor ventilation"
+    ],
+    "syn": [
+      "air circulation",
+      "aeration"
+    ],
+    "breakdown": "ventilate (thông gió) + -ion (danh từ)",
+    "example_en": "Modern green buildings rely on natural ventilation to maintain indoor air quality while lowering energy costs.",
+    "example_vi": "Các tòa nhà xanh hiện đại dựa vào hệ thống thông gió tự nhiên để duy trì chất lượng không khí trong nhà đồng thời giảm chi phí năng lượng."
+  },
+  "venture": {
+    "patterns": [
+      "a venture into sth",
+      "launch/embark on a venture"
+    ],
+    "collocations": [
+      "joint venture",
+      "business venture",
+      "commercial venture",
+      "venture capital"
+    ],
+    "syn": [
+      "enterprise",
+      "undertaking",
+      "initiative"
+    ],
+    "example_en": "Two international airlines announced a joint venture to expand direct cargo routes across Southeast Asia.",
+    "example_vi": "Hai hãng hàng không quốc tế đã công bố một liên doanh nhằm mở rộng các tuyến vận tải hàng hóa trực tiếp khắp Đông Nam Á."
+  },
+  "venture#2": {
+    "patterns": [
+      "venture into/out of sth",
+      "venture to do sth"
+    ],
+    "collocations": [
+      "venture into new markets",
+      "venture outdoors",
+      "venture beyond",
+      "venture into unknown territory"
+    ],
+    "syn": [
+      "dare",
+      "risk going",
+      "embark"
+    ],
+    "example_en": "Few traditional publishers were willing to venture into the digital audiobook market during its early years.",
+    "example_vi": "Ít nhà xuất bản truyền thống nào sẵn sàng dấn thân vào thị trường sách nói kỹ thuật số trong những năm đầu."
+  },
+  "virtual": {
+    "patterns": [
+      "virtual + noun",
+      "in a virtual environment"
+    ],
+    "collocations": [
+      "virtual reality",
+      "virtual classroom",
+      "virtual tour",
+      "virtual meeting"
+    ],
+    "syn": [
+      "simulated",
+      "digital",
+      "online"
+    ],
+    "ant": [
+      "physical",
+      "in-person"
+    ],
+    "example_en": "Many museums now offer virtual tours so that remote audiences can explore historic collections online.",
+    "example_vi": "Nhiều bảo tàng hiện nay cung cấp các chuyến tham quan ảo để khán giả ở xa có thể khám phá các bộ sưu tập lịch sử trực tuyến."
+  },
+  "visibility": {
+    "patterns": [
+      "poor/low/good visibility",
+      "reduce/limit visibility"
+    ],
+    "collocations": [
+      "poor visibility",
+      "high visibility",
+      "reduced visibility",
+      "visibility conditions"
+    ],
+    "syn": [
+      "clarity",
+      "sightline"
+    ],
+    "ant": [
+      "obscurity"
+    ],
+    "breakdown": "vis (nhìn) + -ible (có thể) + -ity (danh từ)",
+    "example_en": "Dense coastal fog severely reduced visibility on the motorway, forcing authorities to lower the speed limit.",
+    "example_vi": "Sương mù dày đặc ven biển đã làm giảm nghiêm trọng tầm nhìn trên đường cao tốc, buộc chính quyền phải hạ giới hạn tốc độ."
+  },
+  "visually": {
+    "patterns": [
+      "visually + adjective"
+    ],
+    "collocations": [
+      "visually appealing",
+      "visually impaired",
+      "visually striking",
+      "visually stimulating"
+    ],
+    "syn": [
+      "optically",
+      "aesthetically"
+    ],
+    "breakdown": "visual (thuộc thị giác) + -ly (trạng từ)",
+    "example_en": "Infographics present complex statistical findings in a visually appealing format that general readers easily understand.",
+    "example_vi": "Đồ họa thông tin trình bày các kết quả thống kê phức tạp theo định dạng bắt mắt về mặt thị giác giúp độc giả phổ thông dễ hiểu."
+  },
+  "wander": {
+    "patterns": [
+      "wander around/through/along sth",
+      "wander off"
+    ],
+    "collocations": [
+      "wander aimlessly",
+      "wander through the streets",
+      "wander around the gardens",
+      "let one's mind wander"
+    ],
+    "syn": [
+      "stroll",
+      "roam",
+      "meander"
+    ],
+    "example_en": "Tourists often spend the afternoon wandering through the narrow cobblestone streets of the historic old town.",
+    "example_vi": "Du khách thường dành buổi chiều để đi lang thang qua những con phố lát đá cuội hẹp của khu phố cổ lịch sử."
+  },
+  "warmth": {
+    "patterns": [
+      "the warmth of sth",
+      "provide/retain warmth"
+    ],
+    "collocations": [
+      "body warmth",
+      "natural warmth",
+      "retain warmth",
+      "warmth and hospitality"
+    ],
+    "syn": [
+      "heat",
+      "cosiness",
+      "affection"
+    ],
+    "ant": [
+      "coldness",
+      "chill"
+    ],
+    "breakdown": "warm (ấm) + -th (danh từ chỉ trạng thái)",
+    "example_en": "Thick wool insulation helps traditional mountain dwellings retain warmth throughout the freezing winter months.",
+    "example_vi": "Lớp cách nhiệt bằng len dày giúp những ngôi nhà vùng núi truyền thống giữ được sự ấm áp suốt những tháng mùa đông giá rét."
+  },
+  "weed": {
+    "patterns": [
+      "pull up/remove weeds",
+      "be overgrown with weeds"
+    ],
+    "collocations": [
+      "invasive weed",
+      "weed control",
+      "weed killer",
+      "pull out weeds"
+    ],
+    "example_en": "Organic farmers rely on crop rotation and manual hoeing rather than chemical sprays to control weeds.",
+    "example_vi": "Nông dân hữu cơ dựa vào luân canh cây trồng và làm cỏ thủ công thay vì thuốc phun hóa học để kiểm soát cỏ dại."
+  },
+  "weekly": {
+    "patterns": [
+      "a weekly + noun",
+      "on a weekly basis"
+    ],
+    "collocations": [
+      "weekly meeting",
+      "weekly basis",
+      "weekly schedule",
+      "weekly allowance"
+    ],
+    "syn": [
+      "every week",
+      "once-a-week"
+    ],
+    "breakdown": "week (tuần) + -ly (mỗi, hàng)",
+    "example_en": "The community centre hosts a weekly workshop where senior citizens can learn essential digital literacy skills.",
+    "example_vi": "Trung tâm cộng đồng tổ chức một buổi hội thảo hàng tuần nơi người cao tuổi có thể học các kỹ năng tin học cơ bản."
+  },
+  "wheelchair": {
+    "patterns": [
+      "in a wheelchair",
+      "wheelchair access/user"
+    ],
+    "collocations": [
+      "wheelchair access",
+      "wheelchair user",
+      "wheelchair-accessible",
+      "motorised wheelchair"
+    ],
+    "breakdown": "wheel (bánh xe) + chair (ghế)",
+    "example_en": "All newly constructed public libraries must include step-free entrances and lifts to ensure full wheelchair access.",
+    "example_vi": "Tất cả các thư viện công cộng mới xây dựng phải có lối vào không bậc thang và thang máy để đảm bảo xe lăn tiếp cận hoàn toàn."
+  },
+  "wild#2": {
+    "patterns": [
+      "in the wild",
+      "release sth into the wild"
+    ],
+    "collocations": [
+      "in the wild",
+      "survive in the wild",
+      "release into the wild",
+      "breed in the wild"
+    ],
+    "syn": [
+      "wilderness",
+      "natural habitat",
+      "nature"
+    ],
+    "ant": [
+      "captivity"
+    ],
+    "example_en": "Conservationists carefully monitor captive-bred pandas after releasing them into the wild to ensure their survival.",
+    "example_vi": "Các nhà bảo tồn theo dõi cẩn thận những con gấu trúc được nhân giống trong môi trường nuôi nhốt sau khi thả chúng về tự nhiên để đảm bảo khả năng sống sót."
+  },
+  "willingness": {
+    "patterns": [
+      "willingness to do sth",
+      "show/express a willingness to do sth"
+    ],
+    "collocations": [
+      "demonstrate a willingness",
+      "willingness to compromise",
+      "willingness to pay",
+      "willingness to adapt"
+    ],
+    "syn": [
+      "readiness",
+      "eagerness",
+      "openness"
+    ],
+    "ant": [
+      "reluctance",
+      "unwillingness"
+    ],
+    "breakdown": "willing (sẵn lòng) + -ness (danh từ)",
+    "example_en": "Consumers' willingness to pay extra for eco-friendly packaging has encouraged retailers to abandon single-use plastics.",
+    "example_vi": "Sự sẵn lòng trả thêm tiền của người tiêu dùng cho bao bì thân thiện với môi trường đã khuyến khích các nhà bán lẻ từ bỏ nhựa dùng một lần."
+  },
+  "wing": {
+    "patterns": [
+      "the wing of an aircraft/plane",
+      "under the wing"
+    ],
+    "collocations": [
+      "aircraft wing",
+      "wing design",
+      "wingtip",
+      "fixed-wing aircraft"
+    ],
+    "example_en": "Aerospace engineers redesigned the aircraft wing to reduce air resistance and improve overall fuel efficiency.",
+    "example_vi": "Các kỹ sư hàng không vũ trụ đã thiết kế lại cánh máy bay để giảm lực cản không khí và nâng cao hiệu suất nhiên liệu tổng thể."
+  },
+  "witness": {
+    "patterns": [
+      "witness sth",
+      "witness sb doing sth"
+    ],
+    "collocations": [
+      "witness a sharp rise",
+      "witness a dramatic change",
+      "witness firsthand",
+      "witness rapid growth"
+    ],
+    "syn": [
+      "observe",
+      "experience",
+      "see"
+    ],
+    "example_en": "Over the past decade, coastal cities have witnessed a dramatic increase in extreme flooding events.",
+    "example_vi": "Trong thập kỷ qua, các thành phố ven biển đã chứng kiến sự gia tăng đột biến của các hiện tượng ngập lụt cực đoan."
+  },
+  "wood": {
+    "patterns": [
+      "made of wood",
+      "walk through the wood(s)"
+    ],
+    "collocations": [
+      "hard wood",
+      "sustainable wood",
+      "ancient wood",
+      "walk in the woods"
+    ],
+    "syn": [
+      "timber",
+      "forest",
+      "woodland"
+    ],
+    "example_en": "The architect chose locally sourced wood for the ceiling beams, while the surrounding woods shelter native wildlife.",
+    "example_vi": "Kiến trúc sư đã chọn gỗ khai thác tại địa phương cho các thanh dầm trần, trong khi khu rừng nhỏ xung quanh là nơi trú ẩn của động vật hoang dã bản địa."
+  },
+  "wooded": {
+    "patterns": [
+      "heavily/densely wooded + noun"
+    ],
+    "collocations": [
+      "heavily wooded",
+      "wooded hills",
+      "wooded valley",
+      "wooded area"
+    ],
+    "syn": [
+      "forested",
+      "tree-lined",
+      "leafy"
+    ],
+    "ant": [
+      "barren",
+      "treeless"
+    ],
+    "breakdown": "wood (rừng cây) + -ed (có, được bao phủ bởi)",
+    "example_en": "The hiking trail winds through a densely wooded valley before opening onto a panoramic coastal viewpoint.",
+    "example_vi": "Con đường đi bộ uốn lượn qua một thung lũng rậm cây cối trước khi mở ra một điểm ngắm cảnh ven biển toàn cảnh."
+  }
+}

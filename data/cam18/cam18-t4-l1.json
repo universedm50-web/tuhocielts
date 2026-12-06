@@ -117,7 +117,7 @@
       "word": "employment",
       "ipa": "/ɪmˈplɔɪmənt/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -496,7 +496,7 @@
       "word": "database",
       "ipa": "/ˈdeɪtəbeɪs/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Work & Career"
@@ -552,7 +552,7 @@
       "word": "administrative",
       "ipa": "/ədˈmɪnɪstrətɪv/",
       "pos": "adjective",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -886,7 +886,7 @@
       "word": "contract",
       "ipa": "/ˈkɒntrækt/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy",
@@ -1123,7 +1123,7 @@
       "word": "reference",
       "ipa": "/ˈrefrəns/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1307,7 +1307,7 @@
       "word": "requirement",
       "ipa": "/rɪˈkwaɪəmənt/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1377,6 +1377,82 @@
       ],
       "found_in": "question",
       "context": "_____ is available onsite"
+    },
+    {
+      "word": "face",
+      "ipa": "/feɪs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Agriculture & Food",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Science & Space"
+      ],
+      "meaning_vi": "đối mặt với",
+      "word_family": [
+        "face (n.)",
+        "facial (adj.)",
+        "facial (n.)",
+        "facially (adv.)",
+        "faceless (adj.)",
+        "facelessness (n.)",
+        "facing (n.)",
+        "facing (adj.)",
+        "deface (v.)",
+        "defacement (n.)",
+        "reface (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes.And you'd also be involved in making appointments, whether face to face or on the phone, and rescheduling them if necessary."
+    },
+    {
+      "word": "marry",
+      "ipa": "/ˈmær.i/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "kết hợp hài hòa, khớp với nhau",
+      "word_family": [
+        "marriage (n.)",
+        "married (adj.)",
+        "unmarried (adj.)",
+        "marriageable (adj.)",
+        "remarry (v.)",
+        "remarriage (n.)",
+        "intermarry (v.)",
+        "intermarriage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, I have.I worked in a sports center for a couple of years before I got married and had the children."
+    },
+    {
+      "word": "quarter",
+      "ipa": "/ˈkwɔːtə(r)/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khoảng cách gần (trong cụm at close quarters)",
+      "word_family": [
+        "quarter (v.)",
+        "quarterly (adj.)",
+        "quarterly (adv.)",
+        "quarterly (n.)",
+        "quarters (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, they want someone who can start at a quarter to eight in the morning.Could you manage that?"
     }
   ],
   "collocations": [
@@ -1589,7 +1665,7 @@
     },
     {
       "phrase": "deal with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Media & Communication"
@@ -1652,7 +1728,7 @@
     },
     {
       "phrase": "work out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Society & Demographics"
@@ -1772,5 +1848,556 @@
         "Work & Career"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam18/cam18-t4-l1.mp3",
+  "audio_duration": 405.89,
+  "audio_sync": [
+    [
+      0,
+      10,
+      114,
+      0.27,
+      8.09
+    ],
+    [
+      0,
+      114,
+      168,
+      9.23,
+      12.59
+    ],
+    [
+      0,
+      168,
+      217,
+      37.9,
+      41.74
+    ],
+    [
+      1,
+      6,
+      12,
+      45.19,
+      45.67
+    ],
+    [
+      2,
+      5,
+      15,
+      46.59,
+      46.81
+    ],
+    [
+      2,
+      16,
+      38,
+      47.07,
+      48.13
+    ],
+    [
+      3,
+      6,
+      10,
+      48.69,
+      49.05
+    ],
+    [
+      4,
+      5,
+      53,
+      49.81,
+      53.01
+    ],
+    [
+      4,
+      53,
+      116,
+      53.65,
+      57.31
+    ],
+    [
+      5,
+      6,
+      23,
+      57.31,
+      58.49
+    ],
+    [
+      6,
+      5,
+      79,
+      59.51,
+      63.99
+    ],
+    [
+      6,
+      79,
+      124,
+      64.35,
+      69.21
+    ],
+    [
+      6,
+      124,
+      171,
+      70.17,
+      72.53
+    ],
+    [
+      7,
+      6,
+      18,
+      73.07,
+      74.05
+    ],
+    [
+      7,
+      18,
+      110,
+      74.53,
+      78.91
+    ],
+    [
+      8,
+      5,
+      11,
+      79.63,
+      79.83
+    ],
+    [
+      8,
+      11,
+      106,
+      80.49,
+      87.57
+    ],
+    [
+      9,
+      6,
+      35,
+      87.57,
+      90.19
+    ],
+    [
+      10,
+      5,
+      50,
+      90.73,
+      94.11
+    ],
+    [
+      11,
+      6,
+      12,
+      94.55,
+      94.87
+    ],
+    [
+      12,
+      5,
+      19,
+      95.89,
+      96.97
+    ],
+    [
+      12,
+      19,
+      35,
+      97.83,
+      106.72
+    ],
+    [
+      13,
+      6,
+      17,
+      106.72,
+      107.5
+    ],
+    [
+      13,
+      17,
+      48,
+      108.34,
+      109.7
+    ],
+    [
+      13,
+      48,
+      85,
+      110.4,
+      112.1
+    ],
+    [
+      14,
+      5,
+      9,
+      112.1,
+      112.88
+    ],
+    [
+      14,
+      9,
+      133,
+      113.7,
+      122.88
+    ],
+    [
+      15,
+      6,
+      11,
+      123.32,
+      123.56
+    ],
+    [
+      15,
+      11,
+      39,
+      123.92,
+      124.84
+    ],
+    [
+      16,
+      5,
+      82,
+      125.82,
+      130.78
+    ],
+    [
+      16,
+      82,
+      146,
+      131.77,
+      135.77
+    ],
+    [
+      16,
+      146,
+      179,
+      136.43,
+      138.49
+    ],
+    [
+      17,
+      6,
+      9,
+      138.89,
+      139.35
+    ],
+    [
+      18,
+      10,
+      104,
+      142.84,
+      148.98
+    ],
+    [
+      18,
+      104,
+      144,
+      189.63,
+      192.61
+    ],
+    [
+      19,
+      5,
+      127,
+      196.18,
+      205.02
+    ],
+    [
+      19,
+      127,
+      205,
+      205.82,
+      210.38
+    ],
+    [
+      20,
+      6,
+      39,
+      210.38,
+      212.92
+    ],
+    [
+      20,
+      39,
+      82,
+      213.86,
+      215.38
+    ],
+    [
+      21,
+      5,
+      59,
+      216.44,
+      219.36
+    ],
+    [
+      21,
+      59,
+      121,
+      220.26,
+      224.6
+    ],
+    [
+      21,
+      121,
+      165,
+      225.24,
+      227.96
+    ],
+    [
+      21,
+      165,
+      248,
+      227.96,
+      235.44
+    ],
+    [
+      22,
+      6,
+      89,
+      235.44,
+      241.04
+    ],
+    [
+      23,
+      5,
+      22,
+      241.32,
+      242.3
+    ],
+    [
+      23,
+      22,
+      116,
+      243.14,
+      250.02
+    ],
+    [
+      24,
+      6,
+      20,
+      250.6,
+      251.22
+    ],
+    [
+      25,
+      5,
+      49,
+      251.76,
+      254.48
+    ],
+    [
+      26,
+      6,
+      11,
+      254.96,
+      255.24
+    ],
+    [
+      26,
+      11,
+      31,
+      255.94,
+      256.84
+    ],
+    [
+      27,
+      5,
+      72,
+      257.38,
+      260.78
+    ],
+    [
+      27,
+      72,
+      126,
+      261.46,
+      264.76
+    ],
+    [
+      27,
+      126,
+      141,
+      265.42,
+      266.16
+    ],
+    [
+      27,
+      141,
+      265,
+      266.8,
+      275.02
+    ],
+    [
+      28,
+      6,
+      38,
+      275.5,
+      277.74
+    ],
+    [
+      29,
+      5,
+      80,
+      278.42,
+      282.3
+    ],
+    [
+      29,
+      80,
+      102,
+      283,
+      283.96
+    ],
+    [
+      30,
+      6,
+      75,
+      284.5,
+      288.6
+    ],
+    [
+      30,
+      75,
+      130,
+      288.6,
+      291.5
+    ],
+    [
+      30,
+      130,
+      155,
+      292.62,
+      293.64
+    ],
+    [
+      31,
+      5,
+      17,
+      294.24,
+      294.9
+    ],
+    [
+      32,
+      6,
+      37,
+      295.58,
+      296.82
+    ],
+    [
+      32,
+      37,
+      119,
+      297.68,
+      301.5
+    ],
+    [
+      32,
+      119,
+      133,
+      302.06,
+      303.16
+    ],
+    [
+      32,
+      133,
+      184,
+      303.78,
+      306.42
+    ],
+    [
+      33,
+      5,
+      19,
+      306.9,
+      308.02
+    ],
+    [
+      33,
+      19,
+      48,
+      308.52,
+      310.14
+    ],
+    [
+      34,
+      6,
+      12,
+      310.68,
+      310.92
+    ],
+    [
+      34,
+      12,
+      73,
+      311.72,
+      314.5
+    ],
+    [
+      34,
+      73,
+      104,
+      315.34,
+      317.6
+    ],
+    [
+      35,
+      5,
+      80,
+      317.6,
+      323.96
+    ],
+    [
+      35,
+      80,
+      182,
+      324.76,
+      331.08
+    ],
+    [
+      36,
+      6,
+      12,
+      331.82,
+      331.94
+    ],
+    [
+      36,
+      12,
+      38,
+      332.6,
+      333.52
+    ],
+    [
+      37,
+      5,
+      20,
+      333.9,
+      334.4
+    ],
+    [
+      38,
+      6,
+      18,
+      335.06,
+      336.06
+    ],
+    [
+      39,
+      10,
+      36,
+      339.46,
+      341.12
+    ],
+    [
+      39,
+      36,
+      92,
+      342.25,
+      345.91
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Job</span><span> </span><span>details</span><span> </span><span>from</span><span> </span><span>employment</span><span> </span><span>agency</span></span></div><div><div><span><span>Role</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><strong><span><span>Location</span></span></strong><ul><li><span><span>Fordham</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Centre</span></span></li><li><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>Road</span><span>, </span><span>Fordham</span></span></li></ul></div><div><strong><span><span>Work</span><span> </span><span>involves</span></span></strong><ul><li><span><span>dealing</span><span> </span><span>with</span><span> </span><span>enquiries</span></span></li><li><span><span>making</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>and</span><span> </span><span>reorganising</span><span> </span><span>them</span></span></li><li><span><span>maintaining</span><span> </span><span>the</span><span> </span><span>internal</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>general</span><span> </span><span>administration</span></span></li></ul></div><div><strong><span><span>Requirements</span></span></strong><ul><li><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>(</span><span>essential</span><span>)</span></span></li><li><span><span>a</span><span> </span><span>calm</span><span> </span><span>and</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>manner</span></span></li><li><span><span>good</span><span> </span><span>IT</span><span> </span><span>skills</span></span></li></ul></div><div><strong><span><span>Other</span><span> </span><span>information</span></span></strong><ul><li><span><span>a</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>job</span><span> - </span><span>further</span><span> </span><span>opportunities</span><span> </span><span>may</span><span> </span><span>be</span><span> </span><span>available</span></span></li><li><span><span>hours</span><span>: </span><span>7</span><span>.</span><span>45</span><span> </span><span>a</span><span>.</span><span>m</span><span>. </span><span>to</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>p</span><span>.</span><span>m</span><span>. </span><span>Monday</span><span> </span><span>to</span><span> </span><span>Friday</span></span></li><li><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>available</span><span> </span><span>onsite</span></span></li></ul></div></div></div></div></div>"
 }

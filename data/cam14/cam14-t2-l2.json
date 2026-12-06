@@ -88,7 +88,7 @@
       "word": "site",
       "ipa": "/saɪt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology",
         "Urbanization & Architecture"
@@ -109,7 +109,7 @@
       "word": "fort",
       "ipa": "/fɔːt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology",
         "Urbanization & Architecture"
@@ -185,7 +185,7 @@
       "word": "invader",
       "ipa": "/ɪnˈveɪdə(r)/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology"
       ],
@@ -251,7 +251,7 @@
       "word": "conquer",
       "ipa": "/ˈkɒŋkə(r)/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology"
       ],
@@ -626,7 +626,7 @@
       "word": "retain",
       "ipa": "/rɪˈteɪn/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology",
         "Culture, Art & Language"
@@ -1180,7 +1180,7 @@
       "word": "extend",
       "ipa": "/ɪkˈstend/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1377,7 +1377,7 @@
       "word": "arrow",
       "ipa": "/ˈærəʊ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology",
         "Travel, Leisure & Sports"
@@ -1391,7 +1391,7 @@
       "word": "hunting",
       "ipa": "/ˈhʌntɪŋ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Travel, Leisure & Sports"
@@ -1426,7 +1426,7 @@
       "word": "eagle",
       "ipa": "/ˈiːɡl/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1712,7 +1712,7 @@
       "word": "figure",
       "ipa": "/ˈfɪɡə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology",
         "Society & Demographics"
@@ -1773,12 +1773,428 @@
       ],
       "found_in": "question",
       "context": "Label the plan below."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And finally the shop.It's actually inside one of the towers, but the way in is from the outside.Just take the first left after the main entrance, go down the path, and take the first right.It's got some lovely gifts and souvenirs.Right, so we're just arriving."
+    },
+    {
+      "word": "belong",
+      "ipa": "/bɪˈlɒŋ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Environment & Nature",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Science & Space"
+      ],
+      "meaning_vi": "thuộc về",
+      "word_family": [
+        "belonging (n.)",
+        "belongings (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…rious.But unfortunately, it was destroyed a few years later by fire.In the 17th century, the castle belonged to the wealthy Fenys family, who enlarged it and made it more comfortable.However, by 1982, the Fenys family could no longer afford to mainta…"
+    },
+    {
+      "word": "castle",
+      "ipa": "/ˈkɑːsl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "lâu đài",
+      "word_family": [
+        "castle (v.)",
+        "castellated (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Section 2.You will hear a guide talking to a group of tourists who are about to visit an English castle.First, you have some time to look at questions 11 to 15.Now listen carefully and answer questions 11 to 15."
+    },
+    {
+      "word": "comfortable",
+      "ipa": "/ˈkʌm.fə.tə.bəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "thoải mái, dễ chịu",
+      "word_family": [
+        "comfort (n.)",
+        "comfort (v.)",
+        "comfortably (adv.)",
+        "comforting (adj.)",
+        "comfortingly (adv.)",
+        "discomfort (n.)",
+        "discomfort (v.)",
+        "uncomfortable (adj.)",
+        "uncomfortably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…the 17th century, the castle belonged to the wealthy Fenys family, who enlarged it and made it more comfortable.However, by 1982, the Fenys family could no longer afford to maintain the castle.Even though they received government support, and they pu…"
+    },
+    {
+      "word": "gift",
+      "ipa": "/ɡɪft/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "món quà, quà tặng",
+      "word_family": [
+        "gift (v.)",
+        "gifted (adj.)",
+        "giftedness (n.)",
+        "ungifted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "And finally the shop.It's actually inside one of the towers, but the way in is from the outside.Just take the first left after the main entrance, go down the path, and take the first right.It's got some lovely gifts and souvenirs.Right, so we're just arriving."
+    },
+    {
+      "word": "guest",
+      "ipa": "/ɡest/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khách mời",
+      "word_family": [],
+      "found_in": "both",
+      "context": "…le in 1576, it was beginning to look a bit run down, and it was decided that rather than repair the guest rooms,they'd make a new house for her, out of wood, next to the main hall.She stayed there for four nights, and apparently it was very luxurious…"
+    },
+    {
+      "word": "guide",
+      "ipa": "/ɡaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hướng dẫn, dẫn đường",
+      "word_family": [
+        "guide (n.)",
+        "guidance (n.)",
+        "guided (adj.)",
+        "unguided (adj.)",
+        "misguide (v.)",
+        "misguided (adj.)",
+        "misguidedly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 2.You will hear a guide talking to a group of tourists who are about to visit an English castle.First, you have some time to look at questions 11 to 15.Now listen carefully and answer questions 11 to 15."
+    },
+    {
+      "word": "hall",
+      "ipa": "/hɔːl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "hội trường, phòng hòa nhạc",
+      "word_family": [],
+      "found_in": "both",
+      "context": "…t rather than repair the guest rooms,they'd make a new house for her, out of wood, next to the main hall.She stayed there for four nights, and apparently it was very luxurious.But unfortunately, it was destroyed a few years later by fire.In the 17th…"
+    },
+    {
+      "word": "include",
+      "ipa": "/ɪnˈkluːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "bao gồm, tính cả",
+      "word_family": [
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…t before we get there, I'll give you a little information about the castle, and what our visit will include.So, in fact, there's been a castle on this site for over eleven hundred years.The first building was a fort, constructed in 914 AD, for defens…"
+    },
+    {
+      "word": "lovely",
+      "ipa": "/ˈlʌv.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dễ thương, tốt bụng, đáng mến",
+      "word_family": [
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "And finally the shop.It's actually inside one of the towers, but the way in is from the outside.Just take the first left after the main entrance, go down the path, and take the first right.It's got some lovely gifts and souvenirs.Right, so we're just arriving."
+    },
+    {
+      "word": "photograph",
+      "ipa": "/ˈfəʊtəɡrɑːf/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bức ảnh, tấm hình",
+      "word_family": [
+        "photograph (v.)",
+        "photographer (n.)",
+        "photography (n.)",
+        "photographic (adj.)",
+        "photographically (adv.)"
+      ],
+      "found_in": "both",
+      "context": "…f the great staircase.We'll then go on to the Long Gallery, where there's a wonderful collection of photographs showing the family who owned the castle 100 years ago.Having tea and cakes in the conservatory, and we'll then take you to the same place…"
+    },
+    {
+      "word": "rabbit",
+      "ipa": "/ˈræbɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "con thỏ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "…e time sheep were kept there, and in the 19th century the owners had a little zoo with animals like rabbits and even a baby elephant.Nowadays the old zoo buildings are used for public displays of paintings and sculpture.The park also has some beautif…"
+    },
+    {
+      "word": "receive",
+      "ipa": "/rɪˈsiːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhận được",
+      "word_family": [
+        "receipt (n.)",
+        "received (adj.)",
+        "receiver (n.)",
+        "receivership (n.)",
+        "reception (n.)",
+        "receptionist (n.)",
+        "receptive (adj.)",
+        "receptively (adv.)",
+        "receptiveness (n.)",
+        "receptivity (n.)",
+        "recipient (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…e.However, by 1982, the Fenys family could no longer afford to maintain the castle.Even though they received government support, and they put it on the market.It was eventually taken over by a company who owned a number of amusement parks.But when we…"
+    },
+    {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "con cừu",
+      "word_family": [
+        "sheepish (adj.)",
+        "sheepishly (adv.)",
+        "sheepishness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "At one time sheep were kept there, and in the 19th century the owners had a little zoo with animals like rabbits and even a baby elephant.Nowadays the old zoo bui…"
+    },
+    {
+      "word": "tourist",
+      "ipa": "/ˈtʊərɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "khách du lịch",
+      "word_family": [
+        "tour (n.)",
+        "tour (v.)",
+        "touring (adj.)",
+        "touring (n.)",
+        "tourism (n.)",
+        "touristy (adj.)",
+        "touristic (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 2.You will hear a guide talking to a group of tourists who are about to visit an English castle.First, you have some time to look at questions 11 to 15.Now listen carefully and answer questions 11 to 15."
+    },
+    {
+      "word": "amusement",
+      "ipa": "/əˈmjuːzmənt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "trò tiêu khiển, khu vui chơi giải trí",
+      "word_family": [
+        "amuse (v.)",
+        "amused (adj.)",
+        "amusing (adj.)",
+        "amusingly (adv.)",
+        "unamused (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…port, and they put it on the market.It was eventually taken over by a company who owned a number of amusement parks.But when we get there, I think you'll see that they've managed to retain the original atmosphere of the castle.When you go inside, you…"
+    },
+    {
+      "word": "bridge",
+      "ipa": "/brɪdʒ/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thu hẹp, lấp đầy (khoảng trống)",
+      "word_family": [
+        "bridge (n.)",
+        "bridgeable (adj.)",
+        "unbridgeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…st way to get there is to take the first left.After the main entrance, and follow the path past the bridge, then you'll see it in front of you at the end.If you like animals, there's also a display of hunting birds, falcons and eagles and so on.If yo…"
+    },
+    {
+      "word": "dated",
+      "ipa": "/ˈdeɪ.tɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "được ghi ngày tháng, có niên đại",
+      "word_family": [
+        "date (n./v.)",
+        "undated (adj.)",
+        "outdated (adj.)",
+        "dating (n.)",
+        "datable (adj.)",
+        "dateable (adj.)",
+        "predate (v.)",
+        "postdate (v.)",
+        "update (v.)",
+        "update (n.)",
+        "updated (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…s of paintings and sculpture.The park also has some beautiful trees.Though the oldest of all, which dated back 800 years, was sadly blown down in 1987.Now you're free to wander around on your own until 4:30.But then at the end of our visit, we'll all…"
+    },
+    {
+      "word": "extended",
+      "ipa": "/ɪkˈsten.dɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kéo dài, được gia hạn",
+      "word_family": [
+        "extend (v.)",
+        "extendable (adj.)",
+        "extensible (adj.)",
+        "extension (n.)",
+        "extensive (adj.)",
+        "extensively (adv.)",
+        "extensiveness (n.)",
+        "extent (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…n't miss seeing the Great Hall, that's near the river in the main tower, the biggest one, which was extended and redesigned in the 18th century.If you want to get a good view of the whole castle, you can walk around the walls.The starting point is qu…"
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Urbanization & Architecture"
@@ -1990,5 +2406,402 @@
         "Urbanization & Architecture"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam14/cam14-t2-l2.mp3",
+  "audio_duration": 434.32,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0.98,
+      2.34
+    ],
+    [
+      0,
+      20,
+      114,
+      4.36,
+      10.68
+    ],
+    [
+      0,
+      114,
+      170,
+      12.58,
+      16.98
+    ],
+    [
+      0,
+      170,
+      221,
+      52.44,
+      57.3
+    ],
+    [
+      1,
+      8,
+      177,
+      60.78,
+      70.72
+    ],
+    [
+      1,
+      177,
+      255,
+      72.19,
+      76.97
+    ],
+    [
+      1,
+      255,
+      345,
+      77.93,
+      84.57
+    ],
+    [
+      1,
+      345,
+      412,
+      84.57,
+      88.87
+    ],
+    [
+      1,
+      412,
+      531,
+      90.14,
+      97
+    ],
+    [
+      1,
+      531,
+      612,
+      97.52,
+      103.04
+    ],
+    [
+      1,
+      612,
+      898,
+      104.25,
+      119.99
+    ],
+    [
+      1,
+      898,
+      969,
+      119.99,
+      124.55
+    ],
+    [
+      1,
+      969,
+      1031,
+      125.53,
+      129.45
+    ],
+    [
+      1,
+      1031,
+      1146,
+      130.52,
+      138.76
+    ],
+    [
+      1,
+      1146,
+      1227,
+      139.52,
+      144.36
+    ],
+    [
+      1,
+      1227,
+      1303,
+      144.88,
+      148.48
+    ],
+    [
+      1,
+      1303,
+      1383,
+      148.48,
+      154.15
+    ],
+    [
+      1,
+      1383,
+      1494,
+      154.87,
+      159.83
+    ],
+    [
+      1,
+      1494,
+      1641,
+      160.94,
+      169.74
+    ],
+    [
+      1,
+      1641,
+      1684,
+      170.3,
+      172.52
+    ],
+    [
+      1,
+      1684,
+      1845,
+      172.52,
+      182.84
+    ],
+    [
+      1,
+      1845,
+      1879,
+      184.65,
+      187.11
+    ],
+    [
+      1,
+      1880,
+      2018,
+      187.77,
+      196.55
+    ],
+    [
+      1,
+      2018,
+      2105,
+      197.53,
+      202.57
+    ],
+    [
+      1,
+      2105,
+      2144,
+      202.57,
+      206.64
+    ],
+    [
+      1,
+      2144,
+      2227,
+      207.28,
+      214.24
+    ],
+    [
+      1,
+      2227,
+      2283,
+      215.6,
+      219.84
+    ],
+    [
+      1,
+      2283,
+      2378,
+      219.84,
+      224.88
+    ],
+    [
+      1,
+      2378,
+      2522,
+      224.88,
+      233.14
+    ],
+    [
+      1,
+      2522,
+      2648,
+      233.14,
+      241.06
+    ],
+    [
+      2,
+      10,
+      97,
+      244.31,
+      250.71
+    ],
+    [
+      2,
+      97,
+      138,
+      275.99,
+      280.13
+    ],
+    [
+      3,
+      8,
+      151,
+      283.24,
+      293.9
+    ],
+    [
+      3,
+      151,
+      297,
+      294.99,
+      304.01
+    ],
+    [
+      3,
+      297,
+      379,
+      305.28,
+      309.32
+    ],
+    [
+      3,
+      379,
+      430,
+      309.32,
+      312.22
+    ],
+    [
+      3,
+      430,
+      490,
+      312.8,
+      316.06
+    ],
+    [
+      3,
+      490,
+      510,
+      316.06,
+      317.48
+    ],
+    [
+      3,
+      510,
+      570,
+      318.1,
+      321.38
+    ],
+    [
+      3,
+      570,
+      670,
+      322.8,
+      328.9
+    ],
+    [
+      3,
+      670,
+      726,
+      329.54,
+      332.68
+    ],
+    [
+      3,
+      726,
+      834,
+      332.68,
+      340.11
+    ],
+    [
+      3,
+      834,
+      925,
+      341.54,
+      348.18
+    ],
+    [
+      3,
+      925,
+      993,
+      348.88,
+      352.6
+    ],
+    [
+      3,
+      993,
+      1058,
+      353.32,
+      356.6
+    ],
+    [
+      3,
+      1058,
+      1108,
+      356.94,
+      359.94
+    ],
+    [
+      3,
+      1108,
+      1189,
+      359.94,
+      366.67
+    ],
+    [
+      3,
+      1189,
+      1272,
+      367.33,
+      371.59
+    ],
+    [
+      3,
+      1272,
+      1306,
+      372.15,
+      373.85
+    ],
+    [
+      3,
+      1307,
+      1328,
+      374.92,
+      376.7
+    ],
+    [
+      3,
+      1328,
+      1403,
+      377.54,
+      382.58
+    ],
+    [
+      3,
+      1403,
+      1496,
+      383.3,
+      388.36
+    ],
+    [
+      3,
+      1496,
+      1537,
+      388.36,
+      391.2
+    ],
+    [
+      3,
+      1537,
+      1567,
+      392.32,
+      394.16
+    ],
+    [
+      4,
+      10,
+      39,
+      397.96,
+      399.82
+    ],
+    [
+      4,
+      39,
+      88,
+      401.34,
+      404.34
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-15</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Visit</span><span> </span><span>to</span><span> </span><span>Branley</span><span> </span><span>Castle</span></span></div><div><div><div><span><span>11</span></span><span><span>Before</span><span> </span><span>Queen</span><span> </span><span>Elizabeth</span><span> </span><span>I</span><span> </span><span>visited</span><span> </span><span>the</span><span> </span><span>castle</span><span> </span><span>in</span><span> </span><span>1576</span><span>,</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>repairs</span><span> </span><span>were</span><span> </span><span>carried</span><span> </span><span>out</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>guest</span><span> </span><span>rooms</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>a</span><span> </span><span>new</span><span> </span><span>building</span><span> </span><span>was</span><span> </span><span>constructed</span><span> </span><span>for</span><span> </span><span>her</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>a</span><span> </span><span>fire</span><span> </span><span>damaged</span><span> </span><span>part</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>main</span><span> </span><span>hall</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>In</span><span> </span><span>1982</span><span>, </span><span>the</span><span> </span><span>castle</span><span> </span><span>was</span><span> </span><span>sold</span><span> </span><span>to</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>government</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>Fenys</span><span> </span><span>family</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>an</span><span> </span><span>entertainment</span><span> </span><span>company</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>In</span><span> </span><span>some</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>rooms</span><span>, </span><span>visitors</span><span> </span><span>can</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>speak</span><span> </span><span>to</span><span> </span><span>experts</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>history</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>castle</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>interact</span><span> </span><span>with</span><span> </span><span>actors</span><span> </span><span>dressed</span><span> </span><span>as</span><span> </span><span>famous</span><span> </span><span>characters</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>see</span><span> </span><span>models</span><span> </span><span>of</span><span> </span><span>historical</span><span> </span><span>figures</span><span> </span><span>moving</span><span> </span><span>and</span><span> </span><span>talking</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>14</span></span><span><span>In</span><span> </span><span>the</span><span> </span><span>castle</span><span> </span><span>park</span><span>, </span><span>visitors</span><span> </span><span>can</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>see</span><span> </span><span>an</span><span> </span><span>800-year-old</span><span> </span><span>tree</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>go</span><span> </span><span>to</span><span> </span><span>an</span><span> </span><span>art</span><span> </span><span>exhibition</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>visit</span><span> </span><span>a</span><span> </span><span>small</span><span> </span><span>zoo</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>15</span></span><span><span>At</span><span> </span><span>the</span><span> </span><span>end</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>visit</span><span>, </span><span>the</span><span> </span><span>group</span><span> </span><span>will</span><span> </span><span>have</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>afternoon</span><span> </span><span>tea</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>conservatory</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>chance</span><span> </span><span>to</span><span> </span><span>meet</span><span> </span><span>the</span><span> </span><span>castle</span><span>'</span><span>s</span><span> </span><span>owners</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>a</span><span> </span><span>photograph</span><span> </span><span>together</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>Great</span><span> </span><span>Staircase</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 16-20</strong></div><div><div><p>Label the plan below.</p><p>Choose the correct letter, <strong>A-H</strong>, next to Questions 16-20.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam14-t2-l2-qimg-1.jpg\"></div><div><div><span><span>16</span></span><span><span>Starting</span><span> </span><span>point</span><span> </span><span>for</span><span> </span><span>walking</span><span> </span><span>the</span><span> </span><span>walls</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Bow</span><span> </span><span>and</span><span> </span><span>arrow</span><span> </span><span>display</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>Hunting</span><span> </span><span>birds</span><span> </span><span>display</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>Traditional</span><span> </span><span>dancing</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>Shop</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

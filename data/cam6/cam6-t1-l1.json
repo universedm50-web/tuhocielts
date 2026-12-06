@@ -164,7 +164,7 @@
       "word": "membership",
       "ipa": "/ˈmembəʃɪp/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Business & Economy"
@@ -237,7 +237,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -321,7 +321,7 @@
       "word": "primarily",
       "ipa": "/praɪˈmerəli/",
       "pos": "adv",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -364,7 +364,7 @@
       "word": "vice versa",
       "ipa": "/ˌvaɪs ˈvɜːsə/",
       "pos": "adv",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Media & Communication"
       ],
@@ -1168,6 +1168,174 @@
       ],
       "found_in": "question",
       "context": "Additional facility: ____ (4) (restaurant opening soon)"
+    },
+    {
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "e rằng, rất tiếc (dùng để từ chối hoặc xác nhận một cách lịch sự)",
+      "word_family": [
+        "unafraid (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "No, I'm afraid we don't."
+    },
+    {
+      "word": "direct",
+      "ipa": "/dəˈrekt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Health & Medicine",
+        "Education & Learning"
+      ],
+      "meaning_vi": "trực tiếp, thẳng thắn",
+      "word_family": [
+        "direct (adv.)",
+        "direct (v.)",
+        "directed (adj.)",
+        "direction (n.)",
+        "directional (adj.)",
+        "directive (n.)",
+        "directive (adj.)",
+        "directly (adv.)",
+        "directness (n.)",
+        "director (n.)",
+        "directorate (n.)",
+        "directorial (adj.)",
+        "directorship (n.)",
+        "directory (n.)",
+        "indirect (adj.)",
+        "indirectly (adv.)",
+        "indirectness (n.)",
+        "misdirect (v.)",
+        "misdirection (n.)",
+        "redirect (v.)",
+        "redirection (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I'll give you his direct line number."
+    },
+    {
+      "word": "exactly",
+      "ipa": "/ɪɡˈzæktli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "chính xác, đích xác",
+      "word_family": [
+        "exact (adj.)",
+        "exact (v.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
+      ],
+      "found_in": "passage",
+      "context": "So when exactly?"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "What kind of membership are you interested in?"
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "both",
+      "context": "We do have a keep fit studio, which is very popular with members, and then as well as that, there's swimming of course."
+    },
+    {
+      "word": "relaxing",
+      "ipa": "/rɪˈlæksɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "thư giãn, thoải mái",
+      "word_family": [
+        "relax (v.)",
+        "relaxation (n.)",
+        "relaxed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "What about relaxing after exercise?"
+    },
+    {
+      "word": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thực thi, sử dụng (quyền lợi, quyền lực)",
+      "word_family": [
+        "exercise (n.)",
+        "exercisable (adj.)",
+        "exerciser (n.)",
+        "unexercised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "What about relaxing after exercise?"
     }
   ],
   "phrasal_verbs": [
@@ -1343,5 +1511,745 @@
         "Travel, Leisure & Sports"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam6/cam6-t1-l1.mp3",
+  "audio_duration": 433.76,
+  "audio_sync": [
+    [
+      0,
+      11,
+      107,
+      0.46,
+      7.93
+    ],
+    [
+      0,
+      108,
+      162,
+      9.36,
+      13.54
+    ],
+    [
+      0,
+      163,
+      228,
+      28.57,
+      31.93
+    ],
+    [
+      0,
+      229,
+      307,
+      32.73,
+      37.95
+    ],
+    [
+      1,
+      7,
+      45,
+      37.95,
+      45.42
+    ],
+    [
+      1,
+      46,
+      67,
+      45.42,
+      46.96
+    ],
+    [
+      1,
+      68,
+      106,
+      46.96,
+      49.16
+    ],
+    [
+      1,
+      107,
+      126,
+      49.58,
+      50.3
+    ],
+    [
+      2,
+      5,
+      24,
+      50.3,
+      51.74
+    ],
+    [
+      2,
+      25,
+      111,
+      52.4,
+      56.38
+    ],
+    [
+      3,
+      11,
+      52,
+      60.3,
+      62.84
+    ],
+    [
+      3,
+      53,
+      97,
+      63.64,
+      67.1
+    ],
+    [
+      3,
+      98,
+      117,
+      68.83,
+      69.71
+    ],
+    [
+      3,
+      118,
+      219,
+      70.65,
+      76.65
+    ],
+    [
+      3,
+      220,
+      266,
+      78.04,
+      81.76
+    ],
+    [
+      4,
+      7,
+      45,
+      81.76,
+      81.86
+    ],
+    [
+      4,
+      46,
+      67,
+      81.76,
+      90.63
+    ],
+    [
+      4,
+      68,
+      106,
+      90.63,
+      92.79
+    ],
+    [
+      4,
+      107,
+      126,
+      93.21,
+      93.93
+    ],
+    [
+      5,
+      5,
+      24,
+      94.47,
+      95.35
+    ],
+    [
+      5,
+      25,
+      111,
+      95.89,
+      99.85
+    ],
+    [
+      6,
+      7,
+      17,
+      100.57,
+      100.91
+    ],
+    [
+      6,
+      18,
+      46,
+      101.53,
+      102.57
+    ],
+    [
+      7,
+      5,
+      43,
+      103.21,
+      105.07
+    ],
+    [
+      8,
+      7,
+      31,
+      106.06,
+      107.58
+    ],
+    [
+      8,
+      32,
+      60,
+      108.06,
+      109.76
+    ],
+    [
+      9,
+      5,
+      25,
+      110.34,
+      111.42
+    ],
+    [
+      9,
+      26,
+      49,
+      112.08,
+      113.16
+    ],
+    [
+      10,
+      7,
+      21,
+      114.01,
+      115.33
+    ],
+    [
+      10,
+      22,
+      74,
+      116.25,
+      118.73
+    ],
+    [
+      11,
+      5,
+      15,
+      119.43,
+      120.17
+    ],
+    [
+      11,
+      16,
+      26,
+      120.93,
+      121.73
+    ],
+    [
+      11,
+      27,
+      55,
+      122.13,
+      123.31
+    ],
+    [
+      12,
+      7,
+      16,
+      123.31,
+      125.12
+    ],
+    [
+      12,
+      17,
+      79,
+      125.12,
+      128.72
+    ],
+    [
+      12,
+      80,
+      199,
+      129.44,
+      135.96
+    ],
+    [
+      13,
+      5,
+      43,
+      136.52,
+      138.58
+    ],
+    [
+      14,
+      7,
+      38,
+      139.26,
+      141.12
+    ],
+    [
+      15,
+      5,
+      30,
+      141.12,
+      143.18
+    ],
+    [
+      15,
+      31,
+      49,
+      143.76,
+      144.6
+    ],
+    [
+      16,
+      7,
+      48,
+      145.84,
+      148.06
+    ],
+    [
+      16,
+      49,
+      101,
+      148.98,
+      151.94
+    ],
+    [
+      16,
+      102,
+      154,
+      152.74,
+      155.4
+    ],
+    [
+      17,
+      5,
+      40,
+      156.3,
+      158.3
+    ],
+    [
+      17,
+      41,
+      85,
+      158.8,
+      160.84
+    ],
+    [
+      18,
+      7,
+      67,
+      161.48,
+      164.76
+    ],
+    [
+      18,
+      68,
+      135,
+      165.16,
+      168.46
+    ],
+    [
+      19,
+      5,
+      17,
+      169.16,
+      169.7
+    ],
+    [
+      20,
+      11,
+      105,
+      172.58,
+      179.76
+    ],
+    [
+      20,
+      106,
+      146,
+      205.54,
+      208.88
+    ],
+    [
+      21,
+      7,
+      53,
+      212.42,
+      214.54
+    ],
+    [
+      22,
+      5,
+      8,
+      215.24,
+      215.52
+    ],
+    [
+      22,
+      9,
+      29,
+      215.76,
+      217.38
+    ],
+    [
+      22,
+      30,
+      51,
+      217.38,
+      218.42
+    ],
+    [
+      23,
+      7,
+      54,
+      219.54,
+      221.78
+    ],
+    [
+      24,
+      5,
+      11,
+      222.38,
+      222.96
+    ],
+    [
+      24,
+      12,
+      34,
+      223.38,
+      224.18
+    ],
+    [
+      25,
+      7,
+      108,
+      224.18,
+      231.92
+    ],
+    [
+      25,
+      109,
+      167,
+      232.6,
+      235.82
+    ],
+    [
+      26,
+      5,
+      22,
+      236.52,
+      237.24
+    ],
+    [
+      26,
+      23,
+      44,
+      237.9,
+      238.78
+    ],
+    [
+      27,
+      7,
+      40,
+      239.99,
+      243.73
+    ],
+    [
+      27,
+      41,
+      110,
+      244.47,
+      250.53
+    ],
+    [
+      27,
+      111,
+      128,
+      250.53,
+      251.67
+    ],
+    [
+      27,
+      129,
+      175,
+      251.67,
+      255.87
+    ],
+    [
+      28,
+      5,
+      21,
+      256.81,
+      257.67
+    ],
+    [
+      28,
+      22,
+      47,
+      258.33,
+      259.83
+    ],
+    [
+      29,
+      7,
+      118,
+      260.73,
+      269.61
+    ],
+    [
+      29,
+      119,
+      168,
+      270.21,
+      272.41
+    ],
+    [
+      30,
+      5,
+      11,
+      273.15,
+      273.69
+    ],
+    [
+      30,
+      12,
+      28,
+      273.97,
+      275.19
+    ],
+    [
+      31,
+      7,
+      65,
+      275.99,
+      280.45
+    ],
+    [
+      32,
+      5,
+      68,
+      280.45,
+      284.95
+    ],
+    [
+      33,
+      7,
+      20,
+      285.69,
+      286.17
+    ],
+    [
+      34,
+      5,
+      72,
+      287.05,
+      291.95
+    ],
+    [
+      35,
+      7,
+      49,
+      293.21,
+      295.81
+    ],
+    [
+      35,
+      50,
+      93,
+      297.07,
+      301.81
+    ],
+    [
+      35,
+      94,
+      134,
+      302.61,
+      304.49
+    ],
+    [
+      36,
+      5,
+      59,
+      305.13,
+      307.69
+    ],
+    [
+      36,
+      60,
+      122,
+      307.69,
+      311.35
+    ],
+    [
+      37,
+      7,
+      10,
+      312.07,
+      312.35
+    ],
+    [
+      37,
+      11,
+      63,
+      312.57,
+      315.29
+    ],
+    [
+      38,
+      5,
+      8,
+      315.29,
+      315.91
+    ],
+    [
+      38,
+      9,
+      31,
+      315.91,
+      316.85
+    ],
+    [
+      39,
+      7,
+      56,
+      317.69,
+      320.33
+    ],
+    [
+      40,
+      5,
+      38,
+      321.21,
+      323.01
+    ],
+    [
+      41,
+      7,
+      44,
+      323.69,
+      326.51
+    ],
+    [
+      42,
+      5,
+      11,
+      327.13,
+      327.63
+    ],
+    [
+      42,
+      12,
+      40,
+      328.03,
+      329.47
+    ],
+    [
+      43,
+      7,
+      75,
+      330.25,
+      336.87
+    ],
+    [
+      43,
+      76,
+      165,
+      336.87,
+      345.67
+    ],
+    [
+      44,
+      5,
+      34,
+      345.67,
+      347.69
+    ],
+    [
+      44,
+      35,
+      67,
+      347.69,
+      349.47
+    ],
+    [
+      44,
+      68,
+      107,
+      350.33,
+      352.43
+    ],
+    [
+      45,
+      7,
+      113,
+      353.83,
+      359.79
+    ],
+    [
+      45,
+      114,
+      221,
+      360.69,
+      366.71
+    ],
+    [
+      46,
+      5,
+      9,
+      366.71,
+      366.81
+    ],
+    [
+      46,
+      10,
+      38,
+      366.71,
+      368.47
+    ],
+    [
+      47,
+      7,
+      28,
+      369.75,
+      380.2
+    ],
+    [
+      47,
+      29,
+      66,
+      380.2,
+      381.86
+    ],
+    [
+      47,
+      67,
+      82,
+      382.5,
+      391
+    ],
+    [
+      48,
+      5,
+      12,
+      391,
+      391.48
+    ],
+    [
+      49,
+      7,
+      51,
+      392.47,
+      394.49
+    ],
+    [
+      50,
+      11,
+      40,
+      397.86,
+      399.96
+    ],
+    [
+      50,
+      41,
+      90,
+      400.78,
+      403.7
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-4</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><span><span>Notes</span><span> </span><span>on</span><span> </span><span>sports</span><span> </span><span>club</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span> </span><span>of</span><span> </span><span>club</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Kingswell\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Facilities</span><span> </span><span>available</span><span>:</span></span></strong><ul><li><span><span>Golf</span></span></li><li><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><strong><span><span>Classes</span><span> </span><span>available</span><span>:</span></span></strong><ul><li><span><span>Kick-boxing</span></span></li><li><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></div><div><strong><span><span>Additional</span><span> </span><span>facility</span><span>:</span></span></strong><ul><li><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>(</span><span>restaurant</span><span> </span><span>opening</span><span> </span><span>soon</span><span>)</span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 5-8</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN TWO NUMBERS</strong> for each answer.</p></div><div><table><caption><div><span><span>MEMBERSHIP</span><span> </span><span>SCHEMES</span></span></div></caption><tbody><tr><th><span><span>Type</span></span></th><th><span><span>Use</span><span> </span><span>of</span><span> </span><span>facilities</span></span></th><th><span><span>Cost</span><span> </span><span>of</span><span> </span><span>classes</span></span></th><th><span><span>Times</span></span></th><th><span><span>Joining</span><span> </span><span>fee</span></span></th><th><span><span>Annual</span><span> </span><span>subscription</span><span> </span><span>fee</span></span></th></tr><tr><td><span><span>GOLD</span></span></td><td><span><span>All</span></span></td><td><span><span>Free</span></span></td><td><span><span>Any</span><span> </span><span>time</span></span></td><td><span><span>£</span><span>250</span></span></td><td><span><span>£</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td></tr><tr><td><span><span>SILVER</span></span></td><td><span><span>All</span></span></td><td><span><span>£</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td><td><span><span>from</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>am</span><span> </span><span>to</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>pm</span></span></td><td><span><span>£</span><span>225</span></span></td><td><span><span>£</span><span>300</span></span></td></tr><tr><td><span><span>BRONZE</span></span></td><td><span><span>Restricted</span></span></td><td><span><span>£</span><span>3</span></span></td><td><span><span>from</span><span> </span><span>10</span><span>.</span><span>30</span><span> </span><span>to</span><span> </span><span>3</span><span>.</span><span>30</span><span> </span><span>weekdays</span><span> </span><span>only</span></span></td><td><span><span>£</span><span>50</span></span></td><td><span><span>£</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 9 and 10</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>9</span></span><span><span>To</span><span> </span><span>join</span><span> </span><span>the</span><span> </span><span>centre</span><span>, </span><span>you</span><span> </span><span>need</span><span> </span><span>to</span><span> </span><span>book</span><span> </span><span>an</span><span> </span><span>instructor</span><span>'</span><span>s</span><span><input placeholder=\"9\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>.</span></span></div><div><span><span>10</span></span><span><span>To</span><span> </span><span>book</span><span> </span><span>a</span><span> </span><span>trial</span><span> </span><span>session</span><span>, </span><span>speak</span><span> </span><span>to</span><span> </span><span>David</span><span><input placeholder=\"10\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>(</span><span>0458</span><span> </span><span>95311</span><span>).</span></span></div></div></div></div></div>"
 }

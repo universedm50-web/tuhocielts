@@ -422,7 +422,7 @@
       "word": "combination",
       "ipa": "/ˌkɒmbɪˈneɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -462,7 +462,7 @@
       "word": "conclude",
       "ipa": "/kənˈkluːd/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -970,7 +970,7 @@
       "word": "factor",
       "ipa": "/ˈfæktə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -1091,7 +1091,7 @@
       "word": "impact",
       "ipa": "/ˈɪmpækt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1125,7 +1125,7 @@
       "word": "investigate",
       "ipa": "/ɪnˈvestɪɡeɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -1843,7 +1843,7 @@
       "word": "strategy",
       "ipa": "/ˈstrætədʒi/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -2007,7 +2007,7 @@
       "word": "undergo",
       "ipa": "/ˌʌndəˈɡəʊ/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine"
       ],
@@ -2134,6 +2134,664 @@
       ],
       "found_in": "question",
       "context": "found that listening to music improved hospital patients’ sense of wellbeing and reduced the length of their stay."
+    },
+    {
+      "word": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sự lựa chọn",
+      "word_family": [
+        "choice (adj.)",
+        "choose (v.)",
+        "choosy (adj.)",
+        "choosiness (n.)",
+        "chosen (adj.)",
+        "chooser (n.)",
+        "unchosen (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The researchers also explored the patients' choice of music, and their findings showed that a wide variety of music styles was evident."
+    },
+    {
+      "word": "control",
+      "ipa": "/kənˈtrəʊl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "History & Archaeology",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "quyền kiểm soát, sự kiểm soát",
+      "word_family": [
+        "control (v.)",
+        "controllable (adj.)",
+        "uncontrollable (adj.)",
+        "uncontrollably (adv.)",
+        "controlled (adj.)",
+        "uncontrolled (adj.)",
+        "controlling (adj.)",
+        "controller (n.)",
+        "self-control (n.)",
+        "self-controlled (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Currently, the main strategy for improving recovery is medication to control pain."
+    },
+    {
+      "word": "difficulty",
+      "ipa": "/ˈdɪfɪkəlti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "khó khăn, trở ngại",
+      "word_family": [
+        "difficult (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They may have difficulty mobilizing, and even sitting up in bed can feel too much."
+    },
+    {
+      "word": "discover",
+      "ipa": "/dɪˈskʌvə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "phát hiện, khám phá",
+      "word_family": [
+        "discoverer (n.)",
+        "discovery (n.)",
+        "discoverable (adj.)",
+        "undiscovered (adj.)",
+        "rediscover (v.)",
+        "rediscovery (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They discovered that patients who had been played music reported feeling happier and more satisfied."
+    },
+    {
+      "word": "everyday",
+      "ipa": "/ˈevrideɪ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "hằng ngày, thông thường",
+      "word_family": [
+        "day (n.)",
+        "daily (adj./adv.)",
+        "everydayness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But music is still not an everyday part of the post-surgical phase despite a wealth of relevant studies supporting its potential in recovery."
+    },
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪə.ri.əns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "kinh nghiệm, trải nghiệm",
+      "word_family": [
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
+      "found_in": "both",
+      "context": "When asked to report their experience of listening to music, surgical patients said that either they had no feelings of anxiety at any point, or those feelings were only slight."
+    },
+    {
+      "word": "focus",
+      "ipa": "/ˈfəʊ.kəs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "History & Archaeology",
+        "Media & Communication",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "tập trung vào",
+      "word_family": [
+        "focus (n.)",
+        "focal (adj.)",
+        "focused (adj.)",
+        "unfocused (adj.)",
+        "refocus (v.)"
+      ],
+      "found_in": "both",
+      "context": "Clearly, there's more to learn about this area, and the team now plan to focus their next research on the most appropriate volume to play the music at."
+    },
+    {
+      "word": "general",
+      "ipa": "/ˈdʒenrəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Work & Career",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chung, phổ quát",
+      "word_family": [
+        "general (n.)",
+        "generalise (v.)",
+        "generalize (v.)",
+        "generalisation (n.)",
+        "generalization (n.)",
+        "generalised (adj.)",
+        "generalized (adj.)",
+        "generally (adv.)",
+        "generality (n.)",
+        "generalship (n.)",
+        "generalist (n.)",
+        "generalist (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Didn't make much difference, and it even worked when patients were played music under general anesthetic, although the positive effects were greater when patients were awake."
+    },
+    {
+      "word": "headphones",
+      "ipa": "/ˈhedfəʊnz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tai nghe chụp đầu",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Some of the patients listened to music with headphones, but it was quiet enough not to prevent them from being able to communicate with nurses and other staff."
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Currently, the main strategy for improving recovery is medication to control pain."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It will be interesting to see that if it's..."
+    },
+    {
+      "word": "length",
+      "ipa": "/leŋθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Media & Communication",
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chiều dài, độ dài",
+      "word_family": [
+        "lengthen (v.)",
+        "lengthy (adj.)",
+        "lengthily (adv.)",
+        "lengthiness (n.)",
+        "lengthways (adv.)",
+        "lengthwise (adv.)",
+        "lengthwise (adj.)",
+        "long (adj.)",
+        "long (adv.)",
+        "longish (adj.)"
+      ],
+      "found_in": "both",
+      "context": "In the post-operative phase, and the length of their stay was shorter than for patients who had not listened to any music."
+    },
+    {
+      "word": "pain",
+      "ipa": "/peɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "nỗi đau, sự đau đớn",
+      "word_family": [
+        "pain (v.)",
+        "pained (adj.)",
+        "painful (adj.)",
+        "painfully (adv.)",
+        "painfulness (n.)",
+        "painless (adj.)",
+        "painlessly (adv.)",
+        "painlessness (n.)",
+        "painkiller (n.)",
+        "painkilling (adj.)",
+        "painstaking (adj.)",
+        "painstakingly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Currently, the main strategy for improving recovery is medication to control pain."
+    },
+    {
+      "word": "positive",
+      "ipa": "/ˈpɒzətɪv/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature",
+        "Work & Career",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "tích cực, lạc quan",
+      "word_family": [
+        "positive (n.)",
+        "positively (adv.)",
+        "positivity (n.)",
+        "positiveness (n.)",
+        "positivism (n.)",
+        "positivist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Didn't make much difference, and it even worked when patients were played music under general anesthetic, although the positive effects were greater when patients were awake."
+    },
+    {
+      "word": "prefer",
+      "ipa": "/prɪˈfɜːr/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thích hơn, ưa chuộng hơn",
+      "word_family": [
+        "preference (n.)",
+        "preferable (adj.)",
+        "preferably (adv.)",
+        "preferential (adj.)",
+        "preferentially (adv.)",
+        "preferred (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "And if they prefer, recordings taken from nature can be just as good as music."
+    },
+    {
+      "word": "relax",
+      "ipa": "/rɪˈlæks/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "thư giãn, nghỉ ngơi",
+      "word_family": [
+        "relaxation (n.)",
+        "relaxed (adj.)",
+        "relaxing (adj.)",
+        "unrelaxed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "A lot of people listen to music in daily life as a way to relax and forget their problems."
+    },
+    {
+      "word": "research",
+      "ipa": "/rɪˈsɜːtʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Media & Communication",
+        "Health & Medicine",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nghiên cứu",
+      "word_family": [
+        "research (v.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Earlier this year, a research team set out to assess all the available evidence so that they could highlight the potential for music in surgical recovery."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "both",
+      "context": "And I look forward to reading the results of their study."
+    },
+    {
+      "word": "staff",
+      "ipa": "/stɑːf/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "đội ngũ nhân viên",
+      "word_family": [
+        "staff (v.)",
+        "staffed (adj.)",
+        "staffing (n.)",
+        "overstaffed (adj.)",
+        "understaffed (adj.)",
+        "unstaffed (adj.)",
+        "staffroom (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Some of the patients listened to music with headphones, but it was quiet enough not to prevent them from being able to communicate with nurses and other staff."
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "đề nghị, gợi ý",
+      "word_family": [
+        "suggestion (n.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "All the evidence suggests that music has a positive effect on post-operative patients."
+    },
+    {
+      "word": "suppose",
+      "ipa": "/səˈpəʊz/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Science & Space"
+      ],
+      "meaning_vi": "cho rằng, đoán là",
+      "word_family": [
+        "supposed (adj.)",
+        "supposedly (adv.)",
+        "supposition (n.)",
+        "suppositional (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I suppose it was something familiar, and gave them something they could control."
+    },
+    {
+      "word": "total",
+      "ipa": "/ˈtəʊtl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tổng cộng, toàn bộ",
+      "word_family": [
+        "total (n.)",
+        "total (v.)",
+        "totality (n.)",
+        "totally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "They identified nearly a hundred trials involving a total of seven thousand patients who were played recorded music as part of their post-operative care."
+    },
+    {
+      "word": "bed",
+      "ipa": "/bed/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đáy (hồ, sông, biển)",
+      "word_family": [
+        "bed (v.)",
+        "bedded (adj.)",
+        "bedding (n.)",
+        "embed (v.)",
+        "embedded (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They may have difficulty mobilizing, and even sitting up in bed can feel too much."
+    },
+    {
+      "word": "disturbed",
+      "ipa": "/dɪˈstɜːbd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
+      "meaning_vi": "lo lắng, băn khoăn, bất an",
+      "word_family": [
+        "disturb (v.)",
+        "disturbance (n.)",
+        "disturbing (adj.)",
+        "disturbingly (adv.)",
+        "undisturbed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They may also be negatively affected by having their routine disturbed."
+    },
+    {
+      "word": "medium",
+      "ipa": "/ˈmiː.di.əm/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "phương tiện (số ít của media)",
+      "word_family": [
+        "medium (adj.)",
+        "media (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And this can be administered to patients in the short, medium or longer term."
+    },
+    {
+      "word": "supporting",
+      "ipa": "/səˈpɔː.tɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "phụ trợ, hỗ trợ",
+      "word_family": [
+        "support (n./v.)",
+        "supporter (n.)",
+        "supportive (adj.)",
+        "supportively (adv.)",
+        "unsupported (adj.)",
+        "unsupportive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But music is still not an everyday part of the post-surgical phase despite a wealth of relevant studies supporting its potential in recovery."
+    },
+    {
+      "word": "testing",
+      "ipa": "/ˈtestɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "việc kiểm tra, thi cử",
+      "word_family": [
+        "test (n.)",
+        "test (v.)",
+        "tester (n.)",
+        "testing (adj.)",
+        "testable (adj.)",
+        "untested (adj.)",
+        "retest (v.)",
+        "retest (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The research involved testing music before, during, or after operations, or a combination."
     }
   ],
   "phrasal_verbs": [
@@ -2299,5 +2957,346 @@
         "Culture, Art & Language"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam21/cam21-t4-l4.mp3",
+  "audio_duration": 429.72,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0,
+      0.82
+    ],
+    [
+      0,
+      21,
+      137,
+      1.8,
+      9.36
+    ],
+    [
+      0,
+      138,
+      191,
+      11.05,
+      16.29
+    ],
+    [
+      0,
+      192,
+      240,
+      66.84,
+      71.86
+    ],
+    [
+      1,
+      4,
+      117,
+      75.41,
+      82.19
+    ],
+    [
+      1,
+      118,
+      193,
+      83.38,
+      87.52
+    ],
+    [
+      1,
+      194,
+      271,
+      88.26,
+      92.36
+    ],
+    [
+      1,
+      272,
+      361,
+      93.52,
+      98.38
+    ],
+    [
+      1,
+      362,
+      444,
+      99.18,
+      103.72
+    ],
+    [
+      1,
+      445,
+      516,
+      104.52,
+      108.26
+    ],
+    [
+      1,
+      517,
+      670,
+      108.8,
+      118.14
+    ],
+    [
+      1,
+      671,
+      753,
+      119.53,
+      124.79
+    ],
+    [
+      1,
+      754,
+      831,
+      125.53,
+      129.63
+    ],
+    [
+      1,
+      832,
+      873,
+      129.99,
+      131.87
+    ],
+    [
+      1,
+      874,
+      1015,
+      132.51,
+      141.45
+    ],
+    [
+      1,
+      1016,
+      1170,
+      142.5,
+      151.38
+    ],
+    [
+      1,
+      1171,
+      1324,
+      152.31,
+      161.87
+    ],
+    [
+      1,
+      1325,
+      1398,
+      162.87,
+      166.47
+    ],
+    [
+      1,
+      1399,
+      1499,
+      167.64,
+      173.42
+    ],
+    [
+      1,
+      1500,
+      1622,
+      173.42,
+      180.66
+    ],
+    [
+      1,
+      1623,
+      1758,
+      182.32,
+      190.44
+    ],
+    [
+      1,
+      1759,
+      1832,
+      191.16,
+      196.38
+    ],
+    [
+      1,
+      1833,
+      1992,
+      197.27,
+      205.31
+    ],
+    [
+      1,
+      1993,
+      2072,
+      206.59,
+      211.87
+    ],
+    [
+      1,
+      2073,
+      2144,
+      212.74,
+      217.32
+    ],
+    [
+      1,
+      2145,
+      2235,
+      218.08,
+      224.36
+    ],
+    [
+      1,
+      2236,
+      2288,
+      225.45,
+      228.21
+    ],
+    [
+      1,
+      2289,
+      2329,
+      228.73,
+      230.71
+    ],
+    [
+      1,
+      2330,
+      2507,
+      236.03,
+      246.65
+    ],
+    [
+      1,
+      2508,
+      2606,
+      247.91,
+      253.35
+    ],
+    [
+      1,
+      2607,
+      2697,
+      254.92,
+      260
+    ],
+    [
+      1,
+      2698,
+      2850,
+      260.1,
+      270.52
+    ],
+    [
+      1,
+      2851,
+      2932,
+      271.52,
+      277.28
+    ],
+    [
+      1,
+      2933,
+      3107,
+      277.28,
+      287.42
+    ],
+    [
+      1,
+      3108,
+      3194,
+      288.82,
+      293.7
+    ],
+    [
+      1,
+      3195,
+      3251,
+      294.18,
+      297.58
+    ],
+    [
+      1,
+      3252,
+      3342,
+      298.48,
+      303.3
+    ],
+    [
+      1,
+      3343,
+      3428,
+      303.68,
+      308.66
+    ],
+    [
+      1,
+      3429,
+      3509,
+      309.73,
+      313.65
+    ],
+    [
+      1,
+      3510,
+      3647,
+      314.97,
+      322.69
+    ],
+    [
+      1,
+      3648,
+      3721,
+      323.69,
+      327.63
+    ],
+    [
+      1,
+      3722,
+      3800,
+      328.37,
+      333.85
+    ],
+    [
+      1,
+      3801,
+      3921,
+      335.13,
+      341.93
+    ],
+    [
+      1,
+      3922,
+      4073,
+      343.58,
+      352.68
+    ],
+    [
+      1,
+      4074,
+      4131,
+      353.2,
+      355.8
+    ],
+    [
+      1,
+      4132,
+      4177,
+      356.63,
+      359.55
+    ],
+    [
+      2,
+      10,
+      39,
+      362.27,
+      364.47
+    ],
+    [
+      2,
+      40,
+      99,
+      365.59,
+      369.79
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Music</span><span> </span><span>therapy</span><span> </span><span>for</span><span> </span><span>surgical</span><span> </span><span>patients</span></span></div><div><div><strong><span><span>Background</span></span></strong><ul><li><span><span>Surgery</span><span> </span><span>impacts</span><span> </span><span>patients</span><span> </span><span>because</span><span> </span><span>they</span><span> </span><span>may</span><span> </span><span>experience</span><span> </span><span>discomfort</span><span> </span><span>or</span><span> </span><span>unwelcome</span><span> </span><span>changes</span><span> </span><span>to</span><span> </span><span>their</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span><span>.</span></span></li><li><span><span>Current</span><span> </span><span>post-surgical</span><span> </span><span>strategies</span><span> </span><span>focus</span><span> </span><span>mainly</span><span> </span><span>on</span><span> </span><span>pain</span><span> </span><span>relief</span><span>.</span></span></li></ul></div><div><strong><span><span>Recent</span><span> </span><span>research</span></span></strong><ul><li><div><span><span>A</span><span> </span><span>study</span><span> </span><span>reviewed</span><span> </span><span>data</span><span> </span><span>from</span><span> </span><span>about</span><span> </span><span>100</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span><span>and</span><span> </span><span>found</span><span> </span><span>that</span><span> </span><span>listening</span><span> </span><span>to</span><span> </span><span>music</span></span></div><ul><li><span><span>improved</span><span> </span><span>hospital</span><span> </span><span>patients</span><span>’ </span><span>sense</span><span> </span><span>of</span><span> </span><span>wellbeing</span><span>.</span></span></li><li><span><span>reduced</span><span> </span><span>the</span><span> </span><span>length</span><span> </span><span>of</span><span> </span><span>their</span><span> </span><span>stay</span><span>.</span></span></li></ul></li><li><span><span>The</span><span> </span><span>patients</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>study</span><span> </span><span>all</span><span> </span><span>listened</span><span> </span><span>to</span><span> </span><span>music</span><span> </span><span>with</span><span> </span><span>a</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span><span>effect</span><span>.</span></span></li><li><span><span>The</span><span> </span><span>music</span><span> </span><span>was</span><span> </span><span>mostly</span><span> </span><span>played</span><span> </span><span>through</span><span> </span><span>music</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span><span>.</span></span></li><li><span><span>Patients</span><span> </span><span>reported</span><span> </span><span>an</span><span> </span><span>absence</span><span> </span><span>or</span><span> </span><span>low</span><span> </span><span>levels</span><span> </span><span>of</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>.</span></span></li><li><span><span>Medical</span><span> </span><span>records</span><span> </span><span>confirmed</span><span> </span><span>that</span><span> </span><span>patients</span><span> </span><span>who</span><span> </span><span>were</span><span> </span><span>played</span><span> </span><span>music</span><span> </span><span>in</span><span> </span><span>hospital</span><span> </span><span>needed</span><span> </span><span>less</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span><span>than</span><span> </span><span>those</span><span> </span><span>who</span><span> </span><span>weren</span><span>’</span><span>t</span><span> </span><span>played</span><span> </span><span>music</span><span>.</span></span></li><li><span><span>The</span><span> </span><span>best</span><span> </span><span>results</span><span> </span><span>were</span><span> </span><span>achieved</span><span> </span><span>when</span><span> </span><span>patients</span><span> </span><span>were</span><span> </span><span>played</span><span> </span><span>music</span><span> </span><span>while</span><span> </span><span>they</span><span> </span><span>were</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>.</span></span></li><li><span><span>The</span><span> </span><span>study</span><span> </span><span>concluded</span><span> </span><span>that</span><span> </span><span>playing</span><span> </span><span>music</span><span> </span><span>was</span><span> </span><span>effective</span><span> </span><span>because</span><span> </span><span>it</span><span> </span><span>served</span><span> </span><span>as</span><span> </span><span>a</span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>.</span></span></li><li><span><span>The</span><span> </span><span>researchers</span><span> </span><span>recommend</span><span> </span><span>playing</span><span> </span><span>either</span><span> </span><span>music</span><span> </span><span>or</span><span> </span><span>sounds</span><span> </span><span>from</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span><span>to</span><span> </span><span>all</span><span> </span><span>surgical</span><span> </span><span>patients</span><span>.</span></span></li><li><span><span>A</span><span> </span><span>future</span><span> </span><span>study</span><span> </span><span>will</span><span> </span><span>investigate</span><span> </span><span>the</span><span> </span><span>best</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>for</span><span> </span><span>the</span><span> </span><span>music</span><span>.</span></span></li></ul></div></div></div></div></div>"
 }

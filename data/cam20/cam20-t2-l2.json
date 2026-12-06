@@ -176,7 +176,7 @@
       "word": "delighted",
       "ipa": "/dɪˈlaɪ.tɪd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -985,7 +985,7 @@
       "word": "major",
       "ipa": "/ˈmeɪ.dʒər/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language",
         "Travel, Leisure & Sports"
@@ -1110,7 +1110,7 @@
       "word": "affect",
       "ipa": "/əˈfekt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1162,7 +1162,7 @@
       "word": "essential",
       "ipa": "/ɪˈsen.ʃəl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1247,7 +1247,7 @@
       "word": "duty",
       "ipa": "/ˈdjuː.ti/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1358,7 +1358,7 @@
       "word": "canal",
       "ipa": "/kəˈnæl/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Travel, Leisure & Sports"
@@ -1622,7 +1622,7 @@
       "word": "participate",
       "ipa": "/pɑːˈtɪs.ɪ.peɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1642,7 +1642,7 @@
       "word": "requirement",
       "ipa": "/rɪˈkwaɪə.mənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1717,12 +1717,339 @@
       ],
       "found_in": "question",
       "context": "flexibility"
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "both",
+      "context": "…d make residents and visitors feel welcome at local events.At first, I'll mention just a few of the activities that volunteers carry out.One is to walk around the town center streets wearing our volunteer T-shirt.Tourists often ask how to get to a pa…"
+    },
+    {
+      "word": "badly",
+      "ipa": "/ˈbæd.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tệ hại, nghiêm trọng",
+      "word_family": [
+        "bad (adj.)",
+        "bad (n.)",
+        "badness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…hough, is being able to get on well with other people, and also to deal with someone who's behaving badly.As occasionally happens.Our plan is to get you all working in September, after a week's training starting on the 2nd.So we'll be timetabling you…"
+    },
+    {
+      "word": "barbecue",
+      "ipa": "/ˈbɑː.bɪ.kjuː/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tiệc nướng ngoài trời, bếp nướng",
+      "word_family": [
+        "barbecue (v.)",
+        "barbecued (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…s, we arrange an annual event.In recent years, we've had a party in the town hall, and last year, a barbecue in Chamber Park.Our forthcoming event is a trip along the canal from here to Dewhurst and back.It's on Saturday, September the 28th, and if y…"
+    },
+    {
+      "word": "chance",
+      "ipa": "/tʃɑːns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "cơ hội, khả năng",
+      "word_family": [
+        "chance (v.)",
+        "chancy (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…on a show, usually around half an hour of songs and short plays.The club members really welcome the chance to chat to the volunteers at these events.The town council has a website of course, and volunteers are asked to help by making sure residents k…"
+    },
+    {
+      "word": "chat",
+      "ipa": "/tʃæt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "trò chuyện, nói chuyện thân mật",
+      "word_family": [
+        "chat (n.)",
+        "chatter (v.)",
+        "chatter (n.)",
+        "chatty (adj.)",
+        "chattily (adv.)",
+        "chattiness (n.)",
+        "chatterbox (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…usually around half an hour of songs and short plays.The club members really welcome the chance to chat to the volunteers at these events.The town council has a website of course, and volunteers are asked to help by making sure residents know about…"
+    },
+    {
+      "word": "concert",
+      "ipa": "/ˈkɒnsət/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "buổi hòa nhạc",
+      "word_family": [
+        "concerted (adj.)",
+        "concertedly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "…hey might also be grateful for recommendations about what to visit.The town holds a large number of concerts each year, and part of the volunteers' role is to get everyone in the audience to the right place as smoothly as possible.You'd be surprised…"
+    },
+    {
+      "word": "extra",
+      "ipa": "/ˈek.strə/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm, phụ trội",
+      "word_family": [
+        "extra (n.)",
+        "extra (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…23rd, uh we have a chat with each of you to find out how you feel about being a volunteer, and what extra support you need.As a thank you to the volunteers, we arrange an annual event.In recent years, we've had a party in the town hall, and last year…"
+    },
+    {
+      "word": "gardener",
+      "ipa": "/ˈɡɑː.dən.ər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Work & Career",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "người làm vườn",
+      "word_family": [
+        "garden (n.)",
+        "garden (v.)",
+        "gardening (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…wrong section of the hall.Volunteers may get involved with community groups.Such as sports clubs or gardeners' associations, here the volunteers talk about how groups can help each other.For instance, a writing group might want to travel to another t…"
+    },
+    {
+      "word": "hall",
+      "ipa": "/hɔːl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "hội trường, phòng hòa nhạc",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "…surprised how many people buy tickets then don't check them, and head for the wrong section of the hall.Volunteers may get involved with community groups.Such as sports clubs or gardeners' associations, here the volunteers talk about how groups can…"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…ght from Elmleigh Town Council, and I organize the town's volunteer scheme.I'm delighted you're all interested in joining the scheme.Our volunteers help to create a sense of community among the many people who live in our historic town of Elmleigh, a…"
+    },
+    {
+      "word": "magazine",
+      "ipa": "/ˌmæɡəˈziːn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "tạp chí",
+      "word_family": [],
+      "found_in": "both",
+      "context": "…or, but may not know that another club has a coach they could travel in.The town produces a monthly magazine, and anyone who lives in the town can send in articles.It's free to residents, and is paid for by local businesses.That's the responsibility…"
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…re are a number of clubs for retired people, and every year, the council arranges lunch for all the members.The volunteers welcome the guests.And when everyone's sitting down and relaxing after the meal, some volunteers put on a show, usually around…"
+    },
+    {
+      "word": "relaxing",
+      "ipa": "/rɪˈlæksɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "thư giãn, thoải mái",
+      "word_family": [
+        "relax (v.)",
+        "relaxation (n.)",
+        "relaxed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…es lunch for all the members.The volunteers welcome the guests.And when everyone's sitting down and relaxing after the meal, some volunteers put on a show, usually around half an hour of songs and short plays.The club members really welcome the chanc…"
+    },
+    {
+      "word": "training",
+      "ipa": "/ˈtreɪ.nɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự đào tạo, huấn luyện",
+      "word_family": [
+        "train (v.)",
+        "trained (adj.)",
+        "untrained (adj.)",
+        "trainable (adj.)",
+        "trainee (n.)",
+        "trainer (n.)",
+        "retrain (v.)",
+        "retraining (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…aving badly.As occasionally happens.Our plan is to get you all working in September, after a week's training starting on the 2nd.So we'll be timetabling you for duties the following week from the 9th onward.Later, in the week beginning September 23rd…"
+    },
+    {
+      "word": "visitor",
+      "ipa": "/ˈvɪzɪtə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du khách, khách tham quan",
+      "word_family": [
+        "visit (v.)",
+        "visit (n.)",
+        "visiting (adj.)",
+        "visitation (n.)",
+        "revisit (v.)",
+        "unvisited (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…f community among the many people who live in our historic town of Elmleigh, and make residents and visitors feel welcome at local events.At first, I'll mention just a few of the activities that volunteers carry out.One is to walk around the town cen…"
+    },
+    {
+      "word": "party",
+      "ipa": "/ˈpɑː.ti/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "bên liên quan, đối phương",
+      "word_family": [
+        "party (v.)",
+        "partier (n.)"
+      ],
+      "found_in": "both",
+      "context": "…you need.As a thank you to the volunteers, we arrange an annual event.In recent years, we've had a party in the town hall, and last year, a barbecue in Chamber Park.Our forthcoming event is a trip along the canal from here to Dewhurst and back.It's…"
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career"
       ],
@@ -1826,7 +2153,7 @@
     },
     {
       "phrase": "deal with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Society & Demographics"
@@ -1935,5 +2262,374 @@
         "Travel, Leisure & Sports"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam20/cam20-t2-l2.mp3",
+  "audio_duration": 426.16,
+  "audio_sync": [
+    [
+      0,
+      10,
+      17,
+      0,
+      1
+    ],
+    [
+      0,
+      17,
+      147,
+      2.5,
+      11.58
+    ],
+    [
+      0,
+      147,
+      203,
+      12.94,
+      17.12
+    ],
+    [
+      0,
+      203,
+      254,
+      47.57,
+      51.85
+    ],
+    [
+      1,
+      17,
+      39,
+      55.52,
+      56.64
+    ],
+    [
+      1,
+      39,
+      131,
+      57.4,
+      63.43
+    ],
+    [
+      1,
+      131,
+      189,
+      64.37,
+      67.43
+    ],
+    [
+      1,
+      189,
+      366,
+      68.09,
+      79.61
+    ],
+    [
+      1,
+      366,
+      444,
+      79.61,
+      85.71
+    ],
+    [
+      1,
+      444,
+      520,
+      86.35,
+      91.43
+    ],
+    [
+      1,
+      520,
+      644,
+      92.59,
+      99.81
+    ],
+    [
+      1,
+      644,
+      808,
+      101.01,
+      111.61
+    ],
+    [
+      1,
+      808,
+      921,
+      112.39,
+      120.25
+    ],
+    [
+      1,
+      921,
+      971,
+      120.25,
+      123.27
+    ],
+    [
+      1,
+      971,
+      1082,
+      123.27,
+      131.87
+    ],
+    [
+      1,
+      1082,
+      1256,
+      132.51,
+      143.37
+    ],
+    [
+      1,
+      1256,
+      1348,
+      144.81,
+      150.85
+    ],
+    [
+      1,
+      1348,
+      1408,
+      151.69,
+      155.33
+    ],
+    [
+      1,
+      1408,
+      1474,
+      156.03,
+      159.31
+    ],
+    [
+      1,
+      1474,
+      1609,
+      160.72,
+      168.88
+    ],
+    [
+      1,
+      1609,
+      1659,
+      169.66,
+      172.4
+    ],
+    [
+      1,
+      1659,
+      1770,
+      173.77,
+      181.69
+    ],
+    [
+      1,
+      1770,
+      1804,
+      182.68,
+      184.12
+    ],
+    [
+      1,
+      1804,
+      1950,
+      184.12,
+      193.84
+    ],
+    [
+      1,
+      1950,
+      2035,
+      194.6,
+      199.18
+    ],
+    [
+      1,
+      2035,
+      2149,
+      200.36,
+      207.74
+    ],
+    [
+      1,
+      2149,
+      2213,
+      208.4,
+      211.98
+    ],
+    [
+      1,
+      2213,
+      2262,
+      211.98,
+      215.78
+    ],
+    [
+      2,
+      10,
+      97,
+      219.47,
+      225.31
+    ],
+    [
+      2,
+      97,
+      138,
+      255.8,
+      259.48
+    ],
+    [
+      3,
+      17,
+      71,
+      262.95,
+      266.89
+    ],
+    [
+      3,
+      71,
+      108,
+      267.55,
+      269.55
+    ],
+    [
+      3,
+      108,
+      234,
+      270.99,
+      278.75
+    ],
+    [
+      3,
+      234,
+      269,
+      279.63,
+      281.87
+    ],
+    [
+      3,
+      269,
+      320,
+      281.87,
+      285.17
+    ],
+    [
+      3,
+      320,
+      449,
+      286.23,
+      292.67
+    ],
+    [
+      3,
+      449,
+      527,
+      292.67,
+      297.71
+    ],
+    [
+      3,
+      527,
+      646,
+      299.17,
+      305.71
+    ],
+    [
+      3,
+      646,
+      839,
+      306.61,
+      317.71
+    ],
+    [
+      3,
+      839,
+      879,
+      317.71,
+      320.73
+    ],
+    [
+      3,
+      879,
+      1003,
+      321.65,
+      329.67
+    ],
+    [
+      3,
+      1003,
+      1027,
+      329.67,
+      332.11
+    ],
+    [
+      3,
+      1027,
+      1120,
+      333.43,
+      340.01
+    ],
+    [
+      3,
+      1120,
+      1198,
+      340.01,
+      344.85
+    ],
+    [
+      3,
+      1198,
+      1360,
+      345.79,
+      355.87
+    ],
+    [
+      3,
+      1360,
+      1421,
+      357.02,
+      360.72
+    ],
+    [
+      3,
+      1421,
+      1516,
+      362.21,
+      368.81
+    ],
+    [
+      3,
+      1516,
+      1595,
+      369.73,
+      374.41
+    ],
+    [
+      3,
+      1595,
+      1698,
+      374.41,
+      380.95
+    ],
+    [
+      3,
+      1698,
+      1737,
+      382,
+      385.38
+    ],
+    [
+      4,
+      10,
+      36,
+      389.02,
+      390.78
+    ],
+    [
+      4,
+      36,
+      94,
+      391.48,
+      395.7
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-16</strong></div><div><div><p>What is the role of the volunteers in each of the following activities?</p><p>Choose the correct letter, <strong>A-I</strong>, next to Questions 11-16.</p></div><div><div><div><span><span>Role</span><span> </span><span>of</span><span> </span><span>volunteers</span></span></div><ul><li><span>A.</span><span><span>providing</span><span> </span><span>entertainment</span></span></li><li><span>B.</span><span><span>providing</span><span> </span><span>publicity</span><span> </span><span>about</span><span> </span><span>a</span><span> </span><span>council</span><span> </span><span>service</span></span></li><li><span>C.</span><span><span>contacting</span><span> </span><span>local</span><span> </span><span>businesses</span></span></li><li><span>D.</span><span><span>giving</span><span> </span><span>advice</span><span> </span><span>to</span><span> </span><span>visitors</span></span></li><li><span>E.</span><span><span>collecting</span><span> </span><span>feedback</span><span> </span><span>on</span><span> </span><span>events</span></span></li><li><span>F.</span><span><span>selling</span><span> </span><span>tickets</span></span></li><li><span>G.</span><span><span>introducing</span><span> </span><span>guest</span><span> </span><span>speakers</span><span> </span><span>at</span><span> </span><span>an</span><span> </span><span>event</span></span></li><li><span>H.</span><span><span>encouraging</span><span> </span><span>cooperation</span><span> </span><span>between</span><span> </span><span>local</span><span> </span><span>organisations</span></span></li><li><span>I.</span><span><span>helping</span><span> </span><span>people</span><span> </span><span>find</span><span> </span><span>their</span><span> </span><span>seats</span></span></li></ul></div><div><div><span><span>Activities</span></span></div><div><span><span>11</span></span><span><span>walking</span><span> </span><span>around</span><span> </span><span>the</span><span> </span><span>town</span><span> </span><span>centre</span><span><button type=\"button\"><span><span>11</span></span></button></span></span></div><div><span><span>12</span></span><span><span>helping</span><span> </span><span>at</span><span> </span><span>concerts</span><span><button type=\"button\"><span><span>12</span></span></button></span></span></div><div><span><span>13</span></span><span><span>getting</span><span> </span><span>involved</span><span> </span><span>with</span><span> </span><span>community</span><span> </span><span>groups</span><span><button type=\"button\"><span><span>13</span></span></button></span></span></div><div><span><span>14</span></span><span><span>helping</span><span> </span><span>with</span><span> </span><span>a</span><span> </span><span>magazine</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><span>15</span></span><span><span>participating</span><span> </span><span>at</span><span> </span><span>lunches</span><span> </span><span>for</span><span> </span><span>retired</span><span> </span><span>people</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>helping</span><span> </span><span>with</span><span> </span><span>the</span><span> </span><span>website</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 17-20</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>17</span></span><span><span>Which</span><span> </span><span>event</span><span> </span><span>requires</span><span> </span><span>the</span><span> </span><span>largest</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>volunteers</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>music</span><span> </span><span>festival</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>science</span><span> </span><span>festival</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>the</span><span> </span><span>book</span><span> </span><span>festival</span></span></span></span></div></div></div></div><div><div><span><span>18</span></span><span><span>What</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>most</span><span> </span><span>important</span><span> </span><span>requirement</span><span> </span><span>for</span><span> </span><span>volunteers</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>festivals</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>interpersonal</span><span> </span><span>skills</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>personal</span><span> </span><span>interest</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>event</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>flexibility</span></span></span></span></div></div></div></div><div><div><span><span>19</span></span><span><span>New</span><span> </span><span>volunteers</span><span> </span><span>will</span><span> </span><span>start</span><span> </span><span>working</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>week</span><span> </span><span>beginning</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>2</span><span> </span><span>September</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>9</span><span> </span><span>September</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>23</span><span> </span><span>September</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>20</span></span><span><span>What</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>next</span><span> </span><span>annual</span><span> </span><span>event</span><span> </span><span>for</span><span> </span><span>volunteers</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>a</span><span> </span><span>boat</span><span> </span><span>trip</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>a</span><span> </span><span>barbecue</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>a</span><span> </span><span>party</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

@@ -484,7 +484,7 @@
       "word": "tide",
       "ipa": "/taɪd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Travel, Leisure & Sports"
@@ -1014,7 +1014,7 @@
       "word": "reasonable",
       "ipa": "/ˈriːznəbl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Agriculture & Food"
@@ -1215,7 +1215,7 @@
       "word": "locker",
       "ipa": "/ˈlɒkə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1357,6 +1357,182 @@
       ],
       "found_in": "question",
       "context": "Bring suitable clothing, a towel and toiletries (e.g. shampoo)."
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "I think that's all the info you need for now, just a couple of general things."
+    },
+    {
+      "word": "cycling",
+      "ipa": "/ˈsaɪ.klɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "môn đạp xe",
+      "word_family": [
+        "cycle (n./v.)",
+        "cyclic (adj.)",
+        "cyclical (adj.)",
+        "cyclically (adv.)",
+        "cyclist (n.)",
+        "bicycle (n.)",
+        "bicycle (v.)",
+        "bicyclist (n.)",
+        "tricycle (n.)",
+        "unicycle (n.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "recycled (adj.)",
+        "recycling (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I'll be cycling to the club, and will need somewhere to put valuables."
+    },
+    {
+      "word": "dictionary",
+      "ipa": "/ˈdɪkʃənri/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "từ điển",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "And you also get a really good dictionary explaining all the sailing terminology."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "OK, well you might be interested in our taster days."
+    },
+    {
+      "word": "link",
+      "ipa": "/lɪŋk/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Technology & Innovation",
+        "Science & Space",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Media & Communication",
+        "History & Archaeology",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "liên kết, gắn liền",
+      "word_family": [
+        "link (n.)",
+        "linkage (n.)",
+        "linked (adj.)",
+        "unlinked (adj.)",
+        "unlink (v.)",
+        "interlink (v.)",
+        "interlinked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I can send you the link."
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "both",
+      "context": "There's a discount for members."
+    },
+    {
+      "word": "snack",
+      "ipa": "/snæk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bữa ăn nhẹ, đồ ăn vặt",
+      "word_family": [
+        "snack (v.)",
+        "snacking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, you can get sandwiches, cakes and snacks there."
+    },
+    {
+      "word": "trunk",
+      "ipa": "/trʌŋk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "thân cây",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "The other thing I should tell you is that we provide wet suits and life jackets, but you need to bring swimming trunks and some old trainers."
     }
   ],
   "phrasal_verbs": [
@@ -1520,5 +1696,549 @@
         "Travel, Leisure & Sports"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam21/cam21-t1-l1.mp3",
+  "audio_duration": 413.26,
+  "audio_sync": [
+    [
+      0,
+      10,
+      19,
+      1.71,
+      2.65
+    ],
+    [
+      0,
+      20,
+      93,
+      3.74,
+      8.96
+    ],
+    [
+      0,
+      94,
+      145,
+      10.67,
+      15.11
+    ],
+    [
+      0,
+      146,
+      192,
+      55.52,
+      59.98
+    ],
+    [
+      1,
+      6,
+      37,
+      63.68,
+      65.6
+    ],
+    [
+      1,
+      38,
+      57,
+      66,
+      66.84
+    ],
+    [
+      2,
+      4,
+      11,
+      67.46,
+      68.16
+    ],
+    [
+      2,
+      12,
+      69,
+      68.66,
+      71.82
+    ],
+    [
+      3,
+      6,
+      17,
+      72.5,
+      73.06
+    ],
+    [
+      3,
+      18,
+      37,
+      73.52,
+      74.44
+    ],
+    [
+      4,
+      4,
+      8,
+      75,
+      75.32
+    ],
+    [
+      4,
+      9,
+      74,
+      75.8,
+      79.8
+    ],
+    [
+      5,
+      6,
+      58,
+      80.38,
+      84.52
+    ],
+    [
+      6,
+      4,
+      13,
+      85.26,
+      85.58
+    ],
+    [
+      7,
+      6,
+      57,
+      86.12,
+      88.98
+    ],
+    [
+      7,
+      58,
+      163,
+      89.48,
+      96
+    ],
+    [
+      8,
+      4,
+      25,
+      96.5,
+      97.68
+    ],
+    [
+      9,
+      6,
+      84,
+      97.68,
+      105.22
+    ],
+    [
+      10,
+      4,
+      28,
+      105.76,
+      107.18
+    ],
+    [
+      11,
+      6,
+      22,
+      107.68,
+      108.3
+    ],
+    [
+      11,
+      23,
+      136,
+      109.02,
+      116.88
+    ],
+    [
+      12,
+      4,
+      45,
+      118.7,
+      120.9
+    ],
+    [
+      13,
+      6,
+      49,
+      120.9,
+      124.76
+    ],
+    [
+      13,
+      50,
+      117,
+      125.7,
+      130.2
+    ],
+    [
+      14,
+      4,
+      45,
+      130.92,
+      133.78
+    ],
+    [
+      15,
+      6,
+      132,
+      134.58,
+      143.5
+    ],
+    [
+      15,
+      133,
+      194,
+      143.84,
+      148.84
+    ],
+    [
+      15,
+      195,
+      266,
+      149.58,
+      154.74
+    ],
+    [
+      15,
+      267,
+      312,
+      155.54,
+      158.58
+    ],
+    [
+      15,
+      313,
+      394,
+      159.38,
+      164.6
+    ],
+    [
+      16,
+      4,
+      26,
+      165.3,
+      166.48
+    ],
+    [
+      17,
+      6,
+      44,
+      166.94,
+      169.64
+    ],
+    [
+      18,
+      4,
+      32,
+      170.38,
+      172.12
+    ],
+    [
+      19,
+      6,
+      66,
+      173.44,
+      177.84
+    ],
+    [
+      19,
+      67,
+      98,
+      178.4,
+      180.02
+    ],
+    [
+      20,
+      4,
+      38,
+      180.94,
+      182.46
+    ],
+    [
+      21,
+      6,
+      42,
+      183.16,
+      185.12
+    ],
+    [
+      22,
+      4,
+      41,
+      186.08,
+      188.12
+    ],
+    [
+      23,
+      6,
+      33,
+      188.74,
+      190.34
+    ],
+    [
+      23,
+      34,
+      115,
+      191.06,
+      197.1
+    ],
+    [
+      23,
+      116,
+      160,
+      197.92,
+      200.32
+    ],
+    [
+      23,
+      161,
+      229,
+      200.98,
+      205.28
+    ],
+    [
+      23,
+      230,
+      284,
+      205.83,
+      209.18
+    ],
+    [
+      23,
+      285,
+      336,
+      210.08,
+      213.08
+    ],
+    [
+      24,
+      4,
+      16,
+      213.64,
+      214.06
+    ],
+    [
+      25,
+      10,
+      101,
+      217.82,
+      224.64
+    ],
+    [
+      25,
+      102,
+      139,
+      250.1,
+      253.66
+    ],
+    [
+      26,
+      6,
+      84,
+      257.2,
+      262.68
+    ],
+    [
+      26,
+      85,
+      146,
+      263.2,
+      267.44
+    ],
+    [
+      27,
+      4,
+      43,
+      268.38,
+      270.16
+    ],
+    [
+      28,
+      6,
+      12,
+      270.76,
+      270.9
+    ],
+    [
+      28,
+      13,
+      154,
+      271.62,
+      280.54
+    ],
+    [
+      29,
+      4,
+      16,
+      281.4,
+      282.06
+    ],
+    [
+      30,
+      6,
+      22,
+      282.48,
+      283.18
+    ],
+    [
+      30,
+      23,
+      92,
+      283.94,
+      287.82
+    ],
+    [
+      31,
+      4,
+      7,
+      288.6,
+      288.94
+    ],
+    [
+      31,
+      8,
+      34,
+      289.82,
+      291.26
+    ],
+    [
+      31,
+      35,
+      59,
+      291.26,
+      292.82
+    ],
+    [
+      31,
+      60,
+      91,
+      292.82,
+      294.74
+    ],
+    [
+      32,
+      6,
+      58,
+      295.5,
+      299.1
+    ],
+    [
+      32,
+      59,
+      84,
+      299.78,
+      300.88
+    ],
+    [
+      33,
+      4,
+      13,
+      301.64,
+      302.28
+    ],
+    [
+      33,
+      14,
+      110,
+      303.04,
+      308.88
+    ],
+    [
+      33,
+      111,
+      166,
+      309.42,
+      313.02
+    ],
+    [
+      34,
+      6,
+      60,
+      313.48,
+      316.76
+    ],
+    [
+      34,
+      61,
+      86,
+      317.52,
+      318.78
+    ],
+    [
+      34,
+      87,
+      111,
+      319.5,
+      320.68
+    ],
+    [
+      34,
+      112,
+      155,
+      321.26,
+      323.36
+    ],
+    [
+      35,
+      4,
+      20,
+      323.36,
+      324.84
+    ],
+    [
+      35,
+      21,
+      48,
+      325.2,
+      326.06
+    ],
+    [
+      35,
+      49,
+      78,
+      327.08,
+      328.32
+    ],
+    [
+      35,
+      79,
+      149,
+      328.86,
+      332.7
+    ],
+    [
+      35,
+      150,
+      208,
+      333.58,
+      336.5
+    ],
+    [
+      36,
+      6,
+      50,
+      337.06,
+      339.56
+    ],
+    [
+      37,
+      4,
+      50,
+      340.38,
+      343.58
+    ],
+    [
+      38,
+      10,
+      38,
+      347.11,
+      348.69
+    ],
+    [
+      38,
+      39,
+      97,
+      349.41,
+      352.91
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>Oyster</span><span> </span><span>Bay</span><span> </span><span>Sailing</span><span> </span><span>Club</span><span> </span><span>Courses</span></span></div></caption><tbody><tr><th><span><span>Name</span><span> </span><span>of</span><span> </span><span>course</span></span></th><th><span><span>What</span><span> </span><span>you</span><span> </span><span>learn</span></span></th><th><span><span>Cost</span></span></th><th><span><span>Other</span><span> </span><span>information</span></span></th></tr><tr><td><span><span>Taster</span><span> </span><span>day</span></span></td><td><span><span>introduction</span><span> </span><span>to</span><span> </span><span>sailing</span></span></td><td><span><span>£</span><span>120</span><span> </span><span>if</span><span> </span><span>booking</span><span> </span><span>one</span><span> </span><span>place</span></span></td><td><span><span>small</span><span> </span><span>groups</span><span> (</span><span>max</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>people</span><span>)</span></span></td></tr><tr><td><span><span>Level</span><span> </span><span>1</span></span></td><td><ul><li><span><span>basic</span><span> </span><span>theory</span><span> </span><span>e</span><span>.</span><span>g</span><span>. </span><span>understanding</span><span> </span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>and</span><span> </span><span>tides</span></span></li><li><span><span>basic</span><span> </span><span>sailing</span><span> </span><span>skills</span><span> </span><span>including</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>information</span></span></li></ul></td><td><ul><li><span><span>£</span><span>200</span></span></li><li><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>available</span><span> </span><span>for</span><span> </span><span>club</span><span> </span><span>members</span></span></li><li><span><span>all</span><span> </span><span>inclusive</span><span> (</span><span>plus</span><span> </span><span>a</span><span> </span><span>useful</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>)</span></span></li></ul></td><td><span><span>a</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>at</span><span> </span><span>the</span><span> </span><span>end</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>course</span><span> </span><span>for</span><span> </span><span>all</span><span> </span><span>participants</span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><div><strong><span><span>General</span><span> </span><span>information</span></span></strong><ul><li><span><span>Participants</span><span> </span><span>must</span><span> </span><span>be</span><span> </span><span>able</span><span> </span><span>to</span><span> </span><span>swim</span><span>.</span></span></li><li><span><span>Bring</span><span> </span><span>suitable</span><span> </span><span>clothing</span><span>, </span><span>a</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>and</span><span> </span><span>toiletries</span><span> (</span><span>e</span><span>.</span><span>g</span><span>. </span><span>shampoo</span><span>).</span></span></li><li><span><span>There</span><span> </span><span>is</span><span> </span><span>a</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>at</span><span> </span><span>the</span><span> </span><span>club</span><span>.</span></span></li><li><span><span>Online</span><span> </span><span>training</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>are</span><span> </span><span>recommended</span><span>.</span></span></li><li><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>are</span><span> </span><span>available</span><span> </span><span>for</span><span> </span><span>course</span><span> </span><span>participants</span><span>.</span></span></li></ul></div></div></div></div></div></div>"
 }

@@ -961,7 +961,7 @@
       "word": "advance",
       "ipa": "/ədˈvɑːns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Travel, Leisure & Sports"
@@ -1063,7 +1063,7 @@
       "word": "noticeboard",
       "ipa": "/ˈnəʊ.tɪs.bɔːd/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Media & Communication"
@@ -1215,6 +1215,105 @@
       ],
       "found_in": "question",
       "context": "Complete the notes below."
+    },
+    {
+      "word": "ahead",
+      "ipa": "/əˈhed/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Work & Career"
+      ],
+      "meaning_vi": "phía trước, đi trước",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Well, I said I'd check with the staff first, but they did say they'd hold the booking until next Wednesday anyway.Oh, and if we go ahead, they'd like a 50 pound deposit."
+    },
+    {
+      "word": "plus",
+      "ipa": "/plʌs/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "cộng thêm",
+      "word_family": [
+        "plus (n.)",
+        "plus (adj.)",
+        "plus (conj.)"
+      ],
+      "found_in": "passage",
+      "context": "And then for dessert, there's traditional plum pudding or apple pie, plus coffee."
+    },
+    {
+      "word": "pound",
+      "ipa": "/paʊnd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "pao (đơn vị đo trọng lượng/lực, khoảng 0,454 kg)",
+      "word_family": [
+        "pound (v.)",
+        "pounding (n.)",
+        "pounding (adj.)",
+        "poundage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, you can't get anything decent under 10 pounds."
+    },
+    {
+      "word": "supposed",
+      "ipa": "/səˈpəʊzd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Science & Space",
+        "Work & Career"
+      ],
+      "meaning_vi": "được cho là, có nhiệm vụ phải",
+      "word_family": [
+        "suppose (v.)",
+        "supposedly (adv.)",
+        "supposition (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Hmm, that new Indian restaurant in Wetherfield is supposed to be excellent, the Rajdoot."
+    },
+    {
+      "word": "arm",
+      "ipa": "/ɑːm/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trang bị (kiến thức, thông tin)",
+      "word_family": [
+        "arm (n.)",
+        "armed (adj.)",
+        "unarmed (adj.)",
+        "armoury (n.)",
+        "armory (n.)",
+        "armament (n.)",
+        "disarm (v.)",
+        "disarmament (n.)",
+        "rearm (v.)",
+        "rearmament (n.)"
+      ],
+      "found_in": "passage",
+      "context": "London arms..."
     }
   ],
   "phrasal_verbs": [
@@ -1231,7 +1330,7 @@
     },
     {
       "phrase": "sort out",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1251,7 +1350,7 @@
     },
     {
       "phrase": "work out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career"
       ],
@@ -1261,7 +1360,7 @@
     },
     {
       "phrase": "go for",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Business & Economy"
@@ -1421,5 +1520,689 @@
         "Media & Communication"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam3/cam3-t3-l1.mp3",
+  "audio_duration": 398.27,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      1.87,
+      2.97
+    ],
+    [
+      0,
+      20,
+      119,
+      4.31,
+      10.27
+    ],
+    [
+      0,
+      119,
+      173,
+      12.49,
+      16.21
+    ],
+    [
+      0,
+      173,
+      239,
+      36.54,
+      39.64
+    ],
+    [
+      0,
+      239,
+      317,
+      40.44,
+      45
+    ],
+    [
+      1,
+      5,
+      91,
+      48.3,
+      54.06
+    ],
+    [
+      2,
+      6,
+      16,
+      54.06,
+      55.3
+    ],
+    [
+      2,
+      16,
+      32,
+      55.62,
+      56.6
+    ],
+    [
+      3,
+      5,
+      26,
+      57.44,
+      58.48
+    ],
+    [
+      3,
+      26,
+      56,
+      59.44,
+      60.68
+    ],
+    [
+      4,
+      6,
+      59,
+      61.3,
+      65.34
+    ],
+    [
+      5,
+      5,
+      44,
+      65.82,
+      68.86
+    ],
+    [
+      6,
+      6,
+      15,
+      69.12,
+      69.92
+    ],
+    [
+      7,
+      10,
+      68,
+      73.95,
+      77.85
+    ],
+    [
+      7,
+      68,
+      100,
+      78.29,
+      81.43
+    ],
+    [
+      7,
+      100,
+      119,
+      81.43,
+      85.88
+    ],
+    [
+      7,
+      119,
+      220,
+      87.22,
+      92.14
+    ],
+    [
+      7,
+      220,
+      304,
+      94.46,
+      100.12
+    ],
+    [
+      8,
+      5,
+      91,
+      103.38,
+      109.14
+    ],
+    [
+      9,
+      6,
+      33,
+      109.64,
+      111.54
+    ],
+    [
+      10,
+      5,
+      26,
+      112.34,
+      113.58
+    ],
+    [
+      10,
+      26,
+      56,
+      114.54,
+      115.76
+    ],
+    [
+      11,
+      6,
+      59,
+      115.76,
+      120.44
+    ],
+    [
+      12,
+      5,
+      44,
+      121.06,
+      123.94
+    ],
+    [
+      13,
+      6,
+      15,
+      124.18,
+      124.98
+    ],
+    [
+      14,
+      5,
+      13,
+      126.57,
+      126.66999999999999
+    ],
+    [
+      14,
+      13,
+      42,
+      127.17,
+      128.51
+    ],
+    [
+      15,
+      6,
+      46,
+      130.14,
+      132.3
+    ],
+    [
+      15,
+      47,
+      58,
+      132.48,
+      133.28
+    ],
+    [
+      16,
+      5,
+      35,
+      133.28,
+      136.38
+    ],
+    [
+      17,
+      6,
+      135,
+      136.84,
+      143.96
+    ],
+    [
+      18,
+      5,
+      36,
+      143.96,
+      146.46
+    ],
+    [
+      19,
+      6,
+      30,
+      146.46,
+      147.84
+    ],
+    [
+      20,
+      5,
+      65,
+      147.84,
+      152.92
+    ],
+    [
+      21,
+      6,
+      34,
+      152.92,
+      154.32
+    ],
+    [
+      22,
+      5,
+      93,
+      154.32,
+      160.24
+    ],
+    [
+      23,
+      6,
+      32,
+      160.74,
+      162.18
+    ],
+    [
+      24,
+      5,
+      13,
+      162.18,
+      169.12
+    ],
+    [
+      25,
+      6,
+      30,
+      169.12,
+      170.32
+    ],
+    [
+      26,
+      5,
+      74,
+      170.32,
+      174.54
+    ],
+    [
+      26,
+      74,
+      124,
+      175.38,
+      178
+    ],
+    [
+      27,
+      6,
+      34,
+      178.26,
+      179.64
+    ],
+    [
+      27,
+      34,
+      52,
+      179.64,
+      182.26
+    ],
+    [
+      28,
+      5,
+      33,
+      183.24,
+      185.36
+    ],
+    [
+      29,
+      6,
+      20,
+      186.44,
+      187.48
+    ],
+    [
+      30,
+      5,
+      36,
+      188.3,
+      189.9
+    ],
+    [
+      31,
+      6,
+      27,
+      190.24,
+      191.52
+    ],
+    [
+      31,
+      27,
+      46,
+      191.94,
+      192.6
+    ],
+    [
+      31,
+      46,
+      75,
+      193.26,
+      193.98
+    ],
+    [
+      32,
+      5,
+      85,
+      194.38,
+      210.64
+    ],
+    [
+      33,
+      6,
+      12,
+      212.76,
+      213.44
+    ],
+    [
+      33,
+      13,
+      86,
+      213.44,
+      217.76
+    ],
+    [
+      34,
+      5,
+      22,
+      218.06,
+      219.34
+    ],
+    [
+      35,
+      6,
+      68,
+      219.88,
+      223.22
+    ],
+    [
+      36,
+      5,
+      57,
+      223.68,
+      227.22
+    ],
+    [
+      37,
+      6,
+      23,
+      227.22,
+      229.46
+    ],
+    [
+      38,
+      5,
+      8,
+      230.24,
+      230.76
+    ],
+    [
+      39,
+      6,
+      61,
+      231.98,
+      234.46
+    ],
+    [
+      40,
+      5,
+      63,
+      234.78,
+      237.98
+    ],
+    [
+      41,
+      6,
+      10,
+      237.98,
+      238.18
+    ],
+    [
+      41,
+      11,
+      30,
+      238.18,
+      240.42
+    ],
+    [
+      41,
+      31,
+      75,
+      240.42,
+      242.46
+    ],
+    [
+      42,
+      10,
+      104,
+      246.18,
+      252.04
+    ],
+    [
+      42,
+      104,
+      144,
+      272.38,
+      276.18
+    ],
+    [
+      43,
+      6,
+      80,
+      279.56,
+      284.6
+    ],
+    [
+      43,
+      80,
+      114,
+      285.08,
+      287.02
+    ],
+    [
+      44,
+      5,
+      16,
+      287.36,
+      287.9
+    ],
+    [
+      45,
+      6,
+      9,
+      287.9,
+      288.7
+    ],
+    [
+      45,
+      10,
+      43,
+      288.7,
+      291.1
+    ],
+    [
+      46,
+      5,
+      12,
+      291.1,
+      292.16
+    ],
+    [
+      47,
+      6,
+      91,
+      292.16,
+      297.96
+    ],
+    [
+      48,
+      5,
+      39,
+      297.96,
+      300.5
+    ],
+    [
+      49,
+      6,
+      87,
+      301.28,
+      306.3
+    ],
+    [
+      50,
+      5,
+      37,
+      306.66,
+      308.38
+    ],
+    [
+      50,
+      38,
+      54,
+      308.82,
+      309.84
+    ],
+    [
+      51,
+      6,
+      120,
+      310.12,
+      316.92
+    ],
+    [
+      51,
+      120,
+      175,
+      317.66,
+      320.56
+    ],
+    [
+      52,
+      5,
+      22,
+      321.06,
+      321.76
+    ],
+    [
+      52,
+      22,
+      34,
+      322.1,
+      322.56
+    ],
+    [
+      53,
+      6,
+      29,
+      323.04,
+      323.94
+    ],
+    [
+      54,
+      5,
+      22,
+      324.3,
+      325.34
+    ],
+    [
+      55,
+      6,
+      47,
+      326.2,
+      328.38
+    ],
+    [
+      55,
+      47,
+      85,
+      328.68,
+      330.86
+    ],
+    [
+      56,
+      5,
+      33,
+      330.86,
+      332.26
+    ],
+    [
+      56,
+      33,
+      98,
+      332.98,
+      336.1
+    ],
+    [
+      56,
+      98,
+      143,
+      337,
+      339.06
+    ],
+    [
+      57,
+      6,
+      55,
+      339.64,
+      343.94
+    ],
+    [
+      58,
+      5,
+      90,
+      344.76,
+      349.22
+    ],
+    [
+      59,
+      6,
+      47,
+      349.72,
+      351.66
+    ],
+    [
+      60,
+      5,
+      9,
+      351.66,
+      352.32
+    ],
+    [
+      60,
+      10,
+      38,
+      352.32,
+      353.6
+    ],
+    [
+      61,
+      6,
+      10,
+      353.6,
+      354.36
+    ],
+    [
+      61,
+      11,
+      58,
+      354.36,
+      356.9
+    ],
+    [
+      62,
+      5,
+      19,
+      356.9,
+      357.88
+    ],
+    [
+      62,
+      19,
+      43,
+      358.56,
+      359.7
+    ],
+    [
+      63,
+      10,
+      39,
+      363.14,
+      364.62
+    ],
+    [
+      63,
+      39,
+      93,
+      365.79,
+      368.21
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>NOTES</span><span> - </span><span>Christmas</span><span> </span><span>Dinner</span></span></div><div><div><span><em> (Example) </em><span><span>Number</span><span> </span><span>to</span><span> </span><span>book</span><span> </span><span>for</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"45\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Date</span><span> </span><span>of</span><span> </span><span>dinner</span><span>: </span><span>21</span><span> </span><span>December</span></span></div><div><strong><span><span>Choices</span><span> </span><span>for</span><span> </span><span>venue</span><span>:</span></span></strong><ul><li><span><span>First</span><span> </span><span>choice</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>- </span><span>Tel</span><span>. </span><span>number</span><span>: </span><span>not</span><span> </span><span>known</span></span></li><li><span><span>Second</span><span> </span><span>choice</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>- </span><span>Tel</span><span>. </span><span>number</span><span>: </span><span>777192</span></span></li><li><span><span>Third</span><span> </span><span>choice</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>- </span><span>Tel</span><span>. </span><span>number</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li></ul></div><div><span><span>Price</span><span> </span><span>per</span><span> </span><span>person</span><span>: £</span><span>12</span></span></div><div><span><span>Restaurant</span><span> </span><span>must</span><span> </span><span>have</span><span> </span><span>vegetarian</span><span> </span><span>food</span><span> </span><span>and</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><strong><span><span>Menu</span><span>:</span></span></strong><ul><li><span><span>First</span><span> </span><span>course</span><span> - </span><span>French</span><span> </span><span>Onion</span><span> </span><span>Soup</span><span> </span><span>OR</span><span> </span><span>Fruit</span><span> </span><span>Juice</span></span></li><li><span><span>Main</span><span> </span><span>course</span><span> - </span><span>Roast</span><span> </span><span>Dinner</span><span> </span><span>OR</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><div><span><span>Dessert</span></span></div><ul><li><span><span>Plum</span><span> </span><span>Pudding</span><span> </span><span>OR</span><span> </span><span>Apple</span><span> </span><span>Pie</span></span></li><li><span><span>Coffee</span></span></li></ul></li></ul></div><div><span><span>Restaurant</span><span> </span><span>requires</span><span> </span><span>from</span><span> </span><span>us</span><span>: £</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>deposit</span><span> </span><span>and</span><span> </span><span>letter</span><span> </span><span>of</span><span> </span><span>confirmation</span><span> </span><span>and</span><span> </span><span>we</span><span> </span><span>must</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>in</span><span> </span><span>advance</span><span>.</span></span></div><div><span><span>Must</span><span> </span><span>confirm</span><span> </span><span>in</span><span> </span><span>writing</span><span> </span><span>by</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div><div><span><span>Put</span><span> </span><span>notice</span><span> </span><span>in</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div>"
 }

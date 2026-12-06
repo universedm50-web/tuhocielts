@@ -241,7 +241,7 @@
       "word": "employment",
       "ipa": "/ɪmˈplɔɪmənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -524,7 +524,7 @@
       "word": "comparison",
       "ipa": "/kəmˈpærɪsn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Work & Career"
@@ -761,7 +761,7 @@
       "word": "rely",
       "ipa": "/rɪˈlaɪ/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1000,7 +1000,7 @@
       "word": "non-executive",
       "ipa": "/ˌnɒn ɪɡˈzekjətɪv/",
       "pos": "adj",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Business & Economy",
         "Work & Career"
@@ -1332,7 +1332,7 @@
       "word": "trend",
       "ipa": "/trend/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Business & Economy"
@@ -1355,7 +1355,7 @@
       "word": "factor",
       "ipa": "/ˈfæktə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Society & Demographics"
@@ -1551,7 +1551,7 @@
       "word": "enhance",
       "ipa": "/ɪnˈhɑːns/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -1604,7 +1604,7 @@
       "word": "workshop",
       "ipa": "/ˈwɜːkʃɒp/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1897,7 +1897,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1915,7 +1915,7 @@
       "word": "reference",
       "ipa": "/ˈrefrəns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Education & Learning"
@@ -2100,6 +2100,925 @@
       ],
       "found_in": "question",
       "context": "Which group of people should change their attitude to recruitment?"
+    },
+    {
+      "word": "ability",
+      "ipa": "/əˈbɪl.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "khả năng, năng lực",
+      "word_family": [
+        "able (adj.)",
+        "unable (adj.)",
+        "ably (adv.)",
+        "inability (n.)",
+        "disability (n.)",
+        "disable (v.)",
+        "disabled (adj.)",
+        "enable (v.)",
+        "enablement (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Men, on the other hand, seem to rely on their ability to sell themselves and to convince employers that any shortcomings they have will not prevent them from doing a good job."
+    },
+    {
+      "word": "addition",
+      "ipa": "/əˈdɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "sự bổ sung; ngoài ra (in addition to)",
+      "word_family": [
+        "add (v.)",
+        "added (adj.)",
+        "additional (adj.)",
+        "additionally (adv.)",
+        "additive (n.)",
+        "additive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In addition a far greater number of women are now passing through higher education, making them better qualified to move into management positions."
+    },
+    {
+      "word": "appear",
+      "ipa": "/əˈpɪər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dường như, có vẻ",
+      "word_family": [
+        "appearance (n.)",
+        "disappear (v.)",
+        "disappearance (n.)",
+        "reappear (v.)",
+        "reappearance (n.)",
+        "apparent (adj.)",
+        "apparently (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The study, by recruitment consultants NB Selection, shows that while one in six men who appear on interview shortlists get jobs, the figure rises to one in four for women."
+    },
+    {
+      "word": "attend",
+      "ipa": "/əˈtend/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tham dự, có mặt (lớp học, bài giảng)",
+      "word_family": [
+        "attendance (n.)",
+        "attendant (n.)",
+        "attendant (adj.)",
+        "attendee (n.)",
+        "attending (adj.)",
+        "unattended (adj.)",
+        "attention (n.)",
+        "attentive (adj.)",
+        "attentively (adv.)",
+        "attentiveness (n.)",
+        "inattention (n.)",
+        "inattentive (adj.)",
+        "inattentively (adv.)",
+        "inattentiveness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Women tend to research thoroughly before applying for positions or attending interviews."
+    },
+    {
+      "word": "broken",
+      "ipa": "/ˈbrəʊ.kən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "bị hỏng, bị vỡ",
+      "word_family": [
+        "break (n.)",
+        "break (v.)",
+        "breakable (adj.)",
+        "unbreakable (adj.)",
+        "breakage (n.)",
+        "breaker (n.)",
+        "unbroken (adj.)",
+        "brokenly (adv.)",
+        "brokenness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Hilary Sears, a partner with Korn / Ferry, said, \"Women have raised the level of grades we are employed in but we have still not broken through barriers to the top.\""
+    },
+    {
+      "word": "compare",
+      "ipa": "/kəmˈpeər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "so sánh",
+      "word_family": [
+        "comparison (n.)",
+        "comparable (adj.)",
+        "comparably (adv.)",
+        "comparability (n.)",
+        "incomparable (adj.)",
+        "incomparably (adv.)",
+        "comparative (adj.)",
+        "comparative (n.)",
+        "comparatively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "This year the survey shows a doubling of the number of women serving as non-executive directors compared with the previous year."
+    },
+    {
+      "word": "describe",
+      "ipa": "/dɪˈskraɪb/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "mô tả, diễn tả",
+      "word_family": [
+        "description (n.)",
+        "descriptive (adj.)",
+        "descriptively (adv.)",
+        "describable (adj.)",
+        "indescribable (adj.)",
+        "indescribably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Dr Elisabeth Marx from London-based NB Selection described the findings as encouraging for women, in that they send a positive message to them to apply for interesting management positions."
+    },
+    {
+      "word": "distance",
+      "ipa": "/ˈdɪs.təns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Science & Space",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "khoảng cách, quãng đường",
+      "word_family": [
+        "distance (v.)",
+        "distant (adj.)",
+        "distantly (adv.)",
+        "equidistant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The course is tougher but women are staying the distance, reports Andrew Crisp."
+    },
+    {
+      "word": "double",
+      "ipa": "/ˈdʌbl/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tăng gấp đôi",
+      "word_family": [
+        "double (n.)",
+        "double (adj.)",
+        "double (adv.)",
+        "doubly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "This year the survey shows a doubling of the number of women serving as non-executive directors compared with the previous year."
+    },
+    {
+      "word": "education",
+      "ipa": "/ˌedʒuˈkeɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "giáo dục, việc học hành",
+      "word_family": [
+        "educate (v.)",
+        "educated (adj.)",
+        "uneducated (adj.)",
+        "educational (adj.)",
+        "educationally (adv.)",
+        "educationalist (n.)",
+        "educationist (n.)",
+        "educative (adj.)",
+        "educator (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In addition a far greater number of women are now passing through higher education, making them better qualified to move into management positions."
+    },
+    {
+      "word": "employed",
+      "ipa": "/ɪmˈplɔɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career"
+      ],
+      "meaning_vi": "có việc làm, đang đi làm",
+      "word_family": [
+        "employ (v.)",
+        "employ (n.)",
+        "employee (n.)",
+        "employer (n.)",
+        "employment (n.)",
+        "employable (adj.)",
+        "employability (n.)",
+        "unemployable (adj.)",
+        "unemployed (adj.)",
+        "unemployment (n.)"
+      ],
+      "found_in": "both",
+      "context": "Hilary Sears, a partner with Korn / Ferry, said, \"Women have raised the level of grades we are employed in but we have still not broken through barriers to the top.\""
+    },
+    {
+      "word": "increasing",
+      "ipa": "/ɪnˈkriː.sɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Science & Space",
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "ngày càng tăng",
+      "word_family": [
+        "increase (v.)",
+        "increase (n.)",
+        "increased (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Demographic trends suggest that the number of women going into employment is steadily increasing."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Dr Elisabeth Marx from London-based NB Selection described the findings as encouraging for women, in that they send a positive message to them to apply for interesting management positions."
+    },
+    {
+      "word": "interview",
+      "ipa": "/ˈɪn.tə.vjuː/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "cuộc phỏng vấn",
+      "word_family": [
+        "interview (v.)",
+        "interviewee (n.)",
+        "interviewer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The study, by recruitment consultants NB Selection, shows that while one in six men who appear on interview shortlists get jobs, the figure rises to one in four for women."
+    },
+    {
+      "word": "male",
+      "ipa": "/meɪl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nam, giống đực",
+      "word_family": [
+        "male (n.)",
+        "maleness (n.)"
+      ],
+      "found_in": "both",
+      "context": "Dr Marx said that when women apply for positions they tend to be better qualified than their male counterparts but are more selective and conservative in their job search."
+    },
+    {
+      "word": "manage",
+      "ipa": "/ˈmænɪdʒ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Law, Crime & Governance",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "xoay xở thành công, làm được việc khó",
+      "word_family": [
+        "manageable (adj.)",
+        "unmanageable (adj.)",
+        "manageably (adv.)",
+        "unmanageably (adv.)",
+        "manageability (n.)",
+        "management (n.)",
+        "manager (n.)",
+        "managerial (adj.)",
+        "managing (adj.)",
+        "mismanage (v.)",
+        "mismanagement (n.)"
+      ],
+      "found_in": "both",
+      "context": "One explanation suggested is that if a woman candidate manages to get on a shortlist, then she has probably already proved herself to be an exceptional candidate."
+    },
+    {
+      "word": "national",
+      "ipa": "/ˈnæʃnəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "quốc gia, toàn quốc",
+      "word_family": [
+        "national (n.)",
+        "nation (n.)",
+        "nationally (adv.)",
+        "nationality (n.)",
+        "nationalism (n.)",
+        "nationalist (n.)",
+        "nationalist (adj.)",
+        "nationalistic (adj.)",
+        "nationalize (v.)",
+        "nationalization (n.)",
+        "nationwide (adj.)",
+        "nationwide (adv.)",
+        "international (adj.)",
+        "internationally (adv.)",
+        "multinational (adj.)",
+        "multinational (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Through a series of both pan-European and national workshops and conferences the barriers to women in employment are being broken down."
+    },
+    {
+      "word": "opportunity",
+      "ipa": "/ˌɒp.əˈtʃuː.nə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cơ hội",
+      "word_family": [
+        "opportune (adj.)",
+        "inopportune (adj.)",
+        "opportunely (adv.)",
+        "inopportunely (adv.)",
+        "opportunism (n.)",
+        "opportunist (n.)",
+        "opportunist (adj.)",
+        "opportunistic (adj.)",
+        "opportunistically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Organisations such as the European Women's Management Development Network provide a range of opportunities for women to enhance their skills and contacts."
+    },
+    {
+      "word": "positive",
+      "ipa": "/ˈpɒzətɪv/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature",
+        "Work & Career",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "tích cực, lạc quan",
+      "word_family": [
+        "positive (n.)",
+        "positively (adv.)",
+        "positivity (n.)",
+        "positiveness (n.)",
+        "positivism (n.)",
+        "positivist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Dr Elisabeth Marx from London-based NB Selection described the findings as encouraging for women, in that they send a positive message to them to apply for interesting management positions."
+    },
+    {
+      "word": "private",
+      "ipa": "/ˈpraɪ.vət/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cá nhân, tư nhân",
+      "word_family": [
+        "private (n.)",
+        "privacy (n.)",
+        "privately (adv.)",
+        "privatise (v.)",
+        "privatize (v.)",
+        "privatisation (n.)",
+        "privatization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The study concentrated on applications for management positions in the $45,000 to $110,000 salary range and found that women are more successful than men in both the private and public sectors."
+    },
+    {
+      "word": "progress",
+      "ipa": "/ˈprəʊɡres/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Law, Crime & Governance",
+        "Health & Medicine",
+        "History & Archaeology",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "sự tiến bộ, tiến triển",
+      "word_family": [
+        "progress (v.)",
+        "progression (n.)",
+        "progressive (adj.)",
+        "progressive (n.)",
+        "progressively (adv.)",
+        "progressiveness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Managerial and executive progress made by women is confirmed by the annual survey of boards of directors carried out by Korn / Ferry / Carre / Orban International."
+    },
+    {
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cung cấp, bố trí sẵn",
+      "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Organisations such as the European Women's Management Development Network provide a range of opportunities for women to enhance their skills and contacts."
+    },
+    {
+      "word": "public",
+      "ipa": "/ˈpʌb.lɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "công chúng, người dân",
+      "word_family": [
+        "public (adj.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicity (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The study concentrated on applications for management positions in the $45,000 to $110,000 salary range and found that women are more successful than men in both the private and public sectors."
+    },
+    {
+      "word": "rat",
+      "ipa": "/ræt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "con chuột (chuột cống/chuột đồng lớn)",
+      "word_family": [
+        "rat (v.)",
+        "ratty (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Reasons for higher success rates among women are difficult to isolate."
+    },
+    {
+      "word": "recent",
+      "ipa": "/ˈriː.sənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
+      "meaning_vi": "gần đây, mới đây",
+      "word_family": [
+        "recently (adv.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In Europe a recent feature of corporate life in the recession has been the delayering of management structures."
+    },
+    {
+      "word": "research",
+      "ipa": "/rɪˈsɜːtʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Media & Communication",
+        "Health & Medicine",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nghiên cứu",
+      "word_family": [
+        "research (v.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Women tend to research thoroughly before applying for positions or attending interviews."
+    },
+    {
+      "word": "series",
+      "ipa": "/ˈsɪə.riːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Media & Communication",
+        "History & Archaeology",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chuỗi, loạt (bài giảng)",
+      "word_family": [
+        "serial (adj.)",
+        "serial (n.)",
+        "serialize (v.)",
+        "serialization (n.)",
+        "serially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Through a series of both pan-European and national workshops and conferences the barriers to women in employment are being broken down."
+    },
+    {
+      "word": "sight",
+      "ipa": "/saɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "cảnh tượng, khung cảnh",
+      "word_family": [
+        "sight (v.)",
+        "sighted (adj.)",
+        "sighting (n.)",
+        "sightless (adj.)",
+        "unsightly (adj.)",
+        "unsightliness (n.)",
+        "sightseeing (n.)",
+        "sightseer (n.)",
+        "insight (n.)",
+        "oversight (n.)",
+        "foresight (n.)",
+        "hindsight (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But she added, \"We should not lose sight of the fact that significantly fewer women apply for senior positions in comparison with men.\""
+    },
+    {
+      "word": "skill",
+      "ipa": "/skɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "kỹ năng, tay nghề",
+      "word_family": [
+        "skilled (adj.)",
+        "unskilled (adj.)",
+        "skilful (adj.)",
+        "skilfully (adv.)",
+        "skilfulness (n.)",
+        "unskilful (adj.)",
+        "skillful (adj.)",
+        "skillfully (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Organisations such as the European Women's Management Development Network provide a range of opportunities for women to enhance their skills and contacts."
+    },
+    {
+      "word": "successful",
+      "ipa": "/səkˈses.fəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thành công",
+      "word_family": [
+        "succeed (v.)",
+        "success (n.)",
+        "successfully (adv.)",
+        "unsuccessful (adj.)",
+        "unsuccessfully (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The study concentrated on applications for management positions in the $45,000 to $110,000 salary range and found that women are more successful than men in both the private and public sectors."
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "đề nghị, gợi ý",
+      "word_family": [
+        "suggestion (n.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "One explanation suggested is that if a woman candidate manages to get on a shortlist, then she has probably already proved herself to be an exceptional candidate."
+    },
+    {
+      "word": "tend",
+      "ipa": "/tend/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Society & Demographics",
+        "Media & Communication",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Health & Medicine",
+        "Work & Career",
+        "Business & Economy",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "có xu hướng",
+      "word_family": [
+        "tendency (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Dr Marx said that when women apply for positions they tend to be better qualified than their male counterparts but are more selective and conservative in their job search."
+    },
+    {
+      "word": "total",
+      "ipa": "/ˈtəʊtl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tổng cộng, toàn bộ",
+      "word_family": [
+        "total (n.)",
+        "total (v.)",
+        "totality (n.)",
+        "totally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "However, progress remains painfully slow and there were still only 18 posts filled by women out of a total of 354 non-executive positions surveyed."
+    },
+    {
+      "word": "remains",
+      "ipa": "/rɪˈmeɪnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "di tích, dấu tích còn sót lại",
+      "word_family": [
+        "remain (v.)",
+        "remainder (n.)",
+        "remaining (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "However, progress remains painfully slow and there were still only 18 posts filled by women out of a total of 354 non-executive positions surveyed."
+    },
+    {
+      "word": "serving",
+      "ipa": "/ˈsɜː.vɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "khẩu phần ăn",
+      "word_family": [
+        "serving (adj.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "service (n./v.)"
+      ],
+      "found_in": "passage",
+      "context": "This year the survey shows a doubling of the number of women serving as non-executive directors compared with the previous year."
+    },
+    {
+      "word": "passing",
+      "ipa": "/ˈpɑːsɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nhất thời, thoáng qua",
+      "word_family": [
+        "pass (n.)",
+        "pass (v.)",
+        "passing (n.)",
+        "passingly (adv.)",
+        "passage (n.)",
+        "passable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In addition a far greater number of women are now passing through higher education, making them better qualified to move into management positions."
     }
   ],
   "phrasal_verbs": [
@@ -2115,7 +3034,7 @@
     },
     {
       "phrase": "rely on",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career"
       ],
@@ -2125,7 +3044,7 @@
     },
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Work & Career"
@@ -2158,7 +3077,7 @@
     },
     {
       "phrase": "pass through",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -2178,7 +3097,7 @@
     },
     {
       "phrase": "break down",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Work & Career"
@@ -2310,5 +3229,6 @@
         "Work & Career"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 14-19</strong></div><div><div><p>Reading Passage 2 has seven paragraphs, A-G.</p><p>State which paragraph discusses each of the points below.</p><p>Choose the correct letter, <strong>A-G</strong>, in boxes 14-19 on your answer sheet.</p></div><div><div><div><span><em> (Example) </em><span><span>The</span><span> </span><span>salary</span><span> </span><span>range</span><span> </span><span>studied</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>NB</span><span> </span><span>Selection</span><span> </span><span>survey</span><span>.</span><span><button type=\"button\" disabled=\"\"><span><span>B</span></span></button></span></span></span></div><div><span><span>14</span></span><span><span>The</span><span> </span><span>drawbacks</span><span> </span><span>of</span><span> </span><span>current</span><span> </span><span>company</span><span> </span><span>restructuring</span><span> </span><span>patterns</span><span>.</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><span>15</span></span><span><span>Associations</span><span> </span><span>that</span><span> </span><span>provide</span><span> </span><span>support</span><span> </span><span>for</span><span> </span><span>professional</span><span> </span><span>women</span><span>.</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>The</span><span> </span><span>success</span><span> </span><span>rate</span><span> </span><span>of</span><span> </span><span>female</span><span> </span><span>job</span><span> </span><span>applicants</span><span> </span><span>for</span><span> </span><span>management</span><span> </span><span>positions</span><span>.</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Male</span><span> </span><span>and</span><span> </span><span>female</span><span> </span><span>approaches</span><span> </span><span>to</span><span> </span><span>job</span><span> </span><span>applications</span><span>.</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>Reasons</span><span> </span><span>why</span><span> </span><span>more</span><span> </span><span>women</span><span> </span><span>are</span><span> </span><span>being</span><span> </span><span>employed</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>business</span><span> </span><span>sector</span><span>.</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>The</span><span> </span><span>improvement</span><span> </span><span>in</span><span> </span><span>female</span><span> </span><span>numbers</span><span> </span><span>on</span><span> </span><span>company</span><span> </span><span>management</span><span> </span><span>structures</span><span>.</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 20-23</strong></div><div><div><p>The author makes reference to three consultants in the Reading Passage.</p><p>Which of the list of points below do these consultants make?           </p><p>Choose the correct letter, <strong>A-C</strong>, next to Questions 20-23.</p></div><div><div><ul><li><span>A.</span><span><span>the</span><span> </span><span>point</span><span> </span><span>is</span><span> </span><span>made</span><span> </span><span>by</span><span> </span><span>Dr</span><span> </span><span>Marx</span><span> (</span><span>M</span><span>)</span></span></li><li><span>B.</span><span><span>the</span><span> </span><span>point</span><span> </span><span>is</span><span> </span><span>made</span><span> </span><span>by</span><span> </span><span>Hilary</span><span> </span><span>Sears</span><span> (</span><span>S</span><span>)</span></span></li><li><span>C.</span><span><span>the</span><span> </span><span>point</span><span> </span><span>is</span><span> </span><span>made</span><span> </span><span>by</span><span> </span><span>Ariane</span><span> </span><span>Berthoin</span><span> </span><span>Antal</span><span> (</span><span>A</span><span>)</span></span></li></ul></div><div><div><span><span>20</span></span><span><span>Selection</span><span> </span><span>procedures</span><span> </span><span>do</span><span> </span><span>not</span><span> </span><span>favour</span><span> </span><span>women</span><span>.</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div><div><span><span>21</span></span><span><span>The</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>female-run</span><span> </span><span>businesses</span><span> </span><span>is</span><span> </span><span>increasing</span><span>.</span><span><button type=\"button\"><span><span>21</span></span></button></span></span></div><div><span><span>22</span></span><span><span>Male</span><span> </span><span>applicants</span><span> </span><span>exceed</span><span> </span><span>female</span><span> </span><span>applicants</span><span> </span><span>for</span><span> </span><span>top</span><span> </span><span>posts</span><span>.</span><span><button type=\"button\"><span><span>22</span></span></button></span></span></div><div><span><span>23</span></span><span><span>Women</span><span> </span><span>hold</span><span> </span><span>higher</span><span> </span><span>positions</span><span> </span><span>now</span><span> </span><span>than</span><span> </span><span>they</span><span> </span><span>used</span><span> </span><span>to</span><span>.</span><span><button type=\"button\"><span><span>23</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 24-27</strong></div><div><div><p>Answer the questions below.</p><p>Choose <strong>NO MORE THAN THREE WORDS</strong> from the passage for each answer.</p><p>Write your answers in boxes 24-27 on your answer sheet.</p></div><div><div><div><div><span><span>What</span><span> </span><span>change</span><span> </span><span>has</span><span> </span><span>there</span><span> </span><span>been</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>women</span><span> </span><span>in</span><span> </span><span>top</span><span> </span><span>management</span><span> </span><span>positions</span><span> </span><span>detailed</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>annual</span><span> </span><span>survey</span><span>?</span></span></div><div><span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>aspect</span><span> </span><span>of</span><span> </span><span>company</span><span> </span><span>structuring</span><span> </span><span>has</span><span> </span><span>disadvantaged</span><span> </span><span>women</span><span>?</span></span></div><div><span><span><span><span>25</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q25\"></span></span></div></div><div><div><span><span>What</span><span> </span><span>information</span><span> </span><span>tells</span><span> </span><span>us</span><span> </span><span>that</span><span> </span><span>more</span><span> </span><span>women</span><span> </span><span>are</span><span> </span><span>working</span><span> </span><span>nowadays</span><span>?</span></span></div><div><span><span><span><span>26</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q26\"></span></span></div></div><div><div><span><span>Which</span><span> </span><span>group</span><span> </span><span>of</span><span> </span><span>people</span><span> </span><span>should</span><span> </span><span>change</span><span> </span><span>their</span><span> </span><span>attitude</span><span> </span><span>to</span><span> </span><span>recruitment</span><span>?</span></span></div><div><span><span><span><span>27</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q27\"></span></span></div></div></div></div></div></div>"
 }

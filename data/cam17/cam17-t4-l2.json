@@ -1094,7 +1094,7 @@
       "word": "invest",
       "ipa": "/ɪnˈvest/",
       "pos": "verb",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Work & Career"
@@ -1727,7 +1727,7 @@
       "word": "achiever",
       "ipa": "/əˈtʃiːvə(r)/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career"
       ],
@@ -2337,7 +2337,7 @@
       "word": "impact",
       "ipa": "/ˈɪmpækt/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Work & Career"
@@ -2397,7 +2397,7 @@
       "word": "inability",
       "ipa": "/ˌɪnəˈbɪləti/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career"
       ],
@@ -2545,7 +2545,7 @@
       "word": "neglect",
       "ipa": "/nɪˈɡlekt/",
       "pos": "verb",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career"
       ],
@@ -2612,7 +2612,7 @@
       "word": "membership",
       "ipa": "/ˈmembəʃɪp/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -2709,7 +2709,7 @@
       "word": "incentive",
       "ipa": "/ɪnˈsentɪv/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -2786,12 +2786,361 @@
       ],
       "found_in": "question",
       "context": "providing career opportunities"
+    },
+    {
+      "word": "chance",
+      "ipa": "/tʃɑːns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "cơ hội, khả năng",
+      "word_family": [
+        "chance (v.)",
+        "chancy (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ts, they introduced a management program.These staff were given additional responsibilities.And the chance to work in various roles in the hotel.Green Planet wanted to be seen as a caring employer."
+    },
+    {
+      "word": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sự lựa chọn",
+      "word_family": [
+        "choice (adj.)",
+        "choose (v.)",
+        "choosy (adj.)",
+        "choosiness (n.)",
+        "chosen (adj.)",
+        "chooser (n.)",
+        "unchosen (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…xample.Make sure you never give certain staff preferential treatment.All staff should be given some choice about when they work, and everyone should have to work some evening and weekend shifts.If you treat staff fairly, they'll be more likely to ste…"
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "both",
+      "context": "…y did the level of complaints fall, but they also noticed a significant increase in the amount each customer spent during their stay.They have now introduced a customer loyalty scheme, which is going really well."
+    },
+    {
+      "word": "include",
+      "ipa": "/ɪnˈkluːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "bao gồm, tính cả",
+      "word_family": [
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…t element in the trips, but there's also the opportunity to learn something useful.This year's trip included a visit to a brewery, where staff learned about the new beer that would be served in the hotel.Pentlow Hotels identified that retention of ju…"
+    },
+    {
+      "word": "invite",
+      "ipa": "/ɪnˈvaɪt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "mời",
+      "word_family": [
+        "invite (n.)",
+        "invitation (n.)",
+        "inviting (adj.)",
+        "invitingly (adv.)",
+        "uninvited (adj.)",
+        "uninviting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…cess of the business as a whole.This situation has changed.Junior staff at all levels are regularly invited to meetings where their ideas are welcomed.A year ago, The Portland recognized the need to invest in staff retention.Their first step was to i…"
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "both",
+      "context": "…he problem of high staff turnover in your hotels.Every hotel relies on having loyal and experienced members of staff who make sure that everything runs smoothly.If staff are constantly changing it can make life difficult for everyone.But why do staff…"
+    },
+    {
+      "word": "program",
+      "ipa": "/ˈprəʊɡræm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "chương trình (đào tạo, huấn luyện)",
+      "word_family": [
+        "program (v.)",
+        "programme (n.)",
+        "programme (v.)",
+        "programmer (n.)",
+        "programming (n.)",
+        "programmable (adj.)",
+        "programmatic (adj.)",
+        "programmatically (adv.)",
+        "reprogram (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…ing in a hotel could be worthwhile and rewarding, with good prospects, they introduced a management program.These staff were given additional responsibilities.And the chance to work in various roles in the hotel.Green Planet wanted to be seen as a ca…"
+    },
+    {
+      "word": "rat",
+      "ipa": "/ræt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "con chuột (chuột cống/chuột đồng lớn)",
+      "word_family": [
+        "rat (v.)",
+        "ratty (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…o help cover the cost of childcare.Louise Marsh at the Amesbury has one of the best staff retention rates in the business.Since she joined the company, she's made a huge effort to achieve this.By creating a co-operative and supportive environment.For…"
+    },
+    {
+      "word": "receive",
+      "ipa": "/rɪˈsiːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhận được",
+      "word_family": [
+        "receipt (n.)",
+        "received (adj.)",
+        "receiver (n.)",
+        "receivership (n.)",
+        "reception (n.)",
+        "receptionist (n.)",
+        "receptive (adj.)",
+        "receptively (adv.)",
+        "receptiveness (n.)",
+        "receptivity (n.)",
+        "recipient (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…I'll do this by giving some examples of hotels where I've done some training recently.The Sun Club received feedback which showed that staff thought managers didn't value their opinions.They weren't made to feel they were partners who were contribut…"
+    },
+    {
+      "word": "service",
+      "ipa": "/ˈsɜː.vɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "dịch vụ, phòng hỗ trợ",
+      "word_family": [
+        "service (v.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "serviceable (adj.)",
+        "unserviceable (adj.)",
+        "servicing (n.)",
+        "serving (n.)",
+        "serving (adj.)",
+        "disservice (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…his means they don't have time to think about less immediate problems, such as how to improve their service.When staff leave, it can also severely affect the colleagues they leave behind.It has a negative effect on remaining staff, who may start to f…"
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ime consuming.And managers may have to cover some duties while waiting for new staff to arrive.This means they don't have time to think about less immediate problems, such as how to improve their service.When staff leave, it can also severely affect…"
+    },
+    {
+      "word": "recognized",
+      "ipa": "/ˈrekəɡnaɪzd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "được công nhận",
+      "word_family": [
+        "recognize (v.)",
+        "recognizable (adj.)",
+        "unrecognizable (adj.)",
+        "recognizably (adv.)",
+        "unrecognized (adj.)",
+        "recognition (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…ll levels are regularly invited to meetings where their ideas are welcomed.A year ago, The Portland recognized the need to invest in staff retention.Their first step was to introduce a scheme for recognizing talent amongst their employees.The hope is…"
+    },
+    {
+      "word": "valued",
+      "ipa": "/ˈvæl.juːd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "được trân trọng, được đánh giá cao",
+      "word_family": [
+        "value (n.)",
+        "value (v.)",
+        "valuable (adj.)",
+        "valuables (n.)",
+        "valuation (n.)",
+        "valueless (adj.)",
+        "invaluable (adj.)",
+        "overvalued (adj.)",
+        "undervalued (adj.)",
+        "unvalued (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…perative and supportive environment.For her, the staff are part of a large family where everyone is valued.OK, now I'd like to..."
+    },
+    {
+      "word": "consuming",
+      "ipa": "/kənˈsjuː.mɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "mãnh liệt, chiếm trọn tâm trí",
+      "word_family": [
+        "consume (v.)",
+        "consumer (n.)",
+        "consumerism (n.)",
+        "consumption (n.)",
+        "consumable (adj.)",
+        "all-consuming (adj.)",
+        "time-consuming (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…does a high turnover of staff cause?Well, having to recruit new staff all the time can be very time consuming.And managers may have to cover some duties while waiting for new staff to arrive.This means they don't have time to think about less immedia…"
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "rely on",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -2822,7 +3171,7 @@
     },
     {
       "phrase": "deal with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -2963,5 +3312,381 @@
         "Society & Demographics"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam17/cam17-t4-l2.mp3",
+  "audio_duration": 472.08,
+  "audio_sync": [
+    [
+      0,
+      10,
+      152,
+      0,
+      10.28
+    ],
+    [
+      0,
+      152,
+      208,
+      11.45,
+      15.13
+    ],
+    [
+      0,
+      208,
+      259,
+      45.61,
+      49.67
+    ],
+    [
+      1,
+      8,
+      163,
+      53.23,
+      64.31
+    ],
+    [
+      1,
+      163,
+      275,
+      66.04,
+      74.36
+    ],
+    [
+      1,
+      275,
+      348,
+      75.37,
+      80.57
+    ],
+    [
+      1,
+      348,
+      397,
+      82.09,
+      86.07
+    ],
+    [
+      1,
+      397,
+      479,
+      87.24,
+      93.72
+    ],
+    [
+      1,
+      479,
+      663,
+      95.01,
+      107.97
+    ],
+    [
+      1,
+      663,
+      686,
+      107.97,
+      109.81
+    ],
+    [
+      1,
+      686,
+      748,
+      111.62,
+      115.56
+    ],
+    [
+      1,
+      748,
+      822,
+      117.08,
+      122.34
+    ],
+    [
+      1,
+      822,
+      903,
+      122.34,
+      128.22
+    ],
+    [
+      1,
+      903,
+      1012,
+      129.21,
+      136.03
+    ],
+    [
+      1,
+      1012,
+      1091,
+      137.12,
+      142.7
+    ],
+    [
+      1,
+      1091,
+      1205,
+      143.76,
+      150.12
+    ],
+    [
+      1,
+      1205,
+      1250,
+      151.5,
+      153.96
+    ],
+    [
+      1,
+      1250,
+      1353,
+      155.76,
+      162.98
+    ],
+    [
+      1,
+      1353,
+      1389,
+      163.94,
+      166.08
+    ],
+    [
+      1,
+      1389,
+      1451,
+      166.7,
+      170.58
+    ],
+    [
+      1,
+      1451,
+      1576,
+      171.61,
+      179.95
+    ],
+    [
+      1,
+      1576,
+      1674,
+      181.12,
+      187.8
+    ],
+    [
+      1,
+      1674,
+      1739,
+      189.9,
+      194.18
+    ],
+    [
+      1,
+      1739,
+      1776,
+      195.17,
+      197.59
+    ],
+    [
+      1,
+      1776,
+      1923,
+      198.75,
+      209.25
+    ],
+    [
+      1,
+      1923,
+      2063,
+      210.09,
+      219.87
+    ],
+    [
+      1,
+      2063,
+      2142,
+      220.79,
+      225.63
+    ],
+    [
+      2,
+      10,
+      97,
+      228.41,
+      235.25
+    ],
+    [
+      2,
+      97,
+      138,
+      265.71,
+      269.37
+    ],
+    [
+      3,
+      8,
+      179,
+      273.05,
+      283.93
+    ],
+    [
+      3,
+      179,
+      279,
+      285.43,
+      291.63
+    ],
+    [
+      3,
+      279,
+      388,
+      292.87,
+      298.59
+    ],
+    [
+      3,
+      388,
+      415,
+      299.93,
+      301.49
+    ],
+    [
+      3,
+      415,
+      507,
+      302.41,
+      308.81
+    ],
+    [
+      3,
+      507,
+      581,
+      310.59,
+      315.65
+    ],
+    [
+      3,
+      581,
+      671,
+      316.77,
+      322.51
+    ],
+    [
+      3,
+      671,
+      796,
+      323.64,
+      331.32
+    ],
+    [
+      3,
+      796,
+      913,
+      333.51,
+      343.51
+    ],
+    [
+      3,
+      913,
+      973,
+      343.51,
+      348.07
+    ],
+    [
+      3,
+      973,
+      1074,
+      349.29,
+      356.01
+    ],
+    [
+      3,
+      1074,
+      1195,
+      357.36,
+      365.06
+    ],
+    [
+      3,
+      1195,
+      1426,
+      366.68,
+      383.22
+    ],
+    [
+      3,
+      1426,
+      1477,
+      384.29,
+      386.69
+    ],
+    [
+      3,
+      1477,
+      1530,
+      386.69,
+      390.43
+    ],
+    [
+      3,
+      1530,
+      1582,
+      392.21,
+      395.95
+    ],
+    [
+      3,
+      1583,
+      1727,
+      396.8,
+      407.18
+    ],
+    [
+      3,
+      1727,
+      1814,
+      409.02,
+      414.46
+    ],
+    [
+      3,
+      1814,
+      1885,
+      415.42,
+      419.56
+    ],
+    [
+      3,
+      1885,
+      1939,
+      419.56,
+      423.08
+    ],
+    [
+      3,
+      1939,
+      2010,
+      424.08,
+      428.88
+    ],
+    [
+      3,
+      2010,
+      2032,
+      430.18,
+      431
+    ],
+    [
+      4,
+      10,
+      36,
+      431,
+      437.73
+    ],
+    [
+      4,
+      36,
+      95,
+      438.31,
+      442.21
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-14</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>11</span></span><span><span>Many</span><span> </span><span>hotel</span><span> </span><span>managers</span><span> </span><span>are</span><span> </span><span>unaware</span><span> </span><span>that</span><span> </span><span>their</span><span> </span><span>staff</span><span> </span><span>often</span><span> </span><span>leave</span><span> </span><span>because</span><span> </span><span>of</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>a</span><span> </span><span>lack</span><span> </span><span>of</span><span> </span><span>training</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>long</span><span> </span><span>hours</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>low</span><span> </span><span>pay</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>What</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>impact</span><span> </span><span>of</span><span> </span><span>high</span><span> </span><span>staff</span><span> </span><span>turnover</span><span> </span><span>on</span><span> </span><span>managers</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>an</span><span> </span><span>increased</span><span> </span><span>workload</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>low</span><span> </span><span>morale</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>an</span><span> </span><span>inability</span><span> </span><span>to</span><span> </span><span>meet</span><span> </span><span>targets</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>What</span><span> </span><span>mistake</span><span> </span><span>should</span><span> </span><span>managers</span><span> </span><span>always</span><span> </span><span>avoid</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>failing</span><span> </span><span>to</span><span> </span><span>treat</span><span> </span><span>staff</span><span> </span><span>equally</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>reorganising</span><span> </span><span>shifts</span><span> </span><span>without</span><span> </span><span>warning</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>neglecting</span><span> </span><span>to</span><span> </span><span>have</span><span> </span><span>enough</span><span> </span><span>staff</span><span> </span><span>during</span><span> </span><span>busy</span><span> </span><span>periods</span></span></span></span></div></div></div></div><div><div><span><span>14</span></span><span><span>What</span><span> </span><span>unexpected</span><span> </span><span>benefit</span><span> </span><span>did</span><span> </span><span>Dunwich</span><span> </span><span>Hotel</span><span> </span><span>notice</span><span> </span><span>after</span><span> </span><span>improving</span><span> </span><span>staff</span><span> </span><span>retention</span><span> </span><span>rates</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>a</span><span> </span><span>fall</span><span> </span><span>in</span><span> </span><span>customer</span><span> </span><span>complaints</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>an</span><span> </span><span>increase</span><span> </span><span>in</span><span> </span><span>loyalty</span><span> </span><span>club</span><span> </span><span>membership</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>a</span><span> </span><span>rise</span><span> </span><span>in</span><span> </span><span>spending</span><span> </span><span>per</span><span> </span><span>customer</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 15-20</strong></div><div><div><p>Which way of reducing staff turnover was used in each of the following hotels?</p><p>Choose the correct letter, <strong>A-C</strong>, next to Questions 15-20.</p></div><div><div><div><span><span>Ways</span><span> </span><span>of</span><span> </span><span>reducing</span><span> </span><span>staff</span><span> </span><span>turnover</span></span></div><ul><li><span>A.</span><span><span>improving</span><span> </span><span>relationships</span><span> </span><span>and</span><span> </span><span>teamwork</span></span></li><li><span>B.</span><span><span>offering</span><span> </span><span>incentives</span><span> </span><span>and</span><span> </span><span>financial</span><span> </span><span>benefits</span></span></li><li><span>C.</span><span><span>providing</span><span> </span><span>career</span><span> </span><span>opportunities</span></span></li></ul></div><div><div><span><span>Hotels</span></span></div><div><span><span>15</span></span><span><span>The</span><span> </span><span>Sun</span><span> </span><span>Club</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>The</span><span> </span><span>Portland</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Bluewater</span><span> </span><span>Hotels</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>Pentlow</span><span> </span><span>Hotels</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>Green</span><span> </span><span>Planet</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>The</span><span> </span><span>Amesbury</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

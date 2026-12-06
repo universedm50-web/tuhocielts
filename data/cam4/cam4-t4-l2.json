@@ -155,7 +155,7 @@
       "word": "effectively",
       "ipa": "/ɪˈfek.tɪv.li/",
       "pos": "adv.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -418,7 +418,7 @@
       "word": "guided",
       "ipa": "/ˈɡaɪ.dɪd/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -519,7 +519,7 @@
       "word": "guidance",
       "ipa": "/ˈɡaɪ.dəns/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Travel, Leisure & Sports",
         "Education & Learning"
@@ -670,7 +670,7 @@
       "word": "standard",
       "ipa": "/ˈstæn.dəd/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -806,7 +806,7 @@
       "word": "increasing",
       "ipa": "/ɪnˈkriː.sɪŋ/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -896,7 +896,7 @@
       "word": "client",
       "ipa": "/ˈklaɪ.ənt/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -932,7 +932,7 @@
       "word": "base",
       "ipa": "/beɪs/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1076,7 +1076,7 @@
       "word": "respond",
       "ipa": "/rɪˈspɒnd/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Business & Economy"
@@ -1138,7 +1138,7 @@
       "word": "inclusive",
       "ipa": "/ɪnˈkluː.sɪv/",
       "pos": "adj.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -1203,7 +1203,7 @@
       "word": "magnificent",
       "ipa": "/mæɡˈnɪf.ɪ.sənt/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -1219,7 +1219,7 @@
       "word": "advance",
       "ipa": "/ədˈvɑːns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1237,7 +1237,7 @@
       "word": "membership",
       "ipa": "/ˈmem.bə.ʃɪp/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Society & Demographics"
@@ -1412,12 +1412,410 @@
       ],
       "found_in": "question",
       "context": "Entertainment is provided most nights."
+    },
+    {
+      "word": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "thiết kế",
+      "word_family": [
+        "design (v.)",
+        "designed (adj.)",
+        "designer (n.)",
+        "designing (adj.)",
+        "redesign (n.)",
+        "redesign (v.)",
+        "redesigned (adj.)",
+        "well-designed (adj.)",
+        "undesigned (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ilable for them.And the day doesn't end with the return to base.After our dinner at communal tables designed to make all our guests feel part of a family atmosphere, entertainment is laid on nearly every night with tour leaders on hand to organize le…"
+    },
+    {
+      "word": "double",
+      "ipa": "/ˈdʌbl/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tăng gấp đôi",
+      "word_family": [
+        "double (n.)",
+        "double (adj.)",
+        "double (adv.)",
+        "doubly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…arge supplements for single rooms, we guarantee that no single client will pay more, even when only double rooms are available for them.And the day doesn't end with the return to base.After our dinner at communal tables designed to make all our guest…"
+    },
+    {
+      "word": "guest",
+      "ipa": "/ɡest/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khách mời",
+      "word_family": [],
+      "found_in": "both",
+      "context": "…ay doesn't end with the return to base.After our dinner at communal tables designed to make all our guests feel part of a family atmosphere, entertainment is laid on nearly every night with tour leaders on hand to organize lectures, games, quizzes, a…"
+    },
+    {
+      "word": "guide",
+      "ipa": "/ɡaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hướng dẫn, dẫn đường",
+      "word_family": [
+        "guide (n.)",
+        "guidance (n.)",
+        "guided (adj.)",
+        "unguided (adj.)",
+        "misguide (v.)",
+        "misguided (adj.)",
+        "misguidedly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "…level of guidance and support we offer on our walks.All are planned in detail by our highly trained guides, who all work in a variety of different Travelite locations, so we can guarantee standards.Each day we offer 3 separate walks catering for all…"
+    },
+    {
+      "word": "include",
+      "ipa": "/ɪnˈkluːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "bao gồm, tính cả",
+      "word_family": [
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…ay holiday costs $350 per person.And as well as including the offers of the three-day holiday, also includes a magnificent book giving the local history.On top of that we are able to include free maps.For you to better enjoy the walking, and even pla…"
+    },
+    {
+      "word": "leader",
+      "ipa": "/ˈliː.dər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Education & Learning"
+      ],
+      "meaning_vi": "trưởng đoàn, người dẫn đầu",
+      "word_family": [
+        "lead (v.)",
+        "lead (n.)",
+        "lead (adj.)",
+        "leadership (n.)",
+        "leaderless (adj.)",
+        "leading (adj.)",
+        "leading (n.)",
+        "mislead (v.)",
+        "misleading (adj.)",
+        "misleadingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…our guests feel part of a family atmosphere, entertainment is laid on nearly every night with tour leaders on hand to organize lectures, games, quizzes, and respond to any special requests from guests."
+    },
+    {
+      "word": "local",
+      "ipa": "/ˈləʊ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "địa phương",
+      "word_family": [
+        "local (n.)",
+        "locale (n.)",
+        "localise (v.)",
+        "localize (v.)",
+        "localisation (n.)",
+        "localization (n.)",
+        "localised (adj.)",
+        "localized (adj.)",
+        "locality (n.)",
+        "locally (adv.)",
+        "locate (v.)",
+        "located (adj.)",
+        "location (n.)",
+        "locational (adj.)",
+        "locator (n.)",
+        "relocate (v.)",
+        "relocation (n.)"
+      ],
+      "found_in": "both",
+      "context": "…well as including the offers of the three-day holiday, also includes a magnificent book giving the local history.On top of that we are able to include free maps.For you to better enjoy the walking, and even plan in advance if you wish.For the 14 day…"
+    },
+    {
+      "word": "planned",
+      "ipa": "/plænd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "được quy hoạch, có kế hoạch",
+      "word_family": [
+        "plan (n.)",
+        "plan (v.)",
+        "planner (n.)",
+        "planning (n.)",
+        "unplanned (adj.)",
+        "replan (v.)"
+      ],
+      "found_in": "both",
+      "context": "…ments.But the pride of Travelite is the level of guidance and support we offer on our walks.All are planned in detail by our highly trained guides, who all work in a variety of different Travelite locations, so we can guarantee standards.Each day we…"
+    },
+    {
+      "word": "plus",
+      "ipa": "/plʌs/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "cộng thêm",
+      "word_family": [
+        "plus (n.)",
+        "plus (adj.)",
+        "plus (conj.)"
+      ],
+      "found_in": "both",
+      "context": "…our special price is $690 per person.And that includes all the offers for the 3 and 7 day holidays, plus membership of a local walking club, so you can better enjoy the full flavor of the local life.For further information, please contact your local…"
+    },
+    {
+      "word": "service",
+      "ipa": "/ˈsɜː.vɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "dịch vụ, phòng hỗ trợ",
+      "word_family": [
+        "service (v.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "serviceable (adj.)",
+        "unserviceable (adj.)",
+        "servicing (n.)",
+        "serving (n.)",
+        "serving (adj.)",
+        "disservice (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…3 separate walks catering for all skills and fitness levels.We also pride ourselves on our friendly service, particularly important for the increasing numbers of people who choose to holiday alone.Unlike almost all travel operators who happily charge…"
+    },
+    {
+      "word": "traveler",
+      "ipa": "/ˈtræv.əl.ər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du khách, người đi du lịch",
+      "word_family": [
+        "travel (v.)",
+        "travel (n.)",
+        "traveller (n.)",
+        "traveling (adj.)",
+        "travelling (adj.)",
+        "traveling (n.)",
+        "travelling (n.)",
+        "traveled (adj.)",
+        "travelled (adj.)",
+        "untraveled (adj.)",
+        "untravelled (adj.)",
+        "travelogue (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…ve won two awards for excellence in this field.We offer guided walking tours to suit the discerning traveler in 12 different centers throughout the whole of Western Europe.We are planning to open our first center outside this area in the coming year,…"
+    },
+    {
+      "word": "catering",
+      "ipa": "/ˈkeɪ.tər.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy"
+      ],
+      "meaning_vi": "dịch vụ ăn uống",
+      "word_family": [
+        "cater (v.)",
+        "caterer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…of different Travelite locations, so we can guarantee standards.Each day we offer 3 separate walks catering for all skills and fitness levels.We also pride ourselves on our friendly service, particularly important for the increasing numbers of peopl…"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "both",
+      "context": "…lso includes a magnificent book giving the local history.On top of that we are able to include free maps.For you to better enjoy the walking, and even plan in advance if you wish.For the 14 day holiday, our special price is $690 per person.And that i…"
+    },
+    {
+      "word": "charged",
+      "ipa": "/tʃɑːdʒd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chứa đầy cảm xúc, căng thẳng",
+      "word_family": [
+        "charge (n.)",
+        "charge (v.)",
+        "chargeable (adj.)",
+        "uncharged (adj.)",
+        "charger (n.)",
+        "discharge (n.)",
+        "discharge (v.)",
+        "recharge (n.)",
+        "recharge (v.)",
+        "rechargeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Thank you for calling the free Travelite Travel Agency Information Line.You will not be charged for this call.In order to deal with all calls effectively, we offer you a number of options.Please listen carefully and press your required nu…"
+    },
+    {
+      "word": "game",
+      "ipa": "/ɡeɪm/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thú rừng săn bắn làm thức ăn",
+      "word_family": [
+        "game (v.)",
+        "game (adj.)",
+        "gamely (adv.)",
+        "gameness (n.)",
+        "gaming (n.)",
+        "gamer (n.)",
+        "gamify (v.)",
+        "gamification (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…sphere, entertainment is laid on nearly every night with tour leaders on hand to organize lectures, games, quizzes, and respond to any special requests from guests."
+    },
+    {
+      "word": "offering",
+      "ipa": "/ˈɒfərɪŋ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sản phẩm/dịch vụ cung cấp",
+      "word_family": [
+        "offer (n.)",
+        "offer (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Thank you for calling our Travelite Walking Holidays Line.We have been offering a wide variety of walking holidays to suit all tastes for just three years, but already we have won two awards for excellence in this field.W…"
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "deal with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1578,5 +1976,283 @@
         "Travel, Leisure & Sports"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam4/cam4-t4-l2.mp3",
+  "audio_duration": 348.25,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0,
+      1.04
+    ],
+    [
+      0,
+      20,
+      103,
+      2.53,
+      7.57
+    ],
+    [
+      0,
+      103,
+      159,
+      8.64,
+      12.78
+    ],
+    [
+      0,
+      159,
+      210,
+      33.08,
+      37.04
+    ],
+    [
+      1,
+      10,
+      82,
+      40.56,
+      44.82
+    ],
+    [
+      1,
+      82,
+      120,
+      45.46,
+      47.32
+    ],
+    [
+      1,
+      120,
+      198,
+      48.36,
+      52.84
+    ],
+    [
+      1,
+      198,
+      299,
+      52.84,
+      60
+    ],
+    [
+      1,
+      299,
+      356,
+      61.42,
+      65.06
+    ],
+    [
+      1,
+      356,
+      415,
+      66.17,
+      70.53
+    ],
+    [
+      1,
+      415,
+      463,
+      71.66,
+      75.36
+    ],
+    [
+      1,
+      463,
+      538,
+      76.62,
+      82.04
+    ],
+    [
+      2,
+      10,
+      68,
+      84.51,
+      87.88
+    ],
+    [
+      2,
+      68,
+      230,
+      88.96,
+      98.5
+    ],
+    [
+      2,
+      230,
+      355,
+      99.38,
+      106.2
+    ],
+    [
+      2,
+      355,
+      464,
+      107.02,
+      113.68
+    ],
+    [
+      2,
+      464,
+      550,
+      115.06,
+      120.28
+    ],
+    [
+      2,
+      550,
+      696,
+      121.04,
+      130.88
+    ],
+    [
+      2,
+      696,
+      774,
+      130.88,
+      136.62
+    ],
+    [
+      2,
+      774,
+      911,
+      137.94,
+      145.22
+    ],
+    [
+      2,
+      911,
+      1102,
+      146,
+      158.12
+    ],
+    [
+      2,
+      1102,
+      1150,
+      158.41,
+      161.35
+    ],
+    [
+      2,
+      1150,
+      1408,
+      162.35,
+      178.99
+    ],
+    [
+      3,
+      10,
+      100,
+      182.29,
+      187.93
+    ],
+    [
+      3,
+      100,
+      141,
+      207.35,
+      211.59
+    ],
+    [
+      4,
+      10,
+      109,
+      215.17,
+      220.75
+    ],
+    [
+      4,
+      109,
+      181,
+      221.76,
+      227.4
+    ],
+    [
+      4,
+      182,
+      255,
+      228.35,
+      234.67
+    ],
+    [
+      4,
+      255,
+      372,
+      234.67,
+      241.21
+    ],
+    [
+      4,
+      372,
+      416,
+      242.25,
+      246.05
+    ],
+    [
+      4,
+      416,
+      536,
+      246.05,
+      254.13
+    ],
+    [
+      4,
+      536,
+      584,
+      255.06,
+      257.72
+    ],
+    [
+      4,
+      584,
+      658,
+      257.72,
+      262.32
+    ],
+    [
+      4,
+      658,
+      719,
+      263.23,
+      268.83
+    ],
+    [
+      4,
+      719,
+      881,
+      268.83,
+      280.11
+    ],
+    [
+      4,
+      881,
+      945,
+      281.31,
+      284.93
+    ],
+    [
+      4,
+      945,
+      1014,
+      285.69,
+      289.43
+    ],
+    [
+      5,
+      10,
+      39,
+      292.02,
+      294.32
+    ],
+    [
+      5,
+      39,
+      88,
+      295.24,
+      298.1
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-15</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>11</span></span><span><span>To</span><span> </span><span>find</span><span> </span><span>out</span><span> </span><span>how</span><span> </span><span>much</span><span> </span><span>holidays</span><span> </span><span>cost</span><span>, </span><span>you</span><span> </span><span>should</span><span> </span><span>press</span><span> </span><span>button</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>one</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>two</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>three</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>Travelite</span><span> </span><span>currently</span><span> </span><span>offer</span><span> </span><span>walking</span><span> </span><span>holidays</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>only</span><span> </span><span>in</span><span> </span><span>Western</span><span> </span><span>Europe</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>all</span><span> </span><span>over</span><span> </span><span>Europe</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>outside</span><span> </span><span>Europe</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>The</span><span> </span><span>walks</span><span> </span><span>offered</span><span> </span><span>by</span><span> </span><span>Travelite</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>cater</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>range</span><span> </span><span>of</span><span> </span><span>walking</span><span> </span><span>abilities</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>are</span><span> </span><span>planned</span><span> </span><span>by</span><span> </span><span>guides</span><span> </span><span>from</span><span> </span><span>the</span><span> </span><span>local</span><span> </span><span>area</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>are</span><span> </span><span>for</span><span> </span><span>people</span><span> </span><span>with</span><span> </span><span>good</span><span> </span><span>fitness</span><span> </span><span>levels</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>14</span></span><span><span>On</span><span> </span><span>Travelite</span><span> </span><span>holidays</span><span>, </span><span>people</span><span> </span><span>holidaying</span><span> </span><span>alone</span><span> </span><span>pay</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>same</span><span> </span><span>as</span><span> </span><span>other</span><span> </span><span>clients</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>only</span><span> </span><span>a</span><span> </span><span>little</span><span> </span><span>more</span><span> </span><span>than</span><span> </span><span>other</span><span> </span><span>clients</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>extra</span><span> </span><span>only</span><span> </span><span>if</span><span> </span><span>they</span><span> </span><span>stay</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>large</span><span> </span><span>room</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>15</span></span><span><span>Entertainment</span><span> </span><span>is</span><span> </span><span>provided</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>when</span><span> </span><span>guests</span><span> </span><span>request</span><span> </span><span>it</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>most</span><span> </span><span>nights</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>every</span><span> </span><span>night</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 16-20</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Length</span><span> </span><span>of</span><span> </span><span>holiday</span></span></th><th><span><span>Cost</span><span> </span><span>per</span><span> </span><span>person</span><span> (</span><span>including</span><span> </span><span>all</span><span> </span><span>accommodation</span><span> </span><span>costs</span><span>)</span></span></th><th><span><span>Special</span><span> </span><span>offers</span><span> </span><span>included</span><span> </span><span>in</span><span> </span><span>price</span></span></th></tr><tr><td><span><span>3</span><span> </span><span>days</span></span></td><td><span><span>$</span><span><span><span>16</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q16\"></span></span></td><td><span><span>Pick</span><span> </span><span>up</span><span> </span><span>from</span><span> </span><span>the</span><span><span><span>17</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q17\"></span></span></td></tr><tr><td><span><span>7</span><span> </span><span>days</span></span></td><td><span><span>$</span><span>350</span></span></td><td><strong><span><span>As</span><span> </span><span>above</span><span> </span><span>plus</span></span></strong><ul><li><span><span>book</span><span> </span><span>of</span><span><span><span>18</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q18\"></span></span></li><li><span><span>maps</span></span></li></ul></td></tr><tr><td><span><span>14</span><span> </span><span>days</span></span></td><td><span><span>$</span><span><span><span>19</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q19\"></span></span></td><td><span><span>As</span><span> </span><span>above</span><span> </span><span>plus</span><span> </span><span>membership</span><span> </span><span>of</span><span> </span><span>a</span><span><span><span>20</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q20\"></span></span></td></tr></tbody></table></div></div></div>"
 }

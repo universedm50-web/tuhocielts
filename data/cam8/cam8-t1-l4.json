@@ -89,7 +89,7 @@
       "word": "lecturer",
       "ipa": "/ˈlektʃərər/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -146,7 +146,7 @@
       "word": "introductory",
       "ipa": "/ˌɪntrəˈdʌktəri/",
       "pos": "adj.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -446,7 +446,7 @@
       "word": "impact",
       "ipa": "/ˈɪmpækt/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Society & Demographics"
@@ -957,7 +957,7 @@
       "word": "summarize",
       "ipa": "/ˈsʌməraɪz/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -978,7 +978,7 @@
       "word": "geographical",
       "ipa": "/ˌdʒiːəˈɡræfɪkəl/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1282,7 +1282,7 @@
       "word": "satellite",
       "ipa": "/ˈsætəlaɪt/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Technology & Innovation"
@@ -1411,7 +1411,7 @@
       "word": "consequence",
       "ipa": "/ˈkɒnsɪkwəns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -1645,7 +1645,7 @@
       "word": "reference",
       "ipa": "/ˈrefərəns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -1697,7 +1697,7 @@
       "word": "entire",
       "ipa": "/ɪnˈtaɪər/",
       "pos": "adj.",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1896,7 +1896,7 @@
       "word": "diseased",
       "ipa": "/dɪˈziːzd/",
       "pos": "adj.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Health & Medicine"
@@ -1912,7 +1912,7 @@
       "word": "seabed",
       "ipa": "/ˈsiːbed/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1953,7 +1953,7 @@
       "word": "transmit",
       "ipa": "/trænzˈmɪt/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Media & Communication"
@@ -2174,7 +2174,7 @@
       "word": "vegetation",
       "ipa": "/ˌvedʒəˈteɪʃən/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Agriculture & Food"
@@ -2254,6 +2254,966 @@
       ],
       "found_in": "question",
       "context": "used for monitoring weather conditions etc."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "There's the study of the nature of our planet, its physical features, what it actually looks like."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "We need to look for patterns, most commonly those of causes and consequences."
+    },
+    {
+      "word": "certain",
+      "ipa": "/ˈsɜː.tən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Business & Economy",
+        "Media & Communication",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "nhất định, nào đó",
+      "word_family": [
+        "certainly (adv.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And that means there'll always be a certain degree of distortion on a map."
+    },
+    {
+      "word": "collect",
+      "ipa": "/kəˈlekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Business & Economy",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "thu thập",
+      "word_family": [
+        "collectable (adj.)",
+        "collectable (n.)",
+        "collected (adj.)",
+        "collectible (adj.)",
+        "collectible (n.)",
+        "collection (n.)",
+        "collective (adj.)",
+        "collective (n.)",
+        "collectively (adv.)",
+        "collectivism (n.)",
+        "collectivist (adj.)",
+        "collectivist (n.)",
+        "collector (n.)",
+        "uncollected (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Well, we collect data to begin with."
+    },
+    {
+      "word": "continue",
+      "ipa": "/kənˈtɪnjuː/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tiếp tục",
+      "word_family": [
+        "continual (adj.)",
+        "continually (adv.)",
+        "continued (adj.)",
+        "continuing (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuous (adj.)",
+        "continuously (adv.)",
+        "continuum (n.)",
+        "discontinue (v.)",
+        "discontinuation (n.)",
+        "discontinuity (n.)",
+        "discontinuous (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, we learn a great deal about all the processes that have affected and that continue to affect the Earth's surface, but we learn far more than that."
+    },
+    {
+      "word": "detail",
+      "ipa": "/ˈdiːteɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "Science & Space"
+      ],
+      "meaning_vi": "chi tiết, thông tin cụ thể",
+      "word_family": [
+        "detail (v.)",
+        "detailed (adj.)",
+        "detailing (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They can depict the physical features of the entire planet if necessary, or just a small part of it in much greater detail."
+    },
+    {
+      "word": "develop",
+      "ipa": "/dɪˈvel.əp/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Health & Medicine",
+        "History & Archaeology",
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "phát triển, xây dựng",
+      "word_family": [
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "development (n.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdeveloped (adj.)",
+        "undeveloped (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Because studying geography also informs us about the different kinds of relationships that develop between a particular environment and the people that live there."
+    },
+    {
+      "word": "exactly",
+      "ipa": "/ɪɡˈzæktli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "chính xác, đích xác",
+      "word_family": [
+        "exact (adj.)",
+        "exact (v.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You can't exactly replicate something that is three dimensional like our planet on a flat piece of paper, because paper has only two dimensions."
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lĩnh vực, ngành",
+      "word_family": [
+        "field (v.)",
+        "fielder (n.)",
+        "fieldwork (n.)",
+        "fieldworker (n.)",
+        "infield (n.)",
+        "outfield (n.)",
+        "outfielder (n.)",
+        "midfield (n.)",
+        "midfielder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You'll be doing a lot of that on your first field trip."
+    },
+    {
+      "word": "include",
+      "ipa": "/ɪnˈkluːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "bao gồm, tính cả",
+      "word_family": [
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "These include biophysical geography."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "And urban geography, an aspect I'm particularly interested in, which takes as its focus the location of cities, the services that those cities provide, and migration of people to and from such cities."
+    },
+    {
+      "word": "knowledge",
+      "ipa": "/ˈnɒlɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space"
+      ],
+      "meaning_vi": "kiến thức, sự hiểu biết",
+      "word_family": [
+        "know (v.)",
+        "knowing (adj.)",
+        "knowingly (adv.)",
+        "unknowing (adj.)",
+        "unknowingly (adv.)",
+        "known (adj.)",
+        "unknown (adj.)",
+        "knowledgeable (adj.)",
+        "knowledgeably (adv.)",
+        "unknowledgeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Studying this subject is important, because without geographical knowledge, we would know very little about our surroundings."
+    },
+    {
+      "word": "natural",
+      "ipa": "/ˈnætʃ.ər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về tự nhiên",
+      "word_family": [
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "nature (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "By which I mean the study of the natural environment and all its living things."
+    },
+    {
+      "word": "nature",
+      "ipa": "/ˈneɪ.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bản chất, tính chất",
+      "word_family": [
+        "natural (adj.)",
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "There's the study of the nature of our planet, its physical features, what it actually looks like."
+    },
+    {
+      "word": "necessary",
+      "ipa": "/ˈnesəsəri/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Law, Crime & Governance",
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cần thiết, bắt buộc",
+      "word_family": [
+        "necessarily (adv.)",
+        "necessitate (v.)",
+        "necessity (n.)",
+        "unnecessary (adj.)",
+        "unnecessarily (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "They can depict the physical features of the entire planet if necessary, or just a small part of it in much greater detail."
+    },
+    {
+      "word": "ocean",
+      "ipa": "/ˈəʊʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đại dương",
+      "word_family": [
+        "oceanic (adj.)",
+        "oceanography (n.)",
+        "oceanographer (n.)",
+        "oceanographic (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Then there's topography, that looks at the shapes of the land and oceans."
+    },
+    {
+      "word": "particularly",
+      "ipa": "/pəˈtɪkjələli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Work & Career",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "đặc biệt, nhất là",
+      "word_family": [
+        "particular (adj.)",
+        "particular (n.)",
+        "particulars (n.)",
+        "particularity (n.)",
+        "particularize (v.)",
+        "particularization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And urban geography, an aspect I'm particularly interested in, which takes as its focus the location of cities, the services that those cities provide, and migration of people to and from such cities."
+    },
+    {
+      "word": "period",
+      "ipa": "/ˈpɪəriəd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "giai đoạn, khoảng thời gian",
+      "word_family": [
+        "periodic (adj.)",
+        "periodical (adj.)",
+        "periodical (n.)",
+        "periodically (adv.)",
+        "periodicity (n.)",
+        "aperiodic (adj.)",
+        "periodize (v.)",
+        "periodization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Next comes historical geography, the understanding of how people and their environments, and the ways they interact have changed over a period of time."
+    },
+    {
+      "word": "photograph",
+      "ipa": "/ˈfəʊtəɡrɑːf/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bức ảnh, tấm hình",
+      "word_family": [
+        "photograph (v.)",
+        "photographer (n.)",
+        "photography (n.)",
+        "photographic (adj.)",
+        "photographically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "We can also use aerial photographs, pictures taken by cameras at high altitude above the earth."
+    },
+    {
+      "word": "position",
+      "ipa": "/pəˈzɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vị trí",
+      "word_family": [
+        "position (v.)",
+        "positional (adj.)",
+        "positioning (n.)",
+        "reposition (v.)",
+        "repositioning (n.)"
+      ],
+      "found_in": "passage",
+      "context": "So, by definition, we wouldn't be in an informed position to work out how to solve any of them."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "We also need images of the Earth's surface which we can produce by means of computer generation technology, or with the help of satellite relays."
+    },
+    {
+      "word": "receive",
+      "ipa": "/rɪˈsiːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhận được",
+      "word_family": [
+        "receipt (n.)",
+        "received (adj.)",
+        "receiver (n.)",
+        "receivership (n.)",
+        "reception (n.)",
+        "receptionist (n.)",
+        "receptive (adj.)",
+        "receptively (adv.)",
+        "receptiveness (n.)",
+        "receptivity (n.)",
+        "recipient (n.)"
+      ],
+      "found_in": "both",
+      "context": "These are satellites that circle the earth and transmit visual information to computers at receiving stations."
+    },
+    {
+      "word": "relate",
+      "ipa": "/rɪˈleɪt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "liên quan đến",
+      "word_family": [
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And we wouldn't be able to identify all the problems that relate to them."
+    },
+    {
+      "word": "sailing",
+      "ipa": "/ˈseɪlɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "môn chèo/đi thuyền buồm",
+      "word_family": [
+        "sail (v.)",
+        "sail (n.)",
+        "sailor (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We've come a very long way from the early exploration of the world by sailing ships."
+    },
+    {
+      "word": "service",
+      "ipa": "/ˈsɜː.vɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "dịch vụ, phòng hỗ trợ",
+      "word_family": [
+        "service (v.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "serviceable (adj.)",
+        "unserviceable (adj.)",
+        "servicing (n.)",
+        "serving (n.)",
+        "serving (adj.)",
+        "disservice (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And urban geography, an aspect I'm particularly interested in, which takes as its focus the location of cities, the services that those cities provide, and migration of people to and from such cities."
+    },
+    {
+      "word": "social",
+      "ipa": "/ˈsəʊ.ʃəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thuộc xã hội, giao tiếp xã hội",
+      "word_family": [
+        "social (n.)",
+        "socially (adv.)",
+        "socialize (v.)",
+        "socialise (v.)",
+        "socialization (n.)",
+        "socialisation (n.)",
+        "socialism (n.)",
+        "socialist (n.)",
+        "socialist (adj.)",
+        "socialistic (adj.)",
+        "socialite (n.)",
+        "sociable (adj.)",
+        "sociability (n.)",
+        "sociably (adv.)",
+        "unsociable (adj.)",
+        "unsocial (adj.)",
+        "antisocial (adj.)",
+        "antisocially (adv.)",
+        "asocial (adj.)",
+        "society (n.)",
+        "societal (adj.)",
+        "societally (adv.)",
+        "sociology (n.)",
+        "sociologist (n.)",
+        "sociological (adj.)",
+        "sociologically (adv.)"
+      ],
+      "found_in": "both",
+      "context": "There's the study of political geography, and social geography too, of course, which is the study of communities of people."
+    },
+    {
+      "word": "solve",
+      "ipa": "/sɒlv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space",
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "giải quyết",
+      "word_family": [
+        "solution (n.)",
+        "solver (n.)",
+        "solvable (adj.)",
+        "unsolvable (adj.)",
+        "unsolved (adj.)",
+        "soluble (adj.)",
+        "insoluble (adj.)",
+        "solubility (n.)",
+        "insolubility (n.)"
+      ],
+      "found_in": "passage",
+      "context": "So, by definition, we wouldn't be in an informed position to work out how to solve any of them."
+    },
+    {
+      "word": "technology",
+      "ipa": "/tekˈnɒl.ə.dʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Education & Learning",
+        "Science & Space",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "công nghệ",
+      "word_family": [
+        "technological (adj.)",
+        "technologically (adv.)",
+        "technologist (n.)"
+      ],
+      "found_in": "both",
+      "context": "We also need images of the Earth's surface which we can produce by means of computer generation technology, or with the help of satellite relays."
+    },
+    {
+      "word": "throughout",
+      "ipa": "/θruːˈaʊt/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Work & Career",
+        "Media & Communication"
+      ],
+      "meaning_vi": "trong suốt",
+      "word_family": [
+        "throughout (adv.)",
+        "through (prep.)",
+        "through (adv.)",
+        "through (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But there are more specific study areas to consider too, and we'll be looking at each of these in turn throughout the semester."
+    },
+    {
+      "word": "tool",
+      "ipa": "/tuːl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Technology & Innovation",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "công cụ",
+      "word_family": [
+        "tool (v.)",
+        "tooling (n.)",
+        "retool (v.)"
+      ],
+      "found_in": "passage",
+      "context": "So what we're going to do now is look at a short presentation in which you'll see all these tools."
+    },
+    {
+      "word": "basics",
+      "ipa": "/ˈbeɪsɪks/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "những kiến thức cơ bản",
+      "word_family": [
+        "base (n.)",
+        "base (v.)",
+        "based (adj.)",
+        "basic (adj.)",
+        "basic (n.)",
+        "basically (adv.)",
+        "basis (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We'll begin with some basics."
+    },
+    {
+      "word": "commonly",
+      "ipa": "/ˈkɒm.ən.li/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Health & Medicine",
+        "Media & Communication",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phổ biến, thường thấy",
+      "word_family": [
+        "common (adj.)",
+        "common (n.)",
+        "commonality (n.)",
+        "commonness (n.)",
+        "commonplace (adj.)",
+        "commonplace (n.)",
+        "uncommon (adj.)",
+        "uncommonly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "We need to look for patterns, most commonly those of causes and consequences."
+    },
+    {
+      "word": "lastly",
+      "ipa": "/ˈlɑːstli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "cuối cùng là",
+      "word_family": [
+        "last (adj.)",
+        "last (adv.)",
+        "last (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And lastly, we have cartography."
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "both",
+      "context": "That's the art and science of map making, you'll be doing a lot of that."
+    },
+    {
+      "word": "pocket",
+      "ipa": "/ˈpɒkɪt/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khu vực nhỏ, vùng cục bộ",
+      "word_family": [
+        "pocket (v.)",
+        "pocketful (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Maps can be folded and put in a pocket."
     }
   ],
   "phrasal_verbs": [
@@ -2300,7 +3260,7 @@
     },
     {
       "phrase": "work out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Science & Space"
@@ -2424,5 +3384,444 @@
         "Science & Space"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam8/cam8-t1-l4.mp3",
+  "audio_duration": 429.11,
+  "audio_sync": [
+    [
+      0,
+      11,
+      84,
+      0.02,
+      5.87
+    ],
+    [
+      0,
+      85,
+      141,
+      7.22,
+      11.44
+    ],
+    [
+      0,
+      142,
+      193,
+      62.24,
+      66.54
+    ],
+    [
+      1,
+      9,
+      60,
+      70.06,
+      73.32
+    ],
+    [
+      1,
+      61,
+      90,
+      73.9,
+      75.36
+    ],
+    [
+      1,
+      91,
+      139,
+      76.32,
+      79.28
+    ],
+    [
+      1,
+      140,
+      292,
+      79.28,
+      89.84
+    ],
+    [
+      1,
+      293,
+      456,
+      89.84,
+      99.74
+    ],
+    [
+      2,
+      0,
+      62,
+      100.42,
+      104.78
+    ],
+    [
+      2,
+      63,
+      161,
+      105.38,
+      111.28
+    ],
+    [
+      2,
+      162,
+      270,
+      111.84,
+      117.62
+    ],
+    [
+      2,
+      271,
+      329,
+      118.34,
+      121.32
+    ],
+    [
+      3,
+      0,
+      127,
+      122.64,
+      129.1
+    ],
+    [
+      3,
+      128,
+      164,
+      129.1,
+      132.47
+    ],
+    [
+      3,
+      165,
+      244,
+      133.07,
+      137.19
+    ],
+    [
+      3,
+      245,
+      318,
+      138.13,
+      142.39
+    ],
+    [
+      3,
+      319,
+      442,
+      143.55,
+      150.33
+    ],
+    [
+      3,
+      443,
+      470,
+      151.14,
+      153.08
+    ],
+    [
+      3,
+      471,
+      553,
+      153.52,
+      158.52
+    ],
+    [
+      3,
+      554,
+      705,
+      158.72,
+      169.54
+    ],
+    [
+      3,
+      706,
+      906,
+      170.52,
+      184.12
+    ],
+    [
+      3,
+      907,
+      939,
+      184.98,
+      187.34
+    ],
+    [
+      3,
+      940,
+      1012,
+      187.34,
+      192.32
+    ],
+    [
+      4,
+      0,
+      64,
+      193.72,
+      198.72
+    ],
+    [
+      4,
+      65,
+      190,
+      200.09,
+      207.05
+    ],
+    [
+      4,
+      191,
+      264,
+      207.57,
+      211.63
+    ],
+    [
+      4,
+      265,
+      360,
+      211.63,
+      218.11
+    ],
+    [
+      5,
+      0,
+      32,
+      223.44,
+      225.44
+    ],
+    [
+      5,
+      33,
+      65,
+      226.56,
+      228.7
+    ],
+    [
+      5,
+      66,
+      102,
+      229.46,
+      231.82
+    ],
+    [
+      5,
+      103,
+      158,
+      232.42,
+      234.7
+    ],
+    [
+      5,
+      159,
+      177,
+      235.44,
+      236.32
+    ],
+    [
+      5,
+      178,
+      202,
+      236.92,
+      238.12
+    ],
+    [
+      5,
+      203,
+      286,
+      238.8,
+      244.34
+    ],
+    [
+      5,
+      287,
+      432,
+      244.34,
+      254.02
+    ],
+    [
+      5,
+      433,
+      517,
+      255.1,
+      259.66
+    ],
+    [
+      5,
+      518,
+      577,
+      260.1,
+      263.02
+    ],
+    [
+      6,
+      0,
+      57,
+      265,
+      268.58
+    ],
+    [
+      6,
+      58,
+      135,
+      269.43,
+      274.01
+    ],
+    [
+      6,
+      136,
+      294,
+      274.87,
+      284.08
+    ],
+    [
+      6,
+      295,
+      390,
+      285.04,
+      290.7
+    ],
+    [
+      7,
+      0,
+      78,
+      291.55,
+      295.59
+    ],
+    [
+      7,
+      79,
+      139,
+      297,
+      300.06
+    ],
+    [
+      7,
+      140,
+      208,
+      300.74,
+      304.2
+    ],
+    [
+      7,
+      209,
+      248,
+      305.26,
+      307.64
+    ],
+    [
+      7,
+      249,
+      329,
+      308.38,
+      312.26
+    ],
+    [
+      7,
+      330,
+      453,
+      313.37,
+      320.63
+    ],
+    [
+      7,
+      454,
+      478,
+      321.25,
+      322.35
+    ],
+    [
+      7,
+      479,
+      623,
+      323.19,
+      331.81
+    ],
+    [
+      7,
+      624,
+      698,
+      331.81,
+      336.71
+    ],
+    [
+      7,
+      699,
+      719,
+      337.17,
+      338.01
+    ],
+    [
+      8,
+      0,
+      95,
+      339.66,
+      345.82
+    ],
+    [
+      8,
+      96,
+      200,
+      346.8,
+      352.28
+    ],
+    [
+      8,
+      201,
+      351,
+      353.4,
+      362.76
+    ],
+    [
+      9,
+      0,
+      25,
+      364.08,
+      365.5
+    ],
+    [
+      9,
+      26,
+      136,
+      366.56,
+      372.82
+    ],
+    [
+      9,
+      137,
+      179,
+      373.68,
+      375.78
+    ],
+    [
+      9,
+      180,
+      218,
+      376.1,
+      378.16
+    ],
+    [
+      9,
+      219,
+      306,
+      379.02,
+      382.84
+    ],
+    [
+      9,
+      307,
+      405,
+      384.06,
+      389.42
+    ],
+    [
+      10,
+      11,
+      40,
+      392.43,
+      395.03
+    ],
+    [
+      10,
+      41,
+      90,
+      396.38,
+      399.1
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Geography</span></span></div><div><div><strong><span><span>Studying</span><span> </span><span>geography</span><span> </span><span>helps</span><span> </span><span>us</span><span> </span><span>to</span><span> </span><span>understand</span><span>:</span></span></strong><ul><li><span><span>the</span><span> </span><span>effects</span><span> </span><span>of</span><span> </span><span>different</span><span> </span><span>processes</span><span> </span><span>on</span><span> </span><span>the</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span><span>of</span><span> </span><span>the</span><span> </span><span>Earth</span></span></li><li><span><span>the</span><span> </span><span>dynamic</span><span> </span><span>between</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span><span>and</span><span> </span><span>population</span></span></li></ul></div><div><strong><span><span>Two</span><span> </span><span>main</span><span> </span><span>branches</span><span> </span><span>of</span><span> </span><span>study</span><span>:</span></span></strong><ul><li><span><span>physical</span><span> </span><span>features</span></span></li><li><span><span>human</span><span> </span><span>lifestyles</span><span> </span><span>and</span><span> </span><span>their</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span></span></li></ul></div><div><strong><span><span>Specific</span><span> </span><span>study</span><span> </span><span>areas</span><span>:</span></span></strong><ul><li><span><span>biophysical</span><span>, </span><span>topographic</span><span>, </span><span>political</span><span>, </span><span>social</span><span>, </span><span>economic</span><span>, </span><span>historical</span><span> </span><span>and</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span><span>geography</span><span>, </span><span>and</span><span> </span><span>also</span><span> </span><span>cartography</span></span></li></ul></div><div><strong><span><span>Key</span><span> </span><span>point</span><span>:</span></span></strong><ul><li><span><span>geography</span><span> </span><span>helps</span><span> </span><span>us</span><span> </span><span>to</span><span> </span><span>understand</span><span> </span><span>our</span><span> </span><span>surroundings</span><span> </span><span>and</span><span> </span><span>the</span><span> </span><span>associated</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span></span></li></ul></div><div><strong><span><span>What</span><span> </span><span>do</span><span> </span><span>geographers</span><span> </span><span>do</span><span>?</span></span></strong><ul><li><span><span>find</span><span> </span><span>data</span><span> - </span><span>e</span><span>.</span><span>g</span><span>. </span><span>conduct</span><span> </span><span>censuses</span><span>, </span><span>collect</span><span> </span><span>information</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>form</span><span> </span><span>of</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span><span>using</span><span> </span><span>computer</span><span> </span><span>and</span><span> </span><span>satellite</span><span> </span><span>technology</span></span></li><li><span><span>analyse</span><span> </span><span>data</span><span> - </span><span>identify</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>, </span><span>e</span><span>.</span><span>g</span><span>. </span><span>cause</span><span> </span><span>and</span><span> </span><span>effect</span></span></li><li><div><span><span>publish</span><span> </span><span>findings</span><span> </span><span>in</span><span> </span><span>form</span><span> </span><span>of</span><span>:</span></span></div><ul><li><strong><span><span>a</span><span>) </span><span>maps</span></span></strong><ul><li><span><span>easy</span><span> </span><span>to</span><span> </span><span>carry</span></span></li><li><span><span>can</span><span> </span><span>show</span><span> </span><span>physical</span><span> </span><span>features</span><span> </span><span>of</span><span> </span><span>large</span><span> </span><span>and</span><span> </span><span>small</span><span> </span><span>areas</span></span></li><li><span><span>BUT</span><span> </span><span>a</span><span> </span><span>two-dimensional</span><span> </span><span>map</span><span> </span><span>will</span><span> </span><span>always</span><span> </span><span>have</span><span> </span><span>some</span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span></span></li></ul></li><li><strong><span><span>b</span><span>) </span><span>aerial</span><span> </span><span>photos</span></span></strong><ul><li><span><span>can</span><span> </span><span>show</span><span> </span><span>vegetation</span><span> </span><span>problems</span><span>,</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span><span>density</span><span>, </span><span>ocean</span><span> </span><span>floor</span><span> </span><span>etc</span><span>.</span></span></li></ul></li><li><strong><span><span>c</span><span>) </span><span>Landsat</span><span> </span><span>pictures</span><span> </span><span>sent</span><span> </span><span>to</span><span> </span><span>receiving</span><span> </span><span>stations</span></span></strong><ul><li><span><span>used</span><span> </span><span>for</span><span> </span><span>monitoring</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>conditions</span><span> </span><span>etc</span><span>.</span></span></li></ul></li></ul></li></ul></div></div></div></div></div>"
 }

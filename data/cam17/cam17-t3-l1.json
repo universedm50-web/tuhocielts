@@ -255,7 +255,7 @@
       "word": "physically",
       "ipa": "/ˈfɪzɪkli/",
       "pos": "adverb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Travel, Leisure & Sports"
@@ -486,7 +486,7 @@
       "word": "load",
       "ipa": "/ləʊd/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -608,7 +608,7 @@
       "word": "lively",
       "ipa": "/ˈlaɪvli/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Urbanization & Architecture"
@@ -750,7 +750,7 @@
       "word": "run",
       "ipa": "/rʌn/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -966,7 +966,7 @@
       "word": "tend",
       "ipa": "/tend/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1049,7 +1049,7 @@
       "word": "hire",
       "ipa": "/ˈhaɪə(r)/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -1151,7 +1151,7 @@
       "word": "rate",
       "ipa": "/reɪt/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1332,7 +1332,7 @@
       "word": "approximately",
       "ipa": "/əˈprɒksɪmətli/",
       "pos": "adverb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -1350,7 +1350,7 @@
       "word": "surfboard",
       "ipa": "/ˈsɜːfbɔːd/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1409,6 +1409,97 @@
       ],
       "found_in": "question",
       "context": "Also advisable to hire boots for warmth"
+    },
+    {
+      "word": "site",
+      "ipa": "/saɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "History & Archaeology",
+        "Environment & Nature",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "địa điểm, công trường",
+      "word_family": [
+        "site (v.)",
+        "sited (adj.)",
+        "on-site (adj.)",
+        "on-site (adv.)",
+        "off-site (adj.)",
+        "off-site (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, some very nice ones.And there are also a few basic hostels and camp sites.It's great if you need lessons, as the surf schools are excellent."
+    },
+    {
+      "word": "tired",
+      "ipa": "/ˈtaɪəd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "mệt mỏi",
+      "word_family": [
+        "tire (v.)",
+        "tiredly (adv.)",
+        "tiredness (n.)",
+        "tiring (adj.)",
+        "tireless (adj.)",
+        "tirelessly (adv.)",
+        "tirelessness (n.)",
+        "tiresome (adj.)",
+        "untiring (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "3 hours every day for a week.It was perfect.They were so tired out after that."
+    },
+    {
+      "word": "loads",
+      "ipa": "/ləʊdz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "rất nhiều (thân mật)",
+      "word_family": [
+        "load (n.)",
+        "load (v.)",
+        "loaded (adj.)",
+        "unloaded (adj.)",
+        "loader (n.)",
+        "loading (n.)",
+        "overload (v.)",
+        "overload (n.)",
+        "unload (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, there are loads.Last year we went to County Donegal.There are several great places to surf there."
+    },
+    {
+      "word": "beach",
+      "ipa": "/biːtʃ/",
+      "pos": "v",
+      "cefr": "C2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dạt lên bờ, mắc cạn trên bãi biển",
+      "word_family": [
+        "beach (n.)",
+        "beached (adj.)",
+        "beachy (adj.)"
+      ],
+      "found_in": "both",
+      "context": "I've also been surfing in County Mayo.Which is less well known for surfing, but we had a really good time.That was a few years ago, when the kids were younger.There's a good surf school at Carrowniskey beach."
     }
   ],
   "phrasal_verbs": [
@@ -1564,5 +1655,535 @@
         "Travel, Leisure & Sports"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam17/cam17-t3-l1.mp3",
+  "audio_duration": 377.52,
+  "audio_sync": [
+    [
+      0,
+      10,
+      99,
+      0,
+      6.9
+    ],
+    [
+      0,
+      99,
+      153,
+      7.92,
+      11.76
+    ],
+    [
+      0,
+      153,
+      202,
+      42.49,
+      46.41
+    ],
+    [
+      1,
+      6,
+      158,
+      50.33,
+      61.33
+    ],
+    [
+      2,
+      5,
+      35,
+      61.33,
+      63.29
+    ],
+    [
+      2,
+      35,
+      86,
+      63.89,
+      66.47
+    ],
+    [
+      2,
+      86,
+      114,
+      67.15,
+      68.75
+    ],
+    [
+      2,
+      114,
+      181,
+      69.23,
+      72.95
+    ],
+    [
+      2,
+      181,
+      255,
+      74.1,
+      78.38
+    ],
+    [
+      2,
+      255,
+      294,
+      79.1,
+      81.4
+    ],
+    [
+      3,
+      6,
+      10,
+      81.96,
+      82.32
+    ],
+    [
+      3,
+      10,
+      56,
+      83.3,
+      86.46
+    ],
+    [
+      3,
+      56,
+      93,
+      87.04,
+      89.12
+    ],
+    [
+      4,
+      5,
+      72,
+      89.12,
+      93.78
+    ],
+    [
+      5,
+      6,
+      37,
+      94.58,
+      96.54
+    ],
+    [
+      5,
+      37,
+      93,
+      97.34,
+      100.5
+    ],
+    [
+      6,
+      5,
+      78,
+      100.7,
+      105.52
+    ],
+    [
+      7,
+      6,
+      46,
+      106.32,
+      108.98
+    ],
+    [
+      7,
+      46,
+      75,
+      109.88,
+      111.14
+    ],
+    [
+      8,
+      5,
+      26,
+      111.56,
+      112.48
+    ],
+    [
+      8,
+      26,
+      62,
+      113.14,
+      115.06
+    ],
+    [
+      8,
+      62,
+      107,
+      115.62,
+      118.2
+    ],
+    [
+      9,
+      6,
+      33,
+      119.17,
+      120.97
+    ],
+    [
+      9,
+      33,
+      76,
+      121.75,
+      124.39
+    ],
+    [
+      10,
+      5,
+      16,
+      125.37,
+      126.01
+    ],
+    [
+      10,
+      16,
+      44,
+      126.55,
+      127.71
+    ],
+    [
+      10,
+      44,
+      70,
+      128.33,
+      129.59
+    ],
+    [
+      10,
+      70,
+      155,
+      130.37,
+      135.13
+    ],
+    [
+      11,
+      6,
+      34,
+      135.91,
+      137.75
+    ],
+    [
+      12,
+      5,
+      30,
+      138.15,
+      140.19
+    ],
+    [
+      12,
+      30,
+      84,
+      140.85,
+      144.73
+    ],
+    [
+      12,
+      84,
+      150,
+      144.73,
+      148.29
+    ],
+    [
+      13,
+      6,
+      18,
+      148.93,
+      149.67
+    ],
+    [
+      14,
+      5,
+      46,
+      150.25,
+      152.57
+    ],
+    [
+      14,
+      46,
+      108,
+      153.07,
+      156.65
+    ],
+    [
+      15,
+      6,
+      42,
+      157.13,
+      159.43
+    ],
+    [
+      16,
+      5,
+      43,
+      160.05,
+      162.39
+    ],
+    [
+      16,
+      43,
+      111,
+      162.95,
+      166.71
+    ],
+    [
+      16,
+      111,
+      164,
+      167.57,
+      169.99
+    ],
+    [
+      16,
+      164,
+      213,
+      170.55,
+      173.71
+    ],
+    [
+      17,
+      6,
+      28,
+      174.35,
+      175.45
+    ],
+    [
+      18,
+      5,
+      18,
+      175.45,
+      186.55
+    ],
+    [
+      19,
+      6,
+      9,
+      186.55,
+      186.99
+    ],
+    [
+      20,
+      5,
+      89,
+      187.75,
+      192.65
+    ],
+    [
+      21,
+      6,
+      16,
+      193.29,
+      193.99
+    ],
+    [
+      21,
+      16,
+      38,
+      194.81,
+      196.01
+    ],
+    [
+      22,
+      5,
+      34,
+      196.01,
+      198.51
+    ],
+    [
+      22,
+      34,
+      49,
+      199.03,
+      199.95
+    ],
+    [
+      22,
+      49,
+      83,
+      200.65,
+      202.39
+    ],
+    [
+      23,
+      6,
+      20,
+      202.89,
+      203.73
+    ],
+    [
+      24,
+      5,
+      121,
+      204.59,
+      211.37
+    ],
+    [
+      24,
+      121,
+      143,
+      212.17,
+      213.15
+    ],
+    [
+      25,
+      6,
+      30,
+      213.65,
+      215.35
+    ],
+    [
+      26,
+      10,
+      104,
+      219.12,
+      224.96
+    ],
+    [
+      26,
+      104,
+      144,
+      245.2,
+      248.39
+    ],
+    [
+      27,
+      6,
+      76,
+      252.24,
+      256.78
+    ],
+    [
+      28,
+      5,
+      9,
+      257.22,
+      257.42
+    ],
+    [
+      28,
+      10,
+      77,
+      257.62,
+      261.48
+    ],
+    [
+      29,
+      6,
+      46,
+      262.25,
+      264.67
+    ],
+    [
+      30,
+      5,
+      156,
+      265.33,
+      274.05
+    ],
+    [
+      30,
+      156,
+      220,
+      275.11,
+      278.59
+    ],
+    [
+      31,
+      6,
+      64,
+      279.25,
+      282.55
+    ],
+    [
+      32,
+      5,
+      83,
+      282.91,
+      288.17
+    ],
+    [
+      32,
+      83,
+      171,
+      288.87,
+      295.91
+    ],
+    [
+      33,
+      6,
+      28,
+      296.49,
+      297.53
+    ],
+    [
+      33,
+      28,
+      49,
+      298.33,
+      299.75
+    ],
+    [
+      34,
+      5,
+      86,
+      300.39,
+      305.57
+    ],
+    [
+      34,
+      86,
+      222,
+      306.39,
+      317.34
+    ],
+    [
+      35,
+      6,
+      25,
+      317.9,
+      318.88
+    ],
+    [
+      36,
+      5,
+      67,
+      319.14,
+      323.44
+    ],
+    [
+      36,
+      67,
+      138,
+      324.16,
+      328.78
+    ],
+    [
+      36,
+      138,
+      205,
+      329.88,
+      333.8
+    ],
+    [
+      37,
+      6,
+      42,
+      334.78,
+      337.16
+    ],
+    [
+      38,
+      10,
+      36,
+      341.3,
+      343.26
+    ],
+    [
+      38,
+      36,
+      95,
+      343.9,
+      347.54
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Advice</span><span> </span><span>on</span><span> </span><span>surfing</span><span> </span><span>holidays</span></span></div><div><div><strong><span><span>Jack</span><span>'</span><span>s</span><span> </span><span>advice</span></span></strong><ul><li><span><span>Recommends</span><span> </span><span>surfing</span><span> </span><span>for</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>holidays</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>summer</span></span></li><li><span><span>Need</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>quite</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><strong><span><span>Irish</span><span> </span><span>surfing</span><span> </span><span>locations</span></span></strong><ul><li><div><span><span>County</span><span> </span><span>Clare</span></span></div><ul><li><span><span>Lahinch</span><span> </span><span>has</span><span> </span><span>some</span><span> </span><span>good</span><span> </span><span>quality</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>and</span><span> </span><span>surf</span><span> </span><span>schools</span></span></li><li><span><span>There</span><span> </span><span>are</span><span> </span><span>famous</span><span> </span><span>cliffs</span><span> </span><span>nearby</span></span></li></ul></li><li><div><span><span>County</span><span> </span><span>Mayo</span></span></div><ul><li><span><span>Good</span><span> </span><span>surf</span><span> </span><span>school</span><span> </span><span>at</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>beach</span></span></li><li><span><span>Surf</span><span> </span><span>camp</span><span> </span><span>lasts</span><span> </span><span>for</span><span> </span><span>one</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>Can</span><span> </span><span>also</span><span> </span><span>explore</span><span> </span><span>the</span><span> </span><span>local</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>by</span><span> </span><span>kayak</span></span></li></ul></li></ul></div><div><strong><span><span>Weather</span></span></strong><ul><li><span><span>Best</span><span> </span><span>month</span><span> </span><span>to</span><span> </span><span>go</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Average</span><span> </span><span>temperature</span><span> </span><span>in</span><span> </span><span>summer</span><span>: </span><span>approx</span><span>.</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>degrees</span></span></li></ul></div><div><strong><span><span>Costs</span></span></strong><ul><li><div><span><span>Equipment</span></span></div><ul><li><span><span>Wetsuit</span><span> </span><span>and</span><span> </span><span>surfboard</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>euros</span><span> </span><span>per</span><span> </span><span>day</span></span></li><li><span><span>Also</span><span> </span><span>advisable</span><span> </span><span>to</span><span> </span><span>hire</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>for</span><span> </span><span>warmth</span></span></li></ul></li></ul></div></div></div></div></div>"
 }

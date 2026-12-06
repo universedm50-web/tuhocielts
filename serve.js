@@ -7,6 +7,11 @@ const zlib = require('zlib');
 
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT) || 5500;
+const SYNC_PIN = String(process.env.SYNC_PIN || '').trim();
+const USER_DATA_DIR = path.join(ROOT, 'user-data');
+const PROGRESS_FILE = path.join(USER_DATA_DIR, 'progress.json');
+const PROGRESS_BACKUP_FILE = path.join(USER_DATA_DIR, 'progress.backup.json');
+const MAX_PROGRESS_BYTES = 10 * 1024 * 1024;
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
@@ -60,6 +65,76 @@ function compressed(entry, kind) {
   return entry[kind];
 }
 
+function sendJson(res, status, obj) {
+  const body = Buffer.from(JSON.stringify(obj), 'utf8');
+  res.writeHead(status, {
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'no-store',
+    'Content-Length': body.length,
+  });
+  res.end(body);
+}
+
+function handleProgressApi(req, res) {
+  if (SYNC_PIN) {
+    const provided = String(req.headers['x-sync-pin'] || '').trim();
+    if (provided !== SYNC_PIN) {
+      return sendJson(res, 401, { error: 'PIN_REQUIRED' });
+    }
+  }
+
+  if (req.method === 'GET') {
+    if (!fs.existsSync(PROGRESS_FILE)) {
+      return sendJson(res, 200, { exists: false, data: null });
+    }
+    try {
+      const parsed = JSON.parse(fs.readFileSync(PROGRESS_FILE, 'utf8'));
+      return sendJson(res, 200, { exists: true, data: parsed });
+    } catch (err) {
+      return sendJson(res, 500, { error: 'READ_ERROR' });
+    }
+  }
+
+  if (req.method === 'PUT' || req.method === 'POST') {
+    const chunks = [];
+    let totalBytes = 0;
+    req.on('data', (chunk) => {
+      totalBytes += chunk.length;
+      if (totalBytes > MAX_PROGRESS_BYTES) {
+        req.destroy();
+        return;
+      }
+      chunks.push(chunk);
+    });
+    req.on('end', () => {
+      if (totalBytes > MAX_PROGRESS_BYTES) {
+        return sendJson(res, 413, { error: 'PAYLOAD_TOO_LARGE' });
+      }
+      try {
+        const rawStr = Buffer.concat(chunks).toString('utf8');
+        const parsed = JSON.parse(rawStr);
+        if (!parsed || typeof parsed !== 'object') {
+          return sendJson(res, 400, { error: 'INVALID_JSON' });
+        }
+        parsed.server_saved_at = new Date().toISOString();
+        fs.mkdirSync(USER_DATA_DIR, { recursive: true });
+        if (fs.existsSync(PROGRESS_FILE)) {
+          try { fs.copyFileSync(PROGRESS_FILE, PROGRESS_BACKUP_FILE); } catch (_) {}
+        }
+        const tmpFile = `${PROGRESS_FILE}.tmp`;
+        fs.writeFileSync(tmpFile, JSON.stringify(parsed, null, 2), 'utf8');
+        fs.renameSync(tmpFile, PROGRESS_FILE);
+        return sendJson(res, 200, { ok: true, saved_at: parsed.server_saved_at });
+      } catch (err) {
+        return sendJson(res, 400, { error: 'INVALID_JSON' });
+      }
+    });
+    return;
+  }
+
+  return sendJson(res, 405, { error: 'METHOD_NOT_ALLOWED' });
+}
+
 http
   .createServer((req, res) => {
     let urlPath;
@@ -69,6 +144,17 @@ http
       res.writeHead(400);
       return res.end('Bad request');
     }
+
+    if (urlPath === '/api/progress') {
+      return handleProgressApi(req, res);
+    }
+
+    // Never expose personal progress folder directly as static files
+    if (urlPath === '/user-data' || urlPath.startsWith('/user-data/')) {
+      res.writeHead(403);
+      return res.end('Forbidden');
+    }
+
     if (urlPath.endsWith('/')) urlPath += 'index.html';
     const filePath = path.normalize(path.join(ROOT, urlPath));
     if (!filePath.startsWith(ROOT)) {

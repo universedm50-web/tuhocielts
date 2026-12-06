@@ -277,7 +277,7 @@
       "word": "administrative",
       "ipa": "/ədˈmɪnɪstrətɪv/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -411,7 +411,7 @@
       "word": "requirement",
       "ipa": "/rɪˈkwaɪəmənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -844,7 +844,7 @@
       "word": "commute",
       "ipa": "/kəˈmjuːt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Transport & Infrastructure",
         "Work & Career"
@@ -864,7 +864,7 @@
       "word": "position",
       "ipa": "/pəˈzɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1031,7 +1031,7 @@
       "word": "track",
       "ipa": "/træk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1098,7 +1098,7 @@
       "word": "organizational",
       "ipa": "/ˌɔːɡənaɪˈzeɪʃənl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1449,7 +1449,7 @@
       "word": "minimum",
       "ipa": "/ˈmɪnɪməm/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1514,6 +1514,164 @@
       ],
       "found_in": "question",
       "context": "good communication skills"
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And the final thing they mention is customer service, I think looking at your cv, you're OK there."
+    },
+    {
+      "word": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tủ lạnh",
+      "word_family": [
+        "refrigerate (v.)",
+        "refrigeration (n.)",
+        "refrigerator (n.)",
+        "refrigerated (adj.)",
+        "refrigerant (n.)",
+        "refrigerant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It was mostly bathroom and kitchen equipment, sinks and stoves and fridges."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, I don't know much about that, but it sounds interesting."
+    },
+    {
+      "word": "mostly",
+      "ipa": "/ˈməʊst.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Work & Career"
+      ],
+      "meaning_vi": "chủ yếu, phần lớn",
+      "word_family": [
+        "most (adj.)",
+        "most (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It was mostly bathroom and kitchen equipment, sinks and stoves and fridges."
+    },
+    {
+      "word": "skill",
+      "ipa": "/skɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "kỹ năng, tay nghề",
+      "word_family": [
+        "skilled (adj.)",
+        "unskilled (adj.)",
+        "skilful (adj.)",
+        "skilfully (adv.)",
+        "skilfulness (n.)",
+        "unskilful (adj.)",
+        "skillful (adj.)",
+        "skillfully (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "So that's one skill they want.Then they expect the person they appoint to attend meetings and take notes there."
+    },
+    {
+      "word": "usual",
+      "ipa": "/ˈjuːʒuəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "thông thường, như thường lệ",
+      "word_family": [
+        "usually (adv.)",
+        "unusual (adj.)",
+        "unusually (adv.)",
+        "unusualness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Sure.Then the usual stuff, they want someone who can communicate well both orally and in writing."
+    },
+    {
+      "word": "spoke",
+      "ipa": "/spəʊk/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "nan hoa (bánh xe)",
+      "word_family": [
+        "spoked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Hi, Sally.I think we spoke on the phone, didn't we?"
     }
   ],
   "phrasal_verbs": [
@@ -1620,7 +1778,7 @@
     },
     {
       "phrase": "deal with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1715,5 +1873,675 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam15/cam15-t3-l1.mp3",
+  "audio_duration": 424.49,
+  "audio_sync": [
+    [
+      0,
+      10,
+      17,
+      0,
+      0.82
+    ],
+    [
+      0,
+      17,
+      120,
+      2.5,
+      9.04
+    ],
+    [
+      0,
+      120,
+      174,
+      10.61,
+      14.15
+    ],
+    [
+      0,
+      174,
+      223,
+      39.68,
+      43.88
+    ],
+    [
+      1,
+      6,
+      75,
+      47.23,
+      51.63
+    ],
+    [
+      1,
+      75,
+      140,
+      51.63,
+      55.55
+    ],
+    [
+      2,
+      4,
+      14,
+      55.55,
+      56.39
+    ],
+    [
+      2,
+      14,
+      55,
+      56.63,
+      58.57
+    ],
+    [
+      3,
+      6,
+      27,
+      58.99,
+      59.91
+    ],
+    [
+      3,
+      27,
+      64,
+      60.47,
+      62.71
+    ],
+    [
+      3,
+      64,
+      162,
+      63.31,
+      69.05
+    ],
+    [
+      4,
+      4,
+      7,
+      69.31,
+      69.63
+    ],
+    [
+      5,
+      6,
+      58,
+      70.07,
+      73.35
+    ],
+    [
+      5,
+      58,
+      106,
+      73.93,
+      75.97
+    ],
+    [
+      6,
+      4,
+      35,
+      76.61,
+      79.07
+    ],
+    [
+      7,
+      6,
+      9,
+      79.07,
+      79.67
+    ],
+    [
+      7,
+      10,
+      40,
+      79.67,
+      81.37
+    ],
+    [
+      7,
+      40,
+      75,
+      81.71,
+      83.99
+    ],
+    [
+      8,
+      4,
+      64,
+      84.71,
+      88.75
+    ],
+    [
+      9,
+      6,
+      98,
+      89.45,
+      94.25
+    ],
+    [
+      9,
+      98,
+      157,
+      94.85,
+      97.53
+    ],
+    [
+      9,
+      157,
+      211,
+      98.43,
+      102.31
+    ],
+    [
+      10,
+      4,
+      8,
+      102.67,
+      102.91
+    ],
+    [
+      11,
+      6,
+      36,
+      103.81,
+      105.09
+    ],
+    [
+      11,
+      36,
+      117,
+      105.61,
+      110.51
+    ],
+    [
+      12,
+      4,
+      35,
+      110.85,
+      113.03
+    ],
+    [
+      13,
+      6,
+      59,
+      113.59,
+      116.29
+    ],
+    [
+      14,
+      4,
+      42,
+      117.23,
+      119.13
+    ],
+    [
+      14,
+      43,
+      61,
+      119.61,
+      120.57
+    ],
+    [
+      14,
+      61,
+      112,
+      121.15,
+      124.05
+    ],
+    [
+      15,
+      6,
+      16,
+      124.67,
+      125.19
+    ],
+    [
+      15,
+      16,
+      52,
+      125.87,
+      127.53
+    ],
+    [
+      15,
+      52,
+      86,
+      128.33,
+      130.13
+    ],
+    [
+      15,
+      86,
+      128,
+      130.67,
+      132.51
+    ],
+    [
+      16,
+      4,
+      7,
+      132.73,
+      133.05
+    ],
+    [
+      17,
+      6,
+      81,
+      133.87,
+      138.53
+    ],
+    [
+      17,
+      81,
+      124,
+      138.95,
+      141.43
+    ],
+    [
+      18,
+      4,
+      24,
+      141.95,
+      143.09
+    ],
+    [
+      19,
+      6,
+      91,
+      143.79,
+      147.77
+    ],
+    [
+      20,
+      4,
+      35,
+      148.71,
+      150.55
+    ],
+    [
+      21,
+      6,
+      99,
+      150.55,
+      156.17
+    ],
+    [
+      21,
+      99,
+      164,
+      157.03,
+      160.51
+    ],
+    [
+      22,
+      4,
+      20,
+      160.93,
+      161.85
+    ],
+    [
+      22,
+      20,
+      56,
+      162.69,
+      164.79
+    ],
+    [
+      23,
+      6,
+      62,
+      165.37,
+      168.73
+    ],
+    [
+      24,
+      4,
+      44,
+      168.73,
+      171.61
+    ],
+    [
+      25,
+      6,
+      24,
+      172.27,
+      173.11
+    ],
+    [
+      25,
+      24,
+      34,
+      173.53,
+      174.43
+    ],
+    [
+      25,
+      34,
+      101,
+      174.73,
+      178.67
+    ],
+    [
+      25,
+      101,
+      146,
+      179.53,
+      181.59
+    ],
+    [
+      26,
+      4,
+      15,
+      181.79,
+      182.69
+    ],
+    [
+      26,
+      15,
+      112,
+      183.65,
+      189.75
+    ],
+    [
+      27,
+      6,
+      9,
+      190.25,
+      190.79
+    ],
+    [
+      28,
+      10,
+      104,
+      194.4,
+      200.42
+    ],
+    [
+      28,
+      104,
+      140,
+      225.98,
+      229.28
+    ],
+    [
+      29,
+      6,
+      83,
+      232.85,
+      236.95
+    ],
+    [
+      29,
+      84,
+      145,
+      236.95,
+      240.41
+    ],
+    [
+      30,
+      4,
+      36,
+      240.81,
+      242.59
+    ],
+    [
+      31,
+      6,
+      59,
+      243.03,
+      245.41
+    ],
+    [
+      32,
+      4,
+      8,
+      245.57,
+      245.89
+    ],
+    [
+      33,
+      6,
+      117,
+      246.61,
+      252.93
+    ],
+    [
+      33,
+      117,
+      137,
+      253.49,
+      254.77
+    ],
+    [
+      34,
+      4,
+      22,
+      255.53,
+      256.69
+    ],
+    [
+      34,
+      22,
+      102,
+      257.33,
+      262.19
+    ],
+    [
+      35,
+      6,
+      11,
+      262.81,
+      262.91
+    ],
+    [
+      35,
+      11,
+      112,
+      263.49,
+      269.17
+    ],
+    [
+      36,
+      4,
+      9,
+      269.63,
+      269.73
+    ],
+    [
+      37,
+      6,
+      9,
+      269.71,
+      270.75
+    ],
+    [
+      37,
+      10,
+      50,
+      270.75,
+      272.95
+    ],
+    [
+      37,
+      50,
+      89,
+      273.63,
+      275.25
+    ],
+    [
+      38,
+      4,
+      26,
+      276.03,
+      277.97
+    ],
+    [
+      39,
+      6,
+      15,
+      278.55,
+      279.55
+    ],
+    [
+      40,
+      4,
+      45,
+      280.23,
+      283.11
+    ],
+    [
+      41,
+      6,
+      11,
+      283.37,
+      283.63
+    ],
+    [
+      41,
+      11,
+      103,
+      284.31,
+      289.63
+    ],
+    [
+      42,
+      4,
+      104,
+      289.63,
+      297.25
+    ],
+    [
+      42,
+      104,
+      150,
+      297.97,
+      300.23
+    ],
+    [
+      43,
+      6,
+      16,
+      301.01,
+      301.15
+    ],
+    [
+      43,
+      16,
+      84,
+      301.99,
+      305.39
+    ],
+    [
+      43,
+      84,
+      179,
+      306.47,
+      312.11
+    ],
+    [
+      44,
+      4,
+      79,
+      312.11,
+      318.59
+    ],
+    [
+      45,
+      6,
+      39,
+      319.39,
+      321.83
+    ],
+    [
+      46,
+      4,
+      9,
+      322.47,
+      322.57000000000005
+    ],
+    [
+      46,
+      9,
+      53,
+      323.31,
+      325.47
+    ],
+    [
+      47,
+      6,
+      11,
+      326.01,
+      326.19
+    ],
+    [
+      47,
+      11,
+      140,
+      327.09,
+      335.13
+    ],
+    [
+      47,
+      140,
+      183,
+      335.67,
+      337.99
+    ],
+    [
+      48,
+      4,
+      20,
+      338.27,
+      339.47
+    ],
+    [
+      49,
+      6,
+      50,
+      339.47,
+      342.29
+    ],
+    [
+      49,
+      51,
+      149,
+      343.17,
+      349.25
+    ],
+    [
+      50,
+      4,
+      10,
+      349.81,
+      349.91
+    ],
+    [
+      50,
+      10,
+      28,
+      350.47,
+      351.71
+    ],
+    [
+      50,
+      28,
+      73,
+      352.47,
+      353.85
+    ],
+    [
+      51,
+      10,
+      36,
+      357.45,
+      359.19
+    ],
+    [
+      51,
+      36,
+      92,
+      360.68,
+      364.52
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Employment</span><span> </span><span>Agency</span><span>: </span><span>Possible</span><span> </span><span>Jobs</span></span></div><div><div><h3><span><span>First</span><span> </span><span>Job</span></span></h3></div><div><span><span>Administrative</span><span> </span><span>assistant</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>company</span><span> </span><span>that</span><span> </span><span>produces</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>(</span><span>North</span><span> </span><span>London</span><span>)</span></span></div><div><strong><span><span>Responsibilities</span></span></strong><ul><li><span><span>data</span><span> </span><span>entry</span></span></li><li><span><span>go</span><span> </span><span>to</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>and</span><span> </span><span>take</span><span> </span><span>notes</span></span></li><li><span><span>general</span><span> </span><span>admin</span></span></li><li><span><span>management</span><span> </span><span>of</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></div><div><strong><span><span>Requirements</span></span></strong><ul><li><span><span>good</span><span> </span><span>computer</span><span> </span><span>skills</span><span> </span><span>including</span><span> </span><span>spreadsheets</span></span></li><li><span><span>good</span><span> </span><span>interpersonal</span><span> </span><span>skills</span></span></li><li><span><span>attention</span><span> </span><span>to</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li></ul></div><div><strong><span><span>Experience</span></span></strong><ul><li><span><span>need</span><span> </span><span>a</span><span> </span><span>minimum</span><span> </span><span>of</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>of</span><span> </span><span>experience</span><span> </span><span>of</span><span> </span><span>teleconferencing</span></span></li></ul></div><div><h3><span><span>Second</span><span> </span><span>Job</span></span></h3></div><div><span><span>Warehouse</span><span> </span><span>assistant</span><span> </span><span>in</span><span> </span><span>South</span><span> </span><span>London</span></span></div><div><strong><span><span>Responsibilities</span></span></strong><ul><li><span><span>stock</span><span> </span><span>management</span></span></li><li><span><span>managing</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li></ul></div><div><strong><span><span>Requirements</span></span></strong><ul><li><span><span>ability</span><span> </span><span>to</span><span> </span><span>work</span><span> </span><span>with</span><span> </span><span>numbers</span></span></li><li><span><span>good</span><span> </span><span>computer</span><span> </span><span>skills</span></span></li><li><span><span>very</span><span> </span><span>organised</span><span> </span><span>and</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>good</span><span> </span><span>communication</span><span> </span><span>skills</span></span></li><li><span><span>used</span><span> </span><span>to</span><span> </span><span>working</span><span> </span><span>in</span><span> </span><span>a</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>able</span><span> </span><span>to</span><span> </span><span>cope</span><span> </span><span>with</span><span> </span><span>items</span><span> </span><span>that</span><span> </span><span>are</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></div><div><strong><span><span>Need</span><span> </span><span>experience</span><span> </span><span>of</span></span></strong><ul><li><span><span>driving</span><span> </span><span>in</span><span> </span><span>London</span></span></li><li><span><span>warehouse</span><span> </span><span>work</span></span></li><li><span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>service</span></span></li></ul></div></div></div></div></div>"
 }

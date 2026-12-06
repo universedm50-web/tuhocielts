@@ -108,7 +108,7 @@
       "word": "highway",
       "ipa": "/ˈhaɪweɪ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -178,7 +178,7 @@
       "word": "inform",
       "ipa": "/ɪnˈfɔːm/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -228,7 +228,7 @@
       "word": "summarize",
       "ipa": "/ˈsʌməraɪz/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Education & Learning"
@@ -294,7 +294,7 @@
       "word": "increasing",
       "ipa": "/ɪnˈkriːsɪŋ/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Transport & Infrastructure"
@@ -411,7 +411,7 @@
       "word": "rise",
       "ipa": "/raɪz/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Business & Economy"
@@ -468,7 +468,7 @@
       "word": "concern",
       "ipa": "/kənˈsɜːn/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -607,7 +607,7 @@
       "word": "response",
       "ipa": "/rɪˈspɒns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Society & Demographics"
@@ -630,7 +630,7 @@
       "word": "concerned",
       "ipa": "/kənˈsɜːnd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -649,7 +649,7 @@
       "word": "lack",
       "ipa": "/læk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -876,7 +876,7 @@
       "word": "cover",
       "ipa": "/ˈkʌvə(r)/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -932,7 +932,7 @@
       "word": "obey",
       "ipa": "/əˈbeɪ/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Law, Crime & Governance"
       ],
@@ -976,7 +976,7 @@
       "word": "force",
       "ipa": "/fɔːs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Law, Crime & Governance"
       ],
@@ -1051,7 +1051,7 @@
       "word": "regulate",
       "ipa": "/ˈreɡjuleɪt/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Law, Crime & Governance",
         "Transport & Infrastructure"
@@ -1075,7 +1075,7 @@
       "word": "flow",
       "ipa": "/fləʊ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -1191,7 +1191,7 @@
       "word": "locate",
       "ipa": "/ləʊˈkeɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1219,7 +1219,7 @@
       "word": "at present",
       "ipa": "/æt ˈpreznt/",
       "pos": "phrase",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1358,7 +1358,7 @@
       "word": "ideal",
       "ipa": "/aɪˈdɪəl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1408,7 +1408,7 @@
       "word": "arrangement",
       "ipa": "/əˈreɪndʒmənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Law, Crime & Governance"
@@ -1492,7 +1492,7 @@
       "word": "load",
       "ipa": "/ləʊd/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -1730,12 +1730,265 @@
       ],
       "found_in": "question",
       "context": "getting the support of the police."
+    },
+    {
+      "word": "accident",
+      "ipa": "/ˈæksɪdənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Health & Medicine",
+        "Work & Career"
+      ],
+      "meaning_vi": "tai nạn",
+      "word_family": [
+        "accidental (adj.)",
+        "accidentally (adv.)"
+      ],
+      "found_in": "both",
+      "context": "To date, there's not been any increase in traffic accidents."
+    },
+    {
+      "word": "due",
+      "ipa": "/djuː/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "đến hạn, phải nộp",
+      "word_family": [
+        "due (n.)",
+        "due (adv.)",
+        "duly (adv.)",
+        "overdue (adj.)",
+        "undue (adj.)",
+        "unduly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "People were very concerned about the lack of visibility on some roads due to cars parked along the sides of the roads, we'd expected complaints about the congestion near the school, when parents are dropping off their children or picking them up."
+    },
+    {
+      "word": "extra",
+      "ipa": "/ˈek.strə/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm, phụ trội",
+      "word_family": [
+        "extra (n.)",
+        "extra (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "We think we can manage to get an extra half-meter on the bend just before you get to the school on the same side of the road."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "We recently carried out a survey of local residents, and their responses were interesting."
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You will hear the chairman of the Highways Committee of Granford speaking to members of the public about proposed changes to traffic and parking in the area."
+    },
+    {
+      "word": "parking",
+      "ipa": "/ˈpɑːkɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "chỗ đỗ xe, việc đỗ xe",
+      "word_family": [
+        "park (n.)",
+        "park (v.)",
+        "parked (adj.)"
+      ],
+      "found_in": "both",
+      "context": "You will hear the chairman of the Highways Committee of Granford speaking to members of the public about proposed changes to traffic and parking in the area."
+    },
+    {
+      "word": "truck",
+      "ipa": "/trʌk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "xe tải",
+      "word_family": [
+        "truck (v.)",
+        "trucker (n.)",
+        "trucking (n.)",
+        "truckload (n.)"
+      ],
+      "found_in": "both",
+      "context": "But this wasn't top of the list, and nor were noise and fumes from trucks and lorries, though they were mentioned by some people."
+    },
+    {
+      "word": "concerning",
+      "ipa": "/kənˈsɜːnɪŋ/",
+      "pos": "prep",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Science & Space"
+      ],
+      "meaning_vi": "liên quan đến, về việc",
+      "word_family": [
+        "concerning (adj.)",
+        "concern (n./v.)",
+        "concerned (adj.)",
+        "concernedly (adv.)",
+        "unconcerned (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But it's the overall rise in the volume of traffic of all kinds that's concerning us."
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "both",
+      "context": "OK, so this slide shows a map of the central area of Granford, with the High Street in the middle and School Road on the right."
+    },
+    {
+      "word": "meter",
+      "ipa": "/ˈmiːtə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "máy đo, đồng hồ đo",
+      "word_family": [
+        "meter (v.)",
+        "metered (adj.)",
+        "metric (adj.)",
+        "metrical (adj.)",
+        "metrically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Just by the entrance to the school, forbidding parking for 25 meters."
+    },
+    {
+      "word": "driver",
+      "ipa": "/ˈdraɪ.vər/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Science & Space",
+        "Environment & Nature",
+        "Education & Learning"
+      ],
+      "meaning_vi": "động lực thúc đẩy, yếu tố chi phối",
+      "word_family": [
+        "drive (n.)",
+        "drive (v.)",
+        "driven (adj.)",
+        "driverless (adj.)",
+        "driving (adj.)",
+        "driving (n.)"
+      ],
+      "found_in": "passage",
+      "context": "This should improve visibility for drivers and pedestrians, especially on the bend just to the north of the school."
+    },
+    {
+      "word": "police",
+      "ipa": "/pəˈliːs/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "kiểm soát, giám sát thực thi (quy định, giá trị)",
+      "word_family": [
+        "police (n.)",
+        "policing (n.)",
+        "policeman (n.)",
+        "policewoman (n.)",
+        "unpoliced (adj.)"
+      ],
+      "found_in": "both",
+      "context": "And that's an area we're still working on with the help of representatives from the police force."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics",
         "Work & Career"
@@ -1777,7 +2030,7 @@
     },
     {
       "phrase": "lead to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -1904,5 +2157,353 @@
         "Law, Crime & Governance"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam13/cam13-t1-l2.mp3",
+  "audio_duration": 398.09,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      0,
+      1.08
+    ],
+    [
+      0,
+      22,
+      179,
+      2.87,
+      12.07
+    ],
+    [
+      0,
+      180,
+      236,
+      14.08,
+      18.34
+    ],
+    [
+      0,
+      237,
+      289,
+      43.82,
+      48.26
+    ],
+    [
+      1,
+      13,
+      35,
+      51.74,
+      52.62
+    ],
+    [
+      1,
+      36,
+      103,
+      53.34,
+      57.32
+    ],
+    [
+      1,
+      104,
+      241,
+      58.25,
+      66.69
+    ],
+    [
+      1,
+      242,
+      322,
+      67.82,
+      73.08
+    ],
+    [
+      1,
+      323,
+      395,
+      74.42,
+      79.1
+    ],
+    [
+      1,
+      396,
+      466,
+      79.76,
+      84.82
+    ],
+    [
+      1,
+      467,
+      579,
+      85.53,
+      91.6
+    ],
+    [
+      1,
+      580,
+      665,
+      92.4,
+      97.9
+    ],
+    [
+      1,
+      666,
+      726,
+      98.72,
+      102.36
+    ],
+    [
+      1,
+      727,
+      789,
+      102.84,
+      107
+    ],
+    [
+      1,
+      790,
+      880,
+      107,
+      113.02
+    ],
+    [
+      1,
+      881,
+      1127,
+      113.52,
+      129.09
+    ],
+    [
+      1,
+      1128,
+      1257,
+      129.57,
+      137.83
+    ],
+    [
+      1,
+      1258,
+      1364,
+      138.8,
+      146.16
+    ],
+    [
+      1,
+      1365,
+      1421,
+      147.24,
+      150.38
+    ],
+    [
+      1,
+      1422,
+      1579,
+      150.38,
+      160.72
+    ],
+    [
+      1,
+      1580,
+      1677,
+      161.26,
+      166.2
+    ],
+    [
+      2,
+      11,
+      98,
+      168.66,
+      175.52
+    ],
+    [
+      2,
+      99,
+      140,
+      210.89,
+      214.97
+    ],
+    [
+      3,
+      13,
+      140,
+      218.27,
+      227.69
+    ],
+    [
+      3,
+      141,
+      323,
+      228.69,
+      240.21
+    ],
+    [
+      3,
+      324,
+      378,
+      240.21,
+      243.37
+    ],
+    [
+      3,
+      379,
+      434,
+      244.41,
+      248.51
+    ],
+    [
+      3,
+      435,
+      501,
+      249.33,
+      253.51
+    ],
+    [
+      3,
+      502,
+      576,
+      253.75,
+      257.49
+    ],
+    [
+      3,
+      577,
+      670,
+      258.13,
+      263.83
+    ],
+    [
+      3,
+      671,
+      727,
+      263.83,
+      267.49
+    ],
+    [
+      3,
+      728,
+      769,
+      268.81,
+      271.57
+    ],
+    [
+      3,
+      770,
+      843,
+      272.5,
+      277.36
+    ],
+    [
+      3,
+      844,
+      962,
+      277.86,
+      284.72
+    ],
+    [
+      3,
+      963,
+      1012,
+      285.74,
+      289.24
+    ],
+    [
+      3,
+      1013,
+      1082,
+      289.24,
+      293.58
+    ],
+    [
+      3,
+      1083,
+      1198,
+      294.65,
+      301.57
+    ],
+    [
+      3,
+      1199,
+      1393,
+      303.28,
+      317.3
+    ],
+    [
+      3,
+      1394,
+      1414,
+      317.3,
+      318.7
+    ],
+    [
+      3,
+      1415,
+      1480,
+      319.34,
+      322.74
+    ],
+    [
+      3,
+      1481,
+      1531,
+      324.02,
+      327.78
+    ],
+    [
+      3,
+      1532,
+      1657,
+      328.68,
+      334.98
+    ],
+    [
+      3,
+      1658,
+      1805,
+      336.09,
+      347.09
+    ],
+    [
+      3,
+      1806,
+      1844,
+      347.09,
+      349.33
+    ],
+    [
+      3,
+      1845,
+      1915,
+      349.33,
+      353.83
+    ],
+    [
+      3,
+      1916,
+      1939,
+      355.42,
+      357.46
+    ],
+    [
+      3,
+      1940,
+      1960,
+      357.46,
+      361.73
+    ],
+    [
+      4,
+      11,
+      40,
+      361.73,
+      363.81
+    ],
+    [
+      4,
+      41,
+      90,
+      365.18,
+      368.12
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-13</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Traffic</span><span> </span><span>Changes</span><span> </span><span>in</span><span> </span><span>Granford</span></span></div><div><div><div><span><span>11</span></span><span><span>Why</span><span> </span><span>are</span><span> </span><span>changes</span><span> </span><span>needed</span><span> </span><span>to</span><span> </span><span>traffic</span><span> </span><span>systems</span><span> </span><span>in</span><span> </span><span>Granford</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>The</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>traffic</span><span> </span><span>accidents</span><span> </span><span>has</span><span> </span><span>risen</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>The</span><span> </span><span>amount</span><span> </span><span>of</span><span> </span><span>traffic</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>roads</span><span> </span><span>has</span><span> </span><span>increased</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>The</span><span> </span><span>types</span><span> </span><span>of</span><span> </span><span>vehicles</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>roads</span><span> </span><span>have</span><span> </span><span>changed</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>In</span><span> </span><span>a</span><span> </span><span>survey</span><span>, </span><span>local</span><span> </span><span>residents</span><span> </span><span>particularly</span><span> </span><span>complained</span><span> </span><span>about</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>dangerous</span><span> </span><span>driving</span><span> </span><span>by</span><span> </span><span>parents</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>pollution</span><span> </span><span>from</span><span> </span><span>trucks</span><span> </span><span>and</span><span> </span><span>lorries</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>inconvenience</span><span> </span><span>from</span><span> </span><span>parked</span><span> </span><span>cars</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>According</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>speaker</span><span>, </span><span>one</span><span> </span><span>problem</span><span> </span><span>with</span><span> </span><span>the</span><span> </span><span>new</span><span> </span><span>regulations</span><span> </span><span>will</span><span> </span><span>be</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>raising</span><span> </span><span>money</span><span> </span><span>to</span><span> </span><span>pay</span><span> </span><span>for</span><span> </span><span>them</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>finding</span><span> </span><span>a</span><span> </span><span>way</span><span> </span><span>to</span><span> </span><span>make</span><span> </span><span>people</span><span> </span><span>follow</span><span> </span><span>them</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>getting</span><span> </span><span>the</span><span> </span><span>support</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>police</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 14-20</strong></div><div><div><p>Label the map below.</p><p>Choose the correct letter, <strong>A-I</strong>, next to Questions 14-20.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam13-t1-l2-qimg-1.jpg\"></div><div><div><span><span>14</span></span><span><span>New</span><span> </span><span>traffic</span><span> </span><span>lights</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><span>15</span></span><span><span>Pedestrian</span><span> </span><span>crossing</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>Parking</span><span> </span><span>allowed</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>New</span><span> '</span><span>No</span><span> </span><span>Parking</span><span>' </span><span>sign</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>New</span><span> </span><span>disabled</span><span> </span><span>parking</span><span> </span><span>spaces</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>Widened</span><span> </span><span>pavement</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>Lorry</span><span> </span><span>loading</span><span>/</span><span>unloading</span><span> </span><span>restrictions</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

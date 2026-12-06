@@ -198,7 +198,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -514,7 +514,7 @@
       "word": "flute",
       "ipa": "/fluːt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -764,7 +764,7 @@
       "word": "locally",
       "ipa": "/ˈləʊ.kəl.i/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1668,6 +1668,82 @@
       ],
       "found_in": "question",
       "context": "(B) mainly for adults"
+    },
+    {
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "con vịt",
+      "word_family": [
+        "duck (v.)",
+        "duckling (n.)"
+      ],
+      "found_in": "both",
+      "context": "Then the next thing I want to ask about is the duck races."
+    },
+    {
+      "word": "pound",
+      "ipa": "/paʊnd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "pao (đơn vị đo trọng lượng/lực, khoảng 0,454 kg)",
+      "word_family": [
+        "pound (v.)",
+        "pounding (n.)",
+        "pounding (adj.)",
+        "poundage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The man says that tickets are available for 15 pounds, so 15 has been written in the space."
+    },
+    {
+      "word": "bridge",
+      "ipa": "/brɪdʒ/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thu hẹp, lấp đầy (khoảng trống)",
+      "word_family": [
+        "bridge (n.)",
+        "bridgeable (adj.)",
+        "unbridgeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Then they'll float along the river for 500 meters, as far as the railway bridge."
+    },
+    {
+      "word": "meter",
+      "ipa": "/ˈmiːtə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "máy đo, đồng hồ đo",
+      "word_family": [
+        "meter (v.)",
+        "metered (adj.)",
+        "metric (adj.)",
+        "metrical (adj.)",
+        "metrically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Then they'll float along the river for 500 meters, as far as the railway bridge."
     }
   ],
   "phrasal_verbs": [
@@ -1683,7 +1759,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1744,7 +1820,7 @@
     },
     {
       "phrase": "get involved in",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1865,5 +1941,689 @@
         "Travel, Leisure & Sports"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam11/cam11-t4-l1.mp3",
+  "audio_duration": 442.46,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      0.05,
+      1.35
+    ],
+    [
+      0,
+      22,
+      89,
+      3.5,
+      8.22
+    ],
+    [
+      0,
+      90,
+      144,
+      9.82,
+      14.76
+    ],
+    [
+      0,
+      145,
+      210,
+      50.14,
+      54.22
+    ],
+    [
+      0,
+      211,
+      289,
+      55.42,
+      61.14
+    ],
+    [
+      1,
+      5,
+      48,
+      65,
+      67.34
+    ],
+    [
+      1,
+      49,
+      68,
+      67.8,
+      68.64
+    ],
+    [
+      2,
+      9,
+      19,
+      69.09,
+      69.8
+    ],
+    [
+      2,
+      20,
+      121,
+      70.34,
+      76.72
+    ],
+    [
+      2,
+      122,
+      173,
+      77.4,
+      79.68
+    ],
+    [
+      3,
+      5,
+      15,
+      80.28,
+      80.66
+    ],
+    [
+      4,
+      9,
+      12,
+      80.66,
+      81.7
+    ],
+    [
+      4,
+      13,
+      91,
+      81.7,
+      86.18
+    ],
+    [
+      5,
+      5,
+      29,
+      86.98,
+      89.74
+    ],
+    [
+      5,
+      30,
+      63,
+      90.66,
+      92.96
+    ],
+    [
+      6,
+      11,
+      102,
+      96.62,
+      104.78
+    ],
+    [
+      6,
+      103,
+      123,
+      106.92,
+      107.94
+    ],
+    [
+      6,
+      124,
+      225,
+      109.4,
+      115.74
+    ],
+    [
+      6,
+      226,
+      271,
+      117.35,
+      121.59
+    ],
+    [
+      7,
+      5,
+      48,
+      125.08,
+      127.58
+    ],
+    [
+      7,
+      49,
+      68,
+      128.04,
+      128.9
+    ],
+    [
+      8,
+      9,
+      19,
+      128.9,
+      130.04
+    ],
+    [
+      8,
+      20,
+      121,
+      130.58,
+      136.96
+    ],
+    [
+      8,
+      122,
+      173,
+      137.64,
+      139.9
+    ],
+    [
+      9,
+      5,
+      15,
+      140.5,
+      140.9
+    ],
+    [
+      10,
+      9,
+      12,
+      140.9,
+      141.96
+    ],
+    [
+      10,
+      13,
+      91,
+      141.96,
+      146.42
+    ],
+    [
+      11,
+      5,
+      29,
+      147.22,
+      149.98
+    ],
+    [
+      11,
+      30,
+      63,
+      150.94,
+      153.2
+    ],
+    [
+      12,
+      9,
+      51,
+      153.92,
+      157.26
+    ],
+    [
+      13,
+      5,
+      23,
+      157.26,
+      158.6
+    ],
+    [
+      13,
+      24,
+      45,
+      159.14,
+      159.96
+    ],
+    [
+      13,
+      46,
+      102,
+      160.92,
+      163.8
+    ],
+    [
+      13,
+      103,
+      174,
+      164.48,
+      168.08
+    ],
+    [
+      13,
+      175,
+      219,
+      169.3,
+      171.56
+    ],
+    [
+      14,
+      9,
+      49,
+      171.98,
+      173.68
+    ],
+    [
+      14,
+      50,
+      98,
+      174.26,
+      176.94
+    ],
+    [
+      15,
+      5,
+      20,
+      177.5,
+      178.3
+    ],
+    [
+      15,
+      21,
+      120,
+      178.96,
+      184.58
+    ],
+    [
+      16,
+      9,
+      46,
+      184.58,
+      186.82
+    ],
+    [
+      16,
+      47,
+      105,
+      187.74,
+      190.74
+    ],
+    [
+      16,
+      106,
+      136,
+      191.32,
+      193.04
+    ],
+    [
+      16,
+      137,
+      159,
+      193.28,
+      194.26
+    ],
+    [
+      17,
+      5,
+      65,
+      195.04,
+      199.94
+    ],
+    [
+      17,
+      66,
+      124,
+      200.52,
+      204.06
+    ],
+    [
+      17,
+      125,
+      197,
+      204.8,
+      209.02
+    ],
+    [
+      17,
+      198,
+      282,
+      209.82,
+      215.18
+    ],
+    [
+      17,
+      283,
+      355,
+      216.33,
+      219.65
+    ],
+    [
+      17,
+      356,
+      436,
+      220.33,
+      224.99
+    ],
+    [
+      18,
+      9,
+      34,
+      225.41,
+      226.53
+    ],
+    [
+      19,
+      5,
+      148,
+      227.25,
+      236.21
+    ],
+    [
+      20,
+      9,
+      37,
+      237.07,
+      238.47
+    ],
+    [
+      20,
+      38,
+      78,
+      238.99,
+      240.87
+    ],
+    [
+      21,
+      5,
+      46,
+      241.47,
+      243.29
+    ],
+    [
+      21,
+      47,
+      65,
+      243.81,
+      244.59
+    ],
+    [
+      21,
+      66,
+      118,
+      245.09,
+      247.51
+    ],
+    [
+      22,
+      9,
+      42,
+      248.13,
+      250.07
+    ],
+    [
+      22,
+      43,
+      83,
+      250.85,
+      252.57
+    ],
+    [
+      22,
+      84,
+      151,
+      253.41,
+      256.45
+    ],
+    [
+      23,
+      5,
+      29,
+      257.37,
+      258.93
+    ],
+    [
+      23,
+      30,
+      75,
+      258.93,
+      263.03
+    ],
+    [
+      24,
+      9,
+      38,
+      263.51,
+      265.03
+    ],
+    [
+      25,
+      5,
+      15,
+      265.03,
+      272.87
+    ],
+    [
+      25,
+      16,
+      26,
+      272.87,
+      273.29
+    ],
+    [
+      26,
+      9,
+      28,
+      274.16,
+      275.24
+    ],
+    [
+      26,
+      29,
+      69,
+      275.84,
+      277.88
+    ],
+    [
+      27,
+      5,
+      36,
+      278.6,
+      279.84
+    ],
+    [
+      27,
+      37,
+      74,
+      280.68,
+      282.76
+    ],
+    [
+      27,
+      75,
+      141,
+      283.3,
+      287.06
+    ],
+    [
+      28,
+      9,
+      19,
+      287.76,
+      288.4
+    ],
+    [
+      28,
+      20,
+      48,
+      288.9,
+      290.3
+    ],
+    [
+      29,
+      5,
+      119,
+      290.94,
+      297.74
+    ],
+    [
+      29,
+      120,
+      165,
+      298.56,
+      301.1
+    ],
+    [
+      29,
+      166,
+      246,
+      301.96,
+      306.86
+    ],
+    [
+      30,
+      9,
+      35,
+      307.16,
+      308.46
+    ],
+    [
+      30,
+      36,
+      75,
+      309.04,
+      310.64
+    ],
+    [
+      31,
+      5,
+      11,
+      311.2,
+      311.48
+    ],
+    [
+      32,
+      11,
+      105,
+      315.14,
+      321.72
+    ],
+    [
+      32,
+      106,
+      146,
+      337.31,
+      341.53
+    ],
+    [
+      33,
+      9,
+      172,
+      345.38,
+      353.98
+    ],
+    [
+      34,
+      5,
+      31,
+      354.48,
+      355.38
+    ],
+    [
+      35,
+      9,
+      17,
+      355.9,
+      356.68
+    ],
+    [
+      35,
+      18,
+      54,
+      357.28,
+      359.2
+    ],
+    [
+      36,
+      5,
+      39,
+      359.72,
+      361.54
+    ],
+    [
+      37,
+      9,
+      81,
+      362.12,
+      365.76
+    ],
+    [
+      38,
+      5,
+      16,
+      365.76,
+      366.96
+    ],
+    [
+      38,
+      17,
+      153,
+      367.76,
+      375.54
+    ],
+    [
+      38,
+      154,
+      266,
+      376.3,
+      382.5
+    ],
+    [
+      39,
+      9,
+      36,
+      382.88,
+      384.26
+    ],
+    [
+      39,
+      37,
+      76,
+      385.37,
+      387.51
+    ],
+    [
+      40,
+      5,
+      49,
+      387.93,
+      391.31
+    ],
+    [
+      40,
+      50,
+      129,
+      391.65,
+      395.81
+    ],
+    [
+      41,
+      9,
+      63,
+      395.95,
+      399.29
+    ],
+    [
+      41,
+      64,
+      100,
+      400.01,
+      401.23
+    ],
+    [
+      42,
+      5,
+      13,
+      401.93,
+      402.11
+    ],
+    [
+      43,
+      11,
+      40,
+      406.16,
+      408
+    ],
+    [
+      43,
+      41,
+      90,
+      409.34,
+      412.48
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-7</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Event</span></span></th><th><span><span>Cost</span></span></th><th><span><span>Venue</span></span></th><th><span><span>Notes</span></span></th></tr><tr><td><span><span>Jazz</span><span> </span><span>band</span></span></td><td><span><em> (Example) </em><span><span>Tickets</span><span> </span><span>available</span><span> </span><span>for</span><span> £</span><span><input disabled=\"disabled\" placeholder=\"15\" type=\"text\" value=\"\"></span></span></span></td><td><span><span>The</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>school</span></span></td><td><span><span>Also</span><span> </span><span>appearing</span><span>: </span><span>Carolyn</span><span> </span><span>Hart</span><span> (</span><span>plays</span><span> </span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>)</span></span></td></tr><tr><td><span><span>Duck</span><span> </span><span>races</span></span></td><td><span><span>£</span><span>1</span><span> </span><span>per</span><span> </span><span>duck</span></span></td><td><span><span>Start</span><span> </span><span>behind</span><span> </span><span>the</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></td><td><ul><li><span><span>Prize</span><span>: </span><span>tickets</span><span> </span><span>for</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>held</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>end</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>festival</span><span>.</span></span></li><li><span><span>Ducks</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>bought</span><span> </span><span>in</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></td></tr><tr><td><span><span>Flower</span><span> </span><span>show</span></span></td><td><span><span>Free</span></span></td><td><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>Hall</span></span></td><td><span><span>Prizes</span><span> </span><span>presented</span><span> </span><span>at</span><span> </span><span>5</span><span> </span><span>pm</span><span> </span><span>by</span><span> </span><span>a</span><span> </span><span>well-known</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 8-10</strong></div><div><div><p>Who is each play suitable for?</p><p>Choose the correct letter, <strong>A-C</strong>, next to Questions 8-10.</p></div><div><div><ul><li><span>A.</span><span><span>mainly</span><span> </span><span>for</span><span> </span><span>children</span></span></li><li><span>B.</span><span><span>mainly</span><span> </span><span>for</span><span> </span><span>adults</span></span></li><li><span>C.</span><span><span>suitable</span><span> </span><span>for</span><span> </span><span>people</span><span> </span><span>of</span><span> </span><span>all</span><span> </span><span>ages</span></span></li></ul></div><div><div><span><span>Plays</span></span></div><div><span><span>8</span></span><span><span>The</span><span> </span><span>Mystery</span><span> </span><span>of</span><span> </span><span>Muldoon</span><span><button type=\"button\"><span><span>8</span></span></button></span></span></div><div><span><span>9</span></span><span><span>Fire</span><span> </span><span>and</span><span> </span><span>Flood</span><span><button type=\"button\"><span><span>9</span></span></button></span></span></div><div><span><span>10</span></span><span><span>Silly</span><span> </span><span>Sailor</span><span><button type=\"button\"><span><span>10</span></span></button></span></span></div></div></div></div></div>"
 }

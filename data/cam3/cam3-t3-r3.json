@@ -888,7 +888,7 @@
       "word": "diver",
       "ipa": "/ˈdaɪvə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Work & Career"
@@ -926,7 +926,7 @@
       "word": "arithmetic",
       "ipa": "/əˈrɪθmətɪk/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Science & Space"
@@ -945,7 +945,7 @@
       "word": "mental",
       "ipa": "/ˈmentl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1001,7 +1001,7 @@
       "word": "function",
       "ipa": "/ˈfʌŋkʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -1417,7 +1417,7 @@
       "word": "minimum",
       "ipa": "/ˈmɪnɪməm/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -1612,7 +1612,7 @@
       "word": "react",
       "ipa": "/riˈækt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -1678,7 +1678,7 @@
       "word": "freedom",
       "ipa": "/ˈfriːdəm/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1763,7 +1763,7 @@
       "word": "counselling",
       "ipa": "/ˈkaʊnsəlɪŋ/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Society & Demographics"
@@ -2247,7 +2247,7 @@
       "word": "particle",
       "ipa": "/ˈpɑːtɪkl/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space"
       ],
@@ -2468,7 +2468,7 @@
       "word": "reaction",
       "ipa": "/riˈækʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -2567,7 +2567,7 @@
       "word": "aggression",
       "ipa": "/əˈɡreʃn/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Society & Demographics"
@@ -2823,12 +2823,1202 @@
       ],
       "found_in": "question",
       "context": "Animals cope with changing weather and food availability because they are influenced by time cues."
+    },
+    {
+      "word": "accident",
+      "ipa": "/ˈæksɪdənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Health & Medicine",
+        "Work & Career"
+      ],
+      "meaning_vi": "tai nạn",
+      "word_family": [
+        "accidental (adj.)",
+        "accidentally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "When certain winds are blowing, such as the Mistral in southern France and the Fohn in southern Germany, mood can be affected - and the number of traffic accidents rises."
+    },
+    {
+      "word": "active",
+      "ipa": "/ˈæk.tɪv/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Business & Economy",
+        "Law, Crime & Governance",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tích cực, chủ động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "activity (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "both",
+      "context": "High levels of serotonin in certain areas of the nervous system make people more active and reactive and, possibly, more aggressive."
+    },
+    {
+      "word": "amount",
+      "ipa": "/əˈmaʊnt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "số lượng, khoản (tiền)",
+      "word_family": [
+        "amount (v.)"
+      ],
+      "found_in": "passage",
+      "context": "In Britain, for example, the dull weather of winter drastically cuts down the amount of sunlight that is experienced which strongly affects some people."
+    },
+    {
+      "word": "appear",
+      "ipa": "/əˈpɪər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dường như, có vẻ",
+      "word_family": [
+        "appearance (n.)",
+        "disappear (v.)",
+        "disappearance (n.)",
+        "reappear (v.)",
+        "reappearance (n.)",
+        "apparent (adj.)",
+        "apparently (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Gloomy weather can cause depression, but sunshine appears to raise the spirits."
+    },
+    {
+      "word": "arrange",
+      "ipa": "/əˈreɪndʒ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Media & Communication"
+      ],
+      "meaning_vi": "sắp xếp, bố trí",
+      "word_family": [
+        "arrangement (n.)",
+        "arranged (adj.)",
+        "rearrange (v.)",
+        "rearrangement (n.)",
+        "prearrange (v.)",
+        "prearrangement (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In warm countries, hours of work are often arranged so that workers can take a break, or even a siesta, during the hottest part of the day."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Gloomy weather can cause depression, but sunshine appears to raise the spirits."
+    },
+    {
+      "word": "certain",
+      "ipa": "/ˈsɜː.tən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Business & Economy",
+        "Media & Communication",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "nhất định, nào đó",
+      "word_family": [
+        "certainly (adv.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "both",
+      "context": "Research shows that melatonin plays an important part in the seasonal behaviour of certain animals."
+    },
+    {
+      "word": "compare",
+      "ipa": "/kəmˈpeər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "so sánh",
+      "word_family": [
+        "comparison (n.)",
+        "comparable (adj.)",
+        "comparably (adv.)",
+        "comparability (n.)",
+        "incomparable (adj.)",
+        "incomparably (adv.)",
+        "comparative (adj.)",
+        "comparative (n.)",
+        "comparatively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Researchers compared divers working in icy cold water at 5°C with others in water at 20°C (about swimming pool temperature)."
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "passage",
+      "context": "An American psychologist studied customers in a temperature-controlled restaurant."
+    },
+    {
+      "word": "discover",
+      "ipa": "/dɪˈskʌvə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "phát hiện, khám phá",
+      "word_family": [
+        "discoverer (n.)",
+        "discovery (n.)",
+        "discoverable (adj.)",
+        "undiscovered (adj.)",
+        "rediscover (v.)",
+        "rediscovery (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Scientists are working to discover the links between the weather and human beings' moods and performance."
+    },
+    {
+      "word": "due",
+      "ipa": "/djuː/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "đến hạn, phải nộp",
+      "word_family": [
+        "due (n.)",
+        "due (adv.)",
+        "duly (adv.)",
+        "overdue (adj.)",
+        "undue (adj.)",
+        "unduly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "But is this effect really due to a mood change caused by the heat?"
+    },
+    {
+      "word": "edge",
+      "ipa": "/edʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "mép, cạnh, rìa",
+      "word_family": [
+        "edge (v.)",
+        "edgy (adj.)",
+        "edgily (adv.)",
+        "edginess (n.)",
+        "edging (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When there is a thunderstorm brewing, some people complain of the air being 'heavy' and of feeling irritable, moody and on edge."
+    },
+    {
+      "word": "effect",
+      "ipa": "/ɪˈfekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Work & Career"
+      ],
+      "meaning_vi": "hiệu ứng, tác động, ấn tượng",
+      "word_family": [
+        "effect (v.)",
+        "effective (adj.)",
+        "ineffective (adj.)",
+        "effectively (adv.)",
+        "ineffectively (adv.)",
+        "effectiveness (n.)",
+        "ineffectiveness (n.)",
+        "effectual (adj.)",
+        "ineffectual (adj.)",
+        "effectually (adv.)",
+        "ineffectually (adv.)"
+      ],
+      "found_in": "both",
+      "context": "But is this effect really due to a mood change caused by the heat?"
+    },
+    {
+      "word": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Science & Space",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "năng lượng, nhiệt huyết",
+      "word_family": [
+        "energetic (adj.)",
+        "energetically (adv.)",
+        "energize (v.)",
+        "energise (v.)",
+        "energizing (adj.)",
+        "energising (adj.)",
+        "energized (adj.)",
+        "energizer (n.)",
+        "energiser (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They become so depressed and lacking in energy that their work and social life are affected."
+    },
+    {
+      "word": "experienced",
+      "ipa": "/ɪkˈspɪəriənst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "giàu kinh nghiệm, có kinh nghiệm",
+      "word_family": [
+        "experience (n./v.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In Britain, for example, the dull weather of winter drastically cuts down the amount of sunlight that is experienced which strongly affects some people."
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lĩnh vực, ngành",
+      "word_family": [
+        "field (v.)",
+        "fielder (n.)",
+        "fieldwork (n.)",
+        "fieldworker (n.)",
+        "infield (n.)",
+        "outfield (n.)",
+        "outfielder (n.)",
+        "midfield (n.)",
+        "midfielder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They may be reacting to the fact that the air can become slightly positively charged when large thunderclouds are generating the intense electrical fields that cause lightning flashes."
+    },
+    {
+      "word": "generally",
+      "ipa": "/ˈdʒen.ər.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Health & Medicine",
+        "Work & Career",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Science & Space",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "nhìn chung, thông thường",
+      "word_family": [
+        "general (adj.)",
+        "general (n.)",
+        "generalise (v.)",
+        "generalize (v.)",
+        "generalisation (n.)",
+        "generalization (n.)",
+        "generalised (adj.)",
+        "generalized (adj.)",
+        "generality (n.)",
+        "generalist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It is generally believed that tempers grow shorter in hot, muggy weather."
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tăng, làm tăng lên",
+      "word_family": [
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "For example, food consumption of stags increases during the winter, reaching a peak in February / March."
+    },
+    {
+      "word": "lamp",
+      "ipa": "/læmp/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "đèn bàn, đèn chiếu sáng",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Sufferers can fight back by making the most of any sunlight in winter and by spending a few hours each day under special, full-spectrum lamps."
+    },
+    {
+      "word": "length",
+      "ipa": "/leŋθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Media & Communication",
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chiều dài, độ dài",
+      "word_family": [
+        "lengthen (v.)",
+        "lengthy (adj.)",
+        "lengthily (adv.)",
+        "lengthiness (n.)",
+        "lengthways (adv.)",
+        "lengthwise (adv.)",
+        "lengthwise (adj.)",
+        "long (adj.)",
+        "long (adv.)",
+        "longish (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "A link between weather and mood is made believable by the evidence for a connection between behaviour and the length of the daylight hours."
+    },
+    {
+      "word": "normal",
+      "ipa": "/ˈnɔː.məl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Education & Learning",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "bình thường, thông lệ",
+      "word_family": [
+        "norm (n.)",
+        "normal (n.)",
+        "normally (adv.)",
+        "normality (n.)",
+        "normalcy (n.)",
+        "normalize (v.)",
+        "normalise (v.)",
+        "normalization (n.)",
+        "normalisation (n.)",
+        "normative (adj.)",
+        "normatively (adv.)",
+        "abnormal (adj.)",
+        "abnormally (adv.)",
+        "abnormality (n.)",
+        "subnormal (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It may be significant that the concentration of positively charged particles is greater than normal in these winds."
+    },
+    {
+      "word": "positive",
+      "ipa": "/ˈpɒzətɪv/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature",
+        "Work & Career",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "tích cực, lạc quan",
+      "word_family": [
+        "positive (n.)",
+        "positively (adv.)",
+        "positivity (n.)",
+        "positiveness (n.)",
+        "positivism (n.)",
+        "positivist (n.)"
+      ],
+      "found_in": "both",
+      "context": "The positive charge increases the levels of serotonin (a chemical involved in sending signals in the nervous system)."
+    },
+    {
+      "word": "possibly",
+      "ipa": "/ˈpɒs.ə.bli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "có thể nào (dùng để nhấn mạnh sự khó tin)",
+      "word_family": [
+        "possible (adj.)",
+        "possibility (n.)",
+        "impossible (adj.)",
+        "impossibly (adv.)",
+        "impossibility (n.)"
+      ],
+      "found_in": "passage",
+      "context": "High levels of serotonin in certain areas of the nervous system make people more active and reactive and, possibly, more aggressive."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "This in turn might involve the level of a hormone called melatonin, produced in the pineal gland in the brain."
+    },
+    {
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cung cấp, bố trí sẵn",
+      "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "These provide more ultraviolet and blue-green light than ordinary fluorescent and tungsten lights."
+    },
+    {
+      "word": "relationship",
+      "ipa": "/rɪˈleɪʃnʃɪp/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Environment & Nature",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "mối quan hệ",
+      "word_family": [
+        "relate (v.)",
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relation (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Research in the United States has shown a relationship between temperature and street riots."
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà khoa học",
+      "word_family": [
+        "science (n.)",
+        "scientific (adj.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Some Russian scientists claim that children learn better after being exposed to ultraviolet light."
+    },
+    {
+      "word": "service",
+      "ipa": "/ˈsɜː.vɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "dịch vụ, phòng hỗ trợ",
+      "word_family": [
+        "service (v.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "serviceable (adj.)",
+        "unserviceable (adj.)",
+        "servicing (n.)",
+        "serving (n.)",
+        "serving (adj.)",
+        "disservice (n.)"
+      ],
+      "found_in": "passage",
+      "context": "However, the belief that rain and murky weather make people more unhappy is borne out by a study in Belgium, which showed that a telephone counselling service gets more telephone calls from people with suicidal feelings when it rains."
+    },
+    {
+      "word": "shine",
+      "ipa": "/ʃaɪn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chiếu sáng, rọi vào",
+      "word_family": [
+        "shine (n.)",
+        "shining (adj.)",
+        "shiny (adj.)",
+        "shininess (n.)",
+        "outshine (v.)",
+        "sunshine (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They gave bigger tips when the sun was shining and smaller tips when it wasn't, even though the temperature in the restaurant was the same."
+    },
+    {
+      "word": "slightly",
+      "ipa": "/ˈslaɪt.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Business & Economy",
+        "Media & Communication",
+        "History & Archaeology",
+        "Science & Space",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "hơi, một chút",
+      "word_family": [
+        "slight (adj.)",
+        "slight (n.)",
+        "slight (v.)",
+        "slightness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They may be reacting to the fact that the air can become slightly positively charged when large thunderclouds are generating the intense electrical fields that cause lightning flashes."
+    },
+    {
+      "word": "social",
+      "ipa": "/ˈsəʊ.ʃəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thuộc xã hội, giao tiếp xã hội",
+      "word_family": [
+        "social (n.)",
+        "socially (adv.)",
+        "socialize (v.)",
+        "socialise (v.)",
+        "socialization (n.)",
+        "socialisation (n.)",
+        "socialism (n.)",
+        "socialist (n.)",
+        "socialist (adj.)",
+        "socialistic (adj.)",
+        "socialite (n.)",
+        "sociable (adj.)",
+        "sociability (n.)",
+        "sociably (adv.)",
+        "unsociable (adj.)",
+        "unsocial (adj.)",
+        "antisocial (adj.)",
+        "antisocially (adv.)",
+        "asocial (adj.)",
+        "society (n.)",
+        "societal (adj.)",
+        "societally (adv.)",
+        "sociology (n.)",
+        "sociologist (n.)",
+        "sociological (adj.)",
+        "sociologically (adv.)"
+      ],
+      "found_in": "both",
+      "context": "They become so depressed and lacking in energy that their work and social life are affected."
+    },
+    {
+      "word": "spending",
+      "ipa": "/ˈspendɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "chi tiêu, mức chi tiêu",
+      "word_family": [
+        "spend (v.)",
+        "spend (n.)",
+        "spender (n.)",
+        "overspend (v.)",
+        "overspending (n.)",
+        "underspend (v.)",
+        "underspending (n.)",
+        "unspent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Sufferers can fight back by making the most of any sunlight in winter and by spending a few hours each day under special, full-spectrum lamps."
+    },
+    {
+      "word": "strongly",
+      "ipa": "/ˈstrɒŋ.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning"
+      ],
+      "meaning_vi": "mạnh mẽ, rất (khuyên dùng)",
+      "word_family": [
+        "strong (adj.)",
+        "strength (n.)",
+        "strengthen (v.)",
+        "strengthener (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In Britain, for example, the dull weather of winter drastically cuts down the amount of sunlight that is experienced which strongly affects some people."
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "đề nghị, gợi ý",
+      "word_family": [
+        "suggestion (n.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This suggests that the low temperature did not slow down mental functioning directly, but the feeling of cold distracted the divers from their tasks."
+    },
+    {
+      "word": "sunlight",
+      "ipa": "/ˈsʌn.laɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "ánh sáng mặt trời",
+      "word_family": [
+        "sun (n.)",
+        "sunny (adj.)",
+        "sunlit (adj.)",
+        "light (n./v.)"
+      ],
+      "found_in": "passage",
+      "context": "In Britain, for example, the dull weather of winter drastically cuts down the amount of sunlight that is experienced which strongly affects some people."
+    },
+    {
+      "word": "sunshine",
+      "ipa": "/ˈsʌn.ʃaɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "ánh nắng mặt trời",
+      "word_family": [
+        "sun (n.)",
+        "sunny (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Gloomy weather can cause depression, but sunshine appears to raise the spirits."
+    },
+    {
+      "word": "system",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hệ thống",
+      "word_family": [
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The positive charge increases the levels of serotonin (a chemical involved in sending signals in the nervous system)."
+    },
+    {
+      "word": "task",
+      "ipa": "/tɑːsk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "nhiệm vụ, công việc",
+      "word_family": [
+        "task (v.)",
+        "multitask (v.)",
+        "multitasking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The colder water made the divers worse at simple arithmetic and other mental tasks."
+    },
+    {
+      "word": "temperature",
+      "ipa": "/ˈtem.prə.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nhiệt độ",
+      "word_family": [],
+      "found_in": "both",
+      "context": "Research in the United States has shown a relationship between temperature and street riots."
+    },
+    {
+      "word": "trouble",
+      "ipa": "/ˈtrʌbl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning",
+        "Technology & Innovation",
+        "Work & Career",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "vấn đề, rắc rối, bệnh tật (đau nhức)",
+      "word_family": [
+        "trouble (v.)",
+        "troubled (adj.)",
+        "troubling (adj.)",
+        "troublesome (adj.)",
+        "troublemaker (n.)",
+        "troublemaking (n.)",
+        "troubleshoot (v.)",
+        "troubleshooter (n.)",
+        "troubleshooting (n.)",
+        "untroubled (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Some scientists argue that trouble starts more often in hot weather merely because there are more people in the street when the weather is good."
+    },
+    {
+      "word": "blow",
+      "ipa": "/bləʊ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "cú sốc, đòn giáng mạnh",
+      "word_family": [
+        "blow (v.)",
+        "blower (n.)",
+        "blowing (n.)",
+        "blown (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "When certain winds are blowing, such as the Mistral in southern France and the Fohn in southern Germany, mood can be affected - and the number of traffic accidents rises."
+    },
+    {
+      "word": "exposed",
+      "ipa": "/ɪkˈspəʊzd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "phơi bày, không được che chắn",
+      "word_family": [
+        "expose (v.)",
+        "exposure (n.)",
+        "unexposed (adj.)",
+        "overexpose (v.)",
+        "overexposure (n.)",
+        "underexpose (v.)",
+        "underexposure (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Some Russian scientists claim that children learn better after being exposed to ultraviolet light."
+    },
+    {
+      "word": "charged",
+      "ipa": "/tʃɑːdʒd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chứa đầy cảm xúc, căng thẳng",
+      "word_family": [
+        "charge (n.)",
+        "charge (v.)",
+        "chargeable (adj.)",
+        "uncharged (adj.)",
+        "charger (n.)",
+        "discharge (n.)",
+        "discharge (v.)",
+        "recharge (n.)",
+        "recharge (v.)",
+        "rechargeable (adj.)"
+      ],
+      "found_in": "both",
+      "context": "They may be reacting to the fact that the air can become slightly positively charged when large thunderclouds are generating the intense electrical fields that cause lightning flashes."
+    },
+    {
+      "word": "functioning",
+      "ipa": "/ˈfʌŋk.ʃən.ɪŋ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine",
+        "Science & Space"
+      ],
+      "meaning_vi": "sự hoạt động, chức năng",
+      "word_family": [
+        "function (n.)",
+        "function (v.)",
+        "functional (adj.)",
+        "functionality (n.)",
+        "functionally (adv.)",
+        "functioning (adj.)",
+        "dysfunction (n.)",
+        "dysfunctional (adj.)",
+        "malfunction (n.)",
+        "malfunction (v.)",
+        "nonfunctional (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This suggests that the low temperature did not slow down mental functioning directly, but the feeling of cold distracted the divers from their tasks."
+    },
+    {
+      "word": "impaired",
+      "ipa": "/ɪmˈpeəd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "bị suy giảm chức năng, khiếm khuyết",
+      "word_family": [
+        "impair (v.)",
+        "unimpaired (adj.)",
+        "impairment (n.)"
+      ],
+      "found_in": "both",
+      "context": "But significantly, their performance was impaired as soon as they were put into the cold water - before their bodies had time to cool down."
+    },
+    {
+      "word": "lacking",
+      "ipa": "/ˈlækɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thiếu hụt, còn thiếu",
+      "word_family": [
+        "lack (n.)",
+        "lack (v.)"
+      ],
+      "found_in": "passage",
+      "context": "They become so depressed and lacking in energy that their work and social life are affected."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "cut down",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -2901,7 +4091,7 @@
     },
     {
       "phrase": "bear out",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Science & Space"
       ],
@@ -3028,5 +4218,6 @@
         "Science & Space"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 26-28</strong></div><div><div><p>Choose the correct letter, <strong>A, B, C or D</strong>.</p></div><div><div><div><div><span><span>26</span></span><span><span>Why</span><span> </span><span>did</span><span> </span><span>the</span><span> </span><span>divers</span><span> </span><span>perform</span><span> </span><span>less</span><span> </span><span>well</span><span> </span><span>in</span><span> </span><span>colder</span><span> </span><span>conditions</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>They</span><span> </span><span>were</span><span> </span><span>less</span><span> </span><span>able</span><span> </span><span>to</span><span> </span><span>concentrate</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>Their</span><span> </span><span>body</span><span> </span><span>temperature</span><span> </span><span>fell</span><span> </span><span>too</span><span> </span><span>quickly</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>Their</span><span> </span><span>mental</span><span> </span><span>functions</span><span> </span><span>were</span><span> </span><span>immediately</span><span> </span><span>affected</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>cold</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>They</span><span> </span><span>were</span><span> </span><span>used</span><span> </span><span>to</span><span> </span><span>swimming</span><span> </span><span>pool</span><span> </span><span>conditions</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>27</span></span><span><span>The</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>daylight</span><span> </span><span>hours</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>affects</span><span> </span><span>the</span><span> </span><span>performance</span><span> </span><span>of</span><span> </span><span>workers</span><span> </span><span>in</span><span> </span><span>restaurants</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>influences</span><span> </span><span>animal</span><span> </span><span>feeding</span><span> </span><span>habits</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>makes</span><span> </span><span>animals</span><span> </span><span>like</span><span> </span><span>hamsters</span><span> </span><span>more</span><span> </span><span>active</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>prepares</span><span> </span><span>humans</span><span> </span><span>for</span><span> </span><span>having</span><span> </span><span>greater</span><span> </span><span>leisure</span><span> </span><span>time</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>28</span></span><span><span>Human</span><span> </span><span>irritability</span><span> </span><span>may</span><span> </span><span>be</span><span> </span><span>influenced</span><span> </span><span>by</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>how</span><span> </span><span>nervous</span><span> </span><span>and</span><span> </span><span>aggressive</span><span> </span><span>people</span><span> </span><span>are</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>reaction</span><span> </span><span>to</span><span> </span><span>certain</span><span> </span><span>weather</span><span> </span><span>phenomena</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>the</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>ions</span><span> </span><span>being</span><span> </span><span>generated</span><span> </span><span>by</span><span> </span><span>machines</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>the</span><span> </span><span>attitude</span><span> </span><span>of</span><span> </span><span>people</span><span> </span><span>to</span><span> </span><span>thunderstorms</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 29-34</strong></div><div><div><p>Do the following statements agree with the information given in Reading Passage 3?</p><p>In boxes 29-34 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>TRUE</strong></em></td><td><em>if the statement agrees with the information</em></td></tr><tr><td><em><strong>FALSE</strong></em></td><td><em>if the statement contradicts the information</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if there is no information on this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>29</span></span><span><span>Seasonal</span><span> </span><span>Affective</span><span> </span><span>Disorder</span><span> </span><span>is</span><span> </span><span>disrupting</span><span> </span><span>children</span><span>'</span><span>s</span><span> </span><span>education</span><span> </span><span>in</span><span> </span><span>Russia</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>30</span></span><span><span>Serotonin</span><span> </span><span>is</span><span> </span><span>an</span><span> </span><span>essential</span><span> </span><span>cause</span><span> </span><span>of</span><span> </span><span>human</span><span> </span><span>aggression</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>31</span></span><span><span>Scientific</span><span> </span><span>evidence</span><span> </span><span>links</span><span> '</span><span>happy</span><span> </span><span>associations</span><span> </span><span>with</span><span> </span><span>weather</span><span>' </span><span>to</span><span> </span><span>human</span><span> </span><span>mood</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>32</span></span><span><span>A</span><span> </span><span>link</span><span> </span><span>between</span><span> </span><span>depression</span><span> </span><span>and</span><span> </span><span>the</span><span> </span><span>time</span><span> </span><span>of</span><span> </span><span>year</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>established</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>33</span></span><span><span>Melatonin</span><span> </span><span>levels</span><span> </span><span>increase</span><span> </span><span>at</span><span> </span><span>certain</span><span> </span><span>times</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>year</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>34</span></span><span><span>Positively</span><span> </span><span>charged</span><span> </span><span>ions</span><span> </span><span>can</span><span> </span><span>influence</span><span> </span><span>eating</span><span> </span><span>habits</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 35-37</strong></div><div><div><p>Choose <strong>THREE</strong> letters, <strong>A-G</strong>.</p></div><div><div><div><span><span>35-37</span></span><span><span>According</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>text</span><span> </span><span>which</span><span> </span><span>THREE</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>following</span><span> </span><span>conditions</span><span> </span><span>have</span><span> </span><span>been</span><span> </span><span>scientifically</span><span> </span><span>proved</span><span> </span><span>to</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>psychological</span><span> </span><span>effect</span><span> </span><span>on</span><span> </span><span>humans</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>lack</span><span> </span><span>of</span><span> </span><span>negative</span><span> </span><span>ions</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>rainy</span><span> </span><span>weather</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>food</span><span> </span><span>consumption</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>high</span><span> </span><span>serotonin</span><span> </span><span>levels</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>sunny</span><span> </span><span>weather</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>F.</span><span><span><span>freedom</span><span> </span><span>from</span><span> </span><span>worry</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>G.</span><span><span><span>lack</span><span> </span><span>of</span><span> </span><span>counselling</span><span> </span><span>facilities</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 38-40</strong></div><div><div><p>Complete each of the following statements with the best ending from the box below.</p><p>Choose the correct letter, <strong>A-G</strong>, next to Questions 38-40.</p></div><div><div><ul><li><span>A.</span><span><span>daylight</span></span></li><li><span>B.</span><span><span>hot</span><span> </span><span>weather</span></span></li><li><span>C.</span><span><span>melatonin</span></span></li><li><span>D.</span><span><span>moderate</span><span> </span><span>temperatures</span></span></li><li><span>E.</span><span><span>poor</span><span> </span><span>co-ordination</span></span></li><li><span>F.</span><span><span>time</span><span> </span><span>cues</span></span></li><li><span>G.</span><span><span>impaired</span><span> </span><span>performance</span></span></li></ul></div><div><div><span><span>38</span></span><span><span>It</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>established</span><span> </span><span>that</span><span> </span><span>social</span><span> </span><span>tension</span><span> </span><span>increases</span><span> </span><span>significantly</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>United</span><span> </span><span>States</span><span> </span><span>during</span><span><button type=\"button\"><span><span>38</span></span></button></span><span>.</span></span></div><div><span><span>39</span></span><span><span>Research</span><span> </span><span>has</span><span> </span><span>shown</span><span> </span><span>that</span><span> </span><span>a</span><span> </span><span>hamster</span><span>'</span><span>s</span><span> </span><span>bodyweight</span><span> </span><span>increases</span><span> </span><span>according</span><span> </span><span>to</span><span> </span><span>its</span><span> </span><span>exposure</span><span> </span><span>to</span><span><button type=\"button\"><span><span>39</span></span></button></span><span>.</span></span></div><div><span><span>40</span></span><span><span>Animals</span><span> </span><span>cope</span><span> </span><span>with</span><span> </span><span>changing</span><span> </span><span>weather</span><span> </span><span>and</span><span> </span><span>food</span><span> </span><span>availability</span><span> </span><span>because</span><span> </span><span>they</span><span> </span><span>are</span><span> </span><span>influenced</span><span> </span><span>by</span><span><button type=\"button\"><span><span>40</span></span></button></span><span>.</span></span></div></div></div></div></div>"
 }

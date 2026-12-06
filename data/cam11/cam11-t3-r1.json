@@ -126,7 +126,7 @@
       "word": "fabric",
       "ipa": "/ˈfæb.rɪk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Culture, Art & Language"
@@ -325,7 +325,7 @@
       "word": "emperor",
       "ipa": "/ˈem.pər.ər/",
       "pos": "n",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology",
         "Law, Crime & Governance"
@@ -435,7 +435,7 @@
       "word": "sip",
       "ipa": "/sɪp/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Agriculture & Food"
       ],
@@ -729,7 +729,7 @@
       "word": "millennium",
       "ipa": "/mɪˈlen.i.əm/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology"
       ],
@@ -1240,7 +1240,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1408,7 +1408,7 @@
       "word": "stretch",
       "ipa": "/stretʃ/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Environment & Nature"
@@ -1433,7 +1433,7 @@
       "word": "range",
       "ipa": "/reɪndʒ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1511,7 +1511,7 @@
       "word": "merchant",
       "ipa": "/ˈmɜː.tʃənt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "History & Archaeology"
@@ -1919,7 +1919,7 @@
       "word": "magnificent",
       "ipa": "/mæɡˈnɪf.ɪ.sənt/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -2019,7 +2019,7 @@
       "word": "settle",
       "ipa": "/ˈset.əl/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "History & Archaeology"
@@ -2162,7 +2162,7 @@
       "word": "factor",
       "ipa": "/ˈfæk.tər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Science & Space"
@@ -2204,7 +2204,7 @@
       "word": "trend",
       "ipa": "/trend/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Society & Demographics"
@@ -2526,7 +2526,7 @@
       "word": "ton",
       "ipa": "/tʌn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Science & Space"
@@ -2805,7 +2805,7 @@
       "word": "currently",
       "ipa": "/ˈkʌr.ənt.li/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -2817,6 +2817,1063 @@
       ],
       "found_in": "question",
       "context": "Silk yarn makes up the majority of silk currently exported from China."
+    },
+    {
+      "word": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "cho phép",
+      "word_family": [
+        "allowance (n.)",
+        "allowable (adj.)",
+        "allowably (adv.)",
+        "allowed (adj.)",
+        "unallowed (adj.)",
+        "disallow (v.)"
+      ],
+      "found_in": "both",
+      "context": "Subsequently, she persuaded her husband to allow her to rear silkworms on a grove of mulberry trees."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "both",
+      "context": "The Byzantines were as secretive as the Chinese, however, and for many centuries the weaving and trading of silk fabric was a strict imperial monopoly."
+    },
+    {
+      "word": "certainly",
+      "ipa": "/ˈsɜː.tən.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "chắc chắn, nhất định",
+      "word_family": [
+        "certain (adj.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "passage",
+      "context": "While it is unknown just how much of this is true, it is certainly known that silk cultivation has existed in China for several millennia."
+    },
+    {
+      "word": "climb",
+      "ipa": "/klaɪm/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tăng lên, leo thang",
+      "word_family": [
+        "climb (n.)",
+        "climber (n.)",
+        "climbing (n.)",
+        "climbable (adj.)",
+        "unclimbable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The Silk Road stretched over 6,000 kilometres from Eastern China to the Mediterranean Sea, following the Great Wall of China, climbing the Pamir mountain range, crossing modern-day Afghanistan and going on to the Middle East, with a major trading market in Damascus."
+    },
+    {
+      "word": "cloth",
+      "ipa": "/klɒθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "vải vóc",
+      "word_family": [
+        "clothe (v.)",
+        "clothed (adj.)",
+        "clothes (n.)",
+        "clothing (n.)",
+        "unclothed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Silk quickly grew into a symbol of status, and originally, only royalty were entitled to have clothes made of silk."
+    },
+    {
+      "word": "collect",
+      "ipa": "/kəˈlekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Business & Economy",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "thu thập",
+      "word_family": [
+        "collectable (adj.)",
+        "collectable (n.)",
+        "collected (adj.)",
+        "collectible (adj.)",
+        "collectible (n.)",
+        "collection (n.)",
+        "collective (adj.)",
+        "collective (n.)",
+        "collectively (adv.)",
+        "collectivism (n.)",
+        "collectivist (adj.)",
+        "collectivist (n.)",
+        "collector (n.)",
+        "uncollected (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "She collected a number of cocoons and sat down to have a rest."
+    },
+    {
+      "word": "consider",
+      "ipa": "/kənˈsɪd.ər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "xem xét, cân nhắc, cho rằng",
+      "word_family": [
+        "considerable (adj.)",
+        "considerably (adv.)",
+        "inconsiderable (adj.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "consideration (n.)",
+        "considering (prep.)",
+        "considering (conj.)",
+        "considered (adj.)",
+        "unconsidered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It was named the Silk Road after its most precious commodity, which was considered to be worth more than gold."
+    },
+    {
+      "word": "crossing",
+      "ipa": "/ˈkrɒs.ɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "chuyến băng qua, hành trình vượt qua",
+      "word_family": [
+        "cross (v.)",
+        "cross (n.)",
+        "cross (adj.)",
+        "crossed (adj.)",
+        "uncrossed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The Silk Road stretched over 6,000 kilometres from Eastern China to the Mediterranean Sea, following the Great Wall of China, climbing the Pamir mountain range, crossing modern-day Afghanistan and going on to the Middle East, with a major trading market in Damascus."
+    },
+    {
+      "word": "discover",
+      "ipa": "/dɪˈskʌvə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "phát hiện, khám phá",
+      "word_family": [
+        "discoverer (n.)",
+        "discovery (n.)",
+        "discoverable (adj.)",
+        "undiscovered (adj.)",
+        "rediscover (v.)",
+        "rediscovery (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Legend has it that it was Lei Tzu, wife of the Yellow Emperor, ruler of China in about 3000 BC, who discovered silkworms."
+    },
+    {
+      "word": "encourage",
+      "ipa": "/ɪnˈkʌr.ɪdʒ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career",
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure",
+        "Media & Communication",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "khuyến khích, thúc đẩy",
+      "word_family": [
+        "encouragement (n.)",
+        "encouraging (adj.)",
+        "encouragingly (adv.)",
+        "encouraged (adj.)",
+        "discourage (v.)",
+        "discouragement (n.)",
+        "discouraging (adj.)",
+        "discouragingly (adv.)",
+        "discouraged (adj.)",
+        "courage (n.)",
+        "courageous (adj.)",
+        "courageously (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Venetian merchants traded extensively in silk and encouraged silk growers to settle in Italy."
+    },
+    {
+      "word": "gift",
+      "ipa": "/ɡɪft/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "món quà, quà tặng",
+      "word_family": [
+        "gift (v.)",
+        "gifted (adj.)",
+        "giftedness (n.)",
+        "ungifted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Silk was also used as diplomatic gifts by the emperor."
+    },
+    {
+      "word": "goods",
+      "ipa": "/ɡʊdz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "hàng hóa",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Few merchants travelled the entire route; goods were handled mostly by a series of middlemen."
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "After the Second World War, Japan's silk production was restored, with improved production and quality of raw silk."
+    },
+    {
+      "word": "industry",
+      "ipa": "/ˈɪndəstri/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "History & Archaeology",
+        "Environment & Nature",
+        "Work & Career",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "ngành công nghiệp, lĩnh vực",
+      "word_family": [
+        "industrial (adj.)",
+        "industrialist (n.)",
+        "industrialism (n.)",
+        "industrialize (v.)",
+        "industrialise (v.)",
+        "industrialized (adj.)",
+        "industrialised (adj.)",
+        "industrialization (n.)",
+        "industrialisation (n.)",
+        "industrially (adv.)",
+        "industrious (adj.)",
+        "industriously (adv.)",
+        "industriousness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The nineteenth century and industrialisation saw the downfall of the European silk industry."
+    },
+    {
+      "word": "insect",
+      "ipa": "/ˈɪn.sekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "côn trùng",
+      "word_family": [
+        "insecticide (n.)",
+        "insectivore (n.)",
+        "insectivorous (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Silk is a fine, smooth material produced from the cocoons - soft protective shells - that are made by mulberry silkworms (insect larvae)."
+    },
+    {
+      "word": "instrument",
+      "ipa": "/ˈɪnstrəmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Science & Space",
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "nhạc cụ; dụng cụ",
+      "word_family": [
+        "instrument (v.)",
+        "instrumental (adj.)",
+        "instrumental (n.)",
+        "instrumentally (adv.)",
+        "instrumentalist (n.)",
+        "instrumentation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Fishing lines, bowstrings, musical instruments and paper were all made using silk."
+    },
+    {
+      "word": "leader",
+      "ipa": "/ˈliː.dər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Education & Learning"
+      ],
+      "meaning_vi": "trưởng đoàn, người dẫn đầu",
+      "word_family": [
+        "lead (v.)",
+        "lead (n.)",
+        "lead (adj.)",
+        "leadership (n.)",
+        "leaderless (adj.)",
+        "leading (adj.)",
+        "leading (n.)",
+        "mislead (v.)",
+        "misleading (adj.)",
+        "misleadingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "By the thirteenth century, however, Italy had become Europe's leader in silk production and export."
+    },
+    {
+      "word": "mostly",
+      "ipa": "/ˈməʊst.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Work & Career"
+      ],
+      "meaning_vi": "chủ yếu, phần lớn",
+      "word_family": [
+        "most (adj.)",
+        "most (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Few merchants travelled the entire route; goods were handled mostly by a series of middlemen."
+    },
+    {
+      "word": "musical",
+      "ipa": "/ˈmjuːzɪkl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thuộc về âm nhạc",
+      "word_family": [
+        "musical (n.)",
+        "music (n.)",
+        "musicality (n.)",
+        "musically (adv.)",
+        "musician (n.)",
+        "musicianship (n.)",
+        "unmusical (adj.)",
+        "musicology (n.)",
+        "musicological (adj.)",
+        "musicologist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Fishing lines, bowstrings, musical instruments and paper were all made using silk."
+    },
+    {
+      "word": "opening",
+      "ipa": "/ˈəʊpənɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "lễ khai trương, sự mở cửa",
+      "word_family": [
+        "opening (adj.)",
+        "open (adj.)",
+        "open (n.)",
+        "open (v.)",
+        "opener (n.)",
+        "openly (adv.)",
+        "openness (n.)",
+        "reopen (v.)",
+        "reopening (n.)",
+        "unopened (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Cheaper Japanese silk, trade in which was greatly facilitated by the opening of the Suez Canal, was one of the many factors driving the trend."
+    },
+    {
+      "word": "period",
+      "ipa": "/ˈpɪəriəd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "giai đoạn, khoảng thời gian",
+      "word_family": [
+        "periodic (adj.)",
+        "periodical (adj.)",
+        "periodical (n.)",
+        "periodically (adv.)",
+        "periodicity (n.)",
+        "aperiodic (adj.)",
+        "periodize (v.)",
+        "periodization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The secret of silk-making eventually reached the rest of the world via the Byzantine Empire, which ruled over the Mediterranean region of southern Europe, North Africa and the Middle East during the period 330-1453 AD."
+    },
+    {
+      "word": "position",
+      "ipa": "/pəˈzɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vị trí",
+      "word_family": [
+        "position (v.)",
+        "positional (adj.)",
+        "positioning (n.)",
+        "reposition (v.)",
+        "repositioning (n.)"
+      ],
+      "found_in": "passage",
+      "context": "However, in more recent decades, China has gradually recaptured its position as the world's biggest producer and exporter of raw silk and silk yarn."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Silk is a fine, smooth material produced from the cocoons - soft protective shells - that are made by mulberry silkworms (insect larvae)."
+    },
+    {
+      "word": "product",
+      "ipa": "/ˈprɒdʌkt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Agriculture & Food",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sản phẩm",
+      "word_family": [
+        "produce (n./v.)",
+        "producer (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Then in the twentieth century, new manmade fibres, such as nylon, started to be used in what had traditionally been silk products, such as stockings and parachutes."
+    },
+    {
+      "word": "production",
+      "ipa": "/prəˈdʌk.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự sản xuất, xuất bản",
+      "word_family": [
+        "produce (n./v.)",
+        "producer (n.)",
+        "product (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Silk production thus spread through Africa, Sicily and Spain as the Arabs swept through these lands."
+    },
+    {
+      "word": "quality",
+      "ipa": "/ˈkwɒl.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "chất lượng",
+      "word_family": [
+        "qualitative (adj.)",
+        "qualitatively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "After the Second World War, Japan's silk production was restored, with improved production and quality of raw silk."
+    },
+    {
+      "word": "recent",
+      "ipa": "/ˈriː.sənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
+      "meaning_vi": "gần đây, mới đây",
+      "word_family": [
+        "recently (adv.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "However, in more recent decades, China has gradually recaptured its position as the world's biggest producer and exporter of raw silk and silk yarn."
+    },
+    {
+      "word": "relaxed",
+      "ipa": "/rɪˈlækst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thư giãn, thoải mái",
+      "word_family": [
+        "relax (v.)",
+        "relaxation (n.)",
+        "relaxing (adj.)",
+        "unrelaxed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The rules were gradually relaxed over the years until finally during the Qing Dynasty (1644-1911 AD), even peasants, the lowest caste, were also entitled to wear silk."
+    },
+    {
+      "word": "remain",
+      "ipa": "/rɪˈmeɪn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Transport & Infrastructure",
+        "Work & Career"
+      ],
+      "meaning_vi": "vẫn còn, duy trì",
+      "word_family": [
+        "remainder (n.)",
+        "remaining (adj.)",
+        "remains (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Japan was to remain the world's biggest producer of raw silk, and practically the only major exporter of raw silk, until the 1970s."
+    },
+    {
+      "word": "silk",
+      "ipa": "/sɪlk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lụa, tơ tằm",
+      "word_family": [
+        "silky (adj.)",
+        "silken (adj.)",
+        "silkily (adv.)",
+        "silkiness (n.)"
+      ],
+      "found_in": "both",
+      "context": "While it is unknown just how much of this is true, it is certainly known that silk cultivation has existed in China for several millennia."
+    },
+    {
+      "word": "silver",
+      "ipa": "/ˈsɪlvə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "hạng Bạc, bạc",
+      "word_family": [
+        "silver (adj.)",
+        "silver (v.)",
+        "silvery (adj.)",
+        "silvered (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Demand for this exotic fabric eventually created the lucrative trade route now known as the Silk Road, taking silk westward and bringing gold, silver and wool to the East."
+    },
+    {
+      "word": "unknown",
+      "ipa": "/ˌʌnˈnəʊn/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "chưa được biết đến, xa lạ",
+      "word_family": [
+        "unknown (n.)",
+        "know (v.)",
+        "known (adj.)",
+        "knowing (adj.)",
+        "knowingly (adv.)",
+        "unknowing (adj.)",
+        "unknowingly (adv.)",
+        "knowledge (n.)",
+        "knowledgeable (adj.)",
+        "knowledgeably (adv.)",
+        "well-known (adj.)",
+        "knowable (adj.)",
+        "unknowable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "While it is unknown just how much of this is true, it is certainly known that silk cultivation has existed in China for several millennia."
+    },
+    {
+      "word": "wool",
+      "ipa": "/wʊl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Culture, Art & Language",
+        "Business & Economy"
+      ],
+      "meaning_vi": "len, lông cừu",
+      "word_family": [
+        "woollen (adj.)",
+        "woolen (adj.)",
+        "woolly (adj.)",
+        "woolly (n.)",
+        "woolliness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Demand for this exotic fabric eventually created the lucrative trade route now known as the Silk Road, taking silk westward and bringing gold, silver and wool to the East."
+    },
+    {
+      "word": "worth",
+      "ipa": "/wɜːθ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "có giá trị bằng, đáng giá",
+      "word_family": [
+        "worth (n.)",
+        "worthy (adj.)",
+        "worthily (adv.)",
+        "worthiness (n.)",
+        "unworthy (adj.)",
+        "unworthily (adv.)",
+        "unworthiness (n.)",
+        "worthless (adj.)",
+        "worthlessly (adv.)",
+        "worthlessness (n.)",
+        "worthwhile (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It was named the Silk Road after its most precious commodity, which was considered to be worth more than gold."
+    },
+    {
+      "word": "greatly",
+      "ipa": "/ˈɡreɪtli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Media & Communication",
+        "Business & Economy",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "rất nhiều, đáng kể",
+      "word_family": [
+        "great (adj.)",
+        "great (n.)",
+        "greatness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Cheaper Japanese silk, trade in which was greatly facilitated by the opening of the Suez Canal, was one of the many factors driving the trend."
+    },
+    {
+      "word": "grower",
+      "ipa": "/ˈɡrəʊə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Work & Career"
+      ],
+      "meaning_vi": "người trồng trọt, nhà nông",
+      "word_family": [
+        "grow (v.)",
+        "growing (adj.)",
+        "grown (adj.)",
+        "growth (n.)",
+        "outgrow (v.)",
+        "overgrow (v.)",
+        "overgrown (adj.)",
+        "overgrowth (n.)",
+        "regrow (v.)",
+        "regrowth (n.)",
+        "undergrowth (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Venetian merchants traded extensively in silk and encouraged silk growers to settle in Italy."
+    },
+    {
+      "word": "processed",
+      "ipa": "/ˈprəʊsest/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "đã qua chế biến, xử lý",
+      "word_family": [
+        "process (n.)",
+        "process (v.)",
+        "unprocessed (adj.)",
+        "processing (n.)",
+        "processor (n.)",
+        "processable (adj.)",
+        "reprocess (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Even now, silk processed in the province of Como in northern Italy enjoys an esteemed reputation."
+    },
+    {
+      "word": "restricted",
+      "ipa": "/rɪˈstrɪktɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "giới hạn, hạn chế",
+      "word_family": [
+        "restrict (v.)",
+        "restriction (n.)",
+        "restrictive (adj.)",
+        "restrictively (adv.)",
+        "unrestricted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Originally, silkworm farming was solely restricted to women, and it was they who were responsible for the growing, harvesting and weaving."
+    },
+    {
+      "word": "thus",
+      "ipa": "/ðʌs/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Media & Communication",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "do đó, vì vậy",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Silk production thus spread through Africa, Sicily and Spain as the Arabs swept through these lands."
+    },
+    {
+      "word": "trading",
+      "ipa": "/ˈtreɪdɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "hoạt động buôn bán, thương mại",
+      "word_family": [
+        "trade (n.)",
+        "trade (v.)",
+        "trading (adj.)",
+        "trader (n.)",
+        "tradable (adj.)",
+        "tradesman (n.)",
+        "tradesperson (n.)",
+        "tradeswoman (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The Silk Road stretched over 6,000 kilometres from Eastern China to the Mediterranean Sea, following the Great Wall of China, climbing the Pamir mountain range, crossing modern-day Afghanistan and going on to the Middle East, with a major trading market in Damascus."
+    },
+    {
+      "word": "via",
+      "ipa": "/ˈvaɪə/",
+      "pos": "prep",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thông qua, bằng cách",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "The secret of silk-making eventually reached the rest of the world via the Byzantine Empire, which ruled over the Mediterranean region of southern Europe, North Africa and the Middle East during the period 330-1453 AD."
+    },
+    {
+      "word": "weaving",
+      "ipa": "/ˈwiː.vɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "nghề dệt, việc dệt vải",
+      "word_family": [
+        "weave (v.)",
+        "weave (n.)",
+        "weaver (n.)",
+        "woven (adj.)",
+        "unwoven (adj.)",
+        "interweave (v.)",
+        "interwoven (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Originally, silkworm farming was solely restricted to women, and it was they who were responsible for the growing, harvesting and weaving."
+    },
+    {
+      "word": "entitled",
+      "ipa": "/ɪnˈtaɪ.təld/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning"
+      ],
+      "meaning_vi": "có quyền được hưởng",
+      "word_family": [
+        "entitle (v.)",
+        "entitlement (n.)",
+        "title (n./v.)"
+      ],
+      "found_in": "passage",
+      "context": "Silk quickly grew into a symbol of status, and originally, only royalty were entitled to have clothes made of silk."
     }
   ],
   "phrasal_verbs": [
@@ -3002,5 +4059,6 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-9</strong></div><div><div><p>Complete the notes below.</p><p>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.</p><p>Write your answers in boxes 1-9 on your answer sheet.</p></div><div><div><div><span><span>THE</span><span> </span><span>STORY</span><span> </span><span>OF</span><span> </span><span>SILK</span></span></div><div><div><strong><span><span>Early</span><span> </span><span>silk</span><span> </span><span>production</span><span> </span><span>in</span><span> </span><span>China</span></span></strong><ul><li><div><span><span>Around</span><span> </span><span>3000</span><span> </span><span>BC</span><span>, </span><span>according</span><span> </span><span>to</span><span> </span><span>legend</span><span>:</span></span></div><ul><li><span><span>silkworm</span><span> </span><span>cocoon</span><span> </span><span>fell</span><span> </span><span>into</span><span> </span><span>emperor</span><span>'</span><span>s</span><span> </span><span>wife</span><span>'</span><span>s</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>emperor</span><span>'</span><span>s</span><span> </span><span>wife</span><span> </span><span>invented</span><span> </span><span>a</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>to</span><span> </span><span>pull</span><span> </span><span>out</span><span> </span><span>silk</span><span> </span><span>fibres</span></span></li></ul></li><li><span><span>Only</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>were</span><span> </span><span>allowed</span><span> </span><span>to</span><span> </span><span>produce</span><span> </span><span>silk</span></span></li><li><span><span>Only</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>were</span><span> </span><span>allowed</span><span> </span><span>to</span><span> </span><span>wear</span><span> </span><span>silk</span></span></li><li><div><span><span>Silk</span><span> </span><span>used</span><span> </span><span>as</span><span> </span><span>a</span><span> </span><span>form</span><span> </span><span>of</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><ul><li><span><span>e</span><span>.</span><span>g</span><span>. </span><span>farmers</span><span>' </span><span>taxes</span><span> </span><span>consisted</span><span> </span><span>partly</span><span> </span><span>of</span><span> </span><span>silk</span></span></li></ul></li><li><div><span><span>Silk</span><span> </span><span>used</span><span> </span><span>for</span><span> </span><span>many</span><span> </span><span>purposes</span></span></div><ul><li><span><span>e</span><span>.</span><span>g</span><span>. </span><span>evidence</span><span> </span><span>found</span><span> </span><span>of</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>made</span><span> </span><span>from</span><span> </span><span>silk</span><span> </span><span>around</span><span> </span><span>168</span><span> </span><span>AD</span></span></li></ul></li></ul></div><div><strong><span><span>Silk</span><span> </span><span>reaches</span><span> </span><span>rest</span><span> </span><span>of</span><span> </span><span>world</span></span></strong><ul><li><span><span>Merchants</span><span> </span><span>use</span><span> </span><span>Silk</span><span> </span><span>Road</span><span> </span><span>to</span><span> </span><span>take</span><span> </span><span>silk</span><span> </span><span>westward</span><span> </span><span>and</span><span> </span><span>bring</span><span> </span><span>back</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>and</span><span> </span><span>precious</span><span> </span><span>metals</span></span></li><li><span><span>550</span><span> </span><span>AD</span><span>:</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>hide</span><span> </span><span>silkworm</span><span> </span><span>eggs</span><span> </span><span>in</span><span> </span><span>canes</span><span> </span><span>and</span><span> </span><span>take</span><span> </span><span>them</span><span> </span><span>to</span><span> </span><span>Constantinople</span></span></li><li><span><span>Silk</span><span> </span><span>production</span><span> </span><span>spreads</span><span> </span><span>across</span><span> </span><span>Middle</span><span> </span><span>East</span><span> </span><span>and</span><span> </span><span>Europe</span></span></li><li><span><span>20th</span><span> </span><span>century</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>and</span><span> </span><span>other</span><span> </span><span>manmade</span><span> </span><span>fibres</span><span> </span><span>cause</span><span> </span><span>decline</span><span> </span><span>in</span><span> </span><span>silk</span><span> </span><span>production</span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 10-13</strong></div><div><div><p>Do the following statements agree with the information given in Reading Passage 1?</p><p>In boxes 10-13 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>TRUE</strong></em></td><td><em>if the statement agrees with the information</em></td></tr><tr><td><em><strong>FALSE</strong></em></td><td><em>if the statement contradicts the information</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if there is no information on this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>10</span></span><span><span>Gold</span><span> </span><span>was</span><span> </span><span>the</span><span> </span><span>most</span><span> </span><span>valuable</span><span> </span><span>material</span><span> </span><span>transported</span><span> </span><span>along</span><span> </span><span>the</span><span> </span><span>Silk</span><span> </span><span>Road</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>11</span></span><span><span>Most</span><span> </span><span>tradesmen</span><span> </span><span>only</span><span> </span><span>went</span><span> </span><span>along</span><span> </span><span>certain</span><span> </span><span>sections</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Silk</span><span> </span><span>Road</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>The</span><span> </span><span>Byzantines</span><span> </span><span>spread</span><span> </span><span>the</span><span> </span><span>practice</span><span> </span><span>of</span><span> </span><span>silk</span><span> </span><span>production</span><span> </span><span>across</span><span> </span><span>the</span><span> </span><span>West</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>Silk</span><span> </span><span>yarn</span><span> </span><span>makes</span><span> </span><span>up</span><span> </span><span>the</span><span> </span><span>majority</span><span> </span><span>of</span><span> </span><span>silk</span><span> </span><span>currently</span><span> </span><span>exported</span><span> </span><span>from</span><span> </span><span>China</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div>"
 }

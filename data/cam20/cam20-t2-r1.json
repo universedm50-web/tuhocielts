@@ -492,7 +492,7 @@
       "word": "similarity",
       "ipa": "/ˌsɪm.ɪˈlær.ə.ti/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -887,7 +887,7 @@
       "word": "function",
       "ipa": "/ˈfʌŋk.ʃən/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -931,7 +931,7 @@
       "word": "seafloor",
       "ipa": "/ˈsiː.flɔːr/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -964,7 +964,7 @@
       "word": "typically",
       "ipa": "/ˈtɪp.ɪ.kəl.i/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1345,7 +1345,7 @@
       "word": "record",
       "ipa": "/rɪˈkɔːd/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -1405,7 +1405,7 @@
       "word": "refuge",
       "ipa": "/ˈref.juːdʒ/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -1587,7 +1587,7 @@
       "word": "vulnerable",
       "ipa": "/ˈvʌl.nər.ə.bəl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -1748,7 +1748,7 @@
       "word": "undergo",
       "ipa": "/ˌʌn.dəˈɡəʊ/",
       "pos": "verb",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -1761,7 +1761,7 @@
       "word": "review",
       "ipa": "/rɪˈvjuː/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -1905,7 +1905,7 @@
       "word": "respond",
       "ipa": "/rɪˈspɒnd/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1942,7 +1942,7 @@
       "word": "vegetation",
       "ipa": "/ˌvedʒ.ɪˈteɪ.ʃən/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -2060,7 +2060,7 @@
       "word": "range",
       "ipa": "/reɪndʒ/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -2191,7 +2191,7 @@
       "word": "decade",
       "ipa": "/ˈdek.eɪd/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology",
         "Environment & Nature"
@@ -2250,7 +2250,7 @@
       "word": "likelihood",
       "ipa": "/ˈlaɪ.kli.hʊd/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Law, Crime & Governance",
         "Environment & Nature"
@@ -2264,6 +2264,798 @@
       ],
       "found_in": "question",
       "context": "There is some legislation in place which aims to reduce the likelihood of boat strikes on manatees in Florida."
+    },
+    {
+      "word": "advantage",
+      "ipa": "/ədˈvɑːntɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "lợi thế, ưu điểm",
+      "word_family": [
+        "advantage (v.)",
+        "advantaged (adj.)",
+        "advantageous (adj.)",
+        "advantageously (adv.)",
+        "disadvantage (n.)",
+        "disadvantage (v.)",
+        "disadvantaged (adj.)",
+        "disadvantageous (adj.)",
+        "disadvantageously (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It moves between fresh water and salt water, taking advantage of coastal mangroves and coral reefs, rivers, lakes and inland lagoons."
+    },
+    {
+      "word": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "cho phép",
+      "word_family": [
+        "allowance (n.)",
+        "allowable (adj.)",
+        "allowably (adv.)",
+        "allowed (adj.)",
+        "unallowed (adj.)",
+        "disallow (v.)"
+      ],
+      "found_in": "passage",
+      "context": "This short neck allows a manatee to move its head up and down, but not side to side."
+    },
+    {
+      "word": "awake",
+      "ipa": "/əˈweɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "tỉnh táo, thức",
+      "word_family": [
+        "awake (v.)",
+        "awaken (v.)",
+        "awakening (n.)",
+        "awakening (adj.)",
+        "wake (v.)",
+        "wake (n.)",
+        "waking (adj.)",
+        "wakeful (adj.)",
+        "wakefulness (n.)"
+      ],
+      "found_in": "both",
+      "context": "When awake, they typically surface every two to four minutes, but they can hold their breath for much longer."
+    },
+    {
+      "word": "belong",
+      "ipa": "/bɪˈlɒŋ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Environment & Nature",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Science & Space"
+      ],
+      "meaning_vi": "thuộc về",
+      "word_family": [
+        "belonging (n.)",
+        "belongings (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Manatees, also known as sea cows, are aquatic mammals that belong to a group of animals called Sirenia."
+    },
+    {
+      "word": "bone",
+      "ipa": "/bəʊn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature",
+        "History & Archaeology",
+        "Science & Space"
+      ],
+      "meaning_vi": "xương",
+      "word_family": [
+        "bone (v.)",
+        "boneless (adj.)",
+        "bony (adj.)",
+        "boned (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Unlike most mammals, manatees have only six bones in their neck - most others, including humans and giraffes, have seven."
+    },
+    {
+      "word": "breath",
+      "ipa": "/breθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "hơi thở",
+      "word_family": [
+        "breathe (v.)",
+        "breathable (adj.)",
+        "unbreathable (adj.)",
+        "breather (n.)",
+        "breathing (n.)",
+        "breathless (adj.)",
+        "breathlessly (adv.)",
+        "breathlessness (n.)",
+        "breathtaking (adj.)",
+        "breathtakingly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "When awake, they typically surface every two to four minutes, but they can hold their breath for much longer."
+    },
+    {
+      "word": "breathe",
+      "ipa": "/briːð/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hít thở",
+      "word_family": [
+        "breath (n.)",
+        "breathable (adj.)",
+        "unbreathable (adj.)",
+        "breather (n.)",
+        "breathing (n.)",
+        "breathless (adj.)",
+        "breathlessly (adv.)",
+        "breathlessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Manatees are fully aquatic, but as mammals, they need to come up to the surface to breathe."
+    },
+    {
+      "word": "breathing",
+      "ipa": "/ˈbriːðɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "hơi thở, sự hô hấp",
+      "word_family": [
+        "breath (n.)",
+        "breathe (v.)",
+        "breathable (adj.)",
+        "unbreathable (adj.)",
+        "breather (n.)",
+        "breathless (adj.)",
+        "breathlessly (adv.)",
+        "breathlessness (n.)"
+      ],
+      "found_in": "both",
+      "context": "It's thought that manatees use their muscular diaphragm and breathing to adjust their buoyancy."
+    },
+    {
+      "word": "calm",
+      "ipa": "/kɑːm/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "bình tĩnh, điềm tĩnh",
+      "word_family": [
+        "calm (n.)",
+        "calm (v.)",
+        "calmly (adv.)",
+        "calmness (n.)",
+        "calming (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Amazonian manatees favour calm, shallow waters that are above 23ºC."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The chief cause of death in Florida manatees is boat strikes."
+    },
+    {
+      "word": "certain",
+      "ipa": "/ˈsɜː.tən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Business & Economy",
+        "Media & Communication",
+        "History & Archaeology",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "nhất định, nào đó",
+      "word_family": [
+        "certainly (adv.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "passage",
+      "context": "However, laws in certain parts of Florida now limit boat speeds during winter, allowing slow-moving manatees more time to respond."
+    },
+    {
+      "word": "coast",
+      "ipa": "/kəʊst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "bờ biển, vùng duyên hải",
+      "word_family": [
+        "coast (v.)",
+        "coastal (adj.)",
+        "coaster (n.)",
+        "coastline (n.)"
+      ],
+      "found_in": "both",
+      "context": "The African manatee is also about 3.5 metres long and found in the sea along the west coast of Africa, from Mauritania down to Angola."
+    },
+    {
+      "word": "contain",
+      "ipa": "/kənˈteɪn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "History & Archaeology",
+        "Law, Crime & Governance",
+        "Media & Communication"
+      ],
+      "meaning_vi": "chứa đựng, bao gồm",
+      "word_family": [
+        "container (n.)",
+        "containerize (v.)",
+        "containerise (v.)",
+        "containerization (n.)",
+        "containerisation (n.)",
+        "containment (n.)",
+        "containable (adj.)",
+        "content (n.)",
+        "contents (n.)",
+        "self-contained (adj.)",
+        "uncontained (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This group also contains dugongs."
+    },
+    {
+      "word": "gas",
+      "ipa": "/ɡæs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chất khí",
+      "word_family": [
+        "gas (v.)",
+        "gaseous (adj.)",
+        "gasify (v.)",
+        "gasification (n.)",
+        "gassy (adj.)",
+        "degas (v.)"
+      ],
+      "found_in": "passage",
+      "context": "They may use diaphragm contractions to compress and store gas in folds in their large intestine to help them float."
+    },
+    {
+      "word": "hunting",
+      "ipa": "/ˈhʌntɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "sự săn bắn, săn mồi",
+      "word_family": [
+        "hunt (n.)",
+        "hunt (v.)",
+        "hunter (n.)",
+        "hunted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In more recent years, African manatee decline has been tied to incidental capture in fishing nets and hunting."
+    },
+    {
+      "word": "lake",
+      "ipa": "/leɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hồ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "It moves between fresh water and salt water, taking advantage of coastal mangroves and coral reefs, rivers, lakes and inland lagoons."
+    },
+    {
+      "word": "law",
+      "ipa": "/lɔː/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "luật pháp, quy định pháp luật",
+      "word_family": [
+        "lawful (adj.)",
+        "lawfully (adv.)",
+        "lawfulness (n.)",
+        "unlawful (adj.)",
+        "unlawfully (adv.)",
+        "unlawfulness (n.)",
+        "lawless (adj.)",
+        "lawlessly (adv.)",
+        "lawlessness (n.)",
+        "lawyer (n.)",
+        "outlaw (n.)",
+        "outlaw (v.)"
+      ],
+      "found_in": "passage",
+      "context": "However, laws in certain parts of Florida now limit boat speeds during winter, allowing slow-moving manatees more time to respond."
+    },
+    {
+      "word": "leather",
+      "ipa": "/ˈleðə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "da thuộc (chất liệu)",
+      "word_family": [
+        "leathery (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It is estimated that 140,000 Amazonian manatees were killed between 1935 and 1954 for their meat, fat and skin, with the latter used to make leather."
+    },
+    {
+      "word": "naturally",
+      "ipa": "/ˈnætʃ.ər.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "một cách tự nhiên",
+      "word_family": [
+        "nature (n.)",
+        "natural (adj.)",
+        "natural (n.)",
+        "naturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "When the ambient water temperature drops below 20ºC, it takes refuge in naturally and artificially warmed water, such as at the warm-water outfalls from powerplants."
+    },
+    {
+      "word": "net",
+      "ipa": "/net/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "lưới",
+      "word_family": [
+        "net (adj.)",
+        "net (v.)",
+        "netted (adj.)",
+        "netting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In more recent years, African manatee decline has been tied to incidental capture in fishing nets and hunting."
+    },
+    {
+      "word": "plastic",
+      "ipa": "/ˈplæs.tɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "bằng nhựa",
+      "word_family": [
+        "plastic (n.)",
+        "plasticity (n.)",
+        "plastically (adv.)",
+        "plasticise (v.)",
+        "plasticize (v.)",
+        "plasticiser (n.)",
+        "plasticizer (n.)"
+      ],
+      "found_in": "both",
+      "context": "A review of almost 1,800 cases of entanglement in fishing nets and of plastic consumption among marine mammals in US waters from 2009 to 2020 found that at least 700 cases involved manatees."
+    },
+    {
+      "word": "recent",
+      "ipa": "/ˈriː.sənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
+      "meaning_vi": "gần đây, mới đây",
+      "word_family": [
+        "recently (adv.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In more recent years, African manatee decline has been tied to incidental capture in fishing nets and hunting."
+    },
+    {
+      "word": "risk",
+      "ipa": "/rɪsk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Health & Medicine",
+        "Business & Economy",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Work & Career",
+        "Science & Space",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "rủi ro, nguy cơ",
+      "word_family": [
+        "risk (v.)",
+        "risky (adj.)",
+        "riskily (adv.)",
+        "riskiness (n.)",
+        "high-risk (adj.)",
+        "low-risk (adj.)",
+        "risk-free (adj.)"
+      ],
+      "found_in": "both",
+      "context": "All three manatee species are endangered or at a heightened risk of extinction."
+    },
+    {
+      "word": "similar",
+      "ipa": "/ˈsɪm.ɪ.lər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tương tự, gần giống nhau",
+      "word_family": [
+        "similarity (n.)",
+        "similarly (adv.)",
+        "dissimilar (adj.)",
+        "dissimilarity (n.)",
+        "dissimilarly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Dugongs and manatees look quite alike - they are similar in size, colour and shape, and both have flexible flippers for forelimbs."
+    },
+    {
+      "word": "temperature",
+      "ipa": "/ˈtem.prə.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nhiệt độ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "When the ambient water temperature drops below 20ºC, it takes refuge in naturally and artificially warmed water, such as at the warm-water outfalls from powerplants."
+    },
+    {
+      "word": "weigh",
+      "ipa": "/weɪ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "nặng, có trọng lượng là",
+      "word_family": [
+        "weighing (n.)",
+        "weight (n.)",
+        "weight (v.)",
+        "weighted (adj.)",
+        "unweighted (adj.)",
+        "weighting (n.)",
+        "weighty (adj.)",
+        "weightily (adv.)",
+        "weightiness (n.)",
+        "weightless (adj.)",
+        "weightlessly (adv.)",
+        "weightlessness (n.)",
+        "outweigh (v.)",
+        "overweight (adj.)",
+        "underweight (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The West Indian manatee reaches about 3.5 metres long and weighs on average around 500 kilogrammes."
+    },
+    {
+      "word": "whale",
+      "ipa": "/weɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "cá voi",
+      "word_family": [
+        "whale (v.)",
+        "whaler (n.)",
+        "whaling (n.)"
+      ],
+      "found_in": "passage",
+      "context": "However, the manatee has a broad, rounded tail, whereas the dugong's is fluked, like that of a whale."
+    },
+    {
+      "word": "coral",
+      "ipa": "/ˈkɒr.əl/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "san hô",
+      "word_family": [
+        "coral (adj.)",
+        "coralline (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It moves between fresh water and salt water, taking advantage of coastal mangroves and coral reefs, rivers, lakes and inland lagoons."
+    },
+    {
+      "word": "covering",
+      "ipa": "/ˈkʌv.ər.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "lớp phủ, vật liệu lát (sàn nhà)",
+      "word_family": [
+        "cover (n.)",
+        "cover (v.)",
+        "coverage (n.)",
+        "covered (adj.)",
+        "uncovered (adj.)",
+        "covering (adj.)",
+        "uncover (v.)"
+      ],
+      "found_in": "passage",
+      "context": "They also have some hairs covering their bodies which help them sense vibrations in the water around them."
+    },
+    {
+      "word": "fully",
+      "ipa": "/ˈfʊl.i/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "hoàn toàn, đầy đủ",
+      "word_family": [
+        "full (adj.)",
+        "full (adv.)",
+        "fullness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They do have pelvic bones, however - a leftover from their evolution from a four-legged to a fully aquatic animal."
+    },
+    {
+      "word": "reef",
+      "ipa": "/riːf/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "rạn san hô, đá ngầm",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "It moves between fresh water and salt water, taking advantage of coastal mangroves and coral reefs, rivers, lakes and inland lagoons."
+    },
+    {
+      "word": "restricted",
+      "ipa": "/rɪˈstrɪktɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "giới hạn, hạn chế",
+      "word_family": [
+        "restrict (v.)",
+        "restriction (n.)",
+        "restrictive (adj.)",
+        "restrictively (adv.)",
+        "unrestricted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In winter, the Florida manatee is typically restricted to Florida."
+    },
+    {
+      "word": "worn",
+      "ipa": "/wɔːn/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "bị mòn, sờn cũ",
+      "word_family": [
+        "wear (v.)",
+        "wear (n.)",
+        "wearable (adj.)",
+        "unworn (adj.)",
+        "worn-out (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Due to manatees' abrasive aquatic plant diet, these teeth get worn down and they eventually fall out, so they continually grow new teeth that get pushed forward to replace the ones they lose."
+    },
+    {
+      "word": "grazing",
+      "ipa": "/ˈɡreɪ.zɪŋ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "việc gặm cỏ, ăn cỏ",
+      "word_family": [
+        "graze (v.)",
+        "graze (n.)",
+        "grazer (n.)",
+        "overgraze (v.)",
+        "overgrazing (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Manatees spend about eight hours each day grazing and uprooting plants."
     }
   ],
   "phrasal_verbs": [],
@@ -2350,5 +3142,6 @@
         "Environment & Nature"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Complete the notes below.</p><p>Choose <strong>ONE WORD AND/OR A NUMBER</strong> from the passage for each answer.</p><p>Write your answers in boxes 1-6 on your answer sheet.</p></div><div><div><div><span><span>Manatees</span></span></div><div><div><strong><span><span>Appearance</span></span></strong><ul><li><span><span>look</span><span> </span><span>similar</span><span> </span><span>to</span><span> </span><span>dugongs</span><span>, </span><span>but</span><span> </span><span>with</span><span> </span><span>a</span><span> </span><span>differently</span><span> </span><span>shaped</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li></ul></div><div><strong><span><span>Movement</span></span></strong><ul><li><span><span>have</span><span> </span><span>fewer</span><span> </span><span>neck</span><span> </span><span>bones</span><span> </span><span>than</span><span> </span><span>most</span><span> </span><span>mammals</span></span></li><li><span><span>need</span><span> </span><span>to</span><span> </span><span>use</span><span> </span><span>their</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>to</span><span> </span><span>help</span><span> </span><span>to</span><span> </span><span>turn</span><span> </span><span>their</span><span> </span><span>bodies</span><span> </span><span>around</span><span> </span><span>in</span><span>  </span><span>order</span><span> </span><span>to</span><span> </span><span>look</span><span> </span><span>sideways</span></span></li><li><span><span>sense</span><span> </span><span>vibrations</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>water</span><span> </span><span>by</span><span> </span><span>means</span><span> </span><span>of</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>on</span><span> </span><span>their</span><span> </span><span>skin</span></span></li></ul></div><div><strong><span><span>Feeding</span></span></strong><ul><li><span><span>eat</span><span> </span><span>mainly</span><span> </span><span>aquatic</span><span> </span><span>vegetation</span><span>, </span><span>such</span><span> </span><span>as</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>grasp</span><span> </span><span>and</span><span> </span><span>pull</span><span> </span><span>up</span><span> </span><span>plants</span><span> </span><span>with</span><span> </span><span>their</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></div><div><strong><span><span>Breathing</span></span></strong><ul><li><span><span>come</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>surface</span><span> </span><span>for</span><span> </span><span>air</span><span> </span><span>every</span><span> </span><span>2-4</span><span> </span><span>minutes</span><span> </span><span>when</span><span> </span><span>awake</span><span> </span><span>and</span><span> </span><span>every</span><span> </span><span>15-20</span><span> </span><span>while</span><span> </span><span>sleeping</span></span></li><li><span><span>may</span><span> </span><span>regulate</span><span> </span><span>the</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>of</span><span> </span><span>their</span><span> </span><span>bodies</span><span> </span><span>by</span><span> </span><span>using</span><span> </span><span>muscles</span><span> </span><span>of</span><span> </span><span>diaphragm</span><span> </span><span>to</span><span> </span><span>store</span><span> </span><span>air</span><span> </span><span>internally</span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 7-13</strong></div><div><div><p>Do the following statements agree with the information given in Reading Passage 1?</p><p>In boxes 7-13 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>TRUE</strong></em></td><td><em>if the statement agrees with the information</em></td></tr><tr><td><em><strong>FALSE</strong></em></td><td><em>if the statement contradicts the information</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if there is no information on this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>7</span></span><span><span>West</span><span> </span><span>Indian</span><span> </span><span>manatees</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>found</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>variety</span><span> </span><span>of</span><span> </span><span>different</span><span> </span><span>aquatic</span><span> </span><span>habitats</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>8</span></span><span><span>The</span><span> </span><span>Florida</span><span> </span><span>manatee</span><span> </span><span>lives</span><span> </span><span>in</span><span> </span><span>warmer</span><span> </span><span>waters</span><span> </span><span>than</span><span> </span><span>the</span><span> </span><span>Antillean</span><span> </span><span>manatee</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>9</span></span><span><span>The</span><span> </span><span>African</span><span> </span><span>manatee</span><span>'</span><span>s</span><span> </span><span>range</span><span> </span><span>is</span><span> </span><span>limited</span><span> </span><span>to</span><span> </span><span>coastal</span><span> </span><span>waters</span><span> </span><span>between</span><span> </span><span>the</span><span> </span><span>West</span><span> </span><span>African</span><span> </span><span>countries</span><span> </span><span>of</span><span> </span><span>Mauritania</span><span> </span><span>and</span><span> </span><span>Angola</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>10</span></span><span><span>The</span><span> </span><span>extent</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>loss</span><span> </span><span>of</span><span> </span><span>Amazonian</span><span> </span><span>manatees</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>mid-twentieth</span><span> </span><span>century</span><span> </span><span>was</span><span> </span><span>only</span><span> </span><span>revealed</span><span> </span><span>many</span><span> </span><span>years</span><span> </span><span>later</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>11</span></span><span><span>It</span><span> </span><span>is</span><span> </span><span>predicted</span><span> </span><span>that</span><span> </span><span>West</span><span> </span><span>Indian</span><span> </span><span>manatee</span><span> </span><span>populations</span><span> </span><span>will</span><span> </span><span>fall</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>coming</span><span> </span><span>decades</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>The</span><span> </span><span>risk</span><span> </span><span>to</span><span> </span><span>manatees</span><span> </span><span>from</span><span> </span><span>entanglement</span><span> </span><span>and</span><span> </span><span>plastic</span><span> </span><span>consumption</span><span> </span><span>increased</span><span> </span><span>significantly</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>period</span><span> </span><span>2009-2020</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>There</span><span> </span><span>is</span><span> </span><span>some</span><span> </span><span>legislation</span><span> </span><span>in</span><span> </span><span>place</span><span> </span><span>which</span><span> </span><span>aims</span><span> </span><span>to</span><span> </span><span>reduce</span><span> </span><span>the</span><span> </span><span>likelihood</span><span> </span><span>of</span><span> </span><span>boat</span><span> </span><span>strikes</span><span> </span><span>on</span><span> </span><span>manatees</span><span> </span><span>in</span><span> </span><span>Florida</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div>"
 }

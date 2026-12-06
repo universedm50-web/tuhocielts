@@ -243,7 +243,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -496,7 +496,7 @@
       "word": "focus",
       "ipa": "/ˈfəʊkəs/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Travel, Leisure & Sports"
@@ -701,7 +701,7 @@
       "word": "fixed",
       "ipa": "/fɪkst/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Education & Learning"
@@ -937,7 +937,7 @@
       "word": "refund",
       "ipa": "/ˈriːfʌnd/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -975,7 +975,7 @@
       "word": "schedule",
       "ipa": "/ˈʃedjuːl/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Travel, Leisure & Sports"
@@ -1392,6 +1392,149 @@
       ],
       "found_in": "question",
       "context": "For further information: Read the _____"
+    },
+    {
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "e rằng, rất tiếc (dùng để từ chối hoặc xác nhận một cách lịch sự)",
+      "word_family": [
+        "unafraid (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Right, well, I'm afraid the schedule hasn't been printed out yet, but we have confirmed the dates and planned the optional extra visits.Which you can also book in advance if you want to."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh sure.Well, uh, the first one is Saint Ives.That's on the 13th of February, and we'll have only 16 places available, uh, cause we're going by minibus.And that's a day in town with the optional extra of visiting the Hepworth museum."
+    },
+    {
+      "word": "organized",
+      "ipa": "/ˈɔːɡənaɪzd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career"
+      ],
+      "meaning_vi": "ngăn nắp, có tổ chức, khoa học",
+      "word_family": [
+        "organize (v.)",
+        "organization (n.)",
+        "organizational (adj.)",
+        "organizationally (adv.)",
+        "organizer (n.)",
+        "disorganize (v.)",
+        "disorganization (n.)",
+        "disorganized (adj.)",
+        "unorganized (adj.)",
+        "reorganize (v.)",
+        "reorganization (n.)"
+      ],
+      "found_in": "both",
+      "context": "…tion 1, you'll hear a young student asking the social organizer of his school for information about organized trips.First, you have some time to look at questions 1 to 4.You'll see that there is an example which has been done for you.On this occasion…"
+    },
+    {
+      "word": "planned",
+      "ipa": "/plænd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "được quy hoạch, có kế hoạch",
+      "word_family": [
+        "plan (n.)",
+        "plan (v.)",
+        "planner (n.)",
+        "planning (n.)",
+        "unplanned (adj.)",
+        "replan (v.)"
+      ],
+      "found_in": "passage",
+      "context": "And what visits are planned for this term?"
+    },
+    {
+      "word": "pound",
+      "ipa": "/paʊnd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "pao (đơn vị đo trọng lượng/lực, khoảng 0,454 kg)",
+      "word_family": [
+        "pound (v.)",
+        "pounding (n.)",
+        "pounding (adj.)",
+        "poundage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, again it varies.Between 5 and 15 pounds a head, depending on the distance.Uh huh."
+    },
+    {
+      "word": "tower",
+      "ipa": "/ˈtaʊə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "tòa tháp",
+      "word_family": [
+        "tower (v.)",
+        "towering (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Then there's a London trip on the 16th of February.And we'll be taking a medium sized coach, so there'll be 45 places on that.And let's see the optional extra is the tower of London."
+    },
+    {
+      "word": "medium",
+      "ipa": "/ˈmiː.di.əm/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "phương tiện (số ít của media)",
+      "word_family": [
+        "medium (adj.)",
+        "media (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Then there's a London trip on the 16th of February.And we'll be taking a medium sized coach, so there'll be 45 places on that.And let's see the optional extra is the tower of London."
     }
   ],
   "phrasal_verbs": [
@@ -1407,7 +1550,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1469,7 +1612,7 @@
     },
     {
       "phrase": "work out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Travel, Leisure & Sports"
@@ -1573,5 +1716,668 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam4/cam4-t1-l1.mp3",
+  "audio_duration": 415.23,
+  "audio_sync": [
+    [
+      0,
+      10,
+      129,
+      1.71,
+      10.2
+    ],
+    [
+      0,
+      129,
+      183,
+      11.6,
+      15.24
+    ],
+    [
+      0,
+      183,
+      247,
+      35.28,
+      38.62
+    ],
+    [
+      0,
+      247,
+      325,
+      39.2,
+      44.46
+    ],
+    [
+      1,
+      4,
+      17,
+      47.76,
+      48.28
+    ],
+    [
+      2,
+      6,
+      19,
+      49.06,
+      49.54
+    ],
+    [
+      2,
+      19,
+      38,
+      49.96,
+      50.86
+    ],
+    [
+      3,
+      4,
+      45,
+      50.86,
+      53.76
+    ],
+    [
+      3,
+      46,
+      72,
+      53.76,
+      55.96
+    ],
+    [
+      4,
+      6,
+      84,
+      55.96,
+      61.98
+    ],
+    [
+      5,
+      10,
+      79,
+      65.31,
+      70.69
+    ],
+    [
+      5,
+      79,
+      98,
+      72.41,
+      73.29
+    ],
+    [
+      5,
+      98,
+      199,
+      74.29,
+      79.49
+    ],
+    [
+      5,
+      199,
+      244,
+      80.99,
+      84.19
+    ],
+    [
+      6,
+      4,
+      17,
+      87.14,
+      87.82
+    ],
+    [
+      7,
+      6,
+      19,
+      88.52,
+      89.1
+    ],
+    [
+      7,
+      19,
+      38,
+      89.48,
+      90.4
+    ],
+    [
+      8,
+      4,
+      45,
+      90.64,
+      93.3
+    ],
+    [
+      8,
+      46,
+      72,
+      93.3,
+      95.48
+    ],
+    [
+      9,
+      6,
+      82,
+      95.48,
+      101.5
+    ],
+    [
+      10,
+      4,
+      24,
+      101.72,
+      102.86
+    ],
+    [
+      11,
+      6,
+      74,
+      103.46,
+      107.86
+    ],
+    [
+      11,
+      74,
+      161,
+      108.3,
+      113.18
+    ],
+    [
+      11,
+      161,
+      269,
+      114.04,
+      119.42
+    ],
+    [
+      12,
+      4,
+      7,
+      119.42,
+      119.8
+    ],
+    [
+      12,
+      8,
+      26,
+      119.8,
+      121.32
+    ],
+    [
+      13,
+      6,
+      114,
+      121.84,
+      128.14
+    ],
+    [
+      14,
+      4,
+      26,
+      128.68,
+      129.9
+    ],
+    [
+      15,
+      6,
+      26,
+      129.9,
+      131.5
+    ],
+    [
+      15,
+      26,
+      84,
+      132.08,
+      136.02
+    ],
+    [
+      15,
+      84,
+      91,
+      136.02,
+      136.12
+    ],
+    [
+      15,
+      92,
+      180,
+      136.02,
+      142.64
+    ],
+    [
+      16,
+      4,
+      38,
+      142.94,
+      144.64
+    ],
+    [
+      16,
+      38,
+      70,
+      145.08,
+      147.22
+    ],
+    [
+      17,
+      6,
+      84,
+      147.52,
+      152.48
+    ],
+    [
+      17,
+      84,
+      126,
+      153.08,
+      157.3
+    ],
+    [
+      17,
+      126,
+      175,
+      157.3,
+      159.7
+    ],
+    [
+      18,
+      4,
+      12,
+      159.96,
+      160.38
+    ],
+    [
+      18,
+      12,
+      42,
+      160.94,
+      163.4
+    ],
+    [
+      19,
+      6,
+      45,
+      163.4,
+      165.6
+    ],
+    [
+      19,
+      45,
+      69,
+      166.02,
+      166.9
+    ],
+    [
+      20,
+      4,
+      11,
+      167.1,
+      167.34
+    ],
+    [
+      20,
+      12,
+      34,
+      167.56,
+      168.64
+    ],
+    [
+      21,
+      6,
+      171,
+      169.18,
+      179.34
+    ],
+    [
+      22,
+      4,
+      24,
+      179.5,
+      180.8
+    ],
+    [
+      23,
+      10,
+      104,
+      184.06,
+      189.38
+    ],
+    [
+      23,
+      104,
+      144,
+      209.66,
+      212.9
+    ],
+    [
+      24,
+      4,
+      46,
+      215.65,
+      218.95
+    ],
+    [
+      25,
+      6,
+      142,
+      219.47,
+      228.93
+    ],
+    [
+      25,
+      142,
+      192,
+      229.31,
+      231.75
+    ],
+    [
+      26,
+      4,
+      25,
+      232.63,
+      233.41
+    ],
+    [
+      26,
+      25,
+      137,
+      233.81,
+      240.75
+    ],
+    [
+      27,
+      6,
+      14,
+      240.75,
+      241.41
+    ],
+    [
+      27,
+      14,
+      52,
+      242.68,
+      246.54
+    ],
+    [
+      27,
+      52,
+      158,
+      246.82,
+      253.62
+    ],
+    [
+      27,
+      158,
+      239,
+      254.62,
+      259.7
+    ],
+    [
+      28,
+      4,
+      38,
+      259.98,
+      261.88
+    ],
+    [
+      29,
+      6,
+      9,
+      261.88,
+      262.86
+    ],
+    [
+      29,
+      10,
+      61,
+      262.86,
+      266.72
+    ],
+    [
+      29,
+      61,
+      136,
+      266.72,
+      272.44
+    ],
+    [
+      29,
+      136,
+      192,
+      273.22,
+      277.28
+    ],
+    [
+      30,
+      4,
+      32,
+      277.5,
+      279.42
+    ],
+    [
+      31,
+      6,
+      14,
+      279.42,
+      280.32
+    ],
+    [
+      31,
+      15,
+      63,
+      280.32,
+      283.54
+    ],
+    [
+      32,
+      4,
+      10,
+      283.68,
+      283.96
+    ],
+    [
+      33,
+      6,
+      23,
+      285.06,
+      287.72
+    ],
+    [
+      34,
+      4,
+      7,
+      287.72,
+      288.24
+    ],
+    [
+      35,
+      6,
+      61,
+      289.48,
+      294.72
+    ],
+    [
+      35,
+      61,
+      123,
+      294.72,
+      299.3
+    ],
+    [
+      36,
+      4,
+      7,
+      299.4,
+      299.98
+    ],
+    [
+      37,
+      6,
+      52,
+      301.23,
+      304.67
+    ],
+    [
+      37,
+      52,
+      126,
+      305.07,
+      309.79
+    ],
+    [
+      37,
+      126,
+      172,
+      309.83,
+      312.63
+    ],
+    [
+      38,
+      4,
+      13,
+      312.99,
+      313.31
+    ],
+    [
+      39,
+      6,
+      60,
+      314.17,
+      318.19
+    ],
+    [
+      40,
+      4,
+      35,
+      318.61,
+      321.19
+    ],
+    [
+      41,
+      6,
+      24,
+      321.19,
+      322.31
+    ],
+    [
+      41,
+      24,
+      60,
+      322.83,
+      325.05
+    ],
+    [
+      42,
+      4,
+      35,
+      325.39,
+      327.15
+    ],
+    [
+      43,
+      6,
+      54,
+      327.61,
+      330.45
+    ],
+    [
+      44,
+      4,
+      29,
+      330.85,
+      332.77
+    ],
+    [
+      44,
+      30,
+      50,
+      332.77,
+      333.81
+    ],
+    [
+      45,
+      6,
+      18,
+      334.45,
+      334.99
+    ],
+    [
+      45,
+      18,
+      124,
+      334.99,
+      341.05
+    ],
+    [
+      46,
+      4,
+      7,
+      341.29,
+      341.73
+    ],
+    [
+      47,
+      6,
+      39,
+      342.17,
+      344.11
+    ],
+    [
+      47,
+      39,
+      63,
+      344.79,
+      346.45
+    ],
+    [
+      47,
+      63,
+      77,
+      346.97,
+      348.68
+    ],
+    [
+      48,
+      4,
+      29,
+      348.68,
+      351.63
+    ],
+    [
+      48,
+      29,
+      67,
+      352.15,
+      353.69
+    ],
+    [
+      49,
+      6,
+      26,
+      353.91,
+      354.69
+    ],
+    [
+      49,
+      26,
+      53,
+      355.07,
+      356.37
+    ],
+    [
+      50,
+      10,
+      39,
+      359.64,
+      361.3
+    ],
+    [
+      50,
+      39,
+      88,
+      362.14,
+      365.1
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-4</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>NOTES</span><span> </span><span>ON</span><span> </span><span>SOCIAL</span><span> </span><span>PROGRAMME</span></span></div><div><div><span><em> (Example) </em><span><span>Number</span><span> </span><span>of</span><span> </span><span>trips</span><span> </span><span>per</span><span> </span><span>month</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"5\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Visit</span><span> </span><span>places</span><span> </span><span>which</span><span> </span><span>have</span><span>:</span></span></strong><ul><li><span><span>Historical</span><span> </span><span>interest</span></span></li><li><span><span>good</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><span><span>Cost</span><span>: </span><span>between</span><span> £</span><span>5</span><span>.</span><span>00</span><span> </span><span>and</span><span> £</span><span>15</span><span>.</span><span>00</span><span> </span><span>per</span><span> </span><span>person</span></span></div><div><span><span>Note</span><span>: </span><span>special</span><span> </span><span>trips</span><span> </span><span>organized</span><span> </span><span>for</span><span> </span><span>groups</span><span> </span><span>of</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>people</span></span></div><div><strong><span><span>Time</span><span>:</span></span></strong><ul><li><span><span>departure</span><span> - </span><span>8</span><span>.</span><span>30</span><span> </span><span>a</span><span>.</span><span>m</span><span>.</span></span></li><li><span><span>return</span><span> - </span><span>6</span><span>.</span><span>00</span><span> </span><span>p</span><span>.</span><span>m</span><span>.</span></span></li></ul></div><div><span><span>To</span><span> </span><span>reserve</span><span> </span><span>a</span><span> </span><span>seat</span><span>: </span><span>sign</span><span> </span><span>name</span><span> </span><span>on</span><span> </span><span>the</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>3</span><span> </span><span>days</span><span> </span><span>in</span><span> </span><span>advance</span></span></div></div></div></div></div></div><div><div><strong>Questions 5-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>WEEKEND</span><span> </span><span>TRIPS</span></span></div></caption><tbody><tr><th><span><span>Place</span></span></th><th><span><span>Date</span></span></th><th><span><span>Number</span><span> </span><span>of</span><span> </span><span>seats</span></span></th><th><span><span>Optional</span><span> </span><span>extra</span></span></th></tr><tr><td><span><span>St</span><span> </span><span>Ives</span></span></td><td><span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td><td><span><span>16</span></span></td><td><span><span>Hepworth</span><span> </span><span>Museum</span></span></td></tr><tr><td><span><span>London</span></span></td><td><span><span>16th</span><span> </span><span>February</span></span></td><td><span><span>45</span></span></td><td><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td></tr><tr><td><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></td><td><span><span>3rd</span><span> </span><span>March</span></span></td><td><span><span>18</span></span></td><td><span><span>S</span><span>.</span><span>S</span><span>. </span><span>Great</span><span> </span><span>Britain</span></span></td></tr><tr><td><span><span>Salisbury</span></span></td><td><span><span>18th</span><span> </span><span>March</span></span></td><td><span><span>50</span></span></td><td><span><span>Stonehenge</span></span></td></tr><tr><td><span><span>Bath</span></span></td><td><span><span>23rd</span><span> </span><span>March</span></span></td><td><span><span>16</span></span></td><td><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></td></tr><tr><td colspan=\"4\"><strong><span><span>For</span><span> </span><span>further</span><span> </span><span>information</span><span>:</span></span></strong><ul><li><span><span>Read</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>or</span><span> </span><span>see</span><span> </span><span>Social</span><span> </span><span>Assistant</span><span>: </span><span>Jane</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></td></tr></tbody></table></div></div></div>"
 }

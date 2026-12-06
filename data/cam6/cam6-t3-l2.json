@@ -158,7 +158,7 @@
       "word": "hesitation",
       "ipa": "/ˌhezɪˈteɪʃn/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics",
         "Business & Economy"
@@ -302,7 +302,7 @@
       "word": "devastate",
       "ipa": "/ˈdevəsteɪt/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics",
         "Health & Medicine"
@@ -468,7 +468,7 @@
       "word": "escape",
       "ipa": "/ɪˈskeɪp/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Society & Demographics"
@@ -670,7 +670,7 @@
       "word": "clay",
       "ipa": "/kleɪ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Urbanization & Architecture"
@@ -706,7 +706,7 @@
       "word": "structure",
       "ipa": "/ˈstrʌktʃə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1033,7 +1033,7 @@
       "word": "magnificent",
       "ipa": "/mæɡˈnɪfɪsnt/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Culture, Art & Language"
@@ -1389,7 +1389,7 @@
       "word": "energetic",
       "ipa": "/ˌenəˈdʒetɪk/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Travel, Leisure & Sports"
@@ -1662,7 +1662,7 @@
       "word": "view",
       "ipa": "/vjuː/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language",
         "Society & Demographics"
@@ -1815,6 +1815,416 @@
       ],
       "found_in": "question",
       "context": "You can go over the ______ and then into a wooded area."
+    },
+    {
+      "word": "clearly",
+      "ipa": "/ˈklɪəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "rõ ràng",
+      "word_family": [
+        "clear (adj.)",
+        "clear (v.)",
+        "clear (adv.)",
+        "clearness (n.)",
+        "clearance (n.)",
+        "clearing (n.)",
+        "clarify (v.)",
+        "clarification (n.)",
+        "clarity (n.)",
+        "unclear (adj.)",
+        "unclearly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "But it is all clearly signposted."
+    },
+    {
+      "word": "climb",
+      "ipa": "/klaɪm/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tăng lên, leo thang",
+      "word_family": [
+        "climb (n.)",
+        "climber (n.)",
+        "climbing (n.)",
+        "climbable (adj.)",
+        "unclimbable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "And finally, for those of you who would like to see stunning views of the surrounding countryside, and who are a little bit more energetic, when you return from the mill, take the first turning on your left, and climb up to the viewpoint."
+    },
+    {
+      "word": "continue",
+      "ipa": "/kənˈtɪnjuː/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tiếp tục",
+      "word_family": [
+        "continual (adj.)",
+        "continually (adv.)",
+        "continued (adj.)",
+        "continuing (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuous (adj.)",
+        "continuously (adv.)",
+        "continuum (n.)",
+        "discontinue (v.)",
+        "discontinuation (n.)",
+        "discontinuity (n.)",
+        "discontinuous (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Spend a minute or two watching the water pass by underneath, as you cross the footbridge, and then continue along the river walk through the woodland."
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lĩnh vực, ngành",
+      "word_family": [
+        "field (v.)",
+        "fielder (n.)",
+        "fieldwork (n.)",
+        "fieldworker (n.)",
+        "infield (n.)",
+        "outfield (n.)",
+        "outfielder (n.)",
+        "midfield (n.)",
+        "midfielder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You cross the field, which spreads along the banks of the river."
+    },
+    {
+      "word": "further",
+      "ipa": "/ˈfɜː.ðər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm nữa, sâu hơn",
+      "word_family": [
+        "further (adv.)",
+        "further (v.)",
+        "furtherance (n.)",
+        "furthermore (adv.)",
+        "furthest (adj.)",
+        "furthest (adv.)",
+        "far (adj.)",
+        "far (adv.)",
+        "farther (adj.)",
+        "farther (adv.)",
+        "farthest (adj.)",
+        "farthest (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "As you go further down the path, there's the kitchen garden on the right, and as you go round the first sharp corner, you will find to your left an area where different types of pear tree have been planted."
+    },
+    {
+      "word": "lovely",
+      "ipa": "/ˈlʌv.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dễ thương, tốt bụng, đáng mến",
+      "word_family": [
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Welcome everybody to the lovely house and gardens of Rosewood, once the home of the famous writer Sebastian George."
+    },
+    {
+      "word": "path",
+      "ipa": "/pɑːθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "lối đi, đường mòn",
+      "word_family": [
+        "pathless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Follow the path marked with the arrow, and the first area you come to is the Orchard on your left."
+    },
+    {
+      "word": "pound",
+      "ipa": "/paʊnd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "pao (đơn vị đo trọng lượng/lực, khoảng 0,454 kg)",
+      "word_family": [
+        "pound (v.)",
+        "pounding (n.)",
+        "pounding (adj.)",
+        "poundage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "For 9,300 pounds, even though the house had no bathroom, no running water upstairs, and no electricity."
+    },
+    {
+      "word": "roof",
+      "ipa": "/ruːf/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "mái nhà, mái vòm",
+      "word_family": [
+        "roof (v.)",
+        "roofing (n.)",
+        "roofer (n.)",
+        "rooftop (n.)",
+        "rooftop (adj.)",
+        "roofed (adj.)",
+        "roofless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The tiles on the roofs and the bricks of the chimney stack were baked from local clay, and the wooden structures inside came from oak trees which grow around here."
+    },
+    {
+      "word": "successful",
+      "ipa": "/səkˈses.fəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thành công",
+      "word_family": [
+        "succeed (v.)",
+        "success (n.)",
+        "successfully (adv.)",
+        "unsuccessful (adj.)",
+        "unsuccessfully (adv.)"
+      ],
+      "found_in": "both",
+      "context": "But his personal life wasn't as successful."
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "đề nghị, gợi ý",
+      "word_family": [
+        "suggestion (n.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I suggest you spend a good hour wandering around this lovely building."
+    },
+    {
+      "word": "upstairs",
+      "ipa": "/ˌʌpˈsteəz/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "ở tầng trên",
+      "word_family": [
+        "upstairs (adv.)",
+        "upstairs (n.)",
+        "downstairs (adj.)",
+        "downstairs (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "For 9,300 pounds, even though the house had no bathroom, no running water upstairs, and no electricity."
+    },
+    {
+      "word": "visitor",
+      "ipa": "/ˈvɪzɪtə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du khách, khách tham quan",
+      "word_family": [
+        "visit (v.)",
+        "visit (n.)",
+        "visiting (adj.)",
+        "visitation (n.)",
+        "revisit (v.)",
+        "unvisited (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 2, you will hear a guide giving visitors to a country house information about the house and gardens."
+    },
+    {
+      "word": "grounds",
+      "ipa": "/ɡraʊndz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "khuôn viên (của tòa nhà, khách sạn)",
+      "word_family": [
+        "ground (n.)",
+        "ground (v.)",
+        "grounded (adj.)",
+        "ungrounded (adj.)",
+        "grounding (n.)",
+        "groundless (adj.)",
+        "groundlessly (adv.)",
+        "groundlessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The house and its grounds became the family haven, and their escape to privacy and quiet."
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "both",
+      "context": "Now, please look at the map I've given you of the house and gardens."
+    },
+    {
+      "word": "marked",
+      "ipa": "/mɑːkt/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Business & Economy",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "rõ rệt, đáng kể",
+      "word_family": [
+        "mark (n.)",
+        "mark (v.)",
+        "unmarked (adj.)",
+        "markedly (adv.)",
+        "marker (n.)",
+        "marking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Follow the path marked with the arrow, and the first area you come to is the Orchard on your left."
+    },
+    {
+      "word": "marry",
+      "ipa": "/ˈmær.i/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "kết hợp hài hòa, khớp với nhau",
+      "word_family": [
+        "marriage (n.)",
+        "married (adj.)",
+        "unmarried (adj.)",
+        "marriageable (adj.)",
+        "remarry (v.)",
+        "remarriage (n.)",
+        "intermarry (v.)",
+        "intermarriage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When he came here, he'd been married for 10 years."
     }
   ],
   "phrasal_verbs": [
@@ -2087,5 +2497,339 @@
         "Environment & Nature"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam6/cam6-t3-l2.mp3",
+  "audio_duration": 396.12,
+  "audio_sync": [
+    [
+      0,
+      11,
+      119,
+      0.14,
+      8.29
+    ],
+    [
+      0,
+      120,
+      176,
+      9.82,
+      14.08
+    ],
+    [
+      0,
+      177,
+      228,
+      39.53,
+      43.77
+    ],
+    [
+      1,
+      9,
+      124,
+      47.66,
+      55.16
+    ],
+    [
+      1,
+      125,
+      202,
+      56.12,
+      61.34
+    ],
+    [
+      1,
+      203,
+      309,
+      61.92,
+      68.08
+    ],
+    [
+      1,
+      310,
+      397,
+      68.58,
+      73.04
+    ],
+    [
+      1,
+      398,
+      501,
+      73.04,
+      82.12
+    ],
+    [
+      1,
+      502,
+      552,
+      83.97,
+      86.63
+    ],
+    [
+      1,
+      553,
+      644,
+      87.33,
+      92.09
+    ],
+    [
+      1,
+      645,
+      683,
+      92.89,
+      94.75
+    ],
+    [
+      1,
+      684,
+      727,
+      94.75,
+      98.19
+    ],
+    [
+      1,
+      728,
+      866,
+      98.79,
+      107.91
+    ],
+    [
+      1,
+      867,
+      925,
+      109.44,
+      112.8
+    ],
+    [
+      1,
+      926,
+      1074,
+      113.8,
+      122.26
+    ],
+    [
+      1,
+      1075,
+      1164,
+      123.72,
+      129.74
+    ],
+    [
+      1,
+      1165,
+      1235,
+      130.44,
+      134.96
+    ],
+    [
+      1,
+      1236,
+      1399,
+      135.7,
+      146.02
+    ],
+    [
+      2,
+      11,
+      98,
+      149.77,
+      155.85
+    ],
+    [
+      2,
+      99,
+      140,
+      186.4,
+      190.26
+    ],
+    [
+      3,
+      9,
+      77,
+      193.8,
+      197.94
+    ],
+    [
+      3,
+      78,
+      116,
+      199.14,
+      201.74
+    ],
+    [
+      3,
+      117,
+      215,
+      202.92,
+      209.54
+    ],
+    [
+      3,
+      216,
+      422,
+      210.76,
+      223.3
+    ],
+    [
+      3,
+      423,
+      515,
+      223.3,
+      230.56
+    ],
+    [
+      3,
+      516,
+      594,
+      232.62,
+      237.44
+    ],
+    [
+      3,
+      595,
+      731,
+      238.46,
+      250.29
+    ],
+    [
+      3,
+      732,
+      813,
+      250.29,
+      253.31
+    ],
+    [
+      3,
+      814,
+      884,
+      254.33,
+      258.03
+    ],
+    [
+      3,
+      885,
+      936,
+      258.63,
+      261.83
+    ],
+    [
+      3,
+      937,
+      1216,
+      262.94,
+      280.28
+    ],
+    [
+      3,
+      1217,
+      1294,
+      281.45,
+      286.57
+    ],
+    [
+      3,
+      1295,
+      1380,
+      287.35,
+      292.65
+    ],
+    [
+      3,
+      1381,
+      1453,
+      294.77,
+      299.17
+    ],
+    [
+      3,
+      1454,
+      1498,
+      299.89,
+      302.41
+    ],
+    [
+      3,
+      1499,
+      1521,
+      303.39,
+      304.69
+    ],
+    [
+      3,
+      1522,
+      1555,
+      304.69,
+      307.29
+    ],
+    [
+      3,
+      1556,
+      1620,
+      307.91,
+      311.39
+    ],
+    [
+      3,
+      1621,
+      1664,
+      312.18,
+      314.96
+    ],
+    [
+      3,
+      1665,
+      1815,
+      315.8,
+      323.94
+    ],
+    [
+      3,
+      1816,
+      1887,
+      325.12,
+      329.26
+    ],
+    [
+      3,
+      1888,
+      2034,
+      330.02,
+      338.78
+    ],
+    [
+      3,
+      2035,
+      2273,
+      339.97,
+      353.63
+    ],
+    [
+      3,
+      2274,
+      2294,
+      353.63,
+      355.39
+    ],
+    [
+      3,
+      2295,
+      2312,
+      356.22,
+      357.04
+    ],
+    [
+      4,
+      11,
+      40,
+      360.9,
+      362.54
+    ],
+    [
+      4,
+      41,
+      90,
+      363.26,
+      366.08
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-13</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>THE</span><span> </span><span>HISTORY</span><span> </span><span>OF</span><span> </span><span>ROSEWOOD</span><span> </span><span>HOUSE</span></span></div><div><div><div><span><span>11</span></span><span><span>When</span><span> </span><span>the</span><span> </span><span>writer</span><span> </span><span>Sebastian</span><span> </span><span>George</span><span> </span><span>first</span><span> </span><span>saw</span><span> </span><span>Rosewood</span><span> </span><span>House</span><span>, </span><span>he</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>thought</span><span> </span><span>he</span><span> </span><span>might</span><span> </span><span>rent</span><span> </span><span>it</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>felt</span><span> </span><span>it</span><span> </span><span>was</span><span> </span><span>too</span><span> </span><span>expensive</span><span> </span><span>for</span><span> </span><span>him</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>was</span><span> </span><span>unsure</span><span> </span><span>whether</span><span> </span><span>to</span><span> </span><span>buy</span><span> </span><span>it</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>Before</span><span> </span><span>buying</span><span> </span><span>the</span><span> </span><span>house</span><span>, </span><span>George</span><span> </span><span>had</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>experienced</span><span> </span><span>severe</span><span> </span><span>family</span><span> </span><span>problems</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>struggled</span><span> </span><span>to</span><span> </span><span>become</span><span> </span><span>a</span><span> </span><span>successful</span><span> </span><span>author</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>suffered</span><span> </span><span>a</span><span> </span><span>serious</span><span> </span><span>illness</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>According</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>speaker</span><span>, </span><span>George</span><span> </span><span>viewed</span><span> </span><span>Rosewood</span><span> </span><span>House</span><span> </span><span>as</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>a</span><span> </span><span>rich</span><span> </span><span>source</span><span> </span><span>of</span><span> </span><span>material</span><span> </span><span>for</span><span> </span><span>his</span><span> </span><span>books</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>a</span><span> </span><span>way</span><span> </span><span>to</span><span> </span><span>escape</span><span> </span><span>from</span><span> </span><span>his</span><span> </span><span>work</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>a</span><span> </span><span>typical</span><span> </span><span>building</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>region</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 14-17</strong></div><div><div><p>Label the map below.</p><p>Choose the correct letter, <strong>A-J</strong>, next to Questions 14-17.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam6-t3-l2-qimg-1.jpg\"></div><div><div><span><span>14</span></span><span><span>Pear</span><span> </span><span>Alley</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><span>15</span></span><span><span>Mulberry</span><span> </span><span>Garden</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>Shop</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Tea</span><span> </span><span>Room</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 18-20</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><span><span>RIVER</span><span> </span><span>WALK</span></span></div><div><div><span><span>18</span></span><span><span>You</span><span> </span><span>can</span><span> </span><span>walk</span><span> </span><span>through</span><span> </span><span>the</span><span><input placeholder=\"18\" type=\"text\" value=\"\" data-q=\"Q18\"></span><span>that</span><span> </span><span>goes</span><span> </span><span>along</span><span> </span><span>the</span><span> </span><span>river</span><span> </span><span>bank</span><span>.</span></span></div><div><span><span>19</span></span><span><span>You</span><span> </span><span>can</span><span> </span><span>go</span><span> </span><span>over</span><span> </span><span>the</span><span><input placeholder=\"19\" type=\"text\" value=\"\" data-q=\"Q19\"></span><span>and</span><span> </span><span>then</span><span> </span><span>into</span><span> </span><span>a</span><span> </span><span>wooded</span><span> </span><span>area</span><span>.</span></span></div><div><span><span>20</span></span><span><span>On</span><span> </span><span>your</span><span> </span><span>way</span><span> </span><span>back</span><span>, </span><span>you</span><span> </span><span>could</span><span> </span><span>also</span><span> </span><span>go</span><span> </span><span>up</span><span> </span><span>to</span><span> </span><span>the</span><span><input placeholder=\"20\" type=\"text\" value=\"\" data-q=\"Q20\"></span><span>.</span></span></div></div></div></div></div>"
 }

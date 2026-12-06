@@ -505,7 +505,7 @@
       "word": "frequent",
       "ipa": "/ˈfriː.kwənt/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -592,7 +592,7 @@
       "word": "candidate",
       "ipa": "/ˈkæn.dɪ.dət/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Society & Demographics"
@@ -692,7 +692,7 @@
       "word": "harsh",
       "ipa": "/hɑːʃ/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "C1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1266,7 +1266,7 @@
       "word": "employment",
       "ipa": "/ɪmˈplɔɪ.mənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1561,7 +1561,7 @@
       "word": "strategy",
       "ipa": "/ˈstræt.ə.dʒi/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Work & Career"
@@ -1617,7 +1617,7 @@
       "word": "trait",
       "ipa": "/treɪt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Society & Demographics"
@@ -2213,7 +2213,7 @@
       "word": "comparison",
       "ipa": "/kəmˈpær.ɪ.sən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Work & Career"
@@ -2288,7 +2288,7 @@
       "word": "recommendation",
       "ipa": "/ˌrek.ə.menˈdeɪ.ʃən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Work & Career"
@@ -2307,7 +2307,7 @@
       "word": "manageable",
       "ipa": "/ˈmæn.ɪ.dʒə.bəl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -2391,7 +2391,7 @@
       "word": "prioritise",
       "ipa": "/praɪˈɒr.ɪ.taɪz/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "C1",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -2427,12 +2427,1455 @@
       ],
       "found_in": "question",
       "context": "avoiding things that stop us concentrating on our tasks"
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Procrastination is the habit of delaying a necessary task, usually by focusing on less urgent, more enjoyable, and easier activities instead."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "both",
+      "context": "This matters because, as my research shows, procrastination doesn't just waste time, but is actually linked to other problems, too."
+    },
+    {
+      "word": "affect",
+      "ipa": "/əˈfekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Health & Medicine",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "ảnh hưởng đến, tác động đến",
+      "word_family": [
+        "affect (n.)",
+        "affected (adj.)",
+        "unaffected (adj.)",
+        "affectedly (adv.)",
+        "affecting (adj.)",
+        "affectingly (adv.)",
+        "affection (n.)",
+        "affectionate (adj.)",
+        "affectionately (adv.)",
+        "affective (adj.)",
+        "affectively (adv.)",
+        "disaffected (adj.)",
+        "disaffection (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But putting off reading textbooks and writing essays may affect other areas of students' lives."
+    },
+    {
+      "word": "average",
+      "ipa": "/ˈævərɪdʒ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Business & Economy",
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Science & Space",
+        "History & Archaeology",
+        "Education & Learning",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trung bình, bình thường",
+      "word_family": [
+        "average (n.)",
+        "average (v.)",
+        "averagely (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Other research shows that employees on average spend almost a quarter of their workday procrastinating, and again this is linked with negative outcomes."
+    },
+    {
+      "word": "avoid",
+      "ipa": "/əˈvɔɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Transport & Infrastructure",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tránh, né tránh",
+      "word_family": [
+        "avoidance (n.)",
+        "avoidable (adj.)",
+        "unavoidable (adj.)",
+        "unavoidably (adv.)",
+        "avoidably (adv.)",
+        "avoidability (n.)"
+      ],
+      "found_in": "both",
+      "context": "We might be composing a message to a friend who we have to let down, or putting together an important report for college or work; we're doing our best to avoid doing the job at hand, but deep down we know that we should just be getting on with it."
+    },
+    {
+      "word": "behaviour",
+      "ipa": "/bɪˈheɪ.vjər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Science & Space",
+        "Business & Economy"
+      ],
+      "meaning_vi": "hành vi, cách cư xử",
+      "word_family": [
+        "behave (v.)",
+        "behavior (n.)",
+        "behavioral (adj.)",
+        "behaviorally (adv.)",
+        "behaviorism (n.)",
+        "behaviorist (n.)",
+        "behaviorist (adj.)",
+        "behavioural (adj.)",
+        "behaviourally (adv.)",
+        "behaviourism (n.)",
+        "behaviourist (n.)",
+        "behaviourist (adj.)",
+        "misbehave (v.)",
+        "misbehavior (n.)",
+        "misbehaviour (n.)",
+        "well-behaved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But the behaviour that procrastination was most closely linked with was using fraudulent excuses to get deadline extensions."
+    },
+    {
+      "word": "belief",
+      "ipa": "/bɪˈliːf/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Science & Space",
+        "Health & Medicine",
+        "Education & Learning"
+      ],
+      "meaning_vi": "niềm tin",
+      "word_family": [
+        "believe (v.)",
+        "believer (n.)",
+        "believable (adj.)",
+        "believably (adv.)",
+        "believability (n.)",
+        "unbelievable (adj.)",
+        "unbelievably (adv.)",
+        "unbelievability (n.)",
+        "disbelieve (v.)",
+        "disbelief (n.)",
+        "disbeliever (n.)",
+        "disbelieving (adj.)",
+        "disbelievingly (adv.)",
+        "unbeliever (n.)",
+        "unbelieving (adj.)",
+        "unbelievingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Contrary to popular belief, procrastination is not due to laziness or poor time management."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Scientific studies suggest procrastination is, in fact, caused by poor mood management."
+    },
+    {
+      "word": "closely",
+      "ipa": "/ˈkləʊsli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "chặt chẽ, sát sao",
+      "word_family": [
+        "close (adj.)",
+        "close (adv.)",
+        "closeness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But the behaviour that procrastination was most closely linked with was using fraudulent excuses to get deadline extensions."
+    },
+    {
+      "word": "compare",
+      "ipa": "/kəmˈpeər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "so sánh",
+      "word_family": [
+        "comparison (n.)",
+        "comparable (adj.)",
+        "comparably (adv.)",
+        "comparability (n.)",
+        "incomparable (adj.)",
+        "incomparably (adv.)",
+        "comparative (adj.)",
+        "comparative (n.)",
+        "comparatively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation are actually different in people who chronically procrastinate compared to those who don't procrastinate frequently."
+    },
+    {
+      "word": "complete",
+      "ipa": "/kəmˈpliːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hoàn thành, điền đầy đủ",
+      "word_family": [
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
+      "found_in": "both",
+      "context": "This makes sense if we consider that people are more likely to put off starting or completing tasks that they are really not keen to do."
+    },
+    {
+      "word": "consider",
+      "ipa": "/kənˈsɪd.ər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "xem xét, cân nhắc, cho rằng",
+      "word_family": [
+        "considerable (adj.)",
+        "considerably (adv.)",
+        "inconsiderable (adj.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "consideration (n.)",
+        "considering (prep.)",
+        "considering (conj.)",
+        "considered (adj.)",
+        "unconsidered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
+      ],
+      "found_in": "passage",
+      "context": "This makes sense if we consider that people are more likely to put off starting or completing tasks that they are really not keen to do."
+    },
+    {
+      "word": "diet",
+      "ipa": "/ˈdaɪət/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Education & Learning"
+      ],
+      "meaning_vi": "chế độ ăn uống",
+      "word_family": [
+        "diet (v.)",
+        "dietary (adj.)",
+        "dieter (n.)",
+        "dietician (n.)",
+        "dietitian (n.)",
+        "dietetics (n.)",
+        "dietetic (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They are less likely to practise healthy behaviours, such as eating a healthy diet and regularly exercising, and use destructive coping strategies to manage their stress."
+    },
+    {
+      "word": "due",
+      "ipa": "/djuː/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "đến hạn, phải nộp",
+      "word_family": [
+        "due (n.)",
+        "due (adv.)",
+        "duly (adv.)",
+        "overdue (adj.)",
+        "undue (adj.)",
+        "unduly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Contrary to popular belief, procrastination is not due to laziness or poor time management."
+    },
+    {
+      "word": "edge",
+      "ipa": "/edʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "mép, cạnh, rìa",
+      "word_family": [
+        "edge (v.)",
+        "edgy (adj.)",
+        "edgily (adv.)",
+        "edginess (n.)",
+        "edging (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Doing this can take the edge off the negative feelings we have about ourselves when we procrastinate."
+    },
+    {
+      "word": "emotion",
+      "ipa": "/ɪˈməʊ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Media & Communication",
+        "Health & Medicine",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "cảm xúc",
+      "word_family": [
+        "emotional (adj.)",
+        "emotionally (adv.)",
+        "unemotional (adj.)",
+        "unemotionally (adv.)",
+        "emotionless (adj.)",
+        "emotive (adj.)",
+        "emotively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation are actually different in people who chronically procrastinate compared to those who don't procrastinate frequently."
+    },
+    {
+      "word": "enjoyable",
+      "ipa": "/ɪnˈdʒɔɪəbl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thú vị, đầy niềm vui",
+      "word_family": [
+        "enjoy (v.)",
+        "enjoyment (n.)",
+        "enjoyably (adv.)",
+        "unenjoyable (adj.)",
+        "unenjoyably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Procrastination is the habit of delaying a necessary task, usually by focusing on less urgent, more enjoyable, and easier activities instead."
+    },
+    {
+      "word": "environment",
+      "ipa": "/ɪnˈvaɪ.rən.mənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "môi trường",
+      "word_family": [
+        "environmental (adj.)",
+        "environmentally (adv.)",
+        "environmentalism (n.)",
+        "environmentalist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "An important first step is to manage our environment and how we view the task."
+    },
+    {
+      "word": "essay",
+      "ipa": "/ˈeseɪ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "bài tiểu luận",
+      "word_family": [
+        "essay (v.)",
+        "essayist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But putting off reading textbooks and writing essays may affect other areas of students' lives."
+    },
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪə.ri.əns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "kinh nghiệm, trải nghiệm",
+      "word_family": [
+        "experience (v.)",
+        "experienced (adj.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The 'mood repair' we experience is temporary."
+    },
+    {
+      "word": "flu",
+      "ipa": "/fluː/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "bệnh cúm",
+      "word_family": [
+        "influenza (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Across numerous studies, I've found people who regularly procrastinate report a greater number of health issues, such as headaches, flu and colds, and digestive issues."
+    },
+    {
+      "word": "focus",
+      "ipa": "/ˈfəʊ.kəs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "History & Archaeology",
+        "Media & Communication",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "tập trung vào",
+      "word_family": [
+        "focus (n.)",
+        "focal (adj.)",
+        "focused (adj.)",
+        "unfocused (adj.)",
+        "refocus (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Procrastination is the habit of delaying a necessary task, usually by focusing on less urgent, more enjoyable, and easier activities instead."
+    },
+    {
+      "word": "frequently",
+      "ipa": "/ˈfriː.kwənt.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Society & Demographics",
+        "Media & Communication",
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "một cách thường xuyên",
+      "word_family": [
+        "frequent (adj.)",
+        "frequent (v.)",
+        "frequency (n.)",
+        "infrequent (adj.)",
+        "infrequently (adv.)",
+        "infrequency (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation are actually different in people who chronically procrastinate compared to those who don't procrastinate frequently."
+    },
+    {
+      "word": "habit",
+      "ipa": "/ˈhæb.ɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Business & Economy",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Education & Learning"
+      ],
+      "meaning_vi": "thói quen",
+      "word_family": [
+        "habitual (adj.)",
+        "habitually (adv.)",
+        "habitualness (n.)",
+        "habituate (v.)",
+        "habituation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "A psychologist explains why we put off important tasks and how we can break this habit"
+    },
+    {
+      "word": "headache",
+      "ipa": "/ˈhed.eɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "chứng đau đầu",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Across numerous studies, I've found people who regularly procrastinate report a greater number of health issues, such as headaches, flu and colds, and digestive issues."
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tăng, làm tăng lên",
+      "word_family": [
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Afterwards, people tend to be left with a sense of guilt that not only increases their negative mood, but also reinforces their tendency to procrastinate."
+    },
+    {
+      "word": "issue",
+      "ipa": "/ˈɪʃ.uː/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Environment & Nature",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Law, Crime & Governance",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "vấn đề",
+      "word_family": [
+        "issue (v.)",
+        "issuance (n.)",
+        "issuer (n.)",
+        "reissue (v.)",
+        "reissue (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Across numerous studies, I've found people who regularly procrastinate report a greater number of health issues, such as headaches, flu and colds, and digestive issues."
+    },
+    {
+      "word": "likely",
+      "ipa": "/ˈlaɪk.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "có khả năng xảy ra",
+      "word_family": [
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)"
+      ],
+      "found_in": "both",
+      "context": "This makes sense if we consider that people are more likely to put off starting or completing tasks that they are really not keen to do."
+    },
+    {
+      "word": "link",
+      "ipa": "/lɪŋk/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Technology & Innovation",
+        "Science & Space",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Media & Communication",
+        "History & Archaeology",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "liên kết, gắn liền",
+      "word_family": [
+        "link (n.)",
+        "linkage (n.)",
+        "linked (adj.)",
+        "unlinked (adj.)",
+        "unlink (v.)",
+        "interlink (v.)",
+        "interlinked (adj.)"
+      ],
+      "found_in": "both",
+      "context": "This matters because, as my research shows, procrastination doesn't just waste time, but is actually linked to other problems, too."
+    },
+    {
+      "word": "manage",
+      "ipa": "/ˈmænɪdʒ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Law, Crime & Governance",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "xoay xở thành công, làm được việc khó",
+      "word_family": [
+        "manageable (adj.)",
+        "unmanageable (adj.)",
+        "manageably (adv.)",
+        "unmanageably (adv.)",
+        "manageability (n.)",
+        "management (n.)",
+        "manager (n.)",
+        "managerial (adj.)",
+        "managing (adj.)",
+        "mismanage (v.)",
+        "mismanagement (n.)"
+      ],
+      "found_in": "both",
+      "context": "In the long run, however, procrastination isn't an effective way of managing emotions."
+    },
+    {
+      "word": "management",
+      "ipa": "/ˈmænɪdʒmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "ban quản lý, sự quản lý",
+      "word_family": [
+        "manage (v.)",
+        "manageable (adj.)",
+        "unmanageable (adj.)",
+        "manageably (adv.)",
+        "unmanageably (adv.)",
+        "manageability (n.)",
+        "manager (n.)",
+        "managerial (adj.)",
+        "managing (adj.)",
+        "mismanage (v.)",
+        "mismanagement (n.)"
+      ],
+      "found_in": "both",
+      "context": "Contrary to popular belief, procrastination is not due to laziness or poor time management."
+    },
+    {
+      "word": "necessary",
+      "ipa": "/ˈnesəsəri/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Work & Career",
+        "Law, Crime & Governance",
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cần thiết, bắt buộc",
+      "word_family": [
+        "necessarily (adv.)",
+        "necessitate (v.)",
+        "necessity (n.)",
+        "unnecessary (adj.)",
+        "unnecessarily (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Procrastination is the habit of delaying a necessary task, usually by focusing on less urgent, more enjoyable, and easier activities instead."
+    },
+    {
+      "word": "negative",
+      "ipa": "/ˈneɡ.ə.tɪv/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature",
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "tiêu cực",
+      "word_family": [
+        "negative (n.)",
+        "negate (v.)",
+        "negation (n.)",
+        "negatively (adv.)",
+        "negativity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When we avoid such tasks, we also avoid the negative emotions associated with them."
+    },
+    {
+      "word": "period",
+      "ipa": "/ˈpɪəriəd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "giai đoạn, khoảng thời gian",
+      "word_family": [
+        "periodic (adj.)",
+        "periodical (adj.)",
+        "periodical (n.)",
+        "periodically (adv.)",
+        "periodicity (n.)",
+        "aperiodic (adj.)",
+        "periodize (v.)",
+        "periodization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In one study of over 3,000 German students over a six-month period, those who reported procrastinating over their university work were also more likely to engage in study-related misconduct, such as cheating and plagiarism."
+    },
+    {
+      "word": "personality",
+      "ipa": "/ˌpɜː.sənˈæl.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Education & Learning",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Science & Space"
+      ],
+      "meaning_vi": "tính cách, nhân cách",
+      "word_family": [
+        "person (n.)",
+        "persona (n.)",
+        "personal (adj.)",
+        "personally (adv.)",
+        "personalize (v.)",
+        "personalise (v.)",
+        "personalization (n.)",
+        "personalisation (n.)",
+        "personalized (adj.)",
+        "personalised (adj.)",
+        "personify (v.)",
+        "personification (n.)",
+        "impersonal (adj.)",
+        "impersonally (adv.)",
+        "impersonality (n.)",
+        "interpersonal (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In one study of over 700 people, I found people prone to procrastination had a 63% greater risk of poor heart health after accounting for other personality traits and demographics."
+    },
+    {
+      "word": "positive",
+      "ipa": "/ˈpɒzətɪv/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature",
+        "Work & Career",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Business & Economy",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "tích cực, lạc quan",
+      "word_family": [
+        "positive (n.)",
+        "positively (adv.)",
+        "positivity (n.)",
+        "positiveness (n.)",
+        "positivism (n.)",
+        "positivist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "For example, reminding ourselves about why the task is important and valuable can increase positive feelings towards it."
+    },
+    {
+      "word": "practise",
+      "ipa": "/ˈpræk.tɪs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "luyện tập, thực hành",
+      "word_family": [
+        "practice (n.)",
+        "practice (v.)",
+        "practical (adj.)",
+        "impractical (adj.)",
+        "practicality (n.)",
+        "practically (adv.)",
+        "practitioner (n.)",
+        "practised (adj.)",
+        "practiced (adj.)",
+        "practising (adj.)",
+        "practicing (adj.)",
+        "unpractised (adj.)",
+        "unpracticed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They are less likely to practise healthy behaviours, such as eating a healthy diet and regularly exercising, and use destructive coping strategies to manage their stress."
+    },
+    {
+      "word": "prepare",
+      "ipa": "/prɪˈpeə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chuẩn bị, đào tạo sẵn sàng",
+      "word_family": [
+        "preparation (n.)",
+        "preparatory (adj.)",
+        "prepared (adj.)",
+        "unprepared (adj.)",
+        "preparedness (n.)",
+        "unpreparedness (n.)",
+        "prep (n.)",
+        "prep (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Tasks that are emotionally loaded or difficult, such as preparing for exams, are prime candidates for procrastination."
+    },
+    {
+      "word": "quality",
+      "ipa": "/ˈkwɒl.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "chất lượng",
+      "word_family": [
+        "qualitative (adj.)",
+        "qualitatively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "They also experience higher levels of stress and poor sleep quality."
+    },
+    {
+      "word": "regularly",
+      "ipa": "/ˈreɡ.jə.lə.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Media & Communication",
+        "History & Archaeology",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Work & Career"
+      ],
+      "meaning_vi": "thường xuyên",
+      "word_family": [
+        "regular (adj.)",
+        "regular (n.)",
+        "regularity (n.)",
+        "regularise (v.)",
+        "regularisation (n.)",
+        "irregular (adj.)",
+        "irregularly (adv.)",
+        "irregularity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In fact, in one US survey of over 22,000 employees, participants who said they regularly procrastinated had less annual income and less employment stability."
+    },
+    {
+      "word": "remind",
+      "ipa": "/rɪˈmaɪnd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Media & Communication",
+        "Society & Demographics",
+        "Education & Learning"
+      ],
+      "meaning_vi": "gợi nhớ, nhắc nhở",
+      "word_family": [
+        "reminder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "For example, reminding ourselves about why the task is important and valuable can increase positive feelings towards it."
+    },
+    {
+      "word": "repair",
+      "ipa": "/rɪˈpeər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Environment & Nature",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sửa chữa",
+      "word_family": [
+        "repair (n.)",
+        "repairable (adj.)",
+        "irreparable (adj.)",
+        "irreparably (adv.)",
+        "repairer (n.)",
+        "reparation (n.)",
+        "unrepaired (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "We know that if we don't finish that report or complete those home repairs, then what we did can't be evaluated."
+    },
+    {
+      "word": "research",
+      "ipa": "/rɪˈsɜːtʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Media & Communication",
+        "Health & Medicine",
+        "Work & Career",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nghiên cứu",
+      "word_family": [
+        "research (v.)",
+        "researcher (n.)",
+        "researchable (adj.)",
+        "researched (adj.)",
+        "unresearched (adj.)"
+      ],
+      "found_in": "both",
+      "context": "This matters because, as my research shows, procrastination doesn't just waste time, but is actually linked to other problems, too."
+    },
+    {
+      "word": "risk",
+      "ipa": "/rɪsk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Health & Medicine",
+        "Business & Economy",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Work & Career",
+        "Science & Space",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "rủi ro, nguy cơ",
+      "word_family": [
+        "risk (v.)",
+        "risky (adj.)",
+        "riskily (adv.)",
+        "riskiness (n.)",
+        "high-risk (adj.)",
+        "low-risk (adj.)",
+        "risk-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In one study of over 700 people, I found people prone to procrastination had a 63% greater risk of poor heart health after accounting for other personality traits and demographics."
+    },
+    {
+      "word": "serious",
+      "ipa": "/ˈsɪəriəs/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "nghiêm trọng",
+      "word_family": [
+        "seriously (adv.)",
+        "seriousness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Procrastination also correlates with serious health and well-being problems."
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "đề nghị, gợi ý",
+      "word_family": [
+        "suggestion (n.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Scientific studies suggest procrastination is, in fact, caused by poor mood management."
+    },
+    {
+      "word": "task",
+      "ipa": "/tɑːsk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "nhiệm vụ, công việc",
+      "word_family": [
+        "task (v.)",
+        "multitask (v.)",
+        "multitasking (n.)"
+      ],
+      "found_in": "both",
+      "context": "A psychologist explains why we put off important tasks and how we can break this habit"
+    },
+    {
+      "word": "textbook",
+      "ipa": "/ˈtekstbʊk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "sách giáo khoa, giáo trình",
+      "word_family": [
+        "text (n.)",
+        "text (v.)",
+        "textbook (adj.)",
+        "textual (adj.)",
+        "textually (adv.)",
+        "texting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But putting off reading textbooks and writing essays may affect other areas of students' lives."
+    },
+    {
+      "word": "accounting",
+      "ipa": "/əˈkaʊntɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "kế toán, khoa kế toán",
+      "word_family": [
+        "account (n.)",
+        "account (v.)",
+        "accountable (adj.)",
+        "unaccountable (adj.)",
+        "unaccountably (adv.)",
+        "accountability (n.)",
+        "accountant (n.)",
+        "accountancy (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In one study of over 700 people, I found people prone to procrastination had a 63% greater risk of poor heart health after accounting for other personality traits and demographics."
+    },
+    {
+      "word": "emotionally",
+      "ipa": "/ɪˈməʊ.ʃən.əl.i/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "về mặt tình cảm, cảm xúc",
+      "word_family": [
+        "emotion (n.)",
+        "emotional (adj.)",
+        "unemotional (adj.)",
+        "unemotionally (adv.)",
+        "emotionless (adj.)",
+        "emotive (adj.)",
+        "emotively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Tasks that are emotionally loaded or difficult, such as preparing for exams, are prime candidates for procrastination."
+    },
+    {
+      "word": "negatively",
+      "ipa": "/ˈneɡətɪvli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Society & Demographics",
+        "Education & Learning",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "mang điện tích âm; một cách tiêu cực",
+      "word_family": [
+        "negative (adj.)",
+        "negative (n.)",
+        "negate (v.)",
+        "negation (n.)",
+        "negativity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "For example, studies have shown that procrastination negatively impacts on student performance."
+    },
+    {
+      "word": "chronically",
+      "ipa": "/ˈkrɒn.ɪ.kli/",
+      "pos": "adv",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "một cách mãn tính, kéo dài",
+      "word_family": [
+        "chronic (adj.)",
+        "chronicity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Research involving brain imaging has found that areas of the brain linked to detection of threats and emotion regulation are actually different in people who chronically procrastinate compared to those who don't procrastinate frequently."
+    },
+    {
+      "word": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thực thi, sử dụng (quyền lợi, quyền lực)",
+      "word_family": [
+        "exercise (n.)",
+        "exercisable (adj.)",
+        "exerciser (n.)",
+        "unexercised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They are less likely to practise healthy behaviours, such as eating a healthy diet and regularly exercising, and use destructive coping strategies to manage their stress."
+    },
+    {
+      "word": "harshly",
+      "ipa": "/ˈhɑːʃ.li/",
+      "pos": "adv",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "một cách khắc nghiệt, tàn nhẫn",
+      "word_family": [
+        "harsh (adj.)",
+        "harshness (n.)"
+      ],
+      "found_in": "both",
+      "context": "Another group of people who tend to procrastinate are perfectionists, who worry their work will be judged harshly by others."
+    },
+    {
+      "word": "quarter",
+      "ipa": "/ˈkwɔːtə(r)/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khoảng cách gần (trong cụm at close quarters)",
+      "word_family": [
+        "quarter (v.)",
+        "quarterly (adj.)",
+        "quarterly (adv.)",
+        "quarterly (n.)",
+        "quarters (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Other research shows that employees on average spend almost a quarter of their workday procrastinating, and again this is linked with negative outcomes."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "put off",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Health & Medicine"
@@ -2453,7 +3896,7 @@
     },
     {
       "phrase": "put together",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -2464,7 +3907,7 @@
     },
     {
       "phrase": "get on with",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -2485,7 +3928,7 @@
     },
     {
       "phrase": "fend off",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Health & Medicine",
         "Work & Career"
@@ -2620,5 +4063,6 @@
         "Work & Career"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 14-16</strong></div><div><div><p>Reading Passage 2 has six paragraphs, A-F.</p><p>Which paragraph contains the following information?</p><p>Choose the correct letter, <strong>A-F</strong>, in boxes 14-16 on your answer sheet.</p><div><em><strong>NB</strong> You may use any letter more than once.</em></div></div><div><div><div><span><span>14</span></span><span><span>mention</span><span> </span><span>of</span><span> </span><span>false</span><span> </span><span>assumptions</span><span> </span><span>about</span><span> </span><span>why</span><span> </span><span>people</span><span> </span><span>procrastinate</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><span>15</span></span><span><span>reference</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>realisation</span><span> </span><span>that</span><span> </span><span>others</span><span> </span><span>also</span><span> </span><span>procrastinate</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>neurological</span><span> </span><span>evidence</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>link</span><span> </span><span>between</span><span> </span><span>procrastination</span><span> </span><span>and</span><span> </span><span>emotion</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 17-22</strong></div><div><div><p>Complete the summary below.</p><p>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.</p><p>Write your answers in boxes 17-22 on your answer sheet.</p></div><div><div><div><span><span>What</span><span> </span><span>makes</span><span> </span><span>us</span><span> </span><span>procrastinate</span><span>?</span></span></div><div><span><span>Many</span><span> </span><span>people</span><span> </span><span>think</span><span> </span><span>that</span><span> </span><span>procrastination</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>result</span><span> </span><span>of</span><span><span><span>17</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q17\"></span><span>. </span><span>Others</span><span> </span><span>believe</span><span> </span><span>it</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>the</span><span> </span><span>result</span><span> </span><span>of</span><span> </span><span>an</span><span> </span><span>inability</span><span> </span><span>to</span><span> </span><span>organise</span><span> </span><span>time</span><span> </span><span>efficiently</span><span>.</span></span></div><div><span><span>But</span><span> </span><span>scientific</span><span> </span><span>studies</span><span> </span><span>suggest</span><span> </span><span>that</span><span> </span><span>procrastination</span><span> </span><span>is</span><span> </span><span>actually</span><span> </span><span>due</span><span> </span><span>to</span><span> </span><span>poor</span><span> </span><span>mood</span><span> </span><span>management</span><span>. </span><span>The</span><span> </span><span>tasks</span><span> </span><span>we</span><span> </span><span>are</span><span> </span><span>most</span><span> </span><span>likely</span><span> </span><span>to</span><span> </span><span>put</span><span> </span><span>off</span><span> </span><span>are</span><span> </span><span>those</span><span> </span><span>that</span><span> </span><span>could</span><span> </span><span>damage</span><span> </span><span>our</span><span> </span><span>self-esteem</span><span> </span><span>or</span><span> </span><span>cause</span><span> </span><span>us</span><span> </span><span>to</span><span> </span><span>feel</span><span><span><span>18</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q18\"></span><span>when</span><span> </span><span>we</span><span> </span><span>think</span><span> </span><span>about</span><span> </span><span>them</span><span>. </span><span>Research</span><span> </span><span>comparing</span><span> </span><span>chronic</span><span> </span><span>procrastinators</span><span> </span><span>with</span><span> </span><span>other</span><span> </span><span>people</span><span> </span><span>even</span><span> </span><span>found</span><span> </span><span>differences</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>brain</span><span> </span><span>regions</span><span> </span><span>associated</span><span> </span><span>with</span><span> </span><span>regulating</span><span> </span><span>emotions</span><span> </span><span>and</span><span> </span><span>identifying</span><span><span><span>19</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q19\"></span><span>.</span></span></div><div><span><span>Emotionally</span><span> </span><span>loaded</span><span> </span><span>and</span><span> </span><span>difficult</span><span> </span><span>tasks</span><span> </span><span>often</span><span> </span><span>cause</span><span> </span><span>us</span><span> </span><span>to</span><span> </span><span>procrastinate</span><span>. </span><span>Getting</span><span> </span><span>ready</span><span> </span><span>to</span><span> </span><span>take</span><span><span><span>20</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q20\"></span><span>might</span><span> </span><span>be</span><span> </span><span>a</span><span> </span><span>typical</span><span> </span><span>example</span><span> </span><span>of</span><span> </span><span>one</span><span> </span><span>such</span><span> </span><span>task</span><span>. </span><span>People</span><span> </span><span>who</span><span> </span><span>are</span><span> </span><span>likely</span><span> </span><span>to</span><span> </span><span>procrastinate</span><span> </span><span>tend</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>either</span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span><span>or</span><span> </span><span>those</span><span> </span><span>with</span><span> </span><span>low</span><span> </span><span>self-esteem</span><span>.</span></span></div><div><span><span>Procrastination</span><span> </span><span>is</span><span> </span><span>only</span><span> </span><span>a</span><span> </span><span>short-term</span><span> </span><span>measure</span><span> </span><span>for</span><span> </span><span>managing</span><span> </span><span>emotions</span><span>. </span><span>It</span><span>'</span><span>s</span><span> </span><span>often</span><span> </span><span>followed</span><span> </span><span>by</span><span> </span><span>a</span><span> </span><span>feeling</span><span> </span><span>of</span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span><span>, </span><span>which</span><span> </span><span>worsens</span><span> </span><span>our</span><span> </span><span>mood</span><span> </span><span>and</span><span> </span><span>leads</span><span> </span><span>to</span><span> </span><span>more</span><span> </span><span>procrastination</span><span>.</span></span></div></div></div></div></div><div><div><strong>Questions 23 and 24</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>23-24</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>comparisons</span><span> </span><span>between</span><span> </span><span>employees</span><span> </span><span>who</span><span> </span><span>often</span><span> </span><span>procrastinate</span><span> </span><span>and</span><span> </span><span>those</span><span> </span><span>who</span><span> </span><span>do</span><span> </span><span>not</span><span> </span><span>are</span><span> </span><span>mentioned</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>text</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>Their</span><span> </span><span>salaries</span><span> </span><span>are</span><span> </span><span>lower</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>The</span><span> </span><span>quality</span><span> </span><span>of</span><span> </span><span>their</span><span> </span><span>work</span><span> </span><span>is</span><span> </span><span>inferior</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>They</span><span> </span><span>don</span><span>'</span><span>t</span><span> </span><span>keep</span><span> </span><span>their</span><span> </span><span>jobs</span><span> </span><span>for</span><span> </span><span>as</span><span> </span><span>long</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>They</span><span> </span><span>don</span><span>'</span><span>t</span><span> </span><span>enjoy</span><span> </span><span>their</span><span> </span><span>working</span><span> </span><span>lives</span><span> </span><span>as</span><span> </span><span>much</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>They</span><span> </span><span>have</span><span> </span><span>poorer</span><span> </span><span>relationships</span><span> </span><span>with</span><span> </span><span>colleagues</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 25 and 26</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>25-26</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>recommendations</span><span> </span><span>for</span><span> </span><span>getting</span><span> </span><span>out</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>cycle</span><span> </span><span>of</span><span> </span><span>procrastination</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>writer</span><span> </span><span>give</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>not</span><span> </span><span>judging</span><span> </span><span>ourselves</span><span> </span><span>harshly</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>setting</span><span> </span><span>ourselves</span><span> </span><span>manageable</span><span> </span><span>aims</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>rewarding</span><span> </span><span>ourselves</span><span> </span><span>for</span><span> </span><span>tasks</span><span> </span><span>achieved</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>prioritising</span><span> </span><span>tasks</span><span> </span><span>according</span><span> </span><span>to</span><span> </span><span>their</span><span> </span><span>importance</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>avoiding</span><span> </span><span>things</span><span> </span><span>that</span><span> </span><span>stop</span><span> </span><span>us</span><span> </span><span>concentrating</span><span> </span><span>on</span><span> </span><span>our</span><span> </span><span>tasks</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

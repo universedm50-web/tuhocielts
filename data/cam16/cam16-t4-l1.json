@@ -368,7 +368,7 @@
       "word": "herb",
       "ipa": "/hɜːb/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Agriculture & Food"
@@ -606,7 +606,7 @@
       "word": "standard",
       "ipa": "/ˈstændəd/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -1294,6 +1294,402 @@
       "word_family": [],
       "found_in": "question",
       "context": "deadline for final payment: end of ___"
+    },
+    {
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "e rằng, rất tiếc (dùng để từ chối hoặc xác nhận một cách lịch sự)",
+      "word_family": [
+        "unafraid (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Ah, that's a bit more than we wanted to pay, I'm afraid.We've budgeted up to £500 for accommodation."
+    },
+    {
+      "word": "anyway",
+      "ipa": "/ˈen.i.weɪ/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "dù sao đi nữa, nhân tiện",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Yes, there's also a TV in the living room which plays DVDs too.The bathroom is too small for a bath, so there's a shower instead.I think a lot of people prefer that nowadays anyway."
+    },
+    {
+      "word": "central",
+      "ipa": "/ˈsen.trəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trung tâm, ở giữa",
+      "word_family": [
+        "centre (n.)",
+        "centre (v.)",
+        "center (n.)",
+        "center (v.)",
+        "centrally (adv.)",
+        "centrality (n.)",
+        "centralise (v.)",
+        "centralize (v.)",
+        "centralisation (n.)",
+        "centralization (n.)",
+        "centralised (adj.)",
+        "centralized (adj.)",
+        "decentralise (v.)",
+        "decentralize (v.)",
+        "decentralisation (n.)",
+        "decentralization (n.)",
+        "centralism (n.)",
+        "centralist (n.)"
+      ],
+      "found_in": "both",
+      "context": "There's central heating, and if you want to light a fire, there's a stove.We can provide all the wood you need for it.It smells so much nicer than coal, and it makes the room very cozy.We've got one in our own house."
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, well, we could manage that, I think.We'd just need to change a couple of things.How much would it cost?"
+    },
+    {
+      "word": "direction",
+      "ipa": "/dəˈrekʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "định hướng, phương hướng",
+      "word_family": [
+        "direct (adj.)",
+        "direct (adv.)",
+        "direct (v.)",
+        "directed (adj.)",
+        "directional (adj.)",
+        "directionless (adj.)",
+        "directive (n.)",
+        "directive (adj.)",
+        "directly (adv.)",
+        "directness (n.)",
+        "director (n.)",
+        "directorate (n.)",
+        "directorial (adj.)",
+        "directorship (n.)",
+        "directory (n.)",
+        "indirect (adj.)",
+        "indirectly (adv.)",
+        "misdirect (v.)",
+        "misdirection (n.)",
+        "redirect (v.)",
+        "redirection (n.)",
+        "bidirectional (adj.)",
+        "unidirectional (adj.)",
+        "omnidirectional (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…and you can see it from the living room.It isn't far away.The bedroom window looks in the opposite direction, and has a lovely view of the hills, and the Monument at the top."
+    },
+    {
+      "word": "double",
+      "ipa": "/ˈdʌbl/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tăng gấp đôi",
+      "word_family": [
+        "double (n.)",
+        "double (adj.)",
+        "double (adv.)",
+        "doubly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "That's right.There's a double bedroom."
+    },
+    {
+      "word": "electric",
+      "ipa": "/ɪˈlektrɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "chạy bằng điện",
+      "word_family": [
+        "electric (n.)",
+        "electrical (adj.)",
+        "electrically (adv.)",
+        "electrician (n.)",
+        "electricity (n.)",
+        "electrics (n.)",
+        "electrify (v.)",
+        "electrification (n.)",
+        "electrifying (adj.)",
+        "electrified (adj.)",
+        "electron (n.)",
+        "electronic (adj.)",
+        "electronically (adv.)",
+        "electronics (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In the kitchen area, there's a fridge freezer.And we've just put in an electric cooker."
+    },
+    {
+      "word": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tủ lạnh",
+      "word_family": [
+        "refrigerate (v.)",
+        "refrigeration (n.)",
+        "refrigerator (n.)",
+        "refrigerated (adj.)",
+        "refrigerant (n.)",
+        "refrigerant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "What about facilities in the cottage?It has standard things like a cooker and fridge, I presume."
+    },
+    {
+      "word": "lovely",
+      "ipa": "/ˈlʌv.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dễ thương, tốt bụng, đáng mến",
+      "word_family": [
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…rom the living room.It isn't far away.The bedroom window looks in the opposite direction, and has a lovely view of the hills, and the Monument at the top."
+    },
+    {
+      "word": "prefer",
+      "ipa": "/prɪˈfɜːr/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thích hơn, ưa chuộng hơn",
+      "word_family": [
+        "preference (n.)",
+        "preferable (adj.)",
+        "preferably (adv.)",
+        "preferential (adj.)",
+        "preferentially (adv.)",
+        "preferred (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, there's also a TV in the living room which plays DVDs too.The bathroom is too small for a bath, so there's a shower instead.I think a lot of people prefer that nowadays anyway."
+    },
+    {
+      "word": "booked",
+      "ipa": "/bʊkt/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "đã kín lịch, đã có hẹn",
+      "word_family": [
+        "book (n.)",
+        "book (v.)",
+        "bookable (adj.)",
+        "unbooked (adj.)",
+        "booking (n.)",
+        "booklet (n.)",
+        "bookish (adj.)",
+        "rebook (v.)",
+        "overbook (v.)",
+        "overbooked (adj.)",
+        "overbooking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I'll just check.I'm sorry, Tom.It's already booked that week.It's free the week beginning the 28th though, for seven nights.In fact, that's the only time you could have it in May."
+    },
+    {
+      "word": "bridge",
+      "ipa": "/brɪdʒ/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thu hẹp, lấp đầy (khoảng trống)",
+      "word_family": [
+        "bridge (n.)",
+        "bridgeable (adj.)",
+        "unbridgeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…g.There are some attractive views from the cottage which I haven't mentioned.There's a famous stone bridge, it's one of the oldest in the region, and you can see it from the living room.It isn't far away.The bedroom window looks in the opposite direc…"
+    },
+    {
+      "word": "chair",
+      "ipa": "/tʃeə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Business & Economy"
+      ],
+      "meaning_vi": "chủ tịch (hội đồng, cuộc họp)",
+      "word_family": [
+        "chair (v.)",
+        "chairman (n.)",
+        "chairwoman (n.)",
+        "chairperson (n.)",
+        "chairmanship (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, you get to it from the living room through French doors.And we provide two deck chairs.We hope to build a patio in the near future, but I wouldn't like to guarantee it'll be finished by May."
+    },
+    {
+      "word": "deck",
+      "ipa": "/dek/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "boong tàu",
+      "word_family": [
+        "deck (v.)",
+        "decking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, you get to it from the living room through French doors.And we provide two deck chairs.We hope to build a patio in the near future, but I wouldn't like to guarantee it'll be finished by May."
+    },
+    {
+      "word": "environmentally",
+      "ipa": "/ɪnˌvaɪrənˈmentəli/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "về mặt môi trường",
+      "word_family": [
+        "environment (n.)",
+        "environmental (adj.)",
+        "environmentalism (n.)",
+        "environmentalist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's more environmentally friendly, isn't it?Unless you spend half the day in it."
+    },
+    {
+      "word": "shower",
+      "ipa": "/ˈʃaʊər/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "phun mưa, tưới phun nhẹ",
+      "word_family": [
+        "shower (n.)",
+        "showery (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Yes, there's also a TV in the living room which plays DVDs too.The bathroom is too small for a bath, so there's a shower instead.I think a lot of people prefer that nowadays anyway."
+    },
+    {
+      "word": "hop",
+      "ipa": "/hɒp/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "hoa bia",
+      "word_family": [
+        "hop (v.)",
+        "hopper (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh hello.I was hoping to speak to Jack Fitzgerald about renting a cottage."
     }
   ],
   "phrasal_verbs": [
@@ -1447,5 +1843,612 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam16/cam16-t4-l1.mp3",
+  "audio_duration": 385.2,
+  "audio_sync": [
+    [
+      0,
+      10,
+      17,
+      0.53,
+      1.51
+    ],
+    [
+      0,
+      17,
+      76,
+      3.03,
+      6.13
+    ],
+    [
+      0,
+      76,
+      130,
+      7.07,
+      10.31
+    ],
+    [
+      0,
+      130,
+      179,
+      40.86,
+      44.62
+    ],
+    [
+      1,
+      8,
+      14,
+      48.04,
+      48.46
+    ],
+    [
+      2,
+      4,
+      13,
+      49.42,
+      50.02
+    ],
+    [
+      2,
+      13,
+      78,
+      50.7,
+      54.52
+    ],
+    [
+      3,
+      8,
+      91,
+      55.2,
+      60.18
+    ],
+    [
+      4,
+      4,
+      25,
+      60.18,
+      62.56
+    ],
+    [
+      4,
+      25,
+      119,
+      63.18,
+      68.08
+    ],
+    [
+      4,
+      119,
+      173,
+      68.6,
+      71.98
+    ],
+    [
+      5,
+      8,
+      39,
+      72.68,
+      74.44
+    ],
+    [
+      6,
+      4,
+      45,
+      75.28,
+      77.88
+    ],
+    [
+      7,
+      8,
+      24,
+      78.52,
+      79.82
+    ],
+    [
+      7,
+      24,
+      39,
+      81.28,
+      82.62
+    ],
+    [
+      7,
+      39,
+      69,
+      82.82,
+      84.38
+    ],
+    [
+      7,
+      69,
+      132,
+      85.1,
+      89.42
+    ],
+    [
+      7,
+      132,
+      187,
+      90.56,
+      93.2
+    ],
+    [
+      8,
+      4,
+      44,
+      93.68,
+      97.18
+    ],
+    [
+      8,
+      44,
+      88,
+      98,
+      100.44
+    ],
+    [
+      8,
+      88,
+      111,
+      101.04,
+      102.3
+    ],
+    [
+      9,
+      8,
+      74,
+      103.12,
+      108.9
+    ],
+    [
+      10,
+      4,
+      60,
+      109.44,
+      113.46
+    ],
+    [
+      10,
+      60,
+      104,
+      114.18,
+      117.64
+    ],
+    [
+      11,
+      8,
+      113,
+      119.16,
+      125.66
+    ],
+    [
+      12,
+      4,
+      10,
+      126.34,
+      126.68
+    ],
+    [
+      12,
+      11,
+      31,
+      126.94,
+      127.92
+    ],
+    [
+      13,
+      8,
+      16,
+      128.58,
+      129.18
+    ],
+    [
+      13,
+      17,
+      44,
+      130.05,
+      136.39
+    ],
+    [
+      14,
+      4,
+      32,
+      137.17,
+      138.79
+    ],
+    [
+      15,
+      8,
+      21,
+      138.97,
+      139.73
+    ],
+    [
+      15,
+      21,
+      54,
+      140.23,
+      142.49
+    ],
+    [
+      15,
+      54,
+      105,
+      143.28,
+      146.79
+    ],
+    [
+      16,
+      4,
+      56,
+      147.71,
+      151.27
+    ],
+    [
+      17,
+      8,
+      18,
+      151.73,
+      152.09
+    ],
+    [
+      17,
+      18,
+      53,
+      153.11,
+      155.81
+    ],
+    [
+      17,
+      53,
+      96,
+      156.65,
+      158.89
+    ],
+    [
+      18,
+      4,
+      42,
+      159.39,
+      161.49
+    ],
+    [
+      19,
+      8,
+      21,
+      162.05,
+      162.57
+    ],
+    [
+      19,
+      21,
+      46,
+      163.01,
+      164.15
+    ],
+    [
+      20,
+      4,
+      26,
+      164.85,
+      165.73
+    ],
+    [
+      21,
+      8,
+      69,
+      166.41,
+      170.13
+    ],
+    [
+      21,
+      69,
+      100,
+      170.13,
+      173.65
+    ],
+    [
+      21,
+      100,
+      203,
+      173.65,
+      179.61
+    ],
+    [
+      22,
+      4,
+      7,
+      179.81,
+      180.21
+    ],
+    [
+      23,
+      8,
+      80,
+      181.54,
+      186.56
+    ],
+    [
+      23,
+      80,
+      125,
+      187.12,
+      189.22
+    ],
+    [
+      23,
+      125,
+      170,
+      189.98,
+      192.58
+    ],
+    [
+      24,
+      10,
+      104,
+      195.5,
+      201.68
+    ],
+    [
+      24,
+      104,
+      144,
+      222.02,
+      225.02
+    ],
+    [
+      25,
+      4,
+      41,
+      228.52,
+      230.66
+    ],
+    [
+      25,
+      41,
+      100,
+      231.22,
+      235.04
+    ],
+    [
+      26,
+      8,
+      54,
+      236.17,
+      238.73
+    ],
+    [
+      26,
+      54,
+      95,
+      238.73,
+      242.09
+    ],
+    [
+      27,
+      4,
+      31,
+      243.01,
+      244.23
+    ],
+    [
+      28,
+      8,
+      71,
+      244.79,
+      250.35
+    ],
+    [
+      28,
+      71,
+      137,
+      251.28,
+      255.68
+    ],
+    [
+      28,
+      137,
+      189,
+      256.44,
+      259.24
+    ],
+    [
+      29,
+      4,
+      49,
+      259.72,
+      262.14
+    ],
+    [
+      29,
+      49,
+      85,
+      262.52,
+      264.36
+    ],
+    [
+      30,
+      8,
+      16,
+      264.58,
+      264.94
+    ],
+    [
+      31,
+      4,
+      23,
+      265.6,
+      266.52
+    ],
+    [
+      31,
+      23,
+      73,
+      267.24,
+      270.1
+    ],
+    [
+      32,
+      8,
+      82,
+      270.62,
+      275.16
+    ],
+    [
+      32,
+      82,
+      126,
+      275.78,
+      278.7
+    ],
+    [
+      32,
+      126,
+      193,
+      279.28,
+      283.72
+    ],
+    [
+      32,
+      193,
+      224,
+      284.08,
+      285.74
+    ],
+    [
+      33,
+      4,
+      30,
+      286.34,
+      287.66
+    ],
+    [
+      33,
+      30,
+      90,
+      288.4,
+      291.14
+    ],
+    [
+      34,
+      8,
+      77,
+      291.46,
+      295.28
+    ],
+    [
+      34,
+      77,
+      152,
+      295.87,
+      300.16
+    ],
+    [
+      34,
+      152,
+      261,
+      301.22,
+      307.88
+    ],
+    [
+      34,
+      261,
+      279,
+      308.54,
+      309.68
+    ],
+    [
+      34,
+      279,
+      395,
+      310.66,
+      317.64
+    ],
+    [
+      35,
+      4,
+      38,
+      318.26,
+      320.3
+    ],
+    [
+      35,
+      38,
+      66,
+      320.82,
+      321.98
+    ],
+    [
+      35,
+      66,
+      91,
+      322.62,
+      323.52
+    ],
+    [
+      36,
+      8,
+      51,
+      324.32,
+      328.12
+    ],
+    [
+      36,
+      51,
+      75,
+      328.12,
+      332.06
+    ],
+    [
+      37,
+      4,
+      50,
+      333.12,
+      335.34
+    ],
+    [
+      38,
+      8,
+      63,
+      336.18,
+      340.24
+    ],
+    [
+      39,
+      4,
+      9,
+      341.14,
+      341.24
+    ],
+    [
+      40,
+      8,
+      18,
+      342.08,
+      342.46
+    ],
+    [
+      40,
+      18,
+      65,
+      343.46,
+      346.1
+    ],
+    [
+      41,
+      10,
+      36,
+      349.11,
+      350.83
+    ],
+    [
+      41,
+      36,
+      95,
+      351.55,
+      355.21
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Holiday</span><span> </span><span>rental</span></span></div><div><div><span><span>Owners</span><span>' </span><span>names</span><span>: </span><span>Jack</span><span> </span><span>Fitzgerald</span><span> </span><span>and</span><span> </span><span>Shirley</span><span> </span><span>Fitzgerald</span></span></div><div><strong><span><span>Granary</span><span> </span><span>Cottage</span></span></strong><ul><li><span><span>available</span><span> </span><span>for</span><span> </span><span>week</span><span> </span><span>beginning</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>May</span></span></li><li><span><span>cost</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>week</span><span>: £</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><strong><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>Cottage</span></span></strong><ul><li><span><span>cost</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>week</span><span>: £</span><span>480</span></span></li><li><span><span>building</span><span> </span><span>was</span><span> </span><span>originally</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>walk</span><span> </span><span>through</span><span> </span><span>doors</span><span> </span><span>from</span><span> </span><span>living</span><span> </span><span>room</span><span> </span><span>into</span><span> </span><span>a</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>several</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>spaces</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>front</span></span></li><li><span><span>bathroom</span><span> </span><span>has</span><span> </span><span>a</span><span> </span><span>shower</span></span></li><li><span><span>central</span><span> </span><span>heating</span><span> </span><span>and</span><span> </span><span>stove</span><span> </span><span>that</span><span> </span><span>burns</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>views</span><span> </span><span>of</span><span> </span><span>old</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>from</span><span> </span><span>living</span><span> </span><span>room</span></span></li><li><span><span>view</span><span> </span><span>of</span><span> </span><span>hilltop</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>from</span><span> </span><span>the</span><span> </span><span>bedroom</span></span></li></ul></div><div><strong><span><span>Payment</span></span></strong><ul><li><span><span>deposit</span><span>: £</span><span>144</span></span></li><li><span><span>deadline</span><span> </span><span>for</span><span> </span><span>final</span><span> </span><span>payment</span><span>: </span><span>end</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
 }

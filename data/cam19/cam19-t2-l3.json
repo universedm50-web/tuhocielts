@@ -393,7 +393,7 @@
       "word": "casual",
       "ipa": "/ˈkæʒ.u.əl/",
       "pos": "adjective",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -919,7 +919,7 @@
       "word": "reject",
       "ipa": "/rɪˈdʒekt/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Business & Economy"
@@ -1663,7 +1663,7 @@
       "word": "overseas",
       "ipa": "/ˌəʊ.vəˈsiːz/",
       "pos": "adverb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Transport & Infrastructure"
@@ -1787,7 +1787,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1825,7 +1825,7 @@
       "word": "limited",
       "ipa": "/ˈlɪm.ɪ.tɪd/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -2099,7 +2099,7 @@
       "word": "stitching",
       "ipa": "/ˈstɪtʃ.ɪŋ/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Culture, Art & Language",
         "Business & Economy"
@@ -2281,6 +2281,132 @@
       ],
       "found_in": "question",
       "context": "in a straightforward way"
+    },
+    {
+      "word": "anymore",
+      "ipa": "/ˌeniˈmɔː(r)/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nữa (dùng trong câu phủ định)",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "I must admit, I've recycled some perfectly good shoes that haven't gone out of fashion and still fit, just because they don't look great on me anymore.That's awful, isn't it?"
+    },
+    {
+      "word": "boot",
+      "ipa": "/buːt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "giày bốt, ủng (đi lướt sóng giữ ấm chân)",
+      "word_family": [
+        "boot (v.)",
+        "reboot (v.)",
+        "reboot (n.)"
+      ],
+      "found_in": "both",
+      "context": "OK, and the leather ankle boots, what was wrong with them?"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, before I started reading it, I thought recycling footwear.Well, although it's quite interesting, perhaps there isn't enough to say about it.'Cause we put shoes in recycling bins, they go to charity shops, and that's about it."
+    },
+    {
+      "word": "recycled",
+      "ipa": "/ˌriːˈsaɪkld/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "được tái chế",
+      "word_family": [
+        "cycle (n./v.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "unrecyclable (adj.)",
+        "non-recyclable (adj.)",
+        "recycling (n.)",
+        "unrecycled (adj.)"
+      ],
+      "found_in": "both",
+      "context": "One of the things I didn't realize until I read the article was just how many pairs of trainers get recycled."
+    },
+    {
+      "word": "recycling",
+      "ipa": "/ˌriːˈsaɪ.klɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "sự tái chế",
+      "word_family": [
+        "cycle (n./v.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "unrecyclable (adj.)",
+        "recycled (adj.)",
+        "recycler (n.)"
+      ],
+      "found_in": "both",
+      "context": "Part 3, you will hear two students called Bella and Don, discussing a presentation they plan to do on recycling footwear.First you have some time to look at questions 21 to 24.Now listen carefully and answer questions 21 to 24."
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "both",
+      "context": "That's because not everything goes through the recycling process.Some footwear just isn't good enough to resell for one reason or another, and gets rejected."
     }
   ],
   "phrasal_verbs": [
@@ -2296,7 +2422,7 @@
     },
     {
       "phrase": "go through",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -2486,5 +2612,570 @@
         "Media & Communication"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam19/cam19-t2-l3.mp3",
+  "audio_duration": 436.77,
+  "audio_sync": [
+    [
+      0,
+      10,
+      131,
+      0,
+      10.36
+    ],
+    [
+      0,
+      131,
+      186,
+      11.71,
+      16.31
+    ],
+    [
+      0,
+      186,
+      237,
+      36.65,
+      41.49
+    ],
+    [
+      1,
+      6,
+      14,
+      45.18,
+      46
+    ],
+    [
+      1,
+      14,
+      91,
+      46.78,
+      51.14
+    ],
+    [
+      2,
+      4,
+      20,
+      51.14,
+      52.58
+    ],
+    [
+      2,
+      20,
+      42,
+      53.14,
+      54.4
+    ],
+    [
+      3,
+      6,
+      62,
+      54.82,
+      57.64
+    ],
+    [
+      4,
+      4,
+      68,
+      58.66,
+      62.84
+    ],
+    [
+      4,
+      68,
+      150,
+      63.44,
+      68.68
+    ],
+    [
+      4,
+      150,
+      235,
+      68.68,
+      74.84
+    ],
+    [
+      5,
+      6,
+      44,
+      75.24,
+      77.54
+    ],
+    [
+      6,
+      4,
+      23,
+      77.54,
+      79.02
+    ],
+    [
+      6,
+      23,
+      63,
+      79.02,
+      81.78
+    ],
+    [
+      7,
+      6,
+      19,
+      82.04,
+      82.46
+    ],
+    [
+      8,
+      4,
+      113,
+      83.22,
+      89.6
+    ],
+    [
+      9,
+      6,
+      61,
+      90.26,
+      93.82
+    ],
+    [
+      9,
+      61,
+      109,
+      94.34,
+      96.9
+    ],
+    [
+      10,
+      4,
+      47,
+      97.34,
+      100.42
+    ],
+    [
+      10,
+      47,
+      99,
+      101.16,
+      103.74
+    ],
+    [
+      10,
+      99,
+      136,
+      104.42,
+      106
+    ],
+    [
+      11,
+      6,
+      105,
+      106,
+      112.6
+    ],
+    [
+      11,
+      105,
+      139,
+      113.73,
+      116.39
+    ],
+    [
+      12,
+      4,
+      90,
+      117.13,
+      123.31
+    ],
+    [
+      13,
+      6,
+      157,
+      124.03,
+      133.57
+    ],
+    [
+      13,
+      157,
+      180,
+      134.19,
+      135.57
+    ],
+    [
+      14,
+      4,
+      55,
+      135.95,
+      138.79
+    ],
+    [
+      14,
+      55,
+      131,
+      140.02,
+      144.58
+    ],
+    [
+      15,
+      6,
+      30,
+      145.22,
+      146.3
+    ],
+    [
+      16,
+      4,
+      154,
+      146.66,
+      158.91
+    ],
+    [
+      17,
+      6,
+      71,
+      159.51,
+      163.15
+    ],
+    [
+      17,
+      71,
+      163,
+      164.03,
+      170.31
+    ],
+    [
+      18,
+      10,
+      103,
+      174.11,
+      180.63
+    ],
+    [
+      18,
+      103,
+      144,
+      211.04,
+      214.98
+    ],
+    [
+      19,
+      6,
+      94,
+      218.51,
+      224.47
+    ],
+    [
+      20,
+      4,
+      75,
+      225.11,
+      229.41
+    ],
+    [
+      20,
+      75,
+      92,
+      231.25,
+      232.87
+    ],
+    [
+      21,
+      6,
+      10,
+      233.31,
+      233.69
+    ],
+    [
+      21,
+      10,
+      56,
+      234.97,
+      237.61
+    ],
+    [
+      21,
+      56,
+      84,
+      238.47,
+      239.91
+    ],
+    [
+      22,
+      4,
+      41,
+      240.79,
+      243.49
+    ],
+    [
+      22,
+      41,
+      95,
+      244.35,
+      248.07
+    ],
+    [
+      22,
+      95,
+      167,
+      248.91,
+      254.41
+    ],
+    [
+      22,
+      167,
+      231,
+      255.01,
+      258.67
+    ],
+    [
+      23,
+      6,
+      64,
+      259.05,
+      264.09
+    ],
+    [
+      24,
+      4,
+      65,
+      264.93,
+      268.91
+    ],
+    [
+      24,
+      65,
+      126,
+      269.83,
+      273.05
+    ],
+    [
+      24,
+      126,
+      164,
+      273.51,
+      275.37
+    ],
+    [
+      24,
+      164,
+      218,
+      275.37,
+      278.95
+    ],
+    [
+      25,
+      6,
+      11,
+      279.43,
+      279.91
+    ],
+    [
+      25,
+      11,
+      46,
+      281.18,
+      283.24
+    ],
+    [
+      26,
+      4,
+      11,
+      284.12,
+      284.62
+    ],
+    [
+      26,
+      11,
+      80,
+      285.36,
+      289.5
+    ],
+    [
+      27,
+      6,
+      102,
+      290.36,
+      296.88
+    ],
+    [
+      27,
+      102,
+      151,
+      297.52,
+      300.04
+    ],
+    [
+      28,
+      4,
+      34,
+      301.54,
+      303.34
+    ],
+    [
+      28,
+      34,
+      97,
+      304.02,
+      307.7
+    ],
+    [
+      29,
+      6,
+      31,
+      308.54,
+      310.28
+    ],
+    [
+      30,
+      4,
+      16,
+      311.02,
+      311.66
+    ],
+    [
+      30,
+      16,
+      102,
+      312.48,
+      317.52
+    ],
+    [
+      30,
+      102,
+      273,
+      318.76,
+      329.86
+    ],
+    [
+      31,
+      6,
+      10,
+      329.86,
+      330.76
+    ],
+    [
+      31,
+      10,
+      132,
+      330.76,
+      339.53
+    ],
+    [
+      32,
+      4,
+      32,
+      340.17,
+      341.79
+    ],
+    [
+      32,
+      32,
+      91,
+      342.59,
+      346.69
+    ],
+    [
+      32,
+      91,
+      132,
+      347.62,
+      349.64
+    ],
+    [
+      32,
+      132,
+      182,
+      350.22,
+      353.82
+    ],
+    [
+      32,
+      182,
+      221,
+      354.74,
+      356.52
+    ],
+    [
+      33,
+      6,
+      64,
+      357.32,
+      360.66
+    ],
+    [
+      33,
+      64,
+      116,
+      360.66,
+      364.04
+    ],
+    [
+      34,
+      4,
+      52,
+      364.82,
+      366.84
+    ],
+    [
+      35,
+      6,
+      45,
+      367.74,
+      369.72
+    ],
+    [
+      36,
+      4,
+      73,
+      370.52,
+      374.14
+    ],
+    [
+      36,
+      73,
+      156,
+      374.75,
+      379.38
+    ],
+    [
+      36,
+      156,
+      208,
+      380.44,
+      384.1
+    ],
+    [
+      37,
+      6,
+      108,
+      384.7,
+      391.32
+    ],
+    [
+      38,
+      4,
+      15,
+      391.32,
+      393.22
+    ],
+    [
+      38,
+      15,
+      34,
+      393.22,
+      394.28
+    ],
+    [
+      39,
+      10,
+      36,
+      399.46,
+      401.42
+    ],
+    [
+      39,
+      36,
+      92,
+      402.12,
+      406.32
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21-24</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>21</span></span><span><span>At</span><span> </span><span>first</span><span>, </span><span>Don</span><span> </span><span>thought</span><span> </span><span>the</span><span> </span><span>topic</span><span> </span><span>of</span><span> </span><span>recycling</span><span> </span><span>footwear</span><span> </span><span>might</span><span> </span><span>be</span><span> </span><span>too</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>limited</span><span> </span><span>in</span><span> </span><span>scope</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>hard</span><span> </span><span>to</span><span> </span><span>research</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>boring</span><span> </span><span>for</span><span> </span><span>listeners</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>22</span></span><span><span>When</span><span> </span><span>discussing</span><span> </span><span>trainers</span><span>, </span><span>Bella</span><span> </span><span>and</span><span> </span><span>Don</span><span> </span><span>disagree</span><span> </span><span>about</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>how</span><span> </span><span>popular</span><span> </span><span>they</span><span> </span><span>are</span><span> </span><span>among</span><span> </span><span>young</span><span> </span><span>people</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>how</span><span> </span><span>suitable</span><span> </span><span>they</span><span> </span><span>are</span><span> </span><span>for</span><span> </span><span>school</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>how</span><span> </span><span>quickly</span><span> </span><span>they</span><span> </span><span>wear</span><span> </span><span>out</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>23</span></span><span><span>Bella</span><span> </span><span>says</span><span> </span><span>that</span><span> </span><span>she</span><span> </span><span>sometimes</span><span> </span><span>recycles</span><span> </span><span>shoes</span><span> </span><span>because</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>they</span><span> </span><span>no</span><span> </span><span>longer</span><span> </span><span>fit</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>she</span><span> </span><span>no</span><span> </span><span>longer</span><span> </span><span>likes</span><span> </span><span>them</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>they</span><span> </span><span>are</span><span> </span><span>no</span><span> </span><span>longer</span><span> </span><span>in</span><span> </span><span>fashion</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>24</span></span><span><span>What</span><span> </span><span>did</span><span> </span><span>the</span><span> </span><span>article</span><span> </span><span>say</span><span> </span><span>that</span><span> </span><span>confused</span><span> </span><span>Don</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>Public</span><span> </span><span>consumption</span><span> </span><span>of</span><span> </span><span>footwear</span><span> </span><span>has</span><span> </span><span>risen</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>Less</span><span> </span><span>footwear</span><span> </span><span>is</span><span> </span><span>recycled</span><span> </span><span>now</span><span> </span><span>than</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>past</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>People</span><span> </span><span>dispose</span><span> </span><span>of</span><span> </span><span>more</span><span> </span><span>footwear</span><span> </span><span>than</span><span> </span><span>they</span><span> </span><span>used</span><span> </span><span>to</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 25-28</strong></div><div><div><p>What reasons did the recycling manager give for rejecting footwear, according to the students?</p><p>Choose the correct letter, <strong>A-F</strong>, next to Questions 25-28.</p></div><div><div><div><span><span>Reasons</span></span></div><ul><li><span>A.</span><span><span>one</span><span> </span><span>shoe</span><span> </span><span>was</span><span> </span><span>missing</span></span></li><li><span>B.</span><span><span>the</span><span> </span><span>colour</span><span> </span><span>of</span><span> </span><span>one</span><span> </span><span>shoe</span><span> </span><span>had</span><span> </span><span>faded</span></span></li><li><span>C.</span><span><span>one</span><span> </span><span>shoe</span><span> </span><span>had</span><span> </span><span>a</span><span> </span><span>hole</span><span> </span><span>in</span><span> </span><span>it</span></span></li><li><span>D.</span><span><span>the</span><span> </span><span>shoes</span><span> </span><span>were</span><span> </span><span>brand</span><span> </span><span>new</span></span></li><li><span>E.</span><span><span>the</span><span> </span><span>shoes</span><span> </span><span>were</span><span> </span><span>too</span><span> </span><span>dirty</span></span></li><li><span>F.</span><span><span>the</span><span> </span><span>stitching</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>shoes</span><span> </span><span>was</span><span> </span><span>broken</span></span></li></ul></div><div><div><span><span>Footwear</span></span></div><div><span><span>25</span></span><span><span>the</span><span> </span><span>high-heeled</span><span> </span><span>shoes</span><span><button type=\"button\"><span><span>25</span></span></button></span></span></div><div><span><span>26</span></span><span><span>the</span><span> </span><span>ankle</span><span> </span><span>boots</span><span><button type=\"button\"><span><span>26</span></span></button></span></span></div><div><span><span>27</span></span><span><span>the</span><span> </span><span>baby</span><span> </span><span>shoes</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div><div><span><span>28</span></span><span><span>the</span><span> </span><span>trainers</span><span><button type=\"button\"><span><span>28</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 29 and 30</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>29</span></span><span><span>Why</span><span> </span><span>did</span><span> </span><span>the</span><span> </span><span>project</span><span> </span><span>to</span><span> </span><span>make</span><span> '</span><span>new</span><span>' </span><span>shoes</span><span> </span><span>out</span><span> </span><span>of</span><span> </span><span>old</span><span> </span><span>shoes</span><span> </span><span>fail</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>People</span><span> </span><span>believed</span><span> </span><span>the</span><span> '</span><span>new</span><span>' </span><span>pairs</span><span> </span><span>of</span><span> </span><span>shoes</span><span> </span><span>were</span><span> </span><span>unhygienic</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>There</span><span> </span><span>were</span><span> </span><span>not</span><span> </span><span>enough</span><span> </span><span>good</span><span> </span><span>parts</span><span> </span><span>to</span><span> </span><span>use</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>old</span><span> </span><span>shoes</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>The</span><span> </span><span>shoes</span><span> </span><span>in</span><span> </span><span>the</span><span> '</span><span>new</span><span>' </span><span>pairs</span><span> </span><span>were</span><span> </span><span>not</span><span> </span><span>completely</span><span> </span><span>alike</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>30</span></span><span><span>Bella</span><span> </span><span>and</span><span> </span><span>Don</span><span> </span><span>agree</span><span> </span><span>that</span><span> </span><span>they</span><span> </span><span>can</span><span> </span><span>present</span><span> </span><span>their</span><span> </span><span>topic</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>from</span><span> </span><span>a</span><span> </span><span>new</span><span> </span><span>angle</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>with</span><span> </span><span>relevant</span><span> </span><span>images</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>in</span><span> </span><span>a</span><span> </span><span>straightforward</span><span> </span><span>way</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

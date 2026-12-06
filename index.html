@@ -11,7 +11,7 @@
   <!-- Font tải không chặn việc vẽ trang -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="./styles.css?v=26" />
+  <link rel="stylesheet" href="./styles.css?v=47" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -60,6 +60,9 @@
         </div>
 
         <div class="io-actions">
+          <button type="button" id="sync-status-pill" class="sync-pill hidden" title="Trạng thái đồng bộ dữ liệu lên server">
+            ☁️ Đã đồng bộ
+          </button>
           <div class="accent-toggle" id="accent-toggle" title="Chọn giọng phát âm tiếng Anh">
             <button type="button" class="accent-btn active" data-accent="en-GB">UK</button>
             <button type="button" class="accent-btn" data-accent="en-US">US</button>
@@ -117,6 +120,14 @@
           </svg>
           <span>Mục lục Cambridge (1–21)</span>
           <span class="nav-count" id="nav-count-passages">0</span>
+        </button>
+
+        <button type="button" class="nav-tab" data-screen="bookmarks">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+          </svg>
+          <span>Ôn tập</span>
+          <span class="nav-count" id="nav-count-bookmarks">0</span>
         </button>
 
         <button type="button" id="filter-fab" class="nav-filter-btn hidden" aria-haspopup="dialog" aria-expanded="false" aria-controls="filter-panel" title="Mở bộ lọc">
@@ -390,6 +401,15 @@
                 <span class="reader-hint" id="reader-locate-status"></span>
               </div>
               <div class="reader-toolbar-controls">
+                <button type="button" id="btn-toggle-guided-mode" class="btn-transcript-toggle" title="Bật/Tắt chế độ gợi ý vị trí đáp án (Guided Mode) giống JumpInto">
+                  💡 Gợi ý đáp án
+                </button>
+                <button type="button" id="btn-toggle-mark-mode" class="btn-transcript-toggle" title="Bật chế độ bấm vào câu để đánh dấu câu chưa hiểu / nghe chưa kỹ (hoặc giữ Alt + Click bất cứ lúc nào)">
+                  🔖 Đánh dấu câu
+                </button>
+                <button type="button" id="btn-toggle-transcript-text" class="btn-transcript-toggle hidden" title="Ẩn hoặc hiện nội dung transcript để luyện nghe như thi thật">
+                  🙈 Ẩn chữ
+                </button>
                 <label class="reader-hl-toggle">
                   <input type="checkbox" id="toggle-reader-highlight" checked />
                   <span>Tô sáng từ vựng</span>
@@ -397,6 +417,28 @@
                 <button type="button" id="btn-exit-study-mode" class="btn-exit-study-mode" title="Thoát chế độ làm bài">
                   ✕ Thoát
                 </button>
+              </div>
+            </div>
+            <div id="reader-search-bar" class="reader-search-bar" role="search" aria-label="Tìm kiếm trong bài đọc">
+              <div class="reader-search-input-wrap">
+                <svg class="reader-search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input
+                  type="text"
+                  id="reader-search-input"
+                  class="reader-search-input"
+                  placeholder="Tìm trong bài đọc (Ctrl + F)..."
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+                <span id="reader-search-count" class="reader-search-count" aria-live="polite"></span>
+              </div>
+              <div class="reader-search-nav">
+                <button type="button" id="reader-search-prev" class="reader-search-btn" title="Kết quả trước (Shift + Enter)" aria-label="Kết quả trước" disabled>▲</button>
+                <button type="button" id="reader-search-next" class="reader-search-btn" title="Kết quả tiếp theo (Enter)" aria-label="Kết quả tiếp theo" disabled>▼</button>
+                <button type="button" id="reader-search-clear" class="reader-search-btn reader-search-clear hidden" title="Xóa tìm kiếm (Esc)" aria-label="Xóa tìm kiếm">✕</button>
               </div>
             </div>
             <div id="listening-audio-bar" class="listening-audio-bar hidden" aria-label="Trình phát audio Listening">
@@ -419,7 +461,9 @@
                 </select>
                 <button type="button" id="audio-btn-loop" class="audio-toggle-btn" title="Lặp đi lặp lại câu đang nghe (Shadowing)">🔁 Lặp câu</button>
                 <button type="button" id="audio-btn-autoscroll" class="audio-toggle-btn is-active" title="Tự cuộn theo câu đang đọc">📌 Theo giọng</button>
-                <span class="audio-click-hint">Bấm vào câu bất kỳ để nghe</span>
+                <button type="button" id="audio-btn-mark-current" class="audio-toggle-btn" title="Đánh dấu câu đang phát vào mục Câu cần ôn (Phím M)">🔖 Lưu câu (M)</button>
+                <button type="button" id="audio-btn-play-marked" class="audio-toggle-btn hidden" title="Chỉ phát lặp lại những câu bạn đã đánh dấu trong bài này">▶ Lặp câu đã lưu</button>
+                <span class="audio-click-hint">Phím tắt: Space (dừng) • ← → (câu trước/sau) • ↑ (nghe lại) • M (lưu câu)</span>
               </div>
             </div>
             <div id="passage-reader-body" class="reader-body"></div>
@@ -439,6 +483,9 @@
               <button type="button" class="sub-tab hidden" id="sub-tab-phrasal-verbs" data-tab="phrasal_verbs">
                 Phrasal Verbs <span class="tab-badge" id="p-tab-count-phrasal-verbs">0</span>
               </button>
+              <button type="button" class="sub-tab" id="sub-tab-questions" data-tab="questions">
+                📝 Câu hỏi <span class="tab-badge" id="p-tab-count-questions">0</span>
+              </button>
               <button type="button" class="sub-tab" data-tab="paraphrases">
                 Paraphrases <span class="tab-badge" id="p-tab-count-paraphrases">0</span>
               </button>
@@ -449,7 +496,125 @@
         </div>
       </div>
     </section>
+
+    <!-- SCREEN 4: ÔN TẬP (CÂU CẦN ÔN & TỪ VỰNG SRS) -->
+    <section id="screen-bookmarks" class="screen hidden" aria-label="Ôn tập">
+      <div class="section-header">
+        <div>
+          <h1 class="page-title">🎯 Khu vực Ôn tập</h1>
+          <p class="page-subtitle">Ôn lại từ vựng bạn hay quên bằng phương pháp Lặp ngắt quãng (SRS) và các câu Reading / Listening đã đánh dấu.</p>
+        </div>
+      </div>
+
+      <div class="sub-tabs review-main-tabs" id="review-sub-tabs">
+        <button type="button" class="sub-tab active" data-review-tab="vocab_srs">
+          🧠 Từ vựng cần ôn (SRS) <span class="tab-badge" id="rv-count-vocab">0</span>
+        </button>
+        <button type="button" class="sub-tab" data-review-tab="sentences">
+          🔖 Câu cần ôn <span class="tab-badge" id="rv-count-sentences">0</span>
+        </button>
+      </div>
+
+      <!-- Sub-panel A: SRS Vocabulary Review -->
+      <div id="review-vocab-panel">
+        <div class="filter-bar srs-filter-bar">
+          <div class="filter-group">
+            <span class="filter-label">Chế độ ôn:</span>
+            <div class="segmented" id="srs-mode-seg">
+              <button type="button" class="seg-btn active" data-value="flashcard">🃏 Flashcard</button>
+              <button type="button" class="seg-btn" data-value="cloze">⌨️ Điền câu (Cloze)</button>
+              <button type="button" class="seg-btn" data-value="audio">🎧 Nghe → Gõ</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Nguồn từ:</span>
+            <select id="srs-scope-select" class="select-control">
+              <option value="due" selected>Đến hạn hôm nay (★ Lưu ý)</option>
+              <option value="all_flagged">Tất cả từ ★ Lưu ý</option>
+              <option value="listening">★ Lưu ý từ Listening</option>
+              <option value="reading">★ Lưu ý từ Reading</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <span class="srs-progress-pill" id="srs-progress-pill">0 từ cần ôn</span>
+          </div>
+        </div>
+
+        <div id="srs-stage" class="srs-stage"></div>
+      </div>
+
+      <!-- Sub-panel B: Saved Sentences Review -->
+      <div id="review-sentences-panel" class="hidden">
+        <div class="filter-bar bm-filter-bar">
+          <div class="filter-group">
+            <span class="filter-label">Kỹ năng:</span>
+            <div class="segmented" id="bm-filter-skill">
+              <button type="button" class="seg-btn active" data-value="all">Tất cả</button>
+              <button type="button" class="seg-btn" data-value="reading">📖 Đọc chưa hiểu</button>
+              <button type="button" class="seg-btn" data-value="listening">🎧 Nghe chưa kỹ</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Trạng thái:</span>
+            <select id="bm-filter-status" class="select-control">
+              <option value="unresolved" selected>Chưa giải quyết</option>
+              <option value="resolved">Đã hiểu / Đã nghe rõ</option>
+              <option value="all">Tất cả</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Cuốn sách:</span>
+            <select id="bm-filter-book" class="select-control">
+              <option value="all">Tất cả Cambridge (1–21)</option>
+            </select>
+          </div>
+
+          <div class="filter-group para-search-group">
+            <input
+              type="search"
+              id="bm-quick-search"
+              class="text-input"
+              placeholder="Tìm nội dung câu hoặc ghi chú..."
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span id="bm-result-summary">Hiển thị 0 câu cần ôn</span>
+        </div>
+
+        <audio id="bm-clip-audio" preload="metadata"></audio>
+        <div id="bookmarks-list" class="bookmarks-list"></div>
+        <div id="bookmarks-empty" class="empty-state hidden">
+          <p>Chưa có câu nào được đánh dấu. Khi đọc hoặc nghe bài, bấm <strong>🔖 Đánh dấu câu</strong> (hoặc nhấn phím <strong>M</strong> khi đang nghe / giữ <strong>Alt + Click</strong> vào câu) để lưu lại ôn tập!</p>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <!-- Quick Vocab Popover (1-tap mark while reading/listening) -->
+  <div id="quick-vocab-popover" class="quick-vocab-popover hidden" role="dialog" aria-label="Tra nhanh từ vựng">
+    <div class="qvp-head">
+      <div class="qvp-word-wrap">
+        <button type="button" id="qvp-speak-btn" class="speak-btn" title="Nghe phát âm">🔊</button>
+        <strong id="qvp-word" class="qvp-word"></strong>
+        <span id="qvp-pos" class="qvp-pos"></span>
+        <span id="qvp-cefr" class="cefr-badge"></span>
+      </div>
+      <button type="button" id="qvp-close-btn" class="icon-close-btn" aria-label="Đóng">&times;</button>
+    </div>
+    <div id="qvp-ipa" class="qvp-ipa"></div>
+    <div id="qvp-meaning" class="qvp-meaning"></div>
+    <div class="qvp-actions">
+      <button type="button" id="qvp-flag-btn" class="btn btn-sm btn-primary">☆ Lưu ôn tập</button>
+      <button type="button" id="qvp-jump-btn" class="btn btn-sm btn-ghost">📍 Dóng thẻ từ &rarr;</button>
+    </div>
+  </div>
 
   <!-- Context Modal (for clicking Source Tags in Screen 1) -->
   <div id="context-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
@@ -477,10 +642,56 @@
     </div>
   </div>
 
+  <!-- Floating Return-to-Passage Portal (shows when away from active Reading/Listening passage) -->
+  <div id="return-passage-portal" class="return-portal hidden" role="region" aria-label="Quay lại bài đang học">
+    <button type="button" id="btn-return-passage" class="return-portal-main" title="Quay lại ngay bài đang học">
+      <span id="return-portal-icon" class="return-portal-icon">📖</span>
+      <span class="return-portal-text">
+        <span class="return-portal-kicker">Đang học</span>
+        <strong id="return-portal-label">Cam 21 • T2 • L1</strong>
+      </span>
+      <span class="return-portal-arrow">&rarr;</span>
+    </button>
+    <div id="return-portal-audio-controls" class="return-portal-audio hidden" aria-label="Điều khiển audio nhanh">
+      <button type="button" id="portal-audio-back" class="portal-audio-btn" title="Lùi 5 giây">-5s</button>
+      <button type="button" id="portal-audio-play" class="portal-audio-btn portal-audio-play" title="Phát / Tạm dừng">▶</button>
+      <button type="button" id="portal-audio-fwd" class="portal-audio-btn" title="Tua tới 5 giây">+5s</button>
+      <span id="portal-audio-time" class="portal-audio-time">0:00</span>
+    </div>
+    <button type="button" id="btn-dismiss-portal" class="return-portal-close" title="Ẩn cổng chờ này" aria-label="Ẩn">&times;</button>
+  </div>
+
+  <!-- IELTS Computer-Delivered Highlighter Mini Toolbar -->
+  <div id="ielts-hl-toolbar" class="ielts-hl-toolbar hidden" role="toolbar" aria-label="Bút tô sáng IELTS">
+    <button type="button" class="hl-swatch hl-swatch-yellow" data-hl-color="yellow" title="Tô màu vàng"></button>
+    <button type="button" class="hl-swatch hl-swatch-green" data-hl-color="green" title="Tô màu xanh lá"></button>
+    <button type="button" class="hl-swatch hl-swatch-blue" data-hl-color="blue" title="Tô màu xanh dương"></button>
+    <button type="button" class="hl-swatch hl-swatch-pink" data-hl-color="pink" title="Tô màu hồng"></button>
+    <span class="hl-sep"></span>
+    <button type="button" id="hl-note-btn" class="hl-action-btn hl-note-trigger" title="Thêm hoặc sửa ghi chú (Note) cho đoạn này">📝 Note</button>
+    <span class="hl-sep hidden" id="hl-remove-sep"></span>
+    <button type="button" id="hl-remove-one-btn" class="hl-action-btn hidden" title="Bỏ tô màu đoạn này">✕ Bỏ màu</button>
+    <button type="button" id="hl-clear-all-btn" class="hl-action-btn hidden" title="Xóa toàn bộ bút tô sáng trên trang này">🧹 Xóa hết</button>
+  </div>
+
+  <!-- IELTS Inline Note Popover -->
+  <div id="ielts-note-popover" class="ielts-note-popover hidden" role="dialog" aria-label="Ghi chú IELTS">
+    <div class="inp-head">
+      <span>📝 Ghi chú (Note)</span>
+      <button type="button" id="inp-close-btn" class="icon-close-btn" aria-label="Đóng">&times;</button>
+    </div>
+    <div id="inp-quote" class="inp-quote"></div>
+    <textarea id="inp-textarea" class="inp-textarea" rows="3" placeholder="Nhập ghi chú của bạn cho đoạn này (Ctrl + Enter để lưu)..."></textarea>
+    <div class="inp-actions">
+      <button type="button" id="inp-delete-btn" class="btn btn-ghost btn-sm hidden">🗑 Xóa note</button>
+      <button type="button" id="inp-save-btn" class="btn btn-primary btn-sm">✓ Lưu note</button>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=29" defer></script>
+  <script src="./app.js?v=55" defer></script>
 </body>
 </html>
 

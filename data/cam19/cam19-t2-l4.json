@@ -531,7 +531,7 @@
       "word": "trait",
       "ipa": "/treɪt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -545,7 +545,7 @@
       "word": "rounded",
       "ipa": "/ˈraʊn.dɪd/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -652,7 +652,7 @@
       "word": "disc",
       "ipa": "/dɪsk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "C1",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -780,7 +780,7 @@
       "word": "prey",
       "ipa": "/preɪ/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -810,7 +810,7 @@
       "word": "lung",
       "ipa": "/lʌŋ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -880,7 +880,7 @@
       "word": "oxygen",
       "ipa": "/ˈɒk.sɪ.dʒən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -901,7 +901,7 @@
       "word": "transport",
       "ipa": "/trænˈspɔːt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Transport & Infrastructure"
@@ -1102,7 +1102,7 @@
       "word": "structure",
       "ipa": "/ˈstrʌk.tʃər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -1480,7 +1480,7 @@
       "word": "incredibly",
       "ipa": "/ɪnˈkred.ə.bli/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -1540,7 +1540,7 @@
       "word": "extreme",
       "ipa": "/ɪkˈstriːm/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1815,7 +1815,7 @@
       "word": "protein",
       "ipa": "/ˈprəʊ.tiːn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -1926,7 +1926,7 @@
       "word": "determine",
       "ipa": "/dɪˈtɜː.mɪn/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -2107,7 +2107,7 @@
       "word": "seaweed",
       "ipa": "/ˈsiː.wiːd/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Agriculture & Food"
@@ -2337,7 +2337,7 @@
       "word": "approximately",
       "ipa": "/əˈprɒk.sɪ.mət.li/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -2445,7 +2445,7 @@
       "word": "researcher",
       "ipa": "/rɪˈsɜː.tʃər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Work & Career"
@@ -2522,7 +2522,7 @@
       "word": "shape",
       "ipa": "/ʃeɪp/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -2736,6 +2736,409 @@
       ],
       "found_in": "question",
       "context": "They are not considered to be endangered."
+    },
+    {
+      "word": "blood",
+      "ipa": "/blʌd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "máu",
+      "word_family": [
+        "blood (v.)",
+        "bleed (v.)",
+        "bleeding (n.)",
+        "bleeding (adj.)",
+        "bloody (adj.)",
+        "bloodless (adj.)",
+        "bloodied (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Instead, oxygen and also blood are transported in a fluid that fills the cavity of the body."
+    },
+    {
+      "word": "breathing",
+      "ipa": "/ˈbriːðɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "hơi thở, sự hô hấp",
+      "word_family": [
+        "breath (n.)",
+        "breathe (v.)",
+        "breathable (adj.)",
+        "unbreathable (adj.)",
+        "breather (n.)",
+        "breathless (adj.)",
+        "breathlessly (adv.)",
+        "breathlessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Within the body, there are no lungs or any organs for breathing at all."
+    },
+    {
+      "word": "concerned",
+      "ipa": "/kənˈsɜːnd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Work & Career",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "quan tâm, lo ngại",
+      "word_family": [
+        "concern (n./v.)",
+        "concernedly (adv.)",
+        "unconcerned (adj.)",
+        "concerning (adj.)",
+        "concerning (prep.)"
+      ],
+      "found_in": "passage",
+      "context": "As far as the tardigrade's head is concerned, the best way I can describe this is that it looks rather strange - a bit squashed even - though many of the websites I looked at described its appearance as cute."
+    },
+    {
+      "word": "describe",
+      "ipa": "/dɪˈskraɪb/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "mô tả, diễn tả",
+      "word_family": [
+        "description (n.)",
+        "descriptive (adj.)",
+        "descriptively (adv.)",
+        "describable (adj.)",
+        "indescribable (adj.)",
+        "indescribably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "As I say, there are many different species of tardigrade, too many to describe here, but generally speaking, the different species share similar physical traits."
+    },
+    {
+      "word": "event",
+      "ipa": "/ɪˈvent/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự kiện",
+      "word_family": [
+        "eventful (adj.)",
+        "eventfully (adv.)",
+        "uneventful (adj.)",
+        "uneventfully (adv.)",
+        "eventual (adj.)",
+        "eventually (adv.)",
+        "eventuality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It has been said that tardigrades could survive long after human beings have been wiped out, even in the event of an asteroid hitting the earth."
+    },
+    {
+      "word": "exactly",
+      "ipa": "/ɪɡˈzæktli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "chính xác, đích xác",
+      "word_family": [
+        "exact (adj.)",
+        "exact (v.)",
+        "exactness (n.)",
+        "exactitude (n.)",
+        "exacting (adj.)",
+        "inexact (adj.)",
+        "inexactly (adv.)",
+        "inexactness (n.)",
+        "inexactitude (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Which isn't exactly very scientific."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "There's been some interesting research which has found that tardigrades are capable of surviving radiation and very high pressure, and they're also able to withstand temperatures as cold as minus 200 degrees centigrade."
+    },
+    {
+      "word": "lake",
+      "ipa": "/leɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hồ",
+      "word_family": [],
+      "found_in": "both",
+      "context": "In a variety of habitats, most commonly on the bed of a lake, or on many kinds of plants, or in very wet environments."
+    },
+    {
+      "word": "millimeter",
+      "ipa": "/ˈmɪlimiːtər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "mi-li-mét",
+      "word_family": [
+        "meter (n.)",
+        "metric (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Though the largest species can grow to be 1.2 millimeters in length, they are also sometimes called water bears, water because that's where they thrive best."
+    },
+    {
+      "word": "normal",
+      "ipa": "/ˈnɔː.məl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Education & Learning",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "bình thường, thông lệ",
+      "word_family": [
+        "norm (n.)",
+        "normal (n.)",
+        "normally (adv.)",
+        "normality (n.)",
+        "normalcy (n.)",
+        "normalize (v.)",
+        "normalise (v.)",
+        "normalization (n.)",
+        "normalisation (n.)",
+        "normative (adj.)",
+        "normatively (adv.)",
+        "abnormal (adj.)",
+        "abnormally (adv.)",
+        "abnormality (n.)",
+        "subnormal (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "That's t u n, by retracting their head and legs, and their metabolism drops to less than 1% of normal levels."
+    },
+    {
+      "word": "project",
+      "ipa": "/ˈprɒdʒ.ekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dự án",
+      "word_family": [
+        "project (v.)",
+        "projected (adj.)",
+        "projection (n.)",
+        "projector (n.)",
+        "projectile (n.)",
+        "projectile (adj.)",
+        "projectionist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "For my project on invertebrates, I chose to study tardigrades."
+    },
+    {
+      "word": "repeated",
+      "ipa": "/rɪˈpiː.tɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning"
+      ],
+      "meaning_vi": "lặp đi lặp lại",
+      "word_family": [
+        "repeat (v.)",
+        "repeat (n.)",
+        "repeatedly (adv.)",
+        "repetition (n.)",
+        "repetitive (adj.)",
+        "repetitively (adv.)",
+        "repetitiveness (n.)",
+        "repetitious (adj.)",
+        "repeatable (adj.)",
+        "unrepeatable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "There was a report that, in 1948 a 120-year-old tun was revived, but this experiment has never been repeated."
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà khoa học",
+      "word_family": [
+        "science (n.)",
+        "scientific (adj.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "In 2016, scientists revived two tardigrades that had been tuns for more than 30 years."
+    },
+    {
+      "word": "similar",
+      "ipa": "/ˈsɪm.ɪ.lər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tương tự, gần giống nhau",
+      "word_family": [
+        "similarity (n.)",
+        "similarly (adv.)",
+        "dissimilar (adj.)",
+        "dissimilarity (n.)",
+        "dissimilarly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "As I say, there are many different species of tardigrade, too many to describe here, but generally speaking, the different species share similar physical traits."
+    },
+    {
+      "word": "surviving",
+      "ipa": "/səˈvaɪvɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "còn sống sót",
+      "word_family": [
+        "survival (n.)",
+        "survive (v.)",
+        "survivor (n.)"
+      ],
+      "found_in": "passage",
+      "context": "There's been some interesting research which has found that tardigrades are capable of surviving radiation and very high pressure, and they're also able to withstand temperatures as cold as minus 200 degrees centigrade."
+    },
+    {
+      "word": "wipe",
+      "ipa": "/waɪp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career"
+      ],
+      "meaning_vi": "lau chùi, lau sạch",
+      "word_family": [
+        "wipe (n.)",
+        "wiper (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It has been said that tardigrades could survive long after human beings have been wiped out, even in the event of an asteroid hitting the earth."
+    },
+    {
+      "word": "squashed",
+      "ipa": "/skwɒʃt/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "bị chen chúc, chật ních",
+      "word_family": [
+        "squash (n.)",
+        "squash (v.)",
+        "squashy (adj.)",
+        "squashiness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "As far as the tardigrade's head is concerned, the best way I can describe this is that it looks rather strange - a bit squashed even - though many of the websites I looked at described its appearance as cute."
+    },
+    {
+      "word": "thriving",
+      "ipa": "/ˈθraɪ.vɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phát đạt, thịnh vượng",
+      "word_family": [
+        "thrive (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Some researchers have described them as thriving."
     }
   ],
   "phrasal_verbs": [
@@ -2823,7 +3226,7 @@
     },
     {
       "phrase": "prey on",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -2941,5 +3344,367 @@
         "Environment & Nature"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam19/cam19-t2-l4.mp3",
+  "audio_duration": 477.27,
+  "audio_sync": [
+    [
+      0,
+      11,
+      107,
+      0,
+      7.48
+    ],
+    [
+      0,
+      108,
+      164,
+      8.48,
+      12.7
+    ],
+    [
+      0,
+      165,
+      216,
+      63.21,
+      67.51
+    ],
+    [
+      1,
+      9,
+      71,
+      70.99,
+      75.19
+    ],
+    [
+      1,
+      72,
+      143,
+      75.71,
+      80.11
+    ],
+    [
+      1,
+      144,
+      245,
+      80.95,
+      87.67
+    ],
+    [
+      1,
+      246,
+      332,
+      88.6,
+      94.66
+    ],
+    [
+      1,
+      333,
+      490,
+      94.66,
+      107.56
+    ],
+    [
+      1,
+      491,
+      529,
+      107.56,
+      108.94
+    ],
+    [
+      1,
+      530,
+      631,
+      110.06,
+      116.26
+    ],
+    [
+      1,
+      632,
+      728,
+      117.04,
+      125.48
+    ],
+    [
+      2,
+      0,
+      161,
+      126.77,
+      137.85
+    ],
+    [
+      2,
+      162,
+      232,
+      138.53,
+      143.97
+    ],
+    [
+      2,
+      233,
+      303,
+      144.55,
+      149.91
+    ],
+    [
+      2,
+      304,
+      359,
+      150.55,
+      154.29
+    ],
+    [
+      2,
+      360,
+      417,
+      155.07,
+      159.05
+    ],
+    [
+      2,
+      418,
+      443,
+      159.61,
+      161.27
+    ],
+    [
+      2,
+      444,
+      479,
+      161.93,
+      164.53
+    ],
+    [
+      2,
+      480,
+      551,
+      165.09,
+      170.31
+    ],
+    [
+      2,
+      552,
+      623,
+      171.01,
+      175.47
+    ],
+    [
+      2,
+      624,
+      716,
+      176.17,
+      183.31
+    ],
+    [
+      2,
+      717,
+      925,
+      184.57,
+      197.91
+    ],
+    [
+      2,
+      926,
+      962,
+      198.49,
+      200.91
+    ],
+    [
+      2,
+      963,
+      1078,
+      201.63,
+      209.97
+    ],
+    [
+      2,
+      1079,
+      1134,
+      210.51,
+      214.13
+    ],
+    [
+      3,
+      0,
+      31,
+      215.37,
+      217.75
+    ],
+    [
+      3,
+      32,
+      75,
+      218.29,
+      221.09
+    ],
+    [
+      3,
+      76,
+      194,
+      221.09,
+      230.69
+    ],
+    [
+      3,
+      195,
+      414,
+      231.73,
+      247.01
+    ],
+    [
+      3,
+      415,
+      485,
+      247.53,
+      253.69
+    ],
+    [
+      3,
+      486,
+      630,
+      259.04,
+      268.02
+    ],
+    [
+      4,
+      0,
+      115,
+      268.89,
+      277.01
+    ],
+    [
+      4,
+      116,
+      151,
+      277.75,
+      280.21
+    ],
+    [
+      4,
+      152,
+      261,
+      280.75,
+      289.61
+    ],
+    [
+      4,
+      262,
+      419,
+      290.37,
+      300.53
+    ],
+    [
+      4,
+      420,
+      474,
+      300.53,
+      305.21
+    ],
+    [
+      4,
+      475,
+      561,
+      306.13,
+      313.13
+    ],
+    [
+      4,
+      562,
+      671,
+      313.91,
+      323.49
+    ],
+    [
+      4,
+      672,
+      793,
+      324.31,
+      332.67
+    ],
+    [
+      4,
+      794,
+      833,
+      333.62,
+      336.28
+    ],
+    [
+      5,
+      0,
+      86,
+      337.48,
+      345.48
+    ],
+    [
+      5,
+      87,
+      146,
+      346.08,
+      349.5
+    ],
+    [
+      5,
+      147,
+      292,
+      350.24,
+      361.66
+    ],
+    [
+      5,
+      293,
+      413,
+      362.36,
+      370
+    ],
+    [
+      6,
+      0,
+      68,
+      371.29,
+      375.49
+    ],
+    [
+      6,
+      69,
+      217,
+      376.05,
+      386.35
+    ],
+    [
+      6,
+      218,
+      396,
+      387.09,
+      399.51
+    ],
+    [
+      6,
+      397,
+      446,
+      400.31,
+      403.85
+    ],
+    [
+      6,
+      447,
+      497,
+      405.1,
+      408.2
+    ],
+    [
+      7,
+      11,
+      37,
+      411.36,
+      413.1
+    ],
+    [
+      7,
+      38,
+      94,
+      413.78,
+      417.32
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Tardigrades</span></span></div><div><div><ul><li><span><span>more</span><span> </span><span>than</span><span> </span><span>1</span><span>,</span><span>000</span><span> </span><span>species</span><span>, </span><span>0</span><span>.</span><span>05-1</span><span>.</span><span>2</span><span> </span><span>millimetres</span><span> </span><span>long</span></span></li><li><span><span>also</span><span> </span><span>known</span><span> </span><span>as</span><span> </span><span>water</span><span> '</span><span>bears</span><span>' (</span><span>due</span><span> </span><span>to</span><span> </span><span>how</span><span> </span><span>they</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span><span>) </span><span>and</span><span> '</span><span>moss</span><span> </span><span>piglets</span><span>'</span></span></li></ul></div><div><strong><span><span>Physical</span><span> </span><span>appearance</span></span></strong><ul><li><span><span>a</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span><span>round</span><span> </span><span>body</span><span> </span><span>and</span><span> </span><span>four</span><span> </span><span>pairs</span><span> </span><span>of</span><span> </span><span>legs</span></span></li><li><span><span>claws</span><span> </span><span>or</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span><span>for</span><span> </span><span>gripping</span></span></li><li><span><span>absence</span><span> </span><span>of</span><span> </span><span>respiratory</span><span> </span><span>organs</span></span></li><li><span><span>body</span><span> </span><span>filled</span><span> </span><span>with</span><span> </span><span>a</span><span> </span><span>liquid</span><span> </span><span>that</span><span> </span><span>carries</span><span> </span><span>both</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span><span>and</span><span> </span><span>blood</span></span></li><li><span><span>mouth</span><span> </span><span>shaped</span><span> </span><span>like</span><span> </span><span>a</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>with</span><span> </span><span>teeth</span><span> </span><span>called</span><span> </span><span>stylets</span></span></li></ul></div><div><strong><span><span>Habitat</span></span></strong><ul><li><span><span>often</span><span> </span><span>found</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>bottom</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>lake</span><span> </span><span>or</span><span> </span><span>on</span><span> </span><span>plants</span></span></li><li><span><span>very</span><span> </span><span>resilient</span><span> </span><span>and</span><span> </span><span>can</span><span> </span><span>exist</span><span> </span><span>in</span><span> </span><span>very</span><span> </span><span>low</span><span> </span><span>or</span><span> </span><span>high</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span></span></li></ul></div><div><strong><span><span>Cryptobiosis</span></span></strong><ul><li><span><span>In</span><span> </span><span>dry</span><span> </span><span>conditions</span><span>, </span><span>they</span><span> </span><span>roll</span><span> </span><span>into</span><span> </span><span>a</span><span> </span><span>ball</span><span> </span><span>called</span><span> </span><span>a</span><span> '</span><span>tun</span><span>'.</span></span></li><li><span><span>They</span><span> </span><span>stay</span><span> </span><span>alive</span><span> </span><span>with</span><span> </span><span>a</span><span> </span><span>much</span><span> </span><span>lower</span><span> </span><span>metabolism</span><span> </span><span>than</span><span> </span><span>usual</span><span>.</span></span></li><li><span><span>A</span><span> </span><span>type</span><span> </span><span>of</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>ensures</span><span> </span><span>their</span><span> </span><span>DNA</span><span> </span><span>is</span><span> </span><span>not</span><span> </span><span>damaged</span><span>.</span></span></li><li><span><span>Research</span><span> </span><span>is</span><span> </span><span>underway</span><span> </span><span>to</span><span> </span><span>find</span><span> </span><span>out</span><span> </span><span>how</span><span> </span><span>many</span><span> </span><span>days</span><span> </span><span>they</span><span> </span><span>can</span><span> </span><span>stay</span><span> </span><span>alive</span><span> </span><span>in</span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>.</span></span></li></ul></div><div><strong><span><span>Feeding</span></span></strong><ul><li><span><span>consume</span><span> </span><span>liquids</span><span>, </span><span>e</span><span>.</span><span>g</span><span>., </span><span>those</span><span> </span><span>found</span><span> </span><span>in</span><span> </span><span>moss</span><span> </span><span>or</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span></span></li><li><span><span>may</span><span> </span><span>eat</span><span> </span><span>other</span><span> </span><span>tardigrades</span></span></li></ul></div><div><strong><span><span>Conservation</span><span> </span><span>status</span></span></strong><ul><li><span><span>They</span><span> </span><span>are</span><span> </span><span>not</span><span> </span><span>considered</span><span> </span><span>to</span><span> </span><span>be</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>.</span></span></li></ul></div></div></div></div></div>"
 }

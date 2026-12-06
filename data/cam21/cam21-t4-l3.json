@@ -355,7 +355,7 @@
       "word": "rush",
       "ipa": "/rʌʃ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -415,7 +415,7 @@
       "word": "elderly",
       "ipa": "/ˈel.dəl.i/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -451,7 +451,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -529,7 +529,7 @@
       "word": "commercial",
       "ipa": "/kəˈmɜː.ʃəl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -910,7 +910,7 @@
       "word": "automatically",
       "ipa": "/ˌɔː.təˈmæt.ɪ.kəl.i/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation"
       ],
@@ -929,7 +929,7 @@
       "word": "condition",
       "ipa": "/kənˈdɪʃ.ən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1231,7 +1231,7 @@
       "word": "assignment",
       "ipa": "/əˈsaɪn.mənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1439,7 +1439,7 @@
       "word": "creativity",
       "ipa": "/ˌkriː.eɪˈtɪv.ə.ti/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language",
         "Work & Career"
@@ -1567,6 +1567,713 @@
       ],
       "found_in": "question",
       "context": "restriction of cars to certain areas"
+    },
+    {
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "e rằng, rất tiếc (dùng để từ chối hoặc xác nhận một cách lịch sự)",
+      "word_family": [
+        "unafraid (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "hmm, I'm afraid so."
+    },
+    {
+      "word": "apartment",
+      "ipa": "/əˈpɑːt.mənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "căn hộ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "But I think the solution is to design multi-storey apartment blocks."
+    },
+    {
+      "word": "block",
+      "ipa": "/blɒk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "tòa nhà, khối nhà",
+      "word_family": [
+        "block (v.)",
+        "blockage (n.)",
+        "blocked (adj.)",
+        "unblocked (adj.)",
+        "blocking (n.)",
+        "unblock (v.)"
+      ],
+      "found_in": "passage",
+      "context": "But I think the solution is to design multi-storey apartment blocks."
+    },
+    {
+      "word": "contact",
+      "ipa": "/ˈkɒntækt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Science & Space",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "liên lạc, liên hệ",
+      "word_family": [
+        "contact (v.)",
+        "contactable (adj.)",
+        "contactless (adj.)",
+        "non-contact (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They recognize signs of illness, and contact a doctor automatically."
+    },
+    {
+      "word": "continue",
+      "ipa": "/kənˈtɪnjuː/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tiếp tục",
+      "word_family": [
+        "continual (adj.)",
+        "continually (adv.)",
+        "continued (adj.)",
+        "continuing (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuous (adj.)",
+        "continuously (adv.)",
+        "continuum (n.)",
+        "discontinue (v.)",
+        "discontinuation (n.)",
+        "discontinuity (n.)",
+        "discontinuous (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Like when children leave school and start working, but still continue to live with their parents for many years."
+    },
+    {
+      "word": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "thiết kế",
+      "word_family": [
+        "design (v.)",
+        "designed (adj.)",
+        "designer (n.)",
+        "designing (adj.)",
+        "redesign (n.)",
+        "redesign (v.)",
+        "redesigned (adj.)",
+        "well-designed (adj.)",
+        "undesigned (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But I think the solution is to design multi-storey apartment blocks."
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thảo luận, bàn bạc",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You will hear two architecture students called Mia and Leo discussing their presentation on houses of the future."
+    },
+    {
+      "word": "discussion",
+      "ipa": "/dɪˈskʌʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "cuộc thảo luận",
+      "word_family": [
+        "discuss (v.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Before you hear the rest of the discussion, you have some time to look at questions 24 to 30."
+    },
+    {
+      "word": "electric",
+      "ipa": "/ɪˈlektrɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "chạy bằng điện",
+      "word_family": [
+        "electric (n.)",
+        "electrical (adj.)",
+        "electrically (adv.)",
+        "electrician (n.)",
+        "electricity (n.)",
+        "electrics (n.)",
+        "electrify (v.)",
+        "electrification (n.)",
+        "electrifying (adj.)",
+        "electrified (adj.)",
+        "electron (n.)",
+        "electronic (adj.)",
+        "electronically (adv.)",
+        "electronics (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Wouldn't it be good if there were bike sheds with charging points, so people could store their electric bikes securely and charge them up at the same time?"
+    },
+    {
+      "word": "focus",
+      "ipa": "/ˈfəʊ.kəs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "History & Archaeology",
+        "Media & Communication",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "tập trung vào",
+      "word_family": [
+        "focus (n.)",
+        "focal (adj.)",
+        "focused (adj.)",
+        "unfocused (adj.)",
+        "refocus (v.)"
+      ],
+      "found_in": "both",
+      "context": "We'd better decide now what type of housing we're going to focus on."
+    },
+    {
+      "word": "housing",
+      "ipa": "/ˈhaʊzɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "nhà ở, chỗ ở",
+      "word_family": [
+        "house (n.)",
+        "house (v.)",
+        "household (n.)",
+        "household (adj.)",
+        "householder (n.)",
+        "rehouse (v.)",
+        "unhoused (adj.)"
+      ],
+      "found_in": "both",
+      "context": "We'd better decide now what type of housing we're going to focus on."
+    },
+    {
+      "word": "illness",
+      "ipa": "/ˈɪlnəs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "bệnh tật, sự ốm đau",
+      "word_family": [
+        "ill (adj.)",
+        "ill (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "They recognize signs of illness, and contact a doctor automatically."
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But it would greatly improve how you feel if you live in an urban high-rise."
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tăng, làm tăng lên",
+      "word_family": [
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "OK, how about increased use of roof space on high-rise buildings for gardens?"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "But I think your suggestion about intergenerational living might be more interesting."
+    },
+    {
+      "word": "laptop",
+      "ipa": "/ˈlæp.tɒp/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "máy tính xách tay",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Yes, I think homes of the future will all need access to a shared working space, somewhere in the same building or a group of houses where people can go and work instead of just having a laptop on the kitchen table."
+    },
+    {
+      "word": "likely",
+      "ipa": "/ˈlaɪk.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "có khả năng xảy ra",
+      "word_family": [
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)"
+      ],
+      "found_in": "passage",
+      "context": "That's likely to become more important."
+    },
+    {
+      "word": "mainly",
+      "ipa": "/ˈmeɪn.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "chủ yếu",
+      "word_family": [
+        "main (adj.)",
+        "main (n.)"
+      ],
+      "found_in": "passage",
+      "context": "OK, now I think the future demand is mainly going to be for accommodation in urban areas."
+    },
+    {
+      "word": "mirror",
+      "ipa": "/ˈmɪr.ər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "cái gương soi",
+      "word_family": [
+        "mirror (v.)",
+        "mirrored (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Yes, have you heard about those smart bathroom mirrors which can monitor people's health?"
+    },
+    {
+      "word": "neighbour",
+      "ipa": "/ˈneɪbə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "hàng xóm, người sống kế bên",
+      "word_family": [
+        "neighbour (v.)",
+        "neighbourhood (n.)",
+        "neighbouring (adj.)",
+        "neighbourly (adj.)",
+        "neighbourliness (n.)",
+        "unneighbourly (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I saw a scheme for communal vegetable plots where neighbours could decide what to grow together."
+    },
+    {
+      "word": "organize",
+      "ipa": "/ˈɔː.ɡə.naɪz/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tổ chức, sắp xếp",
+      "word_family": [
+        "organization (n.)",
+        "organizational (adj.)",
+        "organizationally (adv.)",
+        "organized (adj.)",
+        "organizer (n.)",
+        "disorganize (v.)",
+        "disorganization (n.)",
+        "disorganized (adj.)",
+        "unorganized (adj.)",
+        "reorganize (v.)",
+        "reorganization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "hmm, or come up with original ways of organizing space."
+    },
+    {
+      "word": "roof",
+      "ipa": "/ruːf/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "mái nhà, mái vòm",
+      "word_family": [
+        "roof (v.)",
+        "roofing (n.)",
+        "roofer (n.)",
+        "rooftop (n.)",
+        "rooftop (adj.)",
+        "roofed (adj.)",
+        "roofless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "OK, how about increased use of roof space on high-rise buildings for gardens?"
+    },
+    {
+      "word": "serious",
+      "ipa": "/ˈsɪəriəs/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "nghiêm trọng",
+      "word_family": [
+        "seriously (adv.)",
+        "seriousness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "People might worry about conditions which aren't serious at all."
+    },
+    {
+      "word": "shared",
+      "ipa": "/ʃeəd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "dùng chung, sinh hoạt chung",
+      "word_family": [
+        "share (n./v.)",
+        "unshared (adj.)",
+        "sharing (n.)",
+        "shareholder (n.)",
+        "shareholding (n.)"
+      ],
+      "found_in": "both",
+      "context": "Yes, I think homes of the future will all need access to a shared working space, somewhere in the same building or a group of houses where people can go and work instead of just having a laptop on the kitchen table."
+    },
+    {
+      "word": "smart",
+      "ipa": "/smɑːt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "gọn gàng, lịch sự, bảnh bao",
+      "word_family": [
+        "smart (v.)",
+        "smart (n.)",
+        "smart (adv.)",
+        "smartly (adv.)",
+        "smartness (n.)",
+        "smarten (v.)",
+        "outsmart (v.)"
+      ],
+      "found_in": "both",
+      "context": "Yes, have you heard about those smart bathroom mirrors which can monitor people's health?"
+    },
+    {
+      "word": "specially",
+      "ipa": "/ˈspeʃ.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Media & Communication",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Science & Space"
+      ],
+      "meaning_vi": "một cách đặc biệt, riêng biệt",
+      "word_family": [
+        "special (adj.)",
+        "special (n.)",
+        "specialisation (n.)",
+        "specialise (v.)",
+        "specialised (adj.)",
+        "specialist (n.)",
+        "specialist (adj.)",
+        "specialism (n.)",
+        "speciality (n.)",
+        "specialization (n.)",
+        "specialize (v.)",
+        "specialized (adj.)",
+        "specialty (n.)"
+      ],
+      "found_in": "both",
+      "context": "Or when an elderly relative moves in with the family, it would mean they could still have their own space specially designed for their needs."
+    },
+    {
+      "word": "suggestion",
+      "ipa": "/səˈdʒes.tʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "đề xuất, gợi ý",
+      "word_family": [
+        "suggest (v.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Are we meant to come up with creative new suggestions for these houses?"
+    },
+    {
+      "word": "transport",
+      "ipa": "/trænˈspɔːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Technology & Innovation",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "vận chuyển, chuyên chở",
+      "word_family": [
+        "transport (n.)",
+        "transportation (n.)",
+        "transporter (n.)",
+        "transportable (adj.)",
+        "transportability (n.)"
+      ],
+      "found_in": "passage",
+      "context": "What about transport?"
+    },
+    {
+      "word": "cycle",
+      "ipa": "/ˈsaɪ.kəl/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "chu trình, vòng tuần hoàn",
+      "word_family": [
+        "cycle (v.)",
+        "cyclic (adj.)",
+        "cyclical (adj.)",
+        "cyclically (adv.)",
+        "cycling (n.)",
+        "cyclist (n.)",
+        "bicycle (n.)",
+        "bicycle (v.)",
+        "bicyclist (n.)",
+        "tricycle (n.)",
+        "unicycle (n.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "recycled (adj.)",
+        "recycling (n.)"
+      ],
+      "found_in": "passage",
+      "context": "That would encourage more people to cycle instead of using their car."
+    },
+    {
+      "word": "doctor",
+      "ipa": "/ˈdɒktə(r)/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "giả mạo, chỉnh sửa gian lận (số liệu, doanh số)",
+      "word_family": [
+        "doctor (n.)",
+        "doctoral (adj.)",
+        "doctorate (n.)",
+        "doctored (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They recognize signs of illness, and contact a doctor automatically."
     }
   ],
   "phrasal_verbs": [
@@ -1583,7 +2290,7 @@
     },
     {
       "phrase": "refer to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -1688,7 +2395,7 @@
     },
     {
       "phrase": "lead to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics"
       ],
@@ -1813,5 +2520,507 @@
         "Agriculture & Food"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam21/cam21-t4-l3.mp3",
+  "audio_duration": 390.3,
+  "audio_sync": [
+    [
+      0,
+      10,
+      21,
+      0,
+      0.78
+    ],
+    [
+      0,
+      22,
+      135,
+      1.86,
+      9.78
+    ],
+    [
+      0,
+      136,
+      189,
+      11.03,
+      16.21
+    ],
+    [
+      0,
+      190,
+      239,
+      41.55,
+      46.65
+    ],
+    [
+      1,
+      4,
+      72,
+      50.01,
+      53.69
+    ],
+    [
+      2,
+      4,
+      28,
+      53.99,
+      55.49
+    ],
+    [
+      2,
+      29,
+      42,
+      55.49,
+      56.49
+    ],
+    [
+      3,
+      4,
+      24,
+      57.45,
+      58.33
+    ],
+    [
+      3,
+      25,
+      96,
+      59.07,
+      62.21
+    ],
+    [
+      4,
+      4,
+      21,
+      62.97,
+      64.05
+    ],
+    [
+      4,
+      22,
+      91,
+      64.41,
+      68.33
+    ],
+    [
+      4,
+      92,
+      122,
+      69.13,
+      70.69
+    ],
+    [
+      4,
+      123,
+      186,
+      71.09,
+      74.77
+    ],
+    [
+      4,
+      187,
+      218,
+      75.31,
+      77.39
+    ],
+    [
+      5,
+      4,
+      23,
+      77.83,
+      79.37
+    ],
+    [
+      5,
+      24,
+      52,
+      80.23,
+      81.47
+    ],
+    [
+      6,
+      4,
+      61,
+      81.47,
+      86.21
+    ],
+    [
+      7,
+      4,
+      72,
+      87.09,
+      90.87
+    ],
+    [
+      8,
+      4,
+      64,
+      91.43,
+      94.97
+    ],
+    [
+      9,
+      4,
+      20,
+      94.97,
+      96.55
+    ],
+    [
+      9,
+      21,
+      53,
+      97.17,
+      99.07
+    ],
+    [
+      10,
+      4,
+      39,
+      99.41,
+      101.41
+    ],
+    [
+      10,
+      40,
+      90,
+      101.41,
+      104.75
+    ],
+    [
+      10,
+      91,
+      130,
+      105.27,
+      107.49
+    ],
+    [
+      11,
+      4,
+      22,
+      107.49,
+      109.17
+    ],
+    [
+      11,
+      23,
+      108,
+      109.99,
+      113.97
+    ],
+    [
+      11,
+      109,
+      128,
+      114.51,
+      115.33
+    ],
+    [
+      12,
+      4,
+      93,
+      115.65,
+      122.19
+    ],
+    [
+      12,
+      94,
+      213,
+      122.53,
+      130.37
+    ],
+    [
+      13,
+      4,
+      59,
+      130.37,
+      134.49
+    ],
+    [
+      13,
+      60,
+      101,
+      134.49,
+      136.93
+    ],
+    [
+      13,
+      102,
+      170,
+      137.49,
+      141.71
+    ],
+    [
+      14,
+      4,
+      37,
+      142.23,
+      144.29
+    ],
+    [
+      15,
+      10,
+      103,
+      148.21,
+      154.79
+    ],
+    [
+      15,
+      104,
+      142,
+      190.05,
+      194.29
+    ],
+    [
+      16,
+      4,
+      71,
+      197.84,
+      201.72
+    ],
+    [
+      17,
+      4,
+      81,
+      202.46,
+      207.68
+    ],
+    [
+      18,
+      4,
+      8,
+      207.78,
+      208.46
+    ],
+    [
+      18,
+      9,
+      50,
+      209.2,
+      211.42
+    ],
+    [
+      18,
+      51,
+      101,
+      212.18,
+      214.8
+    ],
+    [
+      18,
+      102,
+      178,
+      215.34,
+      219.62
+    ],
+    [
+      19,
+      4,
+      43,
+      220.32,
+      221.68
+    ],
+    [
+      20,
+      4,
+      219,
+      222.34,
+      236.42
+    ],
+    [
+      21,
+      4,
+      90,
+      236.42,
+      241.4
+    ],
+    [
+      21,
+      91,
+      183,
+      242.12,
+      247.12
+    ],
+    [
+      22,
+      4,
+      93,
+      247.76,
+      253.98
+    ],
+    [
+      22,
+      94,
+      157,
+      254.22,
+      258.18
+    ],
+    [
+      23,
+      4,
+      116,
+      258.58,
+      264.18
+    ],
+    [
+      23,
+      117,
+      258,
+      264.62,
+      272.34
+    ],
+    [
+      24,
+      4,
+      93,
+      272.78,
+      278.4
+    ],
+    [
+      24,
+      94,
+      162,
+      279.08,
+      283.12
+    ],
+    [
+      25,
+      4,
+      41,
+      283.12,
+      286.32
+    ],
+    [
+      26,
+      4,
+      13,
+      286.88,
+      287.6
+    ],
+    [
+      26,
+      14,
+      78,
+      288.12,
+      291.14
+    ],
+    [
+      27,
+      4,
+      25,
+      291.14,
+      293.14
+    ],
+    [
+      27,
+      26,
+      186,
+      293.98,
+      303.46
+    ],
+    [
+      28,
+      4,
+      73,
+      304.16,
+      307.98
+    ],
+    [
+      28,
+      74,
+      101,
+      308.68,
+      309.84
+    ],
+    [
+      29,
+      4,
+      8,
+      309.84,
+      310.4
+    ],
+    [
+      29,
+      9,
+      88,
+      310.4,
+      315.54
+    ],
+    [
+      29,
+      89,
+      133,
+      315.62,
+      318.46
+    ],
+    [
+      29,
+      134,
+      167,
+      319.02,
+      320.46
+    ],
+    [
+      30,
+      4,
+      69,
+      321.02,
+      325.44
+    ],
+    [
+      30,
+      70,
+      114,
+      326.12,
+      328.02
+    ],
+    [
+      30,
+      115,
+      215,
+      328.38,
+      334.68
+    ],
+    [
+      30,
+      216,
+      282,
+      335.46,
+      338.62
+    ],
+    [
+      30,
+      283,
+      333,
+      339.3,
+      341.46
+    ],
+    [
+      31,
+      4,
+      69,
+      342.04,
+      345.96
+    ],
+    [
+      31,
+      70,
+      115,
+      345.96,
+      348.08
+    ],
+    [
+      32,
+      10,
+      40,
+      351.81,
+      353.77
+    ],
+    [
+      32,
+      41,
+      101,
+      355.34,
+      359.8
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21-23</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Presentation</span><span> </span><span>on</span><span> </span><span>houses</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>future</span></span></div><div><div><div><span><span>21</span></span><span><span>Which</span><span> </span><span>aspect</span><span> </span><span>of</span><span> </span><span>their</span><span> </span><span>presentation</span><span> </span><span>are</span><span> </span><span>Mia</span><span> </span><span>and</span><span> </span><span>Leo</span><span> </span><span>both</span><span> </span><span>concerned</span><span> </span><span>about</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>meeting</span><span> </span><span>the</span><span> </span><span>deadline</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>finding</span><span> </span><span>suitable</span><span> </span><span>examples</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>including</span><span> </span><span>original</span><span> </span><span>ideas</span></span></span></span></div></div></div></div><div><div><span><span>22</span></span><span><span>The</span><span> </span><span>students</span><span> </span><span>decide</span><span> </span><span>to</span><span> </span><span>focus</span><span> </span><span>their</span><span> </span><span>assignment</span><span> </span><span>on</span><span> </span><span>housing</span><span> </span><span>for</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>family</span><span> </span><span>groups</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>old</span><span> </span><span>people</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>single</span><span> </span><span>people</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>23</span></span><span><span>The</span><span> </span><span>students</span><span> </span><span>agree</span><span> </span><span>that</span><span> </span><span>demand</span><span> </span><span>for</span><span> </span><span>accommodation</span><span> </span><span>in</span><span> </span><span>urban</span><span> </span><span>areas</span><span> </span><span>should</span><span> </span><span>be</span><span> </span><span>met</span><span> </span><span>by</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>repurposing</span><span> </span><span>offices</span><span> </span><span>and</span><span> </span><span>factories</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>constructing</span><span> </span><span>tall</span><span> </span><span>buildings</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>developing</span><span> </span><span>creative</span><span> </span><span>ideas</span><span> </span><span>for</span><span> </span><span>smaller</span><span> </span><span>homes</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 24-30</strong></div><div><div><p>What opinion is given about each of the following developments?</p><p>Choose the correct letter, <strong>A-I</strong>, next to Questions 24-30.</p></div><div><div><div><span><span>Opinions</span></span></div><ul><li><span>A.</span><span><span>This</span><span> </span><span>could</span><span> </span><span>cause</span><span> </span><span>unnecessary</span><span> </span><span>anxiety</span><span>.</span></span></li><li><span>B.</span><span><span>This</span><span> </span><span>would</span><span> </span><span>be</span><span> </span><span>especially</span><span> </span><span>beneficial</span><span> </span><span>for</span><span> </span><span>city</span><span> </span><span>residents</span><span>.</span></span></li><li><span>C.</span><span><span>This</span><span> </span><span>would</span><span> </span><span>be</span><span> </span><span>challenging</span><span> </span><span>for</span><span> </span><span>young</span><span> </span><span>people</span><span>.</span></span></li><li><span>D.</span><span><span>This</span><span> </span><span>would</span><span> </span><span>have</span><span> </span><span>environmental</span><span> </span><span>benefits</span><span>.</span></span></li><li><span>E.</span><span><span>This</span><span> </span><span>could</span><span> </span><span>encourage</span><span> </span><span>creativity</span><span>.</span></span></li><li><span>F.</span><span><span>This</span><span> </span><span>could</span><span> </span><span>lead</span><span> </span><span>to</span><span> </span><span>social</span><span> </span><span>problems</span><span>.</span></span></li><li><span>G.</span><span><span>This</span><span> </span><span>could</span><span> </span><span>enable</span><span> </span><span>retired</span><span> </span><span>people</span><span> </span><span>to</span><span> </span><span>share</span><span> </span><span>a</span><span> </span><span>project</span><span>.</span></span></li><li><span>H.</span><span><span>This</span><span> </span><span>would</span><span> </span><span>help</span><span> </span><span>some</span><span> </span><span>people</span><span> </span><span>but</span><span> </span><span>cause</span><span> </span><span>problems</span><span> </span><span>for</span><span> </span><span>others</span><span>.</span></span></li><li><span>I.</span><span><span>This</span><span> </span><span>would</span><span> </span><span>suit</span><span> </span><span>both</span><span> </span><span>existing</span><span> </span><span>and</span><span> </span><span>new</span><span> </span><span>members</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>household</span><span>.</span></span></li></ul></div><div><div><span><span>Developments</span></span></div><div><span><span>24</span></span><span><span>use</span><span> </span><span>of</span><span> </span><span>roof</span><span> </span><span>space</span><span> </span><span>for</span><span> </span><span>gardens</span><span><button type=\"button\"><span><span>24</span></span></button></span></span></div><div><span><span>25</span></span><span><span>shared</span><span> </span><span>working</span><span> </span><span>spaces</span><span><button type=\"button\"><span><span>25</span></span></button></span></span></div><div><span><span>26</span></span><span><span>moveable</span><span> </span><span>internal</span><span> </span><span>walls</span><span><button type=\"button\"><span><span>26</span></span></button></span></span></div><div><span><span>27</span></span><span><span>smart</span><span> </span><span>mirrors</span><span> </span><span>in</span><span> </span><span>bathrooms</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div><div><span><span>28</span></span><span><span>bike</span><span> </span><span>sheds</span><span> </span><span>with</span><span> </span><span>charging</span><span> </span><span>points</span><span><button type=\"button\"><span><span>28</span></span></button></span></span></div><div><span><span>29</span></span><span><span>restriction</span><span> </span><span>of</span><span> </span><span>cars</span><span> </span><span>to</span><span> </span><span>certain</span><span> </span><span>areas</span><span><button type=\"button\"><span><span>29</span></span></button></span></span></div><div><span><span>30</span></span><span><span>communal</span><span> </span><span>vegetable</span><span> </span><span>plots</span><span><button type=\"button\"><span><span>30</span></span></button></span></span></div></div></div></div></div>"
 }

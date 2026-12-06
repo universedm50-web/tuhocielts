@@ -621,7 +621,7 @@
       "word": "energetic",
       "ipa": "/ˌen.əˈdʒet.ɪk/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Travel, Leisure & Sports"
@@ -1108,7 +1108,7 @@
       "word": "policy",
       "ipa": "/ˈpɒl.ə.si/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Law, Crime & Governance"
@@ -1182,7 +1182,7 @@
       "word": "reasonable",
       "ipa": "/ˈriː.zən.ə.bəl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1327,7 +1327,7 @@
       "word": "satellite",
       "ipa": "/ˈsæt.əl.aɪt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Media & Communication"
@@ -1558,6 +1558,325 @@
       ],
       "found_in": "passage",
       "context": "There are facilities for water skiing."
+    },
+    {
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "e rằng, rất tiếc (dùng để từ chối hoặc xác nhận một cách lịch sự)",
+      "word_family": [
+        "unafraid (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I'm afraid not.Each person has to pay that amount, and there must be at least two in an apartment."
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "If you've got a minute, could I just check a couple of points about insurance?I got one policy through the post, but I'd like to see if yours is better."
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 1.You will hear a telephone conversation between a travel company employee and a customer.First, you have some time to look at questions 1 to 5.You will see that there is an example that has been done for you.On this occasion only,…"
+    },
+    {
+      "word": "laptop",
+      "ipa": "/ˈlæp.tɒp/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "máy tính xách tay",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Then I'd better not take my laptop."
+    },
+    {
+      "word": "lovely",
+      "ipa": "/ˈlʌv.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dễ thương, tốt bụng, đáng mến",
+      "word_family": [
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, we've got a lovely studio flat available at that time.I'm sure you'd enjoy the entertainment program there too, with Greek dancing in the restaurant."
+    },
+    {
+      "word": "pound",
+      "ipa": "/paʊnd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "pao (đơn vị đo trọng lượng/lực, khoảng 0,454 kg)",
+      "word_family": [
+        "pound (v.)",
+        "pounding (n.)",
+        "pounding (adj.)",
+        "poundage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Two hundred and nineteen pounds."
+    },
+    {
+      "word": "program",
+      "ipa": "/ˈprəʊɡræm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "chương trình (đào tạo, huấn luyện)",
+      "word_family": [
+        "program (v.)",
+        "programme (n.)",
+        "programme (v.)",
+        "programmer (n.)",
+        "programming (n.)",
+        "programmable (adj.)",
+        "programmatic (adj.)",
+        "programmatically (adv.)",
+        "reprogram (v.)"
+      ],
+      "found_in": "both",
+      "context": "Well, we've got a lovely studio flat available at that time.I'm sure you'd enjoy the entertainment program there too, with Greek dancing in the restaurant."
+    },
+    {
+      "word": "recommended",
+      "ipa": "/ˌrek.əˈmen.dɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication"
+      ],
+      "meaning_vi": "được đề xuất, được khuyên dùng",
+      "word_family": [
+        "recommend (v.)",
+        "recommendation (n.)",
+        "recommendable (adj.)",
+        "unrecommended (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, I hope so.I have a friend who's just come back from Corfu, and she's recommended some apartments in Arilas.She thought they might be on your list."
+    },
+    {
+      "word": "similar",
+      "ipa": "/ˈsɪm.ɪ.lər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tương tự, gần giống nhau",
+      "word_family": [
+        "similarity (n.)",
+        "similarly (adv.)",
+        "dissimilar (adj.)",
+        "dissimilarity (n.)",
+        "dissimilarly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, Mine's similar."
+    },
+    {
+      "word": "grand",
+      "ipa": "/ɡrænd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "tráng lệ, nguy nga, bề thế",
+      "word_family": [
+        "grandeur (n.)",
+        "grandly (adv.)",
+        "grandness (n.)",
+        "grandiose (adj.)",
+        "grandiosity (n.)",
+        "grandiosely (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Oh, I don't think that would be within our budget unfortunately.And the last one sounds a bit expensive too, the grand."
+    },
+    {
+      "word": "meter",
+      "ipa": "/ˈmiːtə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "máy đo, đồng hồ đo",
+      "word_family": [
+        "meter (v.)",
+        "metered (adj.)",
+        "metric (adj.)",
+        "metrical (adj.)",
+        "metrically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "That's right.And it isn't far from the beach either, only 300 meters, and only around half a kilometer to some shops, so you don't have to be too energetic."
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "both",
+      "context": "We pay up to £1,000 for that, depending on the reason, and we're particularly generous about loss of personal belongings up to £3,000 but not more than £500 for a single item."
+    },
+    {
+      "word": "hide",
+      "ipa": "/haɪd/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy"
+      ],
+      "meaning_vi": "da sống (của động vật)",
+      "word_family": [
+        "hide (v.)",
+        "hidden (adj.)",
+        "hiding (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, there are forests all round, and they hide a supermarket just down the road.So that's very useful for all your shopping needs.There's a disco in the area too."
+    },
+    {
+      "word": "plane",
+      "ipa": "/pleɪn/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "tầm mức, cấp độ",
+      "word_family": [
+        "plane (v.)",
+        "planar (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "You can see there's another difference there.And what happens if you don't get on the plane?"
+    },
+    {
+      "word": "beach",
+      "ipa": "/biːtʃ/",
+      "pos": "v",
+      "cefr": "C2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dạt lên bờ, mắc cạn trên bãi biển",
+      "word_family": [
+        "beach (n.)",
+        "beached (adj.)",
+        "beachy (adj.)"
+      ],
+      "found_in": "both",
+      "context": "That's right.And it isn't far from the beach either, only 300 meters, and only around half a kilometer to some shops, so you don't have to be too energetic."
     }
   ],
   "phrasal_verbs": [
@@ -1656,7 +1975,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1764,5 +2083,941 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam9/cam9-t3-l1.mp3",
+  "audio_duration": 549.89,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0.88,
+      2.18
+    ],
+    [
+      0,
+      20,
+      108,
+      3.14,
+      9.46
+    ],
+    [
+      0,
+      108,
+      162,
+      10.76,
+      15.02
+    ],
+    [
+      0,
+      162,
+      227,
+      45.28,
+      49.14
+    ],
+    [
+      0,
+      227,
+      305,
+      49.9,
+      55.12
+    ],
+    [
+      1,
+      4,
+      26,
+      58.34,
+      59.68
+    ],
+    [
+      1,
+      26,
+      41,
+      59.86,
+      60.6
+    ],
+    [
+      2,
+      6,
+      21,
+      61.38,
+      62.66
+    ],
+    [
+      2,
+      21,
+      118,
+      63.28,
+      69.36
+    ],
+    [
+      2,
+      118,
+      157,
+      69.36,
+      71.12
+    ],
+    [
+      3,
+      4,
+      19,
+      71.12,
+      74.04
+    ],
+    [
+      3,
+      20,
+      62,
+      74.04,
+      77.1
+    ],
+    [
+      4,
+      6,
+      46,
+      77.74,
+      80.6
+    ],
+    [
+      4,
+      46,
+      109,
+      81.44,
+      84.14
+    ],
+    [
+      5,
+      4,
+      64,
+      85.56,
+      89.64
+    ],
+    [
+      5,
+      64,
+      159,
+      90.32,
+      94.96
+    ],
+    [
+      6,
+      10,
+      57,
+      98.66,
+      102.34
+    ],
+    [
+      6,
+      57,
+      105,
+      102.72,
+      106.54
+    ],
+    [
+      6,
+      105,
+      124,
+      108.2,
+      109.16
+    ],
+    [
+      6,
+      124,
+      225,
+      110.25,
+      116.55
+    ],
+    [
+      6,
+      225,
+      271,
+      118.17,
+      122.51
+    ],
+    [
+      7,
+      4,
+      26,
+      125.65,
+      126.87
+    ],
+    [
+      7,
+      26,
+      41,
+      127.15,
+      127.73
+    ],
+    [
+      8,
+      6,
+      21,
+      128.45,
+      129.87
+    ],
+    [
+      8,
+      21,
+      118,
+      130.41,
+      136.57
+    ],
+    [
+      8,
+      118,
+      157,
+      136.57,
+      138.29
+    ],
+    [
+      9,
+      4,
+      19,
+      138.29,
+      141.19
+    ],
+    [
+      9,
+      20,
+      61,
+      141.19,
+      144.33
+    ],
+    [
+      10,
+      6,
+      46,
+      144.33,
+      147.85
+    ],
+    [
+      10,
+      46,
+      109,
+      148.73,
+      151.43
+    ],
+    [
+      11,
+      4,
+      64,
+      153.05,
+      156.83
+    ],
+    [
+      11,
+      64,
+      159,
+      157.51,
+      162.15
+    ],
+    [
+      12,
+      6,
+      34,
+      163.12,
+      164.48
+    ],
+    [
+      13,
+      4,
+      36,
+      164.48,
+      167.02
+    ],
+    [
+      14,
+      6,
+      34,
+      167.02,
+      168.28
+    ],
+    [
+      14,
+      34,
+      67,
+      169.16,
+      172.04
+    ],
+    [
+      14,
+      67,
+      120,
+      172.54,
+      175.78
+    ],
+    [
+      15,
+      4,
+      13,
+      176.84,
+      177.48
+    ],
+    [
+      15,
+      13,
+      80,
+      179.03,
+      183.57
+    ],
+    [
+      16,
+      6,
+      13,
+      183.85,
+      184.03
+    ],
+    [
+      17,
+      4,
+      67,
+      184.51,
+      188.31
+    ],
+    [
+      18,
+      6,
+      40,
+      188.31,
+      190.39
+    ],
+    [
+      19,
+      4,
+      17,
+      190.79,
+      191.29
+    ],
+    [
+      19,
+      17,
+      160,
+      191.79,
+      202.45
+    ],
+    [
+      20,
+      6,
+      51,
+      203.15,
+      205.13
+    ],
+    [
+      21,
+      4,
+      22,
+      205.73,
+      206.59
+    ],
+    [
+      21,
+      22,
+      109,
+      207.98,
+      216.1
+    ],
+    [
+      22,
+      6,
+      27,
+      216.58,
+      217.78
+    ],
+    [
+      22,
+      27,
+      85,
+      218.34,
+      222.08
+    ],
+    [
+      22,
+      86,
+      114,
+      222.08,
+      224.24
+    ],
+    [
+      22,
+      114,
+      141,
+      224.72,
+      225.96
+    ],
+    [
+      22,
+      142,
+      158,
+      227,
+      227.46
+    ],
+    [
+      23,
+      4,
+      46,
+      227.8,
+      230.28
+    ],
+    [
+      23,
+      46,
+      72,
+      230.84,
+      232.42
+    ],
+    [
+      24,
+      6,
+      27,
+      232.92,
+      233.7
+    ],
+    [
+      25,
+      4,
+      85,
+      234.56,
+      239.52
+    ],
+    [
+      26,
+      6,
+      24,
+      239.92,
+      240.8
+    ],
+    [
+      27,
+      4,
+      36,
+      241.6,
+      243.24
+    ],
+    [
+      27,
+      36,
+      66,
+      243.94,
+      245.6
+    ],
+    [
+      27,
+      66,
+      87,
+      246.08,
+      247.42
+    ],
+    [
+      27,
+      87,
+      125,
+      248.48,
+      250.44
+    ],
+    [
+      28,
+      6,
+      23,
+      251.06,
+      252.1
+    ],
+    [
+      28,
+      24,
+      47,
+      252.5,
+      253.58
+    ],
+    [
+      29,
+      4,
+      62,
+      254.2,
+      258.91
+    ],
+    [
+      29,
+      62,
+      106,
+      258.91,
+      261.15
+    ],
+    [
+      30,
+      6,
+      31,
+      262.05,
+      262.91
+    ],
+    [
+      31,
+      4,
+      26,
+      265.15,
+      267.09
+    ],
+    [
+      32,
+      6,
+      25,
+      267.69,
+      269.95
+    ],
+    [
+      33,
+      4,
+      19,
+      270.85,
+      271.85
+    ],
+    [
+      33,
+      19,
+      102,
+      272.47,
+      276.71
+    ],
+    [
+      34,
+      6,
+      70,
+      277.54,
+      280.4
+    ],
+    [
+      34,
+      70,
+      125,
+      281.16,
+      284.18
+    ],
+    [
+      35,
+      4,
+      36,
+      285.22,
+      287.14
+    ],
+    [
+      35,
+      36,
+      120,
+      287.84,
+      292.66
+    ],
+    [
+      36,
+      6,
+      18,
+      293.48,
+      293.88
+    ],
+    [
+      36,
+      18,
+      42,
+      294.12,
+      294.96
+    ],
+    [
+      37,
+      4,
+      86,
+      295.5,
+      300.1
+    ],
+    [
+      37,
+      86,
+      136,
+      300.62,
+      303.18
+    ],
+    [
+      37,
+      136,
+      168,
+      303.98,
+      305.48
+    ],
+    [
+      38,
+      6,
+      20,
+      305.92,
+      306.42
+    ],
+    [
+      39,
+      4,
+      28,
+      308.04,
+      310.12
+    ],
+    [
+      39,
+      28,
+      83,
+      310.76,
+      314.94
+    ],
+    [
+      40,
+      6,
+      27,
+      314.94,
+      316.42
+    ],
+    [
+      41,
+      4,
+      67,
+      317.5,
+      321.66
+    ],
+    [
+      42,
+      6,
+      11,
+      321.66,
+      322.02
+    ],
+    [
+      42,
+      11,
+      38,
+      322.68,
+      323.78
+    ],
+    [
+      42,
+      38,
+      94,
+      324.16,
+      327.14
+    ],
+    [
+      42,
+      94,
+      129,
+      327.4,
+      328.88
+    ],
+    [
+      43,
+      4,
+      25,
+      329.56,
+      331.24
+    ],
+    [
+      43,
+      26,
+      62,
+      331.24,
+      332.96
+    ],
+    [
+      44,
+      10,
+      104,
+      336.94,
+      343.08
+    ],
+    [
+      44,
+      104,
+      144,
+      373.52,
+      377.38
+    ],
+    [
+      45,
+      6,
+      84,
+      380.66,
+      385
+    ],
+    [
+      45,
+      84,
+      158,
+      385.76,
+      389.08
+    ],
+    [
+      46,
+      4,
+      12,
+      390.02,
+      390.82
+    ],
+    [
+      46,
+      13,
+      41,
+      390.82,
+      392.04
+    ],
+    [
+      47,
+      6,
+      85,
+      392.66,
+      397.26
+    ],
+    [
+      47,
+      85,
+      104,
+      397.56,
+      398.34
+    ],
+    [
+      48,
+      4,
+      37,
+      398.98,
+      401.44
+    ],
+    [
+      49,
+      6,
+      44,
+      402.1,
+      403.64
+    ],
+    [
+      49,
+      44,
+      115,
+      409.26,
+      410.08
+    ],
+    [
+      50,
+      4,
+      36,
+      410.08,
+      411.1
+    ],
+    [
+      50,
+      36,
+      86,
+      411.72,
+      415.5
+    ],
+    [
+      51,
+      6,
+      74,
+      416.06,
+      420.68
+    ],
+    [
+      52,
+      4,
+      43,
+      421.62,
+      423.64
+    ],
+    [
+      52,
+      43,
+      91,
+      424.44,
+      427.86
+    ],
+    [
+      53,
+      6,
+      26,
+      427.86,
+      428.78
+    ],
+    [
+      54,
+      4,
+      66,
+      429.56,
+      432.84
+    ],
+    [
+      55,
+      6,
+      61,
+      433.4,
+      436.42
+    ],
+    [
+      56,
+      4,
+      49,
+      437.22,
+      439.06
+    ],
+    [
+      56,
+      49,
+      96,
+      439.82,
+      441.78
+    ],
+    [
+      57,
+      6,
+      9,
+      441.78,
+      443.34
+    ],
+    [
+      57,
+      10,
+      51,
+      443.34,
+      445.04
+    ],
+    [
+      58,
+      4,
+      36,
+      445.96,
+      448.26
+    ],
+    [
+      59,
+      6,
+      34,
+      449.08,
+      451.56
+    ],
+    [
+      60,
+      4,
+      179,
+      452.4,
+      465.36
+    ],
+    [
+      61,
+      6,
+      41,
+      465.36,
+      467.44
+    ],
+    [
+      62,
+      4,
+      40,
+      468.2,
+      469.64
+    ],
+    [
+      63,
+      6,
+      41,
+      470.22,
+      472.12
+    ],
+    [
+      63,
+      41,
+      68,
+      472.28,
+      473.4
+    ],
+    [
+      63,
+      68,
+      90,
+      474,
+      475.1
+    ],
+    [
+      63,
+      90,
+      103,
+      475.32,
+      476.12
+    ],
+    [
+      64,
+      4,
+      15,
+      476.8,
+      478.16
+    ],
+    [
+      64,
+      15,
+      29,
+      478.74,
+      482.48
+    ],
+    [
+      64,
+      29,
+      60,
+      482.48,
+      484.06
+    ],
+    [
+      64,
+      60,
+      84,
+      484.76,
+      485.62
+    ],
+    [
+      64,
+      84,
+      102,
+      495.2,
+      495.76
+    ],
+    [
+      65,
+      6,
+      73,
+      495.76,
+      503.36
+    ],
+    [
+      66,
+      4,
+      32,
+      503.9,
+      505.08
+    ],
+    [
+      66,
+      32,
+      62,
+      505.58,
+      507.1
+    ],
+    [
+      67,
+      6,
+      49,
+      507.56,
+      509.74
+    ],
+    [
+      68,
+      10,
+      39,
+      513.41,
+      515.29
+    ],
+    [
+      68,
+      39,
+      88,
+      516.66,
+      519.86
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Apartments</span></span></th><th><span><span>Facilities</span></span></th><th><span><span>Other</span><span> </span><span>Information</span></span></th><th><span><span>Cost</span></span></th></tr><tr><td><span><span>Rose</span><span> </span><span>Garden</span><span> </span><span>Apartments</span></span></td><td><span><span>studio</span><span> </span><span>flat</span></span></td><td><span><em> (Example) </em><span><span>entertainment</span><span> </span><span>programme</span><span>: </span><span>Greek</span><span><input disabled=\"disabled\" placeholder=\"dancing\" type=\"text\" value=\"\"></span></span></span></td><td><span><span>£</span><span>219</span></span></td></tr><tr><td><span><span>Blue</span><span> </span><span>Bay</span><span> </span><span>Apartments</span></span></td><td><span><span>large</span><span> </span><span>salt-water</span><span> </span><span>swimming</span><span> </span><span>pool</span></span></td><td><ul><li><span><span>just</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>metres</span><span> </span><span>from</span><span> </span><span>beach</span></span></li><li><span><span>near</span><span> </span><span>shops</span></span></li></ul></td><td><span><span>£</span><span>275</span></span></td></tr><tr><td><span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Apartments</span></span></td><td><span><span>terrace</span></span></td><td><span><span>water</span><span> </span><span>sports</span></span></td><td><span><span>£</span><span>490</span></span></td></tr><tr><td><span><span>The</span><span> </span><span>Grand</span></span></td><td><ul><li><span><span>Greek</span><span> </span><span>paintings</span></span></li><li><span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></td><td><ul><li><span><span>overlooking</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>near</span><span> </span><span>a</span><span> </span><span>supermarket</span><span> </span><span>and</span><span> </span><span>a</span><span> </span><span>disco</span></span></li></ul></td><td><span><span>£</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>GREEK</span><span> </span><span>ISLAND</span><span> </span><span>HOLIDAYS</span></span></div></caption><tbody><tr><th><span><span>Insurance</span><span> </span><span>Benefits</span></span></th><th><span><span>Maximum</span><span> </span><span>Amount</span></span></th></tr><tr><td><span><span>Cancellation</span></span></td><td><span><span>£</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td></tr><tr><td><span><span>Hospital</span></span></td><td><span><span>£</span><span>600</span><span>. </span><span>Additional</span><span> </span><span>benefit</span><span> </span><span>allows</span><span> </span><span>a</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>to</span><span> </span><span>travel</span><span> </span><span>to</span><span> </span><span>resort</span></span></td></tr><tr><td><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>departure</span></span></td><td><span><span>Up</span><span> </span><span>to</span><span> £</span><span>1000</span><span>. </span><span>Depends</span><span> </span><span>on</span><span> </span><span>reason</span></span></td></tr><tr><td><span><span>Personal</span><span> </span><span>belongings</span></span></td><td><span><span>Up</span><span> </span><span>to</span><span> £</span><span>3000</span><span>; £</span><span>500</span><span> </span><span>for</span><span> </span><span>one</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></td></tr><tr><td colspan=\"2\"><div><span><span>Name</span><span> </span><span>of</span><span> </span><span>Assistant</span><span> </span><span>Manager</span><span>: </span><span>Ben</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></td></tr><tr><td colspan=\"2\"><div><span><span>Direct</span><span> </span><span>phone</span><span> </span><span>line</span><span>: </span><span>081260</span><span> </span><span>543216</span></span></div></td></tr></tbody></table></div></div></div>"
 }

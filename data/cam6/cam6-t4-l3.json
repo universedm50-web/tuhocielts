@@ -185,7 +185,7 @@
       "word": "altogether",
       "ipa": "/ˌɔːltəˈɡeðə(r)/",
       "pos": "adv",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -652,7 +652,7 @@
       "word": "majority",
       "ipa": "/məˈdʒɒrəti/",
       "pos": "n",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics",
         "Education & Learning"
@@ -997,7 +997,7 @@
       "word": "relevant",
       "ipa": "/ˈreləvənt/",
       "pos": "adj",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -1054,7 +1054,7 @@
       "word": "requirement",
       "ipa": "/rɪˈkwaɪəmənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1246,7 +1246,7 @@
       "word": "stamp",
       "ipa": "/stæmp/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1430,7 +1430,7 @@
       "word": "transfer",
       "ipa": "/trænsˈfɜː(r)/",
       "pos": "v",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1510,12 +1510,236 @@
       ],
       "found_in": "both",
       "context": "this term we're running 3 study skills workshops."
+    },
+    {
+      "word": "borrow",
+      "ipa": "/ˈbɒr.əʊ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Education & Learning",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Work & Career"
+      ],
+      "meaning_vi": "mượn",
+      "word_family": [
+        "borrower (n.)",
+        "borrowing (n.)",
+        "borrowed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Now, about borrowing books, I'm living out of town, so I'm hoping I can borrow quite a few items, and cut down on the number of trips I have to make."
+    },
+    {
+      "word": "education",
+      "ipa": "/ˌedʒuˈkeɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "giáo dục, việc học hành",
+      "word_family": [
+        "educate (v.)",
+        "educated (adj.)",
+        "uneducated (adj.)",
+        "educational (adj.)",
+        "educationally (adv.)",
+        "educationalist (n.)",
+        "educationist (n.)",
+        "educative (adj.)",
+        "educator (n.)"
+      ],
+      "found_in": "both",
+      "context": "Section 3, you will hear a conversation between a librarian and an education student."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "That sounds interesting too."
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Right, well members can borrow two books at a time from each site."
+    },
+    {
+      "word": "skill",
+      "ipa": "/skɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "kỹ năng, tay nghề",
+      "word_family": [
+        "skilled (adj.)",
+        "unskilled (adj.)",
+        "skilful (adj.)",
+        "skilfully (adv.)",
+        "skilfulness (n.)",
+        "unskilful (adj.)",
+        "skillful (adj.)",
+        "skillfully (adv.)"
+      ],
+      "found_in": "both",
+      "context": "But if you need help getting started, this term we're running 3 study skills workshops."
+    },
+    {
+      "word": "training",
+      "ipa": "/ˈtreɪ.nɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự đào tạo, huấn luyện",
+      "word_family": [
+        "train (v.)",
+        "trained (adj.)",
+        "untrained (adj.)",
+        "trainable (adj.)",
+        "trainee (n.)",
+        "trainer (n.)",
+        "retrain (v.)",
+        "retraining (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But I'm training to be a primary teacher, so I need to look at materials for the 5 to 11 age group."
+    },
+    {
+      "word": "covering",
+      "ipa": "/ˈkʌv.ər.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "lớp phủ, vật liệu lát (sàn nhà)",
+      "word_family": [
+        "cover (n.)",
+        "cover (v.)",
+        "coverage (n.)",
+        "covered (adj.)",
+        "uncovered (adj.)",
+        "covering (adj.)",
+        "uncover (v.)"
+      ],
+      "found_in": "passage",
+      "context": "But the Castle Road site has books on the sociology of education, and a collection of textbooks and teaching resources covering most of the subjects taught in secondary schools."
+    },
+    {
+      "word": "finding",
+      "ipa": "/ˈfaɪn.dɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "phát hiện, kết quả nghiên cứu",
+      "word_family": [
+        "find (v.)",
+        "find (n.)",
+        "finder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The one on the Internet for beginners was last term, this term it's finding research materials online."
+    },
+    {
+      "word": "hop",
+      "ipa": "/hɒp/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "hoa bia",
+      "word_family": [
+        "hop (v.)",
+        "hopper (n.)"
+      ],
+      "found_in": "both",
+      "context": "Now, about borrowing books, I'm living out of town, so I'm hoping I can borrow quite a few items, and cut down on the number of trips I have to make."
+    },
+    {
+      "word": "renewed",
+      "ipa": "/rɪˈnjuːd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "được khơi dậy lại, hồi phục trở lại",
+      "word_family": [
+        "renew (v.)",
+        "renewal (n.)",
+        "renewable (adj.)",
+        "non-renewable (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The borrowing period is one month, but of course books can be renewed."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Science & Space"
@@ -1557,7 +1781,7 @@
     },
     {
       "phrase": "refer to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -1660,5 +1884,549 @@
         "Technology & Innovation"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam6/cam6-t4-l3.mp3",
+  "audio_duration": 361.87,
+  "audio_sync": [
+    [
+      0,
+      11,
+      96,
+      0.05,
+      7.01
+    ],
+    [
+      0,
+      97,
+      153,
+      8.32,
+      12.98
+    ],
+    [
+      0,
+      154,
+      205,
+      43.55,
+      48.09
+    ],
+    [
+      1,
+      11,
+      26,
+      51.68,
+      52.2
+    ],
+    [
+      1,
+      27,
+      42,
+      52.66,
+      53.24
+    ],
+    [
+      2,
+      9,
+      24,
+      53.62,
+      54.14
+    ],
+    [
+      2,
+      25,
+      131,
+      54.66,
+      61.72
+    ],
+    [
+      3,
+      11,
+      90,
+      61.72,
+      66.6
+    ],
+    [
+      3,
+      91,
+      158,
+      67.28,
+      71.42
+    ],
+    [
+      4,
+      9,
+      63,
+      72.18,
+      75.34
+    ],
+    [
+      5,
+      11,
+      44,
+      75.82,
+      77.68
+    ],
+    [
+      5,
+      45,
+      179,
+      78.68,
+      87.44
+    ],
+    [
+      6,
+      9,
+      24,
+      87.86,
+      89.44
+    ],
+    [
+      7,
+      11,
+      188,
+      89.44,
+      101.8
+    ],
+    [
+      8,
+      9,
+      19,
+      102.02,
+      102.68
+    ],
+    [
+      8,
+      20,
+      119,
+      103.44,
+      110.92
+    ],
+    [
+      9,
+      11,
+      47,
+      110.92,
+      112.8
+    ],
+    [
+      9,
+      48,
+      133,
+      113.28,
+      118.5
+    ],
+    [
+      9,
+      134,
+      234,
+      119.02,
+      124.3
+    ],
+    [
+      10,
+      9,
+      43,
+      125.38,
+      127.82
+    ],
+    [
+      10,
+      44,
+      72,
+      128.56,
+      130.08
+    ],
+    [
+      11,
+      11,
+      31,
+      130.6,
+      131.7
+    ],
+    [
+      11,
+      32,
+      144,
+      132.26,
+      138.36
+    ],
+    [
+      12,
+      9,
+      15,
+      138.36,
+      139.42
+    ],
+    [
+      12,
+      16,
+      165,
+      140.14,
+      151.22
+    ],
+    [
+      13,
+      11,
+      77,
+      151.52,
+      155.32
+    ],
+    [
+      13,
+      78,
+      146,
+      155.96,
+      160.42
+    ],
+    [
+      14,
+      9,
+      19,
+      160.84,
+      161.7
+    ],
+    [
+      14,
+      20,
+      59,
+      162.38,
+      164.64
+    ],
+    [
+      15,
+      11,
+      81,
+      164.64,
+      169.08
+    ],
+    [
+      15,
+      82,
+      126,
+      169.78,
+      172.66
+    ],
+    [
+      16,
+      9,
+      13,
+      172.66,
+      173.5
+    ],
+    [
+      16,
+      14,
+      58,
+      173.5,
+      175.66
+    ],
+    [
+      17,
+      11,
+      99,
+      175.92,
+      181.7
+    ],
+    [
+      17,
+      100,
+      151,
+      181.7,
+      185.12
+    ],
+    [
+      17,
+      152,
+      262,
+      185.88,
+      192.26
+    ],
+    [
+      18,
+      9,
+      65,
+      193.18,
+      196.8
+    ],
+    [
+      18,
+      66,
+      93,
+      197.42,
+      198.54
+    ],
+    [
+      19,
+      11,
+      46,
+      198.88,
+      200.56
+    ],
+    [
+      20,
+      9,
+      30,
+      201.6,
+      203.24
+    ],
+    [
+      21,
+      11,
+      163,
+      203.74,
+      212.06
+    ],
+    [
+      21,
+      164,
+      201,
+      212.78,
+      214.52
+    ],
+    [
+      22,
+      9,
+      12,
+      214.52,
+      215.38
+    ],
+    [
+      23,
+      11,
+      106,
+      219.28,
+      225.4
+    ],
+    [
+      23,
+      107,
+      148,
+      245.76,
+      249.46
+    ],
+    [
+      24,
+      9,
+      60,
+      253.05,
+      255.93
+    ],
+    [
+      24,
+      61,
+      85,
+      256.57,
+      257.79
+    ],
+    [
+      25,
+      11,
+      25,
+      258.27,
+      258.91
+    ],
+    [
+      25,
+      26,
+      113,
+      259.39,
+      264.47
+    ],
+    [
+      26,
+      9,
+      12,
+      265.09,
+      265.29
+    ],
+    [
+      26,
+      13,
+      30,
+      265.91,
+      267.05
+    ],
+    [
+      27,
+      11,
+      26,
+      267.05,
+      268.81
+    ],
+    [
+      27,
+      27,
+      60,
+      269.65,
+      272.89
+    ],
+    [
+      27,
+      61,
+      77,
+      272.89,
+      273.87
+    ],
+    [
+      27,
+      78,
+      113,
+      274.55,
+      276.13
+    ],
+    [
+      27,
+      114,
+      183,
+      276.83,
+      280.15
+    ],
+    [
+      28,
+      9,
+      33,
+      280.69,
+      282.65
+    ],
+    [
+      28,
+      34,
+      74,
+      282.65,
+      284.47
+    ],
+    [
+      29,
+      11,
+      14,
+      284.47,
+      285.85
+    ],
+    [
+      29,
+      15,
+      25,
+      285.85,
+      286.93
+    ],
+    [
+      29,
+      26,
+      128,
+      287.83,
+      294.57
+    ],
+    [
+      30,
+      9,
+      42,
+      294.57,
+      298.67
+    ],
+    [
+      30,
+      43,
+      63,
+      298.67,
+      299.69
+    ],
+    [
+      31,
+      11,
+      44,
+      300.37,
+      302.25
+    ],
+    [
+      32,
+      9,
+      26,
+      303.28,
+      304.2
+    ],
+    [
+      32,
+      27,
+      44,
+      304.72,
+      305.72
+    ],
+    [
+      33,
+      11,
+      14,
+      305.72,
+      305.98
+    ],
+    [
+      33,
+      15,
+      69,
+      305.98,
+      309.54
+    ],
+    [
+      33,
+      70,
+      145,
+      310.06,
+      314.32
+    ],
+    [
+      33,
+      146,
+      165,
+      314.66,
+      315.32
+    ],
+    [
+      33,
+      166,
+      224,
+      316.04,
+      319.06
+    ],
+    [
+      34,
+      9,
+      12,
+      319.06,
+      319.41
+    ],
+    [
+      34,
+      13,
+      26,
+      319.41,
+      320.41
+    ],
+    [
+      34,
+      27,
+      50,
+      321.01,
+      322.19
+    ],
+    [
+      35,
+      11,
+      26,
+      322.19,
+      322.91
+    ],
+    [
+      36,
+      11,
+      40,
+      326.78,
+      328.36
+    ],
+    [
+      36,
+      41,
+      90,
+      329.18,
+      331.82
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21-25</strong></div><div><div><p>Complete the summary below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>The</span><span> </span><span>School</span><span> </span><span>of</span><span> </span><span>Education</span><span> </span><span>Libraries</span></span></div><div><span><span>The</span><span> </span><span>libraries</span><span> </span><span>on</span><span> </span><span>both</span><span> </span><span>sites</span><span> </span><span>provide</span><span> </span><span>internet</span><span> </span><span>access</span><span> </span><span>and</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>variety</span><span> </span><span>of</span><span><span><span>21</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q21\"></span><span>materials</span><span> </span><span>on</span><span> </span><span>education</span><span>.</span></span></div><div><span><span>The</span><span> </span><span>Castle</span><span> </span><span>Road</span><span> </span><span>library</span><span> </span><span>has</span><span> </span><span>books</span><span> </span><span>on</span><span> </span><span>sociology</span><span>, </span><span>together</span><span> </span><span>with</span><span><span><span>22</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q22\"></span><span>and</span><span> </span><span>other</span><span> </span><span>resources</span><span> </span><span>relevant</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>majority</span><span> </span><span>of</span><span><span><span>23</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q23\"></span><span>school</span><span> </span><span>subjects</span><span>.</span></span></div><div><span><span>The</span><span> </span><span>Fordham</span><span> </span><span>library</span><span> </span><span>includes</span><span> </span><span>resources</span><span> </span><span>for</span><span> </span><span>teaching</span><span> </span><span>in</span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span><span>education</span><span> </span><span>and</span><span> </span><span>special</span><span> </span><span>needs</span><span>.</span></span></div><div><span><span>Current</span><span> </span><span>issues</span><span> </span><span>of</span><span> </span><span>periodicals</span><span> </span><span>are</span><span> </span><span>available</span><span> </span><span>at</span><span> </span><span>both</span><span> </span><span>libraries</span><span>, </span><span>although</span><span><span><span>25</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q25\"></span><span>issues</span><span> </span><span>are</span><span> </span><span>only</span><span> </span><span>available</span><span> </span><span>at</span><span> </span><span>Fordham</span><span>.</span></span></div></div></div></div></div><div><div><strong>Questions 26 and 27</strong></div><div><div><p>Answer the questions below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><div><span><span>Which</span><span> </span><span>books</span><span> </span><span>cannot</span><span> </span><span>be</span><span> </span><span>renewed</span><span> </span><span>by</span><span> </span><span>telephone</span><span> </span><span>or</span><span> </span><span>email</span><span>?</span></span></div><div><span><span><span><span>26</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q26\"></span></span></div></div><div><div><span><span>How</span><span> </span><span>much</span><span> </span><span>time</span><span> </span><span>is</span><span> </span><span>allowed</span><span> </span><span>to</span><span> </span><span>return</span><span> </span><span>recalled</span><span> </span><span>books</span><span>?</span></span></div><div><span><span><span><span>27</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q27\"></span></span></div></div></div></div></div></div><div><div><strong>Questions 28-30</strong></div><div><div><p>Choose <strong>THREE</strong> letters, <strong>A-G</strong>.</p></div><div><div><div><span><span>28-30</span></span><span><span>Which</span><span> </span><span>THREE</span><span> </span><span>topics</span><span> </span><span>do</span><span> </span><span>this</span><span> </span><span>term</span><span>'</span><span>s</span><span> </span><span>study</span><span> </span><span>skills</span><span> </span><span>workshops</span><span> </span><span>cover</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>An</span><span> </span><span>introduction</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>Internet</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>How</span><span> </span><span>to</span><span> </span><span>carry</span><span> </span><span>out</span><span> </span><span>research</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>dissertation</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>Making</span><span> </span><span>good</span><span> </span><span>use</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>whole</span><span> </span><span>range</span><span> </span><span>of</span><span> </span><span>library</span><span> </span><span>services</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>Planning</span><span> </span><span>a</span><span> </span><span>dissertation</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>Standard</span><span> </span><span>requirements</span><span> </span><span>when</span><span> </span><span>writing</span><span> </span><span>a</span><span> </span><span>dissertation</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>F.</span><span><span><span>Using</span><span> </span><span>the</span><span> </span><span>Internet</span><span> </span><span>when</span><span> </span><span>doing</span><span> </span><span>research</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>G.</span><span><span><span>What</span><span> </span><span>books</span><span> </span><span>and</span><span> </span><span>technical</span><span> </span><span>resources</span><span> </span><span>are</span><span> </span><span>available</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>library</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

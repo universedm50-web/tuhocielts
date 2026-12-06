@@ -213,7 +213,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -556,7 +556,7 @@
       "word": "occupation",
       "ipa": "/ˌɒkjuˈpeɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -679,7 +679,7 @@
       "word": "courier",
       "ipa": "/ˈkʊriə(r)/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Transport & Infrastructure"
@@ -873,7 +873,7 @@
       "word": "economics",
       "ipa": "/ˌekəˈnɒmɪks/",
       "pos": "n",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Education & Learning"
@@ -1039,7 +1039,7 @@
       "word": "impressive",
       "ipa": "/ɪmˈpresɪv/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Society & Demographics"
@@ -1508,12 +1508,164 @@
       ],
       "found_in": "passage",
       "context": "Oh, and could I have a phone number we can contact you on?"
+    },
+    {
+      "word": "distance",
+      "ipa": "/ˈdɪs.təns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Science & Space",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "khoảng cách, quãng đường",
+      "word_family": [
+        "distance (v.)",
+        "distant (adj.)",
+        "distantly (adv.)",
+        "equidistant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Both around town to get to university and to work, and also long distance from here to London for instance."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "both",
+      "context": "I'm interested in standing for election to the Youth Council, and I was told to give you a call."
+    },
+    {
+      "word": "lovely",
+      "ipa": "/ˈlʌv.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dễ thương, tốt bụng, đáng mến",
+      "word_family": [
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It's a lovely town."
+    },
+    {
+      "word": "mobile",
+      "ipa": "/ˈməʊbaɪl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Media & Communication",
+        "Work & Career",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "di động, lưu động",
+      "word_family": [
+        "mobile (n.)",
+        "mobility (n.)",
+        "mobilize (v.)",
+        "mobilise (v.)",
+        "mobilization (n.)",
+        "mobilisation (n.)",
+        "immobile (adj.)",
+        "immobility (n.)",
+        "immobilize (v.)",
+        "immobilise (v.)",
+        "immobilization (n.)",
+        "immobilisation (n.)"
+      ],
+      "found_in": "both",
+      "context": "Yes, my mobile number is 07788136711."
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "giải quyết, đề cập đến (một vấn đề)",
+      "word_family": [
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Oh, to my parents' address please."
+    },
+    {
+      "word": "finding",
+      "ipa": "/ˈfaɪn.dɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "phát hiện, kết quả nghiên cứu",
+      "word_family": [
+        "find (v.)",
+        "find (n.)",
+        "finder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I chose history, to be honest, I'm not finding it as interesting as I expected."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1575,7 +1727,7 @@
     },
     {
       "phrase": "go into",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Law, Crime & Governance"
@@ -1586,7 +1738,7 @@
     },
     {
       "phrase": "work out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1713,5 +1865,717 @@
         "Media & Communication"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam11/cam11-t2-l1.mp3",
+  "audio_duration": 455.67,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      0.11,
+      1.47
+    ],
+    [
+      0,
+      22,
+      79,
+      2.92,
+      7.24
+    ],
+    [
+      0,
+      80,
+      134,
+      9,
+      13.74
+    ],
+    [
+      0,
+      135,
+      200,
+      39.19,
+      43.13
+    ],
+    [
+      0,
+      201,
+      279,
+      44.36,
+      50.02
+    ],
+    [
+      1,
+      10,
+      57,
+      53.7,
+      56.16
+    ],
+    [
+      2,
+      7,
+      17,
+      56.16,
+      57.2
+    ],
+    [
+      2,
+      18,
+      114,
+      57.76,
+      62.94
+    ],
+    [
+      3,
+      10,
+      22,
+      63.54,
+      63.88
+    ],
+    [
+      3,
+      23,
+      53,
+      64.46,
+      65.96
+    ],
+    [
+      4,
+      7,
+      29,
+      66.44,
+      68.1
+    ],
+    [
+      5,
+      10,
+      20,
+      68.74,
+      69.36
+    ],
+    [
+      6,
+      11,
+      47,
+      73.27,
+      75.61
+    ],
+    [
+      6,
+      48,
+      87,
+      76.43,
+      79.33
+    ],
+    [
+      6,
+      88,
+      107,
+      81.81,
+      82.83
+    ],
+    [
+      6,
+      108,
+      209,
+      84.3,
+      90.68
+    ],
+    [
+      6,
+      210,
+      256,
+      92.37,
+      97.55
+    ],
+    [
+      7,
+      10,
+      57,
+      101.1,
+      103.64
+    ],
+    [
+      8,
+      7,
+      17,
+      104.36,
+      104.64
+    ],
+    [
+      8,
+      18,
+      114,
+      105.22,
+      110.4
+    ],
+    [
+      9,
+      10,
+      22,
+      110.86,
+      111.36
+    ],
+    [
+      9,
+      23,
+      53,
+      111.92,
+      113.44
+    ],
+    [
+      10,
+      7,
+      29,
+      113.9,
+      115.6
+    ],
+    [
+      11,
+      10,
+      20,
+      116.2,
+      116.82
+    ],
+    [
+      11,
+      21,
+      67,
+      117.6,
+      120.2
+    ],
+    [
+      11,
+      68,
+      123,
+      121.02,
+      124.04
+    ],
+    [
+      12,
+      7,
+      32,
+      124.04,
+      125.74
+    ],
+    [
+      12,
+      33,
+      72,
+      126.26,
+      128.52
+    ],
+    [
+      13,
+      10,
+      23,
+      129.2,
+      129.48
+    ],
+    [
+      14,
+      7,
+      38,
+      130,
+      131.66
+    ],
+    [
+      14,
+      39,
+      108,
+      132.06,
+      135.64
+    ],
+    [
+      14,
+      109,
+      150,
+      136.2,
+      138.32
+    ],
+    [
+      14,
+      151,
+      182,
+      138.92,
+      139.98
+    ],
+    [
+      15,
+      10,
+      63,
+      141,
+      144.92
+    ],
+    [
+      15,
+      64,
+      94,
+      144.92,
+      147
+    ],
+    [
+      15,
+      95,
+      155,
+      147.46,
+      151.48
+    ],
+    [
+      16,
+      7,
+      27,
+      151.88,
+      153.2
+    ],
+    [
+      17,
+      10,
+      39,
+      153.68,
+      155.32
+    ],
+    [
+      18,
+      7,
+      10,
+      155.32,
+      156.32
+    ],
+    [
+      18,
+      11,
+      42,
+      156.32,
+      157.98
+    ],
+    [
+      18,
+      43,
+      136,
+      158.72,
+      164.8
+    ],
+    [
+      18,
+      137,
+      183,
+      165.52,
+      167.58
+    ],
+    [
+      19,
+      10,
+      87,
+      168.36,
+      172.84
+    ],
+    [
+      20,
+      7,
+      41,
+      173.48,
+      175.2
+    ],
+    [
+      20,
+      42,
+      82,
+      175.96,
+      185.33
+    ],
+    [
+      20,
+      83,
+      156,
+      185.33,
+      191.06
+    ],
+    [
+      21,
+      10,
+      30,
+      192.04,
+      193.1
+    ],
+    [
+      21,
+      31,
+      50,
+      193.64,
+      194.8
+    ],
+    [
+      21,
+      51,
+      75,
+      195.5,
+      196.66
+    ],
+    [
+      22,
+      7,
+      31,
+      197.36,
+      201.14
+    ],
+    [
+      23,
+      10,
+      31,
+      201.72,
+      203.7
+    ],
+    [
+      23,
+      32,
+      78,
+      203.7,
+      206.64
+    ],
+    [
+      24,
+      7,
+      119,
+      207.2,
+      213.66
+    ],
+    [
+      25,
+      10,
+      25,
+      214.24,
+      214.7
+    ],
+    [
+      26,
+      7,
+      48,
+      215.22,
+      217
+    ],
+    [
+      26,
+      49,
+      161,
+      217.56,
+      224.04
+    ],
+    [
+      27,
+      10,
+      17,
+      224.58,
+      224.96
+    ],
+    [
+      27,
+      18,
+      62,
+      225.44,
+      227.28
+    ],
+    [
+      28,
+      7,
+      28,
+      227.66,
+      228.86
+    ],
+    [
+      28,
+      29,
+      55,
+      229.28,
+      230.48
+    ],
+    [
+      29,
+      10,
+      32,
+      230.98,
+      231.94
+    ],
+    [
+      30,
+      7,
+      88,
+      232.46,
+      237.6
+    ],
+    [
+      30,
+      89,
+      175,
+      238.62,
+      243.34
+    ],
+    [
+      31,
+      10,
+      71,
+      243.78,
+      247.06
+    ],
+    [
+      31,
+      72,
+      115,
+      247.42,
+      250.24
+    ],
+    [
+      32,
+      7,
+      86,
+      250.58,
+      255.46
+    ],
+    [
+      33,
+      11,
+      103,
+      259,
+      265.72
+    ],
+    [
+      33,
+      104,
+      144,
+      291.6,
+      295.8
+    ],
+    [
+      34,
+      10,
+      112,
+      299.38,
+      306.02
+    ],
+    [
+      35,
+      7,
+      49,
+      306.7,
+      309.16
+    ],
+    [
+      35,
+      50,
+      157,
+      309.8,
+      316.28
+    ],
+    [
+      36,
+      10,
+      50,
+      316.28,
+      319.48
+    ],
+    [
+      37,
+      7,
+      51,
+      320.14,
+      322.88
+    ],
+    [
+      37,
+      52,
+      125,
+      323.78,
+      327.8
+    ],
+    [
+      38,
+      10,
+      76,
+      328.52,
+      332.02
+    ],
+    [
+      39,
+      7,
+      102,
+      332.6,
+      337.46
+    ],
+    [
+      40,
+      10,
+      100,
+      337.96,
+      342.54
+    ],
+    [
+      41,
+      7,
+      148,
+      343.18,
+      353.22
+    ],
+    [
+      42,
+      10,
+      23,
+      354.02,
+      354.48
+    ],
+    [
+      42,
+      24,
+      106,
+      355.12,
+      359.76
+    ],
+    [
+      43,
+      7,
+      13,
+      360.18,
+      360.46
+    ],
+    [
+      43,
+      14,
+      63,
+      361.1,
+      363.38
+    ],
+    [
+      44,
+      10,
+      60,
+      363.9,
+      366.92
+    ],
+    [
+      44,
+      61,
+      128,
+      367.56,
+      370.94
+    ],
+    [
+      45,
+      7,
+      19,
+      370.94,
+      371.98
+    ],
+    [
+      46,
+      10,
+      55,
+      372.76,
+      375.86
+    ],
+    [
+      47,
+      7,
+      33,
+      376.42,
+      378.16
+    ],
+    [
+      47,
+      34,
+      67,
+      378.44,
+      380.86
+    ],
+    [
+      48,
+      10,
+      43,
+      381.58,
+      383.18
+    ],
+    [
+      48,
+      44,
+      76,
+      383.74,
+      385.94
+    ],
+    [
+      49,
+      7,
+      30,
+      386.8,
+      389.08
+    ],
+    [
+      49,
+      31,
+      109,
+      390.01,
+      394.01
+    ],
+    [
+      50,
+      10,
+      29,
+      394.65,
+      395.89
+    ],
+    [
+      50,
+      30,
+      88,
+      396.61,
+      400.05
+    ],
+    [
+      51,
+      7,
+      44,
+      400.05,
+      409.35
+    ],
+    [
+      52,
+      10,
+      20,
+      409.35,
+      409.87
+    ],
+    [
+      52,
+      21,
+      70,
+      410.41,
+      412.65
+    ],
+    [
+      53,
+      7,
+      33,
+      413.31,
+      414.75
+    ],
+    [
+      54,
+      10,
+      14,
+      415.51,
+      415.83
+    ],
+    [
+      55,
+      11,
+      40,
+      419.41,
+      421.19
+    ],
+    [
+      55,
+      41,
+      90,
+      422.54,
+      425.74
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Enquiry</span><span> </span><span>about</span><span> </span><span>joining</span><span> </span><span>Youth</span><span> </span><span>Council</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>: </span><span>Roger</span><span><input disabled=\"disabled\" placeholder=\"Brown\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Age</span><span>: </span><span>18</span></span></div><div><span><span>Currently</span><span> </span><span>staying</span><span> </span><span>in</span><span> </span><span>a</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>during</span><span> </span><span>the</span><span> </span><span>week</span></span></div><div><span><span>Postal</span><span> </span><span>address</span><span>: </span><span>17</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Street</span><span>, </span><span>Stamford</span><span>, </span><span>Lincs</span></span></div><div><span><span>Postcode</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Occupation</span><span>: </span><span>student</span><span> </span><span>and</span><span> </span><span>part-time</span><span> </span><span>job</span><span> </span><span>as</span><span> </span><span>a</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Studying</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>major</span><span> </span><span>subject</span><span>) </span><span>and</span><span> </span><span>history</span><span> (</span><span>minor</span><span> </span><span>subject</span><span>)</span></span></div><div><span><span>Hobbies</span><span>: </span><span>does</span><span> </span><span>a</span><span> </span><span>lot</span><span> </span><span>of</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>, </span><span>and</span><span> </span><span>is</span><span> </span><span>interested</span><span> </span><span>in</span><span> </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></div><div><span><span>On</span><span> </span><span>Youth</span><span> </span><span>Council</span><span>, </span><span>wants</span><span> </span><span>to</span><span> </span><span>work</span><span> </span><span>with</span><span> </span><span>young</span><span> </span><span>people</span><span> </span><span>who</span><span> </span><span>are</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></div><div><span><span>Will</span><span> </span><span>come</span><span> </span><span>to</span><span> </span><span>talk</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>Elections</span><span> </span><span>Officer</span><span> </span><span>next</span><span> </span><span>Monday</span><span> </span><span>at</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>pm</span></span></div><div><span><span>Mobile</span><span> </span><span>number</span><span>:</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div>"
 }

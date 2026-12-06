@@ -390,7 +390,7 @@
       "word": "membership",
       "ipa": "/ˈmembəʃɪp/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Travel, Leisure & Sports"
@@ -495,7 +495,7 @@
       "word": "theme",
       "ipa": "/θiːm/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -802,7 +802,7 @@
       "word": "basically",
       "ipa": "/ˈbeɪsɪkli/",
       "pos": "adverb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -842,7 +842,7 @@
       "word": "subject",
       "ipa": "/ˈsʌbdʒɪkt/",
       "pos": "noun",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -962,7 +962,7 @@
       "word": "delighted",
       "ipa": "/dɪˈlaɪtɪd/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Media & Communication"
@@ -1013,6 +1013,200 @@
       ],
       "found_in": "question",
       "context": "The photograph was too _____"
+    },
+    {
+      "word": "amazing",
+      "ipa": "/əˈmeɪ.zɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Education & Learning"
+      ],
+      "meaning_vi": "tuyệt vời, đáng kinh ngạc",
+      "word_family": [
+        "amaze (v.)",
+        "amazed (adj.)",
+        "amazement (n.)",
+        "amazingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Sure, cause they give you all those amazing pinks and purples."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Sure, cause they give you all those amazing pinks and purples."
+    },
+    {
+      "word": "complete",
+      "ipa": "/kəmˈpliːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hoàn thành, điền đầy đủ",
+      "word_family": [
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
+      "found_in": "both",
+      "context": "That's great, Dan.We have an application form.Would you like to complete it over the phone?Then you can ask any questions you might have."
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "both",
+      "context": "Oh, is he a member too?"
+    },
+    {
+      "word": "mistake",
+      "ipa": "/mɪˈsteɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sai lầm, lỗi",
+      "word_family": [
+        "mistake (v.)",
+        "mistaken (adj.)",
+        "mistakenly (adv.)",
+        "unmistakable (adj.)",
+        "unmistakably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "That's right.And once they told me that, I could see my mistake."
+    },
+    {
+      "word": "purple",
+      "ipa": "/ˈpɜːpl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "màu tím",
+      "word_family": [
+        "purple (n.)",
+        "purplish (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Sure, cause they give you all those amazing pinks and purples."
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "giải quyết, đề cập đến (một vấn đề)",
+      "word_family": [
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
+      ],
+      "found_in": "both",
+      "context": "So, can I take your email address?"
+    },
+    {
+      "word": "cloud",
+      "ipa": "/klaʊd/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "đám mây (lưu trữ trực tuyến)",
+      "word_family": [
+        "cloud (v.)",
+        "clouded (adj.)",
+        "cloudiness (n.)",
+        "clouding (n.)",
+        "cloudless (adj.)",
+        "cloudy (adj.)",
+        "unclouded (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, the instructions were to capture the clouds as well.Uh."
+    },
+    {
+      "word": "entitled",
+      "ipa": "/ɪnˈtaɪ.təld/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning"
+      ],
+      "meaning_vi": "có quyền được hưởng",
+      "word_family": [
+        "entitle (v.)",
+        "entitlement (n.)",
+        "title (n./v.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, the theme was entitled \"Domestic life\"."
     }
   ],
   "collocations": [
@@ -1245,7 +1439,7 @@
     },
     {
       "phrase": "go for",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Society & Demographics"
@@ -1386,5 +1580,591 @@
         "Culture, Art & Language"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam18/cam18-t3-l1.mp3",
+  "audio_duration": 433.25,
+  "audio_sync": [
+    [
+      0,
+      10,
+      87,
+      0.14,
+      6.33
+    ],
+    [
+      0,
+      87,
+      141,
+      7.35,
+      10.79
+    ],
+    [
+      0,
+      141,
+      190,
+      31.03,
+      35.01
+    ],
+    [
+      1,
+      6,
+      49,
+      38.4,
+      41.54
+    ],
+    [
+      2,
+      4,
+      17,
+      42.24,
+      43.36
+    ],
+    [
+      2,
+      18,
+      65,
+      43.36,
+      46.2
+    ],
+    [
+      3,
+      6,
+      24,
+      46.6,
+      47.6
+    ],
+    [
+      3,
+      24,
+      52,
+      48.18,
+      49.8
+    ],
+    [
+      3,
+      52,
+      97,
+      50.28,
+      52.4
+    ],
+    [
+      3,
+      97,
+      143,
+      52.88,
+      55.34
+    ],
+    [
+      4,
+      4,
+      20,
+      55.52,
+      56.36
+    ],
+    [
+      5,
+      6,
+      37,
+      56.84,
+      59.82
+    ],
+    [
+      6,
+      4,
+      26,
+      60.28,
+      62.06
+    ],
+    [
+      7,
+      6,
+      40,
+      62.78,
+      65.16
+    ],
+    [
+      8,
+      4,
+      33,
+      65.58,
+      72.56
+    ],
+    [
+      9,
+      6,
+      47,
+      73.34,
+      76.18
+    ],
+    [
+      10,
+      4,
+      62,
+      76.64,
+      81.48
+    ],
+    [
+      10,
+      62,
+      86,
+      82.02,
+      83.48
+    ],
+    [
+      11,
+      6,
+      48,
+      84.12,
+      86.94
+    ],
+    [
+      12,
+      4,
+      31,
+      87.94,
+      90.86
+    ],
+    [
+      13,
+      6,
+      26,
+      91.56,
+      102.6
+    ],
+    [
+      14,
+      4,
+      17,
+      102.6,
+      103.18
+    ],
+    [
+      15,
+      6,
+      37,
+      104.01,
+      106.29
+    ],
+    [
+      16,
+      4,
+      11,
+      106.51,
+      106.81
+    ],
+    [
+      17,
+      6,
+      42,
+      107.71,
+      109.75
+    ],
+    [
+      17,
+      42,
+      71,
+      110.23,
+      111.49
+    ],
+    [
+      18,
+      4,
+      106,
+      112.21,
+      120.27
+    ],
+    [
+      19,
+      6,
+      29,
+      120.51,
+      122.47
+    ],
+    [
+      20,
+      4,
+      71,
+      122.87,
+      127.27
+    ],
+    [
+      21,
+      6,
+      50,
+      127.75,
+      131.51
+    ],
+    [
+      22,
+      4,
+      79,
+      132.15,
+      137.63
+    ],
+    [
+      22,
+      79,
+      102,
+      138.13,
+      139.65
+    ],
+    [
+      23,
+      6,
+      27,
+      140.07,
+      141.65
+    ],
+    [
+      24,
+      4,
+      60,
+      142.37,
+      145.61
+    ],
+    [
+      25,
+      6,
+      19,
+      146.27,
+      146.95
+    ],
+    [
+      25,
+      19,
+      62,
+      147.83,
+      150.21
+    ],
+    [
+      26,
+      4,
+      25,
+      150.79,
+      151.77
+    ],
+    [
+      27,
+      6,
+      80,
+      152.43,
+      158.49
+    ],
+    [
+      28,
+      4,
+      49,
+      159.01,
+      162.57
+    ],
+    [
+      29,
+      6,
+      90,
+      162.99,
+      168.25
+    ],
+    [
+      30,
+      10,
+      104,
+      172.2,
+      177.7
+    ],
+    [
+      30,
+      104,
+      144,
+      208.23,
+      211.51
+    ],
+    [
+      31,
+      6,
+      52,
+      215.04,
+      218.08
+    ],
+    [
+      32,
+      4,
+      7,
+      218.44,
+      218.54
+    ],
+    [
+      33,
+      6,
+      41,
+      218.52,
+      221.44
+    ],
+    [
+      33,
+      41,
+      88,
+      222.12,
+      224.82
+    ],
+    [
+      34,
+      4,
+      46,
+      225.64,
+      229.38
+    ],
+    [
+      35,
+      6,
+      29,
+      229.94,
+      231.28
+    ],
+    [
+      35,
+      29,
+      76,
+      231.98,
+      234.52
+    ],
+    [
+      35,
+      76,
+      107,
+      235.14,
+      236.94
+    ],
+    [
+      36,
+      4,
+      49,
+      237.36,
+      241.18
+    ],
+    [
+      37,
+      6,
+      59,
+      241.76,
+      245.88
+    ],
+    [
+      38,
+      4,
+      92,
+      245.88,
+      252.5
+    ],
+    [
+      38,
+      92,
+      138,
+      253.6,
+      258.1
+    ],
+    [
+      39,
+      6,
+      34,
+      258.7,
+      260.5
+    ],
+    [
+      40,
+      4,
+      38,
+      261.06,
+      263.48
+    ],
+    [
+      41,
+      6,
+      74,
+      263.48,
+      268.74
+    ],
+    [
+      42,
+      4,
+      17,
+      269.38,
+      269.98
+    ],
+    [
+      42,
+      17,
+      68,
+      270.58,
+      274.34
+    ],
+    [
+      43,
+      6,
+      54,
+      275.14,
+      277.86
+    ],
+    [
+      44,
+      4,
+      88,
+      278.94,
+      285.12
+    ],
+    [
+      44,
+      88,
+      110,
+      285.76,
+      287.52
+    ],
+    [
+      45,
+      6,
+      39,
+      287.88,
+      290.84
+    ],
+    [
+      46,
+      4,
+      64,
+      291.28,
+      296.12
+    ],
+    [
+      46,
+      65,
+      112,
+      296.12,
+      299.38
+    ],
+    [
+      47,
+      6,
+      68,
+      299.76,
+      303.64
+    ],
+    [
+      48,
+      4,
+      120,
+      303.64,
+      312.08
+    ],
+    [
+      49,
+      6,
+      12,
+      312.6,
+      313.04
+    ],
+    [
+      49,
+      12,
+      39,
+      313.72,
+      315.78
+    ],
+    [
+      50,
+      4,
+      39,
+      316.12,
+      318.64
+    ],
+    [
+      50,
+      39,
+      104,
+      319.44,
+      324.16
+    ],
+    [
+      51,
+      6,
+      39,
+      324.7,
+      327.04
+    ],
+    [
+      52,
+      4,
+      15,
+      327.04,
+      328.32
+    ],
+    [
+      52,
+      15,
+      47,
+      328.88,
+      330.96
+    ],
+    [
+      53,
+      6,
+      50,
+      330.96,
+      334.42
+    ],
+    [
+      54,
+      4,
+      31,
+      335.06,
+      336.38
+    ],
+    [
+      54,
+      31,
+      74,
+      336.86,
+      339.64
+    ],
+    [
+      54,
+      74,
+      209,
+      340.3,
+      351.32
+    ],
+    [
+      55,
+      6,
+      91,
+      352.04,
+      357.54
+    ],
+    [
+      55,
+      91,
+      154,
+      358.1,
+      361.8
+    ],
+    [
+      56,
+      4,
+      25,
+      362.62,
+      363.28
+    ],
+    [
+      57,
+      10,
+      36,
+      366.93,
+      368.49
+    ],
+    [
+      57,
+      36,
+      92,
+      369.56,
+      373.28
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-4</strong></div><div><div><p>Complete the form below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><table><caption><div><span><span>Wayside</span><span> </span><span>Camera</span><span> </span><span>Club</span><span> </span><span>membership</span><span> </span><span>form</span></span></div></caption><tbody><tr><th><span><span>Name</span><span>:</span></span></th><td><span><span>Dan</span><span> </span><span>Green</span></span></td></tr><tr><th><span><span>Email</span><span> </span><span>address</span><span>:</span></span></th><td><span><span>dan1068</span><span>@</span><span>market</span><span>.</span><span>com</span></span></td></tr><tr><th><span><span>Home</span><span> </span><span>address</span><span>:</span></span></th><td><span><span>52</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>Street</span><span>, </span><span>Peacetown</span></span></td></tr><tr><th><span><span>Heard</span><span> </span><span>about</span><span> </span><span>us</span><span>:</span></span></th><td><span><span>from</span><span> </span><span>a</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></td></tr><tr><th><span><span>Reason</span><span> </span><span>for</span><span> </span><span>joining</span><span>:</span></span></th><td><ul><li><span><span>to</span><span> </span><span>enter</span><span> </span><span>competitions</span></span></li><li><span><span>to</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></td></tr><tr><th><span><span>Type</span><span> </span><span>of</span><span> </span><span>membership</span><span>:</span></span></th><td><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>membership</span><span> (£</span><span>30</span><span>)</span></span></td></tr></tbody></table></div></div></div><div><div><strong>Questions 5-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN TWO WORDS</strong> for each answer.</p></div><div><table><caption><div><span><span>Photography</span><span> </span><span>competitions</span></span></div></caption><tbody><tr><th><span><span>Title</span><span> </span><span>of</span><span> </span><span>competition</span></span></th><th><span><span>Instructions</span></span></th><th><span><span>Feedback</span><span> </span><span>to</span><span> </span><span>Dan</span></span></th></tr><tr><td><span><span>'</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>'</span></span></td><td><span><span>A</span><span> </span><span>scene</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>home</span></span></td><td><span><span>The</span><span> </span><span>picture</span><span>'</span><span>s</span><span> </span><span>composition</span><span> </span><span>was</span><span> </span><span>not</span><span> </span><span>good</span><span>.</span></span></td></tr><tr><td><span><span>'</span><span>Beautiful</span><span> </span><span>Sunsets</span><span>'</span></span></td><td><span><span>Scene</span><span> </span><span>must</span><span> </span><span>show</span><span> </span><span>some</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td><td><span><span>The</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>was</span><span> </span><span>wrong</span><span>.</span></span></td></tr><tr><td><span><span>'</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>'</span></span></td><td><span><span>Scene</span><span> </span><span>must</span><span> </span><span>show</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></td><td><span><span>The</span><span> </span><span>photograph</span><span> </span><span>was</span><span> </span><span>too</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></td></tr></tbody></table></div></div></div>"
 }

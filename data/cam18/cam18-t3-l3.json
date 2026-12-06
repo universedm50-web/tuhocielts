@@ -108,7 +108,7 @@
       "word": "automation",
       "ipa": "/ˌɔː.təˈmeɪ.ʃən/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Work & Career"
@@ -141,7 +141,7 @@
       "word": "industrial",
       "ipa": "/ɪnˈdʌs.tri.əl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "History & Archaeology"
@@ -168,7 +168,7 @@
       "word": "revolution",
       "ipa": "/ˌrev.əˈluː.ʃən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology",
         "Society & Demographics"
@@ -192,7 +192,7 @@
       "word": "react",
       "ipa": "/riˈækt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -272,7 +272,7 @@
       "word": "textile",
       "ipa": "/ˈtek.staɪl/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "History & Archaeology"
@@ -623,7 +623,7 @@
       "word": "evidence",
       "ipa": "/ˈev.ɪ.dəns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Education & Learning"
@@ -809,7 +809,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Work & Career"
@@ -1132,7 +1132,7 @@
       "word": "graduate",
       "ipa": "/ˈɡrædʒ.u.ət/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1347,7 +1347,7 @@
       "word": "growth",
       "ipa": "/ɡrəʊθ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1372,7 +1372,7 @@
       "word": "current",
       "ipa": "/ˈkʌr.ənt/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1389,7 +1389,7 @@
       "word": "bleak",
       "ipa": "/bliːk/",
       "pos": "adj",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1553,7 +1553,7 @@
       "word": "ineffective",
       "ipa": "/ˌɪn.ɪˈfek.tɪv/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career"
       ],
@@ -1574,7 +1574,7 @@
       "word": "influential",
       "ipa": "/ˌɪn.fluˈen.ʃəl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics",
         "History & Archaeology"
@@ -1766,7 +1766,7 @@
       "word": "delay",
       "ipa": "/dɪˈleɪ/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -2018,7 +2018,7 @@
       "word": "employment",
       "ipa": "/ɪmˈplɔɪ.mənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -2043,7 +2043,7 @@
       "word": "productivity",
       "ipa": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -2061,6 +2061,339 @@
       ],
       "found_in": "question",
       "context": "Both employment and productivity have risen."
+    },
+    {
+      "word": "amazing",
+      "ipa": "/əˈmeɪ.zɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Education & Learning"
+      ],
+      "meaning_vi": "tuyệt vời, đáng kinh ngạc",
+      "word_family": [
+        "amaze (v.)",
+        "amazed (adj.)",
+        "amazement (n.)",
+        "amazingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "That was amazing. 20 times more accountants in this country compared to the 19th century."
+    },
+    {
+      "word": "anyway",
+      "ipa": "/ˈen.i.weɪ/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "dù sao đi nữa, nhân tiện",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "And anyway, industrialization created more jobs than it destroyed."
+    },
+    {
+      "word": "boring",
+      "ipa": "/ˈbɔːrɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "nhàm chán",
+      "word_family": [
+        "bore (n.)",
+        "bore (v.)",
+        "bored (adj.)",
+        "boredom (n.)",
+        "boringly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "I like the idea that work won't involve doing boring repetitive tasks, as robots will do all that."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Looking at the first industrial revolution in Britain in the 19th century."
+    },
+    {
+      "word": "certainly",
+      "ipa": "/ˈsɜː.tən.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "chắc chắn, nhất định",
+      "word_family": [
+        "certain (adj.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They've been in decline since ATMs were introduced in the 80s, and technology will certainly make most of the jobs they do now redundant, I think."
+    },
+    {
+      "word": "compare",
+      "ipa": "/kəmˈpeər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "so sánh",
+      "word_family": [
+        "comparison (n.)",
+        "comparable (adj.)",
+        "comparably (adv.)",
+        "comparability (n.)",
+        "incomparable (adj.)",
+        "incomparably (adv.)",
+        "comparative (adj.)",
+        "comparative (n.)",
+        "comparatively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "That was amazing. 20 times more accountants in this country compared to the 19th century."
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thảo luận, bàn bạc",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Part 3, you will hear two business students discussing automation and the future of work."
+    },
+    {
+      "word": "face",
+      "ipa": "/feɪs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Agriculture & Food",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Science & Space"
+      ],
+      "meaning_vi": "đối mặt với",
+      "word_family": [
+        "face (n.)",
+        "facial (adj.)",
+        "facial (n.)",
+        "facially (adv.)",
+        "faceless (adj.)",
+        "facelessness (n.)",
+        "facing (n.)",
+        "facing (adj.)",
+        "deface (v.)",
+        "defacement (n.)",
+        "reface (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, it was interesting to hear how people felt about automation then, and what challenges they faced."
+    },
+    {
+      "word": "hairdresser",
+      "ipa": "/ˈheədresə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thợ làm tóc",
+      "word_family": [
+        "hairdressing (n.)"
+      ],
+      "found_in": "both",
+      "context": "One hairdresser for every 287 people now, compared to one for over 1,500."
+    },
+    {
+      "word": "huge",
+      "ipa": "/hjuːdʒ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "rất lớn, khổng lồ",
+      "word_family": [
+        "hugely (adv.)",
+        "hugeness (n.)"
+      ],
+      "found_in": "both",
+      "context": "They barely existed in the 19th century, as people's lifespan was so much shorter, but now of course this sector will see huge growth."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Yes, it was interesting to hear how people felt about automation then, and what challenges they faced."
+    },
+    {
+      "word": "service",
+      "ipa": "/ˈsɜː.vɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "dịch vụ, phòng hỗ trợ",
+      "word_family": [
+        "service (v.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "serviceable (adj.)",
+        "unserviceable (adj.)",
+        "servicing (n.)",
+        "serving (n.)",
+        "serving (adj.)",
+        "disservice (n.)"
+      ],
+      "found_in": "both",
+      "context": "Yeah, because people's earning power has gone up, so they can afford to spend more on personal services like that."
+    },
+    {
+      "word": "spending",
+      "ipa": "/ˈspendɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "chi tiêu, mức chi tiêu",
+      "word_family": [
+        "spend (v.)",
+        "spend (n.)",
+        "spender (n.)",
+        "overspend (v.)",
+        "overspending (n.)",
+        "underspend (v.)",
+        "underspending (n.)",
+        "unspent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "For example, I can't see how people are about to have more leisure time, when all the evidence shows people are spending longer than ever at work."
+    },
+    {
+      "word": "technology",
+      "ipa": "/tekˈnɒl.ə.dʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Education & Learning",
+        "Science & Space",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "công nghệ",
+      "word_family": [
+        "technological (adj.)",
+        "technologically (adv.)",
+        "technologist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I enjoyed all that stuff on how technology has changed some jobs, and how they're likely to change in the near future."
+    },
+    {
+      "word": "knitting",
+      "ipa": "/ˈnɪt.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "việc đan len, dệt kim",
+      "word_family": [
+        "knit (v.)",
+        "knit (n.)",
+        "knitted (adj.)",
+        "knitter (n.)",
+        "knitwear (n.)"
+      ],
+      "found_in": "passage",
+      "context": "With those protesting workers called the Luddites, destroying their knitting machines because they were so worried about losing their jobs."
     }
   ],
   "phrasal_verbs": [
@@ -2076,7 +2409,7 @@
     },
     {
       "phrase": "react to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -2137,7 +2470,7 @@
     },
     {
       "phrase": "lead to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Work & Career"
@@ -2238,5 +2571,437 @@
         "Technology & Innovation"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam18/cam18-t3-l3.mp3",
+  "audio_duration": 354.76,
+  "audio_sync": [
+    [
+      0,
+      11,
+      100,
+      0.05,
+      7.12
+    ],
+    [
+      0,
+      101,
+      157,
+      8.1,
+      12.3
+    ],
+    [
+      0,
+      158,
+      209,
+      32.53,
+      37.11
+    ],
+    [
+      1,
+      11,
+      98,
+      40.89,
+      46.95
+    ],
+    [
+      1,
+      99,
+      173,
+      47.58,
+      51.58
+    ],
+    [
+      1,
+      174,
+      244,
+      51.58,
+      56.52
+    ],
+    [
+      2,
+      13,
+      115,
+      57.24,
+      63.26
+    ],
+    [
+      2,
+      116,
+      186,
+      63.96,
+      67.58
+    ],
+    [
+      3,
+      11,
+      150,
+      67.86,
+      75.84
+    ],
+    [
+      4,
+      13,
+      17,
+      76.24,
+      76.6
+    ],
+    [
+      4,
+      18,
+      63,
+      77.04,
+      79.18
+    ],
+    [
+      4,
+      64,
+      130,
+      79.18,
+      83.64
+    ],
+    [
+      5,
+      11,
+      28,
+      83.98,
+      84.98
+    ],
+    [
+      5,
+      29,
+      86,
+      85.52,
+      88.76
+    ],
+    [
+      5,
+      87,
+      133,
+      89.36,
+      91.42
+    ],
+    [
+      6,
+      13,
+      57,
+      91.86,
+      94.42
+    ],
+    [
+      6,
+      58,
+      133,
+      95.5,
+      99.42
+    ],
+    [
+      6,
+      134,
+      232,
+      100.2,
+      106.18
+    ],
+    [
+      6,
+      233,
+      289,
+      107.08,
+      110.14
+    ],
+    [
+      7,
+      11,
+      47,
+      110.34,
+      112.24
+    ],
+    [
+      7,
+      48,
+      194,
+      112.78,
+      121.16
+    ],
+    [
+      8,
+      13,
+      29,
+      121.66,
+      122.98
+    ],
+    [
+      8,
+      30,
+      64,
+      123.8,
+      125.22
+    ],
+    [
+      8,
+      65,
+      92,
+      126,
+      127.3
+    ],
+    [
+      9,
+      11,
+      71,
+      127.62,
+      131.52
+    ],
+    [
+      10,
+      13,
+      17,
+      131.52,
+      132.66
+    ],
+    [
+      10,
+      18,
+      93,
+      132.66,
+      136.3
+    ],
+    [
+      10,
+      94,
+      127,
+      136.64,
+      138.26
+    ],
+    [
+      11,
+      11,
+      36,
+      138.62,
+      139.9
+    ],
+    [
+      12,
+      11,
+      104,
+      143.54,
+      149.4
+    ],
+    [
+      12,
+      105,
+      146,
+      179.81,
+      183.49
+    ],
+    [
+      13,
+      13,
+      131,
+      186.7,
+      193.1
+    ],
+    [
+      14,
+      11,
+      46,
+      193.34,
+      196.62
+    ],
+    [
+      14,
+      47,
+      176,
+      197.31,
+      203.61
+    ],
+    [
+      14,
+      177,
+      243,
+      204.37,
+      207.55
+    ],
+    [
+      15,
+      13,
+      19,
+      208.03,
+      208.25
+    ],
+    [
+      15,
+      20,
+      37,
+      208.71,
+      209.61
+    ],
+    [
+      15,
+      38,
+      109,
+      210.33,
+      214.43
+    ],
+    [
+      16,
+      11,
+      18,
+      214.63,
+      215.15
+    ],
+    [
+      16,
+      19,
+      123,
+      215.91,
+      220.37
+    ],
+    [
+      16,
+      124,
+      197,
+      221.05,
+      227.39
+    ],
+    [
+      17,
+      13,
+      127,
+      228.13,
+      234.39
+    ],
+    [
+      18,
+      11,
+      66,
+      234.77,
+      237.93
+    ],
+    [
+      19,
+      13,
+      106,
+      238.29,
+      243.37
+    ],
+    [
+      19,
+      107,
+      198,
+      244.27,
+      249.05
+    ],
+    [
+      19,
+      199,
+      268,
+      249.85,
+      253.91
+    ],
+    [
+      20,
+      11,
+      116,
+      254.17,
+      260.63
+    ],
+    [
+      21,
+      13,
+      17,
+      260.63,
+      261.47
+    ],
+    [
+      21,
+      18,
+      71,
+      261.47,
+      264.55
+    ],
+    [
+      21,
+      72,
+      258,
+      265.07,
+      277.15
+    ],
+    [
+      22,
+      11,
+      60,
+      277.15,
+      280.11
+    ],
+    [
+      22,
+      61,
+      112,
+      280.11,
+      283.04
+    ],
+    [
+      23,
+      13,
+      42,
+      283.04,
+      284.79
+    ],
+    [
+      24,
+      11,
+      145,
+      285.35,
+      293.91
+    ],
+    [
+      25,
+      13,
+      63,
+      294.37,
+      296.93
+    ],
+    [
+      25,
+      64,
+      109,
+      298.42,
+      300.8
+    ],
+    [
+      26,
+      11,
+      157,
+      301.46,
+      309.5
+    ],
+    [
+      27,
+      13,
+      21,
+      309.9,
+      310.32
+    ],
+    [
+      27,
+      22,
+      100,
+      310.96,
+      314.94
+    ],
+    [
+      28,
+      11,
+      37,
+      318.66,
+      320.2
+    ],
+    [
+      28,
+      38,
+      94,
+      320.92,
+      324.82
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21 and 22</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>21-22</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>opinions</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>Luddites</span><span> </span><span>do</span><span> </span><span>the</span><span> </span><span>students</span><span> </span><span>express</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>Their</span><span> </span><span>actions</span><span> </span><span>were</span><span> </span><span>ineffective</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>They</span><span> </span><span>are</span><span> </span><span>still</span><span> </span><span>influential</span><span> </span><span>today</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>They</span><span> </span><span>have</span><span> </span><span>received</span><span> </span><span>unfair</span><span> </span><span>criticism</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>They</span><span> </span><span>were</span><span> </span><span>proved</span><span> </span><span>right</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>Their</span><span> </span><span>attitude</span><span> </span><span>is</span><span> </span><span>understandable</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 23 and 24</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>23-24</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>predictions</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>future</span><span> </span><span>of</span><span> </span><span>work</span><span> </span><span>are</span><span> </span><span>the</span><span> </span><span>students</span><span> </span><span>doubtful</span><span> </span><span>about</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>Work</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>more</span><span> </span><span>rewarding</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>Unemployment</span><span> </span><span>will</span><span> </span><span>fall</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>People</span><span> </span><span>will</span><span> </span><span>want</span><span> </span><span>to</span><span> </span><span>delay</span><span> </span><span>retiring</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>Working</span><span> </span><span>hours</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>shorter</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>People</span><span> </span><span>will</span><span> </span><span>change</span><span> </span><span>jobs</span><span> </span><span>more</span><span> </span><span>frequently</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 25-30</strong></div><div><div><p>What comment do the students make about each of the following jobs?</p><p>Choose the correct letter, <strong>A-G</strong>, next to Questions 25-30.</p></div><div><div><div><span><span>Comments</span></span></div><ul><li><span>A.</span><span><span>These</span><span> </span><span>jobs</span><span> </span><span>are</span><span> </span><span>likely</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>at</span><span> </span><span>risk</span><span>.</span></span></li><li><span>B.</span><span><span>Their</span><span> </span><span>role</span><span> </span><span>has</span><span> </span><span>become</span><span> </span><span>more</span><span> </span><span>interesting</span><span> </span><span>in</span><span> </span><span>recent</span><span> </span><span>years</span><span>.</span></span></li><li><span>C.</span><span><span>The</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>people</span><span> </span><span>working</span><span> </span><span>in</span><span> </span><span>this</span><span> </span><span>sector</span><span> </span><span>has</span><span> </span><span>fallen</span><span> </span><span>dramatically</span><span>.</span></span></li><li><span>D.</span><span><span>This</span><span> </span><span>job</span><span> </span><span>will</span><span> </span><span>require</span><span> </span><span>more</span><span> </span><span>qualifications</span><span>.</span></span></li><li><span>E.</span><span><span>Higher</span><span> </span><span>disposable</span><span> </span><span>income</span><span> </span><span>has</span><span> </span><span>led</span><span> </span><span>to</span><span> </span><span>a</span><span> </span><span>huge</span><span> </span><span>increase</span><span> </span><span>in</span><span> </span><span>jobs</span><span>.</span></span></li><li><span>F.</span><span><span>There</span><span> </span><span>is</span><span> </span><span>likely</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>a</span><span> </span><span>significant</span><span> </span><span>rise</span><span> </span><span>in</span><span> </span><span>demand</span><span> </span><span>for</span><span> </span><span>this</span><span> </span><span>service</span><span>.</span></span></li><li><span>G.</span><span><span>Both</span><span> </span><span>employment</span><span> </span><span>and</span><span> </span><span>productivity</span><span> </span><span>have</span><span> </span><span>risen</span><span>.</span></span></li></ul></div><div><div><span><span>Jobs</span></span></div><div><span><span>25</span></span><span><span>Accountants</span><span><button type=\"button\"><span><span>25</span></span></button></span></span></div><div><span><span>26</span></span><span><span>Hairdressers</span><span><button type=\"button\"><span><span>26</span></span></button></span></span></div><div><span><span>27</span></span><span><span>Administrative</span><span> </span><span>staff</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div><div><span><span>28</span></span><span><span>Agricultural</span><span> </span><span>workers</span><span><button type=\"button\"><span><span>28</span></span></button></span></span></div><div><span><span>29</span></span><span><span>Care</span><span> </span><span>workers</span><span><button type=\"button\"><span><span>29</span></span></button></span></span></div><div><span><span>30</span></span><span><span>Bank</span><span> </span><span>clerks</span><span><button type=\"button\"><span><span>30</span></span></button></span></span></div></div></div></div></div>"
 }

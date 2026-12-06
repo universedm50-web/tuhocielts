@@ -170,7 +170,7 @@
       "word": "account",
       "ipa": "/əˈkaʊnt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Society & Demographics"
@@ -211,7 +211,7 @@
       "word": "alternative",
       "ipa": "/ɔːlˈtɜː.nə.tɪv/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Urbanization & Architecture"
@@ -826,7 +826,7 @@
       "word": "option",
       "ipa": "/ˈɒp.ʃən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Business & Economy"
@@ -941,7 +941,7 @@
       "word": "place",
       "ipa": "/pleɪs/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1051,7 +1051,7 @@
       "word": "record",
       "ipa": "/ˈrek.ɔːd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -1116,7 +1116,7 @@
       "word": "requirement",
       "ipa": "/rɪˈkwaɪə.mənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Education & Learning"
@@ -1286,7 +1286,7 @@
       "word": "tend",
       "ipa": "/tend/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Society & Demographics"
@@ -1380,6 +1380,39 @@
       ],
       "found_in": "passage",
       "context": "Ah, that's worth knowing."
+    },
+    {
+      "word": "theater",
+      "ipa": "/ˈθɪə.tər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "rạp hát, rạp chiếu phim",
+      "word_family": [
+        "theatrical (adj.)",
+        "theatrically (adv.)",
+        "theatricality (n.)",
+        "theatrics (n.)",
+        "theatergoer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, I love the theater."
+    },
+    {
+      "word": "out-of-town",
+      "ipa": "/ˌaʊt.əvˈtaʊn/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "nằm ở ngoại ô, ngoài trung tâm thị trấn",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "That's actually very good for you, because we tend to have more vacancies in out-of-town halls."
     }
   ],
   "phrasal_verbs": [
@@ -1439,7 +1472,7 @@
     },
     {
       "phrase": "opt for",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Business & Economy"
@@ -1461,7 +1494,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Education & Learning"
@@ -1580,5 +1613,619 @@
         "Travel, Leisure & Sports"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam9/cam9-t2-l1.mp3",
+  "audio_duration": 397.04,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0.21,
+      1.49
+    ],
+    [
+      0,
+      20,
+      102,
+      3.17,
+      8.35
+    ],
+    [
+      0,
+      102,
+      156,
+      9.79,
+      14.29
+    ],
+    [
+      0,
+      156,
+      221,
+      44.7,
+      48.42
+    ],
+    [
+      0,
+      221,
+      299,
+      49.24,
+      54.38
+    ],
+    [
+      1,
+      4,
+      17,
+      57.92,
+      58.28
+    ],
+    [
+      1,
+      17,
+      32,
+      58.78,
+      59.26
+    ],
+    [
+      2,
+      6,
+      137,
+      59.78,
+      67.4
+    ],
+    [
+      3,
+      4,
+      19,
+      67.9,
+      68.46
+    ],
+    [
+      3,
+      19,
+      35,
+      69.1,
+      69.98
+    ],
+    [
+      3,
+      35,
+      137,
+      70.64,
+      75.16
+    ],
+    [
+      4,
+      6,
+      16,
+      75.54,
+      76.08
+    ],
+    [
+      5,
+      10,
+      116,
+      80.32,
+      88.32
+    ],
+    [
+      5,
+      116,
+      135,
+      90.02,
+      90.98
+    ],
+    [
+      5,
+      135,
+      236,
+      92.14,
+      98.28
+    ],
+    [
+      5,
+      236,
+      281,
+      99.94,
+      104.14
+    ],
+    [
+      6,
+      4,
+      17,
+      107.49,
+      108.29
+    ],
+    [
+      6,
+      17,
+      32,
+      108.75,
+      109.25
+    ],
+    [
+      7,
+      6,
+      137,
+      109.73,
+      117.39
+    ],
+    [
+      8,
+      4,
+      19,
+      117.39,
+      118.45
+    ],
+    [
+      8,
+      19,
+      35,
+      119.11,
+      119.97
+    ],
+    [
+      8,
+      35,
+      137,
+      120.79,
+      125.15
+    ],
+    [
+      9,
+      6,
+      16,
+      125.55,
+      126.03
+    ],
+    [
+      10,
+      4,
+      47,
+      126.83,
+      129.17
+    ],
+    [
+      11,
+      6,
+      21,
+      129.67,
+      130.65
+    ],
+    [
+      12,
+      4,
+      37,
+      131.27,
+      132.33
+    ],
+    [
+      13,
+      6,
+      21,
+      132.81,
+      139.29
+    ],
+    [
+      14,
+      4,
+      47,
+      139.29,
+      141.57
+    ],
+    [
+      15,
+      6,
+      23,
+      141.57,
+      144.83
+    ],
+    [
+      16,
+      4,
+      14,
+      144.83,
+      145.97
+    ],
+    [
+      16,
+      14,
+      37,
+      146.49,
+      147.37
+    ],
+    [
+      17,
+      6,
+      12,
+      147.37,
+      148.71
+    ],
+    [
+      18,
+      4,
+      14,
+      148.71,
+      149.03
+    ],
+    [
+      18,
+      14,
+      47,
+      149.83,
+      151.39
+    ],
+    [
+      19,
+      6,
+      36,
+      152.17,
+      153.57
+    ],
+    [
+      20,
+      4,
+      21,
+      154.23,
+      155.05
+    ],
+    [
+      20,
+      21,
+      78,
+      156.08,
+      158.34
+    ],
+    [
+      21,
+      6,
+      31,
+      159.04,
+      161.34
+    ],
+    [
+      21,
+      31,
+      73,
+      161.82,
+      164.28
+    ],
+    [
+      21,
+      73,
+      131,
+      165.14,
+      168.22
+    ],
+    [
+      22,
+      4,
+      9,
+      168.66,
+      168.86
+    ],
+    [
+      22,
+      9,
+      52,
+      169.56,
+      171.36
+    ],
+    [
+      22,
+      52,
+      137,
+      172.38,
+      176.32
+    ],
+    [
+      23,
+      6,
+      36,
+      177.08,
+      178.74
+    ],
+    [
+      24,
+      4,
+      70,
+      179.32,
+      182.54
+    ],
+    [
+      25,
+      6,
+      29,
+      183.18,
+      184.36
+    ],
+    [
+      26,
+      4,
+      40,
+      184.88,
+      187.04
+    ],
+    [
+      26,
+      40,
+      124,
+      187.42,
+      191.92
+    ],
+    [
+      27,
+      6,
+      33,
+      192.34,
+      194.68
+    ],
+    [
+      28,
+      4,
+      16,
+      195.14,
+      196.24
+    ],
+    [
+      29,
+      10,
+      104,
+      199.7,
+      206.18
+    ],
+    [
+      29,
+      104,
+      144,
+      236.83,
+      240.85
+    ],
+    [
+      30,
+      4,
+      72,
+      244.56,
+      248.68
+    ],
+    [
+      30,
+      73,
+      139,
+      248.68,
+      251.82
+    ],
+    [
+      30,
+      139,
+      180,
+      252.44,
+      254.36
+    ],
+    [
+      30,
+      180,
+      288,
+      255.36,
+      261.9
+    ],
+    [
+      30,
+      289,
+      338,
+      261.9,
+      264.58
+    ],
+    [
+      31,
+      6,
+      95,
+      265.72,
+      270.96
+    ],
+    [
+      32,
+      4,
+      11,
+      271.66,
+      271.76000000000005
+    ],
+    [
+      32,
+      11,
+      79,
+      272.34,
+      275
+    ],
+    [
+      32,
+      79,
+      154,
+      276.01,
+      279.23
+    ],
+    [
+      33,
+      6,
+      21,
+      279.77,
+      280.39
+    ],
+    [
+      34,
+      4,
+      62,
+      281.11,
+      283.71
+    ],
+    [
+      34,
+      62,
+      137,
+      284.17,
+      287.61
+    ],
+    [
+      35,
+      6,
+      11,
+      287.61,
+      289.44
+    ],
+    [
+      35,
+      12,
+      37,
+      289.44,
+      291.42
+    ],
+    [
+      36,
+      4,
+      10,
+      292.2,
+      292.46
+    ],
+    [
+      37,
+      6,
+      53,
+      292.96,
+      296.4
+    ],
+    [
+      38,
+      4,
+      29,
+      296.96,
+      298
+    ],
+    [
+      38,
+      29,
+      189,
+      298.56,
+      306.74
+    ],
+    [
+      39,
+      6,
+      100,
+      308.19,
+      314.01
+    ],
+    [
+      40,
+      4,
+      74,
+      314.43,
+      317.61
+    ],
+    [
+      41,
+      6,
+      13,
+      317.61,
+      319.55
+    ],
+    [
+      41,
+      14,
+      47,
+      319.55,
+      322.65
+    ],
+    [
+      42,
+      4,
+      99,
+      323.45,
+      327.55
+    ],
+    [
+      43,
+      6,
+      16,
+      327.85,
+      328.55
+    ],
+    [
+      44,
+      4,
+      27,
+      329.25,
+      330.97
+    ],
+    [
+      45,
+      6,
+      101,
+      331.77,
+      337.55
+    ],
+    [
+      45,
+      101,
+      130,
+      337.89,
+      339.67
+    ],
+    [
+      46,
+      4,
+      17,
+      339.97,
+      340.59
+    ],
+    [
+      47,
+      6,
+      16,
+      341.07,
+      341.61
+    ],
+    [
+      48,
+      4,
+      56,
+      342.33,
+      345.01
+    ],
+    [
+      49,
+      6,
+      37,
+      345.01,
+      349.45
+    ],
+    [
+      49,
+      38,
+      50,
+      349.45,
+      354.55
+    ],
+    [
+      50,
+      4,
+      63,
+      354.55,
+      357.11
+    ],
+    [
+      51,
+      10,
+      39,
+      360.58,
+      362.44
+    ],
+    [
+      51,
+      39,
+      88,
+      363.8,
+      367
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Accommodation</span><span> </span><span>Form</span><span> - </span><span>Student</span><span> </span><span>Information</span></span></div><div><div><span><em> (Example) </em><span><span>Type</span><span> </span><span>of</span><span> </span><span>accommodation</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"hall\" type=\"text\" value=\"\"></span><span>of</span><span> </span><span>residence</span></span></span></div><div><span><span>Name</span><span>: </span><span>Anu</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Country</span><span> </span><span>of</span><span> </span><span>origin</span><span>: </span><span>India</span></span></div><div><span><span>Course</span><span> </span><span>of</span><span> </span><span>study</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Number</span><span> </span><span>of</span><span> </span><span>years</span><span> </span><span>planned</span><span> </span><span>in</span><span> </span><span>hall</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Preferred</span><span> </span><span>catering</span><span> </span><span>arrangement</span><span>: </span><span>half</span><span> </span><span>board</span></span></div><div><span><span>Special</span><span> </span><span>dietary</span><span> </span><span>requirements</span><span>: </span><span>no</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>(</span><span>red</span><span>)</span></span></div><div><span><span>Preferred</span><span> </span><span>room</span><span> </span><span>type</span><span>: </span><span>a</span><span> </span><span>single</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>Interests</span><span>: </span><span>the</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>badminton</span></span></div><div><div><span><span>Priorities</span><span> </span><span>in</span><span> </span><span>choice</span><span> </span><span>of</span><span> </span><span>hall</span><span>:</span></span></div><ul><li><span><span>to</span><span> </span><span>be</span><span> </span><span>with</span><span> </span><span>other</span><span> </span><span>students</span><span> </span><span>who</span><span> </span><span>are</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>to</span><span> </span><span>live</span><span> </span><span>outside</span><span> </span><span>the</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>to</span><span> </span><span>have</span><span> </span><span>a</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>area</span><span> </span><span>for</span><span> </span><span>socialising</span></span></li></ul></div><div><span><span>Contact</span><span> </span><span>phone</span><span> </span><span>number</span><span>: </span><span>667549</span></span></div></div></div></div></div>"
 }

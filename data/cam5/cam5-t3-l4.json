@@ -260,7 +260,7 @@
       "word": "figure",
       "ipa": "/ˈfɪɡ.ər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Society & Demographics"
@@ -794,7 +794,7 @@
       "word": "sort",
       "ipa": "/sɔːt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Work & Career"
@@ -1066,7 +1066,7 @@
       "word": "melt",
       "ipa": "/melt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Technology & Innovation"
@@ -1118,7 +1118,7 @@
       "word": "reuse",
       "ipa": "/ˌriːˈjuːz/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1516,7 +1516,7 @@
       "word": "firm",
       "ipa": "/fɜːm/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1597,7 +1597,7 @@
       "word": "practice",
       "ipa": "/ˈpræk.tɪs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Law, Crime & Governance"
@@ -1813,7 +1813,7 @@
       "word": "vending",
       "ipa": "/ˈven.dɪŋ/",
       "pos": "n/adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy"
       ],
@@ -1958,12 +1958,522 @@
       ],
       "found_in": "passage",
       "context": "at least doing the research made us much more careful"
+    },
+    {
+      "word": "amazing",
+      "ipa": "/əˈmeɪ.zɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Education & Learning"
+      ],
+      "meaning_vi": "tuyệt vời, đáng kinh ngạc",
+      "word_family": [
+        "amaze (v.)",
+        "amazed (adj.)",
+        "amazement (n.)",
+        "amazingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "For recycling paper, Britain comes second in Europe with 40 percent, behind Germany's amazing 70 percent."
+    },
+    {
+      "word": "broken",
+      "ipa": "/ˈbrəʊ.kən/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "bị hỏng, bị vỡ",
+      "word_family": [
+        "break (n.)",
+        "break (v.)",
+        "breakable (adj.)",
+        "unbreakable (adj.)",
+        "breakage (n.)",
+        "breaker (n.)",
+        "unbroken (adj.)",
+        "brokenly (adv.)",
+        "brokenness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "People put all sorts of things into bottle banks, like plastic bags and even broken umbrellas."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Plastic causes problems, because there are so many different types of plastic in use today."
+    },
+    {
+      "word": "differently",
+      "ipa": "/ˈdɪf.ər.ənt.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "theo cách khác",
+      "word_family": [
+        "differ (v.)",
+        "difference (n.)",
+        "different (adj.)",
+        "differing (adj.)",
+        "differentiate (v.)",
+        "differentiation (n.)",
+        "indifference (n.)",
+        "indifferent (adj.)",
+        "indifferently (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "And each one has to be dealt with differently."
+    },
+    {
+      "word": "gas",
+      "ipa": "/ɡæs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chất khí",
+      "word_family": [
+        "gas (v.)",
+        "gaseous (adj.)",
+        "gasify (v.)",
+        "gasification (n.)",
+        "gassy (adj.)",
+        "degas (v.)"
+      ],
+      "found_in": "passage",
+      "context": "And also recycling reduces greenhouse gas emissions from landfill sites and incineration plants."
+    },
+    {
+      "word": "jar",
+      "ipa": "/dʒɑː(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Science & Space",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "cái lọ, bình thủy tinh",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "That is 7 billion bottles and jars, but only 500,000 tons of that is collected and recycled."
+    },
+    {
+      "word": "plastic",
+      "ipa": "/ˈplæs.tɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "bằng nhựa",
+      "word_family": [
+        "plastic (n.)",
+        "plasticity (n.)",
+        "plastically (adv.)",
+        "plasticise (v.)",
+        "plasticize (v.)",
+        "plasticiser (n.)",
+        "plasticizer (n.)"
+      ],
+      "found_in": "both",
+      "context": "People put all sorts of things into bottle banks, like plastic bags and even broken umbrellas."
+    },
+    {
+      "word": "printer",
+      "ipa": "/ˈprɪntə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "máy in",
+      "word_family": [
+        "print (v.)",
+        "print (n.)",
+        "print (adj.)",
+        "printed (adj.)",
+        "printing (n.)",
+        "printable (adj.)",
+        "unprintable (adj.)",
+        "reprint (v.)",
+        "reprint (n.)",
+        "misprint (v.)",
+        "misprint (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When recycling started, there were quality problems, so it was difficult to use recycled paper in office printers, but these problems have now been solved."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The production of recycled glass and paper uses much less energy than producing them from virgin materials."
+    },
+    {
+      "word": "project",
+      "ipa": "/ˈprɒdʒ.ekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dự án",
+      "word_family": [
+        "project (v.)",
+        "projected (adj.)",
+        "projection (n.)",
+        "projector (n.)",
+        "projectile (n.)",
+        "projectile (adj.)",
+        "projectionist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You will hear a student giving a presentation about a project on household waste recycling."
+    },
+    {
+      "word": "recycled",
+      "ipa": "/ˌriːˈsaɪkld/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "được tái chế",
+      "word_family": [
+        "cycle (n./v.)",
+        "recycle (v.)",
+        "recyclable (adj.)",
+        "unrecyclable (adj.)",
+        "non-recyclable (adj.)",
+        "recycling (n.)",
+        "unrecycled (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Well, my group has been doing a project on how household waste is recycled in Britain."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "So more green glass is recycled than the UK needs, as a result."
+    },
+    {
+      "word": "supposed",
+      "ipa": "/səˈpəʊzd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Science & Space",
+        "Work & Career"
+      ],
+      "meaning_vi": "được cho là, có nhiệm vụ phải",
+      "word_family": [
+        "suppose (v.)",
+        "supposedly (adv.)",
+        "supposition (n.)"
+      ],
+      "found_in": "passage",
+      "context": "That is the places where the public are supposed to take their waste."
+    },
+    {
+      "word": "umbrella",
+      "ipa": "/ʌmˈbrelə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "cái ô, cây dù",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "People put all sorts of things into bottle banks, like plastic bags and even broken umbrellas."
+    },
+    {
+      "word": "carbon",
+      "ipa": "/ˈkɑːbən/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "cacbon",
+      "word_family": [
+        "carbonic (adj.)",
+        "carbonize (v.)",
+        "carbonise (v.)",
+        "carbonization (n.)",
+        "carbonisation (n.)",
+        "carbonate (n.)",
+        "carbonate (v.)",
+        "carbonated (adj.)",
+        "decarbonize (v.)",
+        "decarbonise (v.)",
+        "decarbonization (n.)",
+        "decarbonisation (n.)"
+      ],
+      "found_in": "both",
+      "context": "The agreed targets for the UK mean that by 2008 we must reduce our carbon dioxide emissions by 12.5% compared with 1990."
+    },
+    {
+      "word": "dioxide",
+      "ipa": "/daɪˈɒk.saɪd/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "đi-ô-xít",
+      "word_family": [
+        "oxide (n.)",
+        "oxidize (v.)",
+        "oxidise (v.)",
+        "oxidation (n.)",
+        "oxidative (adj.)"
+      ],
+      "found_in": "both",
+      "context": "The agreed targets for the UK mean that by 2008 we must reduce our carbon dioxide emissions by 12.5% compared with 1990."
+    },
+    {
+      "word": "greenhouse",
+      "ipa": "/ˈɡriːnhaʊs/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "nhà kính trồng cây",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "And also recycling reduces greenhouse gas emissions from landfill sites and incineration plants."
+    },
+    {
+      "word": "imported",
+      "ipa": "/ɪmˈpɔːtɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "nhập khẩu",
+      "word_family": [
+        "import (n.)",
+        "import (v.)",
+        "importation (n.)",
+        "importer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Oddly enough, half the glass that's collected is green, and a lot of that is imported."
+    },
+    {
+      "word": "loads",
+      "ipa": "/ləʊdz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "rất nhiều (thân mật)",
+      "word_family": [
+        "load (n.)",
+        "load (v.)",
+        "loaded (adj.)",
+        "unloaded (adj.)",
+        "loader (n.)",
+        "loading (n.)",
+        "overload (v.)",
+        "overload (n.)",
+        "unload (v.)"
+      ],
+      "found_in": "passage",
+      "context": "We also discovered that waste that's collected from households is taken to places called bring banks for sorting and baling into loads, one problem here is taking out everything that shouldn't have been placed in the recycling containers."
+    },
+    {
+      "word": "processed",
+      "ipa": "/ˈprəʊsest/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "đã qua chế biến, xử lý",
+      "word_family": [
+        "process (n.)",
+        "process (v.)",
+        "unprocessed (adj.)",
+        "processing (n.)",
+        "processor (n.)",
+        "processable (adj.)",
+        "reprocess (v.)"
+      ],
+      "found_in": "passage",
+      "context": "At the moment, 500 million polycups are collected, processed, and sold on to other businesses such as Waterford, which turns the cups into pencils."
+    },
+    {
+      "word": "sum",
+      "ipa": "/sʌm/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Science & Space"
+      ],
+      "meaning_vi": "số tiền, khoản tiền",
+      "word_family": [
+        "sum (v.)",
+        "summary (n.)",
+        "summary (adj.)",
+        "summarily (adv.)",
+        "summarise (v.)",
+        "summarize (v.)",
+        "summarisation (n.)",
+        "summarization (n.)",
+        "summation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, to sum up, there seems to be plenty of research going on into how to reuse materials, but the biggest problem is getting people to think about recycling."
+    },
+    {
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "khum tay lại thành hình cái cốc",
+      "word_family": [
+        "cup (n.)",
+        "cupful (n.)",
+        "cupped (adj.)",
+        "cupping (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The Save-a-Cup scheme was set up by the vending and plastics industries to recycle as many as possible of the three-and-a-half billion polystyrene cups used each year."
+    },
+    {
+      "word": "throw",
+      "ipa": "/θrəʊ/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "làm bối rối, làm bất ngờ",
+      "word_family": [
+        "throw (n.)",
+        "thrower (n.)",
+        "throwing (n.)",
+        "throwback (n.)",
+        "throwaway (adj.)",
+        "throwaway (n.)",
+        "overthrow (v.)",
+        "overthrow (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Instead of throwing things away, at least doing the research made us much more careful."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -2006,7 +2516,7 @@
     },
     {
       "phrase": "pick out",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Work & Career"
@@ -2049,7 +2559,7 @@
     },
     {
       "phrase": "deal with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Environment & Nature"
@@ -2203,5 +2713,311 @@
         "Environment & Nature"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam5/cam5-t3-l4.mp3",
+  "audio_duration": 409.46,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      0.18,
+      1.28
+    ],
+    [
+      0,
+      22,
+      113,
+      2.74,
+      8.38
+    ],
+    [
+      0,
+      114,
+      170,
+      9.75,
+      14.29
+    ],
+    [
+      0,
+      171,
+      222,
+      54.74,
+      59.02
+    ],
+    [
+      1,
+      9,
+      99,
+      62.55,
+      68.19
+    ],
+    [
+      1,
+      100,
+      220,
+      68.19,
+      77.21
+    ],
+    [
+      1,
+      221,
+      398,
+      78.05,
+      88.31
+    ],
+    [
+      1,
+      399,
+      519,
+      88.31,
+      99.7
+    ],
+    [
+      1,
+      520,
+      581,
+      100.76,
+      105.76
+    ],
+    [
+      1,
+      582,
+      689,
+      106.46,
+      113.38
+    ],
+    [
+      1,
+      690,
+      786,
+      113.38,
+      120.8
+    ],
+    [
+      2,
+      0,
+      187,
+      122.52,
+      134.5
+    ],
+    [
+      2,
+      188,
+      243,
+      135.68,
+      138.42
+    ],
+    [
+      2,
+      244,
+      313,
+      138.82,
+      142.24
+    ],
+    [
+      2,
+      314,
+      552,
+      142.24,
+      158.63
+    ],
+    [
+      2,
+      553,
+      647,
+      159.35,
+      164.99
+    ],
+    [
+      2,
+      648,
+      683,
+      165.55,
+      168.23
+    ],
+    [
+      2,
+      684,
+      807,
+      168.42,
+      176.32
+    ],
+    [
+      2,
+      808,
+      854,
+      176.68,
+      179.74
+    ],
+    [
+      3,
+      0,
+      94,
+      180.92,
+      186.48
+    ],
+    [
+      3,
+      95,
+      144,
+      187.24,
+      190.94
+    ],
+    [
+      3,
+      145,
+      237,
+      191.26,
+      199.54
+    ],
+    [
+      3,
+      238,
+      324,
+      205.9,
+      210.94
+    ],
+    [
+      3,
+      325,
+      388,
+      211.62,
+      216.18
+    ],
+    [
+      3,
+      389,
+      524,
+      216.56,
+      226.14
+    ],
+    [
+      3,
+      525,
+      625,
+      226.14,
+      234.18
+    ],
+    [
+      4,
+      0,
+      105,
+      235.72,
+      244.53
+    ],
+    [
+      4,
+      106,
+      261,
+      244.53,
+      254.45
+    ],
+    [
+      4,
+      262,
+      392,
+      255.11,
+      265.37
+    ],
+    [
+      4,
+      393,
+      513,
+      265.97,
+      273.89
+    ],
+    [
+      4,
+      514,
+      640,
+      274.67,
+      281.67
+    ],
+    [
+      4,
+      641,
+      799,
+      282.89,
+      292.51
+    ],
+    [
+      4,
+      800,
+      868,
+      293.25,
+      296.85
+    ],
+    [
+      5,
+      0,
+      91,
+      298.32,
+      303.6
+    ],
+    [
+      5,
+      92,
+      138,
+      303.94,
+      306.22
+    ],
+    [
+      5,
+      139,
+      349,
+      307.1,
+      320.22
+    ],
+    [
+      5,
+      350,
+      517,
+      321.64,
+      332.62
+    ],
+    [
+      5,
+      518,
+      665,
+      332.62,
+      344
+    ],
+    [
+      5,
+      666,
+      779,
+      344,
+      350.94
+    ],
+    [
+      6,
+      0,
+      159,
+      352.4,
+      364.06
+    ],
+    [
+      6,
+      160,
+      247,
+      364.06,
+      370.42
+    ],
+    [
+      7,
+      11,
+      40,
+      374.1,
+      375.8
+    ],
+    [
+      7,
+      41,
+      90,
+      376.58,
+      379.46
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 31-35</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><span><span>HOUSEHOLD</span><span> </span><span>WASTE</span><span> </span><span>RECYCLING</span></span></div><div><div><span><span>31</span></span><span><span>By</span><span> </span><span>2008</span><span>, </span><span>carbon</span><span> </span><span>dioxide</span><span> </span><span>emissions</span><span> </span><span>need</span><span> </span><span>to</span><span> </span><span>be</span><span><input placeholder=\"31\" type=\"text\" value=\"\" data-q=\"Q31\"></span><span>lower</span><span> </span><span>than</span><span> </span><span>in</span><span> </span><span>1990</span><span>.</span></span></div><div><span><span>32</span></span><span><span>Recycling</span><span> </span><span>saves</span><span> </span><span>energy</span><span> </span><span>and</span><span> </span><span>reduces</span><span> </span><span>emissions</span><span> </span><span>from</span><span> </span><span>landfill</span><span> </span><span>sites</span><span> </span><span>and</span><span><input placeholder=\"32\" type=\"text\" value=\"\" data-q=\"Q32\"></span><span>.</span></span></div><div><span><span>33</span></span><span><span>People</span><span> </span><span>say</span><span> </span><span>that</span><span> </span><span>one</span><span> </span><span>problem</span><span> </span><span>is</span><span> </span><span>a</span><span> </span><span>lack</span><span> </span><span>of</span><span> '</span><span><input placeholder=\"33\" type=\"text\" value=\"\" data-q=\"Q33\"></span><span>' </span><span>sites</span><span> </span><span>for</span><span> </span><span>household</span><span> </span><span>waste</span><span>. </span><span>At</span><span> </span><span>the</span><span> '</span><span>bring</span><span> </span><span>banks</span><span>', </span><span>household</span><span> </span><span>waste</span><span> </span><span>is</span><span> </span><span>sorted</span><span> </span><span>and</span><span> </span><span>unsuitable</span><span> </span><span>items</span><span> </span><span>removed</span><span>.</span></span></div><div><span><span>34</span></span><span><span>Glass</span><span> </span><span>designed</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>utilised</span><span> </span><span>for</span><span><input placeholder=\"34\" type=\"text\" value=\"\" data-q=\"Q34\"></span><span>cannot</span><span> </span><span>be</span><span> </span><span>recycled</span><span> </span><span>with</span><span> </span><span>other</span><span> </span><span>types</span><span> </span><span>of</span><span> </span><span>glass</span><span>.</span></span></div><div><span><span>35</span></span><span><span>In</span><span> </span><span>the</span><span> </span><span>UK</span><span>,</span><span><input placeholder=\"35\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>tons</span><span> </span><span>of</span><span> </span><span>glass</span><span> </span><span>is</span><span> </span><span>recycled</span><span> </span><span>each</span><span> </span><span>year</span><span>.</span></span></div></div></div></div></div><div><div><strong>Questions 36-40</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN TWO WORDS</strong> for each answer.</p></div><div><table><caption><div><span><span>Companies</span><span> </span><span>working</span><span> </span><span>with</span><span> </span><span>recycled</span><span> </span><span>materials</span></span></div></caption><tbody><tr><th><span><span>Material</span></span></th><th><span><span>Company</span></span></th><th><span><span>Product</span><span> </span><span>that</span><span> </span><span>the</span><span> </span><span>company</span><span> </span><span>manufactures</span></span></th></tr><tr><td><span><span>glass</span></span></td><td><span><span>CLF</span><span> </span><span>Aggregates</span></span></td><td><span><span>material</span><span> </span><span>used</span><span> </span><span>for</span><span> </span><span>making</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span></span></td></tr><tr><td rowspan=\"2\"><div><span><span>paper</span></span></div></td><td><span><span>Martin</span><span>'</span><span>s</span></span></td><td><span><span>office</span><span> </span><span>stationery</span></span></td></tr><tr><td><span><span>Papersave</span></span></td><td><span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>for</span><span> </span><span>use</span><span> </span><span>on</span><span> </span><span>farms</span></span></td></tr><tr><td rowspan=\"3\"><div><span><span>plastic</span></span></div></td><td><span><span>Pacrite</span></span></td><td><span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>for</span><span> </span><span>collecting</span><span> </span><span>waste</span></span></td></tr><tr><td><span><span>Waterford</span></span></td><td><span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span></span></td></tr><tr><td><span><span>Johnson</span><span> &amp; </span><span>Jones</span></span></td><td><span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span></span></td></tr></tbody></table></div></div></div>"
 }

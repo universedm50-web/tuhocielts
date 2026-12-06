@@ -316,7 +316,7 @@
       "word": "savings",
       "ipa": "/ˈseɪvɪŋz/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -425,7 +425,7 @@
       "word": "understanding",
       "ipa": "/ˌʌndəˈstændɪŋ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -548,7 +548,7 @@
       "word": "mark",
       "ipa": "/mɑːk/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology"
       ],
@@ -851,7 +851,7 @@
       "word": "substance",
       "ipa": "/ˈsʌbstəns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -874,7 +874,7 @@
       "word": "undertake",
       "ipa": "/ˌʌndəˈteɪk/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Science & Space"
@@ -1035,7 +1035,7 @@
       "word": "metallic",
       "ipa": "/məˈtælɪk/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space"
       ],
@@ -1054,7 +1054,7 @@
       "word": "state",
       "ipa": "/steɪt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -1216,7 +1216,7 @@
       "word": "lecturer",
       "ipa": "/ˈlektʃərə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1746,7 +1746,7 @@
       "word": "nuclear",
       "ipa": "/ˈnjuːkliə(r)/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -1822,7 +1822,7 @@
       "word": "application",
       "ipa": "/ˌæplɪˈkeɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -1933,7 +1933,7 @@
       "word": "campaign",
       "ipa": "/kæmˈpeɪn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -2535,7 +2535,7 @@
       "word": "subsequent",
       "ipa": "/ˈsʌbsɪkwənt/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology"
       ],
@@ -2830,6 +2830,776 @@
       ],
       "found_in": "question",
       "context": "and as a result she suffered from leukaemia."
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "both",
+      "context": "Turning her attention to minerals, she found her interest drawn to pitchblende, a mineral whose radioactivity, superior to that of pure uranium, could be explained only by the presence in the ore of small quantities of an unknown substance of very high activity."
+    },
+    {
+      "word": "addition",
+      "ipa": "/əˈdɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "sự bổ sung; ngoài ra (in addition to)",
+      "word_family": [
+        "add (v.)",
+        "added (adj.)",
+        "additional (adj.)",
+        "additionally (adv.)",
+        "additive (n.)",
+        "additive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Marie also gave lectures in Belgium, Brazil, Spain and Czechoslovakia and, in addition, had the satisfaction of seeing the development of the Curie Foundation in Paris, and the inauguration in 1932 in Warsaw of the Radium Institute, where her sister Bronia became director."
+    },
+    {
+      "word": "attention",
+      "ipa": "/əˈtenʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "sự chú ý",
+      "word_family": [
+        "attend (v.)",
+        "attendance (n.)",
+        "attendant (n.)",
+        "attendee (n.)",
+        "attentive (adj.)",
+        "attentively (adv.)",
+        "attentiveness (n.)",
+        "inattention (n.)",
+        "inattentive (adj.)",
+        "inattentively (adv.)",
+        "inattentiveness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Turning her attention to minerals, she found her interest drawn to pitchblende, a mineral whose radioactivity, superior to that of pure uranium, could be explained only by the presence in the ore of small quantities of an unknown substance of very high activity."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "A few months after this discovery, Marie Curie died as a result of leukaemia caused by exposure to radiation."
+    },
+    {
+      "word": "complete",
+      "ipa": "/kəmˈpliːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hoàn thành, điền đầy đủ",
+      "word_family": [
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
+      "found_in": "both",
+      "context": "The sudden death of her husband in 1906 was a bitter blow to Marie Curie, but was also a turning point in her career: henceforth she was to devote all her energy to completing alone the scientific work that they had undertaken."
+    },
+    {
+      "word": "contain",
+      "ipa": "/kənˈteɪn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "History & Archaeology",
+        "Law, Crime & Governance",
+        "Media & Communication"
+      ],
+      "meaning_vi": "chứa đựng, bao gồm",
+      "word_family": [
+        "container (n.)",
+        "containerize (v.)",
+        "containerise (v.)",
+        "containerization (n.)",
+        "containerisation (n.)",
+        "containment (n.)",
+        "containable (adj.)",
+        "content (n.)",
+        "contents (n.)",
+        "self-contained (adj.)",
+        "uncontained (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "She had often carried test tubes containing radioactive isotopes in her pocket, remarking on the pretty blue-green light they gave off."
+    },
+    {
+      "word": "discover",
+      "ipa": "/dɪˈskʌvə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "phát hiện, khám phá",
+      "word_family": [
+        "discoverer (n.)",
+        "discovery (n.)",
+        "discoverable (adj.)",
+        "undiscovered (adj.)",
+        "rediscover (v.)",
+        "rediscovery (n.)"
+      ],
+      "found_in": "both",
+      "context": "Marie Curie decided to find out if the radioactivity discovered in uranium was to be found in other elements."
+    },
+    {
+      "word": "education",
+      "ipa": "/ˌedʒuˈkeɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "giáo dục, việc học hành",
+      "word_family": [
+        "educate (v.)",
+        "educated (adj.)",
+        "uneducated (adj.)",
+        "educational (adj.)",
+        "educationally (adv.)",
+        "educationalist (n.)",
+        "educationist (n.)",
+        "educative (adj.)",
+        "educator (n.)"
+      ],
+      "found_in": "passage",
+      "context": "From childhood, Marie was remarkable for her prodigious memory, and at the age of 16 won a gold medal on completion of her secondary education."
+    },
+    {
+      "word": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Science & Space",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "năng lượng, nhiệt huyết",
+      "word_family": [
+        "energetic (adj.)",
+        "energetically (adv.)",
+        "energize (v.)",
+        "energise (v.)",
+        "energizing (adj.)",
+        "energising (adj.)",
+        "energized (adj.)",
+        "energizer (n.)",
+        "energiser (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The sudden death of her husband in 1906 was a bitter blow to Marie Curie, but was also a turning point in her career: henceforth she was to devote all her energy to completing alone the scientific work that they had undertaken."
+    },
+    {
+      "word": "fail",
+      "ipa": "/feɪl/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Work & Career",
+        "Agriculture & Food",
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "không thể, thất bại",
+      "word_family": [
+        "fail (n.)",
+        "failing (n.)",
+        "failing (adj.)",
+        "failing (prep.)",
+        "failure (n.)",
+        "unfailing (adj.)",
+        "unfailingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The births of Marie's two daughters, Irène and Eve, in 1897 and 1904 failed to interrupt her scientific work."
+    },
+    {
+      "word": "importance",
+      "ipa": "/ɪmˈpɔː.təns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Work & Career",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Business & Economy",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "tầm quan trọng",
+      "word_family": [
+        "important (adj.)",
+        "importantly (adv.)",
+        "unimportant (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Her contribution to physics had been immense, not only in her own work, the importance of which had been demonstrated by her two Nobel Prizes, but because of her influence on subsequent generations of nuclear physicists and chemists."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Turning her attention to minerals, she found her interest drawn to pitchblende, a mineral whose radioactivity, superior to that of pure uranium, could be explained only by the presence in the ore of small quantities of an unknown substance of very high activity."
+    },
+    {
+      "word": "introduce",
+      "ipa": "/ˌɪntrəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Business & Economy",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Law, Crime & Governance",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du nhập, đưa vào",
+      "word_family": [
+        "introduction (n.)",
+        "introductory (adj.)",
+        "reintroduce (v.)",
+        "reintroduction (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It was not until the spring of that year that she was introduced to Pierre Curie."
+    },
+    {
+      "word": "journey",
+      "ipa": "/ˈdʒɜː.ni/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "chuyến đi, hành trình",
+      "word_family": [
+        "journey (v.)"
+      ],
+      "found_in": "passage",
+      "context": "In 1921, accompanied by her two daughters, Marie Curie made a triumphant journey to the United States to raise funds for research on radium."
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Marie Curie, now at the highest point of her fame and, from 1922, a member of the Academy of Medicine, researched the chemistry of radioactive substances and their medical applications."
+    },
+    {
+      "word": "memory",
+      "ipa": "/ˈmem.ər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "trí nhớ, ký ức",
+      "word_family": [
+        "memorable (adj.)",
+        "memorably (adv.)",
+        "unmemorable (adj.)",
+        "memorial (n.)",
+        "memorial (adj.)",
+        "memorialise (v.)",
+        "memorialize (v.)",
+        "memorise (v.)",
+        "memorize (v.)",
+        "memorisation (n.)",
+        "memorization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "From childhood, Marie was remarkable for her prodigious memory, and at the age of 16 won a gold medal on completion of her secondary education."
+    },
+    {
+      "word": "prepared",
+      "ipa": "/prɪˈpeəd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Environment & Nature",
+        "Work & Career",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sẵn sàng, chuẩn bị sẵn",
+      "word_family": [
+        "prepare (v.)",
+        "preparation (n.)",
+        "preparatory (adj.)",
+        "unprepared (adj.)",
+        "preparedness (n.)",
+        "unpreparedness (n.)",
+        "prep (n.)",
+        "prep (v.)"
+      ],
+      "found_in": "passage",
+      "context": "This work prepared the way for the discovery of the neutron by Sir James Chadwick and, above all, for the discovery in 1934 by Irène and Frédéric Joliot-Curie of artificial radioactivity."
+    },
+    {
+      "word": "promise",
+      "ipa": "/ˈprɒmɪs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Business & Economy",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "hứa, cam kết",
+      "word_family": [
+        "promise (n.)",
+        "promising (adj.)",
+        "promisingly (adv.)",
+        "unpromising (adj.)",
+        "promised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In 1891 this promise was fulfilled and Marie went to Paris and began to study at the Sorbonne (the University of Paris)."
+    },
+    {
+      "word": "receive",
+      "ipa": "/rɪˈsiːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhận được",
+      "word_family": [
+        "receipt (n.)",
+        "received (adj.)",
+        "receiver (n.)",
+        "receivership (n.)",
+        "reception (n.)",
+        "receptionist (n.)",
+        "receptive (adj.)",
+        "receptively (adv.)",
+        "receptiveness (n.)",
+        "receptivity (n.)",
+        "recipient (n.)"
+      ],
+      "found_in": "both",
+      "context": "Based on the results of this research, Marie Curie received her Doctorate of Science, and in 1903 Marie and Pierre shared with Becquerel the Nobel Prize for Physics for the discovery of radioactivity."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Their marriage in 1895 marked the start of a partnership that was soon to achieve results of world significance."
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà khoa học",
+      "word_family": [
+        "science (n.)",
+        "scientific (adj.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Marie Curie is probably the most famous woman scientist who has ever lived."
+    },
+    {
+      "word": "shared",
+      "ipa": "/ʃeəd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "dùng chung, sinh hoạt chung",
+      "word_family": [
+        "share (n./v.)",
+        "unshared (adj.)",
+        "sharing (n.)",
+        "shareholder (n.)",
+        "shareholding (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Based on the results of this research, Marie Curie received her Doctorate of Science, and in 1903 Marie and Pierre shared with Becquerel the Nobel Prize for Physics for the discovery of radioactivity."
+    },
+    {
+      "word": "staff",
+      "ipa": "/stɑːf/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "đội ngũ nhân viên",
+      "word_family": [
+        "staff (v.)",
+        "staffed (adj.)",
+        "staffing (n.)",
+        "overstaffed (adj.)",
+        "understaffed (adj.)",
+        "unstaffed (adj.)",
+        "staffroom (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In 1918 the Radium Institute, whose staff Irène had joined, began to operate in earnest, and became a center for nuclear physics and chemistry."
+    },
+    {
+      "word": "tube",
+      "ipa": "/tjuːb/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space"
+      ],
+      "meaning_vi": "ống nghiệm, ống đựng",
+      "word_family": [
+        "tube (v.)",
+        "tubing (n.)",
+        "tubular (adj.)",
+        "tubeless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "She had often carried test tubes containing radioactive isotopes in her pocket, remarking on the pretty blue-green light they gave off."
+    },
+    {
+      "word": "unknown",
+      "ipa": "/ˌʌnˈnəʊn/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "chưa được biết đến, xa lạ",
+      "word_family": [
+        "unknown (n.)",
+        "know (v.)",
+        "known (adj.)",
+        "knowing (adj.)",
+        "knowingly (adv.)",
+        "unknowing (adj.)",
+        "unknowingly (adv.)",
+        "knowledge (n.)",
+        "knowledgeable (adj.)",
+        "knowledgeably (adv.)",
+        "well-known (adj.)",
+        "knowable (adj.)",
+        "unknowable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Turning her attention to minerals, she found her interest drawn to pitchblende, a mineral whose radioactivity, superior to that of pure uranium, could be explained only by the presence in the ore of small quantities of an unknown substance of very high activity."
+    },
+    {
+      "word": "devoted",
+      "ipa": "/dɪˈvəʊtɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "dành riêng cho, tận tụy",
+      "word_family": [
+        "devote (v.)",
+        "devotedly (adv.)",
+        "devotee (n.)",
+        "devotion (n.)",
+        "devotional (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "While Pierre Curie devoted himself chiefly to the physical study of the new radiations, Marie Curie struggled to obtain pure radium in the metallic state."
+    },
+    {
+      "word": "drawn",
+      "ipa": "/drɔːn/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "bị thu hút, bị lôi cuốn",
+      "word_family": [
+        "draw (n.)",
+        "draw (v.)",
+        "drawing (n.)",
+        "drawer (n.)",
+        "undrawn (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Turning her attention to minerals, she found her interest drawn to pitchblende, a mineral whose radioactivity, superior to that of pure uranium, could be explained only by the presence in the ore of small quantities of an unknown substance of very high activity."
+    },
+    {
+      "word": "fulfill",
+      "ipa": "/fʊlˈfɪl/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đáp ứng, hoàn thành",
+      "word_family": [
+        "fulfilled (adj.)",
+        "fulfilling (adj.)",
+        "fulfillment (n.)",
+        "fulfilment (n.)",
+        "unfulfilled (adj.)",
+        "unfulfilling (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In 1891 this promise was fulfilled and Marie went to Paris and began to study at the Sorbonne (the University of Paris)."
+    },
+    {
+      "word": "marked",
+      "ipa": "/mɑːkt/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Business & Economy",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "rõ rệt, đáng kể",
+      "word_family": [
+        "mark (n.)",
+        "mark (v.)",
+        "unmarked (adj.)",
+        "markedly (adv.)",
+        "marker (n.)",
+        "marking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Their marriage in 1895 marked the start of a partnership that was soon to achieve results of world significance."
+    },
+    {
+      "word": "pocket",
+      "ipa": "/ˈpɒkɪt/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khu vực nhỏ, vùng cục bộ",
+      "word_family": [
+        "pocket (v.)",
+        "pocketful (n.)"
+      ],
+      "found_in": "passage",
+      "context": "She had often carried test tubes containing radioactive isotopes in her pocket, remarking on the pretty blue-green light they gave off."
     }
   ],
   "phrasal_verbs": [
@@ -2989,5 +3759,6 @@
         "Science & Space"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-6</strong></div><div><div><p>Do the following statements agree with the information given in Reading Passage 1?</p><p>In boxes 1-6 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>TRUE</strong></em></td><td><em>if the statement agrees with the information</em></td></tr><tr><td><em><strong>FALSE</strong></em></td><td><em>if the statement contradicts the information</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if there is no information on this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>1</span></span><span><span>Marie</span><span> </span><span>Curie</span><span>'</span><span>s</span><span> </span><span>husband</span><span> </span><span>was</span><span> </span><span>a</span><span> </span><span>joint</span><span> </span><span>winner</span><span> </span><span>of</span><span> </span><span>both</span><span> </span><span>Marie</span><span>'</span><span>s</span><span> </span><span>Nobel</span><span> </span><span>Prizes</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>2</span></span><span><span>Marie</span><span> </span><span>became</span><span> </span><span>interested</span><span> </span><span>in</span><span> </span><span>science</span><span> </span><span>when</span><span> </span><span>she</span><span> </span><span>was</span><span> </span><span>a</span><span> </span><span>child</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>3</span></span><span><span>Marie</span><span> </span><span>was</span><span> </span><span>able</span><span> </span><span>to</span><span> </span><span>attend</span><span> </span><span>the</span><span> </span><span>Sorbonne</span><span> </span><span>because</span><span> </span><span>of</span><span> </span><span>her</span><span> </span><span>sister</span><span>'</span><span>s</span><span> </span><span>financial</span><span> </span><span>contribution</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>4</span></span><span><span>Marie</span><span> </span><span>stopped</span><span> </span><span>doing</span><span> </span><span>research</span><span> </span><span>for</span><span> </span><span>several</span><span> </span><span>years</span><span> </span><span>when</span><span> </span><span>her</span><span> </span><span>children</span><span> </span><span>were</span><span> </span><span>born</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>5</span></span><span><span>Marie</span><span> </span><span>took</span><span> </span><span>over</span><span> </span><span>the</span><span> </span><span>teaching</span><span> </span><span>position</span><span> </span><span>her</span><span> </span><span>husband</span><span> </span><span>had</span><span> </span><span>held</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>6</span></span><span><span>Marie</span><span>'</span><span>s</span><span> </span><span>sister</span><span> </span><span>Bronia</span><span> </span><span>studied</span><span> </span><span>the</span><span> </span><span>medical</span><span> </span><span>uses</span><span> </span><span>of</span><span> </span><span>radioactivity</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 7-13</strong></div><div><div><p>Complete the notes below.</p><p>Choose <strong>ONE WORD</strong> from the passage for each answer.</p><p>Write your answers in boxes 7-13 on your answer sheet.</p></div><div><div><div><span><span>Marie</span><span> </span><span>Curie</span><span>'</span><span>s</span><span> </span><span>research</span><span> </span><span>on</span><span> </span><span>radioactivity</span></span></div><div><div><ul><li><span><span>When</span><span> </span><span>uranium</span><span> </span><span>was</span><span> </span><span>discovered</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>radioactive</span><span>, </span><span>Marie</span><span> </span><span>Curie</span><span> </span><span>found</span><span> </span><span>that</span><span> </span><span>the</span><span>  </span><span>element</span><span> </span><span>called</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>had</span><span> </span><span>the</span><span> </span><span>same</span><span> </span><span>property</span><span>.</span></span></li><li><span><span>Marie</span><span> </span><span>and</span><span> </span><span>Pierre</span><span> </span><span>Curie</span><span>'</span><span>s</span><span> </span><span>research</span><span> </span><span>into</span><span> </span><span>the</span><span> </span><span>radioactivity</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>mineral</span><span> </span><span>known</span><span> </span><span>as</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>led</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>discovery</span><span> </span><span>of</span><span> </span><span>two</span><span> </span><span>new</span><span> </span><span>elements</span><span>.</span></span></li><li><span><span>In</span><span> </span><span>1911</span><span>, </span><span>Marie</span><span> </span><span>Curie</span><span> </span><span>received</span><span> </span><span>recognition</span><span> </span><span>for</span><span> </span><span>her</span><span> </span><span>work</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>element</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>.</span></span></li><li><span><span>Marie</span><span> </span><span>and</span><span> </span><span>Irène</span><span> </span><span>Curie</span><span> </span><span>developed</span><span> </span><span>X-radiography</span><span> </span><span>which</span><span> </span><span>was</span><span> </span><span>used</span><span> </span><span>as</span><span> </span><span>a</span><span> </span><span>medical</span><span> </span><span>technique</span><span> </span><span>for</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>.</span></span></li><li><span><span>Marie</span><span> </span><span>Curie</span><span> </span><span>saw</span><span> </span><span>the</span><span> </span><span>importance</span><span> </span><span>of</span><span> </span><span>collecting</span><span> </span><span>radioactive</span><span> </span><span>material</span><span> </span><span>both</span><span> </span><span>for</span><span> </span><span>research</span><span> </span><span>and</span><span> </span><span>for</span><span> </span><span>cases</span><span> </span><span>of</span><span><span><span>11</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q11\"></span><span>.</span></span></li><li><span><span>The</span><span> </span><span>radioactive</span><span> </span><span>material</span><span> </span><span>stocked</span><span> </span><span>in</span><span> </span><span>Paris</span><span> </span><span>contributed</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>discoveries</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>1930s</span><span> </span><span>of</span><span> </span><span>the</span><span><span><span>12</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q12\"></span><span>and</span><span> </span><span>of</span><span> </span><span>what</span><span> </span><span>was</span><span> </span><span>known</span><span> </span><span>as</span><span> </span><span>artificial</span><span> </span><span>radioactivity</span><span>.</span></span></li><li><span><span>During</span><span> </span><span>her</span><span> </span><span>research</span><span>, </span><span>Marie</span><span> </span><span>Curie</span><span> </span><span>was</span><span> </span><span>exposed</span><span> </span><span>to</span><span> </span><span>radiation</span><span> </span><span>and</span><span> </span><span>as</span><span> </span><span>a</span><span> </span><span>result</span><span> </span><span>she</span><span> </span><span>suffered</span><span> </span><span>from</span><span><span><span>13</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q13\"></span><span>.</span></span></li></ul></div></div></div></div></div></div>"
 }

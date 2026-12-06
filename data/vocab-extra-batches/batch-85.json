@@ -1,0 +1,616 @@
+{
+  "salinity": {
+    "patterns": ["salinity of sth", "increase/reduce salinity"],
+    "collocations": ["high salinity", "soil salinity", "ocean salinity", "salinity levels"],
+    "syn": ["saltiness", "salt content"],
+    "breakdown": "saline (có muối) + -ity (danh từ chỉ tính chất)",
+    "example_en": "Rising temperatures have significantly increased the salinity of coastal waters in recent decades.",
+    "example_vi": "Nhiệt độ tăng cao đã làm tăng đáng kể độ mặn của vùng nước ven biển trong những thập kỷ gần đây."
+  },
+  "salmon": {
+    "patterns": ["wild/farmed salmon"],
+    "collocations": ["Atlantic salmon", "salmon farming", "salmon migration", "smoked salmon"],
+    "example_en": "Constructing hydroelectric dams along major rivers often disrupts the annual migration of wild salmon.",
+    "example_vi": "Việc xây dựng các đập thủy điện dọc theo những con sông lớn thường làm gián đoạn cuộc di cư hàng năm của cá hồi hoang dã."
+  },
+  "salty": {
+    "patterns": ["be salty", "taste salty"],
+    "collocations": ["salty water", "salty food", "salty soil", "salty taste"],
+    "syn": ["saline", "brackish"],
+    "ant": ["fresh", "unsalted"],
+    "breakdown": "salt (muối) + -y (có tính chất)",
+    "example_en": "Excessive groundwater extraction has made coastal agricultural land too salty for growing traditional crops.",
+    "example_vi": "Việc khai thác nước ngầm quá mức đã khiến đất nông nghiệp ven biển trở nên quá mặn để trồng các loại cây truyền thống."
+  },
+  "sample#3": {
+    "patterns": ["sample sth", "sample from sth"],
+    "collocations": ["sample water", "sample the population", "randomly sample", "sample soil"],
+    "syn": ["test", "examine", "survey"],
+    "example_en": "Marine biologists regularly sample seawater from different depths to monitor microplastic pollution levels.",
+    "example_vi": "Các nhà sinh vật học biển thường xuyên lấy mẫu nước biển ở các độ sâu khác nhau để theo dõi mức độ ô nhiễm vi nhựa."
+  },
+  "sap": {
+    "patterns": ["sap from sth", "extract/tap sap"],
+    "collocations": ["tree sap", "maple sap", "plant sap", "sticky sap"],
+    "syn": ["resin", "nectar"],
+    "example_en": "Certain species of insects feed exclusively on the sugary sap drawn from young tree stems.",
+    "example_vi": "Một số loài côn trùng chỉ ăn nhựa cây có vị ngọt hút ra từ thân của những cây non."
+  },
+  "satisfactory": {
+    "patterns": ["be satisfactory for sth", "reach a satisfactory conclusion"],
+    "collocations": ["satisfactory result", "satisfactory explanation", "satisfactory solution", "satisfactory standard"],
+    "syn": ["acceptable", "adequate", "sufficient"],
+    "ant": ["unsatisfactory", "inadequate"],
+    "breakdown": "satisfy (làm hài lòng) + -ory (tính từ)",
+    "example_en": "Both parties eventually reached a satisfactory agreement after several weeks of intensive negotiations.",
+    "example_vi": "Cả hai bên cuối cùng đã đạt được một thỏa thuận thỏa đáng sau nhiều tuần đàm phán căng thẳng."
+  },
+  "saturated": {
+    "patterns": ["be saturated with sth", "become saturated"],
+    "collocations": ["saturated market", "saturated soil", "saturated fat", "completely saturated"],
+    "syn": ["overcrowded", "glutted", "waterlogged"],
+    "ant": ["unsaturated", "underdeveloped"],
+    "example_en": "Because the domestic smartphone market is already saturated, manufacturers are expanding into emerging economies.",
+    "example_vi": "Vì thị trường điện thoại thông minh trong nước đã bão hòa, các nhà sản xuất đang mở rộng sang các nền kinh tế mới nổi."
+  },
+  "sawdust": {
+    "patterns": ["pile/layer of sawdust"],
+    "collocations": ["fine sawdust", "wood sawdust", "sawdust particles", "compressed sawdust"],
+    "breakdown": "saw (cưa) + dust (bụi)",
+    "example_en": "Modern timber mills recycle tons of leftover sawdust into compressed pellets for biomass heating.",
+    "example_vi": "Các xưởng gỗ hiện đại tái chế hàng tấn mùn cưa thừa thành viên nén dùng cho hệ thống sưởi sinh khối."
+  },
+  "saying": {
+    "patterns": ["as the saying goes", "an old/famous saying"],
+    "collocations": ["traditional saying", "popular saying", "well-known saying", "ancient saying"],
+    "syn": ["proverb", "adage", "maxim"],
+    "example_en": "As the old saying goes, prevention is always better than cure when dealing with public health.",
+    "example_vi": "Như câu tục ngữ xưa vẫn nói, phòng bệnh bao giờ cũng hơn chữa bệnh khi giải quyết các vấn đề y tế công cộng."
+  },
+  "scan#2": {
+    "patterns": ["have/undergo a scan", "a scan of sth"],
+    "collocations": ["brain scan", "medical scan", "digital scan", "ultrasound scan"],
+    "syn": ["image", "imaging", "screening"],
+    "example_en": "A detailed brain scan revealed which neural regions become active during complex problem-solving tasks.",
+    "example_vi": "Một bản quét não chi tiết đã tiết lộ những vùng thần kinh nào hoạt động tích cực trong quá trình giải quyết vấn đề phức tạp."
+  },
+  "scarcely": {
+    "patterns": ["scarcely + adj/v", "scarcely ... when ..."],
+    "collocations": ["scarcely noticeable", "scarcely believable", "scarcely afford", "scarcely changed"],
+    "syn": ["hardly", "barely", "seldom"],
+    "ant": ["frequently", "abundantly"],
+    "breakdown": "scarce (khan hiếm) + -ly (trạng từ)",
+    "example_en": "With such limited funding, the rural clinic could scarcely afford basic diagnostic equipment.",
+    "example_vi": "Với nguồn kinh phí hạn hẹp như vậy, phòng khám nông thôn hầu như không thể chi trả cho các thiết bị chẩn đoán cơ bản."
+  },
+  "scarcity": {
+    "patterns": ["scarcity of sth", "face/suffer from scarcity"],
+    "collocations": ["water scarcity", "resource scarcity", "food scarcity", "acute scarcity"],
+    "syn": ["shortage", "dearth", "lack"],
+    "ant": ["abundance", "plenty"],
+    "breakdown": "scarce (khan hiếm) + -ity (danh từ)",
+    "example_en": "Prolonged droughts have intensified freshwater scarcity across many arid regions of the continent.",
+    "example_vi": "Những đợt hạn hán kéo dài đã làm trầm trọng thêm tình trạng khan hiếm nước ngọt ở nhiều khu vực khô cằn trên lục địa."
+  },
+  "scarf": {
+    "patterns": ["wear a scarf", "wrap a scarf around sth"],
+    "collocations": ["woolen scarf", "silk scarf", "winter scarf", "knitted scarf"],
+    "example_en": "Visitors to the mountain observatory are advised to bring a thick coat and a warm scarf.",
+    "example_vi": "Du khách đến đài quan sát trên núi được khuyên nên mang theo áo khoác dày và một chiếc khăn quàng cổ ấm áp."
+  },
+  "scattered": {
+    "patterns": ["be scattered across/around sth"],
+    "collocations": ["scattered villages", "scattered remains", "scattered showers", "widely scattered"],
+    "syn": ["dispersed", "spread out", "isolated"],
+    "ant": ["concentrated", "clustered"],
+    "example_en": "Archaeologists discovered scattered fragments of ancient pottery across the entire coastal plain.",
+    "example_vi": "Các nhà khảo cổ đã phát hiện những mảnh gốm cổ nằm rải rác khắp toàn bộ vùng đồng bằng ven biển."
+  },
+  "schizophrenia": {
+    "patterns": ["suffer from schizophrenia", "diagnose sb with schizophrenia"],
+    "collocations": ["treat schizophrenia", "symptoms of schizophrenia", "paranoid schizophrenia", "develop schizophrenia"],
+    "breakdown": "schizo- (phân tách) + phren (tâm trí) + -ia (bệnh lý)",
+    "example_en": "Recent genetic studies have improved our understanding of the biological factors underlying schizophrenia.",
+    "example_vi": "Các nghiên cứu di truyền gần đây đã nâng cao hiểu biết của chúng ta về các yếu tố sinh học gây ra bệnh tâm thần phân liệt."
+  },
+  "scholarly": {
+    "patterns": ["scholarly + noun"],
+    "collocations": ["scholarly article", "scholarly journal", "scholarly research", "scholarly work"],
+    "syn": ["academic", "erudite", "intellectual"],
+    "ant": ["non-academic", "popular"],
+    "breakdown": "scholar (học giả) + -ly (tính từ)",
+    "example_en": "Her scholarly paper on medieval trade routes was published in a leading international history journal.",
+    "example_vi": "Bài báo mang tính học thuật của bà về các tuyến thương mại thời trung cổ đã được đăng trên một tạp chí lịch sử quốc tế hàng đầu."
+  },
+  "score#4": {
+    "patterns": ["achieve/get a score of", "high/low score"],
+    "collocations": ["test score", "overall score", "average score", "final score"],
+    "syn": ["mark", "grade", "rating"],
+    "example_en": "Students who practiced regularly achieved a significantly higher score on the final reading assessment.",
+    "example_vi": "Những sinh viên luyện tập thường xuyên đã đạt được điểm số cao hơn đáng kể trong bài đánh giá kỹ năng đọc cuối kỳ."
+  },
+  "score#3": {
+    "patterns": ["compose/write a score for sth", "read a score"],
+    "collocations": ["musical score", "film score", "orchestral score", "original score"],
+    "syn": ["sheet music", "composition", "arrangement"],
+    "example_en": "The renowned composer spent six months writing an original orchestral score for the historical documentary.",
+    "example_vi": "Nhà soạn nhạc nổi tiếng đã dành sáu tháng để viết một bản nhạc giao hưởng gốc cho bộ phim tài liệu lịch sử."
+  },
+  "scour": {
+    "patterns": ["scour sth for sth"],
+    "collocations": ["scour the area", "scour archives", "scour the internet", "scour the seabed"],
+    "syn": ["search thoroughly", "comb", "ransack"],
+    "example_en": "Historians scoured municipal archives for centuries-old tax records to reconstruct the town's economic history.",
+    "example_vi": "Các nhà sử học đã lục soát kho lưu trữ của thành phố để tìm hồ sơ thuế hàng trăm năm tuổi nhằm tái hiện lịch sử kinh tế thị trấn."
+  },
+  "scout": {
+    "patterns": ["send out scouts", "act as a scout"],
+    "collocations": ["scout ant", "scout bee", "talent scout", "military scout"],
+    "syn": ["lookout", "spotter", "reconnaissance agent"],
+    "example_en": "When a scout ant locates a rich food source, it leaves a chemical trail for the colony.",
+    "example_vi": "Khi một con kiến trinh sát phát hiện ra nguồn thức ăn dồi dào, nó sẽ để lại dấu vết hóa học cho cả đàn."
+  },
+  "scramble": {
+    "patterns": ["a scramble for sth", "a scramble to do sth"],
+    "collocations": ["mad scramble", "frantic scramble", "scramble for resources", "scramble for tickets"],
+    "syn": ["rush", "race", "struggle"],
+    "example_en": "The sudden discovery of rare earth minerals triggered an international scramble for mining rights.",
+    "example_vi": "Việc bất ngờ phát hiện ra các khoáng sản đất hiếm đã châm ngòi cho một cuộc chạy đua quốc tế giành quyền khai thác mỏ."
+  },
+  "scratch": {
+    "patterns": ["a scratch on sth", "without a scratch"],
+    "collocations": ["minor scratch", "surface scratch", "deep scratch", "scratch marks"],
+    "syn": ["scrape", "graze", "abrasion"],
+    "example_en": "Microscopic scratches on fossilized teeth can reveal what types of plants prehistoric animals consumed.",
+    "example_vi": "Những vết trầy xước cực nhỏ trên răng hóa thạch có thể tiết lộ những loại thực vật mà động vật thời tiền sử đã ăn."
+  },
+  "sculpt": {
+    "patterns": ["sculpt sth from/out of sth", "sculpt sth into sth"],
+    "collocations": ["sculpt stone", "sculpt marble", "sculpt figures", "wind-sculpted"],
+    "syn": ["carve", "chisel", "mold"],
+    "example_en": "Over millions of years, glacial movement and river erosion sculpted the valley into its current shape.",
+    "example_vi": "Trong hàng triệu năm, sự dịch chuyển của sông băng và xói mòn sông ngòi đã điêu khắc thung lũng thành hình dáng như hiện nay."
+  },
+  "seafaring": {
+    "patterns": ["seafaring + noun"],
+    "collocations": ["seafaring nation", "seafaring culture", "seafaring people", "seafaring tradition"],
+    "syn": ["maritime", "nautical", "ocean-going"],
+    "ant": ["landlocked"],
+    "breakdown": "sea (biển) + faring (di chuyển, đi lại)",
+    "example_en": "Ancient Polynesians were skilled seafaring navigators who crossed vast stretches of the Pacific Ocean.",
+    "example_vi": "Người Polynesia cổ đại là những nhà hàng hải đi biển tài ba từng băng qua những vùng biển rộng lớn của Thái Bình Dương."
+  },
+  "seafloor": {
+    "patterns": ["on the seafloor", "map/explore the seafloor"],
+    "collocations": ["deep seafloor", "seafloor mapping", "seafloor sediment", "seafloor spreading"],
+    "syn": ["seabed", "ocean floor"],
+    "breakdown": "sea (biển) + floor (sàn, đáy)",
+    "example_en": "Robotic submersibles are used to study hydrothermal vents located miles beneath the ocean on the seafloor.",
+    "example_vi": "Tàu lặn robot được sử dụng để nghiên cứu các miệng phun thủy nhiệt nằm sâu hàng dặm dưới đại dương trên đáy biển."
+  },
+  "seal#3": {
+    "patterns": ["seal sth", "seal sth off", "seal sth against sth"],
+    "collocations": ["seal cracks", "hermetically seal", "seal a container", "seal out moisture"],
+    "syn": ["close tightly", "waterproof", "plug"],
+    "ant": ["unseal", "open"],
+    "example_en": "Workers applied a waterproof coating to seal the tunnel walls against groundwater leakage.",
+    "example_vi": "Các công nhân đã phủ một lớp chống thấm để bịt kín tường hầm nhằm ngăn nước ngầm rò rỉ."
+  },
+  "sealed": {
+    "patterns": ["be sealed", "keep sth sealed"],
+    "collocations": ["hermetically sealed", "sealed container", "tightly sealed", "sealed envelope"],
+    "syn": ["airtight", "closed", "watertight"],
+    "ant": ["unsealed", "open"],
+    "example_en": "To prevent oxidation, the fragile ancient manuscripts are displayed inside tightly sealed glass cases.",
+    "example_vi": "Để ngăn ngừa quá trình oxy hóa, các bản thảo cổ mong manh được trưng bày bên trong những tủ kính đóng kín."
+  },
+  "seashore": {
+    "patterns": ["along the seashore", "by the seashore"],
+    "collocations": ["rocky seashore", "sandy seashore", "seashore wildlife", "seashore habitat"],
+    "syn": ["coastline", "shoreline", "beach"],
+    "breakdown": "sea (biển) + shore (bờ)",
+    "example_en": "Tidal pools along the rocky seashore provide a vital habitat for crabs, starfish, and small fish.",
+    "example_vi": "Các vũng thủy triều dọc theo bờ biển đá cung cấp môi trường sống thiết yếu cho cua, sao biển và các loài cá nhỏ."
+  },
+  "seaside": {
+    "patterns": ["at/by the seaside", "seaside + noun"],
+    "collocations": ["seaside resort", "seaside town", "seaside holiday", "seaside promenade"],
+    "syn": ["coast", "seashore", "coastal area"],
+    "ant": ["inland"],
+    "breakdown": "sea (biển) + side (bên cạnh)",
+    "example_en": "During the nineteenth century, the expansion of railways turned many quiet fishing villages into bustling seaside resorts.",
+    "example_vi": "Trong thế kỷ mười chín, sự mở rộng của đường sắt đã biến nhiều làng chài yên bình thành các khu nghỉ dưỡng ven biển nhộn nhịp."
+  },
+  "season": {
+    "patterns": ["during/throughout the season", "off-season"],
+    "collocations": ["football season", "playing season", "winning season", "regular season"],
+    "syn": ["championship", "league year", "campaign"],
+    "example_en": "Despite suffering two serious injuries, the young athlete finished the tennis season ranked among the top ten.",
+    "example_vi": "Mặc dù gặp hai chấn thương nghiêm trọng, vận động viên trẻ vẫn kết thúc mùa giải quần vợt trong nhóm mười tay vợt hàng đầu."
+  },
+  "seat#2": {
+    "patterns": ["seat + number (of people)"],
+    "collocations": ["comfortably seat", "seat up to", "seat audiences", "seat passengers"],
+    "syn": ["accommodate", "hold"],
+    "example_en": "The newly renovated concert hall can comfortably seat up to two thousand spectators.",
+    "example_vi": "Phòng hòa nhạc mới được cải tạo có sức chứa thoải mái lên đến hai nghìn khán giả."
+  },
+  "seawater": {
+    "patterns": ["desalinate seawater", "seawater intrusion"],
+    "collocations": ["seawater desalination", "fresh seawater", "cold seawater", "seawater temperature"],
+    "syn": ["saltwater", "ocean water"],
+    "ant": ["freshwater"],
+    "breakdown": "sea (biển) + water (nước)",
+    "example_en": "Desalination plants convert abundant seawater into safe drinking water for arid coastal cities.",
+    "example_vi": "Các nhà máy khử muối chuyển đổi nguồn nước biển dồi dào thành nước uống an toàn cho các thành phố ven biển khô hạn."
+  },
+  "second-rate": {
+    "patterns": ["second-rate + noun", "be considered second-rate"],
+    "collocations": ["second-rate quality", "second-rate service", "second-rate facilities", "second-rate education"],
+    "syn": ["inferior", "mediocre", "substandard"],
+    "ant": ["first-rate", "top-notch"],
+    "breakdown": "second (thứ hai) + rate (hạng, cấp bậc)",
+    "example_en": "Critics warned that cutting public funding would leave rural communities with second-rate healthcare facilities.",
+    "example_vi": "Các nhà phê bình cảnh báo rằng việc cắt giảm ngân sách công sẽ khiến cộng đồng nông thôn phải dùng các cơ sở y tế hạng hai."
+  },
+  "secrecy": {
+    "patterns": ["in secrecy", "maintain/preserve secrecy", "shrouded in secrecy"],
+    "collocations": ["strict secrecy", "complete secrecy", "cloak of secrecy", "commercial secrecy"],
+    "syn": ["confidentiality", "privacy", "concealment"],
+    "ant": ["openness", "transparency"],
+    "breakdown": "secret (bí mật) + -cy (danh từ)",
+    "example_en": "Pharmaceutical companies often develop new formulas in strict secrecy to protect their competitive advantage.",
+    "example_vi": "Các công ty dược phẩm thường phát triển công thức mới trong sự bảo mật nghiêm ngặt để bảo vệ lợi thế cạnh tranh."
+  },
+  "section#2": {
+    "patterns": ["a section of society/the population", "cross-section of sth"],
+    "collocations": ["large section", "older section", "wealthier section", "section of the community"],
+    "syn": ["segment", "group", "sector"],
+    "example_en": "The new public transport subsidy is designed to assist the lowest-income section of the population.",
+    "example_vi": "Chính sách trợ giá giao thông công cộng mới được thiết kế để hỗ trợ nhóm dân số có thu nhập thấp nhất."
+  },
+  "securely": {
+    "patterns": ["attach/fasten/store sth securely"],
+    "collocations": ["fastened securely", "stored securely", "locked securely", "held securely"],
+    "syn": ["firmly", "safely", "tightly"],
+    "ant": ["loosely", "insecurely"],
+    "breakdown": "secure (an toàn, chắc chắn) + -ly (trạng từ)",
+    "example_en": "All sensitive patient records must be stored securely on encrypted servers to prevent unauthorized access.",
+    "example_vi": "Tất cả hồ sơ bệnh nhân nhạy cảm phải được lưu trữ an toàn trên các máy chủ mã hóa để ngăn truy cập trái phép."
+  },
+  "select#2": {
+    "patterns": ["a select group/few/number of"],
+    "collocations": ["select group", "select few", "select audience", "select committee"],
+    "syn": ["exclusive", "elite", "chosen"],
+    "ant": ["general", "indiscriminate"],
+    "example_en": "Access to the rare manuscript collection is restricted to a select group of accredited researchers.",
+    "example_vi": "Quyền tiếp cận bộ sưu tập bản thảo quý hiếm chỉ dành riêng cho một nhóm nhỏ các nhà nghiên cứu được tuyển chọn kỹ lưỡng."
+  },
+  "self-contained": {
+    "patterns": ["self-contained + noun", "be completely self-contained"],
+    "collocations": ["self-contained flat", "self-contained unit", "self-contained ecosystem", "self-contained community"],
+    "syn": ["self-sufficient", "independent", "autonomous"],
+    "ant": ["dependent"],
+    "breakdown": "self (tự) + contained (chứa đựng bên trong)",
+    "example_en": "The campus offers affordable self-contained apartments equipped with a private kitchen and study area.",
+    "example_vi": "Khuôn viên trường cung cấp các căn hộ khép kín giá cả phải chăng với đầy đủ nhà bếp riêng và khu vực học tập."
+  },
+  "self-evident": {
+    "patterns": ["be self-evident that ...", "a self-evident truth"],
+    "collocations": ["self-evident truth", "self-evident fact", "almost self-evident", "become self-evident"],
+    "syn": ["obvious", "indisputable", "axiomatic"],
+    "ant": ["questionable", "obscure"],
+    "breakdown": "self (tự nó) + evident (rõ ràng)",
+    "example_en": "It is self-evident that investing in early childhood literacy brings long-term economic benefits to society.",
+    "example_vi": "Hiển nhiên là việc đầu tư vào khả năng đọc viết cho trẻ nhỏ sẽ mang lại lợi ích kinh tế lâu dài cho xã hội."
+  },
+  "self-proclaimed": {
+    "patterns": ["self-proclaimed + noun"],
+    "collocations": ["self-proclaimed expert", "self-proclaimed leader", "self-proclaimed genius", "self-proclaimed capital"],
+    "syn": ["self-styled", "self-appointed", "so-called"],
+    "breakdown": "self (tự) + proclaimed (tuyên bố)",
+    "example_en": "Consumers should be cautious when following dietary advice offered by self-proclaimed wellness experts online.",
+    "example_vi": "Người tiêu dùng nên thận trọng khi làm theo lời khuyên dinh dưỡng từ những chuyên gia sức khỏe tự xưng trên mạng."
+  },
+  "self-regulatory": {
+    "patterns": ["self-regulatory + noun"],
+    "collocations": ["self-regulatory mechanism", "self-regulatory body", "self-regulatory system", "self-regulatory skills"],
+    "syn": ["self-governing", "autonomous", "self-adjusting"],
+    "breakdown": "self (tự) + regulate (điều chỉnh) + -ory (tính từ)",
+    "example_en": "Critics argue that a purely self-regulatory framework is insufficient to curb misleading online advertising.",
+    "example_vi": "Các nhà phê bình cho rằng một khuôn khổ thuần túy mang tính tự điều chỉnh là không đủ để kiềm chế quảng cáo trực tuyến gây hiểu lầm."
+  },
+  "self-reliance": {
+    "patterns": ["promote/encourage/foster self-reliance"],
+    "collocations": ["economic self-reliance", "greater self-reliance", "sense of self-reliance", "achieve self-reliance"],
+    "syn": ["self-sufficiency", "independence", "autonomy"],
+    "ant": ["dependence", "reliance"],
+    "breakdown": "self (bản thân) + reliance (sự dựa vào)",
+    "example_en": "Vocational training programs aim to foster financial self-reliance among unemployed young adults.",
+    "example_vi": "Các chương trình đào tạo nghề nhằm mục đích nuôi dưỡng sự tự chủ về tài chính cho những thanh niên thất nghiệp."
+  },
+  "selfishness": {
+    "patterns": ["act out of selfishness", "sheer selfishness"],
+    "collocations": ["human selfishness", "pure selfishness", "display selfishness", "overcome selfishness"],
+    "syn": ["egoism", "self-centeredness", "greed"],
+    "ant": ["altruism", "selflessness", "generosity"],
+    "breakdown": "selfish (ích kỷ) + -ness (danh từ)",
+    "example_en": "Psychologists debate whether cooperative behavior evolved to counteract individual selfishness in early human societies.",
+    "example_vi": "Các nhà tâm lý học tranh luận liệu hành vi hợp tác có tiến hóa để chống lại sự ích kỷ cá nhân trong các xã hội loài người sơ khai hay không."
+  },
+  "selling point": {
+    "patterns": ["a key/major/unique selling point"],
+    "collocations": ["unique selling point", "main selling point", "strong selling point", "key selling point"],
+    "syn": ["advantage", "attraction", "competitive edge"],
+    "ant": ["drawback", "disadvantage"],
+    "example_en": "The electric car's unusually long battery range became its strongest selling point among suburban commuters.",
+    "example_vi": "Phạm vi hoạt động dài bất thường của pin xe điện đã trở thành điểm bán hàng nổi bật nhất đối với người đi làm ở vùng ngoại ô."
+  },
+  "semantic": {
+    "patterns": ["semantic + noun"],
+    "collocations": ["semantic memory", "semantic meaning", "semantic shift", "semantic difference"],
+    "syn": ["linguistic", "meaning-related"],
+    "example_en": "Cognitive scientists distinguish between episodic memory of personal events and semantic memory of general facts.",
+    "example_vi": "Các nhà khoa học nhận thức phân biệt giữa trí nhớ tình tiết về các sự kiện cá nhân và trí nhớ ngữ nghĩa về các sự kiện chung."
+  },
+  "semi-synthetic": {
+    "patterns": ["semi-synthetic + noun"],
+    "collocations": ["semi-synthetic material", "semi-synthetic fiber", "semi-synthetic drug", "semi-synthetic plastic"],
+    "syn": ["partially synthetic", "modified natural"],
+    "ant": ["natural", "fully synthetic"],
+    "breakdown": "semi- (một nửa, bán) + synthetic (tổng hợp)",
+    "example_en": "Rayon is a widely used semi-synthetic fabric manufactured by chemically processing natural wood cellulose.",
+    "example_vi": "Vải rayon là một loại vải bán tổng hợp được sử dụng rộng rãi, sản xuất bằng cách xử lý hóa học cellulose gỗ tự nhiên."
+  },
+  "sensation#2": {
+    "patterns": ["cause/create a sensation", "an overnight sensation"],
+    "collocations": ["media sensation", "overnight sensation", "worldwide sensation", "cause a sensation"],
+    "syn": ["phenomenon", "stir", "uproar"],
+    "example_en": "The discovery of an intact royal tomb in the desert caused an immediate sensation across the archaeological community.",
+    "example_vi": "Việc phát hiện một ngôi mộ hoàng gia nguyên vẹn giữa sa mạc đã gây ra một sự chấn động tức thì trong giới khảo cổ."
+  },
+  "sense#6": {
+    "patterns": ["in a/this/that sense", "in the strict/broad sense"],
+    "collocations": ["in a broader sense", "in the strict sense", "in every sense", "literal sense"],
+    "syn": ["meaning", "respect", "aspect"],
+    "example_en": "In a broader sense, urban sustainability encompasses social equity as well as environmental protection.",
+    "example_vi": "Theo nghĩa rộng hơn, sự phát triển bền vững của đô thị bao gồm cả công bằng xã hội lẫn bảo vệ môi trường."
+  },
+  "sequence#2": {
+    "patterns": ["sequence sth"],
+    "collocations": ["sequence DNA", "sequence a genome", "sequence events", "sequence tasks"],
+    "syn": ["order", "arrange", "decode"],
+    "example_en": "Advances in biotechnology have dramatically reduced the cost required to sequence an entire human genome.",
+    "example_vi": "Những tiến bộ trong công nghệ sinh học đã làm giảm đáng kể chi phí cần thiết để giải trình tự toàn bộ bộ gen người."
+  },
+  "serotonin": {
+    "patterns": ["serotonin levels", "release/produce serotonin"],
+    "collocations": ["serotonin production", "low serotonin", "boost serotonin", "serotonin receptors"],
+    "example_en": "Regular exposure to natural daylight helps regulate serotonin levels, which strongly influence mood and sleep.",
+    "example_vi": "Việc thường xuyên tiếp xúc với ánh sáng tự nhiên giúp điều chỉnh nồng độ serotonin, chất ảnh hưởng mạnh đến tâm trạng và giấc ngủ."
+  },
+  "serve#2": {
+    "patterns": ["return a serve", "a powerful/fast serve"],
+    "collocations": ["first serve", "powerful serve", "break serve", "hold serve"],
+    "syn": ["service"],
+    "example_en": "Her powerful first serve gave her a decisive advantage throughout the championship tennis match.",
+    "example_vi": "Cú giao bóng đầu tiên đầy uy lực đã mang lại cho cô lợi thế quyết định trong suốt trận chung kết quần vợt."
+  },
+  "service#2": {
+    "patterns": ["in recognition of one's service to sth", "render a service"],
+    "collocations": ["public service", "distinguished service", "valuable service", "years of service"],
+    "syn": ["contribution", "dedication", "assistance"],
+    "example_en": "The retired professor received a national award in recognition of her decades of service to marine conservation.",
+    "example_vi": "Vị giáo sư nghỉ hưu đã nhận được giải thưởng quốc gia để ghi nhận nhiều thập kỷ đóng góp của bà cho công tác bảo tồn biển."
+  },
+  "set#2": {
+    "patterns": ["be set in + place/time"],
+    "collocations": ["set in London", "set in the 19th century", "set against a backdrop of", "set in a dystopian future"],
+    "syn": ["situated", "located", "staged"],
+    "example_en": "The acclaimed historical novel is set in Vienna during the final years of the eighteenth century.",
+    "example_vi": "Cuốn tiểu thuyết lịch sử nổi tiếng này lấy bối cảnh ở Vienna trong những năm cuối của thế kỷ mười tám."
+  },
+  "set#4": {
+    "patterns": ["a set of sth", "a complete/full set"],
+    "collocations": ["set of rules", "set of skills", "complete set", "set of instructions"],
+    "syn": ["collection", "series", "kit"],
+    "example_en": "Applicants must demonstrate a diverse set of analytical skills to succeed in this research role.",
+    "example_vi": "Ứng viên phải thể hiện một bộ kỹ năng phân tích đa dạng để thành công trong vai trò nghiên cứu này."
+  },
+  "set#3": {
+    "patterns": ["set hard/solid", "leave/allow sth to set"],
+    "collocations": ["concrete sets", "glue sets", "resin sets", "set quickly"],
+    "syn": ["harden", "solidify", "cure"],
+    "ant": ["melt", "liquefy"],
+    "example_en": "Ancient Roman concrete could even set underwater, allowing engineers to build remarkably durable harbors.",
+    "example_vi": "Bê tông La Mã cổ đại thậm chí có thể đông cứng dưới nước, cho phép các kỹ sư xây dựng những bến cảng bền bỉ đáng kinh ngạc."
+  },
+  "set-up": {
+    "patterns": ["the set-up of sth", "a new/current set-up"],
+    "collocations": ["organizational set-up", "administrative set-up", "technical set-up", "working set-up"],
+    "syn": ["arrangement", "structure", "configuration"],
+    "example_en": "Under the new administrative set-up, regional offices have greater authority to manage local budgets.",
+    "example_vi": "Theo cơ cấu tổ chức hành chính mới, các văn phòng khu vực có thẩm quyền lớn hơn trong việc quản lý ngân sách địa phương."
+  },
+  "setting#2": {
+    "patterns": ["adjust/change the setting", "on a high/low setting"],
+    "collocations": ["temperature setting", "privacy setting", "default setting", "heat setting"],
+    "syn": ["level", "mode", "configuration"],
+    "example_en": "Running a washing machine on a lower temperature setting can significantly reduce household electricity consumption.",
+    "example_vi": "Chạy máy giặt ở mức cài đặt nhiệt độ thấp hơn có thể làm giảm đáng kể lượng điện tiêu thụ trong gia đình."
+  },
+  "settled": {
+    "patterns": ["get settled", "feel settled"],
+    "collocations": ["comfortably settled", "settled in", "settled down", "get settled"],
+    "syn": ["seated", "comfortable", "established"],
+    "ant": ["unsettled", "restless"],
+    "example_en": "Once the audience was comfortably settled in the auditorium, the guest speaker began her lecture.",
+    "example_vi": "Ngay khi khán giả đã yên vị thoải mái trong hội trường, diễn giả khách mời bắt đầu bài thuyết trình của mình."
+  },
+  "several#2": {
+    "patterns": ["several + plural noun", "several of + determiner + plural noun"],
+    "collocations": ["several decades", "several factors", "several studies", "several occasions"],
+    "syn": ["various", "numerous", "a number of"],
+    "ant": ["single", "none"],
+    "example_en": "Several independent studies have confirmed a direct link between urban green spaces and improved mental health.",
+    "example_vi": "Một vài nghiên cứu độc lập đã xác nhận mối liên hệ trực tiếp giữa không gian xanh đô thị và sức khỏe tâm thần được cải thiện."
+  },
+  "sewer": {
+    "patterns": ["sewer system/network", "underground sewer"],
+    "collocations": ["sewer system", "storm sewer", "sewer pipe", "sewer network"],
+    "syn": ["drain", "conduit", "wastewater pipe"],
+    "example_en": "Upgrading London's underground sewer network in the nineteenth century dramatically reduced outbreaks of cholera.",
+    "example_vi": "Việc nâng cấp mạng lưới cống ngầm thoát nước thải của London vào thế kỷ mười chín đã làm giảm mạnh các đợt bùng phát dịch tả."
+  },
+  "shade#3": {
+    "patterns": ["shade sth from sth"],
+    "collocations": ["shade the street", "shade crops", "shade from the sun", "shade buildings"],
+    "syn": ["shelter", "shield", "screen"],
+    "ant": ["expose"],
+    "example_en": "Planting tall deciduous trees along residential streets helps shade buildings from intense summer heat.",
+    "example_vi": "Trồng cây rụng lá cao dọc theo các con phố dân cư giúp che bóng cho các tòa nhà khỏi cái nóng gay gắt mùa hè."
+  },
+  "shady": {
+    "patterns": ["shady + noun"],
+    "collocations": ["shady area", "shady spot", "shady courtyard", "shady tree"],
+    "syn": ["shaded", "sheltered", "cool"],
+    "ant": ["sunny", "exposed"],
+    "breakdown": "shade (bóng râm) + -y (có nhiều)",
+    "example_en": "Ferns and mosses thrive in damp, shady woodland areas where direct sunlight rarely penetrates.",
+    "example_vi": "Dương xỉ và rêu phát triển mạnh ở những khu rừng ẩm ướt, râm mát nơi ánh nắng trực tiếp hiếm khi xuyên tới."
+  },
+  "shampoo": {
+    "patterns": ["bottle of shampoo", "mild/organic shampoo"],
+    "collocations": ["herbal shampoo", "dry shampoo", "biodegradable shampoo", "shampoo bottle"],
+    "example_en": "Many consumers are switching to solid shampoo bars in order to cut down on single-use plastic packaging.",
+    "example_vi": "Nhiều người tiêu dùng đang chuyển sang dùng dầu gội đầu dạng bánh để cắt giảm bao bì nhựa dùng một lần."
+  },
+  "shard": {
+    "patterns": ["a shard of sth"],
+    "collocations": ["glass shard", "pottery shard", "sharp shard", "ceramic shard"],
+    "syn": ["fragment", "splinter", "sliver"],
+    "example_en": "Excavators carefully cataloged hundreds of painted pottery shards found beneath the ancient marketplace.",
+    "example_vi": "Các nhà khai quật đã cẩn thận lập danh mục hàng trăm mảnh gốm vỡ có hoa văn được tìm thấy bên dưới khu chợ cổ."
+  },
+  "share#2": {
+    "patterns": ["buy/sell/hold shares in sth", "share price"],
+    "collocations": ["company shares", "share price", "share market", "issue shares"],
+    "syn": ["stock", "equity", "stake"],
+    "example_en": "Following the announcement of record quarterly profits, the technology company's shares rose by twelve percent.",
+    "example_vi": "Sau thông báo về mức lợi nhuận kỷ lục theo quý, cổ phiếu của công ty công nghệ này đã tăng mười hai phần trăm."
+  },
+  "shareholder": {
+    "patterns": ["major/minority shareholder", "shareholder value"],
+    "collocations": ["annual shareholder meeting", "shareholder dividends", "institutional shareholder", "protect shareholders"],
+    "syn": ["stockholder", "investor", "equity holder"],
+    "breakdown": "share (cổ phần) + holder (người nắm giữ)",
+    "example_en": "Publicly listed corporations are legally required to present audited financial statements to their shareholders annually.",
+    "example_vi": "Các tập đoàn niêm yết công khai có nghĩa vụ pháp lý phải trình bày báo cáo tài chính đã kiểm toán cho các cổ đông hàng năm."
+  },
+  "shark": {
+    "patterns": ["shark species/population", "shark attack"],
+    "collocations": ["great white shark", "shark conservation", "shark fin", "reef shark"],
+    "example_en": "As apex predators, sharks play an indispensable role in maintaining the balance of marine ecosystems.",
+    "example_vi": "Với tư cách là động vật săn mồi đầu bảng, cá mập đóng vai trò không thể thiếu trong việc duy trì sự cân bằng của hệ sinh thái biển."
+  },
+  "sharp#3": {
+    "patterns": ["a sharp turn/bend/curve"],
+    "collocations": ["sharp turn", "sharp bend", "sharp curve", "sharp corner"],
+    "syn": ["abrupt", "steep", "tight"],
+    "ant": ["gentle", "gradual"],
+    "example_en": "Warning signs were installed along the mountain pass to alert drivers to a series of sharp bends.",
+    "example_vi": "Biển cảnh báo đã được lắp đặt dọc theo đèo núi để báo hiệu cho tài xế về một loạt các khúc cua gấp."
+  },
+  "sharp#4": {
+    "patterns": ["a sharp contrast/distinction/difference between A and B"],
+    "collocations": ["sharp contrast", "sharp distinction", "sharp divide", "sharp focus"],
+    "syn": ["clear", "distinct", "marked"],
+    "ant": ["blurred", "vague", "subtle"],
+    "example_en": "The census data revealed a sharp contrast between urban and rural household incomes across the region.",
+    "example_vi": "Dữ liệu điều tra dân số cho thấy sự tương phản rõ rệt giữa thu nhập hộ gia đình ở thành thị và nông thôn trong khu vực."
+  },
+  "sharpen": {
+    "patterns": ["sharpen sth"],
+    "collocations": ["sharpen a blade", "sharpen tools", "sharpen a pencil", "sharpen stone"],
+    "syn": ["hone", "whet", "grind"],
+    "ant": ["blunt", "dull"],
+    "breakdown": "sharp (sắc nhọn) + -en (động từ làm cho)",
+    "example_en": "Early humans used harder stones to flake and sharpen flint into effective hunting blades.",
+    "example_vi": "Người nguyên thủy đã dùng những hòn đá cứng hơn để ghè và mài sắc đá lửa thành những lưỡi dao săn bắn hiệu quả."
+  },
+  "sharply#2": {
+    "patterns": ["contrast/differ/disagree sharply with sth"],
+    "collocations": ["contrast sharply", "differ sharply", "divided sharply", "criticize sharply"],
+    "syn": ["markedly", "starkly", "distinctly"],
+    "ant": ["slightly", "vaguely"],
+    "breakdown": "sharp (rõ rệt, sắc nét) + -ly (trạng từ)",
+    "example_en": "Public opinion remains sharply divided over whether nuclear energy should replace fossil fuels.",
+    "example_vi": "Dư luận vẫn bị chia rẽ gay gắt về việc liệu năng lượng hạt nhân có nên thay thế nhiên liệu hóa thạch hay không."
+  },
+  "shatter": {
+    "patterns": ["shatter into pieces/fragments"],
+    "collocations": ["shatter glass", "shatter into fragments", "shatter completely", "shatter on impact"],
+    "syn": ["smash", "splinter", "fracture"],
+    "example_en": "Laminated safety glass is engineered to hold together rather than shatter into dangerous fragments upon impact.",
+    "example_vi": "Kính an toàn nhiều lớp được thiết kế để bám chặt vào nhau thay vì vỡ vụn thành những mảnh nguy hiểm khi va chạm."
+  },
+  "shed light on": {
+    "patterns": ["shed light on sth", "shed new/fresh light on sth"],
+    "collocations": ["shed light on the origins", "shed light on a mystery", "shed new light on", "shed light on the causes"],
+    "syn": ["clarify", "illuminate", "explain"],
+    "ant": ["obscure", "complicate"],
+    "example_en": "The newly deciphered inscriptions shed fresh light on the trading practices of ancient Mesopotamian merchants.",
+    "example_vi": "Những bản khắc mới được giải mã đã làm sáng tỏ thêm về tập quán buôn bán của các thương nhân Lưỡng Hà cổ đại."
+  },
+  "sheet": {
+    "patterns": ["a sheet of sth", "fill in/complete a sheet"],
+    "collocations": ["answer sheet", "fact sheet", "information sheet", "work sheet"],
+    "syn": ["handout", "form", "leaflet"],
+    "example_en": "Candidates must transfer all their responses onto the official answer sheet before the examination ends.",
+    "example_vi": "Thí sinh phải chuyển toàn bộ câu trả lời của mình sang phiếu trả lời chính thức trước khi kỳ thi kết thúc."
+  },
+  "sheet#2": {
+    "patterns": ["a sheet of paper"],
+    "collocations": ["blank sheet", "single sheet", "sheet of paper", "loose sheets"],
+    "syn": ["piece", "leaf", "page"],
+    "example_en": "Before the invention of the printing press, each sheet of paper had to be painstakingly copied by hand.",
+    "example_vi": "Trước khi máy in ra đời, mỗi tờ giấy đều phải được chép lại một cách tỉ mỉ bằng tay."
+  },
+  "shell#2": {
+    "patterns": ["collect/find shells", "sea shell"],
+    "collocations": ["empty shell", "spiral shell", "clam shell", "shell fragments"],
+    "syn": ["seashell", "carapace"],
+    "example_en": "Coastal archaeologists often analyze discarded oyster shells to determine the diet of prehistoric settlements.",
+    "example_vi": "Các nhà khảo cổ ven biển thường phân tích những vỏ hàu bỏ đi để xác định chế độ ăn uống của các khu định cư thời tiền sử."
+  },
+  "shell#3": {
+    "patterns": ["the outer shell of sth", "a hollow shell"],
+    "collocations": ["outer shell", "concrete shell", "protective shell", "empty shell"],
+    "syn": ["casing", "exterior", "hull"],
+    "ant": ["core", "interior"],
+    "example_en": "After the devastating fire, only the blackened brick outer shell of the historic theater remained standing.",
+    "example_vi": "Sau vụ hỏa hoạn tàn khốc, chỉ còn lại lớp vỏ gạch cháy đen bên ngoài của nhà hát lịch sử là vẫn đứng vững."
+  },
+  "shell#4": {
+    "patterns": ["hard/protective shell", "retreat into one's shell"],
+    "collocations": ["turtle shell", "tortoise shell", "protective shell", "hard shell"],
+    "syn": ["carapace", "exoskeleton"],
+    "example_en": "A tortoise's rigid shell is fused directly to its spine and ribs, providing formidable defense against predators.",
+    "example_vi": "Chiếc mai cứng của rùa cạn gắn liền trực tiếp với cột sống và xương sườn, tạo nên lớp phòng thủ kiên cố trước kẻ săn mồi."
+  },
+  "shipping#3": {
+    "patterns": ["commercial/maritime shipping", "shipping lane/route"],
+    "collocations": ["shipping lane", "global shipping", "commercial shipping", "shipping traffic"],
+    "syn": ["maritime traffic", "sea transport", "vessels"],
+    "example_en": "Underwater noise generated by heavy commercial shipping can interfere with whale communication across vast distances.",
+    "example_vi": "Tiếng ồn dưới nước do giao thông đường biển thương mại dày đặc gây ra có thể cản trở sự giao tiếp của cá voi ở khoảng cách xa."
+  },
+  "shipwreck": {
+    "patterns": ["discover/explore a shipwreck", "site of a shipwreck"],
+    "collocations": ["ancient shipwreck", "underwater shipwreck", "shipwreck site", "historic shipwreck"],
+    "syn": ["sunken vessel", "wreckage", "wreck"],
+    "breakdown": "ship (tàu) + wreck (xác đắm, đổ nát)",
+    "example_en": "Divers exploring a seventeenth-century shipwreck off the coast recovered hundreds of intact porcelain bowls.",
+    "example_vi": "Các thợ lặn khám phá một xác tàu đắm từ thế kỷ mười bảy ngoài khơi đã thu hồi hàng trăm chiếc bát sứ nguyên vẹn."
+  }
+}

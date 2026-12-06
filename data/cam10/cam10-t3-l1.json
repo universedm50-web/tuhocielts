@@ -131,7 +131,7 @@
       "word": "altogether",
       "ipa": "/ˌɔːl.təˈɡeð.ər/",
       "pos": "adv",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy"
       ],
@@ -437,7 +437,7 @@
       "word": "fee",
       "ipa": "/fiː/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Education & Learning"
@@ -1033,6 +1033,106 @@
       ],
       "found_in": "passage",
       "context": "How much are the fees each term?"
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Just the name and number of a friend or family member we can contact in case we can't get hold of you at any time."
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "giải quyết, đề cập đến (một vấn đề)",
+      "word_family": [
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
+      ],
+      "found_in": "both",
+      "context": "And what's your address?"
+    },
+    {
+      "word": "enroll",
+      "ipa": "/ɪnˈrəʊl/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "đăng ký nhập học, ghi danh",
+      "word_family": [
+        "enrollment (n.)",
+        "enrol (v.)",
+        "enrolment (n.)",
+        "enrolled (adj.)",
+        "enrollee (n.)"
+      ],
+      "found_in": "both",
+      "context": "Section 1.You will hear a conversation between the director of a childcare centre and a parent enrolling her child in the centre.First, you have some time to look at questions 1 to 6.You will see that there is an example that has been done for y…"
+    },
+    {
+      "word": "dear",
+      "ipa": "/dɪə(r)/",
+      "pos": "adv",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "với giá đắt, đắt đỏ",
+      "word_family": [
+        "dear (adj.)",
+        "dear (n.)",
+        "dearly (adv.)",
+        "dearness (n.)",
+        "endear (v.)",
+        "endearing (adj.)",
+        "endearingly (adv.)",
+        "endearment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh dear."
+    },
+    {
+      "word": "spoke",
+      "ipa": "/spəʊk/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "nan hoa (bánh xe)",
+      "word_family": [
+        "spoked (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Hi, I spoke to you last week about enrolling my daughter to next year."
     }
   ],
   "phrasal_verbs": [
@@ -1059,7 +1159,7 @@
     },
     {
       "phrase": "divide up",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1239,5 +1339,738 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam10/cam10-t3-l1.mp3",
+  "audio_duration": 442.66,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0.02,
+      1.1
+    ],
+    [
+      0,
+      20,
+      139,
+      2.54,
+      10.14
+    ],
+    [
+      0,
+      139,
+      193,
+      11.3,
+      15.48
+    ],
+    [
+      0,
+      193,
+      258,
+      46.14,
+      49.96
+    ],
+    [
+      0,
+      258,
+      335,
+      50.78,
+      56.76
+    ],
+    [
+      1,
+      9,
+      70,
+      56.76,
+      63.51
+    ],
+    [
+      1,
+      71,
+      90,
+      63.95,
+      64.59
+    ],
+    [
+      2,
+      6,
+      76,
+      64.91,
+      68.43
+    ],
+    [
+      3,
+      9,
+      53,
+      68.85,
+      71.87
+    ],
+    [
+      3,
+      54,
+      75,
+      72.51,
+      73.85
+    ],
+    [
+      4,
+      6,
+      19,
+      74.13,
+      74.65
+    ],
+    [
+      5,
+      9,
+      35,
+      75.07,
+      76.09
+    ],
+    [
+      6,
+      6,
+      30,
+      76.51,
+      78.19
+    ],
+    [
+      7,
+      10,
+      83,
+      81.76,
+      87.7
+    ],
+    [
+      7,
+      83,
+      102,
+      88.9,
+      90.2
+    ],
+    [
+      7,
+      102,
+      202,
+      91.22,
+      97.32
+    ],
+    [
+      7,
+      202,
+      247,
+      98.93,
+      102.49
+    ],
+    [
+      8,
+      9,
+      22,
+      105.98,
+      106.48
+    ],
+    [
+      8,
+      23,
+      70,
+      107.1,
+      109.12
+    ],
+    [
+      8,
+      71,
+      90,
+      109.54,
+      110.26
+    ],
+    [
+      9,
+      6,
+      9,
+      110.52,
+      110.84
+    ],
+    [
+      9,
+      10,
+      76,
+      111,
+      114.08
+    ],
+    [
+      10,
+      9,
+      17,
+      114.44,
+      115.06
+    ],
+    [
+      10,
+      18,
+      54,
+      115.36,
+      117.5
+    ],
+    [
+      10,
+      55,
+      77,
+      118.16,
+      119.5
+    ],
+    [
+      11,
+      6,
+      19,
+      119.78,
+      120.3
+    ],
+    [
+      12,
+      9,
+      35,
+      120.3,
+      121.76
+    ],
+    [
+      13,
+      6,
+      30,
+      122.38,
+      123.84
+    ],
+    [
+      14,
+      9,
+      34,
+      124.6,
+      125.9
+    ],
+    [
+      15,
+      6,
+      16,
+      126.2,
+      126.7
+    ],
+    [
+      16,
+      9,
+      106,
+      127.28,
+      133.32
+    ],
+    [
+      16,
+      107,
+      132,
+      133.8,
+      134.82
+    ],
+    [
+      17,
+      6,
+      52,
+      135.64,
+      138.3
+    ],
+    [
+      18,
+      9,
+      77,
+      138.74,
+      142.28
+    ],
+    [
+      19,
+      6,
+      73,
+      142.78,
+      146.82
+    ],
+    [
+      20,
+      9,
+      29,
+      147.22,
+      148.06
+    ],
+    [
+      20,
+      30,
+      54,
+      148.74,
+      149.9
+    ],
+    [
+      21,
+      6,
+      41,
+      151.01,
+      157.53
+    ],
+    [
+      21,
+      42,
+      56,
+      157.53,
+      159.83
+    ],
+    [
+      22,
+      9,
+      37,
+      160.21,
+      161.75
+    ],
+    [
+      23,
+      6,
+      19,
+      162.09,
+      163.33
+    ],
+    [
+      23,
+      20,
+      30,
+      163.33,
+      168.37
+    ],
+    [
+      24,
+      9,
+      81,
+      168.37,
+      172.39
+    ],
+    [
+      25,
+      6,
+      50,
+      172.97,
+      175.43
+    ],
+    [
+      26,
+      9,
+      13,
+      175.43,
+      176.91
+    ],
+    [
+      26,
+      14,
+      111,
+      176.91,
+      185.76
+    ],
+    [
+      26,
+      112,
+      146,
+      185.88,
+      187.68
+    ],
+    [
+      26,
+      147,
+      195,
+      188.28,
+      191.44
+    ],
+    [
+      27,
+      6,
+      14,
+      192.1,
+      192.6
+    ],
+    [
+      27,
+      15,
+      88,
+      193.3,
+      197.12
+    ],
+    [
+      28,
+      9,
+      22,
+      197.46,
+      198.38
+    ],
+    [
+      28,
+      23,
+      98,
+      199.22,
+      203.64
+    ],
+    [
+      28,
+      99,
+      161,
+      203.64,
+      208.04
+    ],
+    [
+      28,
+      162,
+      210,
+      208.76,
+      211.06
+    ],
+    [
+      29,
+      6,
+      78,
+      211.7,
+      215.54
+    ],
+    [
+      29,
+      79,
+      167,
+      216.2,
+      220.18
+    ],
+    [
+      30,
+      9,
+      21,
+      220.7,
+      221.24
+    ],
+    [
+      30,
+      22,
+      75,
+      221.82,
+      225.02
+    ],
+    [
+      30,
+      76,
+      145,
+      225.44,
+      228.86
+    ],
+    [
+      30,
+      146,
+      170,
+      229.36,
+      230.74
+    ],
+    [
+      30,
+      171,
+      209,
+      231.12,
+      232.92
+    ],
+    [
+      30,
+      210,
+      278,
+      233.38,
+      237.64
+    ],
+    [
+      31,
+      6,
+      90,
+      238.24,
+      242.1
+    ],
+    [
+      32,
+      9,
+      117,
+      242.46,
+      247.64
+    ],
+    [
+      33,
+      6,
+      23,
+      248.28,
+      249.2
+    ],
+    [
+      34,
+      9,
+      12,
+      249.7,
+      250
+    ],
+    [
+      34,
+      13,
+      36,
+      250.5,
+      251.76
+    ],
+    [
+      34,
+      37,
+      80,
+      252.4,
+      254.7
+    ],
+    [
+      34,
+      81,
+      182,
+      254.7,
+      260.38
+    ],
+    [
+      35,
+      6,
+      34,
+      261,
+      262.48
+    ],
+    [
+      36,
+      10,
+      104,
+      266.18,
+      272.32
+    ],
+    [
+      36,
+      104,
+      144,
+      302.9,
+      306.48
+    ],
+    [
+      37,
+      9,
+      73,
+      306.48,
+      313.33
+    ],
+    [
+      37,
+      74,
+      131,
+      313.69,
+      317.01
+    ],
+    [
+      38,
+      6,
+      44,
+      317.71,
+      319.73
+    ],
+    [
+      39,
+      9,
+      38,
+      319.73,
+      321.91
+    ],
+    [
+      40,
+      6,
+      81,
+      321.91,
+      325.85
+    ],
+    [
+      41,
+      9,
+      19,
+      326.09,
+      327.15
+    ],
+    [
+      41,
+      20,
+      63,
+      327.81,
+      330.63
+    ],
+    [
+      42,
+      6,
+      46,
+      331.21,
+      333.23
+    ],
+    [
+      43,
+      9,
+      123,
+      333.73,
+      339.73
+    ],
+    [
+      44,
+      6,
+      9,
+      340.37,
+      340.89
+    ],
+    [
+      44,
+      10,
+      39,
+      341.65,
+      342.99
+    ],
+    [
+      44,
+      40,
+      52,
+      343.75,
+      344.25
+    ],
+    [
+      44,
+      53,
+      65,
+      344.25,
+      347.73
+    ],
+    [
+      44,
+      66,
+      96,
+      347.73,
+      353.85
+    ],
+    [
+      45,
+      9,
+      15,
+      353.85,
+      353.95000000000005
+    ],
+    [
+      45,
+      16,
+      43,
+      354.37,
+      356.19
+    ],
+    [
+      46,
+      6,
+      24,
+      356.77,
+      357.69
+    ],
+    [
+      47,
+      9,
+      42,
+      358.03,
+      359.33
+    ],
+    [
+      47,
+      43,
+      84,
+      360.09,
+      362.67
+    ],
+    [
+      48,
+      6,
+      25,
+      363.13,
+      364.01
+    ],
+    [
+      48,
+      26,
+      58,
+      364.55,
+      366.41
+    ],
+    [
+      49,
+      9,
+      86,
+      366.75,
+      373.59
+    ],
+    [
+      50,
+      6,
+      40,
+      374.31,
+      376.75
+    ],
+    [
+      51,
+      9,
+      72,
+      377.33,
+      380.63
+    ],
+    [
+      51,
+      73,
+      184,
+      381.31,
+      387.55
+    ],
+    [
+      52,
+      6,
+      28,
+      388.29,
+      389.29
+    ],
+    [
+      52,
+      29,
+      109,
+      389.69,
+      393.75
+    ],
+    [
+      53,
+      9,
+      56,
+      393.97,
+      396.03
+    ],
+    [
+      53,
+      57,
+      81,
+      396.85,
+      398.03
+    ],
+    [
+      53,
+      82,
+      133,
+      398.49,
+      400.41
+    ],
+    [
+      54,
+      10,
+      39,
+      404.34,
+      406.98
+    ],
+    [
+      54,
+      39,
+      88,
+      407.86,
+      410.96
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Early</span><span> </span><span>Learning</span><span> </span><span>Childcare</span><span> </span><span>Centre</span><span> </span><span>Enrolment</span><span> </span><span>Form</span></span></div><div><div><span><em> (Example) </em><span><span>Parent</span><span> </span><span>or</span><span> </span><span>guardian</span><span>: </span><span>Carol</span><span><input disabled=\"disabled\" placeholder=\"Smith\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>Personal</span><span> </span><span>Details</span></span></strong><ul><li><span><span>Child</span><span>'</span><span>s</span><span> </span><span>name</span><span>: </span><span>Kate</span></span></li><li><span><span>Age</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Address</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>Road</span><span>, </span><span>Woodside</span><span>, </span><span>4032</span></span></li><li><span><span>Phone</span><span>: </span><span>3345</span><span> </span><span>9865</span></span></li></ul></div><div><strong><span><span>Childcare</span><span> </span><span>Information</span></span></strong><ul><li><span><span>Days</span><span> </span><span>enrolled</span><span> </span><span>for</span><span>: </span><span>Monday</span><span> </span><span>and</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Start</span><span> </span><span>time</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>am</span></span></li><li><span><span>Childcare</span><span> </span><span>group</span><span>: </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>group</span></span></li><li><span><span>Which</span><span> </span><span>meal</span><span>/</span><span>s</span><span> </span><span>are</span><span> </span><span>required</span><span> </span><span>each</span><span> </span><span>day</span><span>?</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>Medical</span><span> </span><span>conditions</span><span>: </span><span>needs</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li><li><span><span>Emergency</span><span> </span><span>contact</span><span>: </span><span>Jenny</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>Phone</span><span>: </span><span>3346</span><span> </span><span>7523</span></span></li><li><span><span>Relationship</span><span> </span><span>to</span><span> </span><span>child</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li></ul></div><div><strong><span><span>Fees</span></span></strong><ul><li><span><span>Will</span><span> </span><span>pay</span><span> </span><span>each</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
 }

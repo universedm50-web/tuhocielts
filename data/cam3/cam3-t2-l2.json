@@ -137,7 +137,7 @@
       "word": "informal",
       "ipa": "/ɪnˈfɔːml/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Society & Demographics"
@@ -378,7 +378,7 @@
       "word": "insufficient",
       "ipa": "/ˌɪnsəˈfɪʃnt/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Society & Demographics"
@@ -1227,6 +1227,61 @@
       ],
       "found_in": "question",
       "context": "N.B. At peak times there may be a [20] ______"
+    },
+    {
+      "word": "lunchtime",
+      "ipa": "/ˈlʌntʃ.taɪm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "giờ ăn trưa, buổi trưa",
+      "word_family": [
+        "lunch (n.)",
+        "lunch (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…that it may not be possible for anyone to see you straight away, particularly if it's a busy time, lunchtime for example, and you may have to go on the waiting list, and then come back later.Well, enough from me.Any questions?"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lập bản đồ (gen, cấu trúc)",
+      "word_family": [
+        "map (n.)",
+        "mapping (n.)",
+        "mapper (n.)",
+        "unmapped (adj.)",
+        "remap (v.)",
+        "mapmaker (n.)",
+        "mapmaking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…deals with all matters related to student welfare, and it's located at 13 Marshall Road.I have some maps here for those of you who haven't been there yet.If you wish to ring the office, the number is 3269940.That's 3269940.The office is open between…"
+    },
+    {
+      "word": "stag",
+      "ipa": "/stæɡ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hươu đực",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "…n for example come under this.Then there's academic issues that may arise while you're in the early stages of your course that you may not know what to do about.Uh."
     }
   ],
   "phrasal_verbs": [
@@ -1276,7 +1331,7 @@
     },
     {
       "phrase": "deal with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Society & Demographics"
@@ -1409,5 +1464,283 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam3/cam3-t2-l2.mp3",
+  "audio_duration": 302.13,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0.69,
+      1.81
+    ],
+    [
+      0,
+      20,
+      99,
+      3.08,
+      7.46
+    ],
+    [
+      0,
+      99,
+      155,
+      8.79,
+      12.69
+    ],
+    [
+      0,
+      155,
+      237,
+      32.91,
+      38.97
+    ],
+    [
+      1,
+      8,
+      93,
+      42.21,
+      47.59
+    ],
+    [
+      1,
+      93,
+      153,
+      52.99,
+      54.57
+    ],
+    [
+      1,
+      153,
+      333,
+      54.57,
+      64.31
+    ],
+    [
+      1,
+      333,
+      396,
+      65.5,
+      69.1
+    ],
+    [
+      1,
+      396,
+      447,
+      70.19,
+      73.69
+    ],
+    [
+      1,
+      448,
+      538,
+      73.69,
+      78.93
+    ],
+    [
+      1,
+      538,
+      631,
+      79.43,
+      84.93
+    ],
+    [
+      1,
+      631,
+      704,
+      86.08,
+      90.38
+    ],
+    [
+      1,
+      704,
+      738,
+      90.38,
+      92.6
+    ],
+    [
+      1,
+      738,
+      908,
+      94.24,
+      105.92
+    ],
+    [
+      1,
+      908,
+      1042,
+      106.93,
+      115.87
+    ],
+    [
+      1,
+      1043,
+      1103,
+      115.87,
+      119.41
+    ],
+    [
+      1,
+      1103,
+      1129,
+      119.75,
+      121.15
+    ],
+    [
+      1,
+      1129,
+      1241,
+      121.55,
+      127.93
+    ],
+    [
+      1,
+      1241,
+      1286,
+      128.57,
+      131.01
+    ],
+    [
+      1,
+      1286,
+      1447,
+      132.25,
+      142.71
+    ],
+    [
+      1,
+      1447,
+      1543,
+      143.37,
+      149.37
+    ],
+    [
+      2,
+      10,
+      97,
+      152.6,
+      158.7
+    ],
+    [
+      2,
+      97,
+      138,
+      178.75,
+      182.79
+    ],
+    [
+      3,
+      8,
+      111,
+      186.31,
+      191.87
+    ],
+    [
+      3,
+      111,
+      169,
+      193.44,
+      196.86
+    ],
+    [
+      3,
+      169,
+      184,
+      197.36,
+      202.46
+    ],
+    [
+      3,
+      184,
+      281,
+      202.46,
+      208.3
+    ],
+    [
+      3,
+      281,
+      392,
+      208.8,
+      215.88
+    ],
+    [
+      3,
+      392,
+      458,
+      216.48,
+      219.4
+    ],
+    [
+      3,
+      458,
+      512,
+      220.43,
+      226.21
+    ],
+    [
+      3,
+      512,
+      527,
+      226.21,
+      229.7
+    ],
+    [
+      3,
+      527,
+      580,
+      229.7,
+      233.84
+    ],
+    [
+      3,
+      580,
+      688,
+      234.5,
+      242.14
+    ],
+    [
+      3,
+      688,
+      770,
+      243.34,
+      247.76
+    ],
+    [
+      3,
+      770,
+      973,
+      248.9,
+      259.74
+    ],
+    [
+      3,
+      973,
+      994,
+      261.32,
+      262.46
+    ],
+    [
+      3,
+      994,
+      1008,
+      263.08,
+      263.6
+    ],
+    [
+      4,
+      10,
+      39,
+      266.9,
+      268.72
+    ],
+    [
+      4,
+      39,
+      93,
+      269.7,
+      272.14
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-15</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>TYPE</span><span> </span><span>OF</span><span> </span><span>HELP</span></span></th><th><span><span>EXAMPLES</span></span></th></tr><tr><td><span><span>FINANCIAL</span></span></td><td><ul><li><span><span>grants</span></span></li><li><span><span><span><span>11</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q11\"></span></span></li></ul></td></tr><tr><td><span><span><span><span>12</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q12\"></span></span></td><td><ul><li><span><span>childcare</span></span></li><li><span><span>nurseries</span></span></li></ul></td></tr><tr><td><span><span>ACADEMIC</span></span></td><td><ul><li><span><span><span><span>13</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q13\"></span></span></li><li><span><span>using</span><span> </span><span>the</span><span> </span><span>library</span></span></li></ul></td></tr><tr><td><span><span><span><span>14</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q14\"></span></span></td><td><ul><li><span><span>individual</span><span> </span><span>interests</span></span></li><li><span><span><span><span>15</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q15\"></span></span></li></ul></td></tr></tbody></table></div></div></div><div><div><strong>Questions 16-20</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NUMBERS OR NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><span><span>HELPLINE</span><span> </span><span>DETAILS</span></span></div><div><div><span><span>Officer</span><span>: </span><span>Jackie</span><span><span><span>16</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q16\"></span></span></div><div><strong><span><span>Address</span></span></strong><ul><li><span><span>Student</span><span> </span><span>Welfare</span><span> </span><span>Office</span></span></li><li><span><span>13</span><span> </span><span>Marshall</span><span> </span><span>Road</span></span></li></ul></div><div><span><span>Telephone</span><span> </span><span>number</span><span>:</span><span><span><span>17</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q17\"></span></span></div><div><strong><span><span>Opening</span><span> </span><span>hours</span></span></strong><ul><li><span><span>9</span><span>.</span><span>30am</span><span> - </span><span>6pm</span><span> (</span><span>weekdays</span><span>)</span></span></li><li><span><span><span><span>18</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q18\"></span><span>(</span><span>Saturdays</span><span>)</span></span></li><li><span><span>Ring</span><span> </span><span>or</span><span> </span><span>visit</span><span> </span><span>office</span><span> </span><span>for</span><span><span><span>19</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q19\"></span></span></li><li><span><span>N</span><span>.</span><span>B</span><span>. </span><span>At</span><span> </span><span>peak</span><span> </span><span>times</span><span> </span><span>there</span><span> </span><span>may</span><span> </span><span>be</span><span> </span><span>a</span><span><span><span>20</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q20\"></span></span></li></ul></div></div></div></div></div></div>"
 }

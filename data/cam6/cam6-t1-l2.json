@@ -580,7 +580,7 @@
       "word": "install",
       "ipa": "/ɪnˈstɔːl/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Urbanization & Architecture"
@@ -639,7 +639,7 @@
       "word": "wheelchair",
       "ipa": "/ˈwiːl.tʃeər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Society & Demographics"
@@ -655,7 +655,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Society & Demographics"
@@ -675,7 +675,7 @@
       "word": "benefit",
       "ipa": "/ˈben.ɪ.fɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Culture, Art & Language"
@@ -715,7 +715,7 @@
       "word": "efficient",
       "ipa": "/ɪˈfɪʃ.ənt/",
       "pos": "adj",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Urbanization & Architecture"
@@ -758,7 +758,7 @@
       "word": "backstage",
       "ipa": "/ˌbækˈsteɪdʒ/",
       "pos": "adv",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -1000,7 +1000,7 @@
       "word": "experiment",
       "ipa": "/ɪkˈsper.ɪ.mənt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Culture, Art & Language"
@@ -1110,7 +1110,7 @@
       "word": "structure",
       "ipa": "/ˈstrʌk.tʃər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1245,7 +1245,7 @@
       "word": "double",
       "ipa": "/ˈdʌb.əl/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -1400,6 +1400,270 @@
       ],
       "found_in": "question",
       "context": "Part of the theatre: ordinary seats"
+    },
+    {
+      "word": "condition",
+      "ipa": "/kənˈdɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Work & Career",
+        "Health & Medicine",
+        "Science & Space",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Agriculture & Food",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "điều kiện (khí hậu, môi trường)",
+      "word_family": [
+        "condition (v.)",
+        "conditional (adj.)",
+        "conditional (n.)",
+        "conditionally (adv.)",
+        "unconditional (adj.)",
+        "unconditionally (adv.)",
+        "conditioned (adj.)",
+        "unconditioned (adj.)",
+        "conditioner (n.)",
+        "conditioning (n.)",
+        "precondition (n.)",
+        "precondition (v.)",
+        "recondition (v.)"
+      ],
+      "found_in": "passage",
+      "context": "And we've installed air conditioning, so it won't get so hot and stuffy."
+    },
+    {
+      "word": "excite",
+      "ipa": "/ɪkˈsaɪt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "làm hứng thú, kích thích",
+      "word_family": [
+        "excited (adj.)",
+        "excitedly (adv.)",
+        "exciting (adj.)",
+        "excitingly (adv.)",
+        "excitement (n.)",
+        "excitable (adj.)",
+        "excitability (n.)",
+        "excitation (n.)",
+        "unexcited (adj.)",
+        "unexciting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "We've got a very exciting production of Peter Shaffer's Royal Hunt of the Sun, which is currently touring the country."
+    },
+    {
+      "word": "public",
+      "ipa": "/ˈpʌb.lɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "công chúng, người dân",
+      "word_family": [
+        "public (adj.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicity (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "And here on Radio Rivenden, we have Lynne Rawley, the public relations officer of our own Rivenden City Theater."
+    },
+    {
+      "word": "relation",
+      "ipa": "/rɪˈleɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "mối quan hệ (industrial relations: quan hệ giữa người lao động và chủ sử dụng)",
+      "word_family": [
+        "relate (v.)",
+        "related (adj.)",
+        "unrelated (adj.)",
+        "relatable (adj.)",
+        "relationship (n.)",
+        "relative (adj.)",
+        "relative (n.)",
+        "relatively (adv.)",
+        "relativity (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And here on Radio Rivenden, we have Lynne Rawley, the public relations officer of our own Rivenden City Theater."
+    },
+    {
+      "word": "theater",
+      "ipa": "/ˈθɪə.tər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "rạp hát, rạp chiếu phim",
+      "word_family": [
+        "theatrical (adj.)",
+        "theatrically (adv.)",
+        "theatricality (n.)",
+        "theatrics (n.)",
+        "theatergoer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Now the theater is reopening soon after its three-year redevelopment program, isn't it?"
+    },
+    {
+      "word": "transport",
+      "ipa": "/trænˈspɔːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Technology & Innovation",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "vận chuyển, chuyên chở",
+      "word_family": [
+        "transport (n.)",
+        "transportation (n.)",
+        "transporter (n.)",
+        "transportable (adj.)",
+        "transportability (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We used to start all our performances at 7:30, but that made it difficult for people to go home by public transport."
+    },
+    {
+      "word": "user",
+      "ipa": "/ˈjuː.zər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "người dùng, người sử dụng",
+      "word_family": [
+        "use (v.)",
+        "use (n.)",
+        "usage (n.)",
+        "usable (adj.)",
+        "unusable (adj.)",
+        "usability (n.)",
+        "useful (adj.)",
+        "usefully (adv.)",
+        "usefulness (n.)",
+        "useless (adj.)",
+        "uselessly (adv.)",
+        "uselessness (n.)",
+        "used (adj.)",
+        "unused (adj.)",
+        "reuse (v.)",
+        "reusable (adj.)",
+        "misuse (v.)",
+        "misuse (n.)"
+      ],
+      "found_in": "both",
+      "context": "We already had a few seats which were suitable for wheelchair users."
+    },
+    {
+      "word": "finding",
+      "ipa": "/ˈfaɪn.dɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "phát hiện, kết quả nghiên cứu",
+      "word_family": [
+        "find (v.)",
+        "find (n.)",
+        "finder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The plan is to find new premises for it near the theater, and we've had difficulty finding somewhere suitable."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Which means it can be open longer hours, and has more space too."
+    },
+    {
+      "word": "touring",
+      "ipa": "/ˈtʊərɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "lưu diễn",
+      "word_family": [
+        "tour (n.)",
+        "tour (v.)",
+        "touring (n.)",
+        "tourism (n.)",
+        "tourist (n.)",
+        "touristy (adj.)",
+        "touristic (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "We've got a very exciting production of Peter Shaffer's Royal Hunt of the Sun, which is currently touring the country."
     }
   ],
   "phrasal_verbs": [
@@ -1557,5 +1821,339 @@
         "Culture, Art & Language"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam6/cam6-t1-l2.mp3",
+  "audio_duration": 279.08,
+  "audio_sync": [
+    [
+      0,
+      11,
+      92,
+      0.08,
+      7.12
+    ],
+    [
+      0,
+      93,
+      149,
+      8.45,
+      13.31
+    ],
+    [
+      0,
+      150,
+      202,
+      33.69,
+      37.93
+    ],
+    [
+      1,
+      5,
+      117,
+      41.57,
+      49.15
+    ],
+    [
+      1,
+      118,
+      131,
+      49.47,
+      49.93
+    ],
+    [
+      2,
+      7,
+      13,
+      50.15,
+      50.35
+    ],
+    [
+      3,
+      5,
+      92,
+      51.15,
+      55.75
+    ],
+    [
+      4,
+      7,
+      57,
+      55.89,
+      58.13
+    ],
+    [
+      4,
+      58,
+      295,
+      58.63,
+      71.55
+    ],
+    [
+      4,
+      296,
+      360,
+      72.05,
+      75.67
+    ],
+    [
+      4,
+      361,
+      488,
+      76.51,
+      83.43
+    ],
+    [
+      4,
+      489,
+      599,
+      84.27,
+      89.99
+    ],
+    [
+      4,
+      600,
+      650,
+      90.57,
+      92.95
+    ],
+    [
+      5,
+      5,
+      58,
+      93.61,
+      96.95
+    ],
+    [
+      6,
+      7,
+      62,
+      97.25,
+      101.01
+    ],
+    [
+      6,
+      63,
+      152,
+      101.01,
+      105.61
+    ],
+    [
+      6,
+      153,
+      225,
+      106.31,
+      109.69
+    ],
+    [
+      6,
+      226,
+      294,
+      110.17,
+      113.37
+    ],
+    [
+      6,
+      295,
+      358,
+      113.83,
+      116.53
+    ],
+    [
+      6,
+      359,
+      419,
+      117.37,
+      120.37
+    ],
+    [
+      6,
+      420,
+      469,
+      121.03,
+      123.57
+    ],
+    [
+      6,
+      470,
+      527,
+      123.95,
+      126.67
+    ],
+    [
+      7,
+      5,
+      33,
+      127.33,
+      128.65
+    ],
+    [
+      8,
+      7,
+      58,
+      129.39,
+      131.99
+    ],
+    [
+      8,
+      59,
+      189,
+      132.69,
+      139.91
+    ],
+    [
+      8,
+      190,
+      273,
+      140.53,
+      144.71
+    ],
+    [
+      9,
+      11,
+      98,
+      148.41,
+      154.61
+    ],
+    [
+      9,
+      99,
+      140,
+      169.82,
+      173.6
+    ],
+    [
+      10,
+      5,
+      82,
+      177.22,
+      182.74
+    ],
+    [
+      11,
+      7,
+      125,
+      183.26,
+      188.8
+    ],
+    [
+      11,
+      126,
+      181,
+      189.18,
+      192.82
+    ],
+    [
+      11,
+      182,
+      242,
+      193.18,
+      196.02
+    ],
+    [
+      11,
+      243,
+      359,
+      196.34,
+      202.38
+    ],
+    [
+      11,
+      360,
+      393,
+      202.86,
+      204.74
+    ],
+    [
+      11,
+      394,
+      458,
+      205.1,
+      209.08
+    ],
+    [
+      11,
+      459,
+      466,
+      209.08,
+      210.02
+    ],
+    [
+      11,
+      467,
+      566,
+      210.02,
+      215.12
+    ],
+    [
+      11,
+      567,
+      630,
+      215.66,
+      218.12
+    ],
+    [
+      12,
+      5,
+      8,
+      218.12,
+      218.82
+    ],
+    [
+      12,
+      9,
+      27,
+      218.82,
+      219.64
+    ],
+    [
+      13,
+      7,
+      50,
+      220.06,
+      222.38
+    ],
+    [
+      13,
+      51,
+      119,
+      223.06,
+      228.38
+    ],
+    [
+      13,
+      120,
+      203,
+      229.24,
+      234.72
+    ],
+    [
+      14,
+      5,
+      15,
+      235.6,
+      235.92
+    ],
+    [
+      14,
+      16,
+      104,
+      236.16,
+      243.36
+    ],
+    [
+      15,
+      11,
+      40,
+      243.36,
+      245.42
+    ],
+    [
+      15,
+      41,
+      90,
+      246.31,
+      249.09
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-16</strong></div><div><div><p>What change has been made to each part of the theatre?</p><p>Choose the correct letter, <strong>A-G</strong>, next to Questions 11-16.</p></div><div><div><div><span><span>RIVENDEN</span><span> </span><span>CITY</span><span> </span><span>THEATRE</span></span></div><ul><li><span>A.</span><span><span>doubled</span><span> </span><span>in</span><span> </span><span>number</span></span></li><li><span>B.</span><span><span>given</span><span> </span><span>separate</span><span> </span><span>entrance</span></span></li><li><span>C.</span><span><span>reduced</span><span> </span><span>in</span><span> </span><span>number</span></span></li><li><span>D.</span><span><span>increased</span><span> </span><span>in</span><span> </span><span>size</span></span></li><li><span>E.</span><span><span>replaced</span></span></li><li><span>F.</span><span><span>strengthened</span></span></li><li><span>G.</span><span><span>temporarily</span><span> </span><span>closed</span></span></li></ul></div><div><div><span><span>Part</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>theatre</span></span></div><div><span><span>11</span></span><span><span>box</span><span> </span><span>office</span><span><button type=\"button\"><span><span>11</span></span></button></span></span></div><div><span><span>12</span></span><span><span>shop</span><span><button type=\"button\"><span><span>12</span></span></button></span></span></div><div><span><span>13</span></span><span><span>ordinary</span><span> </span><span>seats</span><span><button type=\"button\"><span><span>13</span></span></button></span></span></div><div><span><span>14</span></span><span><span>seats</span><span> </span><span>for</span><span> </span><span>wheelchair</span><span> </span><span>users</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><span>15</span></span><span><span>lifts</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>dressing</span><span> </span><span>rooms</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 17-20</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span><span>Play</span></span></th><th><span><span>Dates</span></span></th><th><span><span>Starting</span><span> </span><span>time</span></span></th><th><span><span>Tickets</span><span>  </span><span>available</span></span></th><th><span><span>Price</span></span></th></tr><tr><td><span><span>Royal</span><span> </span><span>Hunt</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Sun</span></span></td><td><span><span>October</span><span> </span><span>13th</span><span> </span><span>to</span><span><span><span>17</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q17\"></span></span></td><td><span><span><span><span>18</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q18\"></span><span>pm</span></span></td><td><span><span>for</span><span><span><span>19</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q19\"></span><span>and</span><span><span><span>19</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q19\"></span></span></td><td><span><span>£</span><span><span><span>20</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q20\"></span></span></td></tr></tbody></table></div></div></div>"
 }

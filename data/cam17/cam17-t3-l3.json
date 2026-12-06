@@ -203,7 +203,7 @@
       "word": "tutor",
       "ipa": "/ˈtjuː.tər/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -441,7 +441,7 @@
       "word": "concern",
       "ipa": "/kənˈsɜːn/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Society & Demographics"
@@ -682,7 +682,7 @@
       "word": "volunteer",
       "ipa": "/ˌvɒl.ənˈtɪər/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Society & Demographics"
@@ -1208,7 +1208,7 @@
       "word": "respond",
       "ipa": "/rɪˈspɒnd/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Media & Communication"
@@ -1231,7 +1231,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1335,7 +1335,7 @@
       "word": "creativity",
       "ipa": "/ˌkriː.eɪˈtɪv.ə.ti/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Culture, Art & Language"
@@ -1512,7 +1512,7 @@
       "word": "impress",
       "ipa": "/ɪmˈpres/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Media & Communication"
@@ -1561,7 +1561,7 @@
       "word": "ambition",
       "ipa": "/æmˈbɪʃ.ən/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1732,7 +1732,7 @@
       "word": "affect",
       "ipa": "/əˈfekt/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1759,7 +1759,7 @@
       "word": "injury",
       "ipa": "/ˈɪn.dʒər.i/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Travel, Leisure & Sports"
@@ -1859,7 +1859,7 @@
       "word": "rely",
       "ipa": "/rɪˈlaɪ/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1992,12 +1992,485 @@
       ],
       "found_in": "question",
       "context": "26 Organisation"
+    },
+    {
+      "word": "ahead",
+      "ipa": "/əˈhed/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Work & Career"
+      ],
+      "meaning_vi": "phía trước, đi trước",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Think ahead, remember what your ambitions are."
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "I know that last year that caused a terrible delay."
+    },
+    {
+      "word": "certainly",
+      "ipa": "/ˈsɜː.tən.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "chắc chắn, nhất định",
+      "word_family": [
+        "certain (adj.)",
+        "certainty (n.)",
+        "uncertain (adj.)",
+        "uncertainly (adv.)",
+        "uncertainty (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I'm certainly better when I have a deadline, which is why this work suits me."
+    },
+    {
+      "word": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sự lựa chọn",
+      "word_family": [
+        "choice (adj.)",
+        "choose (v.)",
+        "choosy (adj.)",
+        "choosiness (n.)",
+        "chosen (adj.)",
+        "chooser (n.)",
+        "unchosen (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Your team may have lots of ideas too, but you've got to make the ultimate choices."
+    },
+    {
+      "word": "crazy",
+      "ipa": "/ˈkreɪ.zi/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "điên rồ, kỳ quặc",
+      "word_family": [
+        "craze (n.)",
+        "craze (v.)",
+        "crazed (adj.)",
+        "crazily (adv.)",
+        "craziness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yeah, even though I'm multitasking like crazy."
+    },
+    {
+      "word": "damaged",
+      "ipa": "/ˈdæmɪdʒd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "bị hư hại, bị tổn thương",
+      "word_family": [
+        "damage (n./v.)",
+        "damages (n.)",
+        "undamaged (adj.)",
+        "damaging (adj.)",
+        "damagingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "I'll need to make sure none of the equipment's damaged."
+    },
+    {
+      "word": "discussion",
+      "ipa": "/dɪˈskʌʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "cuộc thảo luận",
+      "word_family": [
+        "discuss (v.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30."
+    },
+    {
+      "word": "especially",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đặc biệt là",
+      "word_family": [
+        "especial (adj.)",
+        "special (adj.)",
+        "special (n.)",
+        "specialist (adj./n.)",
+        "specialize (v.)",
+        "specialization (n.)",
+        "specialty (n.)",
+        "specially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "And that's not always easy, especially when a proud parent's trying to get a snap of their child, and you want them to move elsewhere."
+    },
+    {
+      "word": "event",
+      "ipa": "/ɪˈvent/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự kiện",
+      "word_family": [
+        "eventful (adj.)",
+        "eventfully (adv.)",
+        "uneventful (adj.)",
+        "uneventfully (adv.)",
+        "eventual (adj.)",
+        "eventually (adv.)",
+        "eventuality (n.)"
+      ],
+      "found_in": "both",
+      "context": "Part 3, you will hear Holly, a student on an events management course, talking to her tutor about her work placement."
+    },
+    {
+      "word": "face",
+      "ipa": "/feɪs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Agriculture & Food",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Science & Space"
+      ],
+      "meaning_vi": "đối mặt với",
+      "word_family": [
+        "face (n.)",
+        "facial (adj.)",
+        "facial (n.)",
+        "facially (adv.)",
+        "faceless (adj.)",
+        "facelessness (n.)",
+        "facing (n.)",
+        "facing (adj.)",
+        "deface (v.)",
+        "defacement (n.)",
+        "reface (v.)"
+      ],
+      "found_in": "passage",
+      "context": "If you meet someone face to face and want to persuade them to be a sponsor, for example."
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lĩnh vực, ngành",
+      "word_family": [
+        "field (v.)",
+        "fielder (n.)",
+        "fieldwork (n.)",
+        "fieldworker (n.)",
+        "infield (n.)",
+        "outfield (n.)",
+        "outfielder (n.)",
+        "midfield (n.)",
+        "midfielder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "That'll include keeping everyone within the boundary once they're in their kit and on the field."
+    },
+    {
+      "word": "hurt",
+      "ipa": "/hɜːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "làm đau, bị thương",
+      "word_family": [
+        "hurt (n.)",
+        "hurt (adj.)",
+        "hurtful (adj.)",
+        "hurtfully (adv.)",
+        "hurtfulness (n.)",
+        "unhurt (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yeah, and I was thinking about what to do if someone got hurt as well."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They'll be more interested in filming their children than volunteering."
+    },
+    {
+      "word": "skill",
+      "ipa": "/skɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "kỹ năng, tay nghề",
+      "word_family": [
+        "skilled (adj.)",
+        "unskilled (adj.)",
+        "skilful (adj.)",
+        "skilfully (adv.)",
+        "skilfulness (n.)",
+        "unskilful (adj.)",
+        "skillful (adj.)",
+        "skillfully (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Now, the aim of your work placement is to give you the opportunity to develop the skills that an events manager needs."
+    },
+    {
+      "word": "terrible",
+      "ipa": "/ˈterəbl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tệ hại, khủng khiếp",
+      "word_family": [
+        "terribly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "I know that last year that caused a terrible delay."
+    },
+    {
+      "word": "volunteering",
+      "ipa": "/ˌvɒlənˈtɪərɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động tình nguyện",
+      "word_family": [
+        "volunteer (n.)",
+        "volunteer (v.)",
+        "voluntary (adj.)",
+        "voluntarily (adv.)",
+        "voluntariness (n.)",
+        "involuntary (adj.)",
+        "involuntarily (adv.)",
+        "involuntariness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They'll be more interested in filming their children than volunteering."
+    },
+    {
+      "word": "grounds",
+      "ipa": "/ɡraʊndz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "khuôn viên (của tòa nhà, khách sạn)",
+      "word_family": [
+        "ground (n.)",
+        "ground (v.)",
+        "grounded (adj.)",
+        "ungrounded (adj.)",
+        "grounding (n.)",
+        "groundless (adj.)",
+        "groundlessly (adv.)",
+        "groundlessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "However, the grounds and what goes on there will be yours."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "You're working in a very people-based industry, and that means things won't always go to plan."
+    },
+    {
+      "word": "refreshments",
+      "ipa": "/rɪˈfreʃmənts/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đồ ăn nhẹ và thức uống giải khát (trong buổi họp, sự kiện)",
+      "word_family": [
+        "refresh (v.)",
+        "refreshed (adj.)",
+        "refreshing (adj.)",
+        "refreshingly (adv.)",
+        "refreshment (n.)",
+        "refresher (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Do we have refreshments inside or out for example?"
+    },
+    {
+      "word": "sporting",
+      "ipa": "/ˈspɔːtɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "thuộc về thể thao",
+      "word_family": [
+        "sport (n.)",
+        "sport (v.)",
+        "sporty (adj.)",
+        "sportiness (n.)",
+        "sportsman (n.)",
+        "sportswoman (n.)",
+        "sportsperson (n.)",
+        "sportsmanship (n.)",
+        "unsporting (adj.)",
+        "unsportsmanlike (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "With sporting events, there are all sorts of things that can alter the timetable."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "go for",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -2248,5 +2721,647 @@
         "Work & Career"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam17/cam17-t3-l3.mp3",
+  "audio_duration": 452.17,
+  "audio_sync": [
+    [
+      0,
+      11,
+      128,
+      0.02,
+      9.49
+    ],
+    [
+      0,
+      129,
+      185,
+      10.59,
+      14.83
+    ],
+    [
+      0,
+      186,
+      237,
+      45.29,
+      50.11
+    ],
+    [
+      1,
+      7,
+      27,
+      53.65,
+      54.63
+    ],
+    [
+      1,
+      28,
+      76,
+      55.31,
+      57.81
+    ],
+    [
+      2,
+      7,
+      37,
+      58.57,
+      60.43
+    ],
+    [
+      3,
+      7,
+      11,
+      60.67,
+      61.11
+    ],
+    [
+      4,
+      7,
+      48,
+      61.57,
+      63.91
+    ],
+    [
+      5,
+      7,
+      55,
+      64.65,
+      68.11
+    ],
+    [
+      5,
+      56,
+      167,
+      68.95,
+      74.99
+    ],
+    [
+      6,
+      7,
+      114,
+      75.71,
+      81.07
+    ],
+    [
+      7,
+      7,
+      55,
+      81.65,
+      84.67
+    ],
+    [
+      7,
+      56,
+      143,
+      85.27,
+      89.91
+    ],
+    [
+      8,
+      7,
+      86,
+      90.79,
+      95.99
+    ],
+    [
+      9,
+      7,
+      44,
+      96.59,
+      99.01
+    ],
+    [
+      9,
+      45,
+      100,
+      99.59,
+      102.47
+    ],
+    [
+      10,
+      7,
+      10,
+      102.47,
+      103.17
+    ],
+    [
+      10,
+      11,
+      94,
+      103.17,
+      107.69
+    ],
+    [
+      10,
+      95,
+      153,
+      108.65,
+      112.43
+    ],
+    [
+      11,
+      7,
+      17,
+      112.91,
+      113.89
+    ],
+    [
+      11,
+      18,
+      114,
+      114.65,
+      119.93
+    ],
+    [
+      12,
+      7,
+      15,
+      120.33,
+      120.71
+    ],
+    [
+      12,
+      16,
+      109,
+      121.59,
+      126.99
+    ],
+    [
+      12,
+      110,
+      160,
+      127.49,
+      130.59
+    ],
+    [
+      13,
+      7,
+      17,
+      130.59,
+      131.51
+    ],
+    [
+      13,
+      18,
+      52,
+      132.17,
+      134.39
+    ],
+    [
+      14,
+      7,
+      45,
+      135.01,
+      136.87
+    ],
+    [
+      15,
+      7,
+      11,
+      136.87,
+      137.71
+    ],
+    [
+      15,
+      12,
+      90,
+      137.71,
+      142.39
+    ],
+    [
+      16,
+      7,
+      31,
+      142.89,
+      144.49
+    ],
+    [
+      16,
+      32,
+      103,
+      144.83,
+      147.81
+    ],
+    [
+      17,
+      7,
+      74,
+      148.53,
+      152.03
+    ],
+    [
+      18,
+      7,
+      141,
+      152.57,
+      160.49
+    ],
+    [
+      19,
+      7,
+      41,
+      160.85,
+      163.9
+    ],
+    [
+      20,
+      7,
+      88,
+      164.98,
+      169.2
+    ],
+    [
+      20,
+      89,
+      161,
+      169.84,
+      174.74
+    ],
+    [
+      21,
+      7,
+      77,
+      175.38,
+      180.24
+    ],
+    [
+      21,
+      78,
+      129,
+      180.86,
+      183.64
+    ],
+    [
+      22,
+      7,
+      47,
+      184.3,
+      186.4
+    ],
+    [
+      23,
+      7,
+      42,
+      187.02,
+      189.4
+    ],
+    [
+      23,
+      43,
+      94,
+      190.12,
+      193.36
+    ],
+    [
+      24,
+      7,
+      64,
+      193.94,
+      197.98
+    ],
+    [
+      25,
+      7,
+      13,
+      198.24,
+      198.62
+    ],
+    [
+      26,
+      11,
+      104,
+      202.73,
+      209.39
+    ],
+    [
+      26,
+      105,
+      146,
+      239.91,
+      243.89
+    ],
+    [
+      27,
+      7,
+      125,
+      247.33,
+      254.15
+    ],
+    [
+      27,
+      126,
+      159,
+      254.81,
+      256.93
+    ],
+    [
+      28,
+      7,
+      61,
+      257.65,
+      260.85
+    ],
+    [
+      28,
+      62,
+      137,
+      261.25,
+      266.03
+    ],
+    [
+      29,
+      7,
+      12,
+      266.03,
+      266.81
+    ],
+    [
+      29,
+      13,
+      61,
+      267.49,
+      270.17
+    ],
+    [
+      29,
+      62,
+      150,
+      270.91,
+      275.69
+    ],
+    [
+      30,
+      7,
+      40,
+      275.87,
+      278.15
+    ],
+    [
+      31,
+      7,
+      12,
+      278.69,
+      278.85
+    ],
+    [
+      31,
+      13,
+      67,
+      279.77,
+      282.79
+    ],
+    [
+      31,
+      68,
+      162,
+      283.53,
+      289.21
+    ],
+    [
+      32,
+      7,
+      64,
+      289.75,
+      292.89
+    ],
+    [
+      33,
+      7,
+      20,
+      293.45,
+      294.07
+    ],
+    [
+      33,
+      21,
+      123,
+      294.71,
+      300.17
+    ],
+    [
+      34,
+      7,
+      22,
+      300.47,
+      302.23
+    ],
+    [
+      35,
+      7,
+      45,
+      303.11,
+      305.15
+    ],
+    [
+      36,
+      7,
+      25,
+      305.65,
+      307.13
+    ],
+    [
+      36,
+      26,
+      103,
+      307.53,
+      311.87
+    ],
+    [
+      37,
+      7,
+      65,
+      312.39,
+      315.57
+    ],
+    [
+      38,
+      7,
+      60,
+      316.13,
+      319.45
+    ],
+    [
+      39,
+      7,
+      67,
+      320.09,
+      323.79
+    ],
+    [
+      40,
+      7,
+      53,
+      324.07,
+      326.83
+    ],
+    [
+      41,
+      7,
+      61,
+      328.07,
+      331.31
+    ],
+    [
+      41,
+      62,
+      211,
+      332.33,
+      341.45
+    ],
+    [
+      42,
+      7,
+      88,
+      341.87,
+      347.45
+    ],
+    [
+      43,
+      7,
+      62,
+      347.45,
+      351.39
+    ],
+    [
+      43,
+      63,
+      98,
+      351.65,
+      354.11
+    ],
+    [
+      43,
+      99,
+      181,
+      355.07,
+      360.41
+    ],
+    [
+      43,
+      182,
+      232,
+      361.21,
+      364.61
+    ],
+    [
+      44,
+      7,
+      40,
+      365.21,
+      367.07
+    ],
+    [
+      45,
+      7,
+      66,
+      368.07,
+      371.45
+    ],
+    [
+      45,
+      67,
+      101,
+      372.39,
+      374.97
+    ],
+    [
+      45,
+      102,
+      169,
+      375.61,
+      380.63
+    ],
+    [
+      46,
+      7,
+      27,
+      381.01,
+      382.35
+    ],
+    [
+      46,
+      28,
+      69,
+      383.27,
+      385.53
+    ],
+    [
+      46,
+      70,
+      180,
+      386.17,
+      392.71
+    ],
+    [
+      47,
+      7,
+      85,
+      393.49,
+      398.39
+    ],
+    [
+      47,
+      86,
+      130,
+      399.05,
+      401.75
+    ],
+    [
+      48,
+      7,
+      61,
+      401.75,
+      405.17
+    ],
+    [
+      49,
+      7,
+      15,
+      405.99,
+      406.09000000000003
+    ],
+    [
+      49,
+      16,
+      62,
+      407.14,
+      409.88
+    ],
+    [
+      49,
+      63,
+      85,
+      410.18,
+      411.24
+    ],
+    [
+      50,
+      7,
+      10,
+      411.24,
+      411.88
+    ],
+    [
+      50,
+      11,
+      22,
+      411.88,
+      412.22
+    ],
+    [
+      51,
+      11,
+      37,
+      415.96,
+      417.66
+    ],
+    [
+      51,
+      38,
+      97,
+      418.36,
+      422.28
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21-24</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Holly</span><span>'</span><span>s</span><span> </span><span>Work</span><span> </span><span>Placement</span><span> </span><span>Tutorial</span></span></div><div><div><div><span><span>21</span></span><span><span>Holly</span><span> </span><span>has</span><span> </span><span>chosen</span><span> </span><span>the</span><span> </span><span>Orion</span><span> </span><span>Stadium</span><span> </span><span>placement</span><span> </span><span>because</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>it</span><span> </span><span>involves</span><span> </span><span>children</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>it</span><span> </span><span>is</span><span> </span><span>outdoors</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>it</span><span> </span><span>sounds</span><span> </span><span>like</span><span> </span><span>fun</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>22</span></span><span><span>Which</span><span> </span><span>aspect</span><span> </span><span>of</span><span> </span><span>safety</span><span> </span><span>does</span><span> </span><span>Dr</span><span> </span><span>Green</span><span> </span><span>emphasise</span><span> </span><span>most</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>ensuring</span><span> </span><span>children</span><span> </span><span>stay</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>stadium</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>checking</span><span> </span><span>the</span><span> </span><span>equipment</span><span> </span><span>children</span><span> </span><span>will</span><span> </span><span>use</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>removing</span><span> </span><span>obstacles</span><span> </span><span>in</span><span> </span><span>changing</span><span> </span><span>rooms</span></span></span></span></div></div></div></div><div><div><span><span>23</span></span><span><span>What</span><span> </span><span>does</span><span> </span><span>Dr</span><span> </span><span>Green</span><span> </span><span>say</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>spectators</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>They</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>hard</span><span> </span><span>to</span><span> </span><span>manage</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>They</span><span> </span><span>make</span><span> </span><span>useful</span><span> </span><span>volunteers</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>They</span><span> </span><span>shouldn</span><span>'</span><span>t</span><span> </span><span>take</span><span> </span><span>photographs</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>24</span></span><span><span>What</span><span> </span><span>has</span><span> </span><span>affected</span><span> </span><span>the</span><span> </span><span>schedule</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>past</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>bad</span><span> </span><span>weather</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>an</span><span> </span><span>injury</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>extra</span><span> </span><span>time</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 25-30</strong></div><div><div><p>What do Holly and her tutor agree is an important aspect of each of the following events management skills?</p><p>Choose the correct letter, <strong>A-H</strong>, next to Questions 25-30.</p></div><div><div><div><span><span>Important</span><span> </span><span>aspects</span></span></div><ul><li><span>A.</span><span><span>being</span><span> </span><span>flexible</span></span></li><li><span>B.</span><span><span>focusing</span><span> </span><span>on</span><span> </span><span>details</span></span></li><li><span>C.</span><span><span>having</span><span> </span><span>a</span><span> </span><span>smart</span><span> </span><span>appearance</span></span></li><li><span>D.</span><span><span>hiding</span><span> </span><span>your</span><span> </span><span>emotions</span></span></li><li><span>E.</span><span><span>relying</span><span> </span><span>on</span><span> </span><span>experts</span></span></li><li><span>F.</span><span><span>trusting</span><span> </span><span>your</span><span> </span><span>own</span><span> </span><span>views</span></span></li><li><span>G.</span><span><span>doing</span><span> </span><span>one</span><span> </span><span>thing</span><span> </span><span>at</span><span> </span><span>a</span><span> </span><span>time</span></span></li><li><span>H.</span><span><span>thinking</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>future</span></span></li></ul></div><div><div><span><span>Events</span><span> </span><span>management</span><span> </span><span>skills</span></span></div><div><span><span>25</span></span><span><span>Communication</span><span><button type=\"button\"><span><span>25</span></span></button></span></span></div><div><span><span>26</span></span><span><span>Organisation</span><span><button type=\"button\"><span><span>26</span></span></button></span></span></div><div><span><span>27</span></span><span><span>Time</span><span> </span><span>management</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div><div><span><span>28</span></span><span><span>Creativity</span><span><button type=\"button\"><span><span>28</span></span></button></span></span></div><div><span><span>29</span></span><span><span>Leadership</span><span><button type=\"button\"><span><span>29</span></span></button></span></span></div><div><span><span>30</span></span><span><span>Networking</span><span><button type=\"button\"><span><span>30</span></span></button></span></span></div></div></div></div></div>"
 }

@@ -141,7 +141,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Society & Demographics"
@@ -206,7 +206,7 @@
       "word": "expand",
       "ipa": "/ɪkˈspænd/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -425,7 +425,7 @@
       "word": "marine",
       "ipa": "/məˈriːn/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -544,7 +544,7 @@
       "word": "tidal",
       "ipa": "/ˈtaɪdl/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -586,7 +586,7 @@
       "word": "conversion",
       "ipa": "/kənˈvɜːʃn/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Science & Space"
@@ -681,7 +681,7 @@
       "word": "harvest",
       "ipa": "/ˈhɑːvɪst/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Environment & Nature"
@@ -1068,7 +1068,7 @@
       "word": "sediment",
       "ipa": "/ˈsedɪmənt/",
       "pos": "n",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1185,7 +1185,7 @@
       "word": "tide",
       "ipa": "/taɪd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -1276,7 +1276,7 @@
       "word": "occur",
       "ipa": "/əˈkɜː(r)/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Environment & Nature"
@@ -1434,7 +1434,7 @@
       "word": "current",
       "ipa": "/ˈkʌrənt/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -1579,7 +1579,7 @@
       "word": "turbine",
       "ipa": "/ˈtɜːbaɪn/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation"
       ],
@@ -1862,7 +1862,7 @@
       "word": "solar",
       "ipa": "/ˈsəʊlə(r)/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Technology & Innovation"
@@ -2137,7 +2137,7 @@
       "word": "migration",
       "ipa": "/maɪˈɡreɪʃn/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Society & Demographics"
@@ -2279,7 +2279,7 @@
       "word": "tropical",
       "ipa": "/ˈtrɒpɪkl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -2505,6 +2505,670 @@
       ],
       "found_in": "question",
       "context": "not dependent on weather"
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…e been working out how we can derive energy from renewable sources such as the sun and wind.Without causing pollution.Today, I'll outline marine renewable energy, also called ocean energy, which harnesses the movement of the oceans.Marine renewable e…"
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…n.This depends on there being a big difference in temperature between surface water and the water a couple of kilometers below the surface, and this occurs in tropical coastal areas.The idea is to bring cold water up to the surface using a submerged…"
+    },
+    {
+      "word": "danger",
+      "ipa": "/ˈdeɪndʒə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự nguy hiểm, rủi ro",
+      "word_family": [
+        "dangerous (adj.)",
+        "dangerously (adv.)",
+        "endanger (v.)",
+        "endangered (adj.)",
+        "endangerment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…icient method.This form of energy has plenty of potential.As the source is constant, and there's no danger of waves coming to a standstill.Electricity can be generated using onshore systems, using a reservoir or offshore systems.But the problem with…"
+    },
+    {
+      "word": "depend",
+      "ipa": "/dɪˈpend/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Work & Career",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "phụ thuộc vào",
+      "word_family": [
+        "dependable (adj.)",
+        "dependably (adv.)",
+        "dependability (n.)",
+        "dependence (n.)",
+        "dependency (n.)",
+        "dependent (adj.)",
+        "dependent (n.)",
+        "dependant (n.)",
+        "independence (n.)",
+        "independent (adj.)",
+        "independent (n.)",
+        "independently (adv.)",
+        "interdependence (n.)",
+        "interdependent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…er 150,000 homes.This system has quite a lot in its favor, unlike solar and wind energy, it doesn't depend on the weather.The turbines are operated without the need for fuel.So it doesn't create any greenhouse gas emissions, and very little maintenan…"
+    },
+    {
+      "word": "electricity",
+      "ipa": "/ɪˌlekˈtrɪs.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Transport & Infrastructure",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "điện năng",
+      "word_family": [
+        "electric (adj.)",
+        "electric (n.)",
+        "electrical (adj.)",
+        "electrically (adv.)",
+        "electrician (n.)",
+        "electrics (n.)",
+        "electrify (v.)",
+        "electrification (n.)",
+        "electrifying (adj.)",
+        "electrified (adj.)",
+        "electron (n.)",
+        "electronic (adj.)",
+        "electronically (adv.)",
+        "electronics (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…es, water rushes through the breakwater, activating the turbines, which turn a generator to produce electricity.Then, for three hours as the tide goes out, the water is held back within the breakwater, increasing the difference in water level until i…"
+    },
+    {
+      "word": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Science & Space",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "năng lượng, nhiệt huyết",
+      "word_family": [
+        "energetic (adj.)",
+        "energetically (adv.)",
+        "energize (v.)",
+        "energise (v.)",
+        "energizing (adj.)",
+        "energising (adj.)",
+        "energized (adj.)",
+        "energizer (n.)",
+        "energiser (n.)"
+      ],
+      "found_in": "both",
+      "context": "Section 4.You will hear part of a lecture on renewable energy that uses the power of the sea.First, you have some time to look at questions 31 to 40.Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "word": "fear",
+      "ipa": "/fɪə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Media & Communication"
+      ],
+      "meaning_vi": "nỗi sợ hãi, lo ngại",
+      "word_family": [
+        "fear (v.)",
+        "fearful (adj.)",
+        "fearfully (adv.)",
+        "fearfulness (n.)",
+        "fearless (adj.)",
+        "fearlessly (adv.)",
+        "fearlessness (n.)",
+        "fearsome (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ts would create more than 2,000 jobs, a big boost to the local economy.On the other hand, there are fears that lagoons might harm both fish and birds, for example by disturbing migration patterns.And causing a buildup of silt, affecting local ecosyst…"
+    },
+    {
+      "word": "gas",
+      "ipa": "/ɡæs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chất khí",
+      "word_family": [
+        "gas (v.)",
+        "gaseous (adj.)",
+        "gasify (v.)",
+        "gasification (n.)",
+        "gassy (adj.)",
+        "degas (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…idly, because of the world's increasing population.And expanding industry.Burning fossil fuels like gas, coal and oil, seriously damages the environment, and they'll eventually run out.For a number of years now, scientists have been working out how w…"
+    },
+    {
+      "word": "increasing",
+      "ipa": "/ɪnˈkriː.sɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Science & Space",
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "ngày càng tăng",
+      "word_family": [
+        "increase (v.)",
+        "increase (n.)",
+        "increased (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…rgy to meet our needs has become a serious problem.Demand is rising rapidly, because of the world's increasing population.And expanding industry.Burning fossil fuels like gas, coal and oil, seriously damages the environment, and they'll eventually ru…"
+    },
+    {
+      "word": "local",
+      "ipa": "/ˈləʊ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "địa phương",
+      "word_family": [
+        "local (n.)",
+        "locale (n.)",
+        "localise (v.)",
+        "localize (v.)",
+        "localisation (n.)",
+        "localization (n.)",
+        "localised (adj.)",
+        "localized (adj.)",
+        "locality (n.)",
+        "locally (adv.)",
+        "locate (v.)",
+        "located (adj.)",
+        "location (n.)",
+        "locational (adj.)",
+        "locator (n.)",
+        "relocate (v.)",
+        "relocation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…cheap, and that manufacturing the components would create more than 2,000 jobs, a big boost to the local economy.On the other hand, there are fears that lagoons might harm both fish and birds, for example by disturbing migration patterns.And causing…"
+    },
+    {
+      "word": "normally",
+      "ipa": "/ˈnɔːməli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Health & Medicine",
+        "Work & Career",
+        "Science & Space"
+      ],
+      "meaning_vi": "thông thường, như thường lệ",
+      "word_family": [
+        "norm (n.)",
+        "normal (adj.)",
+        "normal (n.)",
+        "normality (n.)",
+        "normalcy (n.)",
+        "normalize (v.)",
+        "normalise (v.)",
+        "normalization (n.)",
+        "normalisation (n.)",
+        "normative (adj.)",
+        "normatively (adv.)",
+        "abnormal (adj.)",
+        "abnormally (adv.)",
+        "abnormality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…e.Another drawback is that sand and other sediment on the ocean floor might be stopped from flowing normally, which can lead to environmental problems.The second category of marine energy that I'll mention is tidal energy.One major advantage of using…"
+    },
+    {
+      "word": "ocean",
+      "ipa": "/ˈəʊʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "đại dương",
+      "word_family": [
+        "oceanic (adj.)",
+        "oceanography (n.)",
+        "oceanographer (n.)",
+        "oceanographic (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…the sun and wind.Without causing pollution.Today, I'll outline marine renewable energy, also called ocean energy, which harnesses the movement of the oceans.Marine renewable energy can be divided into three main categories, wave energy, tidal energy,…"
+    },
+    {
+      "word": "plenty",
+      "ipa": "/ˈplenti/",
+      "pos": "pron",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "rất nhiều, dồi dào",
+      "word_family": [
+        "plenty (n.)",
+        "plenty (adv.)",
+        "plentiful (adj.)",
+        "plentifully (adv.)",
+        "plentifulness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…and research is going on to try and come up with a really efficient method.This form of energy has plenty of potential.As the source is constant, and there's no danger of waves coming to a standstill.Electricity can be generated using onshore system…"
+    },
+    {
+      "word": "sand",
+      "ipa": "/sænd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "cát, bãi cát",
+      "word_family": [
+        "sand (v.)",
+        "sandy (adj.)",
+        "sandiness (n.)",
+        "sanding (n.)",
+        "sander (n.)"
+      ],
+      "found_in": "both",
+      "context": "…the waves would travel smoothly and regularly along the same straight line.Another drawback is that sand and other sediment on the ocean floor might be stopped from flowing normally, which can lead to environmental problems.The second category of mar…"
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà khoa học",
+      "word_family": [
+        "science (n.)",
+        "scientific (adj.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…d oil, seriously damages the environment, and they'll eventually run out.For a number of years now, scientists have been working out how we can derive energy from renewable sources such as the sun and wind.Without causing pollution.Today, I'll outlin…"
+    },
+    {
+      "word": "separated",
+      "ipa": "/ˈsepəreɪtɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "bị lạc nhau, bị tách rời",
+      "word_family": [
+        "separate (adj./v.)",
+        "separately (adv.)",
+        "separateness (n.)",
+        "separation (n.)",
+        "separable (adj.)",
+        "inseparable (adj.)",
+        "inseparably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…earth.But the right conditions can be created by constructing a tidal lagoon, an area of seawater, separated from the sea.One current plan is to create a tidal lagoon on the coast of Wales.This will be an area of water within a bay at Swansea.Shelte…"
+    },
+    {
+      "word": "serious",
+      "ipa": "/ˈsɪəriəs/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "nghiêm trọng",
+      "word_family": [
+        "seriously (adv.)",
+        "seriousness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Producing enough energy to meet our needs has become a serious problem.Demand is rising rapidly, because of the world's increasing population.And expanding industry.Burning fossil fuels like gas, coal and…"
+    },
+    {
+      "word": "seriously",
+      "ipa": "/ˈsɪə.ri.əs.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "nghiêm trọng, sâu sắc",
+      "word_family": [
+        "serious (adj.)",
+        "seriousness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…e world's increasing population.And expanding industry.Burning fossil fuels like gas, coal and oil, seriously damages the environment, and they'll eventually run out.For a number of years now, scientists have been working out how we can derive energy…"
+    },
+    {
+      "word": "system",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hệ thống",
+      "word_family": [
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…t, and there's no danger of waves coming to a standstill.Electricity can be generated using onshore systems, using a reservoir or offshore systems.But the problem with ocean waves is that they're erratic, with the wind making them travel in every dir…"
+    },
+    {
+      "word": "temperature",
+      "ipa": "/ˈtem.prə.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nhiệt độ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "…y of marine energy: ocean thermal energy conversion.This depends on there being a big difference in temperature between surface water and the water a couple of kilometers below the surface, and this occurs in tropical coastal areas.The idea is to bri…"
+    },
+    {
+      "word": "total",
+      "ipa": "/ˈtəʊtl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tổng cộng, toàn bộ",
+      "word_family": [
+        "total (n.)",
+        "total (v.)",
+        "totality (n.)",
+        "totally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…high tides a day, this lagoon scheme would generate electricity four times a day, every day, for a total of around 14 hours in every 24.And enough electricity for over 150,000 homes.This system has quite a lot in its favor, unlike solar and wind ene…"
+    },
+    {
+      "word": "unlike",
+      "ipa": "/ʌnˈlaɪk/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "không giống như, khác với",
+      "word_family": [
+        "unlike (adj.)",
+        "like (prep.)",
+        "like (adj.)",
+        "like (conj.)",
+        "likely (adj.)",
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)",
+        "likeness (n.)",
+        "alike (adj.)",
+        "alike (adv.)",
+        "likewise (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…in every 24.And enough electricity for over 150,000 homes.This system has quite a lot in its favor, unlike solar and wind energy, it doesn't depend on the weather.The turbines are operated without the need for fuel.So it doesn't create any greenhouse…"
+    },
+    {
+      "word": "disturbing",
+      "ipa": "/dɪˈstɜː.bɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "đáng lo ngại, gây bất an",
+      "word_family": [
+        "disturb (v.)",
+        "disturbance (n.)",
+        "disturbed (adj.)",
+        "disturbingly (adv.)",
+        "undisturbed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…nomy.On the other hand, there are fears that lagoons might harm both fish and birds, for example by disturbing migration patterns.And causing a buildup of silt, affecting local ecosystems.There are other forms of tidal energy, but I'll go on to the t…"
+    },
+    {
+      "word": "fossil",
+      "ipa": "/ˈfɒs.əl/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hóa thạch",
+      "word_family": [
+        "fossil (adj.)",
+        "fossilize (v.)",
+        "fossilise (v.)",
+        "fossilization (n.)",
+        "fossilisation (n.)",
+        "fossilized (adj.)",
+        "fossilised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…mand is rising rapidly, because of the world's increasing population.And expanding industry.Burning fossil fuels like gas, coal and oil, seriously damages the environment, and they'll eventually run out.For a number of years now, scientists have been…"
+    },
+    {
+      "word": "greenhouse",
+      "ipa": "/ˈɡriːnhaʊs/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "nhà kính trồng cây",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "…depend on the weather.The turbines are operated without the need for fuel.So it doesn't create any greenhouse gas emissions, and very little maintenance is needed.It's estimated that electricity generated in this way will be relatively cheap, and th…"
+    },
+    {
+      "word": "manufacturing",
+      "ipa": "/ˌmænjuˈfæktʃərɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Technology & Innovation",
+        "Work & Career"
+      ],
+      "meaning_vi": "sản xuất công nghiệp, chế tạo",
+      "word_family": [
+        "manufacture (v.)",
+        "manufacture (n.)",
+        "manufacturable (adj.)",
+        "manufactured (adj.)",
+        "manufacturer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…is needed.It's estimated that electricity generated in this way will be relatively cheap, and that manufacturing the components would create more than 2,000 jobs, a big boost to the local economy.On the other hand, there are fears that lagoons might…"
+    },
+    {
+      "word": "meter",
+      "ipa": "/ˈmiːtə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "máy đo, đồng hồ đo",
+      "word_family": [
+        "meter (v.)",
+        "metered (adj.)",
+        "metric (adj.)",
+        "metrical (adj.)",
+        "metrically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "….For tidal energy to be effective, the difference between high and low tides needs to be at least 5 meters, and this occurs naturally in only about 40 places on earth.But the right conditions can be created by constructing a tidal lagoon, an area of…"
     }
   ],
   "phrasal_verbs": [
@@ -2520,7 +3184,7 @@
     },
     {
       "phrase": "work out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Technology & Innovation"
@@ -2564,7 +3228,7 @@
     },
     {
       "phrase": "add to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation"
       ],
@@ -2574,7 +3238,7 @@
     },
     {
       "phrase": "lead to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -2638,7 +3302,7 @@
     },
     {
       "phrase": "build up",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -2769,5 +3433,346 @@
         "Environment & Nature"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam14/cam14-t1-l4.mp3",
+  "audio_duration": 472.49,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0.78,
+      2
+    ],
+    [
+      0,
+      20,
+      103,
+      4.06,
+      9.62
+    ],
+    [
+      0,
+      103,
+      159,
+      11.71,
+      16.39
+    ],
+    [
+      0,
+      159,
+      210,
+      66.81,
+      72.03
+    ],
+    [
+      1,
+      8,
+      79,
+      75.34,
+      79.58
+    ],
+    [
+      1,
+      79,
+      150,
+      79.58,
+      84.88
+    ],
+    [
+      1,
+      150,
+      173,
+      84.88,
+      87.22
+    ],
+    [
+      1,
+      173,
+      284,
+      88.67,
+      96.73
+    ],
+    [
+      1,
+      284,
+      417,
+      98.09,
+      107.37
+    ],
+    [
+      1,
+      417,
+      443,
+      107.37,
+      109.27
+    ],
+    [
+      1,
+      443,
+      557,
+      109.52,
+      119.34
+    ],
+    [
+      1,
+      557,
+      687,
+      121.46,
+      132.78
+    ],
+    [
+      1,
+      687,
+      727,
+      133.8,
+      136.24
+    ],
+    [
+      1,
+      727,
+      746,
+      137.01,
+      139.79
+    ],
+    [
+      1,
+      746,
+      836,
+      141.27,
+      147.21
+    ],
+    [
+      1,
+      836,
+      941,
+      147.83,
+      155.83
+    ],
+    [
+      1,
+      941,
+      985,
+      157.15,
+      159.87
+    ],
+    [
+      1,
+      985,
+      1066,
+      159.87,
+      165.81
+    ],
+    [
+      1,
+      1066,
+      1156,
+      166.35,
+      175.13
+    ],
+    [
+      1,
+      1156,
+      1266,
+      176.6,
+      184.1
+    ],
+    [
+      1,
+      1266,
+      1327,
+      185.78,
+      190.18
+    ],
+    [
+      1,
+      1327,
+      1415,
+      190.18,
+      197.46
+    ],
+    [
+      1,
+      1415,
+      1564,
+      198.67,
+      209.53
+    ],
+    [
+      1,
+      1564,
+      1635,
+      214.83,
+      219.71
+    ],
+    [
+      1,
+      1635,
+      1739,
+      219.71,
+      228.13
+    ],
+    [
+      1,
+      1739,
+      1803,
+      228.99,
+      234.43
+    ],
+    [
+      1,
+      1803,
+      1969,
+      235.91,
+      250.28
+    ],
+    [
+      1,
+      1969,
+      2085,
+      251.45,
+      260.83
+    ],
+    [
+      1,
+      2085,
+      2152,
+      262.47,
+      267.19
+    ],
+    [
+      1,
+      2152,
+      2206,
+      267.19,
+      272.03
+    ],
+    [
+      1,
+      2206,
+      2320,
+      272.81,
+      283.6
+    ],
+    [
+      1,
+      2320,
+      2451,
+      284.6,
+      294.08
+    ],
+    [
+      1,
+      2451,
+      2655,
+      294.33,
+      309.25
+    ],
+    [
+      1,
+      2655,
+      2898,
+      310.58,
+      328.06
+    ],
+    [
+      1,
+      2898,
+      3051,
+      330,
+      342.78
+    ],
+    [
+      1,
+      3051,
+      3097,
+      343.5,
+      348.48
+    ],
+    [
+      1,
+      3097,
+      3202,
+      350.58,
+      357.04
+    ],
+    [
+      1,
+      3202,
+      3254,
+      357.92,
+      360.8
+    ],
+    [
+      1,
+      3254,
+      3343,
+      361.24,
+      366.44
+    ],
+    [
+      1,
+      3343,
+      3529,
+      367.41,
+      380.39
+    ],
+    [
+      1,
+      3529,
+      3654,
+      381.89,
+      391.11
+    ],
+    [
+      1,
+      3654,
+      3712,
+      391.11,
+      395.45
+    ],
+    [
+      1,
+      3712,
+      3838,
+      396.1,
+      406.38
+    ],
+    [
+      1,
+      3838,
+      4018,
+      407.55,
+      420.73
+    ],
+    [
+      1,
+      4018,
+      4091,
+      422.02,
+      427.46
+    ],
+    [
+      1,
+      4091,
+      4130,
+      428.42,
+      435.31
+    ],
+    [
+      2,
+      10,
+      39,
+      435.31,
+      437.53
+    ],
+    [
+      2,
+      39,
+      88,
+      439.2,
+      442.48
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Marine</span><span> </span><span>renewable</span><span> </span><span>energy</span><span> (</span><span>ocean</span><span> </span><span>energy</span><span>)</span></span></div><div><div><strong><span><span>Introduction</span></span></strong><ul><li><span><span>More</span><span> </span><span>energy</span><span> </span><span>required</span><span> </span><span>because</span><span> </span><span>of</span><span> </span><span>growth</span><span> </span><span>in</span><span> </span><span>population</span><span> </span><span>and</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span></span></li><li><div><span><span>What</span><span>'</span><span>s</span><span> </span><span>needed</span><span>:</span></span></div><ul><li><span><span>renewable</span><span> </span><span>energy</span><span> </span><span>sources</span></span></li><li><span><span>methods</span><span> </span><span>that</span><span> </span><span>won</span><span>'</span><span>t</span><span> </span><span>create</span><span> </span><span>pollution</span></span></li></ul></li></ul></div><div><strong><span><span>Wave</span><span> </span><span>energy</span></span></strong><ul><li><span><span>Advantage</span><span>: </span><span>waves</span><span> </span><span>provide</span><span> </span><span>a</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span><span>source</span><span> </span><span>of</span><span> </span><span>renewable</span><span> </span><span>energy</span></span></li><li><span><span>Electricity</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>generated</span><span> </span><span>using</span><span> </span><span>offshore</span><span> </span><span>or</span><span> </span><span>onshore</span><span> </span><span>systems</span></span></li><li><span><span>Onshore</span><span> </span><span>systems</span><span> </span><span>may</span><span> </span><span>use</span><span> </span><span>a</span><span> </span><span>reservoir</span></span></li><li><div><span><span>Problems</span><span>:</span></span></div><ul><li><span><span>waves</span><span> </span><span>can</span><span> </span><span>move</span><span> </span><span>in</span><span> </span><span>any</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span></span></li><li><span><span>movement</span><span> </span><span>of</span><span> </span><span>sand</span><span>, </span><span>etc</span><span>. </span><span>on</span><span> </span><span>the</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span><span>of</span><span> </span><span>the</span><span> </span><span>ocean</span><span> </span><span>may</span><span> </span><span>be</span><span> </span><span>affected</span></span></li></ul></li></ul></div><div><strong><span><span>Tidal</span><span> </span><span>energy</span></span></strong><ul><li><span><span>Tides</span><span> </span><span>are</span><span> </span><span>more</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>than</span><span> </span><span>waves</span></span></li><li><div><span><span>Planned</span><span> </span><span>tidal</span><span> </span><span>lagoon</span><span> </span><span>in</span><span> </span><span>Wales</span><span>:</span></span></div><ul><li><span><span>will</span><span> </span><span>be</span><span> </span><span>created</span><span> </span><span>in</span><span> </span><span>a</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span><span>at</span><span> </span><span>Swansea</span></span></li><li><span><span>breakwater</span><span> (</span><span>dam</span><span>) </span><span>containing</span><span> </span><span>16</span><span> </span><span>turbines</span></span></li><li><span><span>rising</span><span> </span><span>tide</span><span> </span><span>forces</span><span> </span><span>water</span><span> </span><span>through</span><span> </span><span>turbines</span><span>, </span><span>generating</span><span> </span><span>electricity</span></span></li><li><span><span>stored</span><span> </span><span>water</span><span> </span><span>is</span><span> </span><span>released</span><span> </span><span>through</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>, </span><span>driving</span><span> </span><span>the</span><span> </span><span>turbines</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>reverse</span><span> </span><span>direction</span></span></li></ul></li><li><div><span><span>Advantages</span><span>:</span></span></div><ul><li><span><span>not</span><span> </span><span>dependent</span><span> </span><span>on</span><span> </span><span>weather</span></span></li><li><span><span>no</span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>is</span><span> </span><span>required</span><span> </span><span>to</span><span> </span><span>make</span><span> </span><span>it</span><span> </span><span>work</span></span></li><li><span><span>likely</span><span> </span><span>to</span><span> </span><span>create</span><span> </span><span>a</span><span> </span><span>number</span><span> </span><span>of</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span></span></li></ul></li><li><div><span><span>Problem</span><span>:</span></span></div><ul><li><span><span>may</span><span> </span><span>harm</span><span> </span><span>fish</span><span> </span><span>and</span><span> </span><span>birds</span><span>, </span><span>e</span><span>.</span><span>g</span><span>. </span><span>by</span><span> </span><span>affecting</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>and</span><span> </span><span>building</span><span> </span><span>up</span><span> </span><span>silt</span></span></li></ul></li></ul></div><div><strong><span><span>Ocean</span><span> </span><span>thermal</span><span> </span><span>energy</span><span> </span><span>conversion</span></span></strong><ul><li><span><span>Uses</span><span> </span><span>a</span><span> </span><span>difference</span><span> </span><span>in</span><span> </span><span>temperature</span><span> </span><span>between</span><span> </span><span>the</span><span> </span><span>surface</span><span> </span><span>and</span><span> </span><span>lower</span><span> </span><span>levels</span></span></li><li><span><span>Water</span><span> </span><span>brought</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>surface</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>pipe</span></span></li></ul></div></div></div></div></div>"
 }

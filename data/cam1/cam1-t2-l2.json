@@ -400,7 +400,7 @@
       "word": "determine",
       "ipa": "/dɪˈtɜː.mɪn/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Science & Space"
@@ -551,7 +551,7 @@
       "word": "term",
       "ipa": "/tɜːm/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -705,7 +705,7 @@
       "word": "simplicity",
       "ipa": "/sɪmˈplɪs.ə.ti/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation"
       ],
@@ -727,7 +727,7 @@
       "word": "reliability",
       "ipa": "/rɪˌlaɪ.əˈbɪl.ə.ti/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Transport & Infrastructure"
@@ -800,7 +800,7 @@
       "word": "function",
       "ipa": "/ˈfʌŋk.ʃən/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation"
       ],
@@ -907,7 +907,7 @@
       "word": "efficient",
       "ipa": "/ɪˈfɪʃ.ənt/",
       "pos": "adj",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Transport & Infrastructure"
@@ -946,7 +946,7 @@
       "word": "hilly",
       "ipa": "/ˈhɪl.i/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Travel, Leisure & Sports"
@@ -1136,7 +1136,7 @@
       "word": "contrary",
       "ipa": "/ˈkɒn.trə.ri/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Media & Communication"
       ],
@@ -1275,6 +1275,293 @@
       ],
       "found_in": "passage",
       "context": "Well, that's all from Helpful Hints for today."
+    },
+    {
+      "word": "camp",
+      "ipa": "/kæmp/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Education & Learning"
+      ],
+      "meaning_vi": "trại hè, khóa học dã ngoại",
+      "word_family": [
+        "camp (v.)",
+        "camper (n.)",
+        "camping (n.)",
+        "encamp (v.)",
+        "encampment (n.)",
+        "decamp (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, last week we talked about buying camping equipment, and today I'd like to talk to you about buying a bicycle."
+    },
+    {
+      "word": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sự lựa chọn",
+      "word_family": [
+        "choice (adj.)",
+        "choose (v.)",
+        "choosy (adj.)",
+        "choosiness (n.)",
+        "chosen (adj.)",
+        "chooser (n.)",
+        "unchosen (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This means that the choice you make will probably be determined by the amount of money you want to pay, your own personal needs, what is actually available, or a compromise of all three things."
+    },
+    {
+      "word": "cloth",
+      "ipa": "/klɒθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "vải vóc",
+      "word_family": [
+        "clothe (v.)",
+        "clothed (adj.)",
+        "clothes (n.)",
+        "clothing (n.)",
+        "unclothed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Buying a cycle is like buying clothes, first of all you find the right size, and then you try it on to see if it fits."
+    },
+    {
+      "word": "determined",
+      "ipa": "/dɪˈtɜː.mɪnd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Environment & Nature",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "quyết tâm",
+      "word_family": [
+        "determine (v.)",
+        "determination (n.)",
+        "determinedly (adv.)",
+        "determining (adj.)",
+        "determinant (n.)",
+        "undetermined (adj.)",
+        "predetermined (adj.)"
+      ],
+      "found_in": "both",
+      "context": "This means that the choice you make will probably be determined by the amount of money you want to pay, your own personal needs, what is actually available, or a compromise of all three things."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "So, if it's serious touring you're interested in, get a 5 or 10 speed bike."
+    },
+    {
+      "word": "numbered",
+      "ipa": "/ˈnʌm.bəd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "được đánh số",
+      "word_family": [
+        "number (n.)",
+        "number (v.)",
+        "unnumbered (adj.)",
+        "numberless (adj.)",
+        "numeral (n.)",
+        "numeral (adj.)",
+        "numerous (adj.)",
+        "numerously (adv.)",
+        "innumerable (adj.)",
+        "numeric (adj.)",
+        "numerical (adj.)",
+        "numerically (adv.)",
+        "numeracy (n.)",
+        "numerate (adj.)",
+        "innumerate (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 2, now listen to the first part of the talk, and complete the notes by filling in the numbered spaces 11 to 20."
+    },
+    {
+      "word": "filling",
+      "ipa": "/ˈfɪl.ɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "nhanh no, chắc dạ (đồ ăn)",
+      "word_family": [
+        "fill (v.)",
+        "fill (n.)",
+        "filler (n.)",
+        "filling (n.)",
+        "refill (v.)",
+        "refill (n.)",
+        "unfilled (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 2, now listen to the first part of the talk, and complete the notes by filling in the numbered spaces 11 to 20."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This means that the choice you make will probably be determined by the amount of money you want to pay, your own personal needs, what is actually available, or a compromise of all three things."
+    },
+    {
+      "word": "rid",
+      "ipa": "/rɪd/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "loại bỏ, rút sạch khỏi",
+      "word_family": [
+        "riddance (n.)",
+        "rid (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "There are racing bikes, touring bikes, mountain bikes, or just plain ordinary bikes for riding round town."
+    },
+    {
+      "word": "suited",
+      "ipa": "/ˈsuː.tɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "phù hợp, thích hợp",
+      "word_family": [
+        "suit (v.)",
+        "suit (n.)",
+        "suitable (adj.)",
+        "unsuitable (adj.)",
+        "suitably (adv.)",
+        "unsuitably (adv.)",
+        "suitability (n.)",
+        "unsuitability (n.)",
+        "unsuited (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Single speed cycles, that is bikes with no gears, are really only suited to short casual rides."
+    },
+    {
+      "word": "touring",
+      "ipa": "/ˈtʊərɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "lưu diễn",
+      "word_family": [
+        "tour (n.)",
+        "tour (v.)",
+        "touring (n.)",
+        "tourism (n.)",
+        "tourist (n.)",
+        "touristy (adj.)",
+        "touristic (adj.)"
+      ],
+      "found_in": "both",
+      "context": "There are racing bikes, touring bikes, mountain bikes, or just plain ordinary bikes for riding round town."
+    },
+    {
+      "word": "arm",
+      "ipa": "/ɑːm/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trang bị (kiến thức, thông tin)",
+      "word_family": [
+        "arm (n.)",
+        "armed (adj.)",
+        "unarmed (adj.)",
+        "armoury (n.)",
+        "armory (n.)",
+        "armament (n.)",
+        "disarm (v.)",
+        "disarmament (n.)",
+        "rearm (v.)",
+        "rearmament (n.)"
+      ],
+      "found_in": "passage",
+      "context": "So you'll need to measure the length of your legs and arms to get a frame that is the right size for you."
     }
   ],
   "phrasal_verbs": [
@@ -1425,5 +1712,206 @@
         "Technology & Innovation"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam1/cam1-t2-l2.mp3",
+  "audio_duration": 201.34,
+  "audio_sync": [
+    [
+      0,
+      11,
+      130,
+      1.87,
+      10.41
+    ],
+    [
+      1,
+      17,
+      132,
+      12.82,
+      18.82
+    ],
+    [
+      1,
+      133,
+      272,
+      19.42,
+      26.12
+    ],
+    [
+      1,
+      273,
+      313,
+      26.28,
+      29.06
+    ],
+    [
+      1,
+      314,
+      420,
+      29.74,
+      36.18
+    ],
+    [
+      1,
+      421,
+      479,
+      36.94,
+      42.13
+    ],
+    [
+      1,
+      480,
+      673,
+      43.44,
+      54.46
+    ],
+    [
+      1,
+      674,
+      751,
+      54.71,
+      61.03
+    ],
+    [
+      1,
+      752,
+      799,
+      61.15,
+      63.79
+    ],
+    [
+      1,
+      800,
+      895,
+      65.55,
+      71.55
+    ],
+    [
+      1,
+      896,
+      949,
+      72.21,
+      74.81
+    ],
+    [
+      1,
+      950,
+      1039,
+      76.26,
+      80.72
+    ],
+    [
+      1,
+      1040,
+      1102,
+      80.78,
+      84.98
+    ],
+    [
+      1,
+      1103,
+      1231,
+      86.75,
+      93.69
+    ],
+    [
+      1,
+      1232,
+      1288,
+      94.3,
+      97.16
+    ],
+    [
+      1,
+      1289,
+      1396,
+      97.92,
+      102.58
+    ],
+    [
+      1,
+      1397,
+      1508,
+      104.62,
+      111
+    ],
+    [
+      1,
+      1509,
+      1584,
+      111,
+      115.24
+    ],
+    [
+      1,
+      1585,
+      1777,
+      116.1,
+      126.02
+    ],
+    [
+      1,
+      1778,
+      1849,
+      126.76,
+      130.24
+    ],
+    [
+      1,
+      1850,
+      1903,
+      130.62,
+      132.9
+    ],
+    [
+      1,
+      1904,
+      1950,
+      134.57,
+      136.77
+    ],
+    [
+      1,
+      1951,
+      2069,
+      137.48,
+      143.56
+    ],
+    [
+      1,
+      2070,
+      2233,
+      144.37,
+      153.25
+    ],
+    [
+      1,
+      2234,
+      2339,
+      153.93,
+      159.07
+    ],
+    [
+      1,
+      2340,
+      2386,
+      160.21,
+      162.37
+    ],
+    [
+      2,
+      11,
+      40,
+      166.4,
+      168.24
+    ],
+    [
+      2,
+      41,
+      90,
+      169.27,
+      171.29
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 11-20</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS OR A NUMBER</strong> for each answer.</p></div><div><div><div><div><strong><span><span>There</span><span> </span><span>are</span><span> </span><span>many</span><span> </span><span>kinds</span><span> </span><span>of</span><span> </span><span>bicycles</span><span> </span><span>available</span><span>:</span></span></strong><ul><li><span><span>racing</span></span></li><li><span><span>touring</span></span></li><li><span><span><span><span>11</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q11\"></span></span></li><li><span><span>ordinary</span></span></li></ul></div><div><span><span>They</span><span> </span><span>vary</span><span> </span><span>in</span><span> </span><span>price</span><span> </span><span>and</span><span><span><span>12</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q12\"></span><span>.</span></span></div><div><span><span>Prices</span><span> </span><span>range</span><span> </span><span>from</span><span> $</span><span>50</span><span>.</span><span>00</span><span> </span><span>to</span><span> $</span><span><span><span>13</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q13\"></span><span>.</span></span></div><div><span><span>Single</span><span> </span><span>speed</span><span> </span><span>cycles</span><span> </span><span>are</span><span> </span><span>suitable</span><span> </span><span>for</span><span><span><span>14</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q14\"></span><span>.</span></span></div><div><span><span>Three</span><span> </span><span>speed</span><span> </span><span>cycles</span><span> </span><span>are</span><span> </span><span>suitable</span><span> </span><span>for</span><span><span><span>15</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q15\"></span><span>.</span></span></div><div><span><span>Five</span><span> </span><span>and</span><span> </span><span>ten</span><span> </span><span>speed</span><span> </span><span>cycles</span><span> </span><span>are</span><span> </span><span>suitable</span><span> </span><span>for</span><span> </span><span>longer</span><span> </span><span>distances</span><span>, </span><span>hills</span><span> </span><span>and</span><span><span><span>16</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q16\"></span><span>.</span></span></div><div><span><span>Ten</span><span> </span><span>speed</span><span> </span><span>bikes</span><span> </span><span>are</span><span> </span><span>better</span><span> </span><span>because</span><span> </span><span>they</span><span> </span><span>are</span><span><span><span>17</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q17\"></span><span>price</span><span> </span><span>but</span><span><span><span>18</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q18\"></span><span>.</span></span></div><div><span><span>Buying</span><span> </span><span>a</span><span> </span><span>cycle</span><span> </span><span>is</span><span> </span><span>like</span><span><span><span>19</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q19\"></span><span>.</span></span></div><div><span><span>The</span><span> </span><span>size</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>bicycle</span><span> </span><span>is</span><span> </span><span>determined</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>size</span><span> </span><span>of</span><span> </span><span>the</span><span><span><span>20</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q20\"></span><span>.</span></span></div></div></div></div></div>"
 }

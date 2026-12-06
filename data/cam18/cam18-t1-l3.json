@@ -282,7 +282,7 @@
       "word": "field",
       "ipa": "/fiːld/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -709,7 +709,7 @@
       "word": "influence",
       "ipa": "/ˈɪn.flu.əns/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1131,7 +1131,7 @@
       "word": "reward",
       "ipa": "/rɪˈwɔːd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1250,7 +1250,7 @@
       "word": "focus",
       "ipa": "/ˈfəʊ.kəs/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1269,7 +1269,7 @@
       "word": "client",
       "ipa": "/ˈklaɪ.ənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Work & Career"
@@ -1303,7 +1303,7 @@
       "word": "regret",
       "ipa": "/rɪˈɡret/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1492,7 +1492,7 @@
       "word": "gap",
       "ipa": "/ɡæp/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1546,7 +1546,7 @@
       "word": "consumer",
       "ipa": "/kənˈsjuː.mər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1821,7 +1821,7 @@
       "word": "practice",
       "ipa": "/ˈpræk.tɪs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1849,7 +1849,7 @@
       "word": "dishonest",
       "ipa": "/dɪˈsɒn.ɪst/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Work & Career"
@@ -1957,6 +1957,282 @@
       ],
       "found_in": "question",
       "context": "openly disliking her client"
+    },
+    {
+      "word": "amazing",
+      "ipa": "/əˈmeɪ.zɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "History & Archaeology",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Education & Learning"
+      ],
+      "meaning_vi": "tuyệt vời, đáng kinh ngạc",
+      "word_family": [
+        "amaze (v.)",
+        "amazed (adj.)",
+        "amazement (n.)",
+        "amazingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It must have felt amazing."
+    },
+    {
+      "word": "apart",
+      "ipa": "/əˈpɑːt/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Media & Communication"
+      ],
+      "meaning_vi": "ngoài ra, tách biệt (apart from: ngoại trừ)",
+      "word_family": [
+        "apart (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Imagine you worked in an expensive shop, and you found out the garments sold there were being returned because they fell apart in the wash."
+    },
+    {
+      "word": "beside",
+      "ipa": "/bɪˈsaɪd/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bên cạnh",
+      "word_family": [
+        "besides (prep.)",
+        "besides (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, were the people beside you chatting or something?"
+    },
+    {
+      "word": "cloth",
+      "ipa": "/klɒθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "vải vóc",
+      "word_family": [
+        "clothe (v.)",
+        "clothed (adj.)",
+        "clothes (n.)",
+        "clothing (n.)",
+        "unclothed (adj.)"
+      ],
+      "found_in": "both",
+      "context": "She didn't even apply for the job, and there she was, getting paid to choose all his clothes."
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thảo luận, bàn bạc",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
+      "found_in": "both",
+      "context": "Part 3, you will hear two students called Hugo and Chantal discussing a talk they have just attended at the start of their course in fashion design."
+    },
+    {
+      "word": "discussion",
+      "ipa": "/dɪˈskʌʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "cuộc thảo luận",
+      "word_family": [
+        "discuss (v.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Before you hear the rest of the discussion, you have some time to look at questions 27 to 30."
+    },
+    {
+      "word": "hidden",
+      "ipa": "/ˈhɪdn/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "ẩn giấu, bí mật",
+      "word_family": [
+        "hide (v.)",
+        "hide (n.)",
+        "hiding (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, as she said, she should have hidden her negative feelings about him, but she didn't."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Anyway, to answer your question, I thought it was really interesting."
+    },
+    {
+      "word": "promise",
+      "ipa": "/ˈprɒmɪs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Business & Economy",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "hứa, cam kết",
+      "word_family": [
+        "promise (n.)",
+        "promising (adj.)",
+        "promisingly (adv.)",
+        "unpromising (adj.)",
+        "promised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, I promised myself that I'd go through this course and keep an open mind till the end."
+    },
+    {
+      "word": "recommended",
+      "ipa": "/ˌrek.əˈmen.dɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication"
+      ],
+      "meaning_vi": "được đề xuất, được khuyên dùng",
+      "word_family": [
+        "recommend (v.)",
+        "recommendation (n.)",
+        "recommendable (adj.)",
+        "unrecommended (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yeah, well, she recommended we all do it at some point."
+    },
+    {
+      "word": "speaker",
+      "ipa": "/ˈspiː.kər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "người nói, diễn giả",
+      "word_family": [
+        "speak (v.)",
+        "speakable (adj.)",
+        "unspeakable (adj.)",
+        "unspeakably (adv.)",
+        "speech (n.)",
+        "speechless (adj.)",
+        "speechlessly (adv.)",
+        "speechlessness (n.)",
+        "spoken (adj.)",
+        "unspoken (adj.)",
+        "outspoken (adj.)",
+        "outspokenly (adv.)",
+        "outspokenness (n.)"
+      ],
+      "found_in": "both",
+      "context": "Especially what the speaker said about the job market."
+    },
+    {
+      "word": "considering",
+      "ipa": "/kənˈsɪd.ər.ɪŋ/",
+      "pos": "prep",
+      "cefr": "B2",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "xét đến, tính đến việc",
+      "word_family": [
+        "considering (conj.)",
+        "consider (v.)",
+        "considerable (adj.)",
+        "considerably (adv.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "consideration (n.)",
+        "considered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I'm always considering my own clothes, but now I can see you should be focusing on your client."
+    },
+    {
+      "word": "stocking",
+      "ipa": "/ˈstɒk.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "tất dài, vớ dài",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "An item that no one's stocking, but that consumers are looking for."
     }
   ],
   "phrasal_verbs": [
@@ -2002,7 +2278,7 @@
     },
     {
       "phrase": "go through",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -2023,7 +2299,7 @@
     },
     {
       "phrase": "focus on",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -2186,5 +2462,542 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam18/cam18-t1-l3.mp3",
+  "audio_duration": 400.43,
+  "audio_sync": [
+    [
+      0,
+      11,
+      159,
+      0,
+      10.57
+    ],
+    [
+      0,
+      160,
+      267,
+      11.62,
+      66.38
+    ],
+    [
+      1,
+      6,
+      18,
+      69.85,
+      70.55
+    ],
+    [
+      1,
+      19,
+      55,
+      71.15,
+      72.45
+    ],
+    [
+      2,
+      9,
+      18,
+      72.97,
+      73.57
+    ],
+    [
+      2,
+      19,
+      62,
+      74.41,
+      77.13
+    ],
+    [
+      3,
+      6,
+      59,
+      77.69,
+      80.31
+    ],
+    [
+      4,
+      9,
+      24,
+      80.89,
+      81.61
+    ],
+    [
+      4,
+      25,
+      147,
+      82.27,
+      90.43
+    ],
+    [
+      5,
+      6,
+      56,
+      91.09,
+      93.67
+    ],
+    [
+      6,
+      9,
+      20,
+      94.19,
+      94.71
+    ],
+    [
+      6,
+      21,
+      90,
+      95.99,
+      100.31
+    ],
+    [
+      6,
+      91,
+      145,
+      100.93,
+      103.51
+    ],
+    [
+      7,
+      6,
+      13,
+      103.93,
+      104.37
+    ],
+    [
+      7,
+      14,
+      123,
+      105.21,
+      111.03
+    ],
+    [
+      8,
+      9,
+      22,
+      111.27,
+      111.93
+    ],
+    [
+      8,
+      23,
+      68,
+      112.87,
+      115.91
+    ],
+    [
+      9,
+      6,
+      100,
+      116.41,
+      121.99
+    ],
+    [
+      9,
+      101,
+      138,
+      122.17,
+      124.37
+    ],
+    [
+      10,
+      9,
+      57,
+      124.89,
+      128.17
+    ],
+    [
+      11,
+      6,
+      62,
+      128.17,
+      132.47
+    ],
+    [
+      12,
+      9,
+      17,
+      132.47,
+      133.25
+    ],
+    [
+      12,
+      18,
+      80,
+      133.99,
+      138.02
+    ],
+    [
+      12,
+      80,
+      122,
+      138.81,
+      140.51
+    ],
+    [
+      13,
+      6,
+      77,
+      141.05,
+      144.21
+    ],
+    [
+      14,
+      9,
+      35,
+      144.79,
+      146.23
+    ],
+    [
+      14,
+      36,
+      66,
+      146.89,
+      148.41
+    ],
+    [
+      15,
+      6,
+      49,
+      148.97,
+      151.55
+    ],
+    [
+      15,
+      50,
+      75,
+      151.97,
+      152.99
+    ],
+    [
+      16,
+      9,
+      17,
+      153.37,
+      153.61
+    ],
+    [
+      16,
+      18,
+      99,
+      155.2,
+      159.26
+    ],
+    [
+      17,
+      6,
+      99,
+      159.8,
+      165.62
+    ],
+    [
+      17,
+      100,
+      169,
+      166.18,
+      169.16
+    ],
+    [
+      18,
+      9,
+      17,
+      169.46,
+      169.94
+    ],
+    [
+      18,
+      18,
+      136,
+      170.96,
+      178.84
+    ],
+    [
+      19,
+      6,
+      102,
+      179.74,
+      184.16
+    ],
+    [
+      20,
+      9,
+      100,
+      184.64,
+      189.64
+    ],
+    [
+      21,
+      6,
+      111,
+      190.1,
+      195.6
+    ],
+    [
+      22,
+      9,
+      63,
+      196.22,
+      199.56
+    ],
+    [
+      23,
+      6,
+      37,
+      200.1,
+      201.34
+    ],
+    [
+      23,
+      38,
+      123,
+      201.76,
+      206.12
+    ],
+    [
+      24,
+      9,
+      13,
+      206.12,
+      207.1
+    ],
+    [
+      25,
+      6,
+      40,
+      207.1,
+      209.3
+    ],
+    [
+      26,
+      9,
+      53,
+      209.56,
+      212.62
+    ],
+    [
+      27,
+      6,
+      13,
+      213.06,
+      213.26
+    ],
+    [
+      27,
+      14,
+      75,
+      214.14,
+      217.84
+    ],
+    [
+      28,
+      9,
+      52,
+      217.84,
+      220.48
+    ],
+    [
+      29,
+      6,
+      35,
+      221.36,
+      223.64
+    ],
+    [
+      30,
+      11,
+      104,
+      227.38,
+      233.18
+    ],
+    [
+      30,
+      105,
+      146,
+      253.49,
+      257.03
+    ],
+    [
+      31,
+      9,
+      74,
+      260.29,
+      263.87
+    ],
+    [
+      32,
+      6,
+      91,
+      264.43,
+      269.23
+    ],
+    [
+      32,
+      92,
+      185,
+      269.91,
+      274.55
+    ],
+    [
+      33,
+      9,
+      35,
+      274.95,
+      276.51
+    ],
+    [
+      33,
+      36,
+      123,
+      277.52,
+      283.06
+    ],
+    [
+      34,
+      6,
+      10,
+      283.06,
+      283.7
+    ],
+    [
+      34,
+      11,
+      102,
+      283.7,
+      288.84
+    ],
+    [
+      35,
+      9,
+      83,
+      289.9,
+      295.18
+    ],
+    [
+      35,
+      84,
+      179,
+      295.76,
+      301.56
+    ],
+    [
+      36,
+      6,
+      45,
+      302.44,
+      304.24
+    ],
+    [
+      37,
+      9,
+      99,
+      305.12,
+      310.54
+    ],
+    [
+      38,
+      6,
+      84,
+      311.22,
+      315.08
+    ],
+    [
+      38,
+      85,
+      120,
+      316.2,
+      317.5
+    ],
+    [
+      39,
+      9,
+      64,
+      318.16,
+      321.8
+    ],
+    [
+      39,
+      65,
+      134,
+      322.44,
+      326.82
+    ],
+    [
+      39,
+      135,
+      180,
+      327.42,
+      330.28
+    ],
+    [
+      40,
+      6,
+      63,
+      330.88,
+      333.52
+    ],
+    [
+      40,
+      64,
+      141,
+      334.42,
+      337.98
+    ],
+    [
+      40,
+      142,
+      209,
+      338.46,
+      341.92
+    ],
+    [
+      41,
+      9,
+      46,
+      342.24,
+      344.32
+    ],
+    [
+      41,
+      47,
+      108,
+      345.26,
+      348.5
+    ],
+    [
+      42,
+      6,
+      11,
+      348.5,
+      349.18
+    ],
+    [
+      42,
+      12,
+      151,
+      349.98,
+      357.18
+    ],
+    [
+      43,
+      9,
+      65,
+      357.82,
+      360.72
+    ],
+    [
+      44,
+      11,
+      37,
+      363.71,
+      365.89
+    ],
+    [
+      44,
+      38,
+      94,
+      366.45,
+      370.47
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21-26</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Talk</span><span> </span><span>on</span><span> </span><span>jobs</span><span> </span><span>in</span><span> </span><span>fashion</span><span> </span><span>design</span></span></div><div><div><div><span><span>21</span></span><span><span>What</span><span> </span><span>problem</span><span> </span><span>did</span><span> </span><span>Chantal</span><span> </span><span>have</span><span> </span><span>at</span><span> </span><span>the</span><span> </span><span>start</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>talk</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>Her</span><span> </span><span>view</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>speaker</span><span> </span><span>was</span><span> </span><span>blocked</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>She</span><span> </span><span>was</span><span> </span><span>unable</span><span> </span><span>to</span><span> </span><span>find</span><span> </span><span>an</span><span> </span><span>empty</span><span> </span><span>seat</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>The</span><span> </span><span>students</span><span> </span><span>next</span><span> </span><span>to</span><span> </span><span>her</span><span> </span><span>were</span><span> </span><span>talking</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>22</span></span><span><span>What</span><span> </span><span>were</span><span> </span><span>Hugo</span><span> </span><span>and</span><span> </span><span>Chantal</span><span> </span><span>surprised</span><span> </span><span>to</span><span> </span><span>hear</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>job</span><span> </span><span>market</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>It</span><span> </span><span>has</span><span> </span><span>become</span><span> </span><span>more</span><span> </span><span>competitive</span><span> </span><span>than</span><span> </span><span>it</span><span> </span><span>used</span><span> </span><span>to</span><span> </span><span>be</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>There</span><span> </span><span>is</span><span> </span><span>more</span><span> </span><span>variety</span><span> </span><span>in</span><span> </span><span>it</span><span> </span><span>than</span><span> </span><span>they</span><span> </span><span>had</span><span> </span><span>realised</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>Some</span><span> </span><span>areas</span><span> </span><span>of</span><span> </span><span>it</span><span> </span><span>are</span><span> </span><span>more</span><span> </span><span>exciting</span><span> </span><span>than</span><span> </span><span>others</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>23</span></span><span><span>Hugo</span><span> </span><span>and</span><span> </span><span>Chantal</span><span> </span><span>agree</span><span> </span><span>that</span><span> </span><span>the</span><span> </span><span>speaker</span><span>'</span><span>s</span><span> </span><span>message</span><span> </span><span>was</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>unfair</span><span> </span><span>to</span><span> </span><span>them</span><span> </span><span>at</span><span> </span><span>times</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>hard</span><span> </span><span>for</span><span> </span><span>them</span><span> </span><span>to</span><span> </span><span>follow</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>critical</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>industry</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>24</span></span><span><span>What</span><span> </span><span>do</span><span> </span><span>Hugo</span><span> </span><span>and</span><span> </span><span>Chantal</span><span> </span><span>criticise</span><span> </span><span>about</span><span> </span><span>their</span><span> </span><span>school</span><span> </span><span>careers</span><span> </span><span>advice</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>when</span><span> </span><span>they</span><span> </span><span>received</span><span> </span><span>the</span><span> </span><span>advice</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>how</span><span> </span><span>much</span><span> </span><span>advice</span><span> </span><span>was</span><span> </span><span>given</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>who</span><span> </span><span>gave</span><span> </span><span>the</span><span> </span><span>advice</span></span></span></span></div></div></div></div><div><div><span><span>25</span></span><span><span>When</span><span> </span><span>discussing</span><span> </span><span>their</span><span> </span><span>future</span><span>, </span><span>Hugo</span><span> </span><span>and</span><span> </span><span>Chantal</span><span> </span><span>disagree</span><span> </span><span>on</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>which</span><span> </span><span>is</span><span> </span><span>the</span><span> </span><span>best</span><span> </span><span>career</span><span> </span><span>in</span><span> </span><span>fashion</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>when</span><span> </span><span>to</span><span> </span><span>choose</span><span> </span><span>a</span><span> </span><span>career</span><span> </span><span>in</span><span> </span><span>fashion</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>why</span><span> </span><span>they</span><span> </span><span>would</span><span> </span><span>like</span><span> </span><span>a</span><span> </span><span>career</span><span> </span><span>in</span><span> </span><span>fashion</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>26</span></span><span><span>How</span><span> </span><span>does</span><span> </span><span>Hugo</span><span> </span><span>feel</span><span> </span><span>about</span><span> </span><span>being</span><span> </span><span>an</span><span> </span><span>unpaid</span><span> </span><span>assistant</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>He</span><span> </span><span>is</span><span> </span><span>realistic</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>practice</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>He</span><span> </span><span>feels</span><span> </span><span>the</span><span> </span><span>practice</span><span> </span><span>is</span><span> </span><span>dishonest</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>He</span><span> </span><span>thinks</span><span> </span><span>others</span><span> </span><span>want</span><span> </span><span>to</span><span> </span><span>change</span><span> </span><span>the</span><span> </span><span>practice</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 27 and 28</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>27-28</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>mistakes</span><span> </span><span>did</span><span> </span><span>the</span><span> </span><span>speaker</span><span> </span><span>admit</span><span> </span><span>she</span><span> </span><span>made</span><span> </span><span>in</span><span> </span><span>her</span><span> </span><span>first</span><span> </span><span>job</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>being</span><span> </span><span>dishonest</span><span> </span><span>to</span><span> </span><span>her</span><span> </span><span>employer</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>paying</span><span> </span><span>too</span><span> </span><span>much</span><span> </span><span>attention</span><span> </span><span>to</span><span> </span><span>how</span><span> </span><span>she</span><span> </span><span>looked</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>expecting</span><span> </span><span>to</span><span> </span><span>become</span><span> </span><span>well</span><span> </span><span>known</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>trying</span><span> </span><span>to</span><span> </span><span>earn</span><span> </span><span>a</span><span> </span><span>lot</span><span> </span><span>of</span><span> </span><span>money</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>openly</span><span> </span><span>disliking</span><span> </span><span>her</span><span> </span><span>client</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 29 and 30</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>29-30</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>pieces</span><span> </span><span>of</span><span> </span><span>retail</span><span> </span><span>information</span><span> </span><span>do</span><span> </span><span>Hugo</span><span> </span><span>and</span><span> </span><span>Chantal</span><span> </span><span>agree</span><span> </span><span>would</span><span> </span><span>be</span><span> </span><span>useful</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>the</span><span> </span><span>reasons</span><span> </span><span>people</span><span> </span><span>return</span><span> </span><span>fashion</span><span> </span><span>items</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>how</span><span> </span><span>much</span><span> </span><span>time</span><span> </span><span>people</span><span> </span><span>have</span><span> </span><span>to</span><span> </span><span>shop</span><span> </span><span>for</span><span> </span><span>clothes</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>fashion</span><span> </span><span>designs</span><span> </span><span>people</span><span> </span><span>want</span><span> </span><span>but</span><span> </span><span>can</span><span>'</span><span>t</span><span> </span><span>find</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>the</span><span> </span><span>best</span><span> </span><span>time</span><span> </span><span>of</span><span> </span><span>year</span><span> </span><span>for</span><span> </span><span>fashion</span><span> </span><span>buying</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>the</span><span> </span><span>most</span><span> </span><span>popular</span><span> </span><span>fashion</span><span> </span><span>sizes</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

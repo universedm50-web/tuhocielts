@@ -126,7 +126,7 @@
       "word": "brief",
       "ipa": "/briːf/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -266,7 +266,7 @@
       "word": "mark",
       "ipa": "/mɑːk/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology"
       ],
@@ -310,7 +310,7 @@
       "word": "ballroom",
       "ipa": "/ˈbɔːlruːm/",
       "pos": "noun",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "Culture, Art & Language"
@@ -743,7 +743,7 @@
       "word": "literary",
       "ipa": "/ˈlɪtərəri/",
       "pos": "adjective",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -785,7 +785,7 @@
       "word": "unusually",
       "ipa": "/ʌnˈjuːʒuəli/",
       "pos": "adverb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology",
         "Society & Demographics"
@@ -835,7 +835,7 @@
       "word": "servant",
       "ipa": "/ˈsɜːvənt/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology",
         "Work & Career"
@@ -930,7 +930,7 @@
       "word": "feature",
       "ipa": "/ˈfiːtʃə(r)/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1265,7 +1265,7 @@
       "word": "plough",
       "ipa": "/plaʊ/",
       "pos": "verb",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Agriculture & Food"
       ],
@@ -1878,6 +1878,315 @@
       ],
       "found_in": "question",
       "context": "seeing rare breeds of animals"
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "both",
+      "context": "Well, we have several activities specially for children, like dressing up in the sorts of clothes that children wore in the past."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The estate consists of the house, gardens, park land and farm, and it dates back to the 14th century."
+    },
+    {
+      "word": "climb",
+      "ipa": "/klaɪm/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tăng lên, leo thang",
+      "word_family": [
+        "climb (n.)",
+        "climber (n.)",
+        "climbing (n.)",
+        "climbable (adj.)",
+        "unclimbable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Outside the shed, which is the only brick building, you can climb into a horse-drawn carriage for a lovely relaxing tour of the park and farm."
+    },
+    {
+      "word": "cloth",
+      "ipa": "/klɒθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "vải vóc",
+      "word_family": [
+        "clothe (v.)",
+        "clothed (adj.)",
+        "clothes (n.)",
+        "clothing (n.)",
+        "unclothed (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Well, we have several activities specially for children, like dressing up in the sorts of clothes that children wore in the past."
+    },
+    {
+      "word": "gift",
+      "ipa": "/ɡɪft/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "món quà, quà tặng",
+      "word_family": [
+        "gift (v.)",
+        "gifted (adj.)",
+        "giftedness (n.)",
+        "ungifted (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The horses no longer live in the stables, which instead is the place to go to buy gifts, books, our own jams and pickles."
+    },
+    {
+      "word": "guest",
+      "ipa": "/ɡest/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khách mời",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Unusually for his time, he didn't care whether his guests were rich or poor, as long as they had talent."
+    },
+    {
+      "word": "guide",
+      "ipa": "/ɡaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Media & Communication",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hướng dẫn, dẫn đường",
+      "word_family": [
+        "guide (n.)",
+        "guidance (n.)",
+        "guided (adj.)",
+        "unguided (adj.)",
+        "misguide (v.)",
+        "misguided (adj.)",
+        "misguidedly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Part 2, you will hear a guide at a tourist attraction called Oniton Hall talking to a group of visitors."
+    },
+    {
+      "word": "lake",
+      "ipa": "/leɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hồ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "And finally, the parkland, which was laid out in the 18th century, with a lake and trees that are now well established."
+    },
+    {
+      "word": "lovely",
+      "ipa": "/ˈlʌv.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dễ thương, tốt bụng, đáng mến",
+      "word_family": [
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Outside the shed, which is the only brick building, you can climb into a horse-drawn carriage for a lovely relaxing tour of the park and farm."
+    },
+    {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "con cừu",
+      "word_family": [
+        "sheepish (adj.)",
+        "sheepishly (adv.)",
+        "sheepishness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And clothes and blankets made of wool from our sheep."
+    },
+    {
+      "word": "tourist",
+      "ipa": "/ˈtʊərɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "khách du lịch",
+      "word_family": [
+        "tour (n.)",
+        "tour (v.)",
+        "touring (adj.)",
+        "touring (n.)",
+        "tourism (n.)",
+        "touristy (adj.)",
+        "touristic (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Part 2, you will hear a guide at a tourist attraction called Oniton Hall talking to a group of visitors."
+    },
+    {
+      "word": "visitor",
+      "ipa": "/ˈvɪzɪtə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du khách, khách tham quan",
+      "word_family": [
+        "visit (v.)",
+        "visit (n.)",
+        "visiting (adj.)",
+        "visitation (n.)",
+        "revisit (v.)",
+        "unvisited (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Part 2, you will hear a guide at a tourist attraction called Oniton Hall talking to a group of visitors."
+    },
+    {
+      "word": "bed",
+      "ipa": "/bed/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đáy (hồ, sông, biển)",
+      "word_family": [
+        "bed (v.)",
+        "bedded (adj.)",
+        "bedding (n.)",
+        "embed (v.)",
+        "embedded (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The farm looks much as it's always done, although the current owner has done a great deal of work to the flower beds."
+    },
+    {
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "khum tay lại thành hình cái cốc",
+      "word_family": [
+        "cup (n.)",
+        "cupful (n.)",
+        "cupped (adj.)",
+        "cupping (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's now the place to go for lunch, or afternoon tea, or just a cup of coffee, and a slice of homemade cake."
+    },
+    {
+      "word": "jam",
+      "ipa": "/dʒæm/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chơi nhạc ngẫu hứng cùng nhau",
+      "word_family": [
+        "jam (n.)",
+        "jammed (adj.)",
+        "jamming (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The horses no longer live in the stables, which instead is the place to go to buy gifts, books, our own jams and pickles."
     }
   ],
   "phrasal_verbs": [
@@ -2128,5 +2437,346 @@
         "Agriculture & Food"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam17/cam17-t2-l2.mp3",
+  "audio_duration": 444.54,
+  "audio_sync": [
+    [
+      0,
+      11,
+      115,
+      0,
+      8.02
+    ],
+    [
+      0,
+      116,
+      172,
+      8.95,
+      12.69
+    ],
+    [
+      0,
+      173,
+      224,
+      43.2,
+      47.28
+    ],
+    [
+      1,
+      6,
+      87,
+      51.03,
+      57.09
+    ],
+    [
+      1,
+      88,
+      130,
+      57.91,
+      60.41
+    ],
+    [
+      1,
+      131,
+      233,
+      61.45,
+      67.41
+    ],
+    [
+      1,
+      234,
+      335,
+      69.01,
+      77.57
+    ],
+    [
+      1,
+      336,
+      393,
+      78.72,
+      82.88
+    ],
+    [
+      1,
+      394,
+      445,
+      82.88,
+      86.54
+    ],
+    [
+      1,
+      446,
+      517,
+      87.5,
+      92.94
+    ],
+    [
+      1,
+      518,
+      579,
+      92.94,
+      98.64
+    ],
+    [
+      1,
+      580,
+      697,
+      99.96,
+      108.14
+    ],
+    [
+      1,
+      698,
+      787,
+      109.48,
+      116.42
+    ],
+    [
+      1,
+      788,
+      843,
+      117.86,
+      121.7
+    ],
+    [
+      1,
+      844,
+      970,
+      121.7,
+      132.76
+    ],
+    [
+      1,
+      971,
+      1102,
+      134.23,
+      144.31
+    ],
+    [
+      1,
+      1103,
+      1207,
+      145.86,
+      154.18
+    ],
+    [
+      1,
+      1208,
+      1337,
+      155.9,
+      167.62
+    ],
+    [
+      1,
+      1338,
+      1515,
+      169.02,
+      182.88
+    ],
+    [
+      1,
+      1516,
+      1608,
+      184.29,
+      191.17
+    ],
+    [
+      1,
+      1609,
+      1671,
+      192.21,
+      197.01
+    ],
+    [
+      1,
+      1672,
+      1698,
+      197.01,
+      198.61
+    ],
+    [
+      1,
+      1699,
+      1756,
+      200.5,
+      203.58
+    ],
+    [
+      1,
+      1757,
+      1886,
+      204.22,
+      214
+    ],
+    [
+      1,
+      1887,
+      1978,
+      214,
+      221.24
+    ],
+    [
+      1,
+      1979,
+      2062,
+      221.24,
+      229.34
+    ],
+    [
+      2,
+      11,
+      98,
+      233.38,
+      239.18
+    ],
+    [
+      2,
+      99,
+      140,
+      269.6,
+      273.26
+    ],
+    [
+      3,
+      6,
+      95,
+      276.72,
+      283.32
+    ],
+    [
+      3,
+      96,
+      145,
+      284.29,
+      287.55
+    ],
+    [
+      3,
+      146,
+      200,
+      287.55,
+      292.87
+    ],
+    [
+      3,
+      201,
+      279,
+      295.23,
+      301.29
+    ],
+    [
+      3,
+      280,
+      388,
+      302.31,
+      310.49
+    ],
+    [
+      3,
+      389,
+      507,
+      311.74,
+      321.18
+    ],
+    [
+      3,
+      508,
+      594,
+      322,
+      329.2
+    ],
+    [
+      3,
+      595,
+      706,
+      330.8,
+      338.42
+    ],
+    [
+      3,
+      707,
+      748,
+      339.3,
+      341.86
+    ],
+    [
+      3,
+      749,
+      781,
+      341.86,
+      344.52
+    ],
+    [
+      3,
+      782,
+      903,
+      345.78,
+      356.02
+    ],
+    [
+      3,
+      904,
+      957,
+      356.02,
+      359.86
+    ],
+    [
+      3,
+      958,
+      1100,
+      361.23,
+      372.01
+    ],
+    [
+      3,
+      1101,
+      1143,
+      372.65,
+      376.35
+    ],
+    [
+      3,
+      1144,
+      1263,
+      378.08,
+      387.24
+    ],
+    [
+      3,
+      1264,
+      1348,
+      388.1,
+      393.52
+    ],
+    [
+      3,
+      1349,
+      1418,
+      394.47,
+      398.69
+    ],
+    [
+      3,
+      1419,
+      1476,
+      399.97,
+      404.57
+    ],
+    [
+      4,
+      11,
+      37,
+      404.57,
+      410.18
+    ],
+    [
+      4,
+      38,
+      97,
+      410.18,
+      414.64
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-14</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Oniton</span><span> </span><span>Hall</span></span></div><div><div><div><span><span>11</span></span><span><span>Many</span><span> </span><span>past</span><span> </span><span>owners</span><span> </span><span>made</span><span> </span><span>changes</span><span> </span><span>to</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>gardens</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>house</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>the</span><span> </span><span>farm</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>Sir</span><span> </span><span>Edward</span><span> </span><span>Downes</span><span> </span><span>built</span><span> </span><span>Oniton</span><span> </span><span>Hall</span><span> </span><span>because</span><span> </span><span>he</span><span> </span><span>wanted</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>a</span><span> </span><span>place</span><span> </span><span>for</span><span> </span><span>discussing</span><span> </span><span>politics</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>a</span><span> </span><span>place</span><span> </span><span>to</span><span> </span><span>display</span><span> </span><span>his</span><span> </span><span>wealth</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>a</span><span> </span><span>place</span><span> </span><span>for</span><span> </span><span>artists</span><span> </span><span>and</span><span> </span><span>writers</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>Visitors</span><span> </span><span>can</span><span> </span><span>learn</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>work</span><span> </span><span>of</span><span> </span><span>servants</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>past</span><span> </span><span>from</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>audio</span><span> </span><span>guides</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>photographs</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>people</span><span> </span><span>in</span><span> </span><span>costume</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>14</span></span><span><span>What</span><span> </span><span>is</span><span> </span><span>new</span><span> </span><span>for</span><span> </span><span>children</span><span> </span><span>at</span><span> </span><span>Oniton</span><span> </span><span>Hall</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>clothes</span><span> </span><span>for</span><span> </span><span>dressing</span><span> </span><span>up</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>mini</span><span> </span><span>tractors</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>the</span><span> </span><span>adventure</span><span> </span><span>playground</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 15-20</strong></div><div><div><p>Which activity is offered at each of the following locations on the farm?</p><p>Choose the correct letter, <strong>A-H</strong>, next to Questions 15-20.</p></div><div><div><div><span><span>Activities</span></span></div><ul><li><span>A.</span><span><span>shopping</span></span></li><li><span>B.</span><span><span>watching</span><span> </span><span>cows</span><span> </span><span>being</span><span> </span><span>milked</span></span></li><li><span>C.</span><span><span>seeing</span><span> </span><span>old</span><span> </span><span>farming</span><span> </span><span>equipment</span></span></li><li><span>D.</span><span><span>eating</span><span> </span><span>and</span><span> </span><span>drinking</span></span></li><li><span>E.</span><span><span>starting</span><span> </span><span>a</span><span> </span><span>trip</span></span></li><li><span>F.</span><span><span>seeing</span><span> </span><span>rare</span><span> </span><span>breeds</span><span> </span><span>of</span><span> </span><span>animals</span></span></li><li><span>G.</span><span><span>helping</span><span> </span><span>to</span><span> </span><span>look</span><span> </span><span>after</span><span> </span><span>animals</span></span></li><li><span>H.</span><span><span>using</span><span> </span><span>farming</span><span> </span><span>tools</span></span></li></ul></div><div><div><span><span>Locations</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>farm</span></span></div><div><span><span>15</span></span><span><span>dairy</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>large</span><span> </span><span>barn</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>small</span><span> </span><span>barn</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>stables</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>shed</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>parkland</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

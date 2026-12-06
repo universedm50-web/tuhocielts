@@ -484,7 +484,7 @@
       "word": "presumably",
       "ipa": "/prɪˈzjuːməbli/",
       "pos": "adverb",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Media & Communication"
       ],
@@ -1094,7 +1094,7 @@
       "word": "industrial",
       "ipa": "/ɪnˈdʌstriəl/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Urbanization & Architecture"
@@ -1270,6 +1270,160 @@
       ],
       "found_in": "question",
       "context": "Cost for a five-week block: £50"
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "both",
+      "context": "What sorts of activities do they do?"
+    },
+    {
+      "word": "engineer",
+      "ipa": "/ˌen.dʒɪˈnɪər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Work & Career",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "kỹ sư",
+      "word_family": [
+        "engineer (v.)",
+        "engine (n.)",
+        "engineering (n.)",
+        "engineered (adj.)",
+        "re-engineer (v.)"
+      ],
+      "found_in": "both",
+      "context": "Perfect.So is it the same price as the tiny engineers?"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I have two daughters who are interested.The younger one's Lydia.She's 4.Do you take children as young as that?"
+    },
+    {
+      "word": "prize",
+      "ipa": "/praɪz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Education & Learning"
+      ],
+      "meaning_vi": "giải thưởng, phần thưởng",
+      "word_family": [
+        "prize (v.)",
+        "prize (adj.)",
+        "prized (adj.)",
+        "prizewinner (n.)",
+        "prizewinning (adj.)",
+        "prize-winning (adj.)",
+        "prize-giving (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, with the Junior Engineers, it's to use recycled materials like card and wood.To build a bridge, and the longest one gets a prize."
+    },
+    {
+      "word": "bridge",
+      "ipa": "/brɪdʒ/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thu hẹp, lấp đầy (khoảng trống)",
+      "word_family": [
+        "bridge (n.)",
+        "bridgeable (adj.)",
+        "unbridgeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, with the Junior Engineers, it's to use recycled materials like card and wood.To build a bridge, and the longest one gets a prize."
+    },
+    {
+      "word": "arm",
+      "ipa": "/ɑːm/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "trang bị (kiến thức, thông tin)",
+      "word_family": [
+        "arm (n.)",
+        "armed (adj.)",
+        "unarmed (adj.)",
+        "armoury (n.)",
+        "armory (n.)",
+        "armament (n.)",
+        "disarm (v.)",
+        "disarmament (n.)",
+        "rearm (v.)",
+        "rearmament (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Exactly.And then they also build a robot in the shape of a human, and they decorate it and program it so that it can move its arms and legs."
     }
   ],
   "phrasal_verbs": [
@@ -1307,7 +1461,7 @@
     },
     {
       "phrase": "work out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Technology & Innovation"
@@ -1470,5 +1624,563 @@
         "Transport & Infrastructure"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam16/cam16-t1-l1.mp3",
+  "audio_duration": 370.29,
+  "audio_sync": [
+    [
+      0,
+      10,
+      17,
+      0.02,
+      1.06
+    ],
+    [
+      0,
+      17,
+      101,
+      2.45,
+      7.65
+    ],
+    [
+      0,
+      101,
+      155,
+      8.98,
+      12.82
+    ],
+    [
+      0,
+      155,
+      204,
+      28.04,
+      32.14
+    ],
+    [
+      1,
+      6,
+      46,
+      35.4,
+      37.78
+    ],
+    [
+      2,
+      7,
+      17,
+      38.24,
+      38.82
+    ],
+    [
+      2,
+      17,
+      86,
+      39.74,
+      43.52
+    ],
+    [
+      3,
+      6,
+      11,
+      44.14,
+      44.44
+    ],
+    [
+      4,
+      7,
+      47,
+      44.44,
+      47.12
+    ],
+    [
+      4,
+      47,
+      71,
+      48.06,
+      49.2
+    ],
+    [
+      4,
+      71,
+      79,
+      49.6,
+      50.28
+    ],
+    [
+      4,
+      79,
+      117,
+      50.84,
+      52.68
+    ],
+    [
+      5,
+      6,
+      63,
+      53.14,
+      58.48
+    ],
+    [
+      6,
+      7,
+      43,
+      58.96,
+      60.96
+    ],
+    [
+      7,
+      6,
+      16,
+      61.44,
+      62.06
+    ],
+    [
+      7,
+      16,
+      177,
+      62.7,
+      73.32
+    ],
+    [
+      7,
+      177,
+      235,
+      73.32,
+      77.56
+    ],
+    [
+      8,
+      7,
+      13,
+      78.26,
+      78.36
+    ],
+    [
+      8,
+      13,
+      45,
+      79.14,
+      81.14
+    ],
+    [
+      8,
+      45,
+      89,
+      82.37,
+      84.71
+    ],
+    [
+      9,
+      6,
+      74,
+      85.19,
+      89.41
+    ],
+    [
+      9,
+      74,
+      111,
+      90.17,
+      92.59
+    ],
+    [
+      10,
+      7,
+      13,
+      92.83,
+      93.15
+    ],
+    [
+      11,
+      6,
+      62,
+      93.75,
+      97.25
+    ],
+    [
+      11,
+      62,
+      151,
+      97.25,
+      103.67
+    ],
+    [
+      11,
+      151,
+      233,
+      103.67,
+      109.41
+    ],
+    [
+      11,
+      233,
+      257,
+      110.03,
+      111.89
+    ],
+    [
+      12,
+      7,
+      41,
+      112.25,
+      115.31
+    ],
+    [
+      13,
+      10,
+      104,
+      119.51,
+      125.35
+    ],
+    [
+      13,
+      104,
+      144,
+      156.18,
+      159
+    ],
+    [
+      14,
+      7,
+      74,
+      159,
+      167.78
+    ],
+    [
+      14,
+      74,
+      118,
+      168.38,
+      171.34
+    ],
+    [
+      15,
+      6,
+      10,
+      171.82,
+      171.92
+    ],
+    [
+      15,
+      10,
+      43,
+      172.56,
+      174.6
+    ],
+    [
+      15,
+      43,
+      75,
+      175.34,
+      177.72
+    ],
+    [
+      16,
+      7,
+      51,
+      178.34,
+      180.72
+    ],
+    [
+      17,
+      6,
+      24,
+      181.22,
+      182.32
+    ],
+    [
+      17,
+      24,
+      48,
+      182.66,
+      184.24
+    ],
+    [
+      17,
+      48,
+      204,
+      184.8,
+      196.94
+    ],
+    [
+      17,
+      204,
+      269,
+      197.66,
+      201.48
+    ],
+    [
+      18,
+      7,
+      37,
+      201.9,
+      203.5
+    ],
+    [
+      19,
+      6,
+      14,
+      203.92,
+      204.34
+    ],
+    [
+      19,
+      14,
+      45,
+      204.94,
+      206.58
+    ],
+    [
+      19,
+      45,
+      118,
+      207.32,
+      211.58
+    ],
+    [
+      20,
+      7,
+      13,
+      211.88,
+      212.12
+    ],
+    [
+      20,
+      13,
+      47,
+      213,
+      215.42
+    ],
+    [
+      21,
+      6,
+      88,
+      215.42,
+      222.16
+    ],
+    [
+      21,
+      88,
+      140,
+      222.16,
+      226.52
+    ],
+    [
+      22,
+      7,
+      58,
+      226.72,
+      229.72
+    ],
+    [
+      23,
+      6,
+      47,
+      230.42,
+      232.46
+    ],
+    [
+      23,
+      47,
+      148,
+      232.9,
+      240.94
+    ],
+    [
+      23,
+      148,
+      187,
+      241.46,
+      243.68
+    ],
+    [
+      24,
+      7,
+      106,
+      243.68,
+      249.22
+    ],
+    [
+      25,
+      6,
+      14,
+      249.66,
+      250.06
+    ],
+    [
+      25,
+      14,
+      146,
+      251.06,
+      260
+    ],
+    [
+      26,
+      7,
+      15,
+      260.4,
+      260.74
+    ],
+    [
+      26,
+      15,
+      61,
+      261.74,
+      264.6
+    ],
+    [
+      27,
+      6,
+      48,
+      265.4,
+      269.02
+    ],
+    [
+      28,
+      7,
+      43,
+      269.34,
+      271.46
+    ],
+    [
+      29,
+      6,
+      142,
+      271.46,
+      280.98
+    ],
+    [
+      29,
+      142,
+      192,
+      281.78,
+      285.14
+    ],
+    [
+      30,
+      7,
+      41,
+      285.6,
+      288.42
+    ],
+    [
+      30,
+      41,
+      69,
+      289.36,
+      290.42
+    ],
+    [
+      30,
+      69,
+      106,
+      291.04,
+      292.94
+    ],
+    [
+      31,
+      6,
+      30,
+      292.94,
+      295.32
+    ],
+    [
+      31,
+      30,
+      80,
+      295.84,
+      298.7
+    ],
+    [
+      31,
+      80,
+      122,
+      299.1,
+      301.24
+    ],
+    [
+      32,
+      7,
+      13,
+      301.9,
+      302.3
+    ],
+    [
+      33,
+      6,
+      16,
+      303.22,
+      303.64
+    ],
+    [
+      33,
+      16,
+      33,
+      304.36,
+      313.54
+    ],
+    [
+      34,
+      7,
+      40,
+      313.54,
+      315.94
+    ],
+    [
+      35,
+      6,
+      31,
+      316.08,
+      318.02
+    ],
+    [
+      36,
+      7,
+      50,
+      318.48,
+      320.86
+    ],
+    [
+      37,
+      6,
+      42,
+      320.86,
+      323.36
+    ],
+    [
+      37,
+      42,
+      90,
+      324.14,
+      327.14
+    ],
+    [
+      38,
+      7,
+      10,
+      327.14,
+      328.46
+    ],
+    [
+      39,
+      6,
+      35,
+      328.46,
+      330.34
+    ],
+    [
+      40,
+      10,
+      36,
+      334.11,
+      335.93
+    ],
+    [
+      40,
+      36,
+      95,
+      336.64,
+      340.3
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Children</span><span>'</span><span>s</span><span> </span><span>Engineering</span><span> </span><span>Workshops</span></span></div><div><div><strong><span><span>Tiny</span><span> </span><span>Engineers</span><span> (</span><span>ages</span><span> </span><span>4-5</span><span>)</span></span></strong><ul><li><div><span><span>Activities</span></span></div><ul><li><span><span>Create</span><span> </span><span>a</span><span> </span><span>cover</span><span> </span><span>for</span><span> </span><span>an</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>so</span><span> </span><span>they</span><span> </span><span>can</span><span> </span><span>drop</span><span> </span><span>it</span><span> </span><span>from</span><span> </span><span>a</span><span> </span><span>height</span><span> </span><span>without</span><span> </span><span>breaking</span><span> </span><span>it</span><span>.</span></span></li><li><span><span>Take</span><span> </span><span>part</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>competition</span><span> </span><span>to</span><span> </span><span>build</span><span> </span><span>the</span><span> </span><span>tallest</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>.</span></span></li><li><span><span>Make</span><span> </span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span><span>powered</span><span> </span><span>by</span><span> </span><span>a</span><span> </span><span>balloon</span><span>.</span></span></li></ul></li></ul></div><div><strong><span><span>Junior</span><span> </span><span>Engineers</span><span> (</span><span>ages</span><span> </span><span>6-8</span><span>)</span></span></strong><ul><li><div><span><span>Activities</span></span></div><ul><li><span><span>Build</span><span> </span><span>model</span><span> </span><span>cars</span><span>, </span><span>trucks</span><span> </span><span>and</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>and</span><span> </span><span>learn</span><span> </span><span>how</span><span> </span><span>to</span><span> </span><span>program</span><span> </span><span>them</span><span> </span><span>so</span><span> </span><span>they</span><span> </span><span>can</span><span> </span><span>move</span><span>.</span></span></li><li><span><span>Take</span><span> </span><span>part</span><span> </span><span>in</span><span> </span><span>a</span><span> </span><span>competition</span><span> </span><span>to</span><span> </span><span>build</span><span> </span><span>the</span><span> </span><span>longest</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>using</span><span> </span><span>card</span><span> </span><span>and</span><span> </span><span>wood</span><span>.</span></span></li><li><span><span>Create</span><span> </span><span>a</span><span> </span><span>short</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>with</span><span> </span><span>special</span><span> </span><span>software</span><span>.</span></span></li><li><span><span>Build</span><span>,</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>and</span><span> </span><span>program</span><span> </span><span>a</span><span> </span><span>humanoid</span><span> </span><span>robot</span><span>.</span></span></li></ul></li><li><span><span>Cost</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>five-week</span><span> </span><span>block</span><span>: £</span><span>50</span></span></li><li><span><span>Held</span><span> </span><span>on</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>from</span><span> </span><span>10</span><span> </span><span>am</span><span> </span><span>to</span><span> </span><span>11</span><span> </span><span>am</span></span></li></ul></div><div><strong><span><span>Location</span></span></strong><ul><li><span><span>Building</span><span> </span><span>10A</span><span>,</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>Industrial</span><span> </span><span>Estate</span><span>, </span><span>Grasford</span></span></li><li><span><span>Plenty</span><span> </span><span>of</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>is</span><span> </span><span>available</span><span>.</span></span></li></ul></div></div></div></div></div>"
 }

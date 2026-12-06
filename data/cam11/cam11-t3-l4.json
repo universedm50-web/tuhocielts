@@ -179,7 +179,7 @@
       "word": "researcher",
       "ipa": "/rɪˈsɜː.tʃər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Science & Space",
@@ -282,7 +282,7 @@
       "word": "sociology",
       "ipa": "/ˌsəʊ.siˈɒl.ə.dʒi/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics",
         "Education & Learning"
@@ -346,7 +346,7 @@
       "word": "insight",
       "ipa": "/ˈɪn.saɪt/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Science & Space"
@@ -690,7 +690,7 @@
       "word": "content",
       "ipa": "/ˈkɒn.tent/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Business & Economy"
@@ -842,7 +842,7 @@
       "word": "feature",
       "ipa": "/ˈfiː.tʃər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Business & Economy"
@@ -994,7 +994,7 @@
       "word": "standard",
       "ipa": "/ˈstæn.dəd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Business & Economy"
@@ -1405,7 +1405,7 @@
       "word": "emotion",
       "ipa": "/ɪˈməʊ.ʃən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Health & Medicine"
@@ -1580,7 +1580,7 @@
       "word": "inform",
       "ipa": "/ɪnˈfɔːm/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Science & Space"
@@ -1627,7 +1627,7 @@
       "word": "criterion",
       "ipa": "/kraɪˈtɪə.ri.ən/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Business & Economy"
@@ -1658,7 +1658,7 @@
       "word": "select",
       "ipa": "/sɪˈlekt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Science & Space"
@@ -1991,7 +1991,7 @@
       "word": "likelihood",
       "ipa": "/ˈlaɪ.kli.hʊd/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Business & Economy"
@@ -2010,7 +2010,7 @@
       "word": "impose",
       "ipa": "/ɪmˈpəʊz/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Society & Demographics",
         "Law, Crime & Governance"
@@ -2067,7 +2067,7 @@
       "word": "analysis",
       "ipa": "/əˈnæl.ə.sɪs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Business & Economy"
@@ -2106,7 +2106,7 @@
       "word": "determine",
       "ipa": "/dɪˈtɜː.mɪn/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Business & Economy"
@@ -2326,7 +2326,7 @@
       "word": "investigate",
       "ipa": "/ɪnˈves.tɪ.ɡeɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Business & Economy"
@@ -2400,7 +2400,7 @@
       "word": "guide",
       "ipa": "/ɡaɪd/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Education & Learning"
@@ -2439,6 +2439,421 @@
       ],
       "found_in": "question",
       "context": "Researchers look for a meaningful pattern in the data."
+    },
+    {
+      "word": "amount",
+      "ipa": "/əˈmaʊnt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "số lượng, khoản (tiền)",
+      "word_family": [
+        "amount (v.)"
+      ],
+      "found_in": "passage",
+      "context": "It was found that a large amount of their work involved communicating with colleagues in order to solve problems, but that they didn't have a standard way of exchanging information from spreadsheets and so on."
+    },
+    {
+      "word": "collect",
+      "ipa": "/kəˈlekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Environment & Nature",
+        "Business & Economy",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "thu thập",
+      "word_family": [
+        "collectable (adj.)",
+        "collectable (n.)",
+        "collected (adj.)",
+        "collectible (adj.)",
+        "collectible (n.)",
+        "collection (n.)",
+        "collective (adj.)",
+        "collective (n.)",
+        "collectively (adv.)",
+        "collectivism (n.)",
+        "collectivist (adj.)",
+        "collectivist (n.)",
+        "collector (n.)",
+        "uncollected (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Most researchers estimate that 70 to 80% of their time is spent not on the collecting of data, but on its analysis, looking at photos, listening to recordings and transcribing them, and so on."
+    },
+    {
+      "word": "concerned",
+      "ipa": "/kənˈsɜːnd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Health & Medicine",
+        "Environment & Nature",
+        "Work & Career",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "quan tâm, lo ngại",
+      "word_family": [
+        "concern (n./v.)",
+        "concernedly (adv.)",
+        "unconcerned (adj.)",
+        "concerning (adj.)",
+        "concerning (prep.)"
+      ],
+      "found_in": "passage",
+      "context": "As far as choosing the participants themselves is concerned, that's not really all that different from ordinary research."
+    },
+    {
+      "word": "contents",
+      "ipa": "/ˈkɒn.tents/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "đồ đạc bên trong, tài sản trong nhà",
+      "word_family": [
+        "content (n.)",
+        "contain (v.)",
+        "container (n.)",
+        "containment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They saw that the cooks had to check and recheck the contents."
+    },
+    {
+      "word": "flour",
+      "ipa": "/flaʊər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "bột mì",
+      "word_family": [
+        "flour (v.)",
+        "floury (adj.)",
+        "floured (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They watched how cooks used measuring cups to measure out things like sugar and flour."
+    },
+    {
+      "word": "general",
+      "ipa": "/ˈdʒenrəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Work & Career",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chung, phổ quát",
+      "word_family": [
+        "general (n.)",
+        "generalise (v.)",
+        "generalize (v.)",
+        "generalisation (n.)",
+        "generalization (n.)",
+        "generalised (adj.)",
+        "generalized (adj.)",
+        "generally (adv.)",
+        "generality (n.)",
+        "generalship (n.)",
+        "generalist (n.)",
+        "generalist (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Let's look at some of the general principles behind ethnographic research in business."
+    },
+    {
+      "word": "project",
+      "ipa": "/ˈprɒdʒ.ekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dự án",
+      "word_family": [
+        "project (v.)",
+        "projected (adj.)",
+        "projection (n.)",
+        "projector (n.)",
+        "projectile (n.)",
+        "projectile (adj.)",
+        "projectionist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "One team of researchers did a project for a company manufacturing kitchen equipment."
+    },
+    {
+      "word": "result",
+      "ipa": "/rɪˈzʌlt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Science & Space",
+        "Technology & Innovation",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "kết quả (học tập, thi cử)",
+      "word_family": [
+        "result (v.)",
+        "resultant (adj.)",
+        "resultant (n.)",
+        "resulting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This can result in some compelling insights."
+    },
+    {
+      "word": "system",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hệ thống",
+      "word_family": [
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
+      ],
+      "found_in": "both",
+      "context": "In one company, IT systems administrators were observed for several weeks."
+    },
+    {
+      "word": "unlike",
+      "ipa": "/ʌnˈlaɪk/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "không giống như, khác với",
+      "word_family": [
+        "unlike (adj.)",
+        "like (prep.)",
+        "like (adj.)",
+        "like (conj.)",
+        "likely (adj.)",
+        "likely (adv.)",
+        "likelihood (n.)",
+        "unlikely (adj.)",
+        "unlikelihood (n.)",
+        "likeness (n.)",
+        "alike (adj.)",
+        "alike (adv.)",
+        "likewise (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "However, unlike in traditional research, in this case, it's the participant rather than the researchers who decides what direction the interview will follow."
+    },
+    {
+      "word": "cell",
+      "ipa": "/sel/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space",
+        "Health & Medicine",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "ô nhỏ (lỗ lục giác trong tổ ong), tế bào",
+      "word_family": [
+        "cellular (adj.)",
+        "unicellular (adj.)",
+        "multicellular (adj.)",
+        "extracellular (adj.)",
+        "intracellular (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Another team of ethnographic researchers looked at how cell phones were used in Uganda in Africa."
+    },
+    {
+      "word": "finding",
+      "ipa": "/ˈfaɪn.dɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "phát hiện, kết quả nghiên cứu",
+      "word_family": [
+        "find (v.)",
+        "find (n.)",
+        "finder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, businesses are finding that ethnography can offer them deeper insight into the possible needs of customers, either present or future, as well as providing valuable information about their attitudes towards existing products."
+    },
+    {
+      "word": "manufacturing",
+      "ipa": "/ˌmænjuˈfæktʃərɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Technology & Innovation",
+        "Work & Career"
+      ],
+      "meaning_vi": "sản xuất công nghiệp, chế tạo",
+      "word_family": [
+        "manufacture (v.)",
+        "manufacture (n.)",
+        "manufacturable (adj.)",
+        "manufactured (adj.)",
+        "manufacturer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "One team of researchers did a project for a company manufacturing kitchen equipment."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This means that there's less likelihood of the researcher imposing his or her own ideas on the participant."
+    },
+    {
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "khum tay lại thành hình cái cốc",
+      "word_family": [
+        "cup (n.)",
+        "cupful (n.)",
+        "cupped (adj.)",
+        "cupping (n.)"
+      ],
+      "found_in": "both",
+      "context": "They watched how cooks used measuring cups to measure out things like sugar and flour."
+    },
+    {
+      "word": "imposing",
+      "ipa": "/ɪmˈpəʊzɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Science & Space",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hùng vĩ, bề thế, gây ấn tượng mạnh",
+      "word_family": [
+        "impose (v.)",
+        "imposingly (adv.)",
+        "imposition (n.)"
+      ],
+      "found_in": "passage",
+      "context": "This means that there's less likelihood of the researcher imposing his or her own ideas on the participant."
+    },
+    {
+      "word": "tracking",
+      "ipa": "/ˈtræk.ɪŋ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "sự phân luồng học sinh theo trình độ",
+      "word_family": [
+        "track (n.)",
+        "track (v.)",
+        "tracker (n.)",
+        "trackage (n.)",
+        "trackable (adj.)",
+        "tracked (adj.)",
+        "untracked (adj.)",
+        "trackless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Respondents used their smartphones to record information during airline trips, in a study aiming at tracking the emotions of passengers during a flight."
     }
   ],
   "phrasal_verbs": [
@@ -2487,7 +2902,7 @@
     },
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Work & Career"
@@ -2498,7 +2913,7 @@
     },
     {
       "phrase": "come up with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Technology & Innovation",
         "Business & Economy"
@@ -2509,7 +2924,7 @@
     },
     {
       "phrase": "lead to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Business & Economy"
@@ -2531,7 +2946,7 @@
     },
     {
       "phrase": "fall into",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Science & Space"
@@ -2597,7 +3012,7 @@
     },
     {
       "phrase": "end up",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Science & Space"
@@ -2641,7 +3056,7 @@
     },
     {
       "phrase": "start off",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Education & Learning"
@@ -2763,5 +3178,402 @@
         "Science & Space"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam11/cam11-t3-l4.mp3",
+  "audio_duration": 491.25,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      0.43,
+      1.73
+    ],
+    [
+      0,
+      22,
+      145,
+      3.7,
+      12.72
+    ],
+    [
+      0,
+      146,
+      202,
+      14.74,
+      19.94
+    ],
+    [
+      0,
+      203,
+      255,
+      85.64,
+      91
+    ],
+    [
+      1,
+      9,
+      86,
+      91,
+      100.2
+    ],
+    [
+      1,
+      87,
+      161,
+      101.02,
+      105.8
+    ],
+    [
+      1,
+      162,
+      273,
+      106.56,
+      113.8
+    ],
+    [
+      1,
+      274,
+      312,
+      114.8,
+      116.94
+    ],
+    [
+      1,
+      313,
+      325,
+      116.94,
+      118.14
+    ],
+    [
+      1,
+      326,
+      556,
+      118.92,
+      133.46
+    ],
+    [
+      1,
+      557,
+      659,
+      134.34,
+      141.18
+    ],
+    [
+      1,
+      660,
+      735,
+      142.8,
+      147.64
+    ],
+    [
+      1,
+      736,
+      820,
+      148.82,
+      153.6
+    ],
+    [
+      1,
+      821,
+      907,
+      154.46,
+      160.12
+    ],
+    [
+      1,
+      908,
+      970,
+      161.06,
+      164.8
+    ],
+    [
+      1,
+      971,
+      1068,
+      164.8,
+      170.6
+    ],
+    [
+      1,
+      1069,
+      1132,
+      171.12,
+      175.28
+    ],
+    [
+      1,
+      1133,
+      1157,
+      175.28,
+      177.62
+    ],
+    [
+      1,
+      1158,
+      1255,
+      178.89,
+      185.05
+    ],
+    [
+      1,
+      1256,
+      1420,
+      186.16,
+      196.11
+    ],
+    [
+      1,
+      1421,
+      1491,
+      196.47,
+      200.41
+    ],
+    [
+      1,
+      1492,
+      1570,
+      201.23,
+      206.47
+    ],
+    [
+      1,
+      1571,
+      1641,
+      208.23,
+      212.35
+    ],
+    [
+      1,
+      1642,
+      1716,
+      213.19,
+      218.05
+    ],
+    [
+      1,
+      1717,
+      1926,
+      218.81,
+      231.23
+    ],
+    [
+      1,
+      1927,
+      2006,
+      231.85,
+      236.75
+    ],
+    [
+      1,
+      2007,
+      2095,
+      237.82,
+      243.5
+    ],
+    [
+      1,
+      2096,
+      2223,
+      244.38,
+      252
+    ],
+    [
+      1,
+      2224,
+      2360,
+      252.93,
+      261.07
+    ],
+    [
+      1,
+      2361,
+      2456,
+      262.74,
+      268.18
+    ],
+    [
+      1,
+      2457,
+      2505,
+      268.86,
+      272.36
+    ],
+    [
+      1,
+      2506,
+      2658,
+      273.34,
+      282.58
+    ],
+    [
+      1,
+      2659,
+      2726,
+      288.02,
+      291.84
+    ],
+    [
+      1,
+      2727,
+      2813,
+      292.7,
+      297.32
+    ],
+    [
+      1,
+      2814,
+      2876,
+      298.54,
+      302.18
+    ],
+    [
+      1,
+      2877,
+      2974,
+      302.88,
+      309.42
+    ],
+    [
+      1,
+      2975,
+      3046,
+      310.22,
+      314.66
+    ],
+    [
+      1,
+      3047,
+      3168,
+      315.81,
+      322.09
+    ],
+    [
+      1,
+      3169,
+      3352,
+      322.75,
+      332.89
+    ],
+    [
+      1,
+      3353,
+      3513,
+      333.27,
+      343.98
+    ],
+    [
+      1,
+      3514,
+      3660,
+      345.34,
+      353.68
+    ],
+    [
+      1,
+      3661,
+      3726,
+      354.76,
+      358.82
+    ],
+    [
+      1,
+      3727,
+      3786,
+      359.16,
+      362.3
+    ],
+    [
+      1,
+      3787,
+      3910,
+      363.61,
+      369.79
+    ],
+    [
+      1,
+      3911,
+      4011,
+      370.57,
+      376.71
+    ],
+    [
+      1,
+      4012,
+      4086,
+      377.5,
+      380.88
+    ],
+    [
+      1,
+      4087,
+      4244,
+      381.78,
+      393.2
+    ],
+    [
+      1,
+      4245,
+      4352,
+      394.45,
+      401.31
+    ],
+    [
+      1,
+      4353,
+      4473,
+      402.93,
+      409.71
+    ],
+    [
+      1,
+      4474,
+      4666,
+      410.8,
+      423.46
+    ],
+    [
+      1,
+      4667,
+      4829,
+      424.44,
+      434
+    ],
+    [
+      1,
+      4830,
+      4938,
+      434.42,
+      442.5
+    ],
+    [
+      1,
+      4939,
+      4983,
+      443.17,
+      446.03
+    ],
+    [
+      1,
+      4984,
+      5039,
+      446.03,
+      451.03
+    ],
+    [
+      2,
+      11,
+      40,
+      454.92,
+      456.98
+    ],
+    [
+      2,
+      41,
+      90,
+      458,
+      461.26
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>ETHNOGRAPHY</span><span> </span><span>IN</span><span> </span><span>BUSINESS</span></span></div><div><div><span><span>Ethnography</span><span>: </span><span>research</span><span> </span><span>which</span><span> </span><span>explores</span><span> </span><span>human</span><span> </span><span>cultures</span></span></div><div><strong><span><span>It</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>used</span><span> </span><span>in</span><span> </span><span>business</span><span>:</span></span></strong><ul><li><span><span>to</span><span> </span><span>investigate</span><span> </span><span>customer</span><span> </span><span>needs</span><span> </span><span>and</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span></span></li><li><span><span>to</span><span> </span><span>help</span><span> </span><span>companies</span><span> </span><span>develop</span><span> </span><span>new</span><span> </span><span>designs</span></span></li></ul></div><div><h3><span><span>Examples</span><span> </span><span>of</span><span> </span><span>ethnographic</span><span> </span><span>research</span><span> </span><span>in</span><span> </span><span>business</span></span></h3></div><div><strong><span><span>Kitchen</span><span> </span><span>equipment</span></span></strong><ul><li><span><span>Researchers</span><span> </span><span>found</span><span> </span><span>that</span><span> </span><span>cooks</span><span> </span><span>could</span><span> </span><span>not</span><span> </span><span>easily</span><span> </span><span>see</span><span> </span><span>the</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span><span>in</span><span> </span><span>measuring</span><span> </span><span>cups</span><span>.</span></span></li></ul></div><div><strong><span><span>Cell</span><span> </span><span>phones</span></span></strong><ul><li><span><span>In</span><span> </span><span>Uganda</span><span>, </span><span>customers</span><span> </span><span>paid</span><span> </span><span>to</span><span> </span><span>use</span><span> </span><span>the</span><span> </span><span>cell</span><span> </span><span>phones</span><span> </span><span>of</span><span> </span><span>entrepreneurs</span><span>.</span></span></li><li><span><span>These</span><span> </span><span>customers</span><span> </span><span>wanted</span><span> </span><span>to</span><span> </span><span>check</span><span> </span><span>the</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span><span>used</span><span>.</span></span></li></ul></div><div><strong><span><span>Computer</span><span> </span><span>companies</span></span></strong><ul><li><span><span>There</span><span> </span><span>was</span><span> </span><span>a</span><span> </span><span>need</span><span> </span><span>to</span><span> </span><span>develop</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span><span>to</span><span> </span><span>improve</span><span> </span><span>communication</span><span> </span><span>between</span><span> </span><span>system</span><span> </span><span>administrators</span><span> </span><span>and</span><span> </span><span>colleagues</span><span>.</span></span></li></ul></div><div><strong><span><span>Hospitals</span></span></strong><ul><li><span><span>Nurses</span><span> </span><span>needed</span><span> </span><span>to</span><span> </span><span>access</span><span> </span><span>information</span><span> </span><span>about</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>in</span><span> </span><span>different</span><span> </span><span>parts</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>hospital</span><span>.</span></span></li></ul></div><div><strong><span><span>Airlines</span></span></strong><ul><li><span><span>Respondents</span><span> </span><span>recorded</span><span> </span><span>information</span><span> </span><span>about</span><span> </span><span>their</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span><span>while</span><span> </span><span>travelling</span><span>.</span></span></li></ul></div><div><h3><span><span>Principles</span><span> </span><span>of</span><span> </span><span>ethnographic</span><span> </span><span>research</span><span> </span><span>in</span><span> </span><span>business</span></span></h3></div><div><ul><li><span><span>The</span><span> </span><span>researcher</span><span> </span><span>does</span><span> </span><span>not</span><span> </span><span>start</span><span> </span><span>off</span><span> </span><span>with</span><span> </span><span>a</span><span> </span><span>hypothesis</span><span>.</span></span></li><li><span><span>Participants</span><span> </span><span>may</span><span> </span><span>be</span><span> </span><span>selected</span><span> </span><span>by</span><span> </span><span>criteria</span><span> </span><span>such</span><span> </span><span>as</span><span> </span><span>age</span><span>,</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>or</span><span> </span><span>product</span><span> </span><span>used</span><span>.</span></span></li><li><span><span>The</span><span> </span><span>participants</span><span> </span><span>must</span><span> </span><span>feel</span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>about</span><span> </span><span>taking</span><span> </span><span>part</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>research</span><span>.</span></span></li><li><span><span>There</span><span> </span><span>is</span><span> </span><span>usually</span><span> </span><span>direct</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span><span>of</span><span> </span><span>the</span><span> </span><span>participants</span><span>.</span></span></li><li><span><span>The</span><span> </span><span>interview</span><span> </span><span>is</span><span> </span><span>guided</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>participant</span><span>.</span></span></li><li><span><span>A</span><span> </span><span>lot</span><span> </span><span>of</span><span> </span><span>time</span><span> </span><span>is</span><span> </span><span>needed</span><span> </span><span>for</span><span> </span><span>the</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>of</span><span> </span><span>the</span><span> </span><span>data</span><span>.</span></span></li><li><span><span>Researchers</span><span> </span><span>look</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>meaningful</span><span> </span><span>pattern</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>data</span><span>.</span></span></li></ul></div></div></div></div></div>"
 }

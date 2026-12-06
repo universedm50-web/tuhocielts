@@ -136,7 +136,7 @@
       "word": "insurance",
       "ipa": "/ɪnˈʃʊə.rəns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -286,7 +286,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -329,7 +329,7 @@
       "word": "daytime",
       "ipa": "/ˈdeɪ.taɪm/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -342,7 +342,7 @@
       "word": "occupation",
       "ipa": "/ˌɒk.jəˈpeɪ.ʃən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -579,7 +579,7 @@
       "word": "brief",
       "ipa": "/briːf/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -806,7 +806,7 @@
       "word": "recommended",
       "ipa": "/ˌrek.əˈmen.dɪd/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -824,7 +824,7 @@
       "word": "arrangement",
       "ipa": "/əˈreɪndʒ.mənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1145,6 +1145,82 @@
       ],
       "found_in": "passage",
       "context": "MAN:Oh, well, that seems OK.Ha, it's quite a bit lower than I've been paying up to now."
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Right.Mr Jones, I'm getting a couple of quotes coming up on the computer now, and best bet looks like being with a company called Red Flag."
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 1, you will hear a telephone conversation between a customer and a representative of an insurance company.First, you have some time to look at questions 1 to 5.You will see that there is an example that…"
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "giải quyết, đề cập đến (một vấn đề)",
+      "word_family": [
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
+      ],
+      "found_in": "both",
+      "context": "And your address?"
     }
   ],
   "phrasal_verbs": [
@@ -1161,7 +1237,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1181,7 +1257,7 @@
     },
     {
       "phrase": "come up",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Business & Economy"
@@ -1292,5 +1368,612 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam7/cam7-t2-l1.mp3",
+  "audio_duration": 373.59,
+  "audio_sync": [
+    [
+      0,
+      10,
+      124,
+      0.43,
+      9.12
+    ],
+    [
+      0,
+      124,
+      178,
+      10.27,
+      14.03
+    ],
+    [
+      0,
+      178,
+      243,
+      39.34,
+      42.58
+    ],
+    [
+      0,
+      243,
+      321,
+      43.46,
+      48.88
+    ],
+    [
+      1,
+      6,
+      40,
+      48.88,
+      48.980000000000004
+    ],
+    [
+      2,
+      4,
+      14,
+      48.88,
+      60.12
+    ],
+    [
+      2,
+      14,
+      57,
+      60.9,
+      63.32
+    ],
+    [
+      3,
+      6,
+      21,
+      63.76,
+      64.3
+    ],
+    [
+      3,
+      21,
+      53,
+      65.08,
+      67.42
+    ],
+    [
+      3,
+      54,
+      71,
+      67.42,
+      68.18
+    ],
+    [
+      4,
+      4,
+      18,
+      69.18,
+      69.58
+    ],
+    [
+      5,
+      10,
+      95,
+      73.51,
+      80.29
+    ],
+    [
+      5,
+      95,
+      114,
+      81.76,
+      82.6
+    ],
+    [
+      5,
+      114,
+      215,
+      83.65,
+      89.31
+    ],
+    [
+      5,
+      215,
+      261,
+      89.31,
+      94.51
+    ],
+    [
+      6,
+      6,
+      40,
+      94.51,
+      105.35
+    ],
+    [
+      7,
+      4,
+      58,
+      105.35,
+      108.73
+    ],
+    [
+      8,
+      6,
+      21,
+      109.21,
+      109.85
+    ],
+    [
+      8,
+      21,
+      53,
+      110.53,
+      112.95
+    ],
+    [
+      8,
+      54,
+      71,
+      112.95,
+      113.69
+    ],
+    [
+      9,
+      4,
+      18,
+      114.45,
+      115.05
+    ],
+    [
+      10,
+      6,
+      23,
+      115.81,
+      116.91
+    ],
+    [
+      11,
+      4,
+      22,
+      117.55,
+      119.27
+    ],
+    [
+      12,
+      6,
+      19,
+      120.35,
+      122.35
+    ],
+    [
+      12,
+      19,
+      40,
+      123.4,
+      124.5
+    ],
+    [
+      13,
+      4,
+      8,
+      125,
+      125.2
+    ],
+    [
+      14,
+      6,
+      43,
+      126.09,
+      128.09
+    ],
+    [
+      15,
+      4,
+      34,
+      128.59,
+      133.49
+    ],
+    [
+      16,
+      6,
+      46,
+      133.49,
+      136.49
+    ],
+    [
+      17,
+      4,
+      12,
+      137.07,
+      137.37
+    ],
+    [
+      18,
+      6,
+      9,
+      138.09,
+      138.67
+    ],
+    [
+      18,
+      9,
+      42,
+      139.96,
+      142.76
+    ],
+    [
+      18,
+      42,
+      66,
+      143.58,
+      144.84
+    ],
+    [
+      19,
+      4,
+      18,
+      145.54,
+      147.26
+    ],
+    [
+      20,
+      6,
+      16,
+      147.26,
+      148
+    ],
+    [
+      20,
+      16,
+      39,
+      148.97,
+      150.57
+    ],
+    [
+      21,
+      4,
+      24,
+      151.03,
+      152.49
+    ],
+    [
+      22,
+      6,
+      44,
+      153.74,
+      156.04
+    ],
+    [
+      23,
+      4,
+      15,
+      156.04,
+      161.42
+    ],
+    [
+      24,
+      6,
+      48,
+      161.42,
+      165.26
+    ],
+    [
+      25,
+      4,
+      9,
+      165.88,
+      166.5
+    ],
+    [
+      26,
+      6,
+      13,
+      167.88,
+      168.2
+    ],
+    [
+      26,
+      13,
+      53,
+      170.66,
+      173.22
+    ],
+    [
+      27,
+      4,
+      8,
+      173.66,
+      173.96
+    ],
+    [
+      28,
+      6,
+      12,
+      174.66,
+      175.22
+    ],
+    [
+      28,
+      12,
+      52,
+      176.06,
+      178.1
+    ],
+    [
+      29,
+      4,
+      30,
+      178.64,
+      181.54
+    ],
+    [
+      30,
+      6,
+      16,
+      181.54,
+      182.62
+    ],
+    [
+      30,
+      16,
+      78,
+      183.74,
+      188.14
+    ],
+    [
+      31,
+      4,
+      23,
+      188.84,
+      191.76
+    ],
+    [
+      32,
+      6,
+      31,
+      192.92,
+      194.04
+    ],
+    [
+      33,
+      4,
+      25,
+      194.52,
+      196.9
+    ],
+    [
+      34,
+      6,
+      28,
+      196.9,
+      198.52
+    ],
+    [
+      34,
+      28,
+      69,
+      199.2,
+      200.66
+    ],
+    [
+      35,
+      10,
+      104,
+      205.31,
+      211.37
+    ],
+    [
+      35,
+      104,
+      144,
+      236.56,
+      240.36
+    ],
+    [
+      36,
+      6,
+      48,
+      240.36,
+      246.67
+    ],
+    [
+      37,
+      4,
+      17,
+      247.45,
+      247.91
+    ],
+    [
+      38,
+      6,
+      19,
+      248.94,
+      249.88
+    ],
+    [
+      39,
+      4,
+      18,
+      250.42,
+      251.54
+    ],
+    [
+      40,
+      6,
+      41,
+      253.1,
+      254.86
+    ],
+    [
+      41,
+      4,
+      12,
+      254.86,
+      260.72
+    ],
+    [
+      42,
+      6,
+      20,
+      260.72,
+      262.72
+    ],
+    [
+      42,
+      20,
+      55,
+      263.92,
+      266.22
+    ],
+    [
+      43,
+      4,
+      27,
+      266.64,
+      267.84
+    ],
+    [
+      44,
+      6,
+      59,
+      268.71,
+      272.85
+    ],
+    [
+      45,
+      4,
+      35,
+      273.61,
+      276.54
+    ],
+    [
+      46,
+      6,
+      17,
+      277.92,
+      278.84
+    ],
+    [
+      46,
+      17,
+      56,
+      280.83,
+      282.77
+    ],
+    [
+      47,
+      4,
+      19,
+      283.45,
+      284.59
+    ],
+    [
+      48,
+      6,
+      21,
+      285.99,
+      289.39
+    ],
+    [
+      48,
+      21,
+      35,
+      289.39,
+      290.27
+    ],
+    [
+      49,
+      4,
+      18,
+      290.61,
+      291.99
+    ],
+    [
+      50,
+      6,
+      62,
+      293.29,
+      296.61
+    ],
+    [
+      51,
+      4,
+      42,
+      297.17,
+      299.31
+    ],
+    [
+      52,
+      6,
+      12,
+      299.31,
+      300.17
+    ],
+    [
+      52,
+      12,
+      145,
+      302.83,
+      313.87
+    ],
+    [
+      53,
+      4,
+      9,
+      314.41,
+      314.65
+    ],
+    [
+      54,
+      6,
+      42,
+      315.46,
+      320.4
+    ],
+    [
+      55,
+      4,
+      28,
+      320.4,
+      323.62
+    ],
+    [
+      55,
+      28,
+      87,
+      323.62,
+      326.74
+    ],
+    [
+      56,
+      6,
+      56,
+      327.42,
+      330.66
+    ],
+    [
+      57,
+      4,
+      18,
+      330.66,
+      331.96
+    ],
+    [
+      58,
+      6,
+      32,
+      332.87,
+      333.97
+    ],
+    [
+      59,
+      10,
+      39,
+      337.92,
+      339.64
+    ],
+    [
+      59,
+      39,
+      88,
+      340.38,
+      343.52
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>CAR</span><span> </span><span>INSURANCE</span></span></div><div><div><span><em> (Example) </em><span><span>Name</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Patrick Jones\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Address</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>, </span><span>Greendale</span></span></div><div><span><span>Contact</span><span> </span><span>number</span><span>: </span><span>730453</span></span></div><div><span><span>Occupation</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Size</span><span> </span><span>of</span><span> </span><span>car</span><span> </span><span>engine</span><span>: </span><span>1200cc</span></span></div><div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>car</span><span>:</span></span></div><ul><li><span><span>Manufacturer</span><span>: </span><span>Hewton</span></span></li><li><span><span>Model</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Year</span><span>: </span><span>1997</span></span></li></ul></div><div><span><span>Previous</span><span> </span><span>insurance</span><span> </span><span>company</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Any</span><span> </span><span>insurance</span><span> </span><span>claims</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>last</span><span> </span><span>five</span><span> </span><span>years</span><span>? </span><span>YES</span><span> ✓ </span><span>NO</span></span></div><div><span><span>If</span><span> </span><span>yes</span><span>, </span><span>give</span><span> </span><span>brief</span><span> </span><span>details</span><span>: </span><span>Car</span><span> </span><span>was</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>in</span><span> </span><span>1999</span></span></div><div><span><span>Name</span><span>(</span><span>s</span><span>) </span><span>of</span><span> </span><span>other</span><span> </span><span>driver</span><span>(</span><span>s</span><span>): </span><span>Simon</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>Relationship</span><span> </span><span>to</span><span> </span><span>main</span><span> </span><span>driver</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></div><div><div><span><span>Uses</span><span> </span><span>of</span><span> </span><span>car</span><span>:</span></span></div><ul><li><span><span>social</span></span></li><li><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li></ul></div><div><span><span>Start</span><span> </span><span>date</span><span>: </span><span>31</span><span> </span><span>January</span></span></div><div><div><span><span>Recommended</span><span> </span><span>Insurance</span><span> </span><span>arrangement</span></span></div><ul><li><span><span>Name</span><span> </span><span>of</span><span> </span><span>company</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>Annual</span><span> </span><span>cost</span><span>: $</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></div></div></div></div></div>"
 }

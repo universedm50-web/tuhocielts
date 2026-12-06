@@ -174,7 +174,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -796,7 +796,7 @@
       "word": "statistic",
       "ipa": "/stəˈtɪs.tɪk/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Society & Demographics"
@@ -969,6 +969,130 @@
       ],
       "found_in": "question",
       "context": "Approximate prices?"
+    },
+    {
+      "word": "pot",
+      "ipa": "/pɒt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "chậu (trồng cây)",
+      "word_family": [
+        "pot (v.)",
+        "potted (adj.)",
+        "potter (n.)",
+        "pottery (n.)",
+        "potting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, not really.Everyone always brings flowers, and they don't last.I think it's much better to take a pot plant, so she can take it home with her."
+    },
+    {
+      "word": "powder",
+      "ipa": "/ˈpaʊdər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "bột",
+      "word_family": [
+        "powder (v.)",
+        "powdered (adj.)",
+        "powdery (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, you're right.What do you think of something like baby shampoo or talcum powder?"
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "giải quyết, đề cập đến (một vấn đề)",
+      "word_family": [
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Just refresh my memory, uh, what's the address again?"
+    },
+    {
+      "word": "meter",
+      "ipa": "/ˈmiːtə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "máy đo, đồng hồ đo",
+      "word_family": [
+        "meter (v.)",
+        "metered (adj.)",
+        "metric (adj.)",
+        "metrical (adj.)",
+        "metrically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Hmm, tall parents.He'll grow up to be over 2 meters I'd say."
+    },
+    {
+      "word": "masses",
+      "ipa": "/ˈmæsɪz/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "quần chúng, đại chúng",
+      "word_family": [
+        "mass (n.)",
+        "mass (adj.)",
+        "mass (v.)",
+        "massive (adj.)",
+        "massively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "With masses of black hair, curly black hair.You know, we should go and visit them in hospital.What about tomorrow afternoon at around 1 pm?"
+    },
+    {
+      "word": "quarter",
+      "ipa": "/ˈkwɔːtə(r)/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khoảng cách gần (trong cụm at close quarters)",
+      "word_family": [
+        "quarter (v.)",
+        "quarterly (adj.)",
+        "quarterly (adv.)",
+        "quarterly (n.)",
+        "quarters (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You know he's quite a big baby.He weighed four and a quarter kilos when he was born."
     }
   ],
   "phrasal_verbs": [
@@ -984,7 +1108,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1129,5 +1253,633 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam3/cam3-t4-l1.mp3",
+  "audio_duration": 349.46,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      1.58,
+      2.74
+    ],
+    [
+      0,
+      20,
+      138,
+      4.46,
+      10.08
+    ],
+    [
+      0,
+      138,
+      192,
+      11.86,
+      15.42
+    ],
+    [
+      0,
+      192,
+      258,
+      35.64,
+      38.82
+    ],
+    [
+      0,
+      258,
+      336,
+      39.53,
+      43.85
+    ],
+    [
+      1,
+      6,
+      41,
+      47.49,
+      49.93
+    ],
+    [
+      1,
+      41,
+      64,
+      50.51,
+      51.67
+    ],
+    [
+      2,
+      5,
+      33,
+      52.33,
+      53.61
+    ],
+    [
+      3,
+      6,
+      37,
+      53.61,
+      56.13
+    ],
+    [
+      4,
+      5,
+      8,
+      56.13,
+      57.63
+    ],
+    [
+      4,
+      8,
+      46,
+      57.63,
+      60.07
+    ],
+    [
+      5,
+      10,
+      51,
+      63.34,
+      65.68
+    ],
+    [
+      5,
+      51,
+      96,
+      66.48,
+      69.6
+    ],
+    [
+      5,
+      96,
+      115,
+      72.96,
+      73.82
+    ],
+    [
+      5,
+      115,
+      216,
+      75.15,
+      80.17
+    ],
+    [
+      5,
+      216,
+      300,
+      82.51,
+      88.35
+    ],
+    [
+      6,
+      6,
+      41,
+      90.52,
+      93.1
+    ],
+    [
+      6,
+      41,
+      64,
+      93.8,
+      94.82
+    ],
+    [
+      7,
+      5,
+      33,
+      95.58,
+      96.78
+    ],
+    [
+      8,
+      6,
+      36,
+      97.08,
+      99.2
+    ],
+    [
+      9,
+      5,
+      8,
+      99.2,
+      100.7
+    ],
+    [
+      9,
+      8,
+      46,
+      100.7,
+      103.18
+    ],
+    [
+      9,
+      46,
+      109,
+      103.6,
+      106.28
+    ],
+    [
+      10,
+      6,
+      9,
+      106.72,
+      107.12
+    ],
+    [
+      11,
+      5,
+      34,
+      108.04,
+      110.1
+    ],
+    [
+      12,
+      6,
+      17,
+      110.5,
+      111.24
+    ],
+    [
+      13,
+      5,
+      38,
+      111.88,
+      113.36
+    ],
+    [
+      14,
+      6,
+      20,
+      114.82,
+      115.74
+    ],
+    [
+      14,
+      20,
+      60,
+      116.04,
+      117.58
+    ],
+    [
+      15,
+      5,
+      43,
+      117.58,
+      120.56
+    ],
+    [
+      16,
+      6,
+      37,
+      120.9,
+      122.88
+    ],
+    [
+      16,
+      37,
+      90,
+      123.68,
+      126.42
+    ],
+    [
+      17,
+      5,
+      55,
+      126.86,
+      130.04
+    ],
+    [
+      18,
+      6,
+      40,
+      130.42,
+      133.06
+    ],
+    [
+      19,
+      5,
+      23,
+      133.06,
+      135.72
+    ],
+    [
+      19,
+      23,
+      65,
+      136.48,
+      138.74
+    ],
+    [
+      20,
+      6,
+      50,
+      139.06,
+      142.48
+    ],
+    [
+      20,
+      50,
+      100,
+      142.48,
+      145.78
+    ],
+    [
+      20,
+      100,
+      145,
+      146.56,
+      149.52
+    ],
+    [
+      21,
+      5,
+      13,
+      149.52,
+      150.4
+    ],
+    [
+      22,
+      6,
+      27,
+      150.76,
+      151.76
+    ],
+    [
+      22,
+      27,
+      86,
+      152.3,
+      155.26
+    ],
+    [
+      23,
+      5,
+      34,
+      155.58,
+      156.74
+    ],
+    [
+      23,
+      34,
+      63,
+      157.14,
+      158.76
+    ],
+    [
+      24,
+      6,
+      59,
+      159.12,
+      162.48
+    ],
+    [
+      25,
+      5,
+      43,
+      162.86,
+      165.4
+    ],
+    [
+      26,
+      6,
+      41,
+      165.86,
+      167.94
+    ],
+    [
+      27,
+      5,
+      8,
+      167.94,
+      168.04
+    ],
+    [
+      27,
+      9,
+      42,
+      167.94,
+      170.26
+    ],
+    [
+      27,
+      42,
+      66,
+      170.68,
+      171.88
+    ],
+    [
+      27,
+      67,
+      109,
+      172.56,
+      175
+    ],
+    [
+      28,
+      6,
+      88,
+      175.66,
+      180.96
+    ],
+    [
+      29,
+      5,
+      76,
+      180.96,
+      184.68
+    ],
+    [
+      30,
+      10,
+      104,
+      188.13,
+      194.05
+    ],
+    [
+      30,
+      104,
+      144,
+      214.4,
+      218.24
+    ],
+    [
+      31,
+      6,
+      31,
+      220.75,
+      222.47
+    ],
+    [
+      31,
+      31,
+      59,
+      223.05,
+      224.15
+    ],
+    [
+      32,
+      5,
+      79,
+      224.95,
+      228.45
+    ],
+    [
+      33,
+      6,
+      23,
+      228.97,
+      230.63
+    ],
+    [
+      33,
+      23,
+      75,
+      231.45,
+      233.77
+    ],
+    [
+      33,
+      75,
+      154,
+      234.73,
+      238.95
+    ],
+    [
+      34,
+      5,
+      51,
+      239.31,
+      241.45
+    ],
+    [
+      34,
+      51,
+      90,
+      241.45,
+      244.11
+    ],
+    [
+      35,
+      6,
+      32,
+      244.11,
+      246.85
+    ],
+    [
+      35,
+      32,
+      73,
+      248.08,
+      249.84
+    ],
+    [
+      35,
+      73,
+      91,
+      250.08,
+      250.54
+    ],
+    [
+      36,
+      5,
+      23,
+      251.08,
+      251.8
+    ],
+    [
+      36,
+      23,
+      89,
+      252.38,
+      255.78
+    ],
+    [
+      37,
+      6,
+      58,
+      256.18,
+      258.86
+    ],
+    [
+      38,
+      5,
+      55,
+      259,
+      261.58
+    ],
+    [
+      39,
+      6,
+      65,
+      262.31,
+      265.45
+    ],
+    [
+      39,
+      65,
+      100,
+      265.85,
+      268.33
+    ],
+    [
+      40,
+      5,
+      21,
+      268.59,
+      270.39
+    ],
+    [
+      41,
+      6,
+      30,
+      270.39,
+      272.11
+    ],
+    [
+      42,
+      5,
+      50,
+      272.55,
+      274.29
+    ],
+    [
+      42,
+      50,
+      100,
+      274.29,
+      276.73
+    ],
+    [
+      43,
+      6,
+      11,
+      276.73,
+      277.69
+    ],
+    [
+      44,
+      5,
+      103,
+      277.69,
+      282.33
+    ],
+    [
+      45,
+      6,
+      56,
+      282.71,
+      284.89
+    ],
+    [
+      45,
+      56,
+      154,
+      284.89,
+      290.19
+    ],
+    [
+      46,
+      5,
+      89,
+      290.49,
+      296.37
+    ],
+    [
+      46,
+      89,
+      136,
+      296.73,
+      299.97
+    ],
+    [
+      47,
+      6,
+      28,
+      299.97,
+      301.37
+    ],
+    [
+      47,
+      28,
+      48,
+      301.53,
+      303.39
+    ],
+    [
+      47,
+      48,
+      95,
+      303.95,
+      307.51
+    ],
+    [
+      48,
+      5,
+      8,
+      307.95,
+      308.29
+    ],
+    [
+      49,
+      6,
+      23,
+      309.01,
+      310.41
+    ],
+    [
+      50,
+      10,
+      39,
+      310.41,
+      325.6
+    ],
+    [
+      50,
+      39,
+      93,
+      325.6,
+      349.46
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1 and 2</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Birth</span><span> </span><span>Statistics</span></span></div><div><div><span><em> (Example) </em><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"10 August\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Sex</span><span>: </span><span>male</span></span></div><div><span><span>First</span><span> </span><span>name</span><span>: </span><span>Tom</span></span></div><div><span><span>Surname</span><span>: </span><span>Lightfoot</span></span></div><div><span><span>Weight</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>kgs</span></span></div><div><span><span>Length</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>cms</span></span></div><div><span><span>Colour</span><span> </span><span>of</span><span> </span><span>hair</span><span>: </span><span>black</span></span></div></div></div></div></div></div><div><div><strong>Questions 3-5</strong></div><div><div><p>Label the map.</p><p>Choose the correct letter, <strong>A-E</strong>, next to Questions 3-5.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam3-t4-l1-qimg-1.jpg\"></div><div><ul><li><span>A. </span><span><span>State</span><span> </span><span>Bank</span></span></li><li><span>B. </span><span><span>St</span><span> </span><span>George</span><span>'</span><span>s</span><span> </span><span>Hospital</span></span></li><li><span>C. </span><span><span>Garage</span></span></li><li><span>D. </span><span><span>Library</span></span></li><li><span>E. </span><span><span>University</span></span></li></ul></div><div><div><span><span>3</span></span><span><span><button type=\"button\"><span><span>3</span></span></button></span></span></div><div><span><span>4</span></span><span><span><button type=\"button\"><span><span>4</span></span></button></span></span></div><div><span><span>5</span></span><span><span><button type=\"button\"><span><span>5</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Complete the table below.</p><p>Write <strong>NO MORE THAN THREE WORDS OR A NUMBER</strong> for each answer.</p></div><div><table><tbody><tr><th><span></span></th><th><span><span>Gift</span><span> </span><span>for</span><span> </span><span>Susan</span></span></th><th><span><span>Gift</span><span> </span><span>for</span><span> </span><span>baby</span></span></th></tr><tr><td><span><span>What</span><span> </span><span>will</span><span> </span><span>they</span><span> </span><span>buy</span><span>?</span></span></td><td><span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></td><td><span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></td></tr><tr><td><span><span>Where</span><span> </span><span>will</span><span> </span><span>they</span><span> </span><span>buy</span><span> </span><span>the</span><span> </span><span>gifts</span><span>?</span></span></td><td><span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></td><td><span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></td></tr><tr><td><span><span>Approximate</span><span> </span><span>prices</span><span>?</span></span></td><td><span><span>$</span><span>15</span></span></td><td><span><span>$</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></td></tr></tbody></table></div></div></div>"
 }

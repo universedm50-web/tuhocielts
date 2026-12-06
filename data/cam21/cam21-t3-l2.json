@@ -279,7 +279,7 @@
       "word": "reaction",
       "ipa": "/riˈækʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Agriculture & Food"
@@ -1305,7 +1305,7 @@
       "word": "flavor",
       "ipa": "/ˈfleɪvə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Culture, Art & Language"
@@ -1524,7 +1524,7 @@
       "word": "factor",
       "ipa": "/ˈfæktə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1545,7 +1545,7 @@
       "word": "marketing",
       "ipa": "/ˈmɑːkɪtɪŋ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Media & Communication"
@@ -1591,7 +1591,7 @@
       "word": "competitor",
       "ipa": "/kəmˈpetɪtə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1608,6 +1608,622 @@
       ],
       "found_in": "question",
       "context": "(E) A competitor was selling similar food in their area."
+    },
+    {
+      "word": "balance",
+      "ipa": "/ˈbæl.əns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sự cân bằng",
+      "word_family": [
+        "balance (v.)",
+        "balanced (adj.)",
+        "unbalanced (adj.)",
+        "imbalance (n.)",
+        "imbalanced (adj.)",
+        "rebalance (v.)",
+        "rebalance (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Their work life balance was non existent, as they were working till midnight in the restaurant all week."
+    },
+    {
+      "word": "continue",
+      "ipa": "/kənˈtɪnjuː/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tiếp tục",
+      "word_family": [
+        "continual (adj.)",
+        "continually (adv.)",
+        "continued (adj.)",
+        "continuing (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuous (adj.)",
+        "continuously (adv.)",
+        "continuum (n.)",
+        "discontinue (v.)",
+        "discontinuation (n.)",
+        "discontinuity (n.)",
+        "discontinuous (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Street food continues to grow in popularity."
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "I think there are a couple of reasons for this."
+    },
+    {
+      "word": "curry",
+      "ipa": "/ˈkʌr.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "món cà ri",
+      "word_family": [
+        "curry (v.)",
+        "curried (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Street food ranges from high quality burgers to vegan curries and everything in between."
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Food markets on the other hand are great, because customers are always really interested in food, and give great feedback."
+    },
+    {
+      "word": "dish",
+      "ipa": "/dɪʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "món ăn",
+      "word_family": [
+        "dish (v.)"
+      ],
+      "found_in": "passage",
+      "context": "The owners of Basque found it was hard to make a profit, because the price of fish essential for some of their dishes was so high, and it was hard to charge customers a lot more for those dishes."
+    },
+    {
+      "word": "event",
+      "ipa": "/ɪˈvent/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự kiện",
+      "word_family": [
+        "eventful (adj.)",
+        "eventfully (adv.)",
+        "uneventful (adj.)",
+        "uneventfully (adv.)",
+        "eventual (adj.)",
+        "eventually (adv.)",
+        "eventuality (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And selling it at all kinds of outdoor events."
+    },
+    {
+      "word": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Media & Communication",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "yêu cầu, mong đợi",
+      "word_family": [
+        "expectation (n.)",
+        "expectancy (n.)",
+        "expectant (adj.)",
+        "expectantly (adv.)",
+        "expected (adj.)",
+        "expectedly (adv.)",
+        "unexpected (adj.)",
+        "unexpectedly (adv.)",
+        "unexpectedness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I expect you've done some research to find out if anyone else is selling a similar product, and you'll have thought about any possible allergies to nuts or eggs etcetera."
+    },
+    {
+      "word": "fantastic",
+      "ipa": "/fænˈtæstɪk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "tuyệt vời, phi thường",
+      "word_family": [
+        "fantastically (adv.)",
+        "fantasy (n.)",
+        "fantasize (v.)",
+        "fantasise (v.)"
+      ],
+      "found_in": "passage",
+      "context": "And if you can get a spot in your local park, fantastic."
+    },
+    {
+      "word": "festival",
+      "ipa": "/ˈfestɪvl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "lễ hội",
+      "word_family": [
+        "festive (adj.)",
+        "festively (adv.)",
+        "festivity (n.)"
+      ],
+      "found_in": "both",
+      "context": "People always think music festivals are an obvious place to start, but the cost of renting a space can be huge."
+    },
+    {
+      "word": "focus",
+      "ipa": "/ˈfəʊ.kəs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "History & Archaeology",
+        "Media & Communication",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "tập trung vào",
+      "word_family": [
+        "focus (n.)",
+        "focal (adj.)",
+        "focused (adj.)",
+        "unfocused (adj.)",
+        "refocus (v.)"
+      ],
+      "found_in": "passage",
+      "context": "So they had to stop focusing on fish dishes, and include more vegetarian food."
+    },
+    {
+      "word": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tủ lạnh",
+      "word_family": [
+        "refrigerate (v.)",
+        "refrigeration (n.)",
+        "refrigerator (n.)",
+        "refrigerated (adj.)",
+        "refrigerant (n.)",
+        "refrigerant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I'd try to get things like hobs and fridges second hand if you can."
+    },
+    {
+      "word": "include",
+      "ipa": "/ɪnˈkluːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "bao gồm, tính cả",
+      "word_family": [
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "So they had to stop focusing on fish dishes, and include more vegetarian food."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "You will hear a man giving a talk to people who are interested in starting their own street food business."
+    },
+    {
+      "word": "midnight",
+      "ipa": "/ˈmɪdnaɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "nửa đêm (12 giờ đêm)",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Their work life balance was non existent, as they were working till midnight in the restaurant all week."
+    },
+    {
+      "word": "opening",
+      "ipa": "/ˈəʊpənɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "lễ khai trương, sự mở cửa",
+      "word_family": [
+        "opening (adj.)",
+        "open (adj.)",
+        "open (n.)",
+        "open (v.)",
+        "opener (n.)",
+        "openly (adv.)",
+        "openness (n.)",
+        "reopen (v.)",
+        "reopening (n.)",
+        "unopened (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Jon:Setting up a street food business costs a lot less than opening a restaurant or cafe."
+    },
+    {
+      "word": "spending",
+      "ipa": "/ˈspendɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "chi tiêu, mức chi tiêu",
+      "word_family": [
+        "spend (v.)",
+        "spend (n.)",
+        "spender (n.)",
+        "overspend (v.)",
+        "overspending (n.)",
+        "underspend (v.)",
+        "underspending (n.)",
+        "unspent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Renting is another option, but you'll end up spending more money rather than saving it."
+    },
+    {
+      "word": "truck",
+      "ipa": "/trʌk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "xe tải",
+      "word_family": [
+        "truck (v.)",
+        "trucker (n.)",
+        "trucking (n.)",
+        "truckload (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And then took their food truck to markets on their days off."
+    },
+    {
+      "word": "van",
+      "ipa": "/væn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "xe tải nhỏ, xe chở đồ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Since 2012, I've been traveling all around the country cooking vegan food in my converted van."
+    },
+    {
+      "word": "party",
+      "ipa": "/ˈpɑː.ti/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "bên liên quan, đối phương",
+      "word_family": [
+        "party (v.)",
+        "partier (n.)"
+      ],
+      "found_in": "both",
+      "context": "Once you get established, you'll start getting asked to do parties, which can be really challenging but lots of fun."
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I think there are a couple of reasons for this."
+    },
+    {
+      "word": "saving",
+      "ipa": "/ˈseɪ.vɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "khoản tiết kiệm",
+      "word_family": [
+        "save (v.)",
+        "save (n.)",
+        "saver (n.)",
+        "saving (adj.)",
+        "savings (n.)",
+        "saviour (n.)",
+        "savior (n.)",
+        "savable (adj.)",
+        "saveable (adj.)",
+        "unsaved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Renting is another option, but you'll end up spending more money rather than saving it."
+    },
+    {
+      "word": "fork",
+      "ipa": "/fɔːk/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "rẽ nhánh (đường)",
+      "word_family": [
+        "fork (n.)",
+        "forked (adj.)",
+        "forkful (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Will you provide a fork?"
+    },
+    {
+      "word": "juggling",
+      "ipa": "/ˈdʒʌɡlɪŋ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Culture, Art & Language",
+        "Work & Career"
+      ],
+      "meaning_vi": "sự xoay xở, điều phối cùng lúc nhiều thứ",
+      "word_family": [
+        "juggle (v.)",
+        "juggle (n.)",
+        "juggler (n.)"
+      ],
+      "found_in": "passage",
+      "context": "My friends who run Thai Basil started by juggling their street food business with their day jobs in a restaurant."
+    },
+    {
+      "word": "passing",
+      "ipa": "/ˈpɑːsɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "History & Archaeology",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nhất thời, thoáng qua",
+      "word_family": [
+        "pass (n.)",
+        "pass (v.)",
+        "passing (n.)",
+        "passingly (adv.)",
+        "passage (n.)",
+        "passable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Usually very relaxed, but with lots of customers passing by."
+    },
+    {
+      "word": "beach",
+      "ipa": "/biːtʃ/",
+      "pos": "v",
+      "cefr": "C2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dạt lên bờ, mắc cạn trên bãi biển",
+      "word_family": [
+        "beach (n.)",
+        "beached (adj.)",
+        "beachy (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The owners of Chip Chop had found a perfect venue near a beach where there weren't any other street food trucks."
+    },
+    {
+      "word": "existent",
+      "ipa": "/ɪɡˈzɪs.tənt/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Science & Space"
+      ],
+      "meaning_vi": "đang tồn tại, hiện có",
+      "word_family": [
+        "exist (v.)",
+        "existence (n.)",
+        "existing (adj.)",
+        "non-existent (adj.)",
+        "non-existence (n.)",
+        "existential (adj.)",
+        "existentially (adv.)",
+        "existentialism (n.)",
+        "existentialist (n.)",
+        "existentialist (adj.)",
+        "coexist (v.)",
+        "coexistence (n.)",
+        "coexistent (adj.)",
+        "pre-exist (v.)",
+        "pre-existence (n.)",
+        "pre-existing (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Their work life balance was non existent, as they were working till midnight in the restaurant all week."
     }
   ],
   "phrasal_verbs": [
@@ -1676,7 +2292,7 @@
     },
     {
       "phrase": "end up",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy"
       ],
@@ -1827,5 +2443,423 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam21/cam21-t3-l2.mp3",
+  "audio_duration": 410.49,
+  "audio_sync": [
+    [
+      0,
+      10,
+      19,
+      0,
+      0.98
+    ],
+    [
+      0,
+      20,
+      126,
+      1.79,
+      8.79
+    ],
+    [
+      0,
+      127,
+      180,
+      10.09,
+      14.83
+    ],
+    [
+      0,
+      181,
+      232,
+      35.14,
+      40.14
+    ],
+    [
+      1,
+      4,
+      27,
+      43.81,
+      44.73
+    ],
+    [
+      1,
+      28,
+      105,
+      45.13,
+      50.35
+    ],
+    [
+      1,
+      106,
+      200,
+      51.25,
+      57.11
+    ],
+    [
+      1,
+      201,
+      247,
+      57.11,
+      60.01
+    ],
+    [
+      1,
+      248,
+      304,
+      61,
+      63.96
+    ],
+    [
+      1,
+      305,
+      399,
+      65.14,
+      71.28
+    ],
+    [
+      1,
+      400,
+      444,
+      72.52,
+      75.54
+    ],
+    [
+      1,
+      445,
+      492,
+      76.6,
+      78.82
+    ],
+    [
+      1,
+      493,
+      555,
+      79.48,
+      84.1
+    ],
+    [
+      1,
+      556,
+      644,
+      85.32,
+      90.68
+    ],
+    [
+      1,
+      645,
+      727,
+      91.79,
+      96.73
+    ],
+    [
+      1,
+      728,
+      758,
+      97.59,
+      99.45
+    ],
+    [
+      1,
+      759,
+      830,
+      100.43,
+      103.57
+    ],
+    [
+      1,
+      831,
+      901,
+      104.39,
+      108.53
+    ],
+    [
+      1,
+      902,
+      1004,
+      109.69,
+      114.69
+    ],
+    [
+      1,
+      1005,
+      1069,
+      116.29,
+      119.53
+    ],
+    [
+      1,
+      1070,
+      1181,
+      120.32,
+      126.68
+    ],
+    [
+      1,
+      1182,
+      1222,
+      126.68,
+      129.21
+    ],
+    [
+      1,
+      1223,
+      1345,
+      130.64,
+      138.6
+    ],
+    [
+      1,
+      1346,
+      1402,
+      139.61,
+      142.53
+    ],
+    [
+      1,
+      1403,
+      1463,
+      144.13,
+      147.71
+    ],
+    [
+      1,
+      1464,
+      1580,
+      148.66,
+      154.94
+    ],
+    [
+      1,
+      1581,
+      1727,
+      155.98,
+      163.96
+    ],
+    [
+      2,
+      10,
+      97,
+      167.95,
+      174.29
+    ],
+    [
+      2,
+      98,
+      136,
+      204.79,
+      209.05
+    ],
+    [
+      3,
+      4,
+      89,
+      212.75,
+      217.31
+    ],
+    [
+      3,
+      90,
+      134,
+      217.31,
+      220.31
+    ],
+    [
+      3,
+      135,
+      202,
+      221.51,
+      225.23
+    ],
+    [
+      3,
+      203,
+      277,
+      225.79,
+      229.41
+    ],
+    [
+      3,
+      278,
+      365,
+      230.34,
+      234.82
+    ],
+    [
+      3,
+      366,
+      437,
+      236.2,
+      239.36
+    ],
+    [
+      3,
+      438,
+      608,
+      239.86,
+      250.05
+    ],
+    [
+      3,
+      609,
+      704,
+      250.05,
+      255.73
+    ],
+    [
+      3,
+      705,
+      716,
+      256.35,
+      256.87
+    ],
+    [
+      3,
+      717,
+      726,
+      257.57,
+      258.17
+    ],
+    [
+      3,
+      727,
+      751,
+      258.77,
+      259.81
+    ],
+    [
+      3,
+      752,
+      797,
+      260.39,
+      263.39
+    ],
+    [
+      3,
+      798,
+      875,
+      264.33,
+      269.23
+    ],
+    [
+      3,
+      876,
+      944,
+      270.79,
+      274.25
+    ],
+    [
+      3,
+      945,
+      1044,
+      274.81,
+      281.81
+    ],
+    [
+      3,
+      1045,
+      1158,
+      283.36,
+      290.32
+    ],
+    [
+      3,
+      1159,
+      1263,
+      291.35,
+      296.89
+    ],
+    [
+      3,
+      1264,
+      1324,
+      296.89,
+      300.61
+    ],
+    [
+      3,
+      1325,
+      1520,
+      301.86,
+      312.97
+    ],
+    [
+      3,
+      1521,
+      1599,
+      313.65,
+      318.67
+    ],
+    [
+      3,
+      1600,
+      1720,
+      319.95,
+      326.63
+    ],
+    [
+      3,
+      1721,
+      1859,
+      327.55,
+      334.95
+    ],
+    [
+      3,
+      1860,
+      1930,
+      335.77,
+      340.71
+    ],
+    [
+      3,
+      1931,
+      2043,
+      342.3,
+      349.2
+    ],
+    [
+      3,
+      2044,
+      2113,
+      349.2,
+      353.74
+    ],
+    [
+      3,
+      2114,
+      2177,
+      353.74,
+      358.74
+    ],
+    [
+      3,
+      2178,
+      2237,
+      359.94,
+      363.58
+    ],
+    [
+      3,
+      2238,
+      2311,
+      364.85,
+      370.76
+    ],
+    [
+      4,
+      10,
+      38,
+      370.76,
+      385.4
+    ],
+    [
+      4,
+      39,
+      97,
+      385.4,
+      410.49
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11 and 12</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>11-12</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>explanations</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>popularity</span><span> </span><span>of</span><span> </span><span>street</span><span> </span><span>food</span><span> </span><span>are</span><span> </span><span>given</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>low</span><span> </span><span>price</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>locally</span><span> </span><span>sourced</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>freshly</span><span> </span><span>made</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>convenience</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>unusual</span><span> </span><span>food</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 13 and 14</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>13-14</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>places</span><span> </span><span>are</span><span> </span><span>recommended</span><span> </span><span>for</span><span> </span><span>new</span><span> </span><span>street</span><span> </span><span>food</span><span> </span><span>businesses</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>music</span><span> </span><span>festivals</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>food</span><span> </span><span>markets</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>weddings</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>parties</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>parks</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 15 and 16</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>15</span></span><span><span>What</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>speaker</span><span> </span><span>say</span><span> </span><span>about</span><span> </span><span>getting</span><span> </span><span>equipment</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>street</span><span> </span><span>food</span><span> </span><span>business</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>High</span><span> </span><span>quality</span><span> </span><span>equipment</span><span> </span><span>is</span><span> </span><span>a</span><span> </span><span>good</span><span> </span><span>investment</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>It</span><span>'</span><span>s</span><span> </span><span>best</span><span> </span><span>to</span><span> </span><span>buy</span><span> </span><span>second-hand</span><span> </span><span>equipment</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>Renting</span><span> </span><span>equipment</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>cheap</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>16</span></span><span><span>What</span><span> </span><span>advice</span><span> </span><span>is</span><span> </span><span>given</span><span> </span><span>about</span><span> </span><span>creating</span><span> </span><span>a</span><span> </span><span>product</span><span> </span><span>for</span><span> </span><span>a</span><span> </span><span>street</span><span> </span><span>food</span><span> </span><span>business</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>Provide</span><span> </span><span>information</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>ingredients</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>It</span><span> </span><span>is</span><span> </span><span>important</span><span> </span><span>to</span><span> </span><span>have</span><span> </span><span>an</span><span> </span><span>original</span><span> </span><span>product</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>The</span><span> </span><span>presentation</span><span> </span><span>is</span><span> </span><span>an</span><span> </span><span>important</span><span> </span><span>factor</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 17-20</strong></div><div><div><p>What problem did the owners of each of the following street food businesses experience?</p><p>Choose the correct letter, <strong>A-F</strong>, next to Questions 17-20.</p></div><div><div><div><span><span>Problems</span></span></div><ul><li><span>A.</span><span><span>Some</span><span> </span><span>ingredients</span><span> </span><span>were</span><span> </span><span>too</span><span> </span><span>expensive</span><span>.</span></span></li><li><span>B.</span><span><span>The</span><span> </span><span>meals</span><span> </span><span>took</span><span> </span><span>a</span><span> </span><span>long</span><span> </span><span>time</span><span> </span><span>to</span><span> </span><span>prepare</span><span>.</span></span></li><li><span>C.</span><span><span>They</span><span> </span><span>had</span><span> </span><span>no</span><span> </span><span>money</span><span> </span><span>for</span><span> </span><span>marketing</span><span>.</span></span></li><li><span>D.</span><span><span>It</span><span> </span><span>was</span><span> </span><span>difficult</span><span> </span><span>to</span><span> </span><span>get</span><span> </span><span>a</span><span> </span><span>permit</span><span> </span><span>to</span><span> </span><span>sell</span><span> </span><span>food</span><span>.</span></span></li><li><span>E.</span><span><span>A</span><span> </span><span>competitor</span><span> </span><span>was</span><span> </span><span>selling</span><span> </span><span>similar</span><span> </span><span>food</span><span> </span><span>in</span><span> </span><span>their</span><span> </span><span>area</span><span>.</span></span></li><li><span>F.</span><span><span>They</span><span> </span><span>worked</span><span> </span><span>very</span><span> </span><span>long</span><span> </span><span>hours</span><span>.</span></span></li></ul></div><div><div><span><span>Street</span><span> </span><span>food</span><span> </span><span>businesses</span></span></div><div><span><span>17</span></span><span><span>Thai</span><span> </span><span>Basil</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>Basque</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>Lou</span><span>'</span><span>s</span><span> </span><span>kitchen</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>Chip</span><span> </span><span>Chop</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

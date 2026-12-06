@@ -531,7 +531,7 @@
       "word": "strict",
       "ipa": "/strɪkt/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Law, Crime & Governance"
       ],
@@ -608,7 +608,7 @@
       "word": "lifestyle",
       "ipa": "/ˈlaɪfstaɪl/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -893,7 +893,7 @@
       "word": "extreme",
       "ipa": "/ɪkˈstriːm/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1031,7 +1031,7 @@
       "word": "decade",
       "ipa": "/ˈdekeɪd/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology"
       ],
@@ -1159,7 +1159,7 @@
       "word": "sensitive",
       "ipa": "/ˈsensətɪv/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1186,7 +1186,7 @@
       "word": "landscape",
       "ipa": "/ˈlændskeɪp/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1247,7 +1247,7 @@
       "word": "surface",
       "ipa": "/ˈsɜːfɪs/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Urbanization & Architecture"
@@ -1354,7 +1354,7 @@
       "word": "halve",
       "ipa": "/hɑːv/",
       "pos": "v.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "Business & Economy"
@@ -1502,7 +1502,7 @@
       "word": "solar",
       "ipa": "/ˈsəʊlə(r)/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Technology & Innovation"
@@ -1660,7 +1660,7 @@
       "word": "housing",
       "ipa": "/ˈhaʊzɪŋ/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Society & Demographics"
@@ -2245,7 +2245,7 @@
       "word": "reflect",
       "ipa": "/rɪˈflekt/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -2423,7 +2423,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Environment & Nature"
@@ -2520,12 +2520,1074 @@
       ],
       "found_in": "question",
       "context": "An underground home is discovered"
+    },
+    {
+      "word": "apartment",
+      "ipa": "/əˈpɑːt.mənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "căn hộ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Commissioned by Roberto Olivetti in 1969, it comprises 82 one-bedroomed apartments and 12 maisonettes and forms a house/ hotel for Olivetti employees."
+    },
+    {
+      "word": "avoid",
+      "ipa": "/əˈvɔɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Transport & Infrastructure",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tránh, né tránh",
+      "word_family": [
+        "avoidance (n.)",
+        "avoidable (adj.)",
+        "unavoidable (adj.)",
+        "unavoidably (adv.)",
+        "avoidably (adv.)",
+        "avoidability (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Building big commercial buildings underground can be a way to avoid disfiguring or threatening a beautiful or \"environmentally sensitive\" landscape."
+    },
+    {
+      "word": "builder",
+      "ipa": "/ˈbɪldə/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Work & Career"
+      ],
+      "meaning_vi": "thợ xây, nhà thầu xây dựng",
+      "word_family": [
+        "build (n.)",
+        "build (v.)",
+        "building (n.)",
+        "built (adj.)",
+        "unbuilt (adj.)",
+        "rebuild (v.)",
+        "rebuilding (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In Tokyo builders are planning a massive underground city to be begun in the next decade, and underground shopping malls are already common in Japan, where 90 percent of the population is squeezed into 20 percent of the landspace."
+    },
+    {
+      "word": "complete",
+      "ipa": "/kəmˈpliːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hoàn thành, điền đầy đủ",
+      "word_family": [
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
+      "found_in": "both",
+      "context": "Closer inspection revealed a chink of sky-light window among the thistles, and when amazed investigators moved down the side of the hill they came across a pine door complete with leaded diamond glass and a brass knocker set into an underground building."
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The foundations had yet to be dug, but customers queued up to buy the unusual part-submerged houses, whose back wall consists of a grassy mound and whose front is a long glass gallery."
+    },
+    {
+      "word": "department",
+      "ipa": "/dɪˈpɑːtmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Business & Economy",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "bộ môn, phòng ban",
+      "word_family": [
+        "departmental (adj.)",
+        "departmentally (adv.)",
+        "departmentalize (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Underground offices in Japan are being equipped with \"virtual\" windows and mirrors, while underground departments in the University of Minnesota have periscopes to reflect views and light."
+    },
+    {
+      "word": "disco",
+      "ipa": "/ˈdɪskəʊ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "vũ trường, sàn nhảy disco",
+      "word_family": [
+        "discotheque (n.)"
+      ],
+      "found_in": "both",
+      "context": "Growing numbers of Europeans are burrowing below ground to create houses, offices, discos and shopping malls."
+    },
+    {
+      "word": "excellent",
+      "ipa": "/ˈek.səl.ənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Education & Learning",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tuyệt vời, xuất sắc",
+      "word_family": [
+        "excel (v.)",
+        "excellence (n.)",
+        "excellently (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Under several metres of earth, noise is minimal and insulation is excellent."
+    },
+    {
+      "word": "except",
+      "ipa": "/ɪkˈsept/",
+      "pos": "prep",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "ngoại trừ, trừ ra",
+      "word_family": [
+        "except (v.)",
+        "except (conj.)",
+        "excepting (prep.)",
+        "exception (n.)",
+        "exceptional (adj.)",
+        "exceptionally (adv.)",
+        "unexceptional (adj.)",
+        "exceptionable (adj.)",
+        "unexceptionable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It is built into a hill and little can be seen from outside except a glass facade."
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "lĩnh vực, ngành",
+      "word_family": [
+        "field (v.)",
+        "fielder (n.)",
+        "fieldwork (n.)",
+        "fieldworker (n.)",
+        "infield (n.)",
+        "outfield (n.)",
+        "outfielder (n.)",
+        "midfield (n.)",
+        "midfielder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The first anybody knew about Dutchman Frank Siegmund and his family was when workmen tramping through a field found a narrow steel chimney protruding through the grass."
+    },
+    {
+      "word": "heating",
+      "ipa": "/ˈhiːtɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "hệ thống sưởi, việc sưởi ấm",
+      "word_family": [
+        "heat (n.)",
+        "heat (v.)",
+        "heated (adj.)",
+        "heatedly (adv.)",
+        "heater (n.)",
+        "unheated (adj.)",
+        "overheat (v.)",
+        "reheat (v.)",
+        "preheat (v.)"
+      ],
+      "found_in": "passage",
+      "context": "\"People see this as a way of building for the future.\" An underground dweller himself, Carpenter has never paid a heating bill, thanks to solar panels and natural insulation."
+    },
+    {
+      "word": "local",
+      "ipa": "/ˈləʊ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Education & Learning",
+        "Media & Communication",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "địa phương",
+      "word_family": [
+        "local (n.)",
+        "locale (n.)",
+        "localise (v.)",
+        "localize (v.)",
+        "localisation (n.)",
+        "localization (n.)",
+        "localised (adj.)",
+        "localized (adj.)",
+        "locality (n.)",
+        "locally (adv.)",
+        "locate (v.)",
+        "located (adj.)",
+        "location (n.)",
+        "locational (adj.)",
+        "locator (n.)",
+        "relocate (v.)",
+        "relocation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In Europe the obstacle has been conservative local authorities and developers who prefer to ensure quick sales with conventional mass produced housing."
+    },
+    {
+      "word": "mall",
+      "ipa": "/mɔːl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Business & Economy"
+      ],
+      "meaning_vi": "trung tâm thương mại",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Growing numbers of Europeans are burrowing below ground to create houses, offices, discos and shopping malls."
+    },
+    {
+      "word": "manage",
+      "ipa": "/ˈmænɪdʒ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Law, Crime & Governance",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "xoay xở thành công, làm được việc khó",
+      "word_family": [
+        "manageable (adj.)",
+        "unmanageable (adj.)",
+        "manageably (adv.)",
+        "unmanageably (adv.)",
+        "manageability (n.)",
+        "management (n.)",
+        "manager (n.)",
+        "managerial (adj.)",
+        "managing (adj.)",
+        "mismanage (v.)",
+        "mismanagement (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The Siegmunds had managed to live undetected for six years outside the border town of Breda, in Holland."
+    },
+    {
+      "word": "mirror",
+      "ipa": "/ˈmɪr.ər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "cái gương soi",
+      "word_family": [
+        "mirror (v.)",
+        "mirrored (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Underground offices in Japan are being equipped with \"virtual\" windows and mirrors, while underground departments in the University of Minnesota have periscopes to reflect views and light."
+    },
+    {
+      "word": "narrow",
+      "ipa": "/ˈnær.əʊ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Technology & Innovation",
+        "Science & Space"
+      ],
+      "meaning_vi": "hẹp, chật hẹp",
+      "word_family": [
+        "narrow (v.)",
+        "narrowly (adv.)",
+        "narrowness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The first anybody knew about Dutchman Frank Siegmund and his family was when workmen tramping through a field found a narrow steel chimney protruding through the grass."
+    },
+    {
+      "word": "natural",
+      "ipa": "/ˈnætʃ.ər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về tự nhiên",
+      "word_family": [
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "nature (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "both",
+      "context": "\"People see this as a way of building for the future.\" An underground dweller himself, Carpenter has never paid a heating bill, thanks to solar panels and natural insulation."
+    },
+    {
+      "word": "nature",
+      "ipa": "/ˈneɪ.tʃər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "bản chất, tính chất",
+      "word_family": [
+        "natural (adj.)",
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"We felt at peace and so close to nature,\" he says."
+    },
+    {
+      "word": "peace",
+      "ipa": "/piːs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hòa bình, sự yên bình",
+      "word_family": [
+        "peaceful (adj.)",
+        "peacefully (adv.)",
+        "peacefulness (n.)",
+        "peaceable (adj.)",
+        "peaceably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"We felt at peace and so close to nature,\" he says."
+    },
+    {
+      "word": "period",
+      "ipa": "/ˈpɪəriəd/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "giai đoạn, khoảng thời gian",
+      "word_family": [
+        "periodic (adj.)",
+        "periodical (adj.)",
+        "periodical (n.)",
+        "periodically (adv.)",
+        "periodicity (n.)",
+        "aperiodic (adj.)",
+        "periodize (v.)",
+        "periodization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Not everyone adapts so well, and in Japan scientists at the Shimizu Corporation have developed \"space creation\" systems which mix light, sounds, breezes and scents to stimulate people who spend long periods below ground."
+    },
+    {
+      "word": "population",
+      "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "dân số, quần thể",
+      "word_family": [
+        "populate (v.)",
+        "populated (adj.)",
+        "unpopulated (adj.)",
+        "populous (adj.)",
+        "populace (n.)",
+        "overpopulate (v.)",
+        "overpopulated (adj.)",
+        "overpopulation (n.)",
+        "underpopulated (adj.)",
+        "depopulate (v.)",
+        "depopulation (n.)",
+        "repopulate (v.)",
+        "repopulation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In Tokyo builders are planning a massive underground city to be begun in the next decade, and underground shopping malls are already common in Japan, where 90 percent of the population is squeezed into 20 percent of the landspace."
+    },
+    {
+      "word": "prefer",
+      "ipa": "/prɪˈfɜːr/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thích hơn, ưa chuộng hơn",
+      "word_family": [
+        "preference (n.)",
+        "preferable (adj.)",
+        "preferably (adv.)",
+        "preferential (adj.)",
+        "preferentially (adv.)",
+        "preferred (adj.)"
+      ],
+      "found_in": "both",
+      "context": "In Europe the obstacle has been conservative local authorities and developers who prefer to ensure quick sales with conventional mass produced housing."
+    },
+    {
+      "word": "private",
+      "ipa": "/ˈpraɪ.vət/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "cá nhân, tư nhân",
+      "word_family": [
+        "private (n.)",
+        "privacy (n.)",
+        "privately (adv.)",
+        "privatise (v.)",
+        "privatize (v.)",
+        "privatisation (n.)",
+        "privatization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "There are big advantages, too, when it comes to private homes."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "In Europe the obstacle has been conservative local authorities and developers who prefer to ensure quick sales with conventional mass produced housing."
+    },
+    {
+      "word": "prove",
+      "ipa": "/pruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Media & Communication",
+        "Society & Demographics",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "chứng tỏ, tỏ ra là",
+      "word_family": [
+        "proof (n.)",
+        "proof (adj.)",
+        "proven (adj.)",
+        "unproven (adj.)",
+        "provable (adj.)",
+        "provably (adv.)",
+        "disprove (v.)"
+      ],
+      "found_in": "both",
+      "context": "It is already proving a way of life in extreme climates; in winter months in Montreal, Canada, for instance, citizens can escape the cold in an underground complex complete with shops and even health clinics."
+    },
+    {
+      "word": "rabbit",
+      "ipa": "/ˈræbɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "con thỏ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Our children love it; not every child can boast of being watched through their playroom windows by rabbits.\""
+    },
+    {
+      "word": "recently",
+      "ipa": "/ˈriːsntli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "History & Archaeology",
+        "Media & Communication",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Business & Economy"
+      ],
+      "meaning_vi": "gần đây, mới đây",
+      "word_family": [
+        "recent (adj.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Seven luxury homes cosseted away inside a high earth-covered noise embankment next to the main Tilburg city road recently went on the market for $296,500 each."
+    },
+    {
+      "word": "sale",
+      "ipa": "/seɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "doanh số bán hàng",
+      "word_family": [
+        "sell (v.)",
+        "sell (n.)",
+        "seller (n.)",
+        "selling (n.)",
+        "resell (v.)",
+        "resale (n.)",
+        "reseller (n.)",
+        "saleable (adj.)",
+        "salable (adj.)",
+        "unsaleable (adj.)",
+        "unsalable (adj.)",
+        "unsold (adj.)",
+        "oversell (v.)",
+        "undersell (v.)",
+        "salesman (n.)",
+        "saleswoman (n.)",
+        "salesperson (n.)",
+        "salesmanship (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In Europe the obstacle has been conservative local authorities and developers who prefer to ensure quick sales with conventional mass produced housing."
+    },
+    {
+      "word": "scientist",
+      "ipa": "/ˈsaɪəntɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà khoa học",
+      "word_family": [
+        "science (n.)",
+        "scientific (adj.)",
+        "unscientific (adj.)",
+        "non-scientific (adj.)",
+        "scientifically (adv.)",
+        "unscientifically (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Not everyone adapts so well, and in Japan scientists at the Shimizu Corporation have developed \"space creation\" systems which mix light, sounds, breezes and scents to stimulate people who spend long periods below ground."
+    },
+    {
+      "word": "secretary",
+      "ipa": "/ˈsekrətəri/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thư ký",
+      "word_family": [
+        "secretarial (adj.)",
+        "secretariat (n.)",
+        "secretaryship (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"We get 40 to 50 enquiries a week,\" says Peter Carpenter, secretary of the British Earth Sheltering Association, which builds similar homes in Britain."
+    },
+    {
+      "word": "similar",
+      "ipa": "/ˈsɪm.ɪ.lər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tương tự, gần giống nhau",
+      "word_family": [
+        "similarity (n.)",
+        "similarly (adv.)",
+        "dissimilar (adj.)",
+        "dissimilarity (n.)",
+        "dissimilarly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "\"We get 40 to 50 enquiries a week,\" says Peter Carpenter, secretary of the British Earth Sheltering Association, which builds similar homes in Britain."
+    },
+    {
+      "word": "steel",
+      "ipa": "/stiːl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Business & Economy",
+        "Work & Career"
+      ],
+      "meaning_vi": "thép",
+      "word_family": [
+        "steel (v.)",
+        "steely (adj.)",
+        "steeliness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The first anybody knew about Dutchman Frank Siegmund and his family was when workmen tramping through a field found a narrow steel chimney protruding through the grass."
+    },
+    {
+      "word": "strength",
+      "ipa": "/streŋθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sức mạnh, thể lực",
+      "word_family": [
+        "strengthen (v.)",
+        "strengthening (n.)",
+        "strong (adj.)",
+        "strongly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It sounds strange but we are so close to the earth we draw strength from its vibrations."
+    },
+    {
+      "word": "system",
+      "ipa": "/ˈsɪstəm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space",
+        "Environment & Nature",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "hệ thống",
+      "word_family": [
+        "systematic (adj.)",
+        "unsystematic (adj.)",
+        "systematically (adv.)",
+        "unsystematically (adv.)",
+        "systematize (v.)",
+        "systematise (v.)",
+        "systematization (n.)",
+        "systematisation (n.)",
+        "systemic (adj.)",
+        "systemically (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Not everyone adapts so well, and in Japan scientists at the Shimizu Corporation have developed \"space creation\" systems which mix light, sounds, breezes and scents to stimulate people who spend long periods below ground."
+    },
+    {
+      "word": "theatre",
+      "ipa": "/ˈθɪə.tər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhà hát, rạp hát",
+      "word_family": [
+        "theatrical (adj.)",
+        "theatrically (adv.)",
+        "theatricality (n.)",
+        "theatrics (n.)",
+        "theatregoer (n.)",
+        "theatre-goer (n.)",
+        "theatrette (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Indeed many of the buildings which consume most land - such as cinemas, supermarkets, theatres, warehouses or libraries - have no need to be on the surface since they do not need windows."
+    },
+    {
+      "word": "underground",
+      "ipa": "/ˌʌn.dəˈɡraʊnd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "ngầm, dưới lòng đất",
+      "word_family": [
+        "underground (n.)",
+        "underground (adv.)",
+        "ground (n./v.)",
+        "grounded (adj.)",
+        "grounding (n.)",
+        "groundless (adj.)",
+        "overground (adj.)",
+        "overground (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Closer inspection revealed a chink of sky-light window among the thistles, and when amazed investigators moved down the side of the hill they came across a pine door complete with leaded diamond glass and a brass knocker set into an underground building."
+    },
+    {
+      "word": "unusual",
+      "ipa": "/ʌnˈjuː.ʒu.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Education & Learning",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "History & Archaeology",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "khác thường, lạ",
+      "word_family": [
+        "usual (adj.)",
+        "usually (adv.)",
+        "unusually (adv.)",
+        "unusualness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The foundations had yet to be dug, but customers queued up to buy the unusual part-submerged houses, whose back wall consists of a grassy mound and whose front is a long glass gallery."
+    },
+    {
+      "word": "creation",
+      "ipa": "/kriˈeɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Technology & Innovation",
+        "Law, Crime & Governance",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "sự tạo ra, việc kiến tạo",
+      "word_family": [
+        "create (v.)",
+        "creative (adj.)",
+        "creatively (adv.)",
+        "creativity (n.)",
+        "creativeness (n.)",
+        "creator (n.)",
+        "creature (n.)",
+        "creationism (n.)",
+        "creationist (n.)",
+        "creationist (adj.)",
+        "uncreative (adj.)",
+        "uncreatively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Not everyone adapts so well, and in Japan scientists at the Shimizu Corporation have developed \"space creation\" systems which mix light, sounds, breezes and scents to stimulate people who spend long periods below ground."
+    },
+    {
+      "word": "instance",
+      "ipa": "/ˈɪnstəns/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature",
+        "Technology & Innovation",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "trường hợp, ví dụ",
+      "word_family": [
+        "instance (v.)",
+        "instantiate (v.)",
+        "instantiation (n.)",
+        "instant (adj.)",
+        "instant (n.)",
+        "instantly (adv.)",
+        "instantaneous (adj.)",
+        "instantaneously (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "It is already proving a way of life in extreme climates; in winter months in Montreal, Canada, for instance, citizens can escape the cold in an underground complex complete with shops and even health clinics."
+    },
+    {
+      "word": "lighting",
+      "ipa": "/ˈlaɪtɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Culture, Art & Language",
+        "Technology & Innovation",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "hệ thống ánh sáng, kỹ thuật chiếu sáng sân khấu",
+      "word_family": [
+        "light (n.)",
+        "light (v.)",
+        "light (adj.)",
+        "light (adv.)",
+        "lighten (v.)",
+        "lighter (n.)",
+        "lightly (adv.)",
+        "lightness (n.)",
+        "lit (adj.)",
+        "unlit (adj.)",
+        "relight (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Areas which do not need much natural lighting are at the back."
+    },
+    {
+      "word": "mass",
+      "ipa": "/mæs/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Science & Space",
+        "Media & Communication",
+        "Business & Economy"
+      ],
+      "meaning_vi": "đại chúng, hàng loạt, quy mô lớn",
+      "word_family": [
+        "mass (n.)",
+        "mass (v.)",
+        "massive (adj.)",
+        "massively (adv.)",
+        "massiveness (n.)",
+        "amass (v.)"
+      ],
+      "found_in": "both",
+      "context": "In Europe the obstacle has been conservative local authorities and developers who prefer to ensure quick sales with conventional mass produced housing."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "come across",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -2546,7 +3608,7 @@
     },
     {
       "phrase": "take up",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -2709,5 +3771,6 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 13-20</strong></div><div><div><p>Reading Passage 2 has nine paragraphs, A-I.</p><p>Choose the most suitable heading for each paragraph from the list of headings below.</p><p>Choose the correct number, <strong>i-xii</strong>, in boxes 13-20 on your answer sheet.</p></div><div><div><div><span><span>List</span><span> </span><span>of</span><span> </span><span>Headings</span></span></div><ul><li><span>i.</span><span><span>A</span><span> </span><span>designer</span><span> </span><span>describes</span><span> </span><span>his</span><span> </span><span>houses</span></span></li><li><span>ii.</span><span><span>Most</span><span> </span><span>people</span><span> </span><span>prefer</span><span> </span><span>conventional</span><span> </span><span>housing</span></span></li><li><span>iii.</span><span><span>Simulating</span><span> </span><span>a</span><span> </span><span>natural</span><span> </span><span>environment</span></span></li><li><span>iv.</span><span><span>How</span><span> </span><span>an</span><span> </span><span>underground</span><span> </span><span>family</span><span> </span><span>home</span><span> </span><span>developed</span></span></li><li><span>v.</span><span><span>Demands</span><span> </span><span>on</span><span> </span><span>space</span><span> </span><span>and</span><span> </span><span>energy</span><span> </span><span>are</span><span> </span><span>reduced</span></span></li><li><span>vi.</span><span><span>The</span><span> </span><span>plans</span><span> </span><span>for</span><span> </span><span>future</span><span> </span><span>homes</span></span></li><li><span>vii.</span><span><span>Worldwide</span><span> </span><span>examples</span><span> </span><span>of</span><span> </span><span>underground</span><span> </span><span>living</span><span> </span><span>accommodation</span></span></li><li><span>viii.</span><span><span>Some</span><span> </span><span>buildings</span><span> </span><span>do</span><span> </span><span>not</span><span> </span><span>require</span><span> </span><span>natural</span><span> </span><span>light</span></span></li><li><span>ix.</span><span><span>Developing</span><span> </span><span>underground</span><span> </span><span>services</span><span> </span><span>around</span><span> </span><span>the</span><span> </span><span>world</span></span></li><li><span>x.</span><span><span>Underground</span><span> </span><span>living</span><span> </span><span>improves</span><span> </span><span>health</span></span></li><li><span>xi.</span><span><span>Homes</span><span> </span><span>sold</span><span> </span><span>before</span><span> </span><span>completion</span></span></li><li><span>xii.</span><span><span>An</span><span> </span><span>underground</span><span> </span><span>home</span><span> </span><span>is</span><span> </span><span>discovered</span></span></li></ul></div><div><div><span><em> (Example) </em><span><span>Paragraph</span><span> </span><span>A</span><span><button type=\"button\" disabled=\"\"><span><span>xii</span></span></button></span></span></span></div><div><span><span>13</span></span><span><span>Paragraph</span><span> </span><span>B</span><span><button type=\"button\"><span><span>13</span></span></button></span></span></div><div><span><span>14</span></span><span><span>Paragraph</span><span> </span><span>C</span><span><button type=\"button\"><span><span>14</span></span></button></span></span></div><div><span><span>15</span></span><span><span>Paragraph</span><span> </span><span>D</span><span><button type=\"button\"><span><span>15</span></span></button></span></span></div><div><span><span>16</span></span><span><span>Paragraph</span><span> </span><span>E</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Paragraph</span><span> </span><span>F</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>Paragraph</span><span> </span><span>G</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>Paragraph</span><span> </span><span>H</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>Paragraph</span><span> </span><span>I</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 21-26</strong></div><div><div><p>Complete the sentences below.</p><p>Choose <strong>NO MORE THAN THREE WORDS</strong> from the passage for each answer.</p><p>Write your answers in boxes 21-26 on your answer sheet.</p></div><div><div><div><span><span>21</span></span><span><span>Many</span><span> </span><span>developers</span><span> </span><span>prefer</span><span> </span><span>mass-produced</span><span> </span><span>houses</span><span> </span><span>because</span><span> </span><span>they</span><span><input placeholder=\"21\" type=\"text\" value=\"\" data-q=\"Q21\"></span><span>.</span></span></div><div><span><span>22</span></span><span><span>The</span><span> </span><span>Dutch</span><span> </span><span>development</span><span> </span><span>was</span><span> </span><span>welcomed</span><span> </span><span>by</span><span><input placeholder=\"22\" type=\"text\" value=\"\" data-q=\"Q22\"></span><span>.</span></span></div><div><span><span>23</span></span><span><span>Hurkmans</span><span>' </span><span>houses</span><span> </span><span>are</span><span> </span><span>built</span><span> </span><span>into</span><span><input placeholder=\"23\" type=\"text\" value=\"\" data-q=\"Q23\"></span><span>.</span></span></div><div><span><span>24</span></span><span><span>The</span><span> </span><span>Ivrea</span><span> </span><span>centre</span><span> </span><span>was</span><span> </span><span>developed</span><span> </span><span>for</span><span><input placeholder=\"24\" type=\"text\" value=\"\" data-q=\"Q24\"></span><span>.</span></span></div><div><span><span>25</span></span><span><span>Japanese</span><span> </span><span>scientists</span><span> </span><span>are</span><span> </span><span>helping</span><span> </span><span>people</span><span><input placeholder=\"25\" type=\"text\" value=\"\" data-q=\"Q25\"></span><span>underground</span><span> </span><span>life</span><span>.</span></span></div><div><span><span>26</span></span><span><span>Frank</span><span> </span><span>Siegmund</span><span>'</span><span>s</span><span> </span><span>first</span><span> </span><span>underground</span><span> </span><span>room</span><span> </span><span>was</span><span> </span><span>used</span><span> </span><span>for</span><span><input placeholder=\"26\" type=\"text\" value=\"\" data-q=\"Q26\"></span><span>.</span></span></div></div></div></div></div>"
 }

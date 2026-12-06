@@ -191,7 +191,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -446,7 +446,7 @@
       "word": "beyond",
       "ipa": "/bɪˈjɒnd/",
       "pos": "prep",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -606,7 +606,7 @@
       "word": "due",
       "ipa": "/djuː/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Travel, Leisure & Sports"
@@ -1001,7 +1001,7 @@
       "word": "advance",
       "ipa": "/ədˈvɑːns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Science & Space"
@@ -1387,7 +1387,7 @@
       "word": "seat",
       "ipa": "/siːt/",
       "pos": "v",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Urbanization & Architecture",
         "Travel, Leisure & Sports"
@@ -1529,6 +1529,77 @@
       ],
       "found_in": "passage",
       "context": "WOMAN:Yes, it's called the Vacation Motel, and I think it's near the town center.Anyway, the address is 24, Kitchener Street, that's KITCHENER Street."
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "No problem.Just allow a couple of days in advance to make sure you get a seat.And what is your name please?"
+    },
+    {
+      "word": "recording",
+      "ipa": "/rɪˈkɔːdɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Technology & Innovation",
+        "Culture, Art & Language",
+        "Science & Space"
+      ],
+      "meaning_vi": "bản ghi âm",
+      "word_family": [
+        "record (n./v.)",
+        "record (adj.)",
+        "recorded (adj.)",
+        "unrecorded (adj.)",
+        "recorder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The distance from the airport to Milton is 147 miles, so 147 has been written in the space.Now we shall begin.You should answer the questions as you listen, because you will not hear the recording a second time.Listen carefully.And answer questions 1 to 5."
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "giải quyết, đề cập đến (một vấn đề)",
+      "word_family": [
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "OK, that's the airport shuttle that will take you from the airport right to your hotel or private address.It's a door to door service, and it would suit you much better, because there's one every two hours."
     }
   ],
   "phrasal_verbs": [
@@ -1691,5 +1762,731 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam7/cam7-t1-l1.mp3",
+  "audio_duration": 495.23,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0.53,
+      1.67
+    ],
+    [
+      0,
+      20,
+      156,
+      2.83,
+      12.13
+    ],
+    [
+      0,
+      156,
+      210,
+      13.54,
+      17.42
+    ],
+    [
+      0,
+      210,
+      275,
+      42.81,
+      46.09
+    ],
+    [
+      0,
+      275,
+      353,
+      46.91,
+      52.21
+    ],
+    [
+      1,
+      4,
+      65,
+      55.98,
+      59.42
+    ],
+    [
+      1,
+      65,
+      84,
+      60.04,
+      60.72
+    ],
+    [
+      2,
+      6,
+      26,
+      61.5,
+      63.1
+    ],
+    [
+      2,
+      27,
+      149,
+      63.1,
+      72.4
+    ],
+    [
+      3,
+      4,
+      24,
+      73.32,
+      74.14
+    ],
+    [
+      3,
+      24,
+      85,
+      74.88,
+      79.94
+    ],
+    [
+      3,
+      85,
+      121,
+      79.94,
+      84.48
+    ],
+    [
+      3,
+      121,
+      180,
+      85.12,
+      88.48
+    ],
+    [
+      4,
+      10,
+      101,
+      92.23,
+      101.79
+    ],
+    [
+      4,
+      101,
+      120,
+      103.11,
+      104.07
+    ],
+    [
+      4,
+      120,
+      221,
+      105.12,
+      110.76
+    ],
+    [
+      4,
+      221,
+      238,
+      111.04,
+      112.74
+    ],
+    [
+      4,
+      238,
+      266,
+      112.74,
+      115.94
+    ],
+    [
+      5,
+      4,
+      65,
+      119.72,
+      122.84
+    ],
+    [
+      5,
+      65,
+      84,
+      123.5,
+      124.2
+    ],
+    [
+      6,
+      6,
+      26,
+      124.96,
+      126.64
+    ],
+    [
+      6,
+      27,
+      149,
+      126.64,
+      135.86
+    ],
+    [
+      7,
+      4,
+      24,
+      136.5,
+      137.62
+    ],
+    [
+      7,
+      24,
+      85,
+      138.42,
+      143.4
+    ],
+    [
+      7,
+      85,
+      121,
+      144.3,
+      147.94
+    ],
+    [
+      7,
+      121,
+      180,
+      148.36,
+      151.94
+    ],
+    [
+      8,
+      6,
+      10,
+      152.48,
+      152.86
+    ],
+    [
+      8,
+      10,
+      31,
+      153.22,
+      154.44
+    ],
+    [
+      9,
+      4,
+      141,
+      154.96,
+      162.1
+    ],
+    [
+      10,
+      6,
+      108,
+      162.1,
+      169.42
+    ],
+    [
+      11,
+      4,
+      133,
+      170.16,
+      178.92
+    ],
+    [
+      11,
+      133,
+      215,
+      179.6,
+      184.06
+    ],
+    [
+      12,
+      6,
+      10,
+      184.06,
+      185.14
+    ],
+    [
+      12,
+      11,
+      82,
+      185.14,
+      188.84
+    ],
+    [
+      12,
+      82,
+      104,
+      189.48,
+      190.92
+    ],
+    [
+      12,
+      104,
+      145,
+      190.92,
+      193.32
+    ],
+    [
+      13,
+      4,
+      9,
+      194.3,
+      194.4
+    ],
+    [
+      13,
+      9,
+      46,
+      195.08,
+      199.62
+    ],
+    [
+      13,
+      46,
+      66,
+      199.62,
+      203.64
+    ],
+    [
+      13,
+      67,
+      91,
+      203.64,
+      204.54
+    ],
+    [
+      14,
+      6,
+      39,
+      204.74,
+      208.2
+    ],
+    [
+      14,
+      40,
+      75,
+      208.2,
+      209.52
+    ],
+    [
+      15,
+      4,
+      84,
+      210.4,
+      215
+    ],
+    [
+      15,
+      84,
+      197,
+      215,
+      221.76
+    ],
+    [
+      16,
+      6,
+      20,
+      221.76,
+      222.6
+    ],
+    [
+      16,
+      20,
+      63,
+      223.36,
+      227.1
+    ],
+    [
+      17,
+      4,
+      8,
+      227.1,
+      227.88
+    ],
+    [
+      17,
+      9,
+      92,
+      227.88,
+      234.64
+    ],
+    [
+      18,
+      6,
+      16,
+      234.64,
+      235.68
+    ],
+    [
+      18,
+      16,
+      59,
+      236.72,
+      238.88
+    ],
+    [
+      19,
+      4,
+      110,
+      239.6,
+      246.4
+    ],
+    [
+      19,
+      110,
+      210,
+      247.48,
+      251.74
+    ],
+    [
+      20,
+      6,
+      33,
+      252.14,
+      253.3
+    ],
+    [
+      21,
+      4,
+      51,
+      253.94,
+      260.33
+    ],
+    [
+      21,
+      51,
+      107,
+      260.95,
+      263.51
+    ],
+    [
+      22,
+      6,
+      37,
+      263.51,
+      265.61
+    ],
+    [
+      22,
+      37,
+      87,
+      266.15,
+      268.39
+    ],
+    [
+      23,
+      4,
+      38,
+      269.03,
+      270.87
+    ],
+    [
+      24,
+      6,
+      65,
+      271.25,
+      275.51
+    ],
+    [
+      25,
+      4,
+      14,
+      275.51,
+      276.13
+    ],
+    [
+      26,
+      10,
+      104,
+      280.49,
+      286.23
+    ],
+    [
+      26,
+      104,
+      144,
+      311.64,
+      315.1
+    ],
+    [
+      27,
+      4,
+      50,
+      318.73,
+      321.54
+    ],
+    [
+      27,
+      50,
+      93,
+      322.16,
+      324.46
+    ],
+    [
+      28,
+      6,
+      26,
+      325.28,
+      327.12
+    ],
+    [
+      28,
+      26,
+      32,
+      327.74,
+      328.22
+    ],
+    [
+      28,
+      32,
+      64,
+      328.62,
+      330
+    ],
+    [
+      28,
+      64,
+      114,
+      330.42,
+      333.56
+    ],
+    [
+      29,
+      4,
+      52,
+      334.36,
+      337.34
+    ],
+    [
+      29,
+      53,
+      90,
+      338.16,
+      341.08
+    ],
+    [
+      30,
+      6,
+      27,
+      341.08,
+      342.62
+    ],
+    [
+      31,
+      4,
+      10,
+      342.62,
+      343.36
+    ],
+    [
+      31,
+      10,
+      211,
+      344.02,
+      357.4
+    ],
+    [
+      32,
+      6,
+      57,
+      357.9,
+      360.86
+    ],
+    [
+      33,
+      4,
+      89,
+      361.52,
+      365.64
+    ],
+    [
+      33,
+      89,
+      109,
+      366.8,
+      368.02
+    ],
+    [
+      33,
+      109,
+      141,
+      368.46,
+      369.88
+    ],
+    [
+      33,
+      141,
+      154,
+      370.16,
+      372.6
+    ],
+    [
+      34,
+      6,
+      79,
+      372.6,
+      375.5
+    ],
+    [
+      35,
+      4,
+      15,
+      376.22,
+      376.62
+    ],
+    [
+      35,
+      15,
+      82,
+      377.14,
+      380.06
+    ],
+    [
+      35,
+      82,
+      111,
+      381.17,
+      382.41
+    ],
+    [
+      36,
+      6,
+      27,
+      383.29,
+      384.51
+    ],
+    [
+      37,
+      4,
+      40,
+      385.27,
+      387.25
+    ],
+    [
+      38,
+      6,
+      23,
+      387.57,
+      392.15
+    ],
+    [
+      39,
+      4,
+      44,
+      392.15,
+      395.73
+    ],
+    [
+      39,
+      45,
+      82,
+      395.73,
+      397.45
+    ],
+    [
+      40,
+      6,
+      71,
+      397.45,
+      404.31
+    ],
+    [
+      41,
+      4,
+      10,
+      405.43,
+      405.53000000000003
+    ],
+    [
+      41,
+      10,
+      51,
+      406.37,
+      408.37
+    ],
+    [
+      41,
+      51,
+      89,
+      408.81,
+      410.29
+    ],
+    [
+      42,
+      6,
+      81,
+      410.57,
+      415.91
+    ],
+    [
+      42,
+      81,
+      150,
+      416.59,
+      425.93
+    ],
+    [
+      43,
+      4,
+      16,
+      426.94,
+      427.82
+    ],
+    [
+      43,
+      16,
+      51,
+      428.88,
+      431.72
+    ],
+    [
+      43,
+      51,
+      94,
+      431.92,
+      433.52
+    ],
+    [
+      44,
+      6,
+      64,
+      434.14,
+      447.68
+    ],
+    [
+      45,
+      4,
+      41,
+      447.68,
+      449.7
+    ],
+    [
+      45,
+      41,
+      98,
+      450.48,
+      453.14
+    ],
+    [
+      46,
+      6,
+      15,
+      453.14,
+      454.34
+    ],
+    [
+      46,
+      15,
+      40,
+      454.86,
+      455.92
+    ],
+    [
+      47,
+      10,
+      39,
+      460.01,
+      461.61
+    ],
+    [
+      47,
+      39,
+      88,
+      462.33,
+      465.19
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-5</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><span><span>Transport</span><span> </span><span>from</span><span> </span><span>Airport</span><span> </span><span>to</span><span> </span><span>Milton</span></span></div><div><div><span><em> (Example) </em><span><span>Distance</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"147\" type=\"text\" value=\"\"></span><span>miles</span></span></span></div><div><strong><span><span>Options</span><span>:</span></span></strong><ul><li><div><span><span>Car</span><span> </span><span>hire</span></span></div><ul><li><span><span>don</span><span>'</span><span>t</span><span> </span><span>want</span><span> </span><span>to</span><span> </span><span>drive</span></span></li></ul></li><li><div><span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><ul><li><span><span>expensive</span></span></li></ul></li><li><div><span><span>Greyhound</span><span> </span><span>bus</span></span></div><ul><li><span><span>$</span><span>15</span><span> </span><span>single</span><span>, $</span><span>27</span><span>.</span><span>50</span><span> </span><span>return</span></span></li><li><span><span>direct</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li><li><span><span>long</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></li><li><div><span><span>Airport</span><span> </span><span>Shuttle</span></span></div><ul><li><span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>service</span></span></li><li><span><span>every</span><span> </span><span>2</span><span> </span><span>hours</span></span></li><li><span><span>$</span><span>35</span><span> </span><span>single</span><span>, $</span><span>65</span><span> </span><span>return</span></span></li><li><span><span>need</span><span> </span><span>to</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li></ul></li></ul></div></div></div></div></div></div><div><div><strong>Questions 6-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>AIRPORT</span><span> </span><span>SHUTTLE</span><span> </span><span>BOOKING</span><span> </span><span>FORM</span></span></div><div><div><span><span>To</span><span>: </span><span>Milton</span></span></div><div><span><span>Date</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>No</span><span>. </span><span>of</span><span> </span><span>passengers</span><span>: </span><span>One</span></span></div><div><span><span>Bus</span><span> </span><span>Time</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>pm</span></span></div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>ticket</span><span>: </span><span>Single</span></span></div><div><span><span>Name</span><span>: </span><span>Janet</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></div><div><span><span>Flight</span><span> </span><span>No</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div><div><span><span>From</span><span>: </span><span>London</span><span> </span><span>Heathrow</span></span></div><div><span><span>Address</span><span> </span><span>in</span><span> </span><span>Milton</span><span>: </span><span>Vacation</span><span> </span><span>Motel</span><span>, </span><span>24</span><span>, </span><span>Kitchener</span><span> </span><span>Street</span></span></div><div><span><span>Fare</span><span>: $</span><span>35</span></span></div><div><span><span>Credit</span><span> </span><span>Card</span><span> </span><span>No</span><span>: (</span><span>Visa</span><span>)</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div></div>"
 }

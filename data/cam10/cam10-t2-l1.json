@@ -124,7 +124,7 @@
       "word": "arrangement",
       "ipa": "/əˈreɪndʒmənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Urbanization & Architecture"
@@ -369,7 +369,7 @@
       "word": "facility",
       "ipa": "/fəˈsɪləti/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Transport & Infrastructure"
@@ -403,7 +403,7 @@
       "word": "frequent",
       "ipa": "/ˈfriːkwənt/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -575,7 +575,7 @@
       "word": "occupation",
       "ipa": "/ˌɒkjuˈpeɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -793,7 +793,7 @@
       "word": "shame",
       "ipa": "/ʃeɪm/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -838,7 +838,7 @@
       "word": "spare",
       "ipa": "/speə(r)/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication",
         "Society & Demographics"
@@ -1016,6 +1016,205 @@
       ],
       "found_in": "passage",
       "context": "I wonder if you could spare a few minutes to do a survey on transport."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "It's actually GT82LC."
+    },
+    {
+      "word": "dentist",
+      "ipa": "/ˈden.tɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Work & Career"
+      ],
+      "meaning_vi": "nha sĩ",
+      "word_family": [
+        "dental (adj.)",
+        "dentistry (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But to see the dentist."
+    },
+    {
+      "word": "lovely",
+      "ipa": "/ˈlʌv.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dễ thương, tốt bụng, đáng mến",
+      "word_family": [
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, lovely.The survey is on behalf of the local council.They'd like to know about what transport you use, and any suggestions for improvement.Uh."
+    },
+    {
+      "word": "normal",
+      "ipa": "/ˈnɔː.məl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Education & Learning",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "bình thường, thông lệ",
+      "word_family": [
+        "norm (n.)",
+        "normal (n.)",
+        "normally (adv.)",
+        "normality (n.)",
+        "normalcy (n.)",
+        "normalize (v.)",
+        "normalise (v.)",
+        "normalization (n.)",
+        "normalisation (n.)",
+        "normative (adj.)",
+        "normatively (adv.)",
+        "abnormal (adj.)",
+        "abnormally (adv.)",
+        "abnormality (n.)",
+        "subnormal (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Actually, it's not for shopping today, which would be my normal reason.Uh."
+    },
+    {
+      "word": "opinion",
+      "ipa": "/əˈpɪn.jən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "ý kiến, quan điểm",
+      "word_family": [
+        "opinionated (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Thanks, and finally, I'd like to ask your opinion on cycling.As you may know, there's a drive in the city to get more people to cycle to work."
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "giải quyết, đề cập đến (một vấn đề)",
+      "word_family": [
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Great, thanks, and can I have your address?"
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "both",
+      "context": "All right, and one more question in this section.What is the reason for you coming into town today?"
+    },
+    {
+      "word": "shower",
+      "ipa": "/ˈʃaʊər/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "phun mưa, tưới phun nhẹ",
+      "word_family": [
+        "shower (n.)",
+        "showery (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Yep.Well, I have thought about it, and where I work, there are no safe places to leave your bikes.OK, and also I'd have to cycle uphill, and on a hot day, I'd arrive at work pretty sweaty.So, I think I need a shower somewhere at work."
+    },
+    {
+      "word": "offering",
+      "ipa": "/ˈɒfərɪŋ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sản phẩm/dịch vụ cung cấp",
+      "word_family": [
+        "offer (n.)",
+        "offer (v.)"
+      ],
+      "found_in": "passage",
+      "context": "And I suppose the last thing is that I wouldn't be all that confident about cycling on such busy roads.I think I'd like to see you offering training for that, you know, I'd feel a lot better about starting if that was the case."
     }
   ],
   "phrasal_verbs": [
@@ -1158,5 +1357,591 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam10/cam10-t2-l1.mp3",
+  "audio_duration": 350.31,
+  "audio_sync": [
+    [
+      0,
+      10,
+      103,
+      0.11,
+      7.14
+    ],
+    [
+      0,
+      103,
+      157,
+      8.52,
+      12.78
+    ],
+    [
+      0,
+      157,
+      222,
+      38.23,
+      42.07
+    ],
+    [
+      0,
+      222,
+      300,
+      42.9,
+      48.94
+    ],
+    [
+      1,
+      12,
+      22,
+      52.62,
+      53.4
+    ],
+    [
+      2,
+      6,
+      10,
+      53.74,
+      53.84
+    ],
+    [
+      3,
+      12,
+      82,
+      54.5,
+      58.04
+    ],
+    [
+      3,
+      82,
+      101,
+      58.48,
+      59.28
+    ],
+    [
+      4,
+      6,
+      9,
+      59.28,
+      59.94
+    ],
+    [
+      4,
+      10,
+      26,
+      59.94,
+      60.96
+    ],
+    [
+      5,
+      12,
+      23,
+      61.12,
+      61.6
+    ],
+    [
+      5,
+      23,
+      68,
+      62.18,
+      64.64
+    ],
+    [
+      5,
+      68,
+      157,
+      65.26,
+      71.22
+    ],
+    [
+      5,
+      158,
+      215,
+      71.22,
+      74.26
+    ],
+    [
+      6,
+      6,
+      30,
+      74.74,
+      76.4
+    ],
+    [
+      7,
+      10,
+      82,
+      76.4,
+      85.56
+    ],
+    [
+      7,
+      82,
+      101,
+      87.11,
+      87.93
+    ],
+    [
+      7,
+      101,
+      202,
+      88.95,
+      95.03
+    ],
+    [
+      7,
+      202,
+      247,
+      96.65,
+      100.31
+    ],
+    [
+      8,
+      12,
+      22,
+      103.92,
+      104.74
+    ],
+    [
+      9,
+      6,
+      10,
+      104.94,
+      105.2
+    ],
+    [
+      10,
+      12,
+      82,
+      105.58,
+      109.5
+    ],
+    [
+      10,
+      82,
+      101,
+      109.84,
+      110.64
+    ],
+    [
+      11,
+      6,
+      9,
+      110.64,
+      111.26
+    ],
+    [
+      11,
+      10,
+      26,
+      111.26,
+      112.28
+    ],
+    [
+      12,
+      12,
+      23,
+      112.28,
+      112.92
+    ],
+    [
+      12,
+      23,
+      68,
+      113.36,
+      116
+    ],
+    [
+      12,
+      68,
+      157,
+      116.6,
+      122.58
+    ],
+    [
+      12,
+      158,
+      215,
+      122.58,
+      125.6
+    ],
+    [
+      13,
+      6,
+      30,
+      126.08,
+      127.76
+    ],
+    [
+      14,
+      12,
+      18,
+      128.32,
+      128.48
+    ],
+    [
+      14,
+      18,
+      61,
+      129.1,
+      131.52
+    ],
+    [
+      14,
+      61,
+      82,
+      131.8,
+      133.54
+    ],
+    [
+      15,
+      6,
+      17,
+      133.98,
+      135
+    ],
+    [
+      16,
+      12,
+      16,
+      135.14,
+      135.66
+    ],
+    [
+      17,
+      6,
+      13,
+      136,
+      136.18
+    ],
+    [
+      18,
+      12,
+      38,
+      136.92,
+      137.84
+    ],
+    [
+      19,
+      6,
+      23,
+      138.54,
+      142.46
+    ],
+    [
+      20,
+      12,
+      55,
+      142.46,
+      145.84
+    ],
+    [
+      21,
+      6,
+      31,
+      146.5,
+      148.9
+    ],
+    [
+      22,
+      12,
+      40,
+      149.7,
+      151.26
+    ],
+    [
+      22,
+      41,
+      66,
+      151.6,
+      152.68
+    ],
+    [
+      23,
+      6,
+      19,
+      152.96,
+      153.38
+    ],
+    [
+      24,
+      12,
+      32,
+      154.1,
+      155.88
+    ],
+    [
+      25,
+      6,
+      27,
+      156.38,
+      159.56
+    ],
+    [
+      26,
+      12,
+      52,
+      159.56,
+      162.06
+    ],
+    [
+      26,
+      52,
+      70,
+      162.54,
+      163.02
+    ],
+    [
+      27,
+      6,
+      46,
+      163.68,
+      165.4
+    ],
+    [
+      27,
+      46,
+      64,
+      165.76,
+      166.58
+    ],
+    [
+      28,
+      12,
+      61,
+      166.58,
+      169.96
+    ],
+    [
+      28,
+      61,
+      111,
+      169.96,
+      173.16
+    ],
+    [
+      29,
+      6,
+      80,
+      173.94,
+      177.5
+    ],
+    [
+      29,
+      81,
+      104,
+      177.5,
+      178.6
+    ],
+    [
+      30,
+      12,
+      26,
+      179.1,
+      180.44
+    ],
+    [
+      31,
+      10,
+      101,
+      184.46,
+      189.98
+    ],
+    [
+      31,
+      101,
+      141,
+      215.44,
+      219.14
+    ],
+    [
+      32,
+      12,
+      156,
+      222.8,
+      232.66
+    ],
+    [
+      32,
+      157,
+      199,
+      232.66,
+      234.62
+    ],
+    [
+      33,
+      6,
+      146,
+      235.36,
+      244.5
+    ],
+    [
+      34,
+      12,
+      28,
+      244.7,
+      245.68
+    ],
+    [
+      35,
+      6,
+      100,
+      246.34,
+      250.52
+    ],
+    [
+      35,
+      100,
+      135,
+      250.6,
+      251.68
+    ],
+    [
+      35,
+      136,
+      164,
+      251.68,
+      253.4
+    ],
+    [
+      36,
+      12,
+      23,
+      253.62,
+      254.28
+    ],
+    [
+      37,
+      6,
+      48,
+      254.94,
+      257.22
+    ],
+    [
+      37,
+      48,
+      76,
+      257.68,
+      258.72
+    ],
+    [
+      37,
+      76,
+      101,
+      258.72,
+      259.94
+    ],
+    [
+      38,
+      12,
+      73,
+      259.94,
+      264.54
+    ],
+    [
+      38,
+      73,
+      154,
+      265,
+      268.8
+    ],
+    [
+      39,
+      6,
+      12,
+      268.94,
+      269.32
+    ],
+    [
+      40,
+      12,
+      139,
+      269.7,
+      276.4
+    ],
+    [
+      41,
+      6,
+      10,
+      276.4,
+      277.56
+    ],
+    [
+      41,
+      10,
+      104,
+      277.56,
+      283
+    ],
+    [
+      41,
+      104,
+      194,
+      283.32,
+      289.2
+    ],
+    [
+      41,
+      194,
+      240,
+      289.48,
+      291.9
+    ],
+    [
+      42,
+      12,
+      18,
+      292.14,
+      292.28
+    ],
+    [
+      43,
+      6,
+      109,
+      292.92,
+      298.62
+    ],
+    [
+      43,
+      109,
+      233,
+      299.56,
+      305.56
+    ],
+    [
+      44,
+      12,
+      41,
+      306.36,
+      308.2
+    ],
+    [
+      44,
+      42,
+      76,
+      308.2,
+      309.34
+    ],
+    [
+      45,
+      6,
+      21,
+      309.7,
+      310.82
+    ],
+    [
+      46,
+      10,
+      39,
+      314.6,
+      316.38
+    ],
+    [
+      46,
+      39,
+      88,
+      316.38,
+      320.36
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Transport</span><span> </span><span>Survey</span></span></div><div><div><span><em> (Example) </em><span><span>Travelled</span><span> </span><span>to</span><span> </span><span>town</span><span> </span><span>today</span><span>: </span><span>by</span><span><input disabled=\"disabled\" placeholder=\"bus\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>Name</span><span>: </span><span>Luisa</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Address</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>White</span><span> </span><span>Stone</span><span> </span><span>Rd</span></span></div><div><span><span>Area</span><span>: </span><span>Bradfield</span></span></div><div><span><span>Postcode</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Occupation</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Reason</span><span> </span><span>for</span><span> </span><span>visit</span><span> </span><span>to</span><span> </span><span>town</span><span>: </span><span>to</span><span> </span><span>go</span><span> </span><span>to</span><span> </span><span>the</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Suggestions</span><span> </span><span>for</span><span> </span><span>improvement</span><span>:</span></span></div><div><ul><li><span><span>better</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>have</span><span> </span><span>more</span><span> </span><span>footpaths</span></span></li><li><span><span>more</span><span> </span><span>frequent</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></li></ul></div><div><span><span>Things</span><span> </span><span>that</span><span> </span><span>would</span><span> </span><span>encourage</span><span> </span><span>cycling</span><span> </span><span>to</span><span> </span><span>work</span><span>:</span></span></div><div><ul><li><span><span>having</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>parking</span><span> </span><span>places</span><span> </span><span>for</span><span> </span><span>bicycles</span></span></li><li><span><span>being</span><span> </span><span>able</span><span> </span><span>to</span><span> </span><span>use</span><span> </span><span>a</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>at</span><span> </span><span>work</span></span></li><li><span><span>the</span><span> </span><span>opportunity</span><span> </span><span>to</span><span> </span><span>have</span><span> </span><span>cycling</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>on</span><span> </span><span>busy</span><span> </span><span>roads</span></span></li></ul></div></div></div></div></div>"
 }

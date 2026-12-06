@@ -713,7 +713,7 @@
       "word": "complex",
       "ipa": "/ˈkɒm.pleks/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation"
       ],
@@ -1329,7 +1329,7 @@
       "word": "chemical",
       "ipa": "/ˈkem.ɪ.kəl/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Health & Medicine"
@@ -1407,7 +1407,7 @@
       "word": "terribly",
       "ipa": "/ˈter.ə.bli/",
       "pos": "adv",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1514,7 +1514,7 @@
       "word": "producer",
       "ipa": "/prəˈdjuː.sər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Business & Economy"
@@ -1754,7 +1754,7 @@
       "word": "transport",
       "ipa": "/trænˈspɔːt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure"
       ],
@@ -1858,7 +1858,7 @@
       "word": "investigate",
       "ipa": "/ɪnˈves.tɪ.ɡeɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Science & Space"
@@ -1959,7 +1959,7 @@
       "word": "competitor",
       "ipa": "/kəmˈpet.ɪ.tər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -2058,7 +2058,7 @@
       "word": "commercial",
       "ipa": "/kəˈmɜː.ʃəl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -2315,7 +2315,7 @@
       "word": "impact",
       "ipa": "/ˈɪm.pækt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Business & Economy"
@@ -2328,12 +2328,384 @@
       ],
       "found_in": "question",
       "context": "the impact on food producers"
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Nor me.But I found an interesting article about ice houses.I'd seen some 18th- and 19th-century ones here in the UK, so I knew they were often built in a shady area.Or underground, close to lakes that might freeze in the winter.Then block…"
+    },
+    {
+      "word": "choice",
+      "ipa": "/tʃɔɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "sự lựa chọn",
+      "word_family": [
+        "choice (adj.)",
+        "choose (v.)",
+        "choosy (adj.)",
+        "choosiness (n.)",
+        "chosen (adj.)",
+        "chooser (n.)",
+        "unchosen (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "True.I suppose manufacturers encourage people to spend more by making them different colors and designs.I'm sure when my parents bought their first fridge, they had hardly any choice."
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thảo luận, bàn bạc",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Part 3.You will hear two students of social history called Annie and Jack discussing their presentation about refrigeration.You have some time to look at questions 21 to 24.Now listen carefully and answer questions 21 to 24."
+    },
+    {
+      "word": "discussion",
+      "ipa": "/dɪˈskʌʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "cuộc thảo luận",
+      "word_family": [
+        "discuss (v.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Before you hear the rest of the discussion, you have some time to look at questions 25 to 30.Now listen and answer questions 25 to 30."
+    },
+    {
+      "word": "especially",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đặc biệt là",
+      "word_family": [
+        "especial (adj.)",
+        "special (adj.)",
+        "special (n.)",
+        "specialist (adj./n.)",
+        "specialize (v.)",
+        "specialization (n.)",
+        "specialty (n.)",
+        "specially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "That sounds a lot, especially because fridges hardly ever break down."
+    },
+    {
+      "word": "fridge",
+      "ipa": "/frɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tủ lạnh",
+      "word_family": [
+        "refrigerate (v.)",
+        "refrigeration (n.)",
+        "refrigerator (n.)",
+        "refrigerated (adj.)",
+        "refrigerant (n.)",
+        "refrigerant (adj.)"
+      ],
+      "found_in": "both",
+      "context": "I wouldn't be surprised.I also came across an article about modern domestic fridges.Several different technologies are used, but they were too complex for me to understand."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Nor me.But I found an interesting article about ice houses.I'd seen some 18th- and 19th-century ones here in the UK, so I knew they were often built in a shady area.Or unde…"
+    },
+    {
+      "word": "lake",
+      "ipa": "/leɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hồ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "…ntury ones here in the UK, so I knew they were often built in a shady area.Or underground, close to lakes that might freeze in the winter.Then blocks of ice could be cut and stored in the icehouse.But I didn't realize that insulating the blocks with…"
+    },
+    {
+      "word": "medicine",
+      "ipa": "/ˈmed.ɪ.sən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning"
+      ],
+      "meaning_vi": "ngành y, y học",
+      "word_family": [
+        "medical (adj.)",
+        "medical (n.)",
+        "medically (adv.)",
+        "medicinal (adj.)",
+        "medicinally (adv.)",
+        "medicate (v.)",
+        "medication (n.)",
+        "medicated (adj.)",
+        "medic (n.)"
+      ],
+      "found_in": "passage",
+      "context": "No, I suppose flowers and medicines are refrigerated, too."
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…and the snow were then sold.The ice cost more than the snow, and my guess is that only the wealthy members of society could afford it."
+    },
+    {
+      "word": "plenty",
+      "ipa": "/ˈplenti/",
+      "pos": "pron",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "rất nhiều, dồi dào",
+      "word_family": [
+        "plenty (n.)",
+        "plenty (adv.)",
+        "plentiful (adj.)",
+        "plentifully (adv.)",
+        "plentifulness (n.)"
+      ],
+      "found_in": "both",
+      "context": "Exactly.At least there are now plenty of organizations that will recycle most of the components safely, but of course some people just dump old fridges in the countryside."
+    },
+    {
+      "word": "technology",
+      "ipa": "/tekˈnɒl.ə.dʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Education & Learning",
+        "Science & Space",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "công nghệ",
+      "word_family": [
+        "technological (adj.)",
+        "technologically (adv.)",
+        "technologist (n.)"
+      ],
+      "found_in": "both",
+      "context": "I wouldn't be surprised.I also came across an article about modern domestic fridges.Several different technologies are used, but they were too complex for me to understand."
+    },
+    {
+      "word": "topic",
+      "ipa": "/ˈtɒpɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "chủ đề, đề tài",
+      "word_family": [
+        "topical (adj.)",
+        "topically (adv.)",
+        "topicality (n.)"
+      ],
+      "found_in": "both",
+      "context": "Right, let's make a list of topics to cover in our presentation, and decide who's going to do more research on them.Then later we can get together and plan the next step."
+    },
+    {
+      "word": "truck",
+      "ipa": "/trʌk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "xe tải",
+      "word_family": [
+        "truck (v.)",
+        "trucker (n.)",
+        "trucking (n.)",
+        "truckload (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Thanks.Then there's transport, and the difference that refrigerated trucks have made.I wouldn't mind having a go at that."
+    },
+    {
+      "word": "imported",
+      "ipa": "/ɪmˈpɔːtɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "nhập khẩu",
+      "word_family": [
+        "import (n.)",
+        "import (v.)",
+        "importation (n.)",
+        "importer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Yes, pits were dug in the ground, and snow was imported from the mountains.Even though they were at quite a distance, the snow was stored in the pits.Ice formed at the bottom of it, both the ice an…"
+    },
+    {
+      "word": "milk",
+      "ipa": "/mɪlk/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "vắt sữa",
+      "word_family": [
+        "milk (n.)",
+        "milky (adj.)",
+        "milkiness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Don't forget trains too.I read something about milk and butter being transported in refrigerated railroad cars in the USA, right back in the 1840s."
+    },
+    {
+      "word": "rid",
+      "ipa": "/rɪd/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Technology & Innovation",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "loại bỏ, rút sạch khỏi",
+      "word_family": [
+        "riddance (n.)",
+        "rid (adj.)"
+      ],
+      "found_in": "both",
+      "context": "You have to wonder what happens when people get rid of old ones."
+    },
+    {
+      "word": "refrigerated",
+      "ipa": "/rɪˈfrɪdʒ.ə.reɪ.tɪd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "được làm lạnh, bảo quản lạnh",
+      "word_family": [
+        "refrigerate (v.)",
+        "refrigeration (n.)",
+        "refrigerator (n.)",
+        "refrigerant (n.)",
+        "refrigerant (adj.)",
+        "fridge (n.)"
+      ],
+      "found_in": "both",
+      "context": "OK, how about starting with how useful refrigeration is, and the range of goods that are refrigerated nowadays?Because of course, it's not just food and drinks."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "come across",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -2343,7 +2715,7 @@
     },
     {
       "phrase": "get rid of",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -2384,7 +2756,7 @@
     },
     {
       "phrase": "deal with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -2547,5 +2919,570 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam15/cam15-t4-l3.mp3",
+  "audio_duration": 418.32,
+  "audio_sync": [
+    [
+      0,
+      10,
+      17,
+      0,
+      0.86
+    ],
+    [
+      0,
+      17,
+      134,
+      2.61,
+      10.39
+    ],
+    [
+      0,
+      134,
+      183,
+      12.53,
+      16.15
+    ],
+    [
+      0,
+      183,
+      234,
+      46.54,
+      51.1
+    ],
+    [
+      1,
+      6,
+      15,
+      54.42,
+      55.16
+    ],
+    [
+      1,
+      15,
+      111,
+      55.84,
+      61.62
+    ],
+    [
+      2,
+      5,
+      17,
+      61.86,
+      62.5
+    ],
+    [
+      2,
+      17,
+      73,
+      62.88,
+      65.34
+    ],
+    [
+      3,
+      6,
+      13,
+      65.58,
+      66.14
+    ],
+    [
+      3,
+      13,
+      65,
+      66.5,
+      69.62
+    ],
+    [
+      3,
+      65,
+      171,
+      70.36,
+      77.84
+    ],
+    [
+      3,
+      171,
+      234,
+      77.84,
+      81.92
+    ],
+    [
+      3,
+      234,
+      293,
+      82.56,
+      86.5
+    ],
+    [
+      3,
+      293,
+      397,
+      86.5,
+      93.62
+    ],
+    [
+      3,
+      397,
+      438,
+      94.2,
+      96.76
+    ],
+    [
+      4,
+      5,
+      24,
+      96.98,
+      97.7
+    ],
+    [
+      5,
+      6,
+      81,
+      98,
+      103
+    ],
+    [
+      5,
+      81,
+      156,
+      103.68,
+      108.36
+    ],
+    [
+      5,
+      156,
+      229,
+      109.26,
+      113.6
+    ],
+    [
+      5,
+      229,
+      335,
+      114.2,
+      121.02
+    ],
+    [
+      6,
+      5,
+      29,
+      121.22,
+      122.08
+    ],
+    [
+      6,
+      29,
+      89,
+      123.14,
+      126.2
+    ],
+    [
+      6,
+      89,
+      177,
+      127.24,
+      131.2
+    ],
+    [
+      7,
+      6,
+      70,
+      131.76,
+      134.9
+    ],
+    [
+      8,
+      5,
+      72,
+      135.38,
+      137.9
+    ],
+    [
+      9,
+      6,
+      14,
+      138.34,
+      138.74
+    ],
+    [
+      9,
+      14,
+      177,
+      139.66,
+      148.94
+    ],
+    [
+      10,
+      5,
+      60,
+      149.6,
+      152.1
+    ],
+    [
+      10,
+      60,
+      113,
+      152.78,
+      156.06
+    ],
+    [
+      11,
+      6,
+      75,
+      156.58,
+      160.9
+    ],
+    [
+      12,
+      5,
+      18,
+      161.06,
+      161.5
+    ],
+    [
+      12,
+      18,
+      84,
+      161.96,
+      165.48
+    ],
+    [
+      12,
+      84,
+      114,
+      165.9,
+      167.76
+    ],
+    [
+      12,
+      114,
+      247,
+      168.28,
+      174.52
+    ],
+    [
+      13,
+      6,
+      11,
+      175.12,
+      175.3
+    ],
+    [
+      13,
+      11,
+      110,
+      176.08,
+      181.78
+    ],
+    [
+      13,
+      110,
+      189,
+      182.52,
+      186.44
+    ],
+    [
+      14,
+      5,
+      38,
+      186.82,
+      188.5
+    ],
+    [
+      15,
+      10,
+      103,
+      192.05,
+      198.27
+    ],
+    [
+      15,
+      103,
+      144,
+      228.61,
+      232.92
+    ],
+    [
+      16,
+      5,
+      121,
+      236.52,
+      241.64
+    ],
+    [
+      16,
+      121,
+      175,
+      242.08,
+      244.7
+    ],
+    [
+      17,
+      6,
+      117,
+      245.02,
+      253
+    ],
+    [
+      17,
+      117,
+      166,
+      253.7,
+      256.38
+    ],
+    [
+      18,
+      5,
+      63,
+      256.38,
+      260.32
+    ],
+    [
+      19,
+      6,
+      20,
+      260.94,
+      261.38
+    ],
+    [
+      19,
+      21,
+      37,
+      262.16,
+      263.16
+    ],
+    [
+      19,
+      37,
+      69,
+      263.54,
+      265.36
+    ],
+    [
+      20,
+      5,
+      27,
+      265.58,
+      266.74
+    ],
+    [
+      20,
+      27,
+      86,
+      267.8,
+      270.16
+    ],
+    [
+      20,
+      86,
+      164,
+      270.88,
+      274.56
+    ],
+    [
+      20,
+      164,
+      246,
+      274.92,
+      279.42
+    ],
+    [
+      20,
+      246,
+      277,
+      280.2,
+      281.24
+    ],
+    [
+      21,
+      6,
+      41,
+      281.24,
+      284.02
+    ],
+    [
+      21,
+      41,
+      53,
+      284.02,
+      285.14
+    ],
+    [
+      22,
+      5,
+      66,
+      285.78,
+      288.32
+    ],
+    [
+      23,
+      6,
+      71,
+      289.3,
+      294.88
+    ],
+    [
+      23,
+      71,
+      204,
+      295.8,
+      303.78
+    ],
+    [
+      23,
+      204,
+      228,
+      304.62,
+      306.06
+    ],
+    [
+      24,
+      5,
+      50,
+      306.4,
+      308.36
+    ],
+    [
+      25,
+      6,
+      179,
+      308.9,
+      319.16
+    ],
+    [
+      26,
+      5,
+      11,
+      319.68,
+      319.78000000000003
+    ],
+    [
+      26,
+      11,
+      112,
+      320.66,
+      324.94
+    ],
+    [
+      26,
+      112,
+      170,
+      325.46,
+      327.68
+    ],
+    [
+      27,
+      6,
+      36,
+      328.06,
+      329.8
+    ],
+    [
+      27,
+      36,
+      88,
+      330.5,
+      333.34
+    ],
+    [
+      28,
+      5,
+      29,
+      333.64,
+      334.88
+    ],
+    [
+      29,
+      6,
+      13,
+      334.88,
+      335.62
+    ],
+    [
+      29,
+      13,
+      91,
+      336.64,
+      341.8
+    ],
+    [
+      29,
+      91,
+      127,
+      342.52,
+      344.16
+    ],
+    [
+      30,
+      5,
+      29,
+      344.56,
+      345.8
+    ],
+    [
+      30,
+      29,
+      152,
+      346.5,
+      353.64
+    ],
+    [
+      31,
+      6,
+      41,
+      354,
+      356.04
+    ],
+    [
+      32,
+      5,
+      59,
+      356.04,
+      358.76
+    ],
+    [
+      32,
+      59,
+      113,
+      359.3,
+      361.24
+    ],
+    [
+      33,
+      6,
+      39,
+      361.24,
+      363.62
+    ],
+    [
+      33,
+      39,
+      228,
+      364.26,
+      375.76
+    ],
+    [
+      34,
+      5,
+      23,
+      376.22,
+      377.48
+    ],
+    [
+      35,
+      10,
+      36,
+      380.93,
+      382.61
+    ],
+    [
+      35,
+      36,
+      92,
+      382.61,
+      388.38
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21-24</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Presentation</span><span> </span><span>about</span><span> </span><span>refrigeration</span></span></div><div><div><div><span><span>21</span></span><span><span>What</span><span> </span><span>did</span><span> </span><span>Annie</span><span> </span><span>discover</span><span> </span><span>from</span><span> </span><span>reading</span><span> </span><span>about</span><span> </span><span>icehouses</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>why</span><span> </span><span>they</span><span> </span><span>were</span><span> </span><span>first</span><span> </span><span>created</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>how</span><span> </span><span>the</span><span> </span><span>ice</span><span> </span><span>was</span><span> </span><span>kept</span><span> </span><span>frozen</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>where</span><span> </span><span>they</span><span> </span><span>were</span><span> </span><span>located</span></span></span></span></div></div></div></div><div><div><span><span>22</span></span><span><span>What</span><span> </span><span>point</span><span> </span><span>does</span><span> </span><span>Annie</span><span> </span><span>make</span><span> </span><span>about</span><span> </span><span>refrigeration</span><span> </span><span>in</span><span> </span><span>ancient</span><span> </span><span>Rome</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>It</span><span> </span><span>became</span><span> </span><span>a</span><span> </span><span>commercial</span><span> </span><span>business</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>It</span><span> </span><span>used</span><span> </span><span>snow</span><span> </span><span>from</span><span> </span><span>nearby</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>It</span><span> </span><span>took</span><span> </span><span>a</span><span> </span><span>long</span><span> </span><span>time</span><span> </span><span>to</span><span> </span><span>become</span><span> </span><span>popular</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>23</span></span><span><span>In</span><span> </span><span>connection</span><span> </span><span>with</span><span> </span><span>modern</span><span> </span><span>refrigerators</span><span>, </span><span>both</span><span> </span><span>Annie</span><span> </span><span>and</span><span> </span><span>Jack</span><span> </span><span>are</span><span> </span><span>worried</span><span> </span><span>about</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>complexity</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>technology</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>fact</span><span> </span><span>that</span><span> </span><span>some</span><span> </span><span>are</span><span> </span><span>disposed</span><span> </span><span>of</span><span> </span><span>irresponsibly</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>the</span><span> </span><span>large</span><span> </span><span>number</span><span> </span><span>that</span><span> </span><span>quickly</span><span> </span><span>break</span><span> </span><span>down</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>24</span></span><span><span>What</span><span> </span><span>do</span><span> </span><span>Jack</span><span> </span><span>and</span><span> </span><span>Annie</span><span> </span><span>agree</span><span> </span><span>regarding</span><span> </span><span>domestic</span><span> </span><span>fridges</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>They</span><span> </span><span>are</span><span> </span><span>generally</span><span> </span><span>good</span><span> </span><span>value</span><span> </span><span>for</span><span> </span><span>money</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>There</span><span> </span><span>are</span><span> </span><span>plenty</span><span> </span><span>of</span><span> </span><span>useful</span><span> </span><span>variations</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>They</span><span> </span><span>are</span><span> </span><span>more</span><span> </span><span>useful</span><span> </span><span>than</span><span> </span><span>other</span><span> </span><span>domestic</span><span> </span><span>appliances</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 25-30</strong></div><div><div><p>Who is going to do research into each topic?</p><p>Choose the correct letter, <strong>A-C</strong>, next to Questions 25-30.</p></div><div><div><div><span><span>People</span></span></div><ul><li><span>A.</span><span><span>Annie</span></span></li><li><span>B.</span><span><span>Jack</span></span></li><li><span>C.</span><span><span>both</span><span> </span><span>Annie</span><span> </span><span>and</span><span> </span><span>Jack</span></span></li></ul></div><div><div><span><span>Topics</span></span></div><div><span><span>25</span></span><span><span>the</span><span> </span><span>goods</span><span> </span><span>that</span><span> </span><span>are</span><span> </span><span>refrigerated</span><span><button type=\"button\"><span><span>25</span></span></button></span></span></div><div><span><span>26</span></span><span><span>the</span><span> </span><span>effects</span><span> </span><span>on</span><span> </span><span>health</span><span><button type=\"button\"><span><span>26</span></span></button></span></span></div><div><span><span>27</span></span><span><span>the</span><span> </span><span>impact</span><span> </span><span>on</span><span> </span><span>food</span><span> </span><span>producers</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div><div><span><span>28</span></span><span><span>the</span><span> </span><span>impact</span><span> </span><span>on</span><span> </span><span>cities</span><span><button type=\"button\"><span><span>28</span></span></button></span></span></div><div><span><span>29</span></span><span><span>refrigerated</span><span> </span><span>transport</span><span><button type=\"button\"><span><span>29</span></span></button></span></span></div><div><span><span>30</span></span><span><span>domestic</span><span> </span><span>fridges</span><span><button type=\"button\"><span><span>30</span></span></button></span></span></div></div></div></div></div>"
 }

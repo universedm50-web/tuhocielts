@@ -140,7 +140,7 @@
       "word": "tutor",
       "ipa": "/ˈtjuːtər/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -731,7 +731,7 @@
       "word": "unsure",
       "ipa": "/ʌnˈʃʊər/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1087,7 +1087,7 @@
       "word": "reinforce",
       "ipa": "/ˌriːɪnˈfɔːs/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -1706,12 +1706,317 @@
       ],
       "found_in": "question",
       "context": "(C) to introduce a new concept"
+    },
+    {
+      "word": "activity",
+      "ipa": "/ækˈtɪv.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Work & Career"
+      ],
+      "meaning_vi": "hoạt động",
+      "word_family": [
+        "act (n.)",
+        "act (v.)",
+        "acting (n.)",
+        "acting (adj.)",
+        "action (n.)",
+        "actionable (adj.)",
+        "activate (v.)",
+        "activation (n.)",
+        "active (adj.)",
+        "actively (adv.)",
+        "activism (n.)",
+        "activist (n.)",
+        "actor (n.)",
+        "actress (n.)",
+        "deactivate (v.)",
+        "deactivation (n.)",
+        "inactivate (v.)",
+        "inaction (n.)",
+        "inactive (adj.)",
+        "inactivity (n.)"
+      ],
+      "found_in": "both",
+      "context": "Part 3, following instructions from their tutor, you will hear two trainee teachers discussing the use of origami, a paper folding activity in the classroom."
+    },
+    {
+      "word": "anyway",
+      "ipa": "/ˈen.i.weɪ/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "dù sao đi nữa, nhân tiện",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Well, anyway, I think we should try it out in our maths teaching practice with Year 3."
+    },
+    {
+      "word": "badly",
+      "ipa": "/ˈbæd.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tệ hại, nghiêm trọng",
+      "word_family": [
+        "bad (adj.)",
+        "bad (n.)",
+        "badness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "But in the end, hers didn't turn out too badly."
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thảo luận, bàn bạc",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Part 3, following instructions from their tutor, you will hear two trainee teachers discussing the use of origami, a paper folding activity in the classroom."
+    },
+    {
+      "word": "especially",
+      "ipa": "/ɪˈspeʃ.əl.i/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "đặc biệt là",
+      "word_family": [
+        "especial (adj.)",
+        "special (adj.)",
+        "special (n.)",
+        "specialist (adj./n.)",
+        "specialize (v.)",
+        "specialization (n.)",
+        "specialty (n.)",
+        "specially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, teachers may just feel it's not that appealing to children who are used to doing everything on computers, especially boys."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It was interesting to see the educational skills the children were developing by doing origami."
+    },
+    {
+      "word": "practice",
+      "ipa": "/ˈpræk.tɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Science & Space"
+      ],
+      "meaning_vi": "tập quán, thông lệ, hoạt động thực tiễn",
+      "word_family": [
+        "practice (v.)",
+        "practise (v.)",
+        "practical (adj.)",
+        "impractical (adj.)",
+        "practicality (n.)",
+        "practically (adv.)",
+        "practitioner (n.)",
+        "practiced (adj.)",
+        "practised (adj.)",
+        "practicing (adj.)",
+        "practising (adj.)",
+        "unpracticed (adj.)",
+        "unpractised (adj.)"
+      ],
+      "found_in": "both",
+      "context": "And although these kids had no problems with folding the paper, with younger children you could do origami to help practice fine motor skills."
+    },
+    {
+      "word": "prepare",
+      "ipa": "/prɪˈpeə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chuẩn bị, đào tạo sẵn sàng",
+      "word_family": [
+        "preparation (n.)",
+        "preparatory (adj.)",
+        "prepared (adj.)",
+        "unprepared (adj.)",
+        "preparedness (n.)",
+        "unpreparedness (n.)",
+        "prep (n.)",
+        "prep (v.)"
+      ],
+      "found_in": "passage",
+      "context": "I think it would have taken me ages to prepare examples showing each of the steps involved in making the bird."
+    },
+    {
+      "word": "skill",
+      "ipa": "/skɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "kỹ năng, tay nghề",
+      "word_family": [
+        "skilled (adj.)",
+        "unskilled (adj.)",
+        "skilful (adj.)",
+        "skilfully (adv.)",
+        "skilfulness (n.)",
+        "unskilful (adj.)",
+        "skillful (adj.)",
+        "skillfully (adv.)"
+      ],
+      "found_in": "both",
+      "context": "It was interesting to see the educational skills the children were developing by doing origami."
+    },
+    {
+      "word": "bet",
+      "ipa": "/bet/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "đánh cược, chắc chắn rằng",
+      "word_family": [
+        "bet (n.)",
+        "betting (n.)",
+        "bettor (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I bet it's because so many teachers are clumsy like me."
+    },
+    {
+      "word": "motivated",
+      "ipa": "/ˈməʊtɪveɪtɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "có động lực, nhiệt huyết",
+      "word_family": [
+        "motivate (v.)",
+        "unmotivated (adj.)",
+        "motivating (adj.)",
+        "motivation (n.)",
+        "motivational (adj.)",
+        "motivator (n.)",
+        "motive (n.)",
+        "motive (adj.)",
+        "demotivate (v.)",
+        "demotivated (adj.)",
+        "demotivating (adj.)",
+        "demotivation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "And that motivated her to try harder."
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "passage",
+      "context": "I think one reason why the origami activity worked so well in this class was that the teacher was well prepared."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "work out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -1751,7 +2056,7 @@
     },
     {
       "phrase": "try out",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1812,7 +2117,7 @@
     },
     {
       "phrase": "come up",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1947,5 +2252,528 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam18/cam18-t4-l3.mp3",
+  "audio_duration": 417.61,
+  "audio_sync": [
+    [
+      0,
+      11,
+      168,
+      0.05,
+      12.1
+    ],
+    [
+      0,
+      169,
+      225,
+      13.35,
+      17.79
+    ],
+    [
+      0,
+      226,
+      277,
+      53.01,
+      57.69
+    ],
+    [
+      1,
+      7,
+      161,
+      61.36,
+      71.02
+    ],
+    [
+      1,
+      162,
+      215,
+      72.16,
+      74.86
+    ],
+    [
+      2,
+      5,
+      147,
+      76.02,
+      84.14
+    ],
+    [
+      2,
+      148,
+      194,
+      84.7,
+      87.32
+    ],
+    [
+      3,
+      5,
+      12,
+      87.68,
+      88.12
+    ],
+    [
+      3,
+      13,
+      108,
+      88.72,
+      93.94
+    ],
+    [
+      3,
+      109,
+      235,
+      94.64,
+      101.76
+    ],
+    [
+      4,
+      5,
+      18,
+      101.92,
+      102.4
+    ],
+    [
+      4,
+      19,
+      206,
+      103.04,
+      113.74
+    ],
+    [
+      4,
+      207,
+      254,
+      114.38,
+      116.86
+    ],
+    [
+      5,
+      5,
+      39,
+      117.26,
+      119.46
+    ],
+    [
+      5,
+      40,
+      154,
+      120.46,
+      126.7
+    ],
+    [
+      6,
+      5,
+      58,
+      127.02,
+      129.6
+    ],
+    [
+      6,
+      59,
+      201,
+      130.36,
+      138.74
+    ],
+    [
+      7,
+      5,
+      16,
+      139.88,
+      139.98
+    ],
+    [
+      7,
+      17,
+      81,
+      140.89,
+      144.93
+    ],
+    [
+      7,
+      82,
+      131,
+      145.51,
+      148.55
+    ],
+    [
+      8,
+      5,
+      20,
+      148.89,
+      149.81
+    ],
+    [
+      9,
+      5,
+      14,
+      149.81,
+      151.09
+    ],
+    [
+      9,
+      15,
+      36,
+      151.89,
+      153.41
+    ],
+    [
+      10,
+      5,
+      102,
+      154.03,
+      160.05
+    ],
+    [
+      11,
+      5,
+      59,
+      160.79,
+      164.43
+    ],
+    [
+      11,
+      60,
+      113,
+      164.95,
+      168.37
+    ],
+    [
+      12,
+      5,
+      29,
+      168.87,
+      170.31
+    ],
+    [
+      12,
+      30,
+      46,
+      171.09,
+      172.35
+    ],
+    [
+      12,
+      47,
+      106,
+      173.21,
+      176.87
+    ],
+    [
+      13,
+      5,
+      9,
+      177.33,
+      177.43
+    ],
+    [
+      13,
+      10,
+      96,
+      177.85,
+      182.33
+    ],
+    [
+      13,
+      97,
+      124,
+      183.38,
+      184.9
+    ],
+    [
+      14,
+      5,
+      109,
+      185.82,
+      192.28
+    ],
+    [
+      14,
+      110,
+      147,
+      192.7,
+      194.84
+    ],
+    [
+      15,
+      5,
+      60,
+      195.24,
+      198.32
+    ],
+    [
+      16,
+      5,
+      8,
+      198.66,
+      199
+    ],
+    [
+      17,
+      5,
+      26,
+      200.24,
+      202.22
+    ],
+    [
+      17,
+      27,
+      113,
+      202.9,
+      209.42
+    ],
+    [
+      18,
+      5,
+      83,
+      209.94,
+      214
+    ],
+    [
+      19,
+      5,
+      16,
+      214,
+      214.94
+    ],
+    [
+      19,
+      17,
+      76,
+      216.05,
+      219.93
+    ],
+    [
+      20,
+      5,
+      62,
+      220.35,
+      223.11
+    ],
+    [
+      21,
+      5,
+      57,
+      223.45,
+      226.65
+    ],
+    [
+      21,
+      58,
+      105,
+      226.89,
+      229.79
+    ],
+    [
+      22,
+      5,
+      66,
+      230.29,
+      233.73
+    ],
+    [
+      23,
+      5,
+      9,
+      233.73,
+      237.89
+    ],
+    [
+      24,
+      11,
+      104,
+      237.89,
+      243.91
+    ],
+    [
+      24,
+      105,
+      146,
+      269.3,
+      272.88
+    ],
+    [
+      25,
+      5,
+      117,
+      276.38,
+      283.62
+    ],
+    [
+      26,
+      5,
+      11,
+      283.62,
+      284.32
+    ],
+    [
+      26,
+      12,
+      122,
+      285.06,
+      291.34
+    ],
+    [
+      26,
+      123,
+      155,
+      291.6,
+      293.92
+    ],
+    [
+      26,
+      156,
+      298,
+      294.4,
+      302.22
+    ],
+    [
+      27,
+      5,
+      80,
+      302.5,
+      307.26
+    ],
+    [
+      28,
+      5,
+      54,
+      307.74,
+      310.62
+    ],
+    [
+      28,
+      55,
+      80,
+      311.16,
+      312.66
+    ],
+    [
+      29,
+      5,
+      133,
+      313.22,
+      320.34
+    ],
+    [
+      29,
+      134,
+      172,
+      321,
+      322.72
+    ],
+    [
+      30,
+      5,
+      22,
+      323.14,
+      323.86
+    ],
+    [
+      30,
+      23,
+      69,
+      324.08,
+      326.7
+    ],
+    [
+      30,
+      70,
+      125,
+      327.58,
+      331.36
+    ],
+    [
+      31,
+      5,
+      17,
+      332,
+      332.66
+    ],
+    [
+      31,
+      18,
+      78,
+      333.14,
+      335.9
+    ],
+    [
+      32,
+      5,
+      91,
+      335.9,
+      342.22
+    ],
+    [
+      32,
+      92,
+      232,
+      342.78,
+      351.66
+    ],
+    [
+      32,
+      233,
+      326,
+      352.24,
+      358.58
+    ],
+    [
+      33,
+      5,
+      15,
+      359,
+      359.52
+    ],
+    [
+      33,
+      16,
+      84,
+      360.16,
+      363.34
+    ],
+    [
+      33,
+      85,
+      177,
+      363.98,
+      369.76
+    ],
+    [
+      34,
+      5,
+      8,
+      370.4,
+      370.5
+    ],
+    [
+      34,
+      9,
+      84,
+      370.84,
+      375.4
+    ],
+    [
+      35,
+      7,
+      35,
+      376.28,
+      381.19
+    ],
+    [
+      36,
+      11,
+      37,
+      381.19,
+      383.05
+    ],
+    [
+      36,
+      38,
+      94,
+      383.71,
+      387.67
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21 and 22</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>21-22</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>educational</span><span> </span><span>skills</span><span> </span><span>were</span><span> </span><span>shown</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>video</span><span> </span><span>of</span><span> </span><span>children</span><span> </span><span>doing</span><span> </span><span>origami</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>solving</span><span> </span><span>problems</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>following</span><span> </span><span>instructions</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>working</span><span> </span><span>cooperatively</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>learning</span><span> </span><span>through</span><span> </span><span>play</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>developing</span><span> </span><span>hand-eye</span><span> </span><span>coordination</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 23-27</strong></div><div><div><p>Which comment do the students make about each of the following children in the video?</p><p>Choose the correct letter, <strong>A-G</strong>, next to Questions 23-27.</p></div><div><div><div><span><span>Comments</span></span></div><ul><li><span>A.</span><span><span>demonstrated</span><span> </span><span>independence</span></span></li><li><span>B.</span><span><span>asked</span><span> </span><span>for</span><span> </span><span>teacher</span><span> </span><span>support</span></span></li><li><span>C.</span><span><span>developed</span><span> </span><span>a</span><span> </span><span>competitive</span><span> </span><span>attitude</span></span></li><li><span>D.</span><span><span>seemed</span><span> </span><span>to</span><span> </span><span>find</span><span> </span><span>the</span><span> </span><span>activity</span><span> </span><span>calming</span></span></li><li><span>E.</span><span><span>seemed</span><span> </span><span>pleased</span><span> </span><span>with</span><span> </span><span>the</span><span> </span><span>results</span></span></li><li><span>F.</span><span><span>seemed</span><span> </span><span>confused</span></span></li><li><span>G.</span><span><span>seemed</span><span> </span><span>to</span><span> </span><span>find</span><span> </span><span>the</span><span> </span><span>activity</span><span> </span><span>easy</span></span></li></ul></div><div><div><span><span>Children</span></span></div><div><span><span>23</span></span><span><span>Sid</span><span><button type=\"button\"><span><span>23</span></span></button></span></span></div><div><span><span>24</span></span><span><span>Jack</span><span><button type=\"button\"><span><span>24</span></span></button></span></span></div><div><span><span>25</span></span><span><span>Naomi</span><span><button type=\"button\"><span><span>25</span></span></button></span></span></div><div><span><span>26</span></span><span><span>Anya</span><span><button type=\"button\"><span><span>26</span></span></button></span></span></div><div><span><span>27</span></span><span><span>Zara</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 28-30</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>28</span></span><span><span>Before</span><span> </span><span>starting</span><span> </span><span>an</span><span> </span><span>origami</span><span> </span><span>activity</span><span> </span><span>in</span><span> </span><span>class</span><span>, </span><span>the</span><span> </span><span>students</span><span> </span><span>think</span><span> </span><span>it</span><span> </span><span>is</span><span> </span><span>important</span><span> </span><span>for</span><span> </span><span>the</span><span> </span><span>teacher</span><span> </span><span>to</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>make</span><span> </span><span>models</span><span> </span><span>that</span><span> </span><span>demonstrate</span><span> </span><span>the</span><span> </span><span>different</span><span> </span><span>stages</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>check</span><span> </span><span>children</span><span> </span><span>understand</span><span> </span><span>the</span><span> </span><span>terminology</span><span> </span><span>involved</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>tell</span><span> </span><span>children</span><span> </span><span>not</span><span> </span><span>to</span><span> </span><span>worry</span><span> </span><span>if</span><span> </span><span>they</span><span> </span><span>find</span><span> </span><span>the</span><span> </span><span>activity</span><span> </span><span>difficult</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>29</span></span><span><span>The</span><span> </span><span>students</span><span> </span><span>agree</span><span> </span><span>that</span><span> </span><span>some</span><span> </span><span>teachers</span><span> </span><span>might</span><span> </span><span>be</span><span> </span><span>unwilling</span><span> </span><span>to</span><span> </span><span>use</span><span> </span><span>origami</span><span> </span><span>inclass</span><span> </span><span>because</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>they</span><span> </span><span>may</span><span> </span><span>not</span><span> </span><span>think</span><span> </span><span>that</span><span> </span><span>crafts</span><span> </span><span>are</span><span> </span><span>important</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>they</span><span> </span><span>may</span><span> </span><span>not</span><span> </span><span>have</span><span> </span><span>the</span><span> </span><span>necessary</span><span> </span><span>skills</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>they</span><span> </span><span>may</span><span> </span><span>worry</span><span> </span><span>that</span><span> </span><span>it</span><span> </span><span>will</span><span> </span><span>take</span><span> </span><span>up</span><span> </span><span>too</span><span> </span><span>much</span><span> </span><span>time</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>30</span></span><span><span>Why</span><span> </span><span>do</span><span> </span><span>the</span><span> </span><span>students</span><span> </span><span>decide</span><span> </span><span>to</span><span> </span><span>use</span><span> </span><span>origami</span><span> </span><span>in</span><span> </span><span>their</span><span> </span><span>maths</span><span> </span><span>teaching</span><span> </span><span>practice</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>to</span><span> </span><span>correct</span><span> </span><span>a</span><span> </span><span>particular</span><span> </span><span>misunderstanding</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>to</span><span> </span><span>set</span><span> </span><span>a</span><span> </span><span>challenge</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>to</span><span> </span><span>introduce</span><span> </span><span>a</span><span> </span><span>new</span><span> </span><span>concept</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

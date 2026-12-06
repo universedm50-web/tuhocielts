@@ -140,7 +140,7 @@
       "word": "tutor",
       "ipa": "/ˈtjuːtə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -409,7 +409,7 @@
       "word": "fascination",
       "ipa": "/ˌfæsɪˈneɪʃn/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning",
         "Science & Space"
@@ -485,7 +485,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -503,7 +503,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -702,7 +702,7 @@
       "word": "impact",
       "ipa": "/ˈɪmpækt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Science & Space"
@@ -1160,7 +1160,7 @@
       "word": "structure",
       "ipa": "/ˈstrʌktʃə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1368,7 +1368,7 @@
       "word": "field",
       "ipa": "/fiːld/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space",
         "Education & Learning",
@@ -1510,7 +1510,7 @@
       "word": "lack",
       "ipa": "/læk/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1623,7 +1623,7 @@
       "word": "application",
       "ipa": "/ˌæplɪˈkeɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Science & Space"
@@ -1848,7 +1848,7 @@
       "word": "summarise",
       "ipa": "/ˈsʌməraɪz/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1989,6 +1989,438 @@
       ],
       "found_in": "question",
       "context": "not too technical"
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "OK, now let's think about actually giving the presentation.You've only given one before, if I remember correctly, about an experiment you've been involved in."
+    },
+    {
+      "word": "contact",
+      "ipa": "/ˈkɒntækt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Science & Space",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "liên lạc, liên hệ",
+      "word_family": [
+        "contact (v.)",
+        "contactable (adj.)",
+        "contactless (adj.)",
+        "non-contact (adj.)"
+      ],
+      "found_in": "both",
+      "context": "And you made very little eye contact with the audience, because you were looking down at your notes most of the time.You need to be looking at the audience and only occasionally glancing at your notes.Hmm."
+    },
+    {
+      "word": "correctly",
+      "ipa": "/kəˈrektli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "một cách chính xác, đúng đắn",
+      "word_family": [
+        "correct (adj.)",
+        "correct (v.)",
+        "correction (n.)",
+        "corrective (adj.)",
+        "correctively (adv.)",
+        "correctness (n.)",
+        "correctable (adj.)",
+        "corrector (n.)",
+        "incorrect (adj.)",
+        "incorrectly (adv.)",
+        "incorrectness (n.)",
+        "uncorrected (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "OK, now let's think about actually giving the presentation.You've only given one before, if I remember correctly, about an experiment you've been involved in."
+    },
+    {
+      "word": "danger",
+      "ipa": "/ˈdeɪndʒə(r)/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự nguy hiểm, rủi ro",
+      "word_family": [
+        "dangerous (adj.)",
+        "dangerously (adv.)",
+        "endanger (v.)",
+        "endangered (adj.)",
+        "endangerment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They aren't essential by any means, and there's a danger of tailoring what you say to fit whatever slides you can find.While it can be good to include slides, you could end up spending too long looking for suitable ones.You might find it better to leave them out."
+    },
+    {
+      "word": "discussion",
+      "ipa": "/dɪˈskʌʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "cuộc thảo luận",
+      "word_family": [
+        "discuss (v.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Before you hear the rest of the discussion, you have some time to look at questions 26 to 30.Now listen and answer questions 26 to 30."
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…at ties together the whole presentation.It can be something as simple as, nanotechnology is already improving our lives.Then start planning the content around that.You can always modify that sentence later if you need to.OK."
+    },
+    {
+      "word": "include",
+      "ipa": "/ɪnˈkluːd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "bao gồm, tính cả",
+      "word_family": [
+        "included (adj.)",
+        "including (prep.)",
+        "inclusion (n.)",
+        "inclusive (adj.)",
+        "inclusively (adv.)",
+        "inclusiveness (n.)",
+        "inclusivity (n.)",
+        "non-inclusive (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Right.How important is it to include slides in the presentation?"
+    },
+    {
+      "word": "laptop",
+      "ipa": "/ˈlæp.tɒp/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "máy tính xách tay",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "…you turned your back on the audience, so you could look at it.You should have been looking at your laptop, and you kept scratching your head, so I found myself wondering when you were next going to do that, instead of listening to what you were sayi…"
+    },
+    {
+      "word": "medicine",
+      "ipa": "/ˈmed.ɪ.sən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning"
+      ],
+      "meaning_vi": "ngành y, y học",
+      "word_family": [
+        "medical (adj.)",
+        "medical (n.)",
+        "medically (adv.)",
+        "medicinal (adj.)",
+        "medicinally (adv.)",
+        "medicate (v.)",
+        "medication (n.)",
+        "medicated (adj.)",
+        "medic (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Exactly.Or another way would be to focus on its impact in one particular area.Say medicine or space exploration."
+    },
+    {
+      "word": "prepare",
+      "ipa": "/prɪˈpeə(r)/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Agriculture & Food",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chuẩn bị, đào tạo sẵn sàng",
+      "word_family": [
+        "preparation (n.)",
+        "preparatory (adj.)",
+        "prepared (adj.)",
+        "unprepared (adj.)",
+        "preparedness (n.)",
+        "unpreparedness (n.)",
+        "prep (n.)",
+        "prep (v.)"
+      ],
+      "found_in": "both",
+      "context": "Section 3.You will hear a student called Russ consulting his tutor about a presentation he is preparing on nanotechnology, the study of materials on an extremely small scale.First, you have some time to look at questions 21 to 25.Now listen car…"
+    },
+    {
+      "word": "prepared",
+      "ipa": "/prɪˈpeəd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Environment & Nature",
+        "Work & Career",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sẵn sàng, chuẩn bị sẵn",
+      "word_family": [
+        "prepare (v.)",
+        "preparation (n.)",
+        "preparatory (adj.)",
+        "unprepared (adj.)",
+        "preparedness (n.)",
+        "unpreparedness (n.)",
+        "prep (n.)",
+        "prep (v.)"
+      ],
+      "found_in": "passage",
+      "context": "I must say the handouts you prepared were well thought out.They were a good summary of your presentation, which people would have been able to refer to later on.So well done on that."
+    },
+    {
+      "word": "spending",
+      "ipa": "/ˈspendɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "chi tiêu, mức chi tiêu",
+      "word_family": [
+        "spend (v.)",
+        "spend (n.)",
+        "spender (n.)",
+        "overspend (v.)",
+        "overspending (n.)",
+        "underspend (v.)",
+        "underspending (n.)",
+        "unspent (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They aren't essential by any means, and there's a danger of tailoring what you say to fit whatever slides you can find.While it can be good to include slides, you could end up spending too long looking for suitable ones.You might find it better to leave them out."
+    },
+    {
+      "word": "topic",
+      "ipa": "/ˈtɒpɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "chủ đề, đề tài",
+      "word_family": [
+        "topical (adj.)",
+        "topically (adv.)",
+        "topicality (n.)"
+      ],
+      "found_in": "both",
+      "context": "That's right, and I'm really struggling.I chose the topic because I didn't know much about it, and wanted to learn more.But now I've read so much about it, in a way there's too much to say.I could talk…"
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "They aren't essential by any means, and there's a danger of tailoring what you say to fit whatever slides you can find.While it can be good to include slides, you could end up spending too long looking for suitable ones.You might find it better to leave them out."
+    },
+    {
+      "word": "regard",
+      "ipa": "/rɪˈɡɑːd/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Society & Demographics",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Work & Career",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "coi là, xem như",
+      "word_family": [
+        "regard (n.)",
+        "regarding (prep.)",
+        "regardless (adj.)",
+        "regardless (adv.)",
+        "disregard (v.)",
+        "disregard (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Let's say it was better in some respects than in others.With regard to the structure, I felt that you ended rather abruptly without rounding it off.Be careful not to do that in next week's presentation."
+    },
+    {
+      "word": "sentence",
+      "ipa": "/ˈsentəns/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "tuyên án, kết án",
+      "word_family": [
+        "sentence (n.)",
+        "sentencing (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…nk you should ignore all the notes you've made.Take a small piece of paper and write a single short sentence that ties together the whole presentation.It can be something as simple as, nanotechnology is already improving our lives.Then start planning…"
+    },
+    {
+      "word": "struggling",
+      "ipa": "/ˈstrʌɡlɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đang gặp khó khăn, vật lộn để sống",
+      "word_family": [
+        "struggle (n.)",
+        "struggle (v.)",
+        "struggler (n.)"
+      ],
+      "found_in": "passage",
+      "context": "That's right, and I'm really struggling.I chose the topic because I didn't know much about it, and wanted to learn more.But now I've read so much about it, in a way there's too mu…"
+    },
+    {
+      "word": "dear",
+      "ipa": "/dɪə(r)/",
+      "pos": "adv",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "với giá đắt, đắt đỏ",
+      "word_family": [
+        "dear (adj.)",
+        "dear (n.)",
+        "dearly (adv.)",
+        "dearness (n.)",
+        "endear (v.)",
+        "endearing (adj.)",
+        "endearingly (adv.)",
+        "endearment (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, dear.What did you think of the language?I knew that not everyone was familiar with the subject, so I tried to make it as simple as I could."
+    },
+    {
+      "word": "thin",
+      "ipa": "/θɪn/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tỉa thưa (rừng, cây trồng)",
+      "word_family": [
+        "thin (adj.)",
+        "thin (adv.)",
+        "thinly (adv.)",
+        "thinness (n.)",
+        "thinner (n.)",
+        "thinning (n.)"
+      ],
+      "found_in": "both",
+      "context": "You mean things like thin films on camera displays to make them water-repellent,and additives to make motorcycle helmets stronger and lighter."
     }
   ],
   "phrasal_verbs": [
@@ -2024,7 +2456,7 @@
     },
     {
       "phrase": "end up",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -2268,5 +2700,549 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam13/cam13-t2-l3.mp3",
+  "audio_duration": 421.03,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      0,
+      1.04
+    ],
+    [
+      0,
+      20,
+      184,
+      2.9,
+      14.72
+    ],
+    [
+      0,
+      184,
+      240,
+      16.54,
+      20.98
+    ],
+    [
+      0,
+      240,
+      291,
+      56.52,
+      61.3
+    ],
+    [
+      1,
+      6,
+      11,
+      61.3,
+      64.91
+    ],
+    [
+      1,
+      12,
+      26,
+      64.91,
+      66.01
+    ],
+    [
+      2,
+      5,
+      15,
+      66.33,
+      66.99
+    ],
+    [
+      3,
+      6,
+      83,
+      67.91,
+      72.03
+    ],
+    [
+      3,
+      83,
+      127,
+      72.79,
+      75.01
+    ],
+    [
+      4,
+      5,
+      45,
+      75.27,
+      77.69
+    ],
+    [
+      4,
+      45,
+      125,
+      78.41,
+      82.77
+    ],
+    [
+      4,
+      125,
+      194,
+      83.09,
+      87.29
+    ],
+    [
+      4,
+      194,
+      263,
+      87.29,
+      91.67
+    ],
+    [
+      4,
+      263,
+      437,
+      92.47,
+      103.09
+    ],
+    [
+      5,
+      6,
+      77,
+      103.91,
+      107.93
+    ],
+    [
+      6,
+      5,
+      40,
+      108.51,
+      110.83
+    ],
+    [
+      7,
+      6,
+      97,
+      110.83,
+      117.15
+    ],
+    [
+      8,
+      5,
+      12,
+      117.79,
+      118.05
+    ],
+    [
+      9,
+      6,
+      101,
+      118.77,
+      123.63
+    ],
+    [
+      10,
+      5,
+      147,
+      124.21,
+      133.07
+    ],
+    [
+      11,
+      6,
+      14,
+      133.07,
+      134.07
+    ],
+    [
+      11,
+      14,
+      84,
+      134.95,
+      139.53
+    ],
+    [
+      11,
+      84,
+      118,
+      139.99,
+      142.47
+    ],
+    [
+      12,
+      5,
+      40,
+      143.05,
+      145.09
+    ],
+    [
+      12,
+      40,
+      65,
+      145.69,
+      146.75
+    ],
+    [
+      13,
+      6,
+      40,
+      147.17,
+      149.07
+    ],
+    [
+      14,
+      5,
+      11,
+      149.65,
+      149.89
+    ],
+    [
+      14,
+      11,
+      69,
+      150.41,
+      154.25
+    ],
+    [
+      15,
+      6,
+      125,
+      154.97,
+      162.41
+    ],
+    [
+      15,
+      125,
+      226,
+      162.41,
+      169.15
+    ],
+    [
+      15,
+      226,
+      269,
+      169.77,
+      171.87
+    ],
+    [
+      16,
+      5,
+      11,
+      172.13,
+      172.69
+    ],
+    [
+      16,
+      11,
+      64,
+      173.57,
+      176.53
+    ],
+    [
+      16,
+      64,
+      170,
+      177.21,
+      183.49
+    ],
+    [
+      16,
+      170,
+      246,
+      184.13,
+      188.47
+    ],
+    [
+      17,
+      6,
+      144,
+      188.47,
+      197.19
+    ],
+    [
+      17,
+      144,
+      200,
+      197.63,
+      200.01
+    ],
+    [
+      18,
+      5,
+      104,
+      200.67,
+      206.57
+    ],
+    [
+      19,
+      6,
+      27,
+      207.21,
+      208.23
+    ],
+    [
+      20,
+      5,
+      40,
+      208.99,
+      210.65
+    ],
+    [
+      20,
+      40,
+      98,
+      211.25,
+      214.53
+    ],
+    [
+      21,
+      6,
+      75,
+      214.53,
+      219.17
+    ],
+    [
+      21,
+      75,
+      179,
+      219.53,
+      225.29
+    ],
+    [
+      21,
+      179,
+      259,
+      226.15,
+      230.97
+    ],
+    [
+      21,
+      259,
+      303,
+      231.67,
+      233.89
+    ],
+    [
+      21,
+      303,
+      363,
+      234.49,
+      238.45
+    ],
+    [
+      22,
+      10,
+      103,
+      242.23,
+      248.11
+    ],
+    [
+      22,
+      103,
+      144,
+      273.51,
+      277.53
+    ],
+    [
+      23,
+      6,
+      65,
+      281.02,
+      284.88
+    ],
+    [
+      23,
+      65,
+      164,
+      285.72,
+      291.02
+    ],
+    [
+      24,
+      5,
+      18,
+      291.22,
+      291.88
+    ],
+    [
+      24,
+      18,
+      40,
+      292.34,
+      293.66
+    ],
+    [
+      25,
+      6,
+      62,
+      293.66,
+      297.16
+    ],
+    [
+      25,
+      62,
+      154,
+      298.1,
+      303.32
+    ],
+    [
+      25,
+      154,
+      208,
+      304.12,
+      306.86
+    ],
+    [
+      26,
+      5,
+      8,
+      307.28,
+      307.76
+    ],
+    [
+      27,
+      6,
+      123,
+      308.68,
+      314.72
+    ],
+    [
+      27,
+      123,
+      211,
+      315.46,
+      320.02
+    ],
+    [
+      27,
+      212,
+      248,
+      320.02,
+      322.9
+    ],
+    [
+      27,
+      248,
+      341,
+      323.66,
+      327.88
+    ],
+    [
+      27,
+      341,
+      531,
+      328.52,
+      338.37
+    ],
+    [
+      28,
+      5,
+      14,
+      338.67,
+      339.37
+    ],
+    [
+      28,
+      14,
+      49,
+      340.51,
+      341.95
+    ],
+    [
+      28,
+      49,
+      148,
+      342.53,
+      348.49
+    ],
+    [
+      29,
+      6,
+      28,
+      348.49,
+      350.31
+    ],
+    [
+      29,
+      28,
+      186,
+      351.33,
+      359.69
+    ],
+    [
+      30,
+      5,
+      12,
+      359.69,
+      360.99
+    ],
+    [
+      31,
+      6,
+      65,
+      360.99,
+      364.47
+    ],
+    [
+      31,
+      65,
+      167,
+      365.03,
+      370.05
+    ],
+    [
+      31,
+      167,
+      188,
+      370.39,
+      371.65
+    ],
+    [
+      32,
+      5,
+      15,
+      371.97,
+      372.57
+    ],
+    [
+      33,
+      6,
+      64,
+      373.47,
+      376.07
+    ],
+    [
+      34,
+      5,
+      18,
+      376.07,
+      377.47
+    ],
+    [
+      34,
+      18,
+      31,
+      377.89,
+      378.49
+    ],
+    [
+      35,
+      6,
+      57,
+      379.07,
+      381.37
+    ],
+    [
+      36,
+      10,
+      39,
+      384.91,
+      386.53
+    ],
+    [
+      36,
+      39,
+      88,
+      388.1,
+      391.02
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21-25</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><span><span>Planning</span><span> </span><span>a</span><span> </span><span>presentation</span><span> </span><span>on</span><span> </span><span>nanotechnology</span></span></div><div><div><div><span><span>21</span></span><span><span>Russ</span><span> </span><span>says</span><span> </span><span>that</span><span> </span><span>his</span><span> </span><span>difficulty</span><span> </span><span>in</span><span> </span><span>planning</span><span> </span><span>the</span><span> </span><span>presentation</span><span> </span><span>is</span><span> </span><span>due</span><span> </span><span>to</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>his</span><span> </span><span>lack</span><span> </span><span>of</span><span> </span><span>knowledge</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>topic</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>his</span><span> </span><span>uncertainty</span><span> </span><span>about</span><span> </span><span>what</span><span> </span><span>he</span><span> </span><span>should</span><span> </span><span>try</span><span> </span><span>to</span><span> </span><span>achieve</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>the</span><span> </span><span>short</span><span> </span><span>time</span><span> </span><span>that</span><span> </span><span>he</span><span> </span><span>has</span><span> </span><span>for</span><span> </span><span>preparation</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>22</span></span><span><span>Russ</span><span> </span><span>and</span><span> </span><span>his</span><span> </span><span>tutor</span><span> </span><span>agree</span><span> </span><span>that</span><span> </span><span>his</span><span> </span><span>approach</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>presentation</span><span> </span><span>will</span><span> </span><span>be</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>to</span><span> </span><span>concentrate</span><span> </span><span>on</span><span> </span><span>how</span><span> </span><span>nanotechnology</span><span> </span><span>is</span><span> </span><span>used</span><span> </span><span>in</span><span> </span><span>one</span><span> </span><span>field</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>to</span><span> </span><span>follow</span><span> </span><span>the</span><span> </span><span>chronological</span><span> </span><span>development</span><span> </span><span>of</span><span> </span><span>nanotechnology</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>to</span><span> </span><span>show</span><span> </span><span>the</span><span> </span><span>range</span><span> </span><span>of</span><span> </span><span>applications</span><span> </span><span>of</span><span> </span><span>nanotechnology</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>23</span></span><span><span>In</span><span> </span><span>connection</span><span> </span><span>with</span><span> </span><span>slides</span><span>, </span><span>the</span><span> </span><span>tutor</span><span> </span><span>advises</span><span> </span><span>Russ</span><span> </span><span>to</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>talk</span><span> </span><span>about</span><span> </span><span>things</span><span> </span><span>that</span><span> </span><span>he</span><span> </span><span>can</span><span> </span><span>find</span><span> </span><span>slides</span><span> </span><span>to</span><span> </span><span>illustrate</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>look</span><span> </span><span>for</span><span> </span><span>slides</span><span> </span><span>to</span><span> </span><span>illustrate</span><span> </span><span>the</span><span> </span><span>points</span><span> </span><span>he</span><span> </span><span>makes</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>consider</span><span> </span><span>omitting</span><span> </span><span>slides</span><span> </span><span>altogether</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>24</span></span><span><span>They</span><span> </span><span>both</span><span> </span><span>agree</span><span> </span><span>that</span><span> </span><span>the</span><span> </span><span>best</span><span> </span><span>way</span><span> </span><span>for</span><span> </span><span>Russ</span><span> </span><span>to</span><span> </span><span>start</span><span> </span><span>his</span><span> </span><span>presentation</span><span> </span><span>is</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>to</span><span> </span><span>encourage</span><span> </span><span>the</span><span> </span><span>audience</span><span> </span><span>to</span><span> </span><span>talk</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>to</span><span> </span><span>explain</span><span> </span><span>what</span><span> </span><span>Russ</span><span> </span><span>intends</span><span> </span><span>to</span><span> </span><span>do</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>to</span><span> </span><span>provide</span><span> </span><span>an</span><span> </span><span>example</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>25</span></span><span><span>What</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>tutor</span><span> </span><span>advise</span><span> </span><span>Russ</span><span> </span><span>to</span><span> </span><span>do</span><span> </span><span>next</span><span> </span><span>while</span><span> </span><span>preparing</span><span> </span><span>his</span><span> </span><span>presentation</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>summarise</span><span> </span><span>the</span><span> </span><span>main</span><span> </span><span>point</span><span> </span><span>he</span><span> </span><span>wants</span><span> </span><span>to</span><span> </span><span>make</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>read</span><span> </span><span>the</span><span> </span><span>notes</span><span> </span><span>he</span><span> </span><span>has</span><span> </span><span>already</span><span> </span><span>made</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>list</span><span> </span><span>the</span><span> </span><span>topics</span><span> </span><span>he</span><span> </span><span>wants</span><span> </span><span>to</span><span> </span><span>cover</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 26-30</strong></div><div><div><p>What comments do the speakers make about each of the following aspects of Russ's previous presentation?</p><p>Choose the correct letter, <strong>A-G</strong>, next to Questions 26-30.</p></div><div><div><div><span><span>Comments</span></span></div><ul><li><span>A.</span><span><span>lacked</span><span> </span><span>a</span><span> </span><span>conclusion</span></span></li><li><span>B.</span><span><span>useful</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>future</span></span></li><li><span>C.</span><span><span>not</span><span> </span><span>enough</span></span></li><li><span>D.</span><span><span>sometimes</span><span> </span><span>distracting</span></span></li><li><span>E.</span><span><span>showed</span><span> </span><span>originality</span></span></li><li><span>F.</span><span><span>covered</span><span> </span><span>a</span><span> </span><span>wide</span><span> </span><span>range</span></span></li><li><span>G.</span><span><span>not</span><span> </span><span>too</span><span> </span><span>technical</span></span></li></ul></div><div><div><span><span>Aspects</span><span> </span><span>of</span><span> </span><span>Russ</span><span>'</span><span>s</span><span> </span><span>previous</span><span> </span><span>presentation</span></span></div><div><span><span>26</span></span><span><span>structure</span><span><button type=\"button\"><span><span>26</span></span></button></span></span></div><div><span><span>27</span></span><span><span>eye</span><span> </span><span>contact</span><span><button type=\"button\"><span><span>27</span></span></button></span></span></div><div><span><span>28</span></span><span><span>body</span><span> </span><span>language</span><span><button type=\"button\"><span><span>28</span></span></button></span></span></div><div><span><span>29</span></span><span><span>choice</span><span> </span><span>of</span><span> </span><span>words</span><span><button type=\"button\"><span><span>29</span></span></button></span></span></div><div><span><span>30</span></span><span><span>handouts</span><span><button type=\"button\"><span><span>30</span></span></button></span></span></div></div></div></div></div>"
 }

@@ -320,7 +320,7 @@
       "word": "wise",
       "ipa": "/waɪz/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -518,7 +518,7 @@
       "word": "approximately",
       "ipa": "/əˈprɒk.sɪ.mət.li/",
       "pos": "adv.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -1197,7 +1197,7 @@
       "word": "water",
       "ipa": "/ˈwɔː.tər/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food"
       ],
@@ -1514,7 +1514,7 @@
       "word": "continuous",
       "ipa": "/kənˈtɪn.ju.əs/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1540,7 +1540,7 @@
       "word": "necessitate",
       "ipa": "/nəˈses.ɪ.teɪt/",
       "pos": "v.",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Environment & Nature"
       ],
@@ -1987,7 +1987,7 @@
       "word": "reference",
       "ipa": "/ˈref.ər.əns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -2211,7 +2211,7 @@
       "word": "livestock",
       "ipa": "/ˈlaɪv.stɒk/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Agriculture & Food"
       ],
@@ -2382,6 +2382,206 @@
       ],
       "found_in": "question",
       "context": "(E) producing hydro-electric power"
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…ces of permanent water were vital to early explorers of inland Australia.And to other pioneers last century who used the springs for survival.But in many places levels have fallen drastically through continuous use over the years.This has necessitate…"
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "thảo luận, bàn bạc",
+      "word_family": [
+        "discussion (n.)",
+        "discussant (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…is a Case Study of an outback farm, and it'll be going into detail about some of the problems we've discussed here."
+    },
+    {
+      "word": "distance",
+      "ipa": "/ˈdɪs.təns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Environment & Nature",
+        "Science & Space",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "khoảng cách, quãng đường",
+      "word_family": [
+        "distance (v.)",
+        "distant (adj.)",
+        "distantly (adv.)",
+        "equidistant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…animals.And where possible, to a lesser extent for irrigation.Underground water can flow very large distances, and can be kept in underground reservoirs for a very long time.Water from these underground reservoirs bubbles to the surface as springs in…"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…is important area in the library.I have a handout here with references on the subject, so if you're interested please come up to the desk and take a copy.Next week's lecture is a Case Study of an outback farm, and it'll be going into detail about som…"
+    },
+    {
+      "word": "lake",
+      "ipa": "/leɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "hồ",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "…f Australia, this water which seeps through the sandy soil collects underground to form underground lakes.Water from these subterranean lakes can be pumped to the surface and tapped.And so used for various purposes above the ground.In fact, extensive…"
+    },
+    {
+      "word": "rely",
+      "ipa": "/rɪˈlaɪ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Work & Career",
+        "Science & Space",
+        "Society & Demographics",
+        "Business & Economy",
+        "Environment & Nature",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Media & Communication",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "dựa vào, phụ thuộc vào",
+      "word_family": [
+        "reliable (adj.)",
+        "reliably (adv.)",
+        "reliability (n.)",
+        "unreliable (adj.)",
+        "unreliably (adv.)",
+        "unreliability (n.)",
+        "reliance (n.)",
+        "reliant (adj.)",
+        "self-reliance (n.)",
+        "self-reliant (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ty to be used for human consumption, or for the irrigation of crops.However, most inland farmers do rely on this water for watering their animals.And where possible, to a lesser extent for irrigation.Underground water can flow very large distances, a…"
+    },
+    {
+      "word": "continuing",
+      "ipa": "/kənˈtɪnjuːɪŋ/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "liên tục, tiếp diễn",
+      "word_family": [
+        "continue (v.)",
+        "continual (adj.)",
+        "continually (adv.)",
+        "continued (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuous (adj.)",
+        "continuously (adv.)",
+        "discontinue (v.)",
+        "discontinuation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Good morning, uh, this morning, we are continuing our look at Australia and its natural problems.Actually dryness or aridity as it is generally called by geographers, is probably the most c…"
+    },
+    {
+      "word": "forth",
+      "ipa": "/fɔːθ/",
+      "pos": "adv",
+      "cefr": "B2",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "vân vân, tiếp tục (trong cụm 'and so forth')",
+      "word_family": [
+        "forthcoming (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…comparison with Australia.In many parts of Australia, standing water, that is dams, puddles, and so forth.Dry up rapidly, and some rainfall barely penetrates the soil.The reason for this is that the moisture is absorbed by thirsty plants.Some parts o…"
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…hat is dams, puddles, and so forth.Dry up rapidly, and some rainfall barely penetrates the soil.The reason for this is that the moisture is absorbed by thirsty plants.Some parts of Australia are dry, because rainwater seeps quickly through sandy soil…"
     }
   ],
   "phrasal_verbs": [
@@ -2407,7 +2607,7 @@
     },
     {
       "phrase": "dry up",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -2417,7 +2617,7 @@
     },
     {
       "phrase": "rely on",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Agriculture & Food",
         "Environment & Nature"
@@ -2438,7 +2638,7 @@
     },
     {
       "phrase": "deal with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Education & Learning"
@@ -2593,5 +2793,297 @@
         "Environment & Nature"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam2/cam2-t3-l4.mp3",
+  "audio_duration": 386.18,
+  "audio_sync": [
+    [
+      0,
+      10,
+      85,
+      1.52,
+      7.18
+    ],
+    [
+      0,
+      85,
+      141,
+      8.78,
+      13.76
+    ],
+    [
+      0,
+      141,
+      197,
+      62.75,
+      67.87
+    ],
+    [
+      1,
+      9,
+      106,
+      71.17,
+      78.26
+    ],
+    [
+      1,
+      106,
+      241,
+      78.26,
+      88.92
+    ],
+    [
+      1,
+      241,
+      335,
+      89.7,
+      94.92
+    ],
+    [
+      1,
+      335,
+      434,
+      96.03,
+      103.09
+    ],
+    [
+      1,
+      434,
+      528,
+      103.09,
+      112.31
+    ],
+    [
+      1,
+      529,
+      666,
+      113.38,
+      122.84
+    ],
+    [
+      1,
+      666,
+      756,
+      124.01,
+      131.19
+    ],
+    [
+      1,
+      756,
+      831,
+      131.19,
+      138.39
+    ],
+    [
+      1,
+      831,
+      895,
+      139.76,
+      143.6
+    ],
+    [
+      1,
+      895,
+      938,
+      144.14,
+      146.78
+    ],
+    [
+      1,
+      938,
+      1018,
+      148.02,
+      154.42
+    ],
+    [
+      1,
+      1018,
+      1079,
+      154.76,
+      159.9
+    ],
+    [
+      1,
+      1079,
+      1150,
+      159.9,
+      165.4
+    ],
+    [
+      1,
+      1150,
+      1259,
+      167.04,
+      174.7
+    ],
+    [
+      1,
+      1259,
+      1375,
+      176.11,
+      184.13
+    ],
+    [
+      1,
+      1375,
+      1451,
+      184.36,
+      189.72
+    ],
+    [
+      1,
+      1451,
+      1501,
+      190.42,
+      193.2
+    ],
+    [
+      1,
+      1501,
+      1607,
+      194.22,
+      201.86
+    ],
+    [
+      1,
+      1607,
+      1707,
+      202.73,
+      209.59
+    ],
+    [
+      1,
+      1707,
+      1785,
+      209.59,
+      216.01
+    ],
+    [
+      1,
+      1785,
+      1839,
+      216.59,
+      220.59
+    ],
+    [
+      1,
+      1839,
+      1951,
+      222.59,
+      230.75
+    ],
+    [
+      1,
+      1951,
+      2147,
+      231.94,
+      245.86
+    ],
+    [
+      1,
+      2147,
+      2216,
+      245.86,
+      251.68
+    ],
+    [
+      1,
+      2216,
+      2304,
+      253.1,
+      258.88
+    ],
+    [
+      1,
+      2304,
+      2366,
+      259.8,
+      263.16
+    ],
+    [
+      1,
+      2366,
+      2461,
+      264.44,
+      272.9
+    ],
+    [
+      1,
+      2461,
+      2533,
+      273.16,
+      279.22
+    ],
+    [
+      1,
+      2533,
+      2627,
+      280.81,
+      287.74
+    ],
+    [
+      1,
+      2627,
+      2686,
+      288.94,
+      292.92
+    ],
+    [
+      1,
+      2686,
+      2848,
+      292.92,
+      305.13
+    ],
+    [
+      1,
+      2848,
+      3003,
+      305.98,
+      316.52
+    ],
+    [
+      1,
+      3003,
+      3040,
+      316.52,
+      320.52
+    ],
+    [
+      1,
+      3041,
+      3161,
+      320.52,
+      328.88
+    ],
+    [
+      1,
+      3161,
+      3282,
+      329.72,
+      336.58
+    ],
+    [
+      1,
+      3282,
+      3417,
+      337.92,
+      347.14
+    ],
+    [
+      2,
+      10,
+      39,
+      349.73,
+      352.25
+    ],
+    [
+      2,
+      39,
+      93,
+      353.13,
+      356.13
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 31-37</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>31</span></span><span><span>The</span><span> </span><span>driest</span><span> </span><span>continent</span><span> </span><span>is</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>Australia</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>Africa</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>Antarctica</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>32</span></span><span><span>The</span><span> </span><span>evaporation</span><span> </span><span>rate</span><span> </span><span>in</span><span> </span><span>Australia</span><span> </span><span>is</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>lower</span><span> </span><span>than</span><span> </span><span>Africa</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>higher</span><span> </span><span>than</span><span> </span><span>Africa</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>about</span><span> </span><span>the</span><span> </span><span>same</span><span> </span><span>as</span><span> </span><span>Africa</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>33</span></span><span><span>Rainfall</span><span> </span><span>in</span><span> </span><span>Australia</span><span> </span><span>hardly</span><span> </span><span>penetrates</span><span> </span><span>the</span><span> </span><span>soil</span><span> </span><span>because</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>soil</span><span> </span><span>is</span><span> </span><span>too</span><span> </span><span>hard</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>soil</span><span> </span><span>is</span><span> </span><span>too</span><span> </span><span>hot</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>plants</span><span> </span><span>use</span><span> </span><span>it</span><span> </span><span>up</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>34</span></span><span><span>In</span><span> </span><span>sandy</span><span> </span><span>soils</span><span> </span><span>water</span><span> </span><span>can</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>evaporate</span><span> </span><span>quickly</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>seep</span><span> </span><span>down</span><span> </span><span>to</span><span> </span><span>rock</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>wash</span><span> </span><span>the</span><span> </span><span>soil</span><span> </span><span>away</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>35</span></span><span><span>Water</span><span> </span><span>is</span><span> </span><span>mainly</span><span> </span><span>pumped</span><span> </span><span>up</span><span> </span><span>for</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>people</span><span> </span><span>to</span><span> </span><span>drink</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>animals</span><span> </span><span>to</span><span> </span><span>drink</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>watering</span><span> </span><span>crops</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>36</span></span><span><span>Natural</span><span> </span><span>springs</span><span> </span><span>are</span><span> </span><span>located</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>in</span><span> </span><span>unexplored</span><span> </span><span>parts</span><span> </span><span>of</span><span> </span><span>Australia</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>quite</span><span> </span><span>commonly</span><span> </span><span>over</span><span> </span><span>all</span><span> </span><span>Australia</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>in</span><span> </span><span>a</span><span> </span><span>few</span><span> </span><span>areas</span><span> </span><span>of</span><span> </span><span>Australia</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>37</span></span><span><span>Underground</span><span> </span><span>water</span><span> </span><span>supplies</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>18</span><span>% </span><span>of</span><span> </span><span>Australia</span><span>'</span><span>s</span><span> </span><span>water</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>48</span><span>% </span><span>of</span><span> </span><span>Australia</span><span>'</span><span>s</span><span> </span><span>water</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>80</span><span>% </span><span>of</span><span> </span><span>Australia</span><span>'</span><span>s</span><span> </span><span>water</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 38-40</strong></div><div><div><p>Choose <strong>THREE</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>38-40</span></span><span><span>Which</span><span> </span><span>THREE</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>following</span><span> </span><span>uses</span><span> </span><span>of</span><span> </span><span>dam</span><span> </span><span>water</span><span> </span><span>are</span><span> </span><span>mentioned</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>providing</span><span> </span><span>water</span><span> </span><span>for</span><span> </span><span>livestock</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>watering</span><span> </span><span>farmland</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>providing</span><span> </span><span>water</span><span> </span><span>for</span><span> </span><span>industry</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>controlling</span><span> </span><span>flood</span><span> </span><span>water</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>producing</span><span> </span><span>hydro-electric</span><span> </span><span>power</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

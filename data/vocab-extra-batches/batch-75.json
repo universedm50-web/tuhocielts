@@ -1,0 +1,639 @@
+{
+  "hinterland": {
+    "patterns": ["the hinterland of a city/port", "a rural/agricultural hinterland"],
+    "collocations": ["coastal hinterland", "economic hinterland", "vast hinterland", "agricultural hinterland"],
+    "syn": ["interior", "backcountry", "outlying area"],
+    "breakdown": "hinter- (phía sau, gốc Đức) + land (vùng đất)",
+    "example_en": "The new railway linked the busy port directly to its resource-rich agricultural hinterland.",
+    "example_vi": "Tuyến đường sắt mới kết nối trực tiếp cảng biển sầm uất với vùng nội địa nông nghiệp giàu tài nguyên phía sau nó."
+  },
+  "hold#3": {
+    "patterns": ["have a hold over sb/sth", "loosen/strengthen one's hold on sth"],
+    "collocations": ["firm hold", "tight hold", "political hold", "lose one's hold"],
+    "syn": ["grip", "control", "dominance"],
+    "ant": ["release"],
+    "example_en": "The ruling party gradually lost its tight hold on rural constituencies during the economic downturn.",
+    "example_vi": "Đảng cầm quyền dần đánh mất quyền kiểm soát chặt chẽ đối với các khu vực bầu cử nông thôn trong giai đoạn suy thoái kinh tế."
+  },
+  "holder": {
+    "patterns": ["holder of sth", "a + noun + holder"],
+    "collocations": ["account holder", "card holder", "passport holder", "policy holder"],
+    "syn": ["owner", "possessor", "bearer"],
+    "breakdown": "hold (nắm giữ) + -er (người sở hữu)",
+    "example_en": "Every account holder must verify their identity before transferring large sums of money abroad.",
+    "example_vi": "Mọi chủ sở hữu tài khoản đều phải xác minh danh tính trước khi chuyển những khoản tiền lớn ra nước ngoài."
+  },
+  "hollow#2": {
+    "patterns": ["hollow sth out", "hollow out a space/cavity"],
+    "collocations": ["hollow out a trunk", "hollow out a cave", "hollow out rock"],
+    "syn": ["excavate", "carve out", "scoop out"],
+    "ant": ["fill in"],
+    "example_en": "Early coastal communities hollowed out massive cedar trunks to construct seaworthy fishing canoes.",
+    "example_vi": "Các cộng đồng ven biển thời sơ khai đã khoét rỗng những thân cây tuyết tùng khổng lồ để chế tạo xuồng đánh cá đi biển."
+  },
+  "homeless": {
+    "patterns": ["become/be left homeless", "the homeless"],
+    "collocations": ["homeless people", "homeless shelter", "homeless families", "render homeless"],
+    "syn": ["displaced", "destitute", "unhoused"],
+    "ant": ["housed"],
+    "breakdown": "home (nhà) + -less (không có)",
+    "example_en": "Severe coastal flooding left thousands of residents homeless and damaged vital urban infrastructure.",
+    "example_vi": "Lũ lụt ven biển nghiêm trọng đã khiến hàng nghìn cư dân rơi vào cảnh vô gia cư và làm hư hại cơ sở hạ tầng đô thị thiết yếu."
+  },
+  "homemade": {
+    "patterns": ["homemade + noun"],
+    "collocations": ["homemade food", "homemade bread", "homemade remedy", "homemade jam"],
+    "syn": ["home-cooked", "handcrafted", "artisanal"],
+    "ant": ["store-bought", "factory-made"],
+    "breakdown": "home (nhà) + made (làm ra)",
+    "example_en": "Consumers are increasingly choosing homemade meals over heavily processed convenience foods for better health.",
+    "example_vi": "Người tiêu dùng ngày càng lựa chọn các bữa ăn tự làm tại nhà thay vì thực phẩm tiện lợi chế biến sẵn để có sức khỏe tốt hơn."
+  },
+  "homesickness": {
+    "patterns": ["suffer from homesickness", "overcome homesickness"],
+    "collocations": ["severe homesickness", "feelings of homesickness", "cope with homesickness"],
+    "syn": ["nostalgia", "longing for home"],
+    "breakdown": "home (nhà) + sick (nhớ nhung) + -ness (danh từ)",
+    "example_en": "International students often experience acute homesickness during their first semester at a foreign university.",
+    "example_vi": "Sinh viên quốc tế thường trải qua nỗi nhớ nhà sâu sắc trong học kỳ đầu tiên tại một trường đại học nước ngoài."
+  },
+  "homestay": {
+    "patterns": ["arrange/book a homestay", "stay in a homestay"],
+    "collocations": ["homestay programme", "homestay family", "homestay accommodation", "local homestay"],
+    "breakdown": "home (nhà) + stay (lưu trú)",
+    "example_en": "Choosing a homestay allows language learners to practise daily conversation with a local family.",
+    "example_vi": "Lựa chọn hình thức ở trọ cùng gia đình bản xứ cho phép người học ngôn ngữ thực hành giao tiếp hằng ngày với người dân địa phương."
+  },
+  "hometown": {
+    "patterns": ["return to one's hometown", "leave one's hometown"],
+    "collocations": ["small hometown", "native hometown", "hometown pride", "visit one's hometown"],
+    "syn": ["birthplace", "home city"],
+    "breakdown": "home (nhà) + town (thị trấn)",
+    "example_en": "Many young graduates migrate to major cities, leaving their rural hometowns with ageing populations.",
+    "example_vi": "Nhiều sinh viên mới tốt nghiệp di cư đến các thành phố lớn, để lại quê hương nông thôn với dân số đang già hóa."
+  },
+  "honour": {
+    "patterns": ["honour sb/sth (with sth)", "be honoured for sth"],
+    "collocations": ["honour a hero", "honour ancestors", "honour a tradition", "honour someone's memory"],
+    "syn": ["pay tribute to", "revere", "commemorate"],
+    "ant": ["dishonour", "disrespect"],
+    "example_en": "Annual public ceremonies are held across the country to honour citizens who served during crises.",
+    "example_vi": "Các buổi lễ công cộng thường niên được tổ chức trên khắp cả nước để vinh danh những công dân đã cống hiến trong các cuộc khủng hoảng."
+  },
+  "hook": {
+    "patterns": ["hang sth on a hook", "a hook for sth"],
+    "collocations": ["coat hook", "wall hook", "metal hook", "picture hook"],
+    "example_en": "Visitors are asked to leave their wet umbrellas and coats on the wooden hooks near the entrance.",
+    "example_vi": "Khách tham quan được yêu cầu treo ô ướt và áo khoác lên những chiếc móc gỗ gần lối vào."
+  },
+  "hooked": {
+    "patterns": ["be/get hooked on sth"],
+    "collocations": ["completely hooked", "immediately hooked", "get hooked on a series"],
+    "syn": ["captivated", "obsessed", "addicted"],
+    "ant": ["bored", "indifferent"],
+    "example_en": "After reading just the opening chapter, the students were completely hooked on the historical novel.",
+    "example_vi": "Chỉ sau khi đọc chương mở đầu, các học sinh đã hoàn toàn bị cuốn hút bởi cuốn tiểu thuyết lịch sử đó."
+  },
+  "hopeful": {
+    "patterns": ["hopeful about/of sth", "hopeful that + clause"],
+    "collocations": ["cautiously hopeful", "remain hopeful", "hopeful sign", "hopeful outlook"],
+    "syn": ["optimistic", "encouraged", "confident"],
+    "ant": ["hopeless", "pessimistic"],
+    "breakdown": "hope (hy vọng) + -ful (đầy)",
+    "example_en": "Conservationists remain cautiously hopeful that the endangered bird population will recover within a decade.",
+    "example_vi": "Các nhà bảo tồn vẫn đầy hy vọng một cách thận trọng rằng quần thể loài chim có nguy cơ tuyệt chủng này sẽ phục hồi trong vòng một thập kỷ."
+  },
+  "hopeless": {
+    "patterns": ["be hopeless at sth/doing sth", "seem/feel hopeless"],
+    "collocations": ["hopeless situation", "hopeless case", "feel hopeless", "utterly hopeless"],
+    "syn": ["futile", "bleak", "incompetent"],
+    "ant": ["hopeful", "promising"],
+    "breakdown": "hope (hy vọng) + -less (không có)",
+    "example_en": "Without adequate funding and technical expertise, repairing the crumbling dam seemed a hopeless task.",
+    "example_vi": "Nếu không có đủ kinh phí và chuyên môn kỹ thuật, việc sửa chữa con đập đang xuống cấp có vẻ là một nhiệm vụ vô vọng."
+  },
+  "horizontally": {
+    "patterns": ["move/spread/collaborate horizontally"],
+    "collocations": ["integrate horizontally", "communicate horizontally", "horizontally structured", "expand horizontally"],
+    "syn": ["laterally", "across peers"],
+    "ant": ["vertically"],
+    "breakdown": "horizontal (ngang) + -ly (trạng từ)",
+    "example_en": "Modern tech companies encourage employees to share ideas horizontally across different project teams.",
+    "example_vi": "Các công ty công nghệ hiện đại khuyến khích nhân viên chia sẻ ý tưởng theo chiều ngang giữa các nhóm dự án khác nhau."
+  },
+  "horror": {
+    "patterns": ["to one's horror", "in horror", "horror of sth"],
+    "collocations": ["horror film", "sheer horror", "look on in horror", "the horrors of war"],
+    "syn": ["terror", "dread", "revulsion"],
+    "ant": ["delight"],
+    "example_en": "Residents watched in horror as the wildfire spread rapidly across the dry hillside.",
+    "example_vi": "Người dân chứng kiến trong nỗi kinh hoàng khi đám cháy rừng lan nhanh khắp sườn đồi khô hạn."
+  },
+  "horticultural": {
+    "patterns": ["horticultural + noun"],
+    "collocations": ["horticultural society", "horticultural show", "horticultural practices", "horticultural research"],
+    "syn": ["gardening", "botanical"],
+    "breakdown": "horti- (vườn, gốc Latin) + cultur- (trồng trọt) + -al (thuộc về)",
+    "example_en": "The botanical garden hosts an annual horticultural exhibition showcasing rare greenhouse plants.",
+    "example_vi": "Vườn bách thảo tổ chức một triển lãm nghề làm vườn thường niên trưng bày các loài cây nhà kính quý hiếm."
+  },
+  "horticulture": {
+    "patterns": ["commercial/urban horticulture", "study/practise horticulture"],
+    "collocations": ["ornamental horticulture", "sustainable horticulture", "greenhouse horticulture", "career in horticulture"],
+    "syn": ["gardening", "plant cultivation"],
+    "breakdown": "horti- (vườn) + culture (trồng trọt)",
+    "example_en": "Advances in urban horticulture have enabled cities to produce fresh vegetables on rooftop farms.",
+    "example_vi": "Những tiến bộ trong ngành trồng trọt đô thị đã cho phép các thành phố sản xuất rau tươi trên các trang trại sân thượng."
+  },
+  "host#5": {
+    "patterns": ["host + noun", "serve/act as a host for sth"],
+    "collocations": ["host plant", "host organism", "host species", "human host"],
+    "syn": ["carrier", "host organism"],
+    "example_en": "Certain parasitic fungi cannot survive for long once they are separated from their host plant.",
+    "example_vi": "Một số loài nấm ký sinh không thể sống sót lâu một khi chúng bị tách khỏi cây chủ của mình."
+  },
+  "hothouse": {
+    "patterns": ["grow sth in a hothouse", "a heated hothouse"],
+    "collocations": ["tropical hothouse", "glass hothouse", "hothouse environment", "hothouse flowers"],
+    "syn": ["heated greenhouse", "conservatory"],
+    "breakdown": "hot (nóng) + house (nhà)",
+    "example_en": "Victorian botanists built elaborate glass hothouses to cultivate exotic orchids in cold climates.",
+    "example_vi": "Các nhà thực vật học thời Victoria đã xây dựng những nhà kính có sưởi tinh xảo để trồng các loài lan ngoại lai trong khí hậu lạnh."
+  },
+  "hourly": {
+    "patterns": ["hourly + noun", "paid on an hourly basis"],
+    "collocations": ["hourly wage", "hourly rate", "hourly pay", "hourly updates"],
+    "syn": ["per-hour", "every hour"],
+    "breakdown": "hour (giờ) + -ly (theo chu kỳ)",
+    "example_en": "Part-time retail workers are campaigning for a higher hourly wage to match rising living costs.",
+    "example_vi": "Nhân viên bán lẻ làm việc bán thời gian đang vận động tăng mức lương theo giờ để theo kịp chi phí sinh hoạt ngày càng tăng."
+  },
+  "hue": {
+    "patterns": ["a hue of + colour", "in hues of sth"],
+    "collocations": ["golden hue", "warm hue", "vibrant hue", "subtle hue"],
+    "syn": ["shade", "tint", "tone"],
+    "example_en": "As the sun set over the desert, the sandstone cliffs took on a deep reddish hue.",
+    "example_vi": "Khi mặt trời lặn trên sa mạc, các vách đá sa thạch khoác lên mình một sắc thái màu đỏ thẫm."
+  },
+  "hull": {
+    "patterns": ["the hull of a ship/boat", "damage/pierce the hull"],
+    "collocations": ["steel hull", "wooden hull", "double hull", "ship's hull"],
+    "syn": ["body", "frame", "shell"],
+    "example_en": "Marine engineers designed a reinforced steel hull capable of breaking through thick Arctic sea ice.",
+    "example_vi": "Các kỹ sư hàng hải đã thiết kế một thân tàu bằng thép gia cường có khả năng phá vỡ lớp băng biển Bắc Cực dày."
+  },
+  "human#2": {
+    "patterns": ["human + noun"],
+    "collocations": ["human behaviour", "human rights", "human activity", "human impact"],
+    "syn": ["mortal", "anthropogenic"],
+    "ant": ["animal", "non-human"],
+    "example_en": "Scientific consensus confirms that human activity is the primary driver of recent global warming.",
+    "example_vi": "Sự đồng thuận khoa học khẳng định rằng hoạt động của con người là nguyên nhân chính gây ra tình trạng nóng lên toàn cầu gần đây."
+  },
+  "humanist": {
+    "patterns": ["humanist + noun"],
+    "collocations": ["humanist philosophy", "humanist scholar", "humanist ideals", "Renaissance humanist"],
+    "syn": ["humanitarian", "secular"],
+    "breakdown": "human (con người) + -ist (theo chủ nghĩa)",
+    "example_en": "Renaissance humanist thinkers emphasised rational inquiry and the study of classical literature.",
+    "example_vi": "Các nhà tư tưởng theo chủ nghĩa nhân văn thời Phục hưng đề cao sự tìm tòi lý tính và việc nghiên cứu văn học cổ điển."
+  },
+  "humanistic": {
+    "patterns": ["humanistic + noun"],
+    "collocations": ["humanistic approach", "humanistic values", "humanistic education", "humanistic psychology"],
+    "syn": ["humane", "people-centred"],
+    "breakdown": "humanist (nhân văn) + -ic (thuộc về)",
+    "example_en": "The new medical curriculum adopts a more humanistic approach that prioritises patient empathy.",
+    "example_vi": "Chương trình đào tạo y khoa mới áp dụng một cách tiếp cận nhân văn hơn, đặt sự thấu cảm với bệnh nhân lên hàng đầu."
+  },
+  "humanities": {
+    "patterns": ["the humanities", "study/degree in the humanities"],
+    "collocations": ["arts and humanities", "humanities subjects", "humanities graduate", "funding for the humanities"],
+    "syn": ["liberal arts"],
+    "ant": ["natural sciences", "STEM"],
+    "example_en": "Universities should maintain strong funding for the humanities alongside science and engineering programmes.",
+    "example_vi": "Các trường đại học nên duy trì nguồn tài trợ vững chắc cho các ngành khoa học nhân văn song song với các chương trình khoa học và kỹ thuật."
+  },
+  "humble": {
+    "patterns": ["humble + noun", "be humble about sth"],
+    "collocations": ["humble origins", "humble background", "humble attitude", "humble dwelling"],
+    "syn": ["modest", "unassuming", "simple"],
+    "ant": ["arrogant", "grand"],
+    "example_en": "Despite achieving international fame as an architect, she remained remarkably humble about her accomplishments.",
+    "example_vi": "Mặc dù đạt được danh tiếng quốc tế với tư cách là một kiến trúc sư, bà vẫn vô cùng khiêm tốn về những thành tựu của mình."
+  },
+  "humor": {
+    "patterns": ["a sense of humor", "with humor"],
+    "collocations": ["dry humor", "good humor", "dark humor", "sense of humor"],
+    "syn": ["wit", "amusement", "comedy"],
+    "ant": ["seriousness"],
+    "example_en": "Effective public speakers often use light humor to build rapport with an unfamiliar audience.",
+    "example_vi": "Những diễn giả giỏi thường sử dụng sự hài hước nhẹ nhàng để tạo sự gắn kết với khán giả chưa quen biết."
+  },
+  "humour": {
+    "patterns": ["a sense of humour", "see the humour in sth"],
+    "collocations": ["sense of humour", "British humour", "dry humour", "subtle humour"],
+    "syn": ["wit", "comedy", "amusement"],
+    "ant": ["gravity", "seriousness"],
+    "example_en": "Cultural differences can make subtle humour particularly difficult to translate accurately between languages.",
+    "example_vi": "Sự khác biệt văn hóa có thể khiến sự hài hước tinh tế trở nên đặc biệt khó dịch chính xác giữa các ngôn ngữ."
+  },
+  "hunter": {
+    "patterns": ["hunter of sth", "a + noun + hunter"],
+    "collocations": ["big-game hunter", "hunter-gatherer", "skilled hunter", "job hunter"],
+    "syn": ["tracker", "predator"],
+    "breakdown": "hunt (săn) + -er (người làm)",
+    "example_en": "Archaeological findings suggest that prehistoric hunters relied on cooperative strategies to track large mammals.",
+    "example_vi": "Các phát hiện khảo cổ cho thấy những thợ săn thời tiền sử đã dựa vào chiến lược hợp tác để lần theo dấu vết các loài thú lớn."
+  },
+  "hurl": {
+    "patterns": ["hurl sth at sb/sth", "hurl sth into/across sth"],
+    "collocations": ["hurl stones", "hurl a spear", "hurl insults", "hurl debris"],
+    "syn": ["fling", "launch", "propel"],
+    "example_en": "The violent tornado hurled heavy roof tiles hundreds of metres across the neighbouring fields.",
+    "example_vi": "Cơn lốc xoáy dữ dội đã ném mạnh những viên ngói nặng đi hàng trăm mét qua các cánh đồng lân cận."
+  },
+  "husk": {
+    "patterns": ["the husk of sth", "remove/strip the husk"],
+    "collocations": ["rice husk", "coconut husk", "corn husk", "outer husk"],
+    "syn": ["hull", "shell", "pod"],
+    "example_en": "Agricultural engineers are now converting discarded rice husks into clean biofuel for rural power plants.",
+    "example_vi": "Các kỹ sư nông nghiệp hiện đang chuyển hóa vỏ trấu bỏ đi thành nhiên liệu sinh học sạch cho các nhà máy điện nông thôn."
+  },
+  "hygiene": {
+    "patterns": ["personal/food/dental hygiene", "maintain hygiene"],
+    "collocations": ["personal hygiene", "poor hygiene", "hygiene standards", "food hygiene"],
+    "syn": ["cleanliness", "sanitation"],
+    "ant": ["filth"],
+    "example_en": "Strict food hygiene regulations are essential for preventing outbreaks of illness in urban restaurants.",
+    "example_vi": "Các quy định nghiêm ngặt về vệ sinh thực phẩm là điều thiết yếu để ngăn ngừa dịch bệnh bùng phát tại các nhà hàng đô thị."
+  },
+  "hypothetical": {
+    "patterns": ["hypothetical + noun", "purely hypothetical"],
+    "collocations": ["hypothetical scenario", "hypothetical situation", "hypothetical question", "hypothetical model"],
+    "syn": ["theoretical", "speculative", "assumed"],
+    "ant": ["actual", "real"],
+    "breakdown": "hypothesis (giả thuyết) + -ical (thuộc về)",
+    "example_en": "Economists used a hypothetical scenario to estimate how rising fuel taxes might alter commuter habits.",
+    "example_vi": "Các nhà kinh tế đã sử dụng một kịch bản giả định để ước tính việc tăng thuế nhiên liệu có thể làm thay đổi thói quen đi lại ra sao."
+  },
+  "ice cap": {
+    "patterns": ["polar ice cap", "melting of the ice caps"],
+    "collocations": ["polar ice caps", "melting ice caps", "shrinking ice cap", "Arctic ice cap"],
+    "syn": ["polar ice", "ice mass"],
+    "example_en": "Satellite imagery reveals that the polar ice caps are shrinking far more rapidly than previously predicted.",
+    "example_vi": "Hình ảnh vệ tinh cho thấy các chỏm băng vùng cực đang thu hẹp nhanh hơn nhiều so với dự đoán trước đây."
+  },
+  "ice sheet": {
+    "patterns": ["continental ice sheet", "the Antarctic/Greenland ice sheet"],
+    "collocations": ["Greenland ice sheet", "Antarctic ice sheet", "massive ice sheet", "retreating ice sheet"],
+    "syn": ["continental glacier", "ice mass"],
+    "example_en": "A partial collapse of the Antarctic ice sheet could raise global sea levels by several metres.",
+    "example_vi": "Sự sụp đổ một phần của tảng băng lục địa Nam Cực có thể làm mực nước biển toàn cầu dâng cao thêm vài mét."
+  },
+  "identity#2": {
+    "patterns": ["cultural/national/brand identity", "sense of identity"],
+    "collocations": ["cultural identity", "national identity", "brand identity", "preserve one's identity"],
+    "syn": ["character", "individuality", "distinctiveness"],
+    "example_en": "Preserving minority languages plays a vital role in maintaining a community's cultural identity.",
+    "example_vi": "Việc bảo tồn các ngôn ngữ thiểu số đóng vai trò thiết yếu trong việc duy trì bản sắc văn hóa của một cộng đồng."
+  },
+  "idiosyncratic": {
+    "patterns": ["idiosyncratic + noun"],
+    "collocations": ["idiosyncratic style", "idiosyncratic approach", "idiosyncratic behaviour", "idiosyncratic habits"],
+    "syn": ["eccentric", "quirky", "distinctive"],
+    "ant": ["conventional", "standard"],
+    "breakdown": "idio- (riêng biệt) + syn- (cùng) + cratic (pha trộn tính cách)",
+    "example_en": "The novelist is celebrated for her idiosyncratic narrative style that blends folklore with modern satire.",
+    "example_vi": "Nữ tiểu thuyết gia được ca ngợi nhờ phong cách kể chuyện mang dấu ấn cá nhân đặc thù, kết hợp giữa văn học dân gian và châm biếm hiện đại."
+  },
+  "ignition": {
+    "patterns": ["point of ignition", "turn on the ignition"],
+    "collocations": ["ignition point", "ignition system", "spontaneous ignition", "fuel ignition"],
+    "syn": ["combustion", "lighting", "firing"],
+    "breakdown": "ignite (đánh lửa) + -ion (sự việc)",
+    "example_en": "Prolonged drought lowers the ignition point of dry forest undergrowth, increasing wildfire risks.",
+    "example_vi": "Hạn hán kéo dài làm giảm điểm bốc cháy của thảm thực vật khô dưới tán rừng, làm gia tăng nguy cơ cháy rừng."
+  },
+  "illustrated": {
+    "patterns": ["illustrated + noun", "be illustrated with sth"],
+    "collocations": ["illustrated guide", "illustrated edition", "lavishly illustrated", "illustrated manuscript"],
+    "syn": ["pictorial", "visual"],
+    "example_en": "The museum recently acquired a rare illustrated manuscript depicting medieval medicinal plants.",
+    "example_vi": "Bảo tàng gần đây đã mua lại một bản thảo cổ có hình minh họa quý hiếm mô tả các loài cây thuốc thời trung cổ."
+  },
+  "illustrator": {
+    "patterns": ["a + adj./noun + illustrator"],
+    "collocations": ["book illustrator", "freelance illustrator", "children's illustrator", "scientific illustrator"],
+    "syn": ["graphic artist", "visual artist"],
+    "breakdown": "illustrate (minh họa) + -or (người làm)",
+    "example_en": "A skilled scientific illustrator can clarify complex anatomical details far better than a photograph.",
+    "example_vi": "Một họa sĩ minh họa khoa học lành nghề có thể làm rõ các chi tiết giải phẫu phức tạp tốt hơn nhiều so với một bức ảnh."
+  },
+  "imitate": {
+    "patterns": ["imitate sb/sth"],
+    "collocations": ["imitate nature", "imitate speech", "closely imitate", "imitate a style"],
+    "syn": ["mimic", "emulate", "replicate"],
+    "example_en": "Young children acquire their first language primarily by listening to and imitating adult speech.",
+    "example_vi": "Trẻ nhỏ tiếp thu ngôn ngữ đầu tiên chủ yếu bằng cách lắng nghe và bắt chước lời nói của người lớn."
+  },
+  "immediate#3": {
+    "patterns": ["immediate + noun"],
+    "collocations": ["immediate action", "immediate concern", "immediate effect", "immediate priority"],
+    "syn": ["urgent", "pressing", "instant"],
+    "ant": ["long-term", "delayed"],
+    "example_en": "Providing clean drinking water to flood-affected villages was the relief agency's immediate priority.",
+    "example_vi": "Cung cấp nước uống sạch cho các ngôi làng bị ảnh hưởng bởi lũ lụt là ưu tiên cấp bách trước mắt của cơ quan cứu trợ."
+  },
+  "immensely": {
+    "patterns": ["immensely + adj.", "verb + immensely"],
+    "collocations": ["immensely popular", "immensely valuable", "benefit immensely", "immensely proud"],
+    "syn": ["enormously", "tremendously", "vastly"],
+    "ant": ["slightly", "marginally"],
+    "breakdown": "immense (bao la, to lớn) + -ly (trạng từ)",
+    "example_en": "Local businesses benefited immensely from the surge in tourism following the international festival.",
+    "example_vi": "Các doanh nghiệp địa phương đã hưởng lợi vô cùng lớn từ làn sóng du lịch tăng vọt sau lễ hội quốc tế."
+  },
+  "immobile": {
+    "patterns": ["remain/stand/become immobile"],
+    "collocations": ["completely immobile", "remain immobile", "render immobile", "temporarily immobile"],
+    "syn": ["motionless", "stationary", "still"],
+    "ant": ["mobile", "moving"],
+    "breakdown": "im- (không) + mobile (di động)",
+    "example_en": "To evade predators, the insect remains completely immobile on tree bark for hours at a time.",
+    "example_vi": "Để tránh kẻ săn mồi, loài côn trùng này giữ nguyên trạng thái hoàn toàn bất động trên vỏ cây hàng giờ liền."
+  },
+  "immune": {
+    "patterns": ["immune + noun", "be immune to sth"],
+    "collocations": ["immune system", "immune response", "immune cells", "weakened immune system"],
+    "syn": ["resistant", "immunological"],
+    "ant": ["susceptible", "vulnerable"],
+    "example_en": "Chronic sleep deprivation can gradually weaken the human immune system and increase infection risks.",
+    "example_vi": "Tình trạng thiếu ngủ mãn tính có thể dần làm suy yếu hệ thống miễn dịch của con người và làm tăng nguy cơ nhiễm trùng."
+  },
+  "immunity": {
+    "patterns": ["immunity to/against sth", "build/develop immunity"],
+    "collocations": ["herd immunity", "natural immunity", "long-term immunity", "boost immunity"],
+    "syn": ["resistance", "protection"],
+    "ant": ["susceptibility", "vulnerability"],
+    "breakdown": "immune (miễn dịch) + -ity (danh từ)",
+    "example_en": "Widespread vaccination programmes are designed to establish lasting immunity against contagious diseases.",
+    "example_vi": "Các chương trình tiêm chủng rộng rãi được thiết kế để tạo ra khả năng miễn dịch lâu dài chống lại các bệnh truyền nhiễm."
+  },
+  "impaired": {
+    "patterns": ["impaired + noun", "adv. + impaired"],
+    "collocations": ["visually impaired", "hearing impaired", "impaired function", "impaired judgement"],
+    "syn": ["damaged", "weakened", "diminished"],
+    "ant": ["unimpaired", "intact"],
+    "example_en": "Public transport stations are installing tactile paving to assist visually impaired commuters.",
+    "example_vi": "Các nhà ga giao thông công cộng đang lắp đặt gạch dẫn hướng nổi để hỗ trợ hành khách bị khiếm thị."
+  },
+  "impairment": {
+    "patterns": ["impairment of sth", "visual/hearing/cognitive impairment"],
+    "collocations": ["hearing impairment", "visual impairment", "cognitive impairment", "severe impairment"],
+    "syn": ["disability", "dysfunction", "deterioration"],
+    "breakdown": "impair (làm suy giảm) + -ment (danh từ)",
+    "example_en": "Prolonged exposure to loud industrial noise frequently leads to permanent hearing impairment.",
+    "example_vi": "Việc tiếp xúc kéo dài với tiếng ồn công nghiệp lớn thường dẫn đến suy giảm thính lực vĩnh viễn."
+  },
+  "impartial": {
+    "patterns": ["impartial + noun", "remain impartial"],
+    "collocations": ["impartial observer", "impartial advice", "impartial judgement", "strictly impartial"],
+    "syn": ["unbiased", "objective", "neutral"],
+    "ant": ["biased", "partial"],
+    "breakdown": "im- (không) + partial (thiên vị)",
+    "example_en": "Journalists have an ethical duty to present news from an impartial and well-verified perspective.",
+    "example_vi": "Các nhà báo có nghĩa vụ đạo đức phải đưa tin từ một góc nhìn công tâm và được kiểm chứng kỹ lưỡng."
+  },
+  "impatient": {
+    "patterns": ["impatient with sb/sth", "impatient to do sth"],
+    "collocations": ["grow impatient", "impatient customer", "impatient for change", "increasingly impatient"],
+    "syn": ["restless", "eager", "intolerant"],
+    "ant": ["patient"],
+    "breakdown": "im- (không) + patient (kiên nhẫn)",
+    "example_en": "Digital consumers have grown increasingly impatient with slow-loading websites and lengthy checkout forms.",
+    "example_vi": "Người tiêu dùng kỹ thuật số ngày càng mất kiên nhẫn với các trang web tải chậm và quy trình thanh toán rườm rà."
+  },
+  "impediment": {
+    "patterns": ["impediment to sth", "pose/remove an impediment"],
+    "collocations": ["major impediment", "speech impediment", "serious impediment", "economic impediment"],
+    "syn": ["obstacle", "barrier", "hindrance"],
+    "ant": ["aid", "catalyst"],
+    "example_en": "Inadequate rural road networks remain a major impediment to regional agricultural trade.",
+    "example_vi": "Mạng lưới đường bộ nông thôn yếu kém vẫn là một trở ngại lớn đối với thương mại nông sản trong khu vực."
+  },
+  "impenetrable": {
+    "patterns": ["impenetrable + noun"],
+    "collocations": ["impenetrable jungle", "impenetrable forest", "impenetrable barrier", "almost impenetrable"],
+    "syn": ["impassable", "dense", "impervious"],
+    "ant": ["penetrable", "passable"],
+    "breakdown": "im- (không) + penetrate (xuyên qua) + -able (có thể)",
+    "example_en": "Early explorers struggled for weeks to cut a path through the almost impenetrable rainforest.",
+    "example_vi": "Những nhà thám hiểm thời kỳ đầu đã phải vất vả nhiều tuần để mở lối đi xuyên qua khu rừng mưa nhiệt đới rậm rạp gần như không thể xuyên qua."
+  },
+  "implicit": {
+    "patterns": ["implicit in sth", "implicit + noun"],
+    "collocations": ["implicit assumption", "implicit criticism", "implicit agreement", "implicit bias"],
+    "syn": ["implied", "tacit", "unspoken"],
+    "ant": ["explicit"],
+    "example_en": "There was an implicit understanding among team members that deadlines could not be extended.",
+    "example_vi": "Có một sự ngầm hiểu giữa các thành viên trong nhóm rằng thời hạn chót không thể được gia hạn."
+  },
+  "imposing": {
+    "patterns": ["imposing + noun"],
+    "collocations": ["imposing building", "imposing figure", "imposing facade", "imposing structure"],
+    "syn": ["grand", "stately", "commanding"],
+    "ant": ["modest", "unimpressive"],
+    "example_en": "The city hall is an imposing neoclassical building that dominates the central square.",
+    "example_vi": "Tòa thị chính là một công trình tân cổ điển bề thế, nổi bật hoàn toàn giữa quảng trường trung tâm."
+  },
+  "impression#2": {
+    "patterns": ["leave/make an impression in sth", "an impression of sth"],
+    "collocations": ["fossil impression", "clear impression", "faint impression", "footprint impression"],
+    "syn": ["imprint", "mark", "indentation"],
+    "example_en": "Palaeontologists discovered a remarkably clear impression of prehistoric fern leaves preserved in shale.",
+    "example_vi": "Các nhà cổ sinh vật học đã phát hiện ra một dấu vết in hằn rõ nét đáng kinh ngạc của lá dương xỉ thời tiền sử được bảo tồn trong đá phiến."
+  },
+  "improvise": {
+    "patterns": ["improvise (sth)", "improvise with/from sth"],
+    "collocations": ["improvise a shelter", "improvise a speech", "improvise music", "forced to improvise"],
+    "syn": ["ad-lib", "extemporise", "make do"],
+    "ant": ["rehearse", "plan"],
+    "example_en": "When the laboratory equipment failed unexpectedly, the researchers had to improvise using basic tools.",
+    "example_vi": "Khi thiết bị phòng thí nghiệm bất ngờ hỏng hóc, các nhà nghiên cứu đã phải ứng biến bằng những công cụ cơ bản."
+  },
+  "impulse": {
+    "patterns": ["impulse to do sth", "creative/artistic impulse"],
+    "collocations": ["creative impulse", "artistic impulse", "nerve impulse", "on impulse"],
+    "syn": ["urge", "drive", "motivation"],
+    "example_en": "Many art historians argue that the creative impulse to decorate caves emerged tens of thousands of years ago.",
+    "example_vi": "Nhiều nhà sử học nghệ thuật cho rằng thôi thúc sáng tạo trong việc trang trí hang động đã xuất hiện từ hàng chục nghìn năm trước."
+  },
+  "impurity": {
+    "patterns": ["remove/filter out impurities", "free from impurities"],
+    "collocations": ["chemical impurities", "water impurities", "trace impurities", "filter out impurities"],
+    "syn": ["contaminant", "pollutant", "foreign matter"],
+    "ant": ["purity"],
+    "breakdown": "im- (không) + pure (tinh khiết) + -ity (danh từ)",
+    "example_en": "Modern filtration plants use activated carbon to remove microscopic impurities from drinking water.",
+    "example_vi": "Các nhà máy lọc nước hiện đại sử dụng than hoạt tính để loại bỏ các tạp chất siêu nhỏ khỏi nước uống."
+  },
+  "in advance": {
+    "patterns": ["do sth in advance", "well/far in advance (of sth)"],
+    "collocations": ["book in advance", "pay in advance", "plan in advance", "notify in advance"],
+    "syn": ["ahead of time", "beforehand", "before"],
+    "ant": ["retrospectively", "at the last minute"],
+    "example_en": "Visitors are strongly advised to reserve museum tickets online at least two weeks in advance.",
+    "example_vi": "Khách tham quan được khuyến nghị đặt vé bảo tàng trực tuyến trước ít nhất hai tuần."
+  },
+  "in charge of": {
+    "patterns": ["be in charge of sb/sth", "put sb in charge of sth"],
+    "collocations": ["in charge of operations", "in charge of a team", "in charge of the budget"],
+    "syn": ["responsible for", "overseeing", "heading"],
+    "example_en": "An experienced marine biologist was placed in charge of monitoring coral reef restoration.",
+    "example_vi": "Một nhà sinh vật học biển giàu kinh nghiệm đã được giao phụ trách việc giám sát quá trình phục hồi rạn san hô."
+  },
+  "in connection with": {
+    "patterns": ["in connection with sth"],
+    "collocations": ["questioned in connection with", "in connection with an investigation", "in connection with a project"],
+    "syn": ["regarding", "concerning", "in relation to"],
+    "example_en": "The council requested additional environmental reports in connection with the proposed motorway expansion.",
+    "example_vi": "Hội đồng đã yêu cầu thêm các báo cáo môi trường liên quan đến đề xuất mở rộng đường cao tốc."
+  },
+  "in favour of": {
+    "patterns": ["be/vote/decide in favour of sth", "reject sth in favour of sth"],
+    "collocations": ["vote in favour of", "argue in favour of", "abandon sth in favour of"],
+    "syn": ["in support of", "preferring", "backing"],
+    "ant": ["against", "opposed to"],
+    "example_en": "Many commuters are abandoning private cars in favour of more affordable electric bicycles.",
+    "example_vi": "Nhiều người đi làm đang từ bỏ ô tô cá nhân để chuyển sang ưu tiên xe đạp điện có chi phí phải chăng hơn."
+  },
+  "inaccessible": {
+    "patterns": ["inaccessible to sb/sth", "be/become inaccessible"],
+    "collocations": ["remote and inaccessible", "inaccessible region", "inaccessible terrain", "inaccessible by road"],
+    "syn": ["unreachable", "isolated", "unattainable"],
+    "ant": ["accessible", "reachable"],
+    "breakdown": "in- (không) + access (tiếp cận) + -ible (có thể)",
+    "example_en": "Heavy winter snowfall renders several high-altitude mountain villages completely inaccessible by road.",
+    "example_vi": "Tuyết rơi dày vào mùa đông khiến một số ngôi làng vùng núi cao hoàn toàn không thể tiếp cận bằng đường bộ."
+  },
+  "inactive": {
+    "patterns": ["remain/become inactive", "inactive + noun"],
+    "collocations": ["physically inactive", "inactive volcano", "inactive account", "inactive lifestyle"],
+    "syn": ["dormant", "sedentary", "idle"],
+    "ant": ["active"],
+    "breakdown": "in- (không) + active (hoạt động)",
+    "example_en": "Health authorities warn that a physically inactive lifestyle significantly increases the risk of heart disease.",
+    "example_vi": "Các cơ quan y tế cảnh báo rằng lối sống ít vận động làm tăng đáng kể nguy cơ mắc bệnh tim mạch."
+  },
+  "inadequacy": {
+    "patterns": ["inadequacy of sth", "expose/highlight inadequacies"],
+    "collocations": ["funding inadequacy", "structural inadequacy", "inadequacy of resources", "feelings of inadequacy"],
+    "syn": ["deficiency", "shortcoming", "insufficiency"],
+    "ant": ["adequacy", "sufficiency"],
+    "breakdown": "in- (không) + adequate (đầy đủ) + -cy (danh từ)",
+    "example_en": "The recent power blackouts exposed the inadequacy of the city's ageing electrical grid.",
+    "example_vi": "Những đợt mất điện gần đây đã phơi bày sự bất cập của mạng lưới điện đang xuống cấp của thành phố."
+  },
+  "inaugurate": {
+    "patterns": ["inaugurate sth"],
+    "collocations": ["inaugurate a museum", "inaugurate a new era", "inaugurate a railway", "officially inaugurate"],
+    "syn": ["launch", "open", "initiate"],
+    "ant": ["close", "terminate"],
+    "example_en": "The mayor officially inaugurated the new solar-powered transit hub before a crowd of local residents.",
+    "example_vi": "Thị trưởng đã chính thức khánh thành trung tâm trung chuyển chạy bằng năng lượng mặt trời mới trước đông đảo người dân địa phương."
+  },
+  "inch": {
+    "patterns": ["an inch of sth", "within an inch of sth"],
+    "collocations": ["square inch", "cubic inch", "every inch", "several inches deep"],
+    "example_en": "Overnight rainfall left more than two inches of standing water across the low-lying farmland.",
+    "example_vi": "Trận mưa qua đêm đã để lại lớp nước đọng sâu hơn hai inch trên khắp vùng đất nông nghiệp trũng thấp."
+  },
+  "inch#2": {
+    "patterns": ["inch forward/along/towards sth"],
+    "collocations": ["inch forward", "inch closer", "inch slowly", "inch along the road"],
+    "syn": ["creep", "crawl", "edge"],
+    "ant": ["race", "surge"],
+    "example_en": "During rush hour, long lines of commuter traffic inched slowly along the congested ring road.",
+    "example_vi": "Vào giờ cao điểm, những hàng dài xe cộ đi làm nhích từng chút một dọc theo tuyến đường vành đai tắc nghẽn."
+  },
+  "incidence#2": {
+    "patterns": ["incidence of sth", "high/low incidence of sth"],
+    "collocations": ["high incidence", "disease incidence", "reduce the incidence", "rising incidence"],
+    "syn": ["rate", "prevalence", "frequency"],
+    "example_en": "Public smoking bans have contributed to a noticeable decline in the incidence of respiratory illness.",
+    "example_vi": "Lệnh cấm hút thuốc nơi công cộng đã góp phần làm giảm rõ rệt tỷ lệ mắc các bệnh về đường hô hấp."
+  },
+  "incident#2": {
+    "patterns": ["an incident involving sb/sth", "without incident"],
+    "collocations": ["minor incident", "isolated incident", "serious incident", "report an incident"],
+    "syn": ["event", "occurrence", "episode"],
+    "example_en": "Airport security officers reviewed surveillance footage to clarify the exact sequence of the incident.",
+    "example_vi": "Nhân viên an ninh sân bay đã xem lại băng ghi hình giám sát để làm rõ diễn biến chính xác của sự việc."
+  },
+  "incisor": {
+    "patterns": ["upper/lower incisors"],
+    "collocations": ["front incisors", "sharp incisors", "central incisor", "rodent incisors"],
+    "example_en": "Beavers possess remarkably strong, chisel-like incisors that grow continuously throughout their lives.",
+    "example_vi": "Hải ly sở hữu những chiếc răng cửa cực kỳ khỏe, sắc như lưỡi đục và mọc dài liên tục suốt đời."
+  },
+  "including": {
+    "patterns": ["including + noun/gerund"],
+    "collocations": ["including tax", "including children", "factors including", "services including"],
+    "syn": ["comprising", "encompassing", "such as"],
+    "ant": ["excluding"],
+    "example_en": "The tuition fee covers all study materials, including laboratory manuals and digital library access.",
+    "example_vi": "Học phí bao gồm toàn bộ tài liệu học tập, kể cả sổ tay thực hành phòng thí nghiệm và quyền truy cập thư viện số."
+  },
+  "inclusion#2": {
+    "patterns": ["inclusion in sth", "fluid/mineral inclusion"],
+    "collocations": ["mineral inclusion", "microscopic inclusion", "amber inclusion", "gas inclusion"],
+    "syn": ["impurity", "trapped particle"],
+    "example_en": "Geologists examine tiny mineral inclusions inside diamonds to learn about conditions deep within the Earth.",
+    "example_vi": "Các nhà địa chất nghiên cứu những thể vùi khoáng vật nhỏ bé bên trong kim cương để tìm hiểu điều kiện sâu trong lòng Trái Đất."
+  },
+  "inclusive": {
+    "patterns": ["inclusive of sth", "all-inclusive"],
+    "collocations": ["all-inclusive price", "inclusive of tax", "inclusive package", "inclusive fee"],
+    "syn": ["all-in", "comprehensive"],
+    "ant": ["exclusive"],
+    "breakdown": "include (bao gồm) + -ive (tính từ)",
+    "example_en": "The conference registration fee is fully inclusive of accommodation, meals, and workshop materials.",
+    "example_vi": "Phí đăng ký hội nghị là trọn gói, đã bao gồm chỗ ở, các bữa ăn và tài liệu hội thảo."
+  },
+  "inclusive#2": {
+    "patterns": ["inclusive + noun", "be inclusive of sb"],
+    "collocations": ["inclusive society", "inclusive education", "inclusive workplace", "inclusive environment"],
+    "syn": ["welcoming", "broad", "all-embracing"],
+    "ant": ["exclusive", "exclusionary"],
+    "example_en": "Designing wheelchair-accessible parks helps create a genuinely inclusive urban environment for all citizens.",
+    "example_vi": "Việc thiết kế các công viên thân thiện với xe lăn giúp tạo ra một môi trường đô thị thực sự hòa nhập dành cho mọi công dân."
+  },
+  "incongruity": {
+    "patterns": ["incongruity between A and B", "sense of incongruity"],
+    "collocations": ["striking incongruity", "stark incongruity", "visual incongruity", "comic incongruity"],
+    "syn": ["absurdity", "mismatch", "discrepancy"],
+    "ant": ["harmony", "consistency"],
+    "breakdown": "in- (không) + congruous (tương thích) + -ity (danh từ)",
+    "example_en": "Critics remarked on the stark incongruity between the ultra-modern glass tower and its medieval surroundings.",
+    "example_vi": "Các nhà phê bình nhận xét về sự khập khiễng rõ rệt giữa tòa tháp kính siêu hiện đại và khung cảnh thời trung cổ xung quanh nó."
+  },
+  "inconsistent": {
+    "patterns": ["inconsistent with sth", "inconsistent + noun"],
+    "collocations": ["inconsistent results", "inconsistent data", "inconsistent policy", "inconsistent performance"],
+    "syn": ["contradictory", "erratic", "incompatible"],
+    "ant": ["consistent"],
+    "breakdown": "in- (không) + consistent (nhất quán)",
+    "example_en": "The laboratory's findings were dismissed because the measurements proved inconsistent with earlier trials.",
+    "example_vi": "Các phát hiện của phòng thí nghiệm đã bị bác bỏ vì các số liệu đo đạc không nhất quán với những thử nghiệm trước đó."
+  },
+  "inconvenience": {
+    "patterns": ["cause/apologise for (any) inconvenience", "at great inconvenience"],
+    "collocations": ["minor inconvenience", "cause inconvenience", "public inconvenience", "regret any inconvenience"],
+    "syn": ["disruption", "nuisance", "trouble"],
+    "ant": ["convenience"],
+    "breakdown": "in- (không) + convenient (thuận tiện) + -ce (danh từ)",
+    "example_en": "The railway operator apologised for the inconvenience caused by overnight track maintenance work.",
+    "example_vi": "Đơn vị vận hành đường sắt đã xin lỗi về sự bất tiện gây ra bởi công tác bảo trì đường ray qua đêm."
+  }
+}

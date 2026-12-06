@@ -189,7 +189,7 @@
       "word": "relate",
       "ipa": "/rɪˈleɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -393,7 +393,7 @@
       "word": "occupation",
       "ipa": "/ˌɒk.jəˈpeɪ.ʃən/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -450,7 +450,7 @@
       "word": "chain",
       "ipa": "/tʃeɪn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -510,7 +510,7 @@
       "word": "insurance",
       "ipa": "/ɪnˈʃɔː.rəns/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Health & Medicine"
@@ -651,7 +651,7 @@
       "word": "aware",
       "ipa": "/əˈweər/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -773,7 +773,7 @@
       "word": "treat",
       "ipa": "/triːt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -821,7 +821,7 @@
       "word": "apply",
       "ipa": "/əˈplaɪ/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -927,7 +927,7 @@
       "word": "basis",
       "ipa": "/ˈbeɪ.sɪs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics"
       ],
@@ -950,7 +950,7 @@
       "word": "competitive",
       "ipa": "/kəmˈpet.ɪ.tɪv/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1244,6 +1244,83 @@
       ],
       "found_in": "question",
       "context": "Other information — Medical history: no regular medication apart from _____"
+    },
+    {
+      "word": "belong",
+      "ipa": "/bɪˈlɒŋ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Law, Crime & Governance",
+        "Business & Economy",
+        "Environment & Nature",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Science & Space"
+      ],
+      "meaning_vi": "thuộc về",
+      "word_family": [
+        "belonging (n.)",
+        "belongings (n.)"
+      ],
+      "found_in": "both",
+      "context": "I belong to a club, so I go there a lot."
+    },
+    {
+      "word": "ought",
+      "ipa": "/ɔːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "nên, phải",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "So I thought I ought to see someone about it."
+    },
+    {
+      "word": "doctor",
+      "ipa": "/ˈdɒktə(r)/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "giả mạo, chỉnh sửa gian lận (số liệu, doanh số)",
+      "word_family": [
+        "doctor (n.)",
+        "doctoral (adj.)",
+        "doctorate (n.)",
+        "doctored (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "You will hear a woman talking to a doctor at a clinic about a medical problem."
+    },
+    {
+      "word": "exercise",
+      "ipa": "/ˈeksəsaɪz/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thực thi, sử dụng (quyền lợi, quyền lực)",
+      "word_family": [
+        "exercise (n.)",
+        "exercisable (adj.)",
+        "exerciser (n.)",
+        "unexercised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I'm quite competitive, so I enjoy that side of it as well as the exercise, but I haven't gone since this started."
     }
   ],
   "phrasal_verbs": [
@@ -1260,7 +1337,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1290,7 +1367,7 @@
     },
     {
       "phrase": "deal with",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine"
       ],
@@ -1402,5 +1479,724 @@
         "Health & Medicine"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam14/cam14-t2-l1.mp3",
+  "audio_duration": 408.71,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      1.84,
+      2.92
+    ],
+    [
+      0,
+      22,
+      100,
+      5.14,
+      10.14
+    ],
+    [
+      0,
+      101,
+      155,
+      12.02,
+      16.18
+    ],
+    [
+      0,
+      156,
+      221,
+      36.56,
+      40.36
+    ],
+    [
+      0,
+      222,
+      300,
+      41.76,
+      47.46
+    ],
+    [
+      1,
+      6,
+      31,
+      51.02,
+      52.28
+    ],
+    [
+      2,
+      7,
+      17,
+      52.66,
+      53.06
+    ],
+    [
+      3,
+      6,
+      89,
+      53.56,
+      57.12
+    ],
+    [
+      3,
+      90,
+      146,
+      57.68,
+      59.8
+    ],
+    [
+      4,
+      7,
+      18,
+      60.22,
+      60.76
+    ],
+    [
+      5,
+      6,
+      77,
+      61.26,
+      64.64
+    ],
+    [
+      5,
+      78,
+      179,
+      65.14,
+      69.64
+    ],
+    [
+      6,
+      7,
+      12,
+      70.3,
+      70.48
+    ],
+    [
+      7,
+      6,
+      85,
+      71.24,
+      75.44
+    ],
+    [
+      7,
+      86,
+      125,
+      76.14,
+      78.36
+    ],
+    [
+      8,
+      7,
+      22,
+      79.04,
+      79.68
+    ],
+    [
+      9,
+      11,
+      49,
+      82.97,
+      85.73
+    ],
+    [
+      9,
+      50,
+      90,
+      87.18,
+      89.9
+    ],
+    [
+      9,
+      91,
+      110,
+      92.14,
+      93.06
+    ],
+    [
+      9,
+      111,
+      212,
+      94.88,
+      101.36
+    ],
+    [
+      9,
+      213,
+      258,
+      103.29,
+      107.43
+    ],
+    [
+      10,
+      6,
+      31,
+      110.75,
+      112.07
+    ],
+    [
+      11,
+      7,
+      17,
+      112.39,
+      112.85
+    ],
+    [
+      12,
+      6,
+      89,
+      113.41,
+      116.89
+    ],
+    [
+      12,
+      90,
+      146,
+      116.89,
+      119.59
+    ],
+    [
+      13,
+      7,
+      18,
+      120.07,
+      120.57
+    ],
+    [
+      14,
+      6,
+      77,
+      121.29,
+      124.43
+    ],
+    [
+      14,
+      78,
+      179,
+      124.91,
+      129.41
+    ],
+    [
+      15,
+      7,
+      12,
+      130.07,
+      130.23
+    ],
+    [
+      16,
+      6,
+      84,
+      130.85,
+      135.21
+    ],
+    [
+      16,
+      85,
+      124,
+      135.88,
+      138.14
+    ],
+    [
+      17,
+      7,
+      22,
+      138.82,
+      139.44
+    ],
+    [
+      18,
+      6,
+      14,
+      140.04,
+      140.52
+    ],
+    [
+      18,
+      15,
+      53,
+      141.04,
+      142.62
+    ],
+    [
+      19,
+      7,
+      23,
+      143.62,
+      148.3
+    ],
+    [
+      20,
+      6,
+      75,
+      148.3,
+      151.56
+    ],
+    [
+      21,
+      7,
+      26,
+      152.58,
+      153.98
+    ],
+    [
+      22,
+      6,
+      31,
+      154.76,
+      156.12
+    ],
+    [
+      22,
+      32,
+      59,
+      157.28,
+      158.5
+    ],
+    [
+      22,
+      60,
+      86,
+      159.73,
+      160.97
+    ],
+    [
+      22,
+      87,
+      131,
+      161.71,
+      163.67
+    ],
+    [
+      22,
+      132,
+      189,
+      164.53,
+      167.59
+    ],
+    [
+      23,
+      7,
+      10,
+      167.59,
+      167.69
+    ],
+    [
+      23,
+      11,
+      79,
+      167.59,
+      172.23
+    ],
+    [
+      23,
+      80,
+      153,
+      172.97,
+      177.31
+    ],
+    [
+      24,
+      6,
+      22,
+      177.97,
+      178.51
+    ],
+    [
+      24,
+      23,
+      71,
+      178.75,
+      181.61
+    ],
+    [
+      25,
+      7,
+      10,
+      181.61,
+      181.95
+    ],
+    [
+      25,
+      11,
+      24,
+      181.95,
+      182.45
+    ],
+    [
+      26,
+      6,
+      40,
+      182.99,
+      184.23
+    ],
+    [
+      26,
+      41,
+      66,
+      184.45,
+      185.43
+    ],
+    [
+      27,
+      7,
+      27,
+      186.15,
+      187.07
+    ],
+    [
+      28,
+      6,
+      137,
+      187.83,
+      193.71
+    ],
+    [
+      29,
+      7,
+      49,
+      194.23,
+      200.67
+    ],
+    [
+      30,
+      6,
+      35,
+      200.67,
+      201.97
+    ],
+    [
+      31,
+      11,
+      105,
+      205.51,
+      211.95
+    ],
+    [
+      31,
+      106,
+      146,
+      242.35,
+      246.17
+    ],
+    [
+      32,
+      6,
+      52,
+      249.48,
+      251.82
+    ],
+    [
+      32,
+      53,
+      108,
+      252.3,
+      254.4
+    ],
+    [
+      33,
+      7,
+      113,
+      254.4,
+      262
+    ],
+    [
+      33,
+      114,
+      159,
+      262.46,
+      264.88
+    ],
+    [
+      34,
+      6,
+      42,
+      265.04,
+      266.2
+    ],
+    [
+      34,
+      43,
+      88,
+      266.88,
+      268.52
+    ],
+    [
+      34,
+      89,
+      138,
+      268.88,
+      271.32
+    ],
+    [
+      35,
+      7,
+      14,
+      272.04,
+      272.54
+    ],
+    [
+      35,
+      15,
+      102,
+      273.28,
+      278.76
+    ],
+    [
+      35,
+      103,
+      171,
+      279.24,
+      283.04
+    ],
+    [
+      36,
+      6,
+      74,
+      283.56,
+      287.04
+    ],
+    [
+      37,
+      7,
+      10,
+      287.34,
+      287.5
+    ],
+    [
+      37,
+      11,
+      111,
+      287.64,
+      293.9
+    ],
+    [
+      37,
+      112,
+      147,
+      294.48,
+      296.5
+    ],
+    [
+      38,
+      6,
+      40,
+      296.88,
+      298.74
+    ],
+    [
+      38,
+      41,
+      77,
+      299.08,
+      300.32
+    ],
+    [
+      39,
+      7,
+      65,
+      300.74,
+      304.84
+    ],
+    [
+      40,
+      6,
+      49,
+      305.24,
+      307.1
+    ],
+    [
+      41,
+      7,
+      21,
+      307.5,
+      308.38
+    ],
+    [
+      42,
+      6,
+      11,
+      308.78,
+      309.04
+    ],
+    [
+      42,
+      12,
+      57,
+      309.58,
+      311.36
+    ],
+    [
+      43,
+      7,
+      17,
+      311.82,
+      312.58
+    ],
+    [
+      44,
+      6,
+      49,
+      312.58,
+      314.94
+    ],
+    [
+      45,
+      7,
+      35,
+      315.54,
+      317.1
+    ],
+    [
+      45,
+      36,
+      76,
+      317.64,
+      319.8
+    ],
+    [
+      45,
+      77,
+      190,
+      320.34,
+      326.88
+    ],
+    [
+      46,
+      6,
+      11,
+      327.24,
+      327.4
+    ],
+    [
+      46,
+      12,
+      54,
+      327.78,
+      329.22
+    ],
+    [
+      47,
+      7,
+      10,
+      329.22,
+      329.8
+    ],
+    [
+      47,
+      11,
+      50,
+      329.8,
+      332.38
+    ],
+    [
+      47,
+      51,
+      155,
+      332.94,
+      339.32
+    ],
+    [
+      48,
+      6,
+      10,
+      339.32,
+      339.86
+    ],
+    [
+      48,
+      11,
+      97,
+      340.44,
+      344.44
+    ],
+    [
+      49,
+      7,
+      28,
+      344.86,
+      346.12
+    ],
+    [
+      49,
+      29,
+      121,
+      346.76,
+      351.42
+    ],
+    [
+      50,
+      6,
+      16,
+      352.16,
+      352.28
+    ],
+    [
+      50,
+      17,
+      47,
+      352.98,
+      353.78
+    ],
+    [
+      51,
+      7,
+      34,
+      354.5,
+      356.12
+    ],
+    [
+      52,
+      6,
+      56,
+      356.38,
+      358.8
+    ],
+    [
+      53,
+      7,
+      45,
+      359.58,
+      361.66
+    ],
+    [
+      53,
+      46,
+      73,
+      361.92,
+      363.08
+    ],
+    [
+      54,
+      6,
+      84,
+      363.7,
+      367.36
+    ],
+    [
+      54,
+      85,
+      110,
+      367.81,
+      368.9
+    ],
+    [
+      55,
+      11,
+      40,
+      372.29,
+      374.13
+    ],
+    [
+      55,
+      41,
+      90,
+      375.47,
+      378.69
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>TOTAL</span><span> </span><span>HEALTH</span><span> </span><span>CLINIC</span></span></div><div><div><strong><span><span>PATIENT</span><span> </span><span>DETAILS</span></span></strong></div><div><strong><span><span>Personal</span><span> </span><span>information</span></span></strong><ul><li><span><em> (Example) </em><span><span>Name</span><span>: </span><span>Julie</span><span> </span><span>Anne</span><span><input disabled=\"disabled\" placeholder=\"Garcia\" type=\"text\" value=\"\"></span></span></span></li><li><span><span>Contact</span><span> </span><span>phone</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>Date</span><span> </span><span>of</span><span> </span><span>birth</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>, </span><span>1992</span></span></li><li><span><span>Occupation</span><span>: </span><span>works</span><span> </span><span>as</span><span> </span><span>a</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li><li><span><span>Insurance</span><span> </span><span>company</span><span>:</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span><span>Life</span><span> </span><span>Insurance</span></span></li></ul></div><div><strong><span><span>Details</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>problem</span></span></strong><ul><li><span><span>Type</span><span> </span><span>of</span><span> </span><span>problem</span><span>: </span><span>pain</span><span> </span><span>in</span><span> </span><span>her</span><span> </span><span>left</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></li><li><span><span>When</span><span> </span><span>it</span><span> </span><span>began</span><span>:</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>ago</span></span></li><li><span><span>Action</span><span> </span><span>already</span><span> </span><span>taken</span><span>: </span><span>has</span><span> </span><span>taken</span><span> </span><span>painkillers</span><span> </span><span>and</span><span> </span><span>applied</span><span> </span><span>ice</span></span></li></ul></div><div><strong><span><span>Other</span><span> </span><span>information</span></span></strong><ul><li><div><span><span>Sports</span><span> </span><span>played</span></span></div><ul><li><span><span>belongs</span><span> </span><span>to</span><span> </span><span>a</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>club</span></span></li><li><span><span>goes</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>regularly</span></span></li></ul></li><li><div><span><span>Medical</span><span> </span><span>history</span></span></div><ul><li><span><span>injured</span><span> </span><span>her</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>last</span><span> </span><span>year</span></span></li><li><span><span>no</span><span> </span><span>allergies</span></span></li><li><span><span>no</span><span> </span><span>regular</span><span> </span><span>medication</span><span> </span><span>apart</span><span> </span><span>from</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></li></ul></li></ul></div></div></div></div></div>"
 }

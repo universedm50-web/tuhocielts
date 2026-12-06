@@ -154,7 +154,7 @@
       "word": "inner",
       "ipa": "/ˈɪn.ər/",
       "pos": "adj",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature"
       ],
@@ -482,7 +482,7 @@
       "word": "primary",
       "ipa": "/ˈpraɪ.mə.ri/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food"
       ],
@@ -992,7 +992,7 @@
       "word": "guard",
       "ipa": "/ɡɑːd/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "History & Archaeology"
@@ -1824,7 +1824,7 @@
       "word": "kingdom",
       "ipa": "/ˈkɪŋ.dəm/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "History & Archaeology",
         "Law, Crime & Governance"
@@ -1873,7 +1873,7 @@
       "word": "overrun",
       "ipa": "/ˌəʊ.vəˈrʌn/",
       "pos": "v",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "History & Archaeology"
       ],
@@ -2160,7 +2160,7 @@
       "word": "practice",
       "ipa": "/ˈpræk.tɪs/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Agriculture & Food",
         "Culture, Art & Language"
@@ -2211,7 +2211,7 @@
       "word": "systematic",
       "ipa": "/ˌsɪs.təˈmæt.ɪk/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Agriculture & Food",
         "Environment & Nature"
@@ -2236,7 +2236,7 @@
       "word": "strip",
       "ipa": "/strɪp/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Agriculture & Food"
@@ -2272,7 +2272,7 @@
       "word": "cultivate",
       "ipa": "/ˈkʌl.tɪ.veɪt/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Agriculture & Food"
       ],
@@ -2601,12 +2601,877 @@
       ],
       "found_in": "question",
       "context": "The spice trade maintained its economic importance during the 19th century."
+    },
+    {
+      "word": "ability",
+      "ipa": "/əˈbɪl.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "khả năng, năng lực",
+      "word_family": [
+        "able (adj.)",
+        "unable (adj.)",
+        "ably (adv.)",
+        "inability (n.)",
+        "disability (n.)",
+        "disable (v.)",
+        "disabled (adj.)",
+        "enable (v.)",
+        "enablement (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In the Middle Ages, Europeans who could afford the spice used it to flavour food, particularly meat, and to impress those around them with their ability to purchase an expensive condiment from the 'exotic' East."
+    },
+    {
+      "word": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "cho phép",
+      "word_family": [
+        "allowance (n.)",
+        "allowable (adj.)",
+        "allowably (adv.)",
+        "allowed (adj.)",
+        "unallowed (adj.)",
+        "disallow (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Because the overland trade route allowed for only small quantities of the spice to reach Europe, and because Venice had a virtual monopoly of the trade, the Venetians could set the price of cinnamon exorbitantly high."
+    },
+    {
+      "word": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Health & Medicine",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Agriculture & Food",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "có sẵn, sẵn sàng để sử dụng",
+      "word_family": [
+        "avail (v.)",
+        "avail (n.)",
+        "availability (n.)",
+        "unavailable (adj.)",
+        "unavailability (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Eventually, the Dutch began cultivating their own cinnamon trees to supplement the diminishing number of wild trees available for use."
+    },
+    {
+      "word": "century",
+      "ipa": "/ˈsen.tʃər.i/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology"
+      ],
+      "meaning_vi": "thế kỷ (100 năm)",
+      "word_family": [
+        "centenary (n.)",
+        "centenary (adj.)",
+        "centennial (adj.)",
+        "centennial (n.)"
+      ],
+      "found_in": "both",
+      "context": "Seeking the high profits promised by the cinnamon market, Portuguese traders arrived on the island of Ceylon in the Indian Ocean toward the end of the 15th century."
+    },
+    {
+      "word": "closely",
+      "ipa": "/ˈkləʊsli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "History & Archaeology",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "chặt chẽ, sát sao",
+      "word_family": [
+        "close (adj.)",
+        "close (adv.)",
+        "closeness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "At that time, cinnamon was transported by Arab merchants, who closely guarded the secret of the source of the spice from potential rivals."
+    },
+    {
+      "word": "control",
+      "ipa": "/kənˈtrəʊl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "History & Archaeology",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "quyền kiểm soát, sự kiểm soát",
+      "word_family": [
+        "control (v.)",
+        "controllable (adj.)",
+        "uncontrollable (adj.)",
+        "uncontrollably (adv.)",
+        "controlled (adj.)",
+        "uncontrolled (adj.)",
+        "controlling (adj.)",
+        "controller (n.)",
+        "self-control (n.)",
+        "self-controlled (adj.)"
+      ],
+      "found_in": "both",
+      "context": "By 1658, they had permanently expelled the Portuguese from the island, thereby gaining control of the lucrative cinnamon trade."
+    },
+    {
+      "word": "develop",
+      "ipa": "/dɪˈvel.əp/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Health & Medicine",
+        "History & Archaeology",
+        "Transport & Infrastructure",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "phát triển, xây dựng",
+      "word_family": [
+        "developed (adj.)",
+        "developer (n.)",
+        "developing (adj.)",
+        "development (n.)",
+        "developmental (adj.)",
+        "developmentally (adv.)",
+        "redevelop (v.)",
+        "redevelopment (n.)",
+        "underdeveloped (adj.)",
+        "undeveloped (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In 1518, the Portuguese built a fort on Ceylon, which enabled them to protect the island, so helping them to develop a monopoly in the cinnamon trade and generate very high profits."
+    },
+    {
+      "word": "due",
+      "ipa": "/djuː/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "đến hạn, phải nộp",
+      "word_family": [
+        "due (n.)",
+        "due (adv.)",
+        "duly (adv.)",
+        "overdue (adj.)",
+        "undue (adj.)",
+        "unduly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Overtime, the supply of cinnamon trees on the island became nearly exhausted, due to systematic stripping of the bark."
+    },
+    {
+      "word": "factory",
+      "ipa": "/ˈfæktri/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nhà máy, xí nghiệp",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "By 1640, the Dutch broke the 150-year Portuguese monopoly when they overran and occupied their factories."
+    },
+    {
+      "word": "growth",
+      "ipa": "/ɡrəʊθ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Business & Economy",
+        "Science & Space",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Transport & Infrastructure",
+        "Education & Learning"
+      ],
+      "meaning_vi": "sự sinh trưởng, sự phát triển",
+      "word_family": [
+        "grow (v.)",
+        "grower (n.)",
+        "growing (adj.)",
+        "grown (adj.)",
+        "outgrow (v.)",
+        "overgrow (v.)",
+        "overgrown (adj.)",
+        "overgrowth (n.)",
+        "regrow (v.)",
+        "regrowth (n.)",
+        "undergrowth (n.)"
+      ],
+      "found_in": "passage",
+      "context": "This led to a growth in demand for cinnamon and other spices."
+    },
+    {
+      "word": "guest",
+      "ipa": "/ɡest/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "khách mời",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "At a banquet, a host would offer guests a plate with various spices piled upon it as a sign of the wealth at his or her disposal."
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Transport & Infrastructure",
+        "Technology & Innovation",
+        "Science & Space",
+        "Work & Career",
+        "Environment & Nature",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "tăng, làm tăng lên",
+      "word_family": [
+        "increase (n.)",
+        "increased (adj.)",
+        "increasing (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "When the Portuguese arrived, they needed to increase production significantly, and so enslaved many other members of the Ceylonese native population, forcing them to work in cinnamon harvesting."
+    },
+    {
+      "word": "increasing",
+      "ipa": "/ɪnˈkriː.sɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Science & Space",
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "ngày càng tăng",
+      "word_family": [
+        "increase (v.)",
+        "increase (n.)",
+        "increased (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "These prices, coupled with the increasing demand, spurred the search for new routes to Asia by Europeans eager to take part in the spice trade."
+    },
+    {
+      "word": "journey",
+      "ipa": "/ˈdʒɜː.ni/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "chuyến đi, hành trình",
+      "word_family": [
+        "journey (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Their journey ended when they reached Alexandria."
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When the Portuguese arrived, they needed to increase production significantly, and so enslaved many other members of the Ceylonese native population, forcing them to work in cinnamon harvesting."
+    },
+    {
+      "word": "mixed",
+      "ipa": "/mɪkst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics",
+        "Education & Learning"
+      ],
+      "meaning_vi": "pha trộn, hỗn hợp",
+      "word_family": [
+        "mix (n.)",
+        "mix (v.)",
+        "mixer (n.)",
+        "mixture (n.)",
+        "mixing (n.)",
+        "unmixed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "It was known in biblical times, and is mentioned in several books of the Bible, both as an ingredient that was mixed with oils for anointing people's bodies, and also as a token indicating friendship among lovers and friends."
+    },
+    {
+      "word": "occupied",
+      "ipa": "/ˈɒk.jʊ.paɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "đã bị chiếm giữ, đầy chỗ",
+      "word_family": [
+        "occupy (v.)",
+        "occupancy (n.)",
+        "occupant (n.)",
+        "occupier (n.)",
+        "occupation (n.)",
+        "occupational (adj.)",
+        "occupationally (adv.)",
+        "unoccupied (adj.)",
+        "reoccupy (v.)",
+        "preoccupy (v.)",
+        "preoccupied (adj.)",
+        "preoccupation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "By 1640, the Dutch broke the 150-year Portuguese monopoly when they overran and occupied their factories."
+    },
+    {
+      "word": "organized",
+      "ipa": "/ˈɔːɡənaɪzd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career"
+      ],
+      "meaning_vi": "ngăn nắp, có tổ chức, khoa học",
+      "word_family": [
+        "organize (v.)",
+        "organization (n.)",
+        "organizational (adj.)",
+        "organizationally (adv.)",
+        "organizer (n.)",
+        "disorganize (v.)",
+        "disorganization (n.)",
+        "disorganized (adj.)",
+        "unorganized (adj.)",
+        "reorganize (v.)",
+        "reorganization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Before Europeans arrived on the island, the state had organized the cultivation of cinnamon."
+    },
+    {
+      "word": "pleasant",
+      "ipa": "/ˈpleznt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Environment & Nature",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "dễ chịu, thoáng đãng",
+      "word_family": [
+        "unpleasant (adj.)",
+        "pleasantly (adv.)",
+        "unpleasantly (adv.)",
+        "pleasantness (n.)",
+        "unpleasantness (n.)",
+        "pleasantry (n.)",
+        "please (v.)",
+        "pleased (adj.)",
+        "pleasing (adj.)",
+        "pleasingly (adv.)",
+        "pleasure (n.)",
+        "pleasurable (adj.)",
+        "pleasurably (adv.)",
+        "displease (v.)",
+        "displeased (adj.)",
+        "displeasure (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In ancient Rome, mourners attending funerals burnt cinnamon to create a pleasant scent."
+    },
+    {
+      "word": "population",
+      "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "dân số, quần thể",
+      "word_family": [
+        "populate (v.)",
+        "populated (adj.)",
+        "unpopulated (adj.)",
+        "populous (adj.)",
+        "populace (n.)",
+        "overpopulate (v.)",
+        "overpopulated (adj.)",
+        "overpopulation (n.)",
+        "underpopulated (adj.)",
+        "depopulate (v.)",
+        "depopulation (n.)",
+        "repopulate (v.)",
+        "repopulation (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When the Portuguese arrived, they needed to increase production significantly, and so enslaved many other members of the Ceylonese native population, forcing them to work in cinnamon harvesting."
+    },
+    {
+      "word": "process",
+      "ipa": "/ˈprəʊ.ses/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Technology & Innovation",
+        "Law, Crime & Governance",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Health & Medicine",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "quá trình, quy trình",
+      "word_family": [
+        "process (v.)",
+        "processed (adj.)",
+        "unprocessed (adj.)",
+        "processing (n.)",
+        "processor (n.)",
+        "processable (adj.)",
+        "reprocess (v.)",
+        "reprocessing (n.)"
+      ],
+      "found_in": "passage",
+      "context": "During the peeling process, they curled the bark into the 'stick' shape still associated with the spice today."
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning",
+        "Work & Career",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sản xuất, tạo ra, cho ra (quả)",
+      "word_family": [
+        "produce (n.)",
+        "producer (n.)",
+        "product (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Cinnamon is a sweet, fragrant spice produced from the inner bark of trees of the genus Cinnamomum, which is native to the Indian sub-continent."
+    },
+    {
+      "word": "product",
+      "ipa": "/ˈprɒdʌkt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Agriculture & Food",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "sản phẩm",
+      "word_family": [
+        "produce (n./v.)",
+        "producer (n.)",
+        "production (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "The Salagama then gave the finished product to the king as a form of tribute."
+    },
+    {
+      "word": "production",
+      "ipa": "/prəˈdʌk.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Agriculture & Food",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Science & Space",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "sự sản xuất, xuất bản",
+      "word_family": [
+        "produce (n./v.)",
+        "producer (n.)",
+        "product (n.)",
+        "productive (adj.)",
+        "productively (adv.)",
+        "productivity (n.)",
+        "unproductive (adj.)",
+        "unproductively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "When the Portuguese arrived, they needed to increase production significantly, and so enslaved many other members of the Ceylonese native population, forcing them to work in cinnamon harvesting."
+    },
+    {
+      "word": "promise",
+      "ipa": "/ˈprɒmɪs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Media & Communication",
+        "Business & Economy",
+        "Society & Demographics",
+        "Science & Space",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "hứa, cam kết",
+      "word_family": [
+        "promise (n.)",
+        "promising (adj.)",
+        "promisingly (adv.)",
+        "unpromising (adj.)",
+        "promised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Seeking the high profits promised by the cinnamon market, Portuguese traders arrived on the island of Ceylon in the Indian Ocean toward the end of the 15th century."
+    },
+    {
+      "word": "protect",
+      "ipa": "/prəˈtekt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Health & Medicine",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Science & Space",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "bảo vệ",
+      "word_family": [
+        "protected (adj.)",
+        "unprotected (adj.)",
+        "protection (n.)",
+        "protectionism (n.)",
+        "protectionist (n.)",
+        "protectionist (adj.)",
+        "protective (adj.)",
+        "protectively (adv.)",
+        "protectiveness (n.)",
+        "protector (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In 1518, the Portuguese built a fort on Ceylon, which enabled them to protect the island, so helping them to develop a monopoly in the cinnamon trade and generate very high profits."
+    },
+    {
+      "word": "protected",
+      "ipa": "/prəˈtek.tɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "được bảo vệ, an toàn",
+      "word_family": [
+        "protect (v.)",
+        "unprotected (adj.)",
+        "protection (n.)",
+        "protective (adj.)",
+        "protectively (adv.)",
+        "protectiveness (n.)",
+        "protector (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In return for payments of elephants and cinnamon, they protected the native king from the Portuguese."
+    },
+    {
+      "word": "quality",
+      "ipa": "/ˈkwɒl.ə.ti/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "chất lượng",
+      "word_family": [
+        "qualitative (adj.)",
+        "qualitatively (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "By the middle of the 19th century, production of cinnamon reached 1,000 tons a year, after a lower grade quality of the spice became acceptable to European tastes."
+    },
+    {
+      "word": "sight",
+      "ipa": "/saɪt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "cảnh tượng, khung cảnh",
+      "word_family": [
+        "sight (v.)",
+        "sighted (adj.)",
+        "sighting (n.)",
+        "sightless (adj.)",
+        "unsightly (adj.)",
+        "unsightliness (n.)",
+        "sightseeing (n.)",
+        "sightseer (n.)",
+        "insight (n.)",
+        "oversight (n.)",
+        "foresight (n.)",
+        "hindsight (n.)"
+      ],
+      "found_in": "passage",
+      "context": "When the Dutch arrived off the coast of southern Asia at the very beginning of the 17th century, they set their sights on displacing the Portuguese as kings of cinnamon."
+    },
+    {
+      "word": "ton",
+      "ipa": "/tʌn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Science & Space",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "tấn (đơn vị khối lượng)",
+      "word_family": [
+        "tonnage (n.)"
+      ],
+      "found_in": "passage",
+      "context": "By the middle of the 19th century, production of cinnamon reached 1,000 tons a year, after a lower grade quality of the spice became acceptable to European tastes."
+    },
+    {
+      "word": "shipping",
+      "ipa": "/ˈʃɪp.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Transport & Infrastructure",
+        "Business & Economy"
+      ],
+      "meaning_vi": "việc vận chuyển hàng hóa (đường biển/quốc tế)",
+      "word_family": [
+        "ship (n./v.)",
+        "shipment (n.)",
+        "shipper (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In the late 16th century, for example, they enjoyed a tenfold profit when shipping cinnamon over a journey of eight days from Ceylon to India."
+    },
+    {
+      "word": "trading",
+      "ipa": "/ˈtreɪdɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "hoạt động buôn bán, thương mại",
+      "word_family": [
+        "trade (n.)",
+        "trade (v.)",
+        "trading (adj.)",
+        "trader (n.)",
+        "tradable (adj.)",
+        "tradesman (n.)",
+        "tradesperson (n.)",
+        "tradeswoman (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The spice then travelled from that great trading city to markets all around Europe."
+    },
+    {
+      "word": "belonging",
+      "ipa": "/bɪˈlɒŋ.ɪŋ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cảm giác thuộc về, sự gắn kết",
+      "word_family": [
+        "belong (v.)",
+        "belongings (n.)"
+      ],
+      "found_in": "passage",
+      "context": "People belonging to the ethnic group called the Salagama would peel the bark off young shoots of the cinnamon plant in the rainy season, when the wet bark was more pliable."
+    },
+    {
+      "word": "guarded",
+      "ipa": "/ˈɡɑː.dɪd/",
+      "pos": "adj",
+      "cefr": "C2",
+      "topics": [
+        "Media & Communication",
+        "Science & Space",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "dè dặt, thận trọng (trong phát ngôn/quan điểm)",
+      "word_family": [
+        "guard (n./v.)",
+        "guardedly (adv.)",
+        "guardedness (n.)",
+        "unguarded (adj.)",
+        "unguardedly (adv.)",
+        "guardian (n.)",
+        "guardianship (n.)"
+      ],
+      "found_in": "passage",
+      "context": "At that time, cinnamon was transported by Arab merchants, who closely guarded the secret of the source of the spice from potential rivals."
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "lead to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy"
       ],
@@ -2647,7 +3512,7 @@
     },
     {
       "phrase": "take over",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "History & Archaeology"
@@ -2775,5 +3640,6 @@
         "History & Archaeology"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-9</strong></div><div><div><p>Complete the notes below.</p><p>Choose <strong>ONE WORD ONLY</strong> from the passage for each answer.</p><p>Write your answers in boxes 1-9 on your answer sheet.</p></div><div><div><div><span><span>The</span><span> </span><span>Early</span><span> </span><span>History</span><span> </span><span>of</span><span> </span><span>Cinnamon</span></span></div><div><div><strong><span><span>Biblical</span><span> </span><span>times</span><span>:</span></span></strong><ul><li><span><span>added</span><span> </span><span>to</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></li><li><span><span>used</span><span> </span><span>to</span><span> </span><span>show</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span><span>between</span><span> </span><span>people</span></span></li></ul></div><div><strong><span><span>Ancient</span><span> </span><span>Rome</span><span>:</span></span></strong><ul><li><span><span>used</span><span> </span><span>for</span><span> </span><span>its</span><span> </span><span>sweet</span><span> </span><span>smell</span><span> </span><span>at</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></li></ul></div><div><strong><span><span>Middle</span><span> </span><span>Ages</span><span>:</span></span></strong><ul><li><span><span>added</span><span> </span><span>to</span><span> </span><span>food</span><span>, </span><span>especially</span><span> </span><span>meat</span></span></li><li><span><span>was</span><span> </span><span>an</span><span> </span><span>indication</span><span> </span><span>of</span><span> </span><span>a</span><span> </span><span>person</span><span>'</span><span>s</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></li><li><span><span>known</span><span> </span><span>as</span><span> </span><span>a</span><span> </span><span>treatment</span><span> </span><span>for</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span><span>and</span><span> </span><span>other</span><span> </span><span>health</span><span> </span><span>problems</span></span></li><li><span><span>grown</span><span> </span><span>in</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></li><li><span><span>merchants</span><span> </span><span>used</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>to</span><span> </span><span>bring</span><span> </span><span>it</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>Mediterranean</span></span></li><li><span><span>arrived</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>Mediterranean</span><span> </span><span>at</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></li><li><span><span>traders</span><span> </span><span>took</span><span> </span><span>it</span><span> </span><span>to</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>and</span><span> </span><span>sold</span><span> </span><span>it</span><span> </span><span>to</span><span> </span><span>destinations</span><span> </span><span>around</span><span> </span><span>Europe</span></span></li></ul></div></div></div></div></div></div><div><div><strong>Questions 10-13</strong></div><div><div><p>Do the following statements agree with the information given in Reading Passage 1?</p><p>In boxes 10-13 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>TRUE</strong></em></td><td><em>if the statement agrees with the information</em></td></tr><tr><td><em><strong>FALSE</strong></em></td><td><em>if the statement contradicts the information</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if there is no information on this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>10</span></span><span><span>The</span><span> </span><span>Portuguese</span><span> </span><span>had</span><span> </span><span>control</span><span> </span><span>over</span><span> </span><span>the</span><span> </span><span>cinnamon</span><span> </span><span>trade</span><span> </span><span>in</span><span> </span><span>Ceylon</span><span> </span><span>throughout</span><span> </span><span>the</span><span> </span><span>16th</span><span> </span><span>century</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>11</span></span><span><span>The</span><span> </span><span>Dutch</span><span> </span><span>took</span><span> </span><span>over</span><span> </span><span>the</span><span> </span><span>cinnamon</span><span> </span><span>trade</span><span> </span><span>from</span><span> </span><span>the</span><span> </span><span>Portuguese</span><span> </span><span>as</span><span> </span><span>soon</span><span> </span><span>as</span><span> </span><span>they</span><span> </span><span>arrived</span><span> </span><span>in</span><span> </span><span>Ceylon</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>The</span><span> </span><span>trees</span><span> </span><span>planted</span><span> </span><span>by</span><span> </span><span>the</span><span> </span><span>Dutch</span><span> </span><span>produced</span><span> </span><span>larger</span><span> </span><span>quantities</span><span> </span><span>of</span><span> </span><span>cinnamon</span><span> </span><span>than</span><span> </span><span>the</span><span> </span><span>wild</span><span> </span><span>trees</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>The</span><span> </span><span>spice</span><span> </span><span>trade</span><span> </span><span>maintained</span><span> </span><span>its</span><span> </span><span>economic</span><span> </span><span>importance</span><span> </span><span>during</span><span> </span><span>the</span><span> </span><span>19th</span><span> </span><span>century</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"TRUE\"></button><span> <span><span>TRUE</span></span></span></div><div><button type=\"button\" value=\"FALSE\"></button><span> <span><span>FALSE</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div>"
 }

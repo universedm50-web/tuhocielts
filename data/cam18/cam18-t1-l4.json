@@ -187,7 +187,7 @@
       "word": "settle",
       "ipa": "/ˈset.əl/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Society & Demographics"
@@ -209,7 +209,7 @@
       "word": "overpopulation",
       "ipa": "/ˌəʊ.vəˌpɒp.jəˈleɪ.ʃən/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Society & Demographics"
@@ -287,7 +287,7 @@
       "word": "restock",
       "ipa": "/ˌriːˈstɒk/",
       "pos": "v",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Business & Economy"
@@ -668,7 +668,7 @@
       "word": "attempt",
       "ipa": "/əˈtempt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -984,7 +984,7 @@
       "word": "select",
       "ipa": "/sɪˈlekt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Science & Space"
@@ -1189,7 +1189,7 @@
       "word": "lung",
       "ipa": "/lʌŋ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1287,7 +1287,7 @@
       "word": "urgent",
       "ipa": "/ˈɜː.dʒənt/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1594,7 +1594,7 @@
       "word": "employment",
       "ipa": "/ɪmˈplɔɪ.mənt/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Business & Economy"
@@ -1771,7 +1771,7 @@
       "word": "reliable",
       "ipa": "/rɪˈlaɪ.ə.bəl/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Work & Career"
@@ -1833,7 +1833,7 @@
       "word": "volunteer",
       "ipa": "/ˌvɒl.ənˈtɪər/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Society & Demographics",
         "Law, Crime & Governance"
@@ -2015,7 +2015,7 @@
       "word": "model",
       "ipa": "/ˈmɒd.əl/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Environment & Nature",
         "Science & Space"
@@ -2435,12 +2435,881 @@
       ],
       "found_in": "question",
       "context": "an increase in ____ as a contributor to GDP"
+    },
+    {
+      "word": "accept",
+      "ipa": "/əkˈsept/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career",
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "chấp nhận",
+      "word_family": [
+        "acceptance (n.)",
+        "acceptable (adj.)",
+        "unacceptable (adj.)",
+        "acceptably (adv.)",
+        "unacceptably (adv.)",
+        "acceptability (n.)",
+        "accepted (adj.)",
+        "accepting (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The elephants translocated to Nkhotakota settled in very well, and the project has generally been accepted to have been a huge success.And not just for the elephants.Employment prospects have improved enormously, contributing to rising living stand…"
+    },
+    {
+      "word": "amount",
+      "ipa": "/əˈmaʊnt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Education & Learning",
+        "Science & Space",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Media & Communication",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "số lượng, khoản (tiền)",
+      "word_family": [
+        "amount (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…on for food, which meant that some elephants were suffering from hunger.As there was a limit to the amount of food in the national park, some elephants began looking further afield.Elephants were routinely knocking down fences around the park.Which t…"
+    },
+    {
+      "word": "cause",
+      "ipa": "/kɔːz/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy",
+        "Education & Learning",
+        "Science & Space",
+        "Environment & Nature",
+        "Work & Career"
+      ],
+      "meaning_vi": "nguyên nhân",
+      "word_family": [
+        "cause (v.)",
+        "causal (adj.)",
+        "causally (adv.)",
+        "causality (n.)",
+        "causation (n.)",
+        "causative (adj.)",
+        "causeless (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…y were running around.This also had to be done as quickly as possible, so as to minimize the stress caused."
+    },
+    {
+      "word": "continue",
+      "ipa": "/kənˈtɪnjuː/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Work & Career",
+        "Travel, Leisure & Sports",
+        "Business & Economy"
+      ],
+      "meaning_vi": "tiếp tục",
+      "word_family": [
+        "continual (adj.)",
+        "continually (adv.)",
+        "continued (adj.)",
+        "continuing (adj.)",
+        "continuation (n.)",
+        "continuity (n.)",
+        "continuous (adj.)",
+        "continuously (adv.)",
+        "continuum (n.)",
+        "discontinue (v.)",
+        "discontinuation (n.)",
+        "discontinuity (n.)",
+        "discontinuous (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…n area of more than 1,800 square kilometers, there's plenty of space for the elephant population to continue to grow.Their presence is also helping to rebalance Nkhotakota's damaged ecosystem.And providing a sustainable conservation model, which coul…"
+    },
+    {
+      "word": "damaged",
+      "ipa": "/ˈdæmɪdʒd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "bị hư hại, bị tổn thương",
+      "word_family": [
+        "damage (n./v.)",
+        "damages (n.)",
+        "undamaged (adj.)",
+        "damaging (adj.)",
+        "damagingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…he elephant population to continue to grow.Their presence is also helping to rebalance Nkhotakota's damaged ecosystem.And providing a sustainable conservation model, which could be replicated in other parks.All this has been a big draw for tourism, w…"
+    },
+    {
+      "word": "decision",
+      "ipa": "/dɪˈsɪʒn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Work & Career",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "quyết định",
+      "word_family": [
+        "decide (v.)",
+        "decided (adj.)",
+        "undecided (adj.)",
+        "decidedly (adv.)",
+        "decider (n.)",
+        "indecision (n.)",
+        "decisive (adj.)",
+        "indecisive (adj.)",
+        "decisively (adv.)",
+        "indecisively (adv.)",
+        "decisiveness (n.)",
+        "indecisiveness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…nces around the park.Which then had to be repaired at a significant cost.To solve this problem, the decision was made to move dozens of elephants from Majete National Park to Nkhotakota Wildlife Park.Where there were no elephants."
+    },
+    {
+      "word": "environment",
+      "ipa": "/ɪnˈvaɪ.rən.mənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Society & Demographics",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Education & Learning",
+        "Business & Economy",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "môi trường",
+      "word_family": [
+        "environmental (adj.)",
+        "environmentally (adv.)",
+        "environmentalism (n.)",
+        "environmentalist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…tive law enforcement was introduced.Since then, not a single elephant has been poached.In this safe environment, the elephant population boomed.Breeding went so well that there were more elephants than the park could support.This led to a number of p…"
+    },
+    {
+      "word": "further",
+      "ipa": "/ˈfɜː.ðər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm nữa, sâu hơn",
+      "word_family": [
+        "further (adv.)",
+        "further (v.)",
+        "furtherance (n.)",
+        "furthermore (adv.)",
+        "furthest (adj.)",
+        "furthest (adv.)",
+        "far (adj.)",
+        "far (adv.)",
+        "farther (adj.)",
+        "farther (adv.)",
+        "farthest (adj.)",
+        "farthest (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…unger.As there was a limit to the amount of food in the national park, some elephants began looking further afield.Elephants were routinely knocking down fences around the park.Which then had to be repaired at a significant cost.To solve this problem…"
+    },
+    {
+      "word": "huge",
+      "ipa": "/hjuːdʒ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Environment & Nature",
+        "Society & Demographics",
+        "Urbanization & Architecture",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "rất lớn, khổng lồ",
+      "word_family": [
+        "hugely (adv.)",
+        "hugeness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…ated to Nkhotakota settled in very well, and the project has generally been accepted to have been a huge success.And not just for the elephants.Employment prospects have improved enormously, contributing to rising living standards for the whole commu…"
+    },
+    {
+      "word": "improve",
+      "ipa": "/ɪmˈpruːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Media & Communication",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cải thiện, nâng cao",
+      "word_family": [
+        "improved (adj.)",
+        "unimproved (adj.)",
+        "improvement (n.)",
+        "improving (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…been accepted to have been a huge success.And not just for the elephants.Employment prospects have improved enormously, contributing to rising living standards for the whole community.Poaching is no longer an issue, as former poachers are able to fi…"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…dlife trade to GDP.And this is mainly because of the elephants.There's also been a dramatic rise in interest from..."
+    },
+    {
+      "word": "introduce",
+      "ipa": "/ˌɪntrəˈdjuːs/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Business & Economy",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Law, Crime & Governance",
+        "Technology & Innovation",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "du nhập, đưa vào",
+      "word_family": [
+        "introduction (n.)",
+        "introductory (adj.)",
+        "reintroduce (v.)",
+        "reintroduction (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…the elephants for their ivory, but in 2003 the park was restocked.And effective law enforcement was introduced.Since then, not a single elephant has been poached.In this safe environment, the elephant population boomed.Breeding went so well that ther…"
+    },
+    {
+      "word": "knock",
+      "ipa": "/nɒk/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics"
+      ],
+      "meaning_vi": "va chạm, đụng vào",
+      "word_family": [
+        "knock (n.)",
+        "knocker (n.)",
+        "knocking (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…of food in the national park, some elephants began looking further afield.Elephants were routinely knocking down fences around the park.Which then had to be repaired at a significant cost.To solve this problem, the decision was made to move dozens o…"
+    },
+    {
+      "word": "law",
+      "ipa": "/lɔː/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "luật pháp, quy định pháp luật",
+      "word_family": [
+        "lawful (adj.)",
+        "lawfully (adv.)",
+        "lawfulness (n.)",
+        "unlawful (adj.)",
+        "unlawfully (adv.)",
+        "unlawfulness (n.)",
+        "lawless (adj.)",
+        "lawlessly (adv.)",
+        "lawlessness (n.)",
+        "lawyer (n.)",
+        "outlaw (n.)",
+        "outlaw (v.)"
+      ],
+      "found_in": "both",
+      "context": "…poachers who killed the elephants for their ivory, but in 2003 the park was restocked.And effective law enforcement was introduced.Since then, not a single elephant has been poached.In this safe environment, the elephant population boomed.Breeding we…"
+    },
+    {
+      "word": "mainly",
+      "ipa": "/ˈmeɪn.li/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Education & Learning",
+        "Culture, Art & Language",
+        "Agriculture & Food",
+        "Science & Space",
+        "Work & Career",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "chủ yếu",
+      "word_family": [
+        "main (adj.)",
+        "main (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…w for tourism, which contributes five times more than the illegal wildlife trade to GDP.And this is mainly because of the elephants.There's also been a dramatic rise in interest from..."
+    },
+    {
+      "word": "movement",
+      "ipa": "/ˈmuːvmənt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "History & Archaeology",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "trào lưu, phong trào; sự di chuyển",
+      "word_family": [
+        "move (v.)",
+        "move (n.)",
+        "movable (adj.)",
+        "moveable (adj.)",
+        "immovable (adj.)",
+        "immovably (adv.)",
+        "moving (adj.)",
+        "movingly (adv.)",
+        "moved (adj.)",
+        "unmoved (adj.)",
+        "unmoving (adj.)",
+        "mover (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…nt would need urgent medical attention.Collars were fitted to the matriarch in each group, so their movements could be tracked in their new home.Measurements were taken of each elephant's tusks.Elephants with large tusks would be at greater risk from…"
+    },
+    {
+      "word": "national",
+      "ipa": "/ˈnæʃnəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "quốc gia, toàn quốc",
+      "word_family": [
+        "national (n.)",
+        "nation (n.)",
+        "nationally (adv.)",
+        "nationality (n.)",
+        "nationalism (n.)",
+        "nationalist (n.)",
+        "nationalist (adj.)",
+        "nationalistic (adj.)",
+        "nationalize (v.)",
+        "nationalization (n.)",
+        "nationwide (adj.)",
+        "nationwide (adv.)",
+        "international (adj.)",
+        "internationally (adv.)",
+        "multinational (adj.)",
+        "multinational (n.)"
+      ],
+      "found_in": "both",
+      "context": "…nt that some elephants were suffering from hunger.As there was a limit to the amount of food in the national park, some elephants began looking further afield.Elephants were routinely knocking down fences around the park.Which then had to be repaired…"
+    },
+    {
+      "word": "plenty",
+      "ipa": "/ˈplenti/",
+      "pos": "pron",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Transport & Infrastructure",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "rất nhiều, dồi dào",
+      "word_family": [
+        "plenty (n.)",
+        "plenty (adv.)",
+        "plentiful (adj.)",
+        "plentifully (adv.)",
+        "plentifulness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "With an area of more than 1,800 square kilometers, there's plenty of space for the elephant population to continue to grow.Their presence is also helping to rebalance Nkhotakota's damaged ecosystem.And providi…"
+    },
+    {
+      "word": "population",
+      "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "dân số, quần thể",
+      "word_family": [
+        "populate (v.)",
+        "populated (adj.)",
+        "unpopulated (adj.)",
+        "populous (adj.)",
+        "populace (n.)",
+        "overpopulate (v.)",
+        "overpopulated (adj.)",
+        "overpopulation (n.)",
+        "underpopulated (adj.)",
+        "depopulate (v.)",
+        "depopulation (n.)",
+        "repopulate (v.)",
+        "repopulation (n.)"
+      ],
+      "found_in": "both",
+      "context": "…o have, and not one we tend to hear about very often, in Malawi's Majete National Park.The elephant population had been wiped out by poachers who killed the elephants for their ivory, but in 2003 the park was restocked.And effective law enforcement w…"
+    },
+    {
+      "word": "practice",
+      "ipa": "/ˈpræk.tɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Science & Space"
+      ],
+      "meaning_vi": "tập quán, thông lệ, hoạt động thực tiễn",
+      "word_family": [
+        "practice (v.)",
+        "practise (v.)",
+        "practical (adj.)",
+        "impractical (adj.)",
+        "practicality (n.)",
+        "practically (adv.)",
+        "practitioner (n.)",
+        "practiced (adj.)",
+        "practised (adj.)",
+        "practicing (adj.)",
+        "practising (adj.)",
+        "unpracticed (adj.)",
+        "unpractised (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "So, how did this translocation process work in practice?Elephants were moved in groups of between eight and 20, all belonging to one family.Because relationships are very important to elephants, th…"
+    },
+    {
+      "word": "project",
+      "ipa": "/ˈprɒdʒ.ekt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Agriculture & Food",
+        "Education & Learning",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dự án",
+      "word_family": [
+        "project (v.)",
+        "projected (adj.)",
+        "projection (n.)",
+        "projector (n.)",
+        "projectile (n.)",
+        "projectile (adj.)",
+        "projectionist (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The elephants translocated to Nkhotakota settled in very well, and the project has generally been accepted to have been a huge success.And not just for the elephants.Employment prospects have improved enormously, contribu…"
+    },
+    {
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cung cấp, bố trí sẵn",
+      "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…to continue to grow.Their presence is also helping to rebalance Nkhotakota's damaged ecosystem.And providing a sustainable conservation model, which could be replicated in other parks.All this has been a big draw for tourism, which contributes five…"
+    },
+    {
+      "word": "recent",
+      "ipa": "/ˈriː.sənt/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "History & Archaeology",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Business & Economy"
+      ],
+      "meaning_vi": "gần đây, mới đây",
+      "word_family": [
+        "recently (adv.)",
+        "recency (n.)",
+        "recentness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…led in new reserves.This is known as translocation, and has been carried out in Malawi in Africa in recent years.The reason this is being done is because of overpopulation of elephants in some areas.Overpopulation is a good problem to have, and not o…"
+    },
+    {
+      "word": "solve",
+      "ipa": "/sɒlv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "Science & Space",
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "giải quyết",
+      "word_family": [
+        "solution (n.)",
+        "solver (n.)",
+        "solvable (adj.)",
+        "unsolvable (adj.)",
+        "unsolved (adj.)",
+        "soluble (adj.)",
+        "insoluble (adj.)",
+        "solubility (n.)",
+        "insolubility (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…utinely knocking down fences around the park.Which then had to be repaired at a significant cost.To solve this problem, the decision was made to move dozens of elephants from Majete National Park to Nkhotakota Wildlife Park.Where there were no elepha…"
+    },
+    {
+      "word": "truck",
+      "ipa": "/trʌk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "xe tải",
+      "word_family": [
+        "truck (v.)",
+        "trucker (n.)",
+        "trucking (n.)",
+        "truckload (n.)"
+      ],
+      "found_in": "both",
+      "context": "…, and also of their feet.The elephants were then taken to a recovery area, before being loaded onto trucks and transported to their new home."
+    },
+    {
+      "word": "wild",
+      "ipa": "/waɪld/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "hoang dã",
+      "word_family": [
+        "wild (n.)",
+        "wild (adv.)",
+        "wildly (adv.)",
+        "wildness (n.)",
+        "wilderness (n.)",
+        "wildlife (n.)",
+        "wildfire (n.)"
+      ],
+      "found_in": "both",
+      "context": "Part 4, you will hear a zoology student giving a presentation on the process of moving wild elephants to a new reserve known as translocation.First, you have some time to look at questions 31 to 40.Now listen carefully and answer questions 31 to 40."
+    },
+    {
+      "word": "reason",
+      "ipa": "/ˈriː.zən/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "suy luận, lập luận",
+      "word_family": [
+        "reason (n.)",
+        "reasonable (adj.)",
+        "unreasonable (adj.)",
+        "reasonably (adv.)",
+        "unreasonably (adv.)",
+        "reasonableness (n.)",
+        "unreasonableness (n.)",
+        "reasoning (n.)",
+        "reasoned (adj.)",
+        "unreasoned (adj.)",
+        "reasoner (n.)"
+      ],
+      "found_in": "both",
+      "context": "…es.This is known as translocation, and has been carried out in Malawi in Africa in recent years.The reason this is being done is because of overpopulation of elephants in some areas.Overpopulation is a good problem to have, and not one we tend to hea…"
+    },
+    {
+      "word": "rounded",
+      "ipa": "/ˈraʊndɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture",
+        "Health & Medicine",
+        "Culture, Art & Language",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "được bo tròn, có hình tròn cạnh",
+      "word_family": [
+        "round (adj.)",
+        "round (n.)",
+        "round (v.)",
+        "round (adv.)",
+        "round (prep.)",
+        "roundly (adv.)",
+        "roundness (n.)",
+        "rounding (n.)",
+        "unrounded (adj.)",
+        "well-rounded (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…A team of vets and park rangers flew over the park in helicopters, and targeted a group, which were rounded up, and directed to a designated open plain.The vets then used darts to immobilize the elephants.This was a tricky maneuver, as they not only…"
+    },
+    {
+      "word": "suffering",
+      "ipa": "/ˈsʌf.ər.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sự đau khổ, nỗi đau",
+      "word_family": [
+        "suffer (v.)",
+        "sufferer (n.)",
+        "suffering (adj.)",
+        "insufferable (adj.)",
+        "insufferably (adv.)",
+        "sufferance (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…mber of problems.Firstly, there was more competition for food, which meant that some elephants were suffering from hunger.As there was a limit to the amount of food in the national park, some elephants began looking further afield.Elephants were rout…"
+    },
+    {
+      "word": "wipe",
+      "ipa": "/waɪp/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career"
+      ],
+      "meaning_vi": "lau chùi, lau sạch",
+      "word_family": [
+        "wipe (n.)",
+        "wiper (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…we tend to hear about very often, in Malawi's Majete National Park.The elephant population had been wiped out by poachers who killed the elephants for their ivory, but in 2003 the park was restocked.And effective law enforcement was introduced.Since…"
+    },
+    {
+      "word": "belonging",
+      "ipa": "/bɪˈlɒŋ.ɪŋ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "cảm giác thuộc về, sự gắn kết",
+      "word_family": [
+        "belong (v.)",
+        "belongings (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…translocation process work in practice?Elephants were moved in groups of between eight and 20, all belonging to one family.Because relationships are very important to elephants, they all had to be moved at the same time.A team of vets and park range…"
+    },
+    {
+      "word": "loaded",
+      "ipa": "/ˈləʊ.dɪd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Health & Medicine",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "chứa đầy, nặng nề về (cảm xúc)",
+      "word_family": [
+        "load (n.)",
+        "load (v.)",
+        "unloaded (adj.)",
+        "loader (n.)",
+        "loading (n.)",
+        "overload (v.)",
+        "overload (n.)",
+        "overloaded (adj.)",
+        "unload (v.)",
+        "reload (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…rom poachers, and also of their feet.The elephants were then taken to a recovery area, before being loaded onto trucks and transported to their new home."
+    },
+    {
+      "word": "targeted",
+      "ipa": "/ˈtɑː.ɡɪ.tɪd/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Science & Space",
+        "Technology & Innovation",
+        "Business & Economy",
+        "Education & Learning",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "có mục tiêu cụ thể, hướng mục tiêu",
+      "word_family": [
+        "target (n.)",
+        "target (v.)",
+        "untargeted (adj.)",
+        "targeting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…to be moved at the same time.A team of vets and park rangers flew over the park in helicopters, and targeted a group, which were rounded up, and directed to a designated open plain.The vets then used darts to immobilize the elephants.This was a trick…"
     }
   ],
   "phrasal_verbs": [
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Science & Space"
@@ -2461,7 +3330,7 @@
     },
     {
       "phrase": "lead to",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Society & Demographics"
@@ -2483,7 +3352,7 @@
     },
     {
       "phrase": "knock down",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Environment & Nature",
         "Urbanization & Architecture"
@@ -2667,5 +3536,388 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam18/cam18-t1-l4.mp3",
+  "audio_duration": 511.95,
+  "audio_sync": [
+    [
+      0,
+      10,
+      152,
+      0,
+      10.82
+    ],
+    [
+      0,
+      152,
+      208,
+      11.99,
+      16.05
+    ],
+    [
+      0,
+      208,
+      259,
+      66.61,
+      70.99
+    ],
+    [
+      1,
+      8,
+      128,
+      74.62,
+      83.26
+    ],
+    [
+      1,
+      128,
+      221,
+      84.51,
+      91.37
+    ],
+    [
+      1,
+      221,
+      307,
+      92.52,
+      98.38
+    ],
+    [
+      1,
+      307,
+      428,
+      100.18,
+      110.6
+    ],
+    [
+      1,
+      428,
+      560,
+      111.34,
+      122.03
+    ],
+    [
+      1,
+      560,
+      605,
+      122.03,
+      125.45
+    ],
+    [
+      1,
+      605,
+      656,
+      126.68,
+      130.3
+    ],
+    [
+      1,
+      656,
+      713,
+      131.54,
+      136.04
+    ],
+    [
+      1,
+      713,
+      794,
+      137.27,
+      142.87
+    ],
+    [
+      1,
+      794,
+      827,
+      144.33,
+      146.41
+    ],
+    [
+      1,
+      827,
+      932,
+      147.31,
+      155.13
+    ],
+    [
+      1,
+      932,
+      1041,
+      156.91,
+      164.57
+    ],
+    [
+      1,
+      1041,
+      1103,
+      165.73,
+      170.71
+    ],
+    [
+      1,
+      1103,
+      1155,
+      171.31,
+      175.67
+    ],
+    [
+      1,
+      1155,
+      1282,
+      177.06,
+      187.2
+    ],
+    [
+      1,
+      1282,
+      1312,
+      187.68,
+      189.38
+    ],
+    [
+      1,
+      1313,
+      1414,
+      190.1,
+      198.48
+    ],
+    [
+      1,
+      1414,
+      1435,
+      198.48,
+      200
+    ],
+    [
+      2,
+      0,
+      56,
+      205.66,
+      210.24
+    ],
+    [
+      2,
+      56,
+      140,
+      211.75,
+      218.97
+    ],
+    [
+      2,
+      140,
+      237,
+      220.69,
+      227.59
+    ],
+    [
+      2,
+      237,
+      389,
+      228.55,
+      241.63
+    ],
+    [
+      2,
+      389,
+      442,
+      243.33,
+      247.33
+    ],
+    [
+      2,
+      442,
+      532,
+      248.33,
+      255.23
+    ],
+    [
+      2,
+      532,
+      626,
+      255.23,
+      261.99
+    ],
+    [
+      2,
+      626,
+      711,
+      263.37,
+      270.31
+    ],
+    [
+      3,
+      0,
+      95,
+      271.92,
+      278.28
+    ],
+    [
+      3,
+      95,
+      259,
+      279.59,
+      291.27
+    ],
+    [
+      3,
+      259,
+      313,
+      291.98,
+      296.44
+    ],
+    [
+      3,
+      313,
+      395,
+      298.35,
+      303.83
+    ],
+    [
+      3,
+      395,
+      451,
+      305.07,
+      308.73
+    ],
+    [
+      3,
+      451,
+      547,
+      310.09,
+      317.35
+    ],
+    [
+      3,
+      547,
+      653,
+      319.03,
+      325.83
+    ],
+    [
+      3,
+      653,
+      702,
+      327.18,
+      330.5
+    ],
+    [
+      3,
+      702,
+      792,
+      331.28,
+      339.06
+    ],
+    [
+      3,
+      792,
+      908,
+      340.86,
+      349.62
+    ],
+    [
+      4,
+      0,
+      135,
+      350.63,
+      361.27
+    ],
+    [
+      4,
+      135,
+      166,
+      361.95,
+      364.15
+    ],
+    [
+      4,
+      166,
+      277,
+      365.92,
+      374.48
+    ],
+    [
+      4,
+      277,
+      377,
+      375.73,
+      383.59
+    ],
+    [
+      4,
+      377,
+      436,
+      384.63,
+      388.09
+    ],
+    [
+      4,
+      436,
+      478,
+      388.63,
+      391.67
+    ],
+    [
+      4,
+      478,
+      554,
+      393.19,
+      398.93
+    ],
+    [
+      4,
+      555,
+      678,
+      399.93,
+      408.77
+    ],
+    [
+      4,
+      678,
+      753,
+      409.77,
+      415.75
+    ],
+    [
+      4,
+      753,
+      842,
+      416.69,
+      423.01
+    ],
+    [
+      4,
+      842,
+      957,
+      424.35,
+      434.09
+    ],
+    [
+      4,
+      957,
+      1001,
+      434.09,
+      437.39
+    ],
+    [
+      4,
+      1001,
+      1054,
+      438.93,
+      445.83
+    ],
+    [
+      5,
+      10,
+      36,
+      445.83,
+      447.93
+    ],
+    [
+      5,
+      36,
+      92,
+      448.61,
+      452.09
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 31-40</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>ONE WORD ONLY</strong> for each answer.</p></div><div><div><div><span><span>Elephant</span><span> </span><span>translocation</span></span></div><div><div><strong><span><span>Reasons</span><span> </span><span>for</span><span> </span><span>overpopulation</span><span> </span><span>at</span><span> </span><span>Majete</span><span> </span><span>National</span><span> </span><span>Park</span></span></strong><ul><li><span><span>strict</span><span> </span><span>enforcement</span><span> </span><span>of</span><span> </span><span>anti-poaching</span><span> </span><span>laws</span></span></li><li><span><span>successful</span><span> </span><span>breeding</span></span></li></ul></div><div><strong><span><span>Problems</span><span> </span><span>caused</span><span> </span><span>by</span><span> </span><span>elephant</span><span> </span><span>overpopulation</span></span></strong><ul><li><span><span>greater</span><span> </span><span>competition</span><span>, </span><span>causing</span><span> </span><span>hunger</span><span> </span><span>for</span><span> </span><span>elephants</span></span></li><li><span><span>damage</span><span> </span><span>to</span><span><span><span>31</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q31\"></span><span>in</span><span> </span><span>the</span><span> </span><span>park</span></span></li></ul></div><div><strong><span><span>The</span><span> </span><span>translocation</span><span> </span><span>process</span></span></strong><ul><li><span><span>a</span><span> </span><span>suitable</span><span> </span><span>group</span><span> </span><span>of</span><span> </span><span>elephants</span><span> </span><span>from</span><span> </span><span>the</span><span> </span><span>same</span><span><span><span>32</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q32\"></span><span>was</span><span> </span><span>selected</span></span></li><li><span><span>vets</span><span> </span><span>and</span><span> </span><span>park</span><span> </span><span>staff</span><span> </span><span>made</span><span> </span><span>use</span><span> </span><span>of</span><span><span><span>33</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q33\"></span><span>to</span><span> </span><span>help</span><span> </span><span>guide</span><span> </span><span>the</span><span> </span><span>elephants</span><span> </span><span>into</span><span> </span><span>an</span><span> </span><span>open</span><span> </span><span>plain</span></span></li><li><div><span><span>elephants</span><span> </span><span>were</span><span> </span><span>immobilised</span><span> </span><span>with</span><span> </span><span>tranquilisers</span></span></div><ul><li><span><span>this</span><span> </span><span>process</span><span> </span><span>had</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>completed</span><span> </span><span>quickly</span><span> </span><span>to</span><span> </span><span>reduce</span><span><span><span>34</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q34\"></span></span></li><li><span><span>elephants</span><span> </span><span>had</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>turned</span><span> </span><span>on</span><span> </span><span>their</span><span><span><span>35</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q35\"></span><span>to</span><span> </span><span>avoid</span><span> </span><span>damage</span><span> </span><span>to</span><span> </span><span>their</span><span> </span><span>lungs</span></span></li><li><span><span>elephants</span><span>'</span><span><span><span>36</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q36\"></span><span>had</span><span> </span><span>to</span><span> </span><span>be</span><span> </span><span>monitored</span><span> </span><span>constantly</span></span></li><li><span><span>tracking</span><span> </span><span>devices</span><span> </span><span>were</span><span> </span><span>fitted</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>matriarchs</span></span></li><li><span><span>data</span><span> </span><span>including</span><span> </span><span>the</span><span> </span><span>size</span><span> </span><span>of</span><span> </span><span>their</span><span> </span><span>tusks</span><span> </span><span>and</span><span><span><span>37</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q37\"></span><span>was</span><span> </span><span>taken</span></span></li></ul></li><li><span><span>elephants</span><span> </span><span>were</span><span> </span><span>taken</span><span> </span><span>by</span><span> </span><span>truck</span><span> </span><span>to</span><span> </span><span>their</span><span> </span><span>new</span><span> </span><span>reserve</span></span></li></ul></div><div><strong><span><span>Advantages</span><span> </span><span>of</span><span> </span><span>translocation</span><span> </span><span>at</span><span> </span><span>Nkhotakota</span><span> </span><span>Wildlife</span><span> </span><span>Park</span></span></strong><ul><li><span><span><span><span>38</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q38\"></span><span>opportunities</span></span></li><li><span><span>a</span><span> </span><span>reduction</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>number</span><span> </span><span>of</span><span> </span><span>poachers</span><span> </span><span>and</span><span><span><span>39</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q39\"></span></span></li><li><span><span>an</span><span> </span><span>example</span><span> </span><span>of</span><span> </span><span>conservation</span><span> </span><span>that</span><span> </span><span>other</span><span> </span><span>parks</span><span> </span><span>can</span><span> </span><span>follow</span></span></li><li><span><span>an</span><span> </span><span>increase</span><span> </span><span>in</span><span><span><span>40</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q40\"></span><span>as</span><span> </span><span>a</span><span> </span><span>contributor</span><span> </span><span>to</span><span> </span><span>GDP</span></span></li></ul></div></div></div></div></div>"
 }

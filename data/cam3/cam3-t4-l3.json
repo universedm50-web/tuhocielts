@@ -218,7 +218,7 @@
       "word": "tutor",
       "ipa": "/ˈtjuːtə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -331,7 +331,7 @@
       "word": "anxious",
       "ipa": "/ˈæŋkʃəs/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Education & Learning"
@@ -516,7 +516,7 @@
       "word": "heading",
       "ipa": "/ˈhedɪŋ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -657,7 +657,7 @@
       "word": "housing",
       "ipa": "/ˈhaʊzɪŋ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture",
         "Society & Demographics"
@@ -699,7 +699,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -766,7 +766,7 @@
       "word": "complex",
       "ipa": "/ˈkɒmpleks/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -888,7 +888,7 @@
       "word": "rewrite",
       "ipa": "/ˌriːˈraɪt/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -978,7 +978,7 @@
       "word": "represent",
       "ipa": "/ˌreprɪˈzent/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Media & Communication"
@@ -1123,7 +1123,7 @@
       "word": "faculty",
       "ipa": "/ˈfæklti/",
       "pos": "n",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -1220,7 +1220,7 @@
       "word": "unchanged",
       "ipa": "/ʌnˈtʃeɪndʒd/",
       "pos": "adj",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Education & Learning"
       ],
@@ -1263,7 +1263,7 @@
       "word": "schedule",
       "ipa": "/ˈʃedjuːl/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1315,6 +1315,91 @@
       ],
       "found_in": "question",
       "context": "SCHEDULE OF ACTION"
+    },
+    {
+      "word": "couple",
+      "ipa": "/ˈkʌp.əl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vài, một đôi",
+      "word_family": [
+        "couple (v.)",
+        "coupled (adj.)",
+        "uncoupled (adj.)",
+        "coupling (n.)",
+        "uncouple (v.)",
+        "recouple (v.)"
+      ],
+      "found_in": "passage",
+      "context": "Now, there are a couple of other books I'd like you to look at.Have you got a pen?"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, that's all right.I was just very anxious to hear what you think of it.You can see that I decided to change the topic.I had been interested in looking at Barings Factory."
+    },
+    {
+      "word": "dashed",
+      "ipa": "/dæʃt/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "đứt đoạn, có nét gạch nối",
+      "word_family": [
+        "dash (n./v.)",
+        "dashing (adj.)",
+        "dashingly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, I spent about two or 3 weeks reading and doing general research, and then I dashed the writing off very quickly, so about 4 weeks in all."
+    },
+    {
+      "word": "doctor",
+      "ipa": "/ˈdɒktə(r)/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "giả mạo, chỉnh sửa gian lận (số liệu, doanh số)",
+      "word_family": [
+        "doctor (n.)",
+        "doctoral (adj.)",
+        "doctorate (n.)",
+        "doctored (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 3.Listen to a female student, Amina, talking to her tutor, doctor Bryson, about her project on local history.Amina has completed a first draft of the project.First, you have some time to look at questions 21 t…"
     }
   ],
   "phrasal_verbs": [
@@ -1514,5 +1599,521 @@
         "Technology & Innovation"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam3/cam3-t4-l3.mp3",
+  "audio_duration": 306.15,
+  "audio_sync": [
+    [
+      0,
+      10,
+      20,
+      2.06,
+      3.22
+    ],
+    [
+      0,
+      20,
+      127,
+      5.12,
+      12.08
+    ],
+    [
+      0,
+      127,
+      176,
+      13.49,
+      16.15
+    ],
+    [
+      0,
+      176,
+      232,
+      18.16,
+      22.26
+    ],
+    [
+      0,
+      232,
+      320,
+      52.7,
+      59.16
+    ],
+    [
+      1,
+      7,
+      76,
+      62.61,
+      66.13
+    ],
+    [
+      2,
+      6,
+      27,
+      66.13,
+      67.23
+    ],
+    [
+      2,
+      27,
+      80,
+      67.93,
+      70.99
+    ],
+    [
+      2,
+      80,
+      127,
+      71.69,
+      74.11
+    ],
+    [
+      2,
+      127,
+      179,
+      74.65,
+      77.15
+    ],
+    [
+      3,
+      7,
+      57,
+      77.27,
+      79.47
+    ],
+    [
+      3,
+      57,
+      113,
+      80.11,
+      83.43
+    ],
+    [
+      4,
+      6,
+      9,
+      83.99,
+      84.29
+    ],
+    [
+      5,
+      7,
+      45,
+      84.69,
+      86.39
+    ],
+    [
+      6,
+      6,
+      25,
+      86.61,
+      87.61
+    ],
+    [
+      7,
+      7,
+      40,
+      87.89,
+      89.51
+    ],
+    [
+      7,
+      40,
+      151,
+      89.99,
+      96.49
+    ],
+    [
+      8,
+      6,
+      74,
+      96.89,
+      101.09
+    ],
+    [
+      9,
+      7,
+      48,
+      101.45,
+      103.15
+    ],
+    [
+      10,
+      6,
+      149,
+      103.69,
+      113.43
+    ],
+    [
+      11,
+      7,
+      45,
+      113.71,
+      115.03
+    ],
+    [
+      11,
+      45,
+      88,
+      115.65,
+      117.25
+    ],
+    [
+      12,
+      6,
+      28,
+      117.63,
+      119.03
+    ],
+    [
+      13,
+      7,
+      49,
+      119.49,
+      122.13
+    ],
+    [
+      13,
+      49,
+      162,
+      123.7,
+      129.4
+    ],
+    [
+      13,
+      162,
+      204,
+      130.06,
+      131.84
+    ],
+    [
+      14,
+      6,
+      17,
+      132.16,
+      132.96
+    ],
+    [
+      15,
+      7,
+      45,
+      133.66,
+      135.32
+    ],
+    [
+      15,
+      45,
+      135,
+      135.88,
+      140
+    ],
+    [
+      16,
+      6,
+      34,
+      140.72,
+      142.6
+    ],
+    [
+      17,
+      7,
+      48,
+      142.6,
+      144.58
+    ],
+    [
+      18,
+      6,
+      38,
+      145.12,
+      146.84
+    ],
+    [
+      18,
+      38,
+      74,
+      147.24,
+      148.54
+    ],
+    [
+      19,
+      7,
+      82,
+      148.9,
+      152.48
+    ],
+    [
+      19,
+      82,
+      153,
+      153.26,
+      155.68
+    ],
+    [
+      20,
+      6,
+      60,
+      156.12,
+      158.96
+    ],
+    [
+      21,
+      7,
+      23,
+      159.24,
+      160.44
+    ],
+    [
+      22,
+      6,
+      51,
+      160.98,
+      163.42
+    ],
+    [
+      22,
+      51,
+      96,
+      163.72,
+      166
+    ],
+    [
+      23,
+      7,
+      45,
+      167.38,
+      169.2
+    ],
+    [
+      23,
+      45,
+      99,
+      169.34,
+      172.5
+    ],
+    [
+      24,
+      6,
+      24,
+      173.06,
+      174.4
+    ],
+    [
+      25,
+      10,
+      63,
+      177.82,
+      182.12
+    ],
+    [
+      25,
+      63,
+      134,
+      197.55,
+      202.93
+    ],
+    [
+      26,
+      7,
+      70,
+      206.4,
+      209.26
+    ],
+    [
+      26,
+      70,
+      89,
+      209.68,
+      210.14
+    ],
+    [
+      27,
+      6,
+      11,
+      210.14,
+      211.06
+    ],
+    [
+      28,
+      7,
+      57,
+      211.06,
+      215.18
+    ],
+    [
+      29,
+      6,
+      12,
+      215.52,
+      216.02
+    ],
+    [
+      30,
+      7,
+      132,
+      216.76,
+      224.72
+    ],
+    [
+      31,
+      6,
+      22,
+      225.02,
+      227.14
+    ],
+    [
+      32,
+      7,
+      57,
+      227.14,
+      229.54
+    ],
+    [
+      33,
+      6,
+      10,
+      229.66,
+      229.98
+    ],
+    [
+      34,
+      7,
+      89,
+      230.5,
+      235.04
+    ],
+    [
+      35,
+      6,
+      27,
+      236,
+      237.94
+    ],
+    [
+      36,
+      7,
+      36,
+      238.3,
+      239.26
+    ],
+    [
+      37,
+      6,
+      19,
+      240.04,
+      240.5
+    ],
+    [
+      37,
+      19,
+      26,
+      241.42,
+      241.68
+    ],
+    [
+      37,
+      26,
+      48,
+      242.18,
+      243.1
+    ],
+    [
+      38,
+      7,
+      32,
+      243.46,
+      245.28
+    ],
+    [
+      38,
+      32,
+      151,
+      246.04,
+      252
+    ],
+    [
+      39,
+      6,
+      10,
+      252,
+      252.9
+    ],
+    [
+      39,
+      11,
+      39,
+      252.9,
+      255
+    ],
+    [
+      40,
+      7,
+      39,
+      255.22,
+      256.94
+    ],
+    [
+      41,
+      6,
+      22,
+      257.38,
+      258.76
+    ],
+    [
+      41,
+      22,
+      46,
+      259.42,
+      260.66
+    ],
+    [
+      41,
+      46,
+      81,
+      261.28,
+      262.72
+    ],
+    [
+      42,
+      7,
+      18,
+      263.08,
+      263.3
+    ],
+    [
+      42,
+      18,
+      42,
+      263.9,
+      264.74
+    ],
+    [
+      43,
+      6,
+      33,
+      264.98,
+      267.16
+    ],
+    [
+      44,
+      7,
+      11,
+      267.44,
+      267.74
+    ],
+    [
+      45,
+      10,
+      39,
+      271.14,
+      272.78
+    ],
+    [
+      45,
+      39,
+      93,
+      273.64,
+      276.08
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 21-23</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>21</span></span><span><span>Amina</span><span>'</span><span>s</span><span> </span><span>project</span><span> </span><span>is</span><span> </span><span>about</span><span> </span><span>a</span><span> </span><span>local</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>school</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>hospital</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>factory</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>22</span></span><span><span>Dr</span><span> </span><span>Bryson</span><span> </span><span>particularly</span><span> </span><span>liked</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>the</span><span> </span><span>introduction</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>the</span><span> </span><span>first</span><span> </span><span>chapter</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>the</span><span> </span><span>middle</span><span> </span><span>section</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>23</span></span><span><span>Amina</span><span> </span><span>was</span><span> </span><span>surprised</span><span> </span><span>because</span><span> </span><span>she</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>thought</span><span> </span><span>it</span><span> </span><span>was</span><span> </span><span>bad</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>wrote</span><span> </span><span>it</span><span> </span><span>quickly</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>found</span><span> </span><span>it</span><span> </span><span>difficult</span><span> </span><span>to</span><span> </span><span>do</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 24-26</strong></div><div><div><p>Choose the correct letter, <strong>A-C</strong>, next to Questions 24-26.</p><div><em><strong>NB</strong> You may use any letter more than once.</em></div></div><div><div><div><span><span>What</span><span> </span><span>suggestions</span><span> </span><span>does</span><span> </span><span>Dr</span><span> </span><span>Bryson</span><span> </span><span>make</span><span>?</span></span></div><ul><li><span>A.</span><span><span>he</span><span> </span><span>says</span><span> </span><span>KEEP</span><span> </span><span>UNCHANGED</span></span></li><li><span>B.</span><span><span>he</span><span> </span><span>says</span><span> </span><span>REWRITE</span></span></li><li><span>C.</span><span><span>he</span><span> </span><span>says</span><span> </span><span>REMOVE</span><span> </span><span>COMPLETELY</span></span></li></ul></div><div><div><span><em> (Example) </em><span><span>Section</span><span> </span><span>headings</span><span><input disabled=\"disabled\" placeholder=\"B\" type=\"text\" value=\"\"></span></span></span></div><div><span><span>24</span></span><span><span>Information</span><span> </span><span>on</span><span> </span><span>housing</span><span><button type=\"button\"><span><span>24</span></span></button></span></span></div><div><span><span>25</span></span><span><span>Interview</span><span> </span><span>data</span><span><button type=\"button\"><span><span>25</span></span></button></span></span></div><div><span><span>26</span></span><span><span>Chronology</span><span><button type=\"button\"><span><span>26</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 27-30</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>SCHEDULE</span><span> </span><span>OF</span><span> </span><span>ACTION</span></span></div><div><div><ul><li><span><span>Read</span><span> '</span><span>Approaches</span><span> </span><span>to</span><span> </span><span>Local</span><span> </span><span>History</span><span>' </span><span>by</span><span> </span><span>John</span><span> </span><span>Mervis</span><span>.</span></span></li><li><span><span>Read</span><span> '</span><span><span><span>27</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q27\"></span><span>' </span><span>by</span><span> </span><span>Kate</span><span> </span><span>Oakwell</span><span>.</span></span></li><li><span><span>Make</span><span> </span><span>changes</span><span> </span><span>and</span><span> </span><span>show</span><span> </span><span>to</span><span><span><span>28</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q28\"></span><span>.</span></span></li><li><span><span>Do</span><span><span><span>29</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q29\"></span><span>by</span><span> </span><span>29</span><span> </span><span>June</span><span>.</span></span></li><li><span><span>Laser</span><span> </span><span>print</span><span> </span><span>before</span><span><span><span>30</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q30\"></span><span>.</span></span></li><li><span><span>Hand</span><span> </span><span>in</span><span> </span><span>to</span><span> </span><span>Faculty</span><span> </span><span>Office</span><span>.</span></span></li></ul></div></div></div></div></div></div>"
 }

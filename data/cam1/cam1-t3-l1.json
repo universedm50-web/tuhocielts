@@ -1062,7 +1062,7 @@
       "word": "registration",
       "ipa": "/ˌredʒɪˈstreɪʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Transport & Infrastructure",
         "Law, Crime & Governance"
@@ -1178,7 +1178,7 @@
       "word": "corridor",
       "ipa": "/ˈkɒrɪdɔːr/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1387,6 +1387,201 @@
       ],
       "found_in": "question",
       "context": "Where must the sticker be displayed?"
+    },
+    {
+      "word": "afraid",
+      "ipa": "/əˈfreɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "e rằng, rất tiếc (dùng để từ chối hoặc xác nhận một cách lịch sự)",
+      "word_family": [
+        "unafraid (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I'm afraid it's not valid if you don't have it stuck on the window."
+    },
+    {
+      "word": "anyway",
+      "ipa": "/ˈen.i.weɪ/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication"
+      ],
+      "meaning_vi": "dù sao đi nữa, nhân tiện",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "I haven't got a car, and anyway, I live quite close."
+    },
+    {
+      "word": "complete",
+      "ipa": "/kəmˈpliːt/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "hoàn thành, điền đầy đủ",
+      "word_family": [
+        "complete (adj.)",
+        "completely (adv.)",
+        "completeness (n.)",
+        "completion (n.)",
+        "completed (adj.)",
+        "incomplete (adj.)",
+        "incompletely (adv.)",
+        "incompleteness (n.)"
+      ],
+      "found_in": "both",
+      "context": "As you listen to the next conversation, complete the application form in the spaces numbered 5 to 10, and answer the questions numbers 11 to 12."
+    },
+    {
+      "word": "double",
+      "ipa": "/ˈdʌbl/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tăng gấp đôi",
+      "word_family": [
+        "double (n.)",
+        "double (adj.)",
+        "double (adv.)",
+        "doubly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Male student: Richard Lee, that's spelt L double E."
+    },
+    {
+      "word": "numbered",
+      "ipa": "/ˈnʌm.bəd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "được đánh số",
+      "word_family": [
+        "number (n.)",
+        "number (v.)",
+        "unnumbered (adj.)",
+        "numberless (adj.)",
+        "numeral (n.)",
+        "numeral (adj.)",
+        "numerous (adj.)",
+        "numerously (adv.)",
+        "innumerable (adj.)",
+        "numeric (adj.)",
+        "numerical (adj.)",
+        "numerically (adv.)",
+        "numeracy (n.)",
+        "numerate (adj.)",
+        "innumerate (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "As you listen to the next conversation, complete the application form in the spaces numbered 5 to 10, and answer the questions numbers 11 to 12."
+    },
+    {
+      "word": "parking",
+      "ipa": "/ˈpɑːkɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Transport & Infrastructure",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "chỗ đỗ xe, việc đỗ xe",
+      "word_family": [
+        "park (n.)",
+        "park (v.)",
+        "parked (adj.)"
+      ],
+      "found_in": "both",
+      "context": "Section 1, you will hear a student inquiring about parking facilities."
+    },
+    {
+      "word": "stuck",
+      "ipa": "/stʌk/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "mắc kẹt, gặp khó khăn không tìm ra cách",
+      "word_family": [
+        "stick (n.)",
+        "stick (v.)",
+        "sticker (n.)",
+        "sticky (adj.)",
+        "stickily (adv.)",
+        "stickiness (n.)",
+        "unstuck (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I'm afraid it's not valid if you don't have it stuck on the window."
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "giải quyết, đề cập đến (một vấn đề)",
+      "word_family": [
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
+      ],
+      "found_in": "both",
+      "context": "And the address?"
+    },
+    {
+      "word": "inquiring",
+      "ipa": "/ɪnˈkwaɪə.rɪŋ/",
+      "pos": "adj",
+      "cefr": "C1",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "ham học hỏi, thích tìm tòi khám phá",
+      "word_family": [
+        "inquire (v.)",
+        "inquiry (n.)",
+        "inquirer (n.)",
+        "inquiringly (adv.)",
+        "enquire (v.)",
+        "enquiry (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Section 1, you will hear a student inquiring about parking facilities."
     }
   ],
   "phrasal_verbs": [
@@ -1594,5 +1789,724 @@
         "Transport & Infrastructure"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam1/cam1-t3-l1.mp3",
+  "audio_duration": 410.83,
+  "audio_sync": [
+    [
+      0,
+      11,
+      81,
+      1.2,
+      6.52
+    ],
+    [
+      0,
+      82,
+      114,
+      8.09,
+      10.57
+    ],
+    [
+      0,
+      115,
+      170,
+      12,
+      15.1
+    ],
+    [
+      0,
+      171,
+      253,
+      16.23,
+      23.05
+    ],
+    [
+      0,
+      254,
+      288,
+      23.05,
+      25.01
+    ],
+    [
+      0,
+      289,
+      355,
+      44.7,
+      47.92
+    ],
+    [
+      0,
+      356,
+      441,
+      48.11,
+      53.81
+    ],
+    [
+      1,
+      14,
+      57,
+      59.52,
+      61.42
+    ],
+    [
+      1,
+      58,
+      92,
+      61.84,
+      64.14
+    ],
+    [
+      2,
+      16,
+      34,
+      64.32,
+      65.48
+    ],
+    [
+      2,
+      35,
+      87,
+      65.92,
+      68.86
+    ],
+    [
+      3,
+      11,
+      66,
+      75.28,
+      79.46
+    ],
+    [
+      3,
+      67,
+      86,
+      81.25,
+      82.05
+    ],
+    [
+      3,
+      87,
+      188,
+      83.5,
+      88.34
+    ],
+    [
+      3,
+      189,
+      265,
+      90.33,
+      95.71
+    ],
+    [
+      4,
+      14,
+      57,
+      100.11,
+      102.21
+    ],
+    [
+      4,
+      58,
+      92,
+      102.61,
+      104.95
+    ],
+    [
+      5,
+      16,
+      34,
+      105.09,
+      106.29
+    ],
+    [
+      5,
+      35,
+      87,
+      106.67,
+      109.65
+    ],
+    [
+      6,
+      14,
+      70,
+      110.6,
+      113.38
+    ],
+    [
+      6,
+      71,
+      152,
+      113.94,
+      117.8
+    ],
+    [
+      7,
+      16,
+      24,
+      117.8,
+      118.94
+    ],
+    [
+      7,
+      25,
+      109,
+      119.68,
+      124.72
+    ],
+    [
+      8,
+      14,
+      42,
+      125.14,
+      126.16
+    ],
+    [
+      9,
+      16,
+      105,
+      126.16,
+      131.06
+    ],
+    [
+      10,
+      14,
+      18,
+      131.06,
+      131.8
+    ],
+    [
+      10,
+      19,
+      48,
+      131.8,
+      132.92
+    ],
+    [
+      11,
+      16,
+      39,
+      132.92,
+      134.48
+    ],
+    [
+      12,
+      14,
+      39,
+      134.9,
+      136.12
+    ],
+    [
+      13,
+      16,
+      19,
+      136.12,
+      136.54
+    ],
+    [
+      13,
+      20,
+      89,
+      136.54,
+      140.88
+    ],
+    [
+      14,
+      14,
+      27,
+      141.28,
+      141.68
+    ],
+    [
+      15,
+      16,
+      75,
+      142.57,
+      146.05
+    ],
+    [
+      16,
+      14,
+      22,
+      146.69,
+      147.01
+    ],
+    [
+      17,
+      16,
+      21,
+      147.01,
+      148.09
+    ],
+    [
+      18,
+      14,
+      23,
+      148.09,
+      148.35
+    ],
+    [
+      18,
+      24,
+      75,
+      149.32,
+      151.72
+    ],
+    [
+      18,
+      76,
+      121,
+      152.08,
+      154.42
+    ],
+    [
+      19,
+      16,
+      51,
+      154.7,
+      157
+    ],
+    [
+      20,
+      14,
+      25,
+      157.12,
+      157.56
+    ],
+    [
+      21,
+      16,
+      33,
+      157.56,
+      158.36
+    ],
+    [
+      21,
+      34,
+      110,
+      158.36,
+      162.76
+    ],
+    [
+      22,
+      14,
+      46,
+      163.36,
+      164.5
+    ],
+    [
+      23,
+      16,
+      21,
+      164.5,
+      165.52
+    ],
+    [
+      24,
+      14,
+      63,
+      165.52,
+      167.54
+    ],
+    [
+      24,
+      64,
+      135,
+      167.84,
+      170.84
+    ],
+    [
+      25,
+      16,
+      22,
+      170.84,
+      171.24
+    ],
+    [
+      25,
+      23,
+      216,
+      171.84,
+      183.42
+    ],
+    [
+      26,
+      14,
+      86,
+      184.15,
+      189.19
+    ],
+    [
+      26,
+      87,
+      122,
+      189.53,
+      191.17
+    ],
+    [
+      26,
+      123,
+      152,
+      191.33,
+      192.77
+    ],
+    [
+      27,
+      11,
+      63,
+      198.37,
+      201.69
+    ],
+    [
+      27,
+      64,
+      208,
+      201.69,
+      241.48
+    ],
+    [
+      28,
+      7,
+      20,
+      248.44,
+      248.74
+    ],
+    [
+      28,
+      21,
+      36,
+      249.68,
+      250.28
+    ],
+    [
+      29,
+      14,
+      73,
+      250.82,
+      254.74
+    ],
+    [
+      29,
+      74,
+      98,
+      255.04,
+      256
+    ],
+    [
+      30,
+      7,
+      10,
+      256,
+      256.3
+    ],
+    [
+      30,
+      11,
+      26,
+      256.3,
+      257.94
+    ],
+    [
+      30,
+      27,
+      58,
+      257.94,
+      259.96
+    ],
+    [
+      31,
+      14,
+      24,
+      260.32,
+      260.9
+    ],
+    [
+      32,
+      7,
+      56,
+      261.2,
+      265.92
+    ],
+    [
+      32,
+      57,
+      67,
+      265.92,
+      266.4
+    ],
+    [
+      33,
+      14,
+      51,
+      266.4,
+      270.5
+    ],
+    [
+      34,
+      7,
+      19,
+      271.5,
+      273.54
+    ],
+    [
+      34,
+      20,
+      36,
+      274.46,
+      275.54
+    ],
+    [
+      35,
+      14,
+      38,
+      276.46,
+      279.98
+    ],
+    [
+      36,
+      7,
+      31,
+      280.42,
+      281.54
+    ],
+    [
+      37,
+      14,
+      21,
+      281.54,
+      287.36
+    ],
+    [
+      37,
+      22,
+      67,
+      287.36,
+      292.38
+    ],
+    [
+      38,
+      7,
+      20,
+      292.38,
+      295.97
+    ],
+    [
+      39,
+      14,
+      32,
+      296.47,
+      297.89
+    ],
+    [
+      40,
+      7,
+      10,
+      297.89,
+      298.59
+    ],
+    [
+      40,
+      11,
+      40,
+      298.59,
+      300.41
+    ],
+    [
+      41,
+      14,
+      56,
+      300.41,
+      302.67
+    ],
+    [
+      42,
+      7,
+      54,
+      302.67,
+      307.34
+    ],
+    [
+      43,
+      14,
+      17,
+      307.34,
+      308.62
+    ],
+    [
+      43,
+      18,
+      42,
+      308.62,
+      314.54
+    ],
+    [
+      43,
+      43,
+      57,
+      314.54,
+      315.9
+    ],
+    [
+      43,
+      58,
+      82,
+      316.3,
+      317.06
+    ],
+    [
+      43,
+      83,
+      96,
+      317.28,
+      320.76
+    ],
+    [
+      44,
+      7,
+      15,
+      320.76,
+      324.05
+    ],
+    [
+      45,
+      14,
+      27,
+      324.05,
+      326.04
+    ],
+    [
+      46,
+      7,
+      10,
+      326.04,
+      326.83
+    ],
+    [
+      46,
+      11,
+      36,
+      326.83,
+      328.57
+    ],
+    [
+      47,
+      14,
+      26,
+      329.09,
+      329.59
+    ],
+    [
+      48,
+      7,
+      20,
+      329.91,
+      331.13
+    ],
+    [
+      48,
+      21,
+      138,
+      331.87,
+      337.85
+    ],
+    [
+      49,
+      14,
+      37,
+      337.85,
+      339.4
+    ],
+    [
+      50,
+      7,
+      10,
+      339.4,
+      339.84
+    ],
+    [
+      50,
+      11,
+      60,
+      339.84,
+      342
+    ],
+    [
+      50,
+      61,
+      133,
+      343.16,
+      348.02
+    ],
+    [
+      50,
+      134,
+      175,
+      348.02,
+      351.4
+    ],
+    [
+      51,
+      14,
+      53,
+      351.4,
+      356.2
+    ],
+    [
+      52,
+      7,
+      10,
+      356.2,
+      357.18
+    ],
+    [
+      52,
+      11,
+      93,
+      357.18,
+      361.38
+    ],
+    [
+      52,
+      94,
+      161,
+      362.04,
+      364.58
+    ],
+    [
+      53,
+      14,
+      27,
+      365.38,
+      366.46
+    ],
+    [
+      53,
+      28,
+      45,
+      367.45,
+      368.05
+    ],
+    [
+      53,
+      46,
+      81,
+      368.35,
+      370.15
+    ],
+    [
+      54,
+      11,
+      40,
+      376.1,
+      377.58
+    ],
+    [
+      54,
+      41,
+      90,
+      378.48,
+      380.7
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-3</strong></div><div><div><p>Choose the correct letter, <strong>A, B, C or D</strong>.</p></div><div><div><div><span><em> (Example) </em><span><span><span><span>How</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>woman</span><span> </span><span>travel</span><span> </span><span>every</span><span> </span><span>day</span><span>?</span><span><button type=\"button\" disabled=\"\"><span><span>C</span></span></button></span></span></span><span><span><span>A</span><span>. </span><span>by</span><span> </span><span>car</span></span></span><span><span><span>B</span><span>. </span><span>by</span><span> </span><span>bus</span></span></span><span><span><span>C</span><span>. </span><span>on</span><span> </span><span>foot</span></span></span><span><span><span>D</span><span>. </span><span>by</span><span> </span><span>train</span></span></span></span></span></div><div><div><span><span>1</span></span><span><span>What</span><span> </span><span>are</span><span> </span><span>the</span><span> </span><span>parking</span><span> </span><span>regulations</span><span> </span><span>on</span><span> </span><span>campus</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>undergraduate</span><span> </span><span>parking</span><span> </span><span>allowed</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>postgraduate</span><span> </span><span>parking</span><span> </span><span>allowed</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>staff</span><span> </span><span>parking</span><span> </span><span>only</span><span> </span><span>allowed</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>no</span><span> </span><span>student</span><span> </span><span>parking</span><span> </span><span>allowed</span></span></span></span></div></div></div></div><div><div><span><span>2</span></span><span><span>The</span><span> </span><span>administration</span><span> </span><span>office</span><span> </span><span>is</span><span> </span><span>in</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>Block</span><span> </span><span>B</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>Block</span><span> </span><span>D</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>Block</span><span> </span><span>E</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>Block</span><span> </span><span>G</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>3</span></span><span><span>If</span><span> </span><span>you</span><span> </span><span>do</span><span> </span><span>not</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>parking</span><span> </span><span>sticker</span><span>, </span><span>the</span><span> </span><span>following</span><span> </span><span>action</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>taken</span><span>:</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>wheel</span><span> </span><span>clamp</span><span> </span><span>your</span><span> </span><span>car</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>fine</span><span> </span><span>only</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>tow</span><span> </span><span>away</span><span> </span><span>your</span><span> </span><span>car</span><span> </span><span>and</span><span> </span><span>fine</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>tow</span><span> </span><span>away</span><span> </span><span>your</span><span> </span><span>car</span><span> </span><span>only</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Question 4</strong></div><div><div><p>Choose the correct letter, <strong>A-D</strong>, next to Questions 4-4.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam1-t3-l1-qimg-1.jpg\"></div><div><div><span><span>4</span></span><span><span>Which</span><span> </span><span>picture</span><span> </span><span>shows</span><span> </span><span>the</span><span> </span><span>correct</span><span> </span><span>location</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>Administration</span><span> </span><span>office</span><span>?</span><span><button type=\"button\"><span><span>4</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 5-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS</strong> for each answer.</p></div><div><div><div><span><span>Application</span><span> </span><span>for</span><span> </span><span>parking</span><span> </span><span>sticker</span></span></div><div><div><span><span>Name</span><span>:</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Address</span><span>: </span><span>Flat</span><span> </span><span>13</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span></span></div><div><span><span>Suburb</span><span>:</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span></span></div><div><span><span>Faculty</span><span>:</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span></span></div><div><span><span>Registration</span><span> </span><span>number</span><span>:</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></div><div><span><span>Make</span><span> </span><span>of</span><span> </span><span>car</span><span>:</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span></span></div></div></div></div></div></div><div><div><strong>Question 11</strong></div><div><div><p>Choose the correct letter, <strong>A, B, C or D</strong>.</p></div><div><div><div><div><span><span>11</span></span><span><span>Cashier</span><span>'</span><span>s</span><span> </span><span>office</span><span> </span><span>opens</span><span> </span><span>at</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>12</span><span>.</span><span>15</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>2</span><span>.</span><span>00</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>2</span><span>.</span><span>15</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>4</span><span>.</span><span>30</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Question 12</strong></div><div><div><p>Answer the questions below.</p><p>Write <strong>WORDS OR NUMBERS</strong> for each answer.</p></div><div><div><div><div><span><span>Where</span><span> </span><span>must</span><span> </span><span>the</span><span> </span><span>sticker</span><span> </span><span>be</span><span> </span><span>displayed</span><span>?</span></span></div><div><span><span><span><span>12</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q12\"></span></span></div></div></div></div></div></div>"
 }

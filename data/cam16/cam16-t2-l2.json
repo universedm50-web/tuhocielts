@@ -105,7 +105,7 @@
       "word": "affect",
       "ipa": "/əˈfekt/",
       "pos": "verb",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -365,7 +365,7 @@
       "word": "lack",
       "ipa": "/læk/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -483,7 +483,7 @@
       "word": "site",
       "ipa": "/saɪt/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -751,7 +751,7 @@
       "word": "canteen",
       "ipa": "/kænˈtiːn/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Agriculture & Food"
@@ -964,7 +964,7 @@
       "word": "smooth",
       "ipa": "/smuːð/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career",
         "Education & Learning"
@@ -1561,7 +1561,7 @@
       "word": "delighted",
       "ipa": "/dɪˈlaɪtɪd/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1581,7 +1581,7 @@
       "word": "dozen",
       "ipa": "/ˈdʌzn/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -1774,7 +1774,7 @@
       "word": "magnificent",
       "ipa": "/mæɡˈnɪfɪsnt/",
       "pos": "adjective",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -1946,7 +1946,7 @@
       "word": "advance",
       "ipa": "/ədˈvɑːns/",
       "pos": "noun",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -2133,6 +2133,307 @@
       ],
       "found_in": "question",
       "context": "(C) acting"
+    },
+    {
+      "word": "bore",
+      "ipa": "/bɔːr/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning"
+      ],
+      "meaning_vi": "làm chán nản",
+      "word_family": [
+        "bore (n.)",
+        "bored (adj.)",
+        "boredom (n.)",
+        "boring (adj.)",
+        "boringly (adv.)",
+        "borer (n.)",
+        "borehole (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…all the food served there is suitable for them.There'll be plenty of variety, so they shouldn't get bored with the food.OK, that's all on the new Food Hall.Now after-school lessons.These are very popular with pupils, particularly swimming.In fact, th…"
+    },
+    {
+      "word": "chance",
+      "ipa": "/tʃɑːns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "cơ hội, khả năng",
+      "word_family": [
+        "chance (v.)",
+        "chancy (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…ist for lessons.Cycling is another favorite.And I'm delighted that dozens of pupils make use of the chance to learn to ride in off-road conditions.It means that more and more cycle to and from school every day.As you know, we have a well-equipped per…"
+    },
+    {
+      "word": "dish",
+      "ipa": "/dɪʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "món ăn",
+      "word_family": [
+        "dish (v.)"
+      ],
+      "found_in": "passage",
+      "context": "OK, back to the serving points in the Food Hall, which will all have side dishes, desserts, and drinks on sale, as well as main courses.One serving point we call World Adventures.This will serve a different country's cuisine…"
+    },
+    {
+      "word": "lunchtime",
+      "ipa": "/ˈlʌntʃ.taɪm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "giờ ăn trưa, buổi trưa",
+      "word_family": [
+        "lunch (n.)",
+        "lunch (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…ly, we may use part of the canteen for storage, but first, we'll see how many pupils go in there at lunchtime."
+    },
+    {
+      "word": "planned",
+      "ipa": "/plænd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "được quy hoạch, có kế hoạch",
+      "word_family": [
+        "plan (n.)",
+        "plan (v.)",
+        "planner (n.)",
+        "planning (n.)",
+        "unplanned (adj.)",
+        "replan (v.)"
+      ],
+      "found_in": "both",
+      "context": "…different country's cuisine each day, maybe Chinese one day.And Lebanese the next.The menus will be planned for a week at a time, so pupils will know what's going to be available, the whole of that week.Street Life is also international, with food fr…"
+    },
+    {
+      "word": "sale",
+      "ipa": "/seɪl/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "doanh số bán hàng",
+      "word_family": [
+        "sell (v.)",
+        "sell (n.)",
+        "seller (n.)",
+        "selling (n.)",
+        "resell (v.)",
+        "resale (n.)",
+        "reseller (n.)",
+        "saleable (adj.)",
+        "salable (adj.)",
+        "unsaleable (adj.)",
+        "unsalable (adj.)",
+        "unsold (adj.)",
+        "oversell (v.)",
+        "undersell (v.)",
+        "salesman (n.)",
+        "saleswoman (n.)",
+        "salesperson (n.)",
+        "salesmanship (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…ck to the serving points in the Food Hall, which will all have side dishes, desserts, and drinks on sale, as well as main courses.One serving point we call World Adventures.This will serve a different country's cuisine each day, maybe Chinese one day…"
+    },
+    {
+      "word": "separated",
+      "ipa": "/ˈsepəreɪtɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "bị lạc nhau, bị tách rời",
+      "word_family": [
+        "separate (adj./v.)",
+        "separately (adv.)",
+        "separateness (n.)",
+        "separation (n.)",
+        "separable (adj.)",
+        "inseparable (adj.)",
+        "inseparably (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…al population has increased, and I can now give you some news about the lower school site, which is separated from the main site by a road.Planning permission has been granted for development of both sites.The lower school will move to new buildings…"
+    },
+    {
+      "word": "tourist",
+      "ipa": "/ˈtʊərɪst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "khách du lịch",
+      "word_family": [
+        "tour (n.)",
+        "tour (v.)",
+        "touring (adj.)",
+        "touring (n.)",
+        "tourism (n.)",
+        "touristy (adj.)",
+        "touristic (adj.)"
+      ],
+      "found_in": "both",
+      "context": "…chose to sell it to the local council,who turned it into offices.A later plan to convert it into a tourist information center didn't come about through lack of money, and instead it formed the nucleus of this school when it opened 40 years ago.The s…"
+    },
+    {
+      "word": "chair",
+      "ipa": "/tʃeə(r)/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Business & Economy"
+      ],
+      "meaning_vi": "chủ tịch (hội đồng, cuộc họp)",
+      "word_family": [
+        "chair (v.)",
+        "chairman (n.)",
+        "chairwoman (n.)",
+        "chairperson (n.)",
+        "chairmanship (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…nt card online.You may be wondering what will happen to the old canteen.We'll still have tables and chairs in there, and pupils can eat food from the Food Hall or lunch they've brought from home.Eventually, we may use part of the canteen for storage,…"
+    },
+    {
+      "word": "grand",
+      "ipa": "/ɡrænd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "tráng lệ, nguy nga, bề thế",
+      "word_family": [
+        "grandeur (n.)",
+        "grandly (adv.)",
+        "grandness (n.)",
+        "grandiose (adj.)",
+        "grandiosity (n.)",
+        "grandiosely (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…ils to use the sound and lighting systems in the center, and a former pupil has given a magnificent grand piano to the school.So a few pupils will be able to learn at the school, instead of going to the local college, as many of them do at the moment…"
+    },
+    {
+      "word": "intended",
+      "ipa": "/ɪnˈten.dɪd/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "dự định, dự kiến",
+      "word_family": [
+        "intend (v.)",
+        "unintended (adj.)",
+        "intention (n.)",
+        "intentional (adj.)",
+        "unintentional (adj.)",
+        "intentionally (adv.)",
+        "unintentionally (adv.)",
+        "intentionality (n.)",
+        "intent (n.)",
+        "intent (adj.)",
+        "intently (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…, Dartfield House is over a century old.It was commissioned by a businessman, Neville Richards, and intended as his family home, but he died before it was completed.His heir chose to sell it to the local council,who turned it into offices.A later pla…"
+    },
+    {
+      "word": "junk",
+      "ipa": "/dʒʌŋk/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Environment & Nature",
+        "Science & Space"
+      ],
+      "meaning_vi": "đồ bỏ đi, thứ vô giá trị, rác",
+      "word_family": [
+        "junk (v.)"
+      ],
+      "found_in": "passage",
+      "context": "…they want to eat that day, so they can go straight to the relevant serving point.There won't be any junk food, everything on offer will be healthy, and there's no change to the current system of paying for lunches by topping up your child's electroni…"
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…m delighted that dozens of pupils make use of the chance to learn to ride in off-road conditions.It means that more and more cycle to and from school every day.As you know, we have a well-equipped performance center, and we're going to start drama cl…"
+    },
+    {
+      "word": "serving",
+      "ipa": "/ˈsɜː.vɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Agriculture & Food",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "khẩu phần ăn",
+      "word_family": [
+        "serving (adj.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "service (n./v.)"
+      ],
+      "found_in": "both",
+      "context": "…to capacity, because a lot of our pupils like the food that's on offer there, but there's only one serving point.So most pupils have to wait a considerable time to be served.This is obviously unsatisfactory, as they may have hardly finished their lu…"
     }
   ],
   "phrasal_verbs": [
@@ -2179,7 +2480,7 @@
     },
     {
       "phrase": "come about",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "History & Archaeology",
         "Business & Economy"
@@ -2245,7 +2546,7 @@
     },
     {
       "phrase": "put on",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -2345,5 +2646,381 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam16/cam16-t2-l2.mp3",
+  "audio_duration": 463.51,
+  "audio_sync": [
+    [
+      0,
+      10,
+      104,
+      0,
+      6.99
+    ],
+    [
+      0,
+      104,
+      160,
+      8.29,
+      11.71
+    ],
+    [
+      0,
+      160,
+      211,
+      47.01,
+      50.85
+    ],
+    [
+      1,
+      8,
+      58,
+      54.4,
+      57.7
+    ],
+    [
+      1,
+      58,
+      149,
+      58.42,
+      63.42
+    ],
+    [
+      1,
+      149,
+      313,
+      64.54,
+      77.28
+    ],
+    [
+      1,
+      313,
+      438,
+      78.02,
+      86.7
+    ],
+    [
+      1,
+      438,
+      512,
+      87.75,
+      92.25
+    ],
+    [
+      1,
+      512,
+      691,
+      93.37,
+      106.33
+    ],
+    [
+      1,
+      691,
+      861,
+      107.66,
+      119.36
+    ],
+    [
+      1,
+      861,
+      928,
+      120.61,
+      124.31
+    ],
+    [
+      1,
+      928,
+      1014,
+      125.18,
+      130.86
+    ],
+    [
+      1,
+      1014,
+      1081,
+      132.07,
+      136.19
+    ],
+    [
+      1,
+      1081,
+      1154,
+      137.28,
+      141.6
+    ],
+    [
+      1,
+      1154,
+      1226,
+      143.66,
+      148.48
+    ],
+    [
+      1,
+      1226,
+      1286,
+      149.62,
+      153.54
+    ],
+    [
+      1,
+      1286,
+      1424,
+      154.08,
+      163.64
+    ],
+    [
+      1,
+      1424,
+      1485,
+      164.1,
+      168.38
+    ],
+    [
+      1,
+      1485,
+      1595,
+      169.3,
+      176.48
+    ],
+    [
+      1,
+      1596,
+      1670,
+      177.35,
+      183.57
+    ],
+    [
+      1,
+      1670,
+      1759,
+      184.54,
+      189.8
+    ],
+    [
+      1,
+      1759,
+      1983,
+      190.34,
+      204.82
+    ],
+    [
+      1,
+      1983,
+      2174,
+      205.98,
+      218.46
+    ],
+    [
+      1,
+      2174,
+      2231,
+      220.37,
+      223.27
+    ],
+    [
+      1,
+      2231,
+      2354,
+      224.1,
+      231.6
+    ],
+    [
+      1,
+      2354,
+      2472,
+      233.04,
+      244.66
+    ],
+    [
+      2,
+      10,
+      97,
+      244.66,
+      250.26
+    ],
+    [
+      2,
+      97,
+      138,
+      275.64,
+      279.02
+    ],
+    [
+      3,
+      8,
+      144,
+      282.56,
+      292.68
+    ],
+    [
+      3,
+      144,
+      187,
+      294.2,
+      297.12
+    ],
+    [
+      3,
+      187,
+      265,
+      297.96,
+      304.22
+    ],
+    [
+      3,
+      265,
+      287,
+      304.22,
+      305.98
+    ],
+    [
+      3,
+      287,
+      408,
+      306.78,
+      314.7
+    ],
+    [
+      3,
+      408,
+      484,
+      316.38,
+      322.04
+    ],
+    [
+      3,
+      484,
+      668,
+      323.35,
+      337.03
+    ],
+    [
+      3,
+      668,
+      772,
+      339.18,
+      346.54
+    ],
+    [
+      3,
+      772,
+      841,
+      347.66,
+      351.74
+    ],
+    [
+      3,
+      841,
+      914,
+      352.78,
+      357.44
+    ],
+    [
+      3,
+      914,
+      950,
+      358.75,
+      361.37
+    ],
+    [
+      3,
+      950,
+      975,
+      362.15,
+      363.83
+    ],
+    [
+      3,
+      975,
+      1033,
+      364.91,
+      368.61
+    ],
+    [
+      3,
+      1033,
+      1077,
+      369.35,
+      372.15
+    ],
+    [
+      3,
+      1077,
+      1105,
+      373.4,
+      375
+    ],
+    [
+      3,
+      1105,
+      1208,
+      375.52,
+      381.86
+    ],
+    [
+      3,
+      1208,
+      1271,
+      382.92,
+      386.64
+    ],
+    [
+      3,
+      1271,
+      1380,
+      387.52,
+      394.22
+    ],
+    [
+      3,
+      1380,
+      1424,
+      395.35,
+      397.95
+    ],
+    [
+      3,
+      1424,
+      1460,
+      397.95,
+      400.89
+    ],
+    [
+      3,
+      1460,
+      1498,
+      401.81,
+      403.89
+    ],
+    [
+      3,
+      1498,
+      1656,
+      405.34,
+      415.67
+    ],
+    [
+      3,
+      1656,
+      1781,
+      415.99,
+      423.61
+    ],
+    [
+      4,
+      10,
+      36,
+      427.17,
+      428.97
+    ],
+    [
+      4,
+      36,
+      95,
+      429.87,
+      433.63
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11-15</strong></div><div><div><p>Choose the correct letter, <strong>A, B or C</strong>.</p></div><div><div><div><div><span><span>11</span></span><span><span>Dartfield</span><span> </span><span>House</span><span> </span><span>school</span><span> </span><span>used</span><span> </span><span>to</span><span> </span><span>be</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>a</span><span> </span><span>tourist</span><span> </span><span>information</span><span> </span><span>centre</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>a</span><span> </span><span>private</span><span> </span><span>home</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>a</span><span> </span><span>local</span><span> </span><span>council</span><span> </span><span>building</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>12</span></span><span><span>What</span><span> </span><span>is</span><span> </span><span>planned</span><span> </span><span>with</span><span> </span><span>regard</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>lower</span><span> </span><span>school</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>All</span><span> </span><span>buildings</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>main</span><span> </span><span>site</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>improved</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>The</span><span> </span><span>lower</span><span> </span><span>school</span><span> </span><span>site</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>used</span><span> </span><span>for</span><span> </span><span>new</span><span> </span><span>homes</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>Additional</span><span> </span><span>school</span><span> </span><span>buildings</span><span> </span><span>will</span><span> </span><span>be</span><span> </span><span>constructed</span><span> </span><span>on</span><span> </span><span>the</span><span> </span><span>lower</span><span> </span><span>school</span><span> </span><span>site</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>13</span></span><span><span>The</span><span> </span><span>catering</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>changed</span><span> </span><span>because</span><span> </span><span>of</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>long</span><span> </span><span>queuing</span><span> </span><span>times</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>changes</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>school</span><span> </span><span>timetable</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>dissatisfaction</span><span> </span><span>with</span><span> </span><span>the</span><span> </span><span>menus</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>14</span></span><span><span>Parents</span><span> </span><span>are</span><span> </span><span>asked</span><span> </span><span>to</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>help</span><span> </span><span>their</span><span> </span><span>children</span><span> </span><span>to</span><span> </span><span>decide</span><span> </span><span>in</span><span> </span><span>advance</span><span> </span><span>which</span><span> </span><span>serving</span><span> </span><span>point</span><span> </span><span>to</span><span> </span><span>use</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>make</span><span> </span><span>sure</span><span> </span><span>their</span><span> </span><span>children</span><span> </span><span>have</span><span> </span><span>enough</span><span> </span><span>money</span><span> </span><span>for</span><span> </span><span>food</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>advise</span><span> </span><span>their</span><span> </span><span>children</span><span> </span><span>on</span><span> </span><span>healthy</span><span> </span><span>food</span><span> </span><span>to</span><span> </span><span>eat</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>15</span></span><span><span>What</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>speaker</span><span> </span><span>say</span><span> </span><span>about</span><span> </span><span>the</span><span> </span><span>existing</span><span> </span><span>canteen</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>Food</span><span> </span><span>will</span><span> </span><span>still</span><span> </span><span>be</span><span> </span><span>served</span><span> </span><span>there</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>Only</span><span> </span><span>staff</span><span> </span><span>will</span><span> </span><span>have</span><span> </span><span>access</span><span> </span><span>to</span><span> </span><span>it</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>Pupils</span><span> </span><span>can</span><span> </span><span>take</span><span> </span><span>their</span><span> </span><span>food</span><span> </span><span>into</span><span> </span><span>it</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 16-18</strong></div><div><div><p>What comment does the speaker make about each of the following serving points in the Food Hall？</p><p>Choose the correct letter, <strong>A-D</strong>, next to Questions 16-18.</p></div><div><div><div><span><span>Comments</span></span></div><ul><li><span>A.</span><span><span>pupils</span><span> </span><span>help</span><span> </span><span>to</span><span> </span><span>plan</span><span> </span><span>menus</span></span></li><li><span>B.</span><span><span>only</span><span> </span><span>vegetarian</span><span> </span><span>food</span></span></li><li><span>C.</span><span><span>different</span><span> </span><span>food</span><span> </span><span>every</span><span> </span><span>week</span></span></li><li><span>D.</span><span><span>daily</span><span> </span><span>change</span><span> </span><span>in</span><span> </span><span>menu</span></span></li></ul></div><div><div><span><span>Food</span><span> </span><span>available</span><span> </span><span>at</span><span> </span><span>serving</span><span> </span><span>points</span><span> </span><span>in</span><span> </span><span>Food</span><span> </span><span>Hall</span></span></div><div><span><span>16</span></span><span><span>World</span><span> </span><span>Adventures</span><span><button type=\"button\"><span><span>16</span></span></button></span></span></div><div><span><span>17</span></span><span><span>Street</span><span> </span><span>Life</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>Speedy</span><span> </span><span>Italian</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div></div></div></div></div><div><div><strong>Questions 19 and 20</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>19-20</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>optional</span><span> </span><span>after-school</span><span> </span><span>lessons</span><span> </span><span>are</span><span> </span><span>new</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>swimming</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>piano</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>acting</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>cycling</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>theatre</span><span> </span><span>sound</span><span> </span><span>and</span><span> </span><span>lighting</span></span></span></span></div></div></div></div></div></div></div></div>"
 }

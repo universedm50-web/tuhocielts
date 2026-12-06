@@ -250,7 +250,7 @@
       "word": "registration",
       "ipa": "/ˌredʒ.ɪˈstreɪ.ʃən/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Law, Crime & Governance"
@@ -379,7 +379,7 @@
       "word": "statement",
       "ipa": "/ˈsteɪt.mənt/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -421,7 +421,7 @@
       "word": "current",
       "ipa": "/ˈkʌr.ənt/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Society & Demographics"
@@ -507,7 +507,7 @@
       "word": "reference",
       "ipa": "/ˈref.ər.əns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning"
       ],
@@ -952,7 +952,7 @@
       "word": "advance",
       "ipa": "/ədˈvɑːns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -1053,7 +1053,7 @@
       "word": "database",
       "ipa": "/ˈdeɪ.tə.beɪs/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Education & Learning"
@@ -1067,7 +1067,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1086,7 +1086,7 @@
       "word": "access",
       "ipa": "/ˈæk.ses/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Technology & Innovation",
         "Media & Communication"
@@ -1289,7 +1289,7 @@
       "word": "run",
       "ipa": "/rʌn/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1384,7 +1384,7 @@
       "word": "tutor",
       "ipa": "/ˈtjuː.tər/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1457,6 +1457,161 @@
       ],
       "found_in": "passage",
       "context": "Certainly. GRANTINGHAM."
+    },
+    {
+      "word": "factory",
+      "ipa": "/ˈfæktri/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Urbanization & Architecture",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "nhà máy, xí nghiệp",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "I was at Westerly College until last year, but now I've got a job at Jefferson's steel factory.Uh."
+    },
+    {
+      "word": "license",
+      "ipa": "/ˈlaɪsns/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Business & Economy"
+      ],
+      "meaning_vi": "giấy phép, bằng lái",
+      "word_family": [
+        "licence (n.)",
+        "license (v.)",
+        "licensed (adj.)",
+        "unlicensed (adj.)",
+        "licensing (n.)",
+        "licensee (n.)",
+        "licensor (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Well, you'll need to come into the library, and fill out some forms.You'll also need to bring 2 passport photos with you.We also need 2 documents for ID, so a driving license would be fine."
+    },
+    {
+      "word": "magazine",
+      "ipa": "/ˌmæɡəˈziːn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "tạp chí",
+      "word_family": [],
+      "found_in": "both",
+      "context": "We do indeed.We've got all the big nationals, The Guardian and The Observer, The Independent,and The Times and Sunday Times.We've also got all the local papers, and a wide selection of magazines."
+    },
+    {
+      "word": "passport",
+      "ipa": "/ˈpɑːs.pɔːt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "hộ chiếu",
+      "word_family": [],
+      "found_in": "passage",
+      "context": "Well, you'll need to come into the library, and fill out some forms.You'll also need to bring 2 passport photos with you.We also need 2 documents for ID, so a driving license would be fine."
+    },
+    {
+      "word": "pence",
+      "ipa": "/pens/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "xu (đơn vị tiền tệ Anh, số nhiều của penny)",
+      "word_family": [
+        "penny (n.)",
+        "penniless (adj.)",
+        "pennilessness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Of course. 5p (5 pence) a sheet for both A4 and A3 black-and-white copies, and 40p (40 pence) a sheet for color.You can get a card from the counter here, it doesn't take coins."
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "Business & Economy",
+        "Education & Learning",
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Technology & Innovation",
+        "Environment & Nature",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "giải quyết, đề cập đến (một vấn đề)",
+      "word_family": [
+        "address (n.)",
+        "addressable (adj.)",
+        "addressee (n.)",
+        "unaddressed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "No, it needs to have your address on it."
+    },
+    {
+      "word": "booked",
+      "ipa": "/bʊkt/",
+      "pos": "adj",
+      "cefr": "B2",
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "đã kín lịch, đã có hẹn",
+      "word_family": [
+        "book (n.)",
+        "book (v.)",
+        "bookable (adj.)",
+        "unbooked (adj.)",
+        "booking (n.)",
+        "booklet (n.)",
+        "bookish (adj.)",
+        "rebook (v.)",
+        "overbook (v.)",
+        "overbooked (adj.)",
+        "overbooking (n.)"
+      ],
+      "found_in": "both",
+      "context": "If no-one else has booked the computer out, then you may be able to have another hour if you want.We have a wide range of databases, so the computers are in great demand."
+    },
+    {
+      "word": "logging",
+      "ipa": "/ˈlɒɡ.ɪŋ/",
+      "pos": "n",
+      "cefr": "C1",
+      "topics": [
+        "Environment & Nature",
+        "Business & Economy"
+      ],
+      "meaning_vi": "hoạt động khai thác gỗ, đốn gỗ",
+      "word_family": [
+        "log (n.)",
+        "log (v.)",
+        "logger (n.)",
+        "unlogged (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "…when you join.You can always renew items if they're not required by anyone else, by telephoning or logging onto our website."
     }
   ],
   "phrasal_verbs": [
@@ -1644,5 +1799,675 @@
         "Education & Learning"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam5/cam5-t2-l1.mp3",
+  "audio_duration": 433.49,
+  "audio_sync": [
+    [
+      0,
+      10,
+      89,
+      0.43,
+      6.78
+    ],
+    [
+      0,
+      89,
+      143,
+      8.4,
+      12.26
+    ],
+    [
+      0,
+      143,
+      209,
+      32.59,
+      35.83
+    ],
+    [
+      0,
+      209,
+      287,
+      36.56,
+      41.98
+    ],
+    [
+      1,
+      10,
+      46,
+      45.7,
+      47.18
+    ],
+    [
+      1,
+      46,
+      65,
+      47.72,
+      48.52
+    ],
+    [
+      2,
+      4,
+      59,
+      49.08,
+      51.6
+    ],
+    [
+      3,
+      10,
+      45,
+      51.6,
+      53.7
+    ],
+    [
+      4,
+      4,
+      79,
+      54.26,
+      58.26
+    ],
+    [
+      5,
+      10,
+      30,
+      58.56,
+      59.44
+    ],
+    [
+      5,
+      30,
+      52,
+      59.78,
+      60.8
+    ],
+    [
+      5,
+      52,
+      83,
+      61.4,
+      62.92
+    ],
+    [
+      6,
+      4,
+      14,
+      63.48,
+      64.22
+    ],
+    [
+      7,
+      10,
+      83,
+      67.82,
+      74.76
+    ],
+    [
+      7,
+      83,
+      102,
+      76.59,
+      77.47
+    ],
+    [
+      7,
+      102,
+      203,
+      78.46,
+      84.08
+    ],
+    [
+      7,
+      203,
+      249,
+      85.49,
+      89.47
+    ],
+    [
+      8,
+      10,
+      46,
+      92.92,
+      94.66
+    ],
+    [
+      8,
+      46,
+      65,
+      95.04,
+      95.82
+    ],
+    [
+      9,
+      4,
+      59,
+      96.52,
+      98.88
+    ],
+    [
+      10,
+      10,
+      45,
+      99.62,
+      101
+    ],
+    [
+      11,
+      4,
+      79,
+      101.4,
+      105.52
+    ],
+    [
+      12,
+      10,
+      30,
+      105.8,
+      106.74
+    ],
+    [
+      12,
+      30,
+      46,
+      107.08,
+      108.1
+    ],
+    [
+      12,
+      46,
+      77,
+      108.7,
+      110.3
+    ],
+    [
+      13,
+      4,
+      14,
+      110.8,
+      111.54
+    ],
+    [
+      14,
+      10,
+      33,
+      112.08,
+      113.26
+    ],
+    [
+      15,
+      4,
+      48,
+      113.98,
+      116.1
+    ],
+    [
+      16,
+      10,
+      78,
+      116.1,
+      120.24
+    ],
+    [
+      16,
+      78,
+      131,
+      121.02,
+      123.8
+    ],
+    [
+      16,
+      131,
+      199,
+      124.3,
+      129.06
+    ],
+    [
+      17,
+      4,
+      35,
+      129.72,
+      132.8
+    ],
+    [
+      17,
+      36,
+      48,
+      132.8,
+      133.18
+    ],
+    [
+      18,
+      10,
+      50,
+      133.76,
+      136.3
+    ],
+    [
+      19,
+      4,
+      35,
+      136.72,
+      138.3
+    ],
+    [
+      19,
+      35,
+      49,
+      138.5,
+      138.96
+    ],
+    [
+      20,
+      10,
+      26,
+      139.38,
+      140.02
+    ],
+    [
+      21,
+      4,
+      9,
+      140.52,
+      140.68
+    ],
+    [
+      21,
+      9,
+      39,
+      141.66,
+      143.4
+    ],
+    [
+      22,
+      10,
+      144,
+      143.4,
+      153.42
+    ],
+    [
+      23,
+      4,
+      102,
+      154.28,
+      161.48
+    ],
+    [
+      23,
+      103,
+      138,
+      161.48,
+      163.58
+    ],
+    [
+      23,
+      138,
+      163,
+      164.66,
+      166.26
+    ],
+    [
+      24,
+      10,
+      115,
+      166.8,
+      171.82
+    ],
+    [
+      24,
+      115,
+      167,
+      172.46,
+      174.98
+    ],
+    [
+      25,
+      4,
+      13,
+      175.52,
+      177.44
+    ],
+    [
+      25,
+      14,
+      42,
+      177.44,
+      178.96
+    ],
+    [
+      26,
+      10,
+      113,
+      179.78,
+      186.58
+    ],
+    [
+      26,
+      113,
+      166,
+      186.98,
+      189.92
+    ],
+    [
+      27,
+      4,
+      9,
+      190.66,
+      190.92
+    ],
+    [
+      27,
+      9,
+      42,
+      191.82,
+      193.4
+    ],
+    [
+      28,
+      10,
+      98,
+      194.48,
+      200
+    ],
+    [
+      29,
+      4,
+      43,
+      200.54,
+      202.4
+    ],
+    [
+      30,
+      10,
+      61,
+      203.24,
+      205.6
+    ],
+    [
+      30,
+      61,
+      148,
+      206.34,
+      212.52
+    ],
+    [
+      30,
+      148,
+      208,
+      213.14,
+      215.7
+    ],
+    [
+      30,
+      208,
+      318,
+      216.46,
+      223.26
+    ],
+    [
+      31,
+      10,
+      106,
+      227.28,
+      233.36
+    ],
+    [
+      31,
+      106,
+      146,
+      253.73,
+      257.17
+    ],
+    [
+      32,
+      4,
+      29,
+      260.91,
+      261.91
+    ],
+    [
+      32,
+      29,
+      59,
+      262.41,
+      263.79
+    ],
+    [
+      33,
+      10,
+      167,
+      264.45,
+      273.89
+    ],
+    [
+      34,
+      4,
+      42,
+      274.76,
+      276.66
+    ],
+    [
+      35,
+      10,
+      34,
+      277.18,
+      278.44
+    ],
+    [
+      35,
+      34,
+      142,
+      279.08,
+      284.7
+    ],
+    [
+      35,
+      142,
+      261,
+      285.3,
+      292.8
+    ],
+    [
+      35,
+      262,
+      360,
+      293.42,
+      298.16
+    ],
+    [
+      35,
+      360,
+      432,
+      298.84,
+      303.04
+    ],
+    [
+      36,
+      4,
+      87,
+      303.76,
+      309.84
+    ],
+    [
+      36,
+      87,
+      123,
+      311.09,
+      312.45
+    ],
+    [
+      37,
+      10,
+      23,
+      313.21,
+      313.77
+    ],
+    [
+      37,
+      23,
+      134,
+      314.23,
+      320.45
+    ],
+    [
+      37,
+      134,
+      205,
+      321.09,
+      325.09
+    ],
+    [
+      38,
+      4,
+      17,
+      325.99,
+      327.13
+    ],
+    [
+      38,
+      18,
+      60,
+      327.13,
+      329.33
+    ],
+    [
+      39,
+      10,
+      20,
+      329.93,
+      330.57
+    ],
+    [
+      39,
+      21,
+      122,
+      330.57,
+      336.85
+    ],
+    [
+      39,
+      122,
+      186,
+      337.47,
+      340.75
+    ],
+    [
+      40,
+      4,
+      7,
+      341.37,
+      341.71
+    ],
+    [
+      40,
+      7,
+      114,
+      342.83,
+      349.67
+    ],
+    [
+      41,
+      10,
+      73,
+      350.71,
+      354.29
+    ],
+    [
+      41,
+      73,
+      136,
+      354.65,
+      358.21
+    ],
+    [
+      42,
+      4,
+      56,
+      359.63,
+      362.55
+    ],
+    [
+      43,
+      10,
+      20,
+      363.47,
+      363.57000000000005
+    ],
+    [
+      43,
+      20,
+      32,
+      363.47,
+      372.53
+    ],
+    [
+      44,
+      4,
+      40,
+      372.53,
+      374.43
+    ],
+    [
+      45,
+      10,
+      49,
+      375.27,
+      378.07
+    ],
+    [
+      45,
+      49,
+      89,
+      378.07,
+      380.99
+    ],
+    [
+      45,
+      89,
+      133,
+      381.61,
+      384.19
+    ],
+    [
+      46,
+      4,
+      14,
+      384.19,
+      385.93
+    ],
+    [
+      46,
+      14,
+      52,
+      386.63,
+      388.59
+    ],
+    [
+      46,
+      52,
+      62,
+      389.31,
+      389.85
+    ],
+    [
+      46,
+      62,
+      111,
+      390.37,
+      394.48
+    ],
+    [
+      47,
+      10,
+      39,
+      398.22,
+      399.86
+    ],
+    [
+      47,
+      39,
+      88,
+      400.66,
+      403.46
+    ]
+  ],
+  "questions_html": "<div><strong>Questions 1-10</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>LIBRARY</span><span> </span><span>INFORMATION</span></span></div><div><div><span><em> (Example) </em><span><span>Minimum</span><span> </span><span>joining</span><span> </span><span>age</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"18 years\" type=\"text\" value=\"\"></span></span></span></div><div><strong><span><span>For</span><span> </span><span>registration</span><span>, </span><span>must</span><span> </span><span>take</span></span></strong><ul><li><span><span>two</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span><span>and</span></span></li><li><span><span>two</span><span> </span><span>forms</span><span> </span><span>of</span><span> </span><span>I</span><span>.</span><span>D</span><span>. </span><span>e</span><span>.</span><span>g</span><span>. </span><span>driving</span><span> </span><span>licence</span><span>,</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></li></ul></div><div><span><span>Cost</span><span> </span><span>to</span><span> </span><span>join</span><span> </span><span>per</span><span> </span><span>year</span><span> (</span><span>without</span><span> </span><span>current</span><span> </span><span>student</span><span> </span><span>card</span><span>): £</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Number</span><span> </span><span>of</span><span> </span><span>items</span><span> </span><span>allowed</span><span>: (</span><span>members</span><span> </span><span>of</span><span> </span><span>public</span><span>)</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div><div><span><span>Loan</span><span> </span><span>times</span><span>: </span><span>four</span><span> </span><span>weeks</span></span></div><div><span><span>Fines</span><span> </span><span>start</span><span> </span><span>at</span><span> £</span><span><span><span>5</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q5\"></span></span></div><div><span><span>Computers</span><span> </span><span>can</span><span> </span><span>be</span><span> </span><span>booked</span><span> </span><span>up</span><span> </span><span>to</span><span><span><span>6</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q6\"></span><span>hours</span><span> </span><span>in</span><span> </span><span>advance</span></span></div><div><span><span>Library</span><span> </span><span>holds</span><span> </span><span>most</span><span> </span><span>national</span><span> </span><span>papers</span><span>, </span><span>all</span><span><span><span>7</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>, </span><span>and</span><span> </span><span>magazines</span></span></div><div><span><span>Need</span><span><span><span>8</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>to</span><span> </span><span>use</span><span> </span><span>photocopier</span></span></div><div><strong><span><span>Creative</span><span> </span><span>Writing</span><span> </span><span>class</span></span></strong><ul><li><span><span>tutor</span><span> </span><span>is</span><span> </span><span>John</span><span><span><span>9</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q9\"></span></span></li><li><span><span>held</span><span> </span><span>on</span><span><span><span>10</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>evenings</span></span></li></ul></div></div></div></div></div>"
 }

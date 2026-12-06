@@ -244,7 +244,7 @@
       "word": "budget",
       "ipa": "/ˈbʌdʒɪt/",
       "pos": "n",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy"
       ],
@@ -677,7 +677,7 @@
       "word": "specialize",
       "ipa": "/ˈspeʃəlaɪz/",
       "pos": "v",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Culture, Art & Language"
@@ -964,7 +964,7 @@
       "word": "workshop",
       "ipa": "/ˈwɜːkʃɒp/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Culture, Art & Language"
@@ -1043,7 +1043,7 @@
       "word": "trainer",
       "ipa": "/ˈtreɪnə(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -1089,7 +1089,7 @@
       "word": "demand",
       "ipa": "/dɪˈmɑːnd/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Education & Learning"
@@ -1129,7 +1129,7 @@
       "word": "production",
       "ipa": "/prəˈdʌkʃn/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -1488,7 +1488,7 @@
       "word": "corridor",
       "ipa": "/ˈkɒrɪdɔː(r)/",
       "pos": "n",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Urbanization & Architecture"
       ],
@@ -1535,7 +1535,7 @@
       "word": "artistic",
       "ipa": "/ɑːˈtɪstɪk/",
       "pos": "adj",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -1695,6 +1695,281 @@
       ],
       "found_in": "question",
       "context": "Label the plan below."
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We have a bookshop, which specializes in books about drama, and that attracts plenty of customers."
+    },
+    {
+      "word": "double",
+      "ipa": "/ˈdʌbl/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Environment & Nature",
+        "Business & Economy",
+        "Urbanization & Architecture",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "tăng gấp đôi",
+      "word_family": [
+        "double (n.)",
+        "double (adj.)",
+        "double (adv.)",
+        "doubly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "For the theater manager's office, you go across the foyer, and through the double doors, turn right, and it's the room at the end of the corridor."
+    },
+    {
+      "word": "member",
+      "ipa": "/ˈmem.bər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Education & Learning",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thành viên",
+      "word_family": [
+        "membership (n.)",
+        "non-member (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You will hear a woman who works in a theater talking to two new staff members on their first day of work."
+    },
+    {
+      "word": "opening",
+      "ipa": "/ˈəʊpənɪŋ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "lễ khai trương, sự mở cửa",
+      "word_family": [
+        "opening (adj.)",
+        "open (adj.)",
+        "open (n.)",
+        "open (v.)",
+        "opener (n.)",
+        "openly (adv.)",
+        "openness (n.)",
+        "reopen (v.)",
+        "reopening (n.)",
+        "unopened (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "So we're looking into the possibility of opening a café in due course."
+    },
+    {
+      "word": "program",
+      "ipa": "/ˈprəʊɡræm/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Urbanization & Architecture",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "chương trình (đào tạo, huấn luyện)",
+      "word_family": [
+        "program (v.)",
+        "programme (n.)",
+        "programme (v.)",
+        "programmer (n.)",
+        "programming (n.)",
+        "programmable (adj.)",
+        "programmatic (adj.)",
+        "programmatically (adv.)",
+        "reprogram (v.)"
+      ],
+      "found_in": "passage",
+      "context": "We recently started a program of workshops that anyone can join."
+    },
+    {
+      "word": "roof",
+      "ipa": "/ruːf/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "mái nhà, mái vòm",
+      "word_family": [
+        "roof (v.)",
+        "roofing (n.)",
+        "roofer (n.)",
+        "rooftop (n.)",
+        "rooftop (adj.)",
+        "roofed (adj.)",
+        "roofless (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The majority are internal, so they have windows in the roof to light them."
+    },
+    {
+      "word": "theater",
+      "ipa": "/ˈθɪə.tər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "rạp hát, rạp chiếu phim",
+      "word_family": [
+        "theatrical (adj.)",
+        "theatrically (adv.)",
+        "theatricality (n.)",
+        "theatrics (n.)",
+        "theatergoer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "You will hear a woman who works in a theater talking to two new staff members on their first day of work."
+    },
+    {
+      "word": "considering",
+      "ipa": "/kənˈsɪd.ər.ɪŋ/",
+      "pos": "prep",
+      "cefr": "B2",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "xét đến, tính đến việc",
+      "word_family": [
+        "considering (conj.)",
+        "consider (v.)",
+        "considerable (adj.)",
+        "considerably (adv.)",
+        "considerate (adj.)",
+        "considerately (adv.)",
+        "inconsiderate (adj.)",
+        "inconsiderately (adv.)",
+        "consideration (n.)",
+        "considered (adj.)",
+        "reconsider (v.)",
+        "reconsideration (n.)"
+      ],
+      "found_in": "passage",
+      "context": "We're also considering hiring out costumes to amateur drama clubs."
+    },
+    {
+      "word": "finding",
+      "ipa": "/ˈfaɪn.dɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Education & Learning",
+        "History & Archaeology",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "phát hiện, kết quả nghiên cứu",
+      "word_family": [
+        "find (v.)",
+        "find (n.)",
+        "finder (n.)"
+      ],
+      "found_in": "passage",
+      "context": "What we're finding is that people want to have lunch or a cup of coffee while they're here."
+    },
+    {
+      "word": "means",
+      "ipa": "/miːnz/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Transport & Infrastructure",
+        "Education & Learning",
+        "Law, Crime & Governance",
+        "Work & Career",
+        "Media & Communication",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "phương tiện, cách thức",
+      "word_family": [
+        "mean (n.)",
+        "mean (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "This means fewer seats in total."
+    },
+    {
+      "word": "party",
+      "ipa": "/ˈpɑː.ti/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Society & Demographics",
+        "Law, Crime & Governance",
+        "Work & Career"
+      ],
+      "meaning_vi": "bên liên quan, đối phương",
+      "word_family": [
+        "party (v.)",
+        "partier (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Then there are two large rooms that will be decorated next month, and they'll be available for hire, for conferences and private functions such as parties."
+    },
+    {
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "khum tay lại thành hình cái cốc",
+      "word_family": [
+        "cup (n.)",
+        "cupful (n.)",
+        "cupped (adj.)",
+        "cupping (n.)"
+      ],
+      "found_in": "passage",
+      "context": "What we're finding is that people want to have lunch or a cup of coffee while they're here."
     }
   ],
   "phrasal_verbs": [
@@ -1710,7 +1985,7 @@
     },
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Work & Career",
         "Urbanization & Architecture"
@@ -1785,7 +2060,7 @@
     },
     {
       "phrase": "put on",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Culture, Art & Language"
       ],
@@ -1895,5 +2170,437 @@
         "Culture, Art & Language"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam11/cam11-t2-l2.mp3",
+  "audio_duration": 424.7,
+  "audio_sync": [
+    [
+      0,
+      11,
+      21,
+      0.14,
+      1.52
+    ],
+    [
+      0,
+      22,
+      127,
+      3.62,
+      11.12
+    ],
+    [
+      0,
+      128,
+      184,
+      13.08,
+      18.38
+    ],
+    [
+      0,
+      185,
+      236,
+      49.14,
+      54.6
+    ],
+    [
+      1,
+      6,
+      27,
+      58.38,
+      60.08
+    ],
+    [
+      1,
+      28,
+      140,
+      60.68,
+      67.24
+    ],
+    [
+      1,
+      141,
+      233,
+      68.47,
+      73.53
+    ],
+    [
+      1,
+      234,
+      295,
+      75.09,
+      79.09
+    ],
+    [
+      1,
+      296,
+      376,
+      79.71,
+      85.01
+    ],
+    [
+      1,
+      377,
+      472,
+      86.06,
+      91.98
+    ],
+    [
+      1,
+      473,
+      494,
+      92.66,
+      93.86
+    ],
+    [
+      1,
+      495,
+      526,
+      95.06,
+      96.54
+    ],
+    [
+      1,
+      527,
+      575,
+      97,
+      99.6
+    ],
+    [
+      1,
+      576,
+      623,
+      100.66,
+      102.94
+    ],
+    [
+      1,
+      624,
+      703,
+      104.43,
+      109.25
+    ],
+    [
+      1,
+      704,
+      743,
+      109.63,
+      111.73
+    ],
+    [
+      1,
+      744,
+      800,
+      112.58,
+      116.16
+    ],
+    [
+      1,
+      801,
+      833,
+      117.15,
+      119.29
+    ],
+    [
+      1,
+      834,
+      942,
+      119.93,
+      126.57
+    ],
+    [
+      1,
+      943,
+      1030,
+      127.79,
+      133.03
+    ],
+    [
+      1,
+      1031,
+      1091,
+      135.01,
+      138.47
+    ],
+    [
+      1,
+      1092,
+      1176,
+      139.41,
+      145.31
+    ],
+    [
+      1,
+      1177,
+      1210,
+      145.31,
+      147.31
+    ],
+    [
+      1,
+      1211,
+      1242,
+      148.29,
+      149.97
+    ],
+    [
+      1,
+      1243,
+      1334,
+      151.49,
+      156.63
+    ],
+    [
+      1,
+      1335,
+      1405,
+      157.11,
+      161.55
+    ],
+    [
+      1,
+      1406,
+      1504,
+      162.75,
+      169.07
+    ],
+    [
+      1,
+      1505,
+      1660,
+      170.5,
+      180.04
+    ],
+    [
+      1,
+      1661,
+      1727,
+      181.43,
+      184.93
+    ],
+    [
+      1,
+      1728,
+      1771,
+      187.46,
+      189.66
+    ],
+    [
+      1,
+      1772,
+      1836,
+      191.19,
+      195.05
+    ],
+    [
+      1,
+      1837,
+      1884,
+      196.23,
+      199.41
+    ],
+    [
+      1,
+      1885,
+      1957,
+      199.77,
+      203.41
+    ],
+    [
+      1,
+      1958,
+      2007,
+      204.88,
+      207.34
+    ],
+    [
+      1,
+      2008,
+      2156,
+      208.88,
+      217.58
+    ],
+    [
+      1,
+      2157,
+      2202,
+      218.79,
+      221.37
+    ],
+    [
+      1,
+      2203,
+      2317,
+      222.58,
+      228.56
+    ],
+    [
+      1,
+      2318,
+      2371,
+      230.08,
+      233.62
+    ],
+    [
+      1,
+      2372,
+      2470,
+      234.16,
+      239.68
+    ],
+    [
+      1,
+      2471,
+      2525,
+      240.44,
+      243.74
+    ],
+    [
+      2,
+      11,
+      98,
+      247.41,
+      254.29
+    ],
+    [
+      2,
+      99,
+      140,
+      274.75,
+      279.29
+    ],
+    [
+      3,
+      6,
+      51,
+      282.98,
+      285.58
+    ],
+    [
+      3,
+      52,
+      135,
+      286.7,
+      292.16
+    ],
+    [
+      3,
+      136,
+      216,
+      293.09,
+      297.65
+    ],
+    [
+      3,
+      217,
+      291,
+      298.41,
+      303.49
+    ],
+    [
+      3,
+      292,
+      418,
+      305.05,
+      312.71
+    ],
+    [
+      3,
+      419,
+      466,
+      313.77,
+      316.59
+    ],
+    [
+      3,
+      467,
+      559,
+      317.31,
+      322.39
+    ],
+    [
+      3,
+      560,
+      706,
+      323.86,
+      333.9
+    ],
+    [
+      3,
+      707,
+      733,
+      334.32,
+      335.68
+    ],
+    [
+      3,
+      734,
+      842,
+      337.75,
+      344.43
+    ],
+    [
+      3,
+      843,
+      880,
+      345.8,
+      347.56
+    ],
+    [
+      3,
+      881,
+      951,
+      348.26,
+      353.87
+    ],
+    [
+      3,
+      952,
+      993,
+      355.02,
+      357.22
+    ],
+    [
+      3,
+      994,
+      1073,
+      358.56,
+      363.68
+    ],
+    [
+      3,
+      1074,
+      1205,
+      365.22,
+      374.56
+    ],
+    [
+      3,
+      1206,
+      1290,
+      376.07,
+      381.65
+    ],
+    [
+      3,
+      1291,
+      1325,
+      382.64,
+      384.64
+    ],
+    [
+      4,
+      11,
+      40,
+      384.64,
+      390.62
+    ],
+    [
+      4,
+      41,
+      90,
+      391.67,
+      394.73
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 11 and 12</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>11-12</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>changes</span><span> </span><span>have</span><span> </span><span>been</span><span> </span><span>made</span><span> </span><span>so</span><span> </span><span>far</span><span> </span><span>during</span><span> </span><span>the</span><span> </span><span>refurbishment</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>theatre</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>Some</span><span> </span><span>rooms</span><span> </span><span>now</span><span> </span><span>have</span><span> </span><span>a</span><span> </span><span>different</span><span> </span><span>use</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>A</span><span> </span><span>different</span><span> </span><span>type</span><span> </span><span>of</span><span> </span><span>seating</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>installed</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>An</span><span> </span><span>elevator</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>installed</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>The</span><span> </span><span>outside</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>building</span><span> </span><span>has</span><span> </span><span>been</span><span> </span><span>repaired</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>Extra</span><span> </span><span>seats</span><span> </span><span>have</span><span> </span><span>been</span><span> </span><span>added</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 13 and 14</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>13-14</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>facilities</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>theatre</span><span> </span><span>currently</span><span> </span><span>offer</span><span> </span><span>to</span><span> </span><span>the</span><span> </span><span>public</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>rooms</span><span> </span><span>for</span><span> </span><span>hire</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>backstage</span><span> </span><span>tours</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>hire</span><span> </span><span>of</span><span> </span><span>costumes</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>a</span><span> </span><span>bookshop</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>a</span><span> </span><span>café</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 15 and 16</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>15-16</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>workshops</span><span> </span><span>does</span><span> </span><span>the</span><span> </span><span>theatre</span><span> </span><span>currently</span><span> </span><span>offer</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>sound</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>acting</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>making</span><span> </span><span>puppets</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>make-up</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>lighting</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 17-20</strong></div><div><div><p>Label the plan below.</p><p>Choose the correct letter, <strong>A-G</strong>, next to Questions 17-20.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam11-t2-l2-qimg-1.jpg\"></div><div><div><span><span>17</span></span><span><span>box</span><span> </span><span>office</span><span><button type=\"button\"><span><span>17</span></span></button></span></span></div><div><span><span>18</span></span><span><span>theatre</span><span> </span><span>manager</span><span>'</span><span>s</span><span> </span><span>office</span><span><button type=\"button\"><span><span>18</span></span></button></span></span></div><div><span><span>19</span></span><span><span>lighting</span><span> </span><span>box</span><span><button type=\"button\"><span><span>19</span></span></button></span></span></div><div><span><span>20</span></span><span><span>artistic</span><span> </span><span>director</span><span>'</span><span>s</span><span> </span><span>office</span><span><button type=\"button\"><span><span>20</span></span></button></span></span></div></div></div></div></div>"
 }

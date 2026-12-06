@@ -423,7 +423,7 @@
       "word": "lecturer",
       "ipa": "/ˈlektʃərə(r)/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Education & Learning",
         "Work & Career"
@@ -646,7 +646,7 @@
       "word": "pharmaceutical",
       "ipa": "/ˌfɑːməˈsuːtɪkl/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine",
         "Business & Economy"
@@ -925,7 +925,7 @@
       "word": "consultation",
       "ipa": "/ˌkɒnslˈteɪʃn/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine"
       ],
@@ -1162,7 +1162,7 @@
       "word": "professional",
       "ipa": "/prəˈfeʃənl/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Work & Career"
       ],
@@ -1357,7 +1357,7 @@
       "word": "incentive",
       "ipa": "/ɪnˈsentɪv/",
       "pos": "n.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Business & Economy",
         "Work & Career"
@@ -1438,7 +1438,7 @@
       "word": "clientele",
       "ipa": "/ˌkliːənˈtel/",
       "pos": "n.",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Business & Economy"
       ],
@@ -1567,7 +1567,7 @@
       "word": "holistic",
       "ipa": "/həʊˈlɪstɪk/",
       "pos": "adj.",
-      "cefr": "C2",
+      "cefr": "C1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1583,7 +1583,7 @@
       "word": "approach",
       "ipa": "/əˈprəʊtʃ/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Science & Space"
@@ -1602,7 +1602,7 @@
       "word": "concerned",
       "ipa": "/kənˈsɜːnd/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine",
         "Society & Demographics"
@@ -1622,7 +1622,7 @@
       "word": "detailed",
       "ipa": "/ˈdiːteɪld/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1947,7 +1947,7 @@
       "word": "complaint",
       "ipa": "/kəmˈpleɪnt/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -1967,7 +1967,7 @@
       "word": "digestive",
       "ipa": "/daɪˈdʒestɪv/",
       "pos": "adj.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Health & Medicine"
       ],
@@ -1988,7 +1988,7 @@
       "word": "emotional",
       "ipa": "/ɪˈməʊʃənl/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Health & Medicine"
       ],
@@ -2408,6 +2408,1095 @@
       ],
       "found_in": "question",
       "context": "Complete the vertical axis on the table below."
+    },
+    {
+      "word": "accept",
+      "ipa": "/əkˈsept/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career",
+        "Business & Economy",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Technology & Innovation",
+        "Science & Space",
+        "Media & Communication"
+      ],
+      "meaning_vi": "chấp nhận",
+      "word_family": [
+        "acceptance (n.)",
+        "acceptable (adj.)",
+        "unacceptable (adj.)",
+        "acceptably (adv.)",
+        "unacceptably (adv.)",
+        "acceptability (n.)",
+        "accepted (adj.)",
+        "accepting (adj.)"
+      ],
+      "found_in": "both",
+      "context": "\"A better educated and less accepting public has become disillusioned with the experts in general, and increasingly skeptical about science and empirically based knowledge,\" they said."
+    },
+    {
+      "word": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Education & Learning",
+        "Society & Demographics",
+        "Business & Economy",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Science & Space",
+        "Work & Career",
+        "Transport & Infrastructure",
+        "Urbanization & Architecture",
+        "Agriculture & Food"
+      ],
+      "meaning_vi": "cho phép",
+      "word_family": [
+        "allowance (n.)",
+        "allowable (adj.)",
+        "allowably (adv.)",
+        "allowed (adj.)",
+        "unallowed (adj.)",
+        "disallow (v.)"
+      ],
+      "found_in": "passage",
+      "context": "\"We've had a tradition of doctors being fairly powerful and I guess they are pretty loath to allow any pretenders to their position to come into it.\" In many other industrialized countries, orthodox and alternative medicine have worked 'hand in glove' for years."
+    },
+    {
+      "word": "appear",
+      "ipa": "/əˈpɪər/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dường như, có vẻ",
+      "word_family": [
+        "appearance (n.)",
+        "disappear (v.)",
+        "disappearance (n.)",
+        "reappear (v.)",
+        "reappearance (n.)",
+        "apparent (adj.)",
+        "apparently (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Alternative medicine appears to be an adjunct sought in times of disenchantment when conventional medicine seems not to offer the answer."
+    },
+    {
+      "word": "attention",
+      "ipa": "/əˈtenʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Education & Learning",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Society & Demographics",
+        "Science & Space"
+      ],
+      "meaning_vi": "sự chú ý",
+      "word_family": [
+        "attend (v.)",
+        "attendance (n.)",
+        "attendant (n.)",
+        "attendee (n.)",
+        "attentive (adj.)",
+        "attentively (adv.)",
+        "attentiveness (n.)",
+        "inattention (n.)",
+        "inattentive (adj.)",
+        "inattentively (adv.)",
+        "inattentiveness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They commented that they liked the holistic approach of their alternative therapists and the friendly, concerned and detailed attention they had received."
+    },
+    {
+      "word": "climb",
+      "ipa": "/klaɪm/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tăng lên, leo thang",
+      "word_family": [
+        "climb (n.)",
+        "climber (n.)",
+        "climbing (n.)",
+        "climbable (adj.)",
+        "unclimbable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Disenchantment with orthodox medicine has seen the popularity of alternative therapies in Australia climb steadily during the past 20 years."
+    },
+    {
+      "word": "complain",
+      "ipa": "/kəmˈpleɪn/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Society & Demographics",
+        "Business & Economy",
+        "Education & Learning",
+        "Media & Communication"
+      ],
+      "meaning_vi": "phàn nàn, than phiền",
+      "word_family": [
+        "complaint (n.)",
+        "complainant (n.)",
+        "complaining (adj.)",
+        "complainingly (adv.)",
+        "uncomplaining (adj.)",
+        "uncomplainingly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Headache sufferers and those complaining of general ill health represent 6% and 5% of patients respectively and a further 4% see therapists for general health maintenance."
+    },
+    {
+      "word": "contact",
+      "ipa": "/ˈkɒntækt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Business & Economy",
+        "Society & Demographics",
+        "History & Archaeology",
+        "Science & Space",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "liên lạc, liên hệ",
+      "word_family": [
+        "contact (v.)",
+        "contactable (adj.)",
+        "contactless (adj.)",
+        "non-contact (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "In a 1983 national health survey, 1.9% of people said they had contacted a chiropractor, naturopath, osteopath, acupuncturist or herbalist in the two weeks prior to the survey."
+    },
+    {
+      "word": "educated",
+      "ipa": "/ˈedʒukeɪtɪd/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "có học thức, được giáo dục",
+      "word_family": [
+        "educate (v.)",
+        "uneducated (adj.)",
+        "education (n.)",
+        "educational (adj.)",
+        "educationally (adv.)",
+        "educationalist (n.)",
+        "educationist (n.)",
+        "educative (adj.)",
+        "educator (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"A better educated and less accepting public has become disillusioned with the experts in general, and increasingly skeptical about science and empirically based knowledge,\" they said."
+    },
+    {
+      "word": "energy",
+      "ipa": "/ˈenədʒi/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Health & Medicine",
+        "Agriculture & Food",
+        "Environment & Nature",
+        "Science & Space",
+        "Work & Career",
+        "Culture, Art & Language",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "năng lượng, nhiệt huyết",
+      "word_family": [
+        "energetic (adj.)",
+        "energetically (adv.)",
+        "energize (v.)",
+        "energise (v.)",
+        "energizing (adj.)",
+        "energising (adj.)",
+        "energized (adj.)",
+        "energizer (n.)",
+        "energiser (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The theory they learnt is based on the traditional Chinese explanation of this ancient healing art that it can regulate the flow of 'Qi' or energy through pathways in the body."
+    },
+    {
+      "word": "equal",
+      "ipa": "/ˈiːkwəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Society & Demographics",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "ngang bằng, bình đẳng",
+      "word_family": [
+        "equal (v.)",
+        "equal (n.)",
+        "equality (n.)",
+        "inequality (n.)",
+        "equally (adv.)",
+        "unequal (adj.)",
+        "unequally (adv.)",
+        "equate (v.)",
+        "equation (n.)",
+        "equalize (v.)",
+        "equalizer (n.)",
+        "equalization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Those suffering from respiratory complaints represent 7% of their patients, and candida sufferers represent an equal percentage."
+    },
+    {
+      "word": "experienced",
+      "ipa": "/ɪkˈspɪəriənst/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "giàu kinh nghiệm, có kinh nghiệm",
+      "word_family": [
+        "experience (n./v.)",
+        "inexperienced (adj.)",
+        "experiential (adj.)",
+        "experientially (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Those surveyed had experienced chronic illnesses, for which orthodox medicine had been able to provide little relief."
+    },
+    {
+      "word": "explanation",
+      "ipa": "/ˌekspləˈneɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Society & Demographics",
+        "Media & Communication",
+        "Science & Space"
+      ],
+      "meaning_vi": "lời giải thích, lý giải",
+      "word_family": [
+        "explain (v.)",
+        "explanatory (adj.)",
+        "explainable (adj.)",
+        "unexplainable (adj.)",
+        "explicable (adj.)",
+        "inexplicable (adj.)",
+        "inexplicably (adv.)",
+        "unexplained (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The theory they learnt is based on the traditional Chinese explanation of this ancient healing art that it can regulate the flow of 'Qi' or energy through pathways in the body."
+    },
+    {
+      "word": "full-time",
+      "ipa": "/ˌfʊl ˈtaɪm/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Work & Career",
+        "Education & Learning"
+      ],
+      "meaning_vi": "toàn thời gian",
+      "word_family": [
+        "full-timer (n.)"
+      ],
+      "found_in": "passage",
+      "context": "The first students to study alternative medicine at university level in Australia began their four-year, full-time course at the University of Technology Sydney, in early 1994."
+    },
+    {
+      "word": "further",
+      "ipa": "/ˈfɜː.ðər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Science & Space",
+        "Health & Medicine",
+        "Business & Economy",
+        "Agriculture & Food",
+        "Travel, Leisure & Sports",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm nữa, sâu hơn",
+      "word_family": [
+        "further (adv.)",
+        "further (v.)",
+        "furtherance (n.)",
+        "furthermore (adv.)",
+        "furthest (adj.)",
+        "furthest (adv.)",
+        "far (adj.)",
+        "far (adv.)",
+        "farther (adj.)",
+        "farther (adv.)",
+        "farthest (adj.)",
+        "farthest (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Headache sufferers and those complaining of general ill health represent 6% and 5% of patients respectively and a further 4% see therapists for general health maintenance."
+    },
+    {
+      "word": "general",
+      "ipa": "/ˈdʒenrəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Business & Economy",
+        "Culture, Art & Language",
+        "Work & Career",
+        "Health & Medicine",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "chung, phổ quát",
+      "word_family": [
+        "general (n.)",
+        "generalise (v.)",
+        "generalize (v.)",
+        "generalisation (n.)",
+        "generalization (n.)",
+        "generalised (adj.)",
+        "generalized (adj.)",
+        "generally (adv.)",
+        "generality (n.)",
+        "generalship (n.)",
+        "generalist (n.)",
+        "generalist (adj.)"
+      ],
+      "found_in": "both",
+      "context": "\"A better educated and less accepting public has become disillusioned with the experts in general, and increasingly skeptical about science and empirically based knowledge,\" they said."
+    },
+    {
+      "word": "glove",
+      "ipa": "/ɡlʌv/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Science & Space",
+        "Work & Career"
+      ],
+      "meaning_vi": "găng tay",
+      "word_family": [
+        "glove (v.)",
+        "gloved (adj.)",
+        "ungloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"We've had a tradition of doctors being fairly powerful and I guess they are pretty loath to allow any pretenders to their position to come into it.\" In many other industrialized countries, orthodox and alternative medicine have worked 'hand in glove' for years."
+    },
+    {
+      "word": "illness",
+      "ipa": "/ˈɪlnəs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "bệnh tật, sự ốm đau",
+      "word_family": [
+        "ill (adj.)",
+        "ill (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Those surveyed had experienced chronic illnesses, for which orthodox medicine had been able to provide little relief."
+    },
+    {
+      "word": "increasing",
+      "ipa": "/ɪnˈkriː.sɪŋ/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Work & Career",
+        "Science & Space",
+        "Business & Economy",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "ngày càng tăng",
+      "word_family": [
+        "increase (v.)",
+        "increase (n.)",
+        "increased (adj.)",
+        "increasingly (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Rather than resisting or criticizing this trend, increasing numbers of Australian doctors, particularly younger ones, are forming group practices with alternative therapists or taking courses themselves, particularly in acupuncture and herbalism."
+    },
+    {
+      "word": "knowledge",
+      "ipa": "/ˈnɒlɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space"
+      ],
+      "meaning_vi": "kiến thức, sự hiểu biết",
+      "word_family": [
+        "know (v.)",
+        "knowing (adj.)",
+        "knowingly (adv.)",
+        "unknowing (adj.)",
+        "unknowingly (adv.)",
+        "known (adj.)",
+        "unknown (adj.)",
+        "knowledgeable (adj.)",
+        "knowledgeably (adv.)",
+        "unknowledgeable (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"A better educated and less accepting public has become disillusioned with the experts in general, and increasingly skeptical about science and empirically based knowledge,\" they said."
+    },
+    {
+      "word": "medical",
+      "ipa": "/ˈmed.ɪ.kəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Business & Economy"
+      ],
+      "meaning_vi": "thuộc y học, y tế",
+      "word_family": [
+        "medical (n.)",
+        "medically (adv.)",
+        "medic (n.)",
+        "medicine (n.)",
+        "medicinal (adj.)",
+        "medicinally (adv.)",
+        "medicate (v.)",
+        "medication (n.)",
+        "paramedic (n.)"
+      ],
+      "found_in": "both",
+      "context": "This course reflects how far some alternative therapies have come in their struggle for acceptance by the medical establishment."
+    },
+    {
+      "word": "medicine",
+      "ipa": "/ˈmed.ɪ.sən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine",
+        "Education & Learning"
+      ],
+      "meaning_vi": "ngành y, y học",
+      "word_family": [
+        "medical (adj.)",
+        "medical (n.)",
+        "medically (adv.)",
+        "medicinal (adj.)",
+        "medicinally (adv.)",
+        "medicate (v.)",
+        "medication (n.)",
+        "medicated (adj.)",
+        "medic (n.)"
+      ],
+      "found_in": "both",
+      "context": "The first students to study alternative medicine at university level in Australia began their four-year, full-time course at the University of Technology Sydney, in early 1994."
+    },
+    {
+      "word": "national",
+      "ipa": "/ˈnæʃnəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "quốc gia, toàn quốc",
+      "word_family": [
+        "national (n.)",
+        "nation (n.)",
+        "nationally (adv.)",
+        "nationality (n.)",
+        "nationalism (n.)",
+        "nationalist (n.)",
+        "nationalist (adj.)",
+        "nationalistic (adj.)",
+        "nationalize (v.)",
+        "nationalization (n.)",
+        "nationwide (adj.)",
+        "nationwide (adv.)",
+        "international (adj.)",
+        "internationally (adv.)",
+        "multinational (adj.)",
+        "multinational (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In Germany, plant remedies account for 10% of the national turnover of pharmaceuticals."
+    },
+    {
+      "word": "natural",
+      "ipa": "/ˈnætʃ.ər.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "History & Archaeology",
+        "Agriculture & Food",
+        "Technology & Innovation"
+      ],
+      "meaning_vi": "thuộc về tự nhiên",
+      "word_family": [
+        "natural (n.)",
+        "naturally (adv.)",
+        "naturalness (n.)",
+        "nature (n.)",
+        "unnatural (adj.)",
+        "unnaturally (adv.)",
+        "unnaturalness (n.)",
+        "naturalism (n.)",
+        "naturalist (n.)",
+        "naturalistic (adj.)",
+        "naturalize (v.)",
+        "naturalization (n.)",
+        "supernatural (adj.)",
+        "supernaturally (adv.)"
+      ],
+      "found_in": "both",
+      "context": "Australia has been unusual in the Western world in having a very conservative attitude to natural or alternative therapies, according to Dr Paul Laver, a lecturer in Public Health at the University of Sydney."
+    },
+    {
+      "word": "patient",
+      "ipa": "/ˈpeɪʃnt/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "bệnh nhân",
+      "word_family": [
+        "patient (adj.)",
+        "patience (n.)",
+        "patiently (adv.)",
+        "impatience (n.)",
+        "impatient (adj.)",
+        "impatiently (adv.)",
+        "inpatient (n.)",
+        "outpatient (n.)"
+      ],
+      "found_in": "both",
+      "context": "Dr Patrick Store, President of the Royal College of General Practitioners, concurs that orthodox doctors could learn a lot about bedside manner and advising patients on preventative health from alternative therapists."
+    },
+    {
+      "word": "percentage",
+      "ipa": "/pəˈsen.tɪdʒ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Society & Demographics",
+        "Education & Learning",
+        "Agriculture & Food",
+        "Health & Medicine",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "tỷ lệ phần trăm",
+      "word_family": [
+        "percent (n.)",
+        "percent (adj.)",
+        "percent (adv.)",
+        "percentile (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Those suffering from respiratory complaints represent 7% of their patients, and candida sufferers represent an equal percentage."
+    },
+    {
+      "word": "personal",
+      "ipa": "/ˈpɜːsənl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Business & Economy",
+        "Media & Communication",
+        "Education & Learning"
+      ],
+      "meaning_vi": "cá nhân, riêng tư",
+      "word_family": [
+        "person (n.)",
+        "persona (n.)",
+        "personality (n.)",
+        "personalize (v.)",
+        "personalise (v.)",
+        "personalization (n.)",
+        "personalisation (n.)",
+        "personalized (adj.)",
+        "personalised (adj.)",
+        "personally (adv.)",
+        "personify (v.)",
+        "personification (n.)",
+        "impersonal (adj.)",
+        "impersonally (adv.)",
+        "impersonality (n.)",
+        "impersonate (v.)",
+        "impersonation (n.)",
+        "impersonator (n.)",
+        "interpersonal (adj.)",
+        "personnel (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…s' inadequacies, have led mainstream doctors themselves to begin to admit they could learn from the personal style of alternative therapists."
+    },
+    {
+      "word": "population",
+      "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture"
+      ],
+      "meaning_vi": "dân số, quần thể",
+      "word_family": [
+        "populate (v.)",
+        "populated (adj.)",
+        "unpopulated (adj.)",
+        "populous (adj.)",
+        "populace (n.)",
+        "overpopulate (v.)",
+        "overpopulated (adj.)",
+        "overpopulation (n.)",
+        "underpopulated (adj.)",
+        "depopulate (v.)",
+        "depopulation (n.)",
+        "repopulate (v.)",
+        "repopulation (n.)"
+      ],
+      "found_in": "both",
+      "context": "By 1990, this figure had risen to 2.6% of the population."
+    },
+    {
+      "word": "position",
+      "ipa": "/pəˈzɪʃn/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Work & Career",
+        "Health & Medicine",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Science & Space",
+        "Law, Crime & Governance",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "vị trí",
+      "word_family": [
+        "position (v.)",
+        "positional (adj.)",
+        "positioning (n.)",
+        "reposition (v.)",
+        "repositioning (n.)"
+      ],
+      "found_in": "passage",
+      "context": "\"We've had a tradition of doctors being fairly powerful and I guess they are pretty loath to allow any pretenders to their position to come into it.\" In many other industrialized countries, orthodox and alternative medicine have worked 'hand in glove' for years."
+    },
+    {
+      "word": "powerful",
+      "ipa": "/ˈpaʊəfl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Technology & Innovation",
+        "History & Archaeology",
+        "Business & Economy",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Culture, Art & Language",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Science & Space",
+        "Travel, Leisure & Sports",
+        "Education & Learning"
+      ],
+      "meaning_vi": "mạnh mẽ, có năng lực xử lý lớn",
+      "word_family": [
+        "power (n.)",
+        "power (v.)",
+        "powerfully (adv.)",
+        "powerfulness (n.)",
+        "powerless (adj.)",
+        "powerlessly (adv.)",
+        "powerlessness (n.)",
+        "powered (adj.)",
+        "empower (v.)",
+        "empowering (adj.)",
+        "empowered (adj.)",
+        "empowerment (n.)",
+        "overpower (v.)",
+        "overpowering (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"We've had a tradition of doctors being fairly powerful and I guess they are pretty loath to allow any pretenders to their position to come into it.\" In many other industrialized countries, orthodox and alternative medicine have worked 'hand in glove' for years."
+    },
+    {
+      "word": "provide",
+      "ipa": "/prəˈvaɪd/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Work & Career",
+        "Agriculture & Food",
+        "Society & Demographics",
+        "Environment & Nature",
+        "Science & Space",
+        "Urbanization & Architecture",
+        "Technology & Innovation",
+        "Travel, Leisure & Sports",
+        "Media & Communication",
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Health & Medicine"
+      ],
+      "meaning_vi": "cung cấp, bố trí sẵn",
+      "word_family": [
+        "provided (conj.)",
+        "providing (conj.)",
+        "provider (n.)",
+        "provision (n.)",
+        "provision (v.)",
+        "provisional (adj.)",
+        "provisionally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "Those surveyed had experienced chronic illnesses, for which orthodox medicine had been able to provide little relief."
+    },
+    {
+      "word": "public",
+      "ipa": "/ˈpʌb.lɪk/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Work & Career"
+      ],
+      "meaning_vi": "công chúng, người dân",
+      "word_family": [
+        "public (adj.)",
+        "publicise (v.)",
+        "publicize (v.)",
+        "publicist (n.)",
+        "publicity (n.)",
+        "publicly (adv.)",
+        "unpublicized (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "\"A better educated and less accepting public has become disillusioned with the experts in general, and increasingly skeptical about science and empirically based knowledge,\" they said."
+    },
+    {
+      "word": "receive",
+      "ipa": "/rɪˈsiːv/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Media & Communication",
+        "Society & Demographics",
+        "Business & Economy",
+        "Work & Career",
+        "Science & Space",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "nhận được",
+      "word_family": [
+        "receipt (n.)",
+        "received (adj.)",
+        "receiver (n.)",
+        "receivership (n.)",
+        "reception (n.)",
+        "receptionist (n.)",
+        "receptive (adj.)",
+        "receptively (adv.)",
+        "receptiveness (n.)",
+        "receptivity (n.)",
+        "recipient (n.)"
+      ],
+      "found_in": "passage",
+      "context": "They commented that they liked the holistic approach of their alternative therapists and the friendly, concerned and detailed attention they had received."
+    },
+    {
+      "word": "service",
+      "ipa": "/ˈsɜː.vɪs/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Education & Learning",
+        "Business & Economy",
+        "Society & Demographics",
+        "Transport & Infrastructure",
+        "Work & Career",
+        "Health & Medicine",
+        "Travel, Leisure & Sports",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "dịch vụ, phòng hỗ trợ",
+      "word_family": [
+        "service (v.)",
+        "serve (n./v.)",
+        "servant (n.)",
+        "server (n.)",
+        "serviceable (adj.)",
+        "unserviceable (adj.)",
+        "servicing (n.)",
+        "serving (n.)",
+        "serving (adj.)",
+        "disservice (n.)"
+      ],
+      "found_in": "passage",
+      "context": "If they see potential clientele going elsewhere, they might want to be able to offer a similar service.\""
+    },
+    {
+      "word": "similar",
+      "ipa": "/ˈsɪm.ɪ.lər/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Science & Space",
+        "Education & Learning",
+        "Work & Career",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Urbanization & Architecture",
+        "Media & Communication",
+        "Agriculture & Food",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tương tự, gần giống nhau",
+      "word_family": [
+        "similarity (n.)",
+        "similarly (adv.)",
+        "dissimilar (adj.)",
+        "dissimilarity (n.)",
+        "dissimilarly (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "If they see potential clientele going elsewhere, they might want to be able to offer a similar service.\""
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səˈdʒest/",
+      "pos": "v",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Education & Learning",
+        "Work & Career",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Society & Demographics",
+        "History & Archaeology"
+      ],
+      "meaning_vi": "đề nghị, gợi ý",
+      "word_family": [
+        "suggestion (n.)",
+        "suggestive (adj.)",
+        "suggestively (adv.)",
+        "suggestiveness (n.)",
+        "suggestible (adj.)",
+        "suggestibility (n.)",
+        "suggested (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The survey suggested that complementary medicine is probably a better term than alternative medicine."
+    },
+    {
+      "word": "total",
+      "ipa": "/ˈtəʊtl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Science & Space",
+        "Business & Economy",
+        "Environment & Nature"
+      ],
+      "meaning_vi": "tổng cộng, toàn bộ",
+      "word_family": [
+        "total (n.)",
+        "total (v.)",
+        "totality (n.)",
+        "totally (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…ltations with alternative therapists reported in the 1990 survey represented about an eighth of the total number of consultations with medically qualified personnel covered by the survey, according to Dr Laver and colleagues writing in the Australian…"
+    },
+    {
+      "word": "unusual",
+      "ipa": "/ʌnˈjuː.ʒu.əl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Agriculture & Food",
+        "Education & Learning",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Environment & Nature",
+        "Urbanization & Architecture",
+        "Society & Demographics",
+        "Travel, Leisure & Sports",
+        "History & Archaeology",
+        "Transport & Infrastructure"
+      ],
+      "meaning_vi": "khác thường, lạ",
+      "word_family": [
+        "usual (adj.)",
+        "usually (adv.)",
+        "unusually (adv.)",
+        "unusualness (n.)"
+      ],
+      "found_in": "passage",
+      "context": "Australia has been unusual in the Western world in having a very conservative attitude to natural or alternative therapies, according to Dr Paul Laver, a lecturer in Public Health at the University of Sydney."
+    },
+    {
+      "word": "account",
+      "ipa": "/əˈkaʊnt/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology",
+        "Business & Economy",
+        "Media & Communication",
+        "Science & Space",
+        "Culture, Art & Language",
+        "Education & Learning"
+      ],
+      "meaning_vi": "bản tường thuật, lời kể; sổ sách kế toán",
+      "word_family": [
+        "account (v.)",
+        "accountable (adj.)",
+        "unaccountable (adj.)",
+        "unaccountably (adv.)",
+        "accountability (n.)",
+        "accountant (n.)",
+        "accountancy (n.)",
+        "accounting (n.)"
+      ],
+      "found_in": "passage",
+      "context": "In Germany, plant remedies account for 10% of the national turnover of pharmaceuticals."
+    },
+    {
+      "word": "healing",
+      "ipa": "/ˈhiː.lɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine"
+      ],
+      "meaning_vi": "sự chữa lành, quá trình hồi phục",
+      "word_family": [
+        "heal (v.)",
+        "healer (n.)",
+        "healing (adj.)",
+        "unhealed (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "The theory they learnt is based on the traditional Chinese explanation of this ancient healing art that it can regulate the flow of 'Qi' or energy through pathways in the body."
+    },
+    {
+      "word": "suffering",
+      "ipa": "/ˈsʌf.ər.ɪŋ/",
+      "pos": "n",
+      "cefr": "B2",
+      "topics": [
+        "Health & Medicine",
+        "Society & Demographics"
+      ],
+      "meaning_vi": "sự đau khổ, nỗi đau",
+      "word_family": [
+        "suffer (v.)",
+        "sufferer (n.)",
+        "suffering (adj.)",
+        "insufferable (adj.)",
+        "insufferably (adv.)",
+        "sufferance (n.)"
+      ],
+      "found_in": "passage",
+      "context": "According to the Australian Journal of Public Health, 18% of patients visiting alternative therapists do so because they suffer from musculo-skeletal complaints, 12% suffer from digestive problems, which is only 1% more than those suffering from emotional problems."
+    },
+    {
+      "word": "doctor",
+      "ipa": "/ˈdɒktə(r)/",
+      "pos": "v",
+      "cefr": "C1",
+      "topics": [
+        "Business & Economy",
+        "Law, Crime & Governance"
+      ],
+      "meaning_vi": "giả mạo, chỉnh sửa gian lận (số liệu, doanh số)",
+      "word_family": [
+        "doctor (n.)",
+        "doctoral (adj.)",
+        "doctorate (n.)",
+        "doctored (adj.)"
+      ],
+      "found_in": "both",
+      "context": "\"We've had a tradition of doctors being fairly powerful and I guess they are pretty loath to allow any pretenders to their position to come into it.\" In many other industrialized countries, orthodox and alternative medicine have worked 'hand in glove' for years."
     }
   ],
   "phrasal_verbs": [
@@ -2423,7 +3512,7 @@
     },
     {
       "phrase": "carry out",
-      "cefr": "B1",
+      "cefr": "B2",
       "topics": [
         "Science & Space",
         "Society & Demographics"
@@ -2465,7 +3554,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Science & Space"
       ],
@@ -2578,5 +3667,6 @@
         "Health & Medicine"
       ]
     }
-  ]
+  ],
+  "questions_html": "<div><div><strong>Questions 14 and 15</strong></div><div><div><p>Choose the correct letter, <strong>A, B, C or D</strong>.</p></div><div><div><div><div><span><span>14</span></span><span><span>Traditionally</span><span>, </span><span>how</span><span> </span><span>have</span><span> </span><span>Australian</span><span> </span><span>doctors</span><span> </span><span>differed</span><span> </span><span>from</span><span> </span><span>doctors</span><span> </span><span>in</span><span> </span><span>many</span><span> </span><span>Western</span><span> </span><span>countries</span><span>?</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>They</span><span> </span><span>have</span><span> </span><span>worked</span><span> </span><span>closely</span><span> </span><span>with</span><span> </span><span>pharmaceutical</span><span> </span><span>companies</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>They</span><span> </span><span>have</span><span> </span><span>often</span><span> </span><span>worked</span><span> </span><span>alongside</span><span> </span><span>other</span><span> </span><span>therapists</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>They</span><span> </span><span>have</span><span> </span><span>been</span><span> </span><span>reluctant</span><span> </span><span>to</span><span> </span><span>accept</span><span> </span><span>alternative</span><span> </span><span>therapists</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>They</span><span> </span><span>have</span><span> </span><span>regularly</span><span> </span><span>prescribed</span><span> </span><span>alternative</span><span> </span><span>remedies</span><span>.</span></span></span></span></div></div></div></div><div><div><span><span>15</span></span><span><span>In</span><span> </span><span>1990</span><span>, </span><span>Americans</span></span></div><div><div><div><button type=\"button\" value=\"A\"></button><span>A. <span><span><span>were</span><span> </span><span>prescribed</span><span> </span><span>more</span><span> </span><span>herbal</span><span> </span><span>medicines</span><span> </span><span>than</span><span> </span><span>in</span><span> </span><span>previous</span><span> </span><span>years</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"B\"></button><span>B. <span><span><span>consulted</span><span> </span><span>alternative</span><span> </span><span>therapists</span><span> </span><span>more</span><span> </span><span>often</span><span> </span><span>than</span><span> </span><span>doctors</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"C\"></button><span>C. <span><span><span>spent</span><span> </span><span>more</span><span> </span><span>on</span><span> </span><span>natural</span><span> </span><span>therapies</span><span> </span><span>than</span><span> </span><span>orthodox</span><span> </span><span>medicines</span><span>.</span></span></span></span></div><div><button type=\"button\" value=\"D\"></button><span>D. <span><span><span>made</span><span> </span><span>more</span><span> </span><span>complaints</span><span> </span><span>about</span><span> </span><span>doctors</span><span> </span><span>than</span><span> </span><span>in</span><span> </span><span>previous</span><span> </span><span>years</span><span>.</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 16-23</strong></div><div><div><p>Do the following statements agree with the claims of the writer in Reading Passage 2?</p><p>In boxes 16-23 on your answer sheet, choose</p><div><table><tbody><tr><td><em><strong>YES</strong></em></td><td><em>if the statement agrees with the claims of the writer</em></td></tr><tr><td><em><strong>NO</strong></em></td><td><em>if the statement contradicts the claims of the writer</em></td></tr><tr><td><em><strong>NOT GIVEN</strong></em></td><td><em>if it is impossible to say what the writer thinks about this</em></td></tr></tbody></table></div></div><div><div><div><div><span><span>16</span></span><span><span>Australians</span><span> </span><span>have</span><span> </span><span>been</span><span> </span><span>turning</span><span> </span><span>to</span><span> </span><span>alternative</span><span> </span><span>therapies</span><span> </span><span>in</span><span> </span><span>increasing</span><span> </span><span>numbers</span><span> </span><span>over</span><span> </span><span>the</span><span> </span><span>past</span><span> </span><span>20</span><span> </span><span>years</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>17</span></span><span><span>Between</span><span> </span><span>1983</span><span> </span><span>and</span><span> </span><span>1990</span><span> </span><span>the</span><span> </span><span>numbers</span><span> </span><span>of</span><span> </span><span>patients</span><span> </span><span>visiting</span><span> </span><span>alternative</span><span> </span><span>therapists</span><span> </span><span>rose</span><span> </span><span>to</span><span> </span><span>include</span><span> </span><span>a</span><span> </span><span>further</span><span> </span><span>8</span><span>% </span><span>of</span><span> </span><span>the</span><span> </span><span>population</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>18</span></span><span><span>The</span><span> </span><span>1990</span><span> </span><span>survey</span><span> </span><span>related</span><span> </span><span>to</span><span> </span><span>550</span><span>,</span><span>000</span><span> </span><span>consultations</span><span> </span><span>with</span><span> </span><span>alternative</span><span> </span><span>therapists</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>19</span></span><span><span>In</span><span> </span><span>the</span><span> </span><span>past</span><span>, </span><span>Australians</span><span> </span><span>had</span><span> </span><span>a</span><span> </span><span>higher</span><span> </span><span>opinion</span><span> </span><span>of</span><span> </span><span>doctors</span><span> </span><span>than</span><span> </span><span>they</span><span> </span><span>do</span><span> </span><span>today</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>20</span></span><span><span>Some</span><span> </span><span>Australian</span><span> </span><span>doctors</span><span> </span><span>are</span><span> </span><span>retraining</span><span> </span><span>in</span><span> </span><span>alternative</span><span> </span><span>therapies</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>21</span></span><span><span>Alternative</span><span> </span><span>therapists</span><span> </span><span>earn</span><span> </span><span>higher</span><span> </span><span>salaries</span><span> </span><span>than</span><span> </span><span>doctors</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>22</span></span><span><span>The</span><span> </span><span>1993</span><span> </span><span>Sydney</span><span> </span><span>survey</span><span> </span><span>involved</span><span> </span><span>289</span><span> </span><span>patients</span><span> </span><span>who</span><span> </span><span>visited</span><span> </span><span>alternative</span><span> </span><span>therapists</span><span> </span><span>for</span><span> </span><span>acupuncture</span><span> </span><span>treatment</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div><div><div><span><span>23</span></span><span><span>All</span><span> </span><span>the</span><span> </span><span>patients</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>1993</span><span> </span><span>Sydney</span><span> </span><span>survey</span><span> </span><span>had</span><span> </span><span>long-term</span><span> </span><span>medical</span><span> </span><span>complaints</span><span>.</span></span></div><div><div><div><button type=\"button\" value=\"YES\"></button><span> <span><span>YES</span></span></span></div><div><button type=\"button\" value=\"NO\"></button><span> <span><span>NO</span></span></span></div><div><button type=\"button\" value=\"NOT GIVEN\"></button><span> <span><span>NOT GIVEN</span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 24-26</strong></div><div><div><p>Complete the vertical axis on the table below.</p><p>Choose <strong>NO MORE THAN THREE WORDS</strong> from the passage for each answer.</p><p>Write your answers in boxes 24-26 on your answer sheet.</p></div><div><div><img alt=\"diagram\" src=\"./images/questions/cam4-t2-r2-qimg-1.jpg\"></div><div><div><ul><li><span><span>Other</span></span></li><li><span><span>Musculo-skeletal</span></span></li><li><span><span>Digestive</span></span></li><li><span><span><span><span>24</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q24\"></span></span></li><li><span><span>Respiratory</span></span></li><li><span><span>Candida</span></span></li><li><span><span><span><span>25</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q25\"></span></span></li><li><span><span><span><span>26</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q26\"></span></span></li><li><span><span>General</span><span> </span><span>health</span><span> </span><span>maintenance</span></span></li></ul></div></div></div></div></div>"
 }

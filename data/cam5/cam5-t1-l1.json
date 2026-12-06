@@ -335,7 +335,7 @@
       "word": "base",
       "ipa": "/beɪs/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Business & Economy"
@@ -524,7 +524,7 @@
       "word": "run",
       "ipa": "/rʌn/",
       "pos": "v.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -579,7 +579,7 @@
       "word": "peak",
       "ipa": "/piːk/",
       "pos": "adj.",
-      "cefr": "C1",
+      "cefr": "B2",
       "topics": [
         "Travel, Leisure & Sports",
         "Business & Economy"
@@ -617,7 +617,7 @@
       "word": "facility",
       "ipa": "/fəˈsɪl.ə.ti/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Urbanization & Architecture"
@@ -876,7 +876,7 @@
       "word": "package",
       "ipa": "/ˈpæk.ɪdʒ/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Business & Economy"
@@ -1039,7 +1039,7 @@
       "word": "departure",
       "ipa": "/dɪˈpɑː.tʃər/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports",
         "Transport & Infrastructure"
@@ -1162,7 +1162,7 @@
       "word": "reference",
       "ipa": "/ˈref.ər.əns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1267,7 +1267,7 @@
       "word": "maximum",
       "ipa": "/ˈmæk.sɪ.məm/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy"
       ],
@@ -1288,7 +1288,7 @@
       "word": "guided",
       "ipa": "/ˈɡaɪ.dɪd/",
       "pos": "adj.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Travel, Leisure & Sports"
       ],
@@ -1327,7 +1327,7 @@
       "word": "advance",
       "ipa": "/ədˈvɑːns/",
       "pos": "n.",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Business & Economy",
         "Travel, Leisure & Sports"
@@ -1341,6 +1341,223 @@
       ],
       "found_in": "question",
       "context": "Bookings must be made no later than 14 days in advance."
+    },
+    {
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "pos": "adv",
+      "cefr": "B1",
+      "topics": [
+        "Media & Communication",
+        "Work & Career",
+        "Education & Learning",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "thực ra, thực tế là",
+      "word_family": [
+        "actual (adj.)",
+        "actuality (n.)",
+        "actualize (v.)",
+        "actualization (n.)"
+      ],
+      "found_in": "passage",
+      "context": "No, it's actually the Pallisades.PALLISADES.It's right on the main beach there."
+    },
+    {
+      "word": "bush",
+      "ipa": "/bʊʃ/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "vùng hoang dã, bụi rậm (ở Úc)",
+      "word_family": [
+        "bushy (adj.)",
+        "bushiness (n.)"
+      ],
+      "found_in": "both",
+      "context": "…don't want to do the whale watch cruise, your guide will take anyone who is interested either on a bush walk.Through the national park near the hotel, and there's no extra charge for that, or on a fishing trip.That's an extra $12 I think.And there's…"
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mər/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy"
+      ],
+      "meaning_vi": "khách hàng",
+      "word_family": [
+        "custom (adj.)",
+        "custom (n.)",
+        "customary (adj.)",
+        "customarily (adv.)",
+        "customise (v.)",
+        "customize (v.)",
+        "customisation (n.)",
+        "customization (n.)",
+        "customised (adj.)",
+        "customized (adj.)",
+        "accustom (v.)",
+        "accustomed (adj.)",
+        "unaccustomed (adj.)",
+        "customs (n.)"
+      ],
+      "found_in": "both",
+      "context": "Section 1, you will hear a telephone conversation between a travel consultant and a customer.First, you have some time to look at questions 1 to 4.You will see that there is an example which has been done for you.On this occasion only…"
+    },
+    {
+      "word": "extra",
+      "ipa": "/ˈek.strə/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Business & Economy",
+        "Travel, Leisure & Sports",
+        "Education & Learning",
+        "Work & Career"
+      ],
+      "meaning_vi": "thêm, phụ trội",
+      "word_family": [
+        "extra (n.)",
+        "extra (adv.)"
+      ],
+      "found_in": "passage",
+      "context": "…ne who is interested either on a bush walk.Through the national park near the hotel, and there's no extra charge for that, or on a fishing trip.That's an extra $12 I think.And there's also a reptile park in town, that costs more or less the same."
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n",
+      "cefr": "B1",
+      "topics": [
+        "Travel, Leisure & Sports",
+        "Society & Demographics",
+        "Business & Economy"
+      ],
+      "meaning_vi": "sở thích, mối quan tâm",
+      "word_family": [
+        "interest (v.)",
+        "interested (adj.)",
+        "uninterested (adj.)",
+        "disinterested (adj.)",
+        "disinterestedly (adv.)",
+        "disinterestedness (n.)",
+        "interesting (adj.)",
+        "uninteresting (adj.)",
+        "interestingly (adv.)",
+        "uninterestingly (adv.)",
+        "interest-free (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "I'm interested in the holidays you offer along the coast near here."
+    },
+    {
+      "word": "lovely",
+      "ipa": "/ˈlʌv.li/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Society & Demographics",
+        "Culture, Art & Language"
+      ],
+      "meaning_vi": "dễ thương, tốt bụng, đáng mến",
+      "word_family": [
+        "love (n.)",
+        "love (v.)",
+        "loveliness (n.)",
+        "unlovely (adj.)",
+        "lovable (adj.)",
+        "loving (adj.)",
+        "lovingly (adv.)",
+        "lover (n.)",
+        "loveless (adj.)",
+        "unloved (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, that's our whale watch experience, it's very popular.And it's based in a lovely little town with nice beaches."
+    },
+    {
+      "word": "national",
+      "ipa": "/ˈnæʃnəl/",
+      "pos": "adj",
+      "cefr": "B1",
+      "topics": [
+        "Law, Crime & Governance",
+        "Transport & Infrastructure",
+        "Business & Economy",
+        "Media & Communication",
+        "Society & Demographics",
+        "Culture, Art & Language",
+        "Travel, Leisure & Sports"
+      ],
+      "meaning_vi": "quốc gia, toàn quốc",
+      "word_family": [
+        "national (n.)",
+        "nation (n.)",
+        "nationally (adv.)",
+        "nationality (n.)",
+        "nationalism (n.)",
+        "nationalist (n.)",
+        "nationalist (adj.)",
+        "nationalistic (adj.)",
+        "nationalize (v.)",
+        "nationalization (n.)",
+        "nationwide (adj.)",
+        "nationwide (adv.)",
+        "international (adj.)",
+        "internationally (adv.)",
+        "multinational (adj.)",
+        "multinational (n.)"
+      ],
+      "found_in": "passage",
+      "context": "…whale watch cruise, your guide will take anyone who is interested either on a bush walk.Through the national park near the hotel, and there's no extra charge for that, or on a fishing trip.That's an extra $12 I think.And there's also a reptile park i…"
+    },
+    {
+      "word": "credit",
+      "ipa": "/ˈkredɪt/",
+      "pos": "v",
+      "cefr": "B2",
+      "topics": [
+        "History & Archaeology",
+        "Education & Learning",
+        "Science & Space"
+      ],
+      "meaning_vi": "công nhận công lao, ghi nhận cho ai",
+      "word_family": [
+        "credit (n.)",
+        "creditable (adj.)",
+        "creditably (adv.)",
+        "creditor (n.)",
+        "discredit (v.)",
+        "discredit (n.)",
+        "discreditable (adj.)",
+        "credited (adj.)",
+        "uncredited (adj.)",
+        "accredit (v.)",
+        "accreditation (n.)",
+        "accredited (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Can I pay that by credit card?"
+    },
+    {
+      "word": "beach",
+      "ipa": "/biːtʃ/",
+      "pos": "v",
+      "cefr": "C2",
+      "topics": [
+        "Environment & Nature"
+      ],
+      "meaning_vi": "dạt lên bờ, mắc cạn trên bãi biển",
+      "word_family": [
+        "beach (n.)",
+        "beached (adj.)",
+        "beachy (adj.)"
+      ],
+      "found_in": "passage",
+      "context": "Oh, that's our whale watch experience, it's very popular.And it's based in a lovely little town with nice beaches."
     }
   ],
   "phrasal_verbs": [
@@ -1356,7 +1573,7 @@
     },
     {
       "phrase": "relate to",
-      "cefr": "B2",
+      "cefr": "B1",
       "topics": [
         "Media & Communication"
       ],
@@ -1524,5 +1741,710 @@
         "Business & Economy"
       ]
     }
-  ]
+  ],
+  "audio": "audio/cam5/cam5-t1-l1.mp3",
+  "audio_duration": 438.18,
+  "audio_sync": [
+    [
+      0,
+      10,
+      103,
+      0.85,
+      8.18
+    ],
+    [
+      0,
+      103,
+      157,
+      9.55,
+      13.11
+    ],
+    [
+      0,
+      157,
+      223,
+      33.24,
+      36.56
+    ],
+    [
+      0,
+      223,
+      301,
+      37.19,
+      42.21
+    ],
+    [
+      1,
+      13,
+      46,
+      45.93,
+      47.61
+    ],
+    [
+      1,
+      46,
+      65,
+      48.25,
+      49.19
+    ],
+    [
+      2,
+      9,
+      19,
+      49.19,
+      50.21
+    ],
+    [
+      2,
+      20,
+      87,
+      50.61,
+      54.13
+    ],
+    [
+      3,
+      13,
+      56,
+      55.17,
+      57.29
+    ],
+    [
+      3,
+      56,
+      95,
+      58.09,
+      59.79
+    ],
+    [
+      4,
+      9,
+      69,
+      60.53,
+      63.29
+    ],
+    [
+      4,
+      69,
+      91,
+      64.07,
+      65.73
+    ],
+    [
+      5,
+      13,
+      70,
+      65.73,
+      70.17
+    ],
+    [
+      5,
+      70,
+      127,
+      70.17,
+      73.47
+    ],
+    [
+      6,
+      10,
+      55,
+      76.96,
+      80.45
+    ],
+    [
+      6,
+      55,
+      110,
+      81.43,
+      85.09
+    ],
+    [
+      6,
+      110,
+      129,
+      87,
+      87.74
+    ],
+    [
+      6,
+      129,
+      230,
+      88.66,
+      94.3
+    ],
+    [
+      6,
+      230,
+      276,
+      95.76,
+      99.56
+    ],
+    [
+      7,
+      13,
+      46,
+      103.12,
+      104.86
+    ],
+    [
+      7,
+      46,
+      65,
+      105.5,
+      106.4
+    ],
+    [
+      8,
+      9,
+      19,
+      106.86,
+      107.44
+    ],
+    [
+      8,
+      20,
+      87,
+      107.84,
+      111.34
+    ],
+    [
+      9,
+      13,
+      56,
+      112.4,
+      114.5
+    ],
+    [
+      9,
+      56,
+      95,
+      115.32,
+      117
+    ],
+    [
+      10,
+      9,
+      69,
+      117.76,
+      120.52
+    ],
+    [
+      10,
+      69,
+      91,
+      121.3,
+      122.96
+    ],
+    [
+      11,
+      13,
+      51,
+      122.96,
+      125.84
+    ],
+    [
+      11,
+      51,
+      69,
+      126.38,
+      127.38
+    ],
+    [
+      11,
+      69,
+      126,
+      127.38,
+      130.7
+    ],
+    [
+      12,
+      9,
+      19,
+      131.16,
+      131.58
+    ],
+    [
+      12,
+      19,
+      45,
+      132.16,
+      133.52
+    ],
+    [
+      13,
+      13,
+      79,
+      133.52,
+      139.18
+    ],
+    [
+      14,
+      9,
+      60,
+      140.36,
+      142.46
+    ],
+    [
+      14,
+      60,
+      80,
+      143.02,
+      144.48
+    ],
+    [
+      15,
+      13,
+      38,
+      145.24,
+      146.56
+    ],
+    [
+      15,
+      38,
+      132,
+      147.28,
+      152.88
+    ],
+    [
+      15,
+      133,
+      226,
+      153.22,
+      160.2
+    ],
+    [
+      16,
+      9,
+      19,
+      160.2,
+      161.24
+    ],
+    [
+      16,
+      19,
+      51,
+      161.76,
+      163.56
+    ],
+    [
+      17,
+      13,
+      50,
+      164.12,
+      165.76
+    ],
+    [
+      17,
+      50,
+      180,
+      166.16,
+      173.54
+    ],
+    [
+      18,
+      9,
+      40,
+      174.28,
+      175.52
+    ],
+    [
+      19,
+      13,
+      17,
+      175.52,
+      176.78
+    ],
+    [
+      19,
+      18,
+      32,
+      176.78,
+      181.36
+    ],
+    [
+      19,
+      33,
+      144,
+      181.36,
+      192.3
+    ],
+    [
+      20,
+      9,
+      22,
+      193.2,
+      194.5
+    ],
+    [
+      20,
+      23,
+      54,
+      194.5,
+      196.1
+    ],
+    [
+      21,
+      13,
+      75,
+      196.86,
+      200.84
+    ],
+    [
+      21,
+      75,
+      159,
+      201.42,
+      205.72
+    ],
+    [
+      22,
+      9,
+      16,
+      206.18,
+      206.38
+    ],
+    [
+      23,
+      13,
+      71,
+      206.82,
+      210.5
+    ],
+    [
+      23,
+      71,
+      98,
+      210.96,
+      212.36
+    ],
+    [
+      24,
+      9,
+      12,
+      212.36,
+      213.16
+    ],
+    [
+      24,
+      13,
+      28,
+      213.16,
+      214.08
+    ],
+    [
+      25,
+      13,
+      46,
+      214.84,
+      217.36
+    ],
+    [
+      25,
+      46,
+      57,
+      217.36,
+      223.24
+    ],
+    [
+      25,
+      57,
+      92,
+      223.24,
+      225.04
+    ],
+    [
+      26,
+      9,
+      19,
+      225.48,
+      226.04
+    ],
+    [
+      27,
+      13,
+      85,
+      226.6,
+      230.64
+    ],
+    [
+      28,
+      9,
+      19,
+      231.12,
+      231.58
+    ],
+    [
+      29,
+      10,
+      104,
+      235.54,
+      241.28
+    ],
+    [
+      29,
+      104,
+      144,
+      261.52,
+      264.88
+    ],
+    [
+      30,
+      9,
+      44,
+      264.88,
+      270.34
+    ],
+    [
+      30,
+      45,
+      85,
+      270.34,
+      272.4
+    ],
+    [
+      31,
+      13,
+      42,
+      273.48,
+      274.58
+    ],
+    [
+      31,
+      42,
+      162,
+      274.58,
+      281.04
+    ],
+    [
+      31,
+      162,
+      263,
+      281.04,
+      287.34
+    ],
+    [
+      31,
+      263,
+      291,
+      288.02,
+      290.78
+    ],
+    [
+      31,
+      291,
+      365,
+      291.4,
+      295.54
+    ],
+    [
+      32,
+      9,
+      49,
+      296.1,
+      298.32
+    ],
+    [
+      33,
+      13,
+      108,
+      298.92,
+      304.8
+    ],
+    [
+      33,
+      108,
+      201,
+      305.54,
+      310.56
+    ],
+    [
+      33,
+      201,
+      320,
+      311.34,
+      317.22
+    ],
+    [
+      34,
+      9,
+      35,
+      318,
+      319.9
+    ],
+    [
+      34,
+      36,
+      72,
+      319.9,
+      321.66
+    ],
+    [
+      35,
+      13,
+      80,
+      322.3,
+      328.44
+    ],
+    [
+      35,
+      81,
+      104,
+      328.44,
+      333.36
+    ],
+    [
+      36,
+      9,
+      61,
+      333.36,
+      335.86
+    ],
+    [
+      37,
+      13,
+      39,
+      336.62,
+      337.88
+    ],
+    [
+      38,
+      9,
+      29,
+      338.3,
+      339.12
+    ],
+    [
+      39,
+      13,
+      41,
+      339.88,
+      342.04
+    ],
+    [
+      39,
+      42,
+      168,
+      342.04,
+      350.18
+    ],
+    [
+      39,
+      168,
+      261,
+      350.74,
+      357.36
+    ],
+    [
+      40,
+      9,
+      12,
+      358.32,
+      358.42
+    ],
+    [
+      41,
+      13,
+      75,
+      359.59,
+      363.29
+    ],
+    [
+      42,
+      9,
+      39,
+      363.97,
+      365.37
+    ],
+    [
+      43,
+      13,
+      26,
+      365.87,
+      366.61
+    ],
+    [
+      44,
+      9,
+      84,
+      367.39,
+      370.73
+    ],
+    [
+      45,
+      13,
+      18,
+      371.27,
+      371.51
+    ],
+    [
+      45,
+      18,
+      98,
+      372.27,
+      378.27
+    ],
+    [
+      45,
+      99,
+      172,
+      378.27,
+      381.95
+    ],
+    [
+      45,
+      172,
+      190,
+      382.51,
+      383.15
+    ],
+    [
+      46,
+      9,
+      13,
+      383.75,
+      383.91
+    ],
+    [
+      47,
+      13,
+      54,
+      385,
+      392.14
+    ],
+    [
+      47,
+      54,
+      107,
+      392.9,
+      395.9
+    ],
+    [
+      47,
+      107,
+      124,
+      396.2,
+      397.14
+    ],
+    [
+      48,
+      9,
+      22,
+      398.06,
+      398.82
+    ],
+    [
+      49,
+      10,
+      39,
+      402.92,
+      404.5
+    ],
+    [
+      49,
+      39,
+      88,
+      405.18,
+      408.18
+    ]
+  ],
+  "questions_html": "<div><div><strong>Questions 1-4</strong></div><div><div><p>Complete the notes below.</p><p>Write <strong>NO MORE THAN TWO WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>Dreamtime</span><span> </span><span>travel</span><span> </span><span>agency</span></span></div><div><div><span><em> (Example) </em><span><span>Holiday</span><span> </span><span>name</span><span>:</span><span><input disabled=\"disabled\" placeholder=\"Whale Watch\" type=\"text\" value=\"\"></span><span>Experience</span></span></span></div><div><span><span>Holiday</span><span> </span><span>length</span><span>: </span><span>2</span><span> </span><span>days</span></span></div><div><span><span>Type</span><span> </span><span>of</span><span> </span><span>transportation</span><span>:</span><span><span><span>1</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q1\"></span></span></div><div><span><span>Maximum</span><span> </span><span>group</span><span> </span><span>size</span><span>:</span><span><span><span>2</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q2\"></span></span></div><div><span><span>Next</span><span> </span><span>tour</span><span> </span><span>date</span><span>:</span><span><span><span>3</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q3\"></span></span></div><div><span><span>Hotel</span><span> </span><span>name</span><span>: </span><span>The</span><span><span><span>4</span></span><input placeholder=\"\" type=\"text\" value=\"\" data-q=\"Q4\"></span></span></div></div></div></div></div></div><div><div><strong>Questions 5 and 6</strong></div><div><div><p>Choose <strong>TWO</strong> letters, <strong>A-E</strong>.</p></div><div><div><div><span><span>5-6</span></span><span><span>Which</span><span> </span><span>TWO</span><span> </span><span>things</span><span> </span><span>are</span><span> </span><span>included</span><span> </span><span>in</span><span> </span><span>the</span><span> </span><span>price</span><span> </span><span>of</span><span> </span><span>the</span><span> </span><span>tour</span><span>?</span></span></div><div><div><div><div><button type=\"button\" value=\"on\"></button><span><span>A.</span><span><span><span>fishing</span><span> </span><span>trip</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>B.</span><span><span><span>guided</span><span> </span><span>bushwalk</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>C.</span><span><span><span>reptile</span><span> </span><span>park</span><span> </span><span>entry</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>D.</span><span><span><span>table</span><span> </span><span>tennis</span></span></span></span></div><div><button type=\"button\" value=\"on\"></button><span><span>E.</span><span><span><span>tennis</span></span></span></span></div></div></div></div></div></div></div></div><div><div><strong>Questions 7-10</strong></div><div><div><p>Complete the sentences below.</p><p>Write <strong>NO MORE THAN THREE WORDS AND/OR A NUMBER</strong> for each answer.</p></div><div><div><div><span><span>7</span></span><span><span>The</span><span> </span><span>tour</span><span> </span><span>costs</span><span> $</span><span><input placeholder=\"7\" type=\"text\" value=\"\" data-q=\"Q7\"></span><span>.</span></span></div><div><span><span>8</span></span><span><span>Bookings</span><span> </span><span>must</span><span> </span><span>be</span><span> </span><span>made</span><span> </span><span>no</span><span> </span><span>later</span><span> </span><span>than</span><span><input placeholder=\"8\" type=\"text\" value=\"\" data-q=\"Q8\"></span><span>days</span><span> </span><span>in</span><span> </span><span>advance</span><span>.</span></span></div><div><span><span>9</span></span><span><span>A</span><span><input placeholder=\"9\" type=\"text\" value=\"\" data-q=\"Q9\"></span><span>deposit</span><span> </span><span>is</span><span> </span><span>required</span><span>.</span></span></div><div><span><span>10</span></span><span><span>The</span><span> </span><span>customer</span><span>'</span><span>s</span><span> </span><span>reference</span><span> </span><span>number</span><span> </span><span>is</span><span><input placeholder=\"10\" type=\"text\" value=\"\" data-q=\"Q10\"></span><span>.</span></span></div></div></div></div></div>"
 }
