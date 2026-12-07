@@ -2,18 +2,38 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>10.Ielts &lt;^~^&gt;</title>
   <link rel="icon" type="image/png" href="./images/targaryen-logo.png" />
+  <link rel="apple-touch-icon" href="./images/targaryen-logo.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="10.Ielts" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <script>if(localStorage.getItem('ielts_kb_theme')==='dark')document.documentElement.setAttribute('data-theme','dark');</script>
+  <script>
+    (function(){
+      var d=document.documentElement;
+      if(localStorage.getItem('ielts_kb_theme')==='dark')d.setAttribute('data-theme','dark');
+      try{
+        var rp=JSON.parse(localStorage.getItem('ielts_kb_reading_prefs_v1')||'null');
+        if(rp){
+          if(rp.font==='serif')d.setAttribute('data-reader-font','serif');
+          if(rp.size)d.style.setProperty('--reader-font-size',rp.size+'px');
+          if(rp.lh)d.style.setProperty('--reader-line-height',String(rp.lh));
+        }
+      }catch(e){}
+    })();
+  </script>
   <!-- Bắt đầu tải dữ liệu ngay, song song với CSS/JS -->
   <script>window.__dbPromise = fetch('./data/db.json');</script>
   <!-- Font tải không chặn việc vẽ trang -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="./styles.css?v=62" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="./styles.css?v=70" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -40,6 +60,9 @@
           placeholder="Tìm từ tiếng Anh, nghĩa tiếng Việt, collocation, tên bài..."
           autocomplete="off"
         />
+        <button type="button" id="btn-cmd-palette" class="cmd-k-trigger" title="Mở tìm kiếm &amp; nhảy bài nhanh (Ctrl + K)" aria-label="Tìm kiếm nhanh (Ctrl + K)">
+          <kbd>Ctrl</kbd><kbd>K</kbd>
+        </button>
         <button type="button" id="clear-global-search" class="clear-search-btn hidden" aria-label="Xóa tìm kiếm">&times;</button>
       </div>
 
@@ -58,8 +81,15 @@
         </div>
 
         <div class="io-actions">
+          <button type="button" id="btn-mobile-search" class="btn btn-ghost btn-icon mobile-search-btn" title="Tìm nhanh bài học &amp; từ vựng" aria-label="Tìm kiếm nhanh">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </button>
+
           <button type="button" id="btn-theme-toggle" class="btn btn-ghost btn-icon theme-toggle-btn" title="Chuyển chế độ Sáng / Tối" aria-label="Chuyển chế độ Sáng / Tối">
-            <span id="theme-toggle-icon">🌙</span>
+            <span id="theme-toggle-icon"></span>
           </button>
 
           <div class="header-menu-wrap" id="header-menu-wrap">
@@ -75,6 +105,13 @@
                 <div class="accent-toggle" id="accent-toggle" title="Chọn giọng phát âm tiếng Anh">
                   <button type="button" class="accent-btn active" data-accent="en-GB">UK</button>
                   <button type="button" class="accent-btn" data-accent="en-US">US</button>
+                </div>
+              </div>
+              <div class="settings-popover-row">
+                <span class="settings-popover-label">Phông đọc</span>
+                <div class="accent-toggle" id="settings-reader-font-toggle" title="Chọn phông chữ bài đọc &amp; bài mẫu">
+                  <button type="button" class="accent-btn active" data-rf-font="sans">Sans</button>
+                  <button type="button" class="accent-btn" data-rf-font="serif">Serif</button>
                 </div>
               </div>
               <button type="button" id="sync-status-pill" class="sync-pill settings-popover-item hidden" title="Trạng thái đồng bộ dữ liệu lên server">
@@ -286,12 +323,22 @@
 
       <!-- Level 1: 21 Books Grid -->
       <div id="cam-books-view">
-        <div class="section-header">
+        <div class="section-header cam-books-header">
           <div>
             <h1 class="page-title">Mục lục Cambridge IELTS (1–21)</h1>
             <p class="page-subtitle">Mỗi cuốn gồm 4 Tests (12 Reading • 16 Listening • 8 Writing • 12 Speaking). Chọn một cuốn để xem chi tiết.</p>
           </div>
+          <div class="cam-sort-wrap">
+            <div class="segmented" id="cam-sort-toggle" title="Đổi thứ tự sắp xếp 21 cuốn sách">
+              <button type="button" class="seg-btn active" data-sort="desc">Cam 21 → 1</button>
+              <button type="button" class="seg-btn" data-sort="asc">Cam 1 → 21</button>
+            </div>
+          </div>
         </div>
+
+        <!-- Compact Today / Resume Dashboard Strip -->
+        <div id="cam-home-strip" class="cam-home-strip" aria-label="Học tiếp và ôn tập nhanh"></div>
+
         <div id="cam-books-grid" class="books-grid"></div>
       </div>
 
@@ -341,6 +388,8 @@
               <span>Toàn màn hình</span>
             </button>
 
+            <div class="segmented" id="passage-part-switcher" aria-label="Chuyển nhanh Passage hoặc Part"></div>
+
             <button type="button" id="btn-toggle-reader" class="btn btn-secondary btn-sm hidden" aria-hidden="true">
               <span id="btn-toggle-reader-label">Ẩn bài</span>
             </button>
@@ -361,35 +410,52 @@
           </div>
         </div>
 
+        <!-- Mobile 1-Tap View Switcher for Reading / Listening -->
+        <div id="mobile-passage-view-tabs" class="mobile-view-tabs" role="tablist" aria-label="Chuyển chế độ xem trên điện thoại">
+          <button type="button" class="mobile-view-tab active" data-mpview="reader" role="tab" aria-selected="true">Bài đọc</button>
+          <button type="button" class="mobile-view-tab" data-mpview="vocab" role="tab" aria-selected="false">Từ vựng <span class="mvt-badge" id="mp-count-vocab">0</span></button>
+          <button type="button" class="mobile-view-tab hidden" id="mp-tab-pv" data-mpview="phrasal_verbs" role="tab" aria-selected="false">Phrasal <span class="mvt-badge" id="mp-count-pv">0</span></button>
+          <button type="button" class="mobile-view-tab" data-mpview="questions" role="tab" aria-selected="false">Câu hỏi <span class="mvt-badge" id="mp-count-q">0</span></button>
+        </div>
+
         <!-- Split View Workspace: Left Reading Passage + Right Knowledge Tabs -->
-        <div id="passage-workspace" class="passage-workspace">
+        <div id="passage-workspace" class="passage-workspace" data-mobile-view="reader">
           <!-- Left Pane: Full Reading Passage -->
           <aside id="passage-reader-pane" class="passage-reader-pane hidden" aria-label="Nội dung bài đọc">
             <div class="reader-toolbar">
               <div class="reader-toolbar-title">
-                <span id="reader-toolbar-heading">📖 Nội dung bài đọc</span>
+                <span id="reader-toolbar-heading">Nội dung bài đọc</span>
                 <span class="reader-hint" id="reader-locate-status"></span>
               </div>
               <div class="reader-toolbar-controls">
                 <button type="button" id="btn-toggle-reader-search" class="btn-transcript-toggle btn-toolbar-icon" title="Tìm trong bài đọc (Ctrl + F)" aria-label="Tìm trong bài đọc">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <circle cx="11" cy="11" r="8" />
                     <path d="m21 21-4.3-4.3" />
                   </svg>
                 </button>
+                <button type="button" id="btn-reading-comfort" class="btn-transcript-toggle btn-toolbar-icon btn-aa-trigger" data-reading-comfort-trigger="1" title="Tùy chỉnh cỡ chữ, giãn dòng &amp; phông Serif/Sans" aria-label="Tùy chỉnh giao diện đọc" aria-haspopup="dialog" aria-expanded="false">
+                  Aa
+                </button>
                 <button type="button" id="btn-toggle-guided-mode" class="btn-transcript-toggle" title="Bật/Tắt chế độ gợi ý vị trí đáp án (Guided Mode) giống JumpInto">
-                  💡 Gợi ý đáp án
+                  <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+                  <span>Gợi ý</span>
                 </button>
                 <button type="button" id="btn-toggle-mark-mode" class="btn-transcript-toggle" title="Bật chế độ bấm vào câu để đánh dấu câu chưa hiểu / nghe chưa kỹ (hoặc giữ Alt + Click bất cứ lúc nào)">
-                  🔖 Đánh dấu
+                  <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+                  <span>Đánh dấu</span>
                 </button>
-                <button type="button" id="btn-toggle-transcript-text" class="btn-transcript-toggle hidden" title="Ẩn hoặc hiện nội dung transcript để luyện nghe như thi thật">
-                  🙈 Ẩn chữ
+                <button type="button" id="btn-toggle-transcript-text" class="btn-transcript-toggle reader-mobile-secondary hidden" title="Ẩn hoặc hiện nội dung transcript để luyện nghe như thi thật">
+                  <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg>
+                  <span>Ẩn chữ</span>
                 </button>
-                <label class="reader-hl-toggle" title="Bật/Tắt tô sáng từ vựng">
+                <label class="reader-hl-toggle reader-mobile-secondary" title="Bật/Tắt tô sáng từ vựng">
                   <input type="checkbox" id="toggle-reader-highlight" checked />
                   <span>Từ vựng</span>
                 </label>
+                <button type="button" id="btn-reader-more" class="btn-transcript-toggle btn-toolbar-icon reader-more-btn" title="Thêm tùy chọn đọc &amp; audio" aria-label="Thêm tùy chọn" aria-haspopup="dialog" aria-expanded="false">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                </button>
                 <button type="button" id="btn-exit-study-mode" class="btn-exit-study-mode" title="Thoát chế độ làm bài">
                   ✕ Thoát
                 </button>
@@ -435,11 +501,23 @@
                   <option value="1.25">1.25x</option>
                   <option value="1.5">1.5x</option>
                 </select>
-                <button type="button" id="audio-btn-loop" class="audio-toggle-btn" title="Lặp đi lặp lại câu đang nghe (Shadowing)">🔁 Lặp câu</button>
-                <button type="button" id="audio-btn-autoscroll" class="audio-toggle-btn is-active" title="Tự cuộn theo câu đang đọc">📌 Theo giọng</button>
-                <button type="button" id="audio-btn-mark-current" class="audio-toggle-btn" title="Đánh dấu câu đang phát vào mục Câu cần ôn (Phím M)">🔖 Lưu câu (M)</button>
-                <button type="button" id="audio-btn-play-marked" class="audio-toggle-btn hidden" title="Chỉ phát lặp lại những câu bạn đã đánh dấu trong bài này">▶ Lặp câu đã lưu</button>
-                <button type="button" class="audio-hint-btn" aria-label="Xem phím tắt audio" data-tooltip="Space: Phát/Dừng • ← →: Câu trước/sau • ↑: Nghe lại • M: Lưu câu" title="Phím tắt: Space (Phát/Dừng) • ← → (Câu trước/sau) • ↑ (Nghe lại) • M (Lưu câu)">?</button>
+                <button type="button" id="audio-btn-loop" class="audio-toggle-btn audio-mobile-secondary" title="Lặp đi lặp lại câu đang nghe (Shadowing)">
+                  <svg class="ui-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>
+                  <span>Lặp câu</span>
+                </button>
+                <button type="button" id="audio-btn-autoscroll" class="audio-toggle-btn audio-mobile-secondary is-active" title="Tự cuộn theo câu đang đọc">
+                  <svg class="ui-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" x2="12" y1="17" y2="22"/><path d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"/></svg>
+                  <span>Theo giọng</span>
+                </button>
+                <button type="button" id="audio-btn-mark-current" class="audio-toggle-btn" title="Đánh dấu câu đang phát vào mục Câu cần ôn (Phím M)">
+                  <svg class="ui-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+                  <span>Lưu câu (M)</span>
+                </button>
+                <button type="button" id="audio-btn-play-marked" class="audio-toggle-btn audio-mobile-secondary hidden" title="Chỉ phát lặp lại những câu bạn đã đánh dấu trong bài này">
+                  <svg class="ui-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                  <span>Lặp câu đã lưu</span>
+                </button>
+                <button type="button" class="audio-hint-btn audio-mobile-secondary" aria-label="Xem phím tắt audio" data-tooltip="Space: Phát/Dừng • ← →: Câu trước/sau • ↑: Nghe lại • M: Lưu câu" title="Phím tắt: Space (Phát/Dừng) • ← → (Câu trước/sau) • ↑ (Nghe lại) • M (Lưu câu)">?</button>
               </div>
             </div>
             <div id="passage-reader-body" class="reader-body"></div>
@@ -460,7 +538,8 @@
                 Phrasal Verbs <span class="tab-badge" id="p-tab-count-phrasal-verbs">0</span>
               </button>
               <button type="button" class="sub-tab" id="sub-tab-questions" data-tab="questions">
-                📝 Câu hỏi <span class="tab-badge" id="p-tab-count-questions">0</span>
+                <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                <span>Câu hỏi</span> <span class="tab-badge" id="p-tab-count-questions">0</span>
               </button>
             </div>
 
@@ -476,7 +555,7 @@
       <div id="writing-list-view">
         <div class="section-header">
           <div>
-            <h1 class="page-title">✍️ Kho IELTS Writing (Cambridge 1–21)</h1>
+            <h1 class="page-title">Kho IELTS Writing (Cambridge 1–21)</h1>
             <p class="page-subtitle">Toàn bộ 168 đề Writing Task 1 (kèm biểu đồ/bản đồ) &amp; Task 2 cùng bài viết mẫu chuẩn từ Jumpinto.</p>
           </div>
         </div>
@@ -553,7 +632,14 @@
           </div>
         </div>
 
-        <div id="writing-workspace" class="writing-split">
+        <!-- Mobile 1-Tap View Switcher for Writing -->
+        <div id="mobile-writing-view-tabs" class="mobile-view-tabs" role="tablist" aria-label="Chuyển phần Writing trên điện thoại">
+          <button type="button" class="mobile-view-tab active" data-mwview="prompt" role="tab" aria-selected="true">Đề bài</button>
+          <button type="button" class="mobile-view-tab" data-mwview="sample" role="tab" aria-selected="false">Bài mẫu</button>
+          <button type="button" class="mobile-view-tab" data-mwview="practice" role="tab" aria-selected="false">Tự viết</button>
+        </div>
+
+        <div id="writing-workspace" class="writing-split" data-mobile-view="prompt">
           <!-- Left: Prompt + Chart Image -->
           <div class="writing-prompt-pane">
             <div class="writing-pane-head">
@@ -577,10 +663,12 @@
           <div class="writing-right-pane">
             <div class="sub-tabs" id="writing-sub-tabs">
               <button type="button" class="sub-tab active" data-wtab="sample">
-                📖 Bài viết mẫu <span class="tab-badge" id="w-sample-wc">0</span>
+                <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                <span>Bài viết mẫu</span> <span class="tab-badge" id="w-sample-wc">0</span>
               </button>
               <button type="button" class="sub-tab" data-wtab="practice">
-                ✍️ Tự viết <span class="tab-badge" id="w-draft-wc">0</span>
+                <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                <span>Tự viết</span> <span class="tab-badge" id="w-draft-wc">0</span>
               </button>
             </div>
             <div id="writing-tab-sample" class="writing-sample-pane"></div>
@@ -596,7 +684,7 @@
       <div id="speaking-list-view">
         <div class="section-header">
           <div>
-            <h1 class="page-title">🗣️ Kho IELTS Speaking (Cambridge 1–21)</h1>
+            <h1 class="page-title">Kho IELTS Speaking (Cambridge 1–21)</h1>
             <p class="page-subtitle">Toàn bộ 252 phần Speaking (Part 1, Part 2 Cue Card &amp; Part 3 Discussion) kèm phát âm câu hỏi &amp; đồng hồ luyện nói.</p>
           </div>
         </div>
@@ -676,7 +764,13 @@
           </div>
         </div>
 
-        <div id="speaking-workspace" class="writing-split">
+        <!-- Mobile 1-Tap View Switcher for Speaking -->
+        <div id="mobile-speaking-view-tabs" class="mobile-view-tabs" role="tablist" aria-label="Chuyển phần Speaking trên điện thoại">
+          <button type="button" class="mobile-view-tab active" data-msview="prompt" role="tab" aria-selected="true">Câu hỏi &amp; Cue Card</button>
+          <button type="button" class="mobile-view-tab" data-msview="notes" role="tab" aria-selected="false">Ghi chú &amp; Đồng hồ</button>
+        </div>
+
+        <div id="speaking-workspace" class="writing-split" data-mobile-view="prompt">
           <!-- Left: Speaking Questions / Cue Card -->
           <div class="writing-prompt-pane">
             <div class="writing-pane-head">
@@ -698,12 +792,14 @@
           <!-- Right: Timer + Practice Notes / Ideas -->
           <div class="writing-right-pane">
             <div class="writing-pane-head speaking-notes-head">
-              <span class="writing-task-heading">📝 Dàn ý &amp; Ghi chú luyện nói</span>
+              <span class="writing-task-heading">Dàn ý &amp; Ghi chú luyện nói</span>
               <div class="speaking-timer-bar">
                 <span id="speaking-timer-display" class="writing-wc-pill">0:00</span>
-                <button type="button" class="btn btn-ghost btn-sm" data-stimer="60" title="Đếm ngược 1 phút chuẩn bị">⏱ 1p</button>
-                <button type="button" class="btn btn-ghost btn-sm" data-stimer="120" title="Đếm ngược 2 phút nói">⏱ 2p</button>
-                <button type="button" class="btn btn-ghost btn-sm" data-stimer="0" title="Dừng / Đặt lại đồng hồ">⏹</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-stimer="60" title="Đếm ngược 1 phút chuẩn bị">1p</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-stimer="120" title="Đếm ngược 2 phút nói">2p</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-stimer="0" title="Dừng / Đặt lại đồng hồ" aria-label="Đặt lại đồng hồ">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+                </button>
               </div>
             </div>
             <div id="speaking-notes-pane" class="writing-practice-pane"></div>
@@ -716,17 +812,19 @@
     <section id="screen-bookmarks" class="screen hidden" aria-label="Ôn tập">
       <div class="section-header">
         <div>
-          <h1 class="page-title">🎯 Khu vực Ôn tập</h1>
+          <h1 class="page-title">Khu vực Ôn tập</h1>
           <p class="page-subtitle">Ôn lại từ vựng bạn hay quên bằng phương pháp Lặp ngắt quãng (SRS) và các câu Reading / Listening đã đánh dấu.</p>
         </div>
       </div>
 
       <div class="sub-tabs review-main-tabs" id="review-sub-tabs">
         <button type="button" class="sub-tab active" data-review-tab="vocab_srs">
-          🧠 Từ vựng cần ôn (SRS) <span class="tab-badge" id="rv-count-vocab">0</span>
+          <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 8h10"/><path d="M7 12h10"/><path d="M7 16h6"/></svg>
+          <span>Từ vựng SRS</span> <span class="tab-badge" id="rv-count-vocab">0</span>
         </button>
         <button type="button" class="sub-tab" data-review-tab="sentences">
-          🔖 Câu cần ôn <span class="tab-badge" id="rv-count-sentences">0</span>
+          <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+          <span>Câu cần ôn</span> <span class="tab-badge" id="rv-count-sentences">0</span>
         </button>
       </div>
 
@@ -736,9 +834,9 @@
           <div class="filter-group">
             <span class="filter-label">Chế độ ôn:</span>
             <div class="segmented" id="srs-mode-seg">
-              <button type="button" class="seg-btn active" data-value="flashcard">🃏 Flashcard</button>
-              <button type="button" class="seg-btn" data-value="cloze">⌨️ Điền câu (Cloze)</button>
-              <button type="button" class="seg-btn" data-value="audio">🎧 Nghe → Gõ</button>
+              <button type="button" class="seg-btn active" data-value="flashcard">Flashcard</button>
+              <button type="button" class="seg-btn" data-value="cloze">Điền câu (Cloze)</button>
+              <button type="button" class="seg-btn" data-value="audio">Nghe → Gõ</button>
             </div>
           </div>
 
@@ -767,8 +865,8 @@
             <span class="filter-label">Kỹ năng:</span>
             <div class="segmented" id="bm-filter-skill">
               <button type="button" class="seg-btn active" data-value="all">Tất cả</button>
-              <button type="button" class="seg-btn" data-value="reading">📖 Đọc chưa hiểu</button>
-              <button type="button" class="seg-btn" data-value="listening">🎧 Nghe chưa kỹ</button>
+              <button type="button" class="seg-btn" data-value="reading">Đọc chưa hiểu</button>
+              <button type="button" class="seg-btn" data-value="listening">Nghe chưa kỹ</button>
             </div>
           </div>
 
@@ -814,9 +912,12 @@
 
   <!-- Quick Vocab Popover (1-tap mark while reading/listening) -->
   <div id="quick-vocab-popover" class="quick-vocab-popover hidden" role="dialog" aria-label="Tra nhanh từ vựng">
+    <div class="sheet-handle" aria-hidden="true"></div>
     <div class="qvp-head">
       <div class="qvp-word-wrap">
-        <button type="button" id="qvp-speak-btn" class="speak-btn" title="Nghe phát âm">🔊</button>
+        <button type="button" id="qvp-speak-btn" class="speak-btn" title="Nghe phát âm" aria-label="Nghe phát âm">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        </button>
         <strong id="qvp-word" class="qvp-word"></strong>
         <span id="qvp-pos" class="qvp-pos"></span>
         <span id="qvp-cefr" class="cefr-badge"></span>
@@ -826,8 +927,8 @@
     <div id="qvp-ipa" class="qvp-ipa"></div>
     <div id="qvp-meaning" class="qvp-meaning"></div>
     <div class="qvp-actions">
-      <button type="button" id="qvp-flag-btn" class="btn btn-sm btn-primary">☆ Lưu ôn tập</button>
-      <button type="button" id="qvp-jump-btn" class="btn btn-sm btn-ghost">📍 Dóng thẻ từ &rarr;</button>
+      <button type="button" id="qvp-flag-btn" class="btn btn-sm btn-primary">Lưu ôn tập</button>
+      <button type="button" id="qvp-jump-btn" class="btn btn-sm btn-ghost">Dóng thẻ từ &rarr;</button>
     </div>
   </div>
 
@@ -903,10 +1004,159 @@
     </div>
   </div>
 
+  <!-- Reading Comfort Popover (Font Family, Size, Line Height) -->
+  <div id="reading-comfort-popover" class="reading-comfort-popover hidden" role="dialog" aria-label="Tùy chỉnh giao diện đọc">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="rcp-head">
+      <span class="rcp-title">Giao diện đọc</span>
+      <button type="button" id="rcp-reset-btn" class="text-btn">Mặc định</button>
+    </div>
+    <div class="rcp-row">
+      <span class="rcp-label">Phông chữ</span>
+      <div class="segmented rcp-seg" id="rcp-font-seg">
+        <button type="button" class="seg-btn active" data-rf-font="sans">Sans</button>
+        <button type="button" class="seg-btn rcp-serif-sample" data-rf-font="serif">Serif</button>
+      </div>
+    </div>
+    <div class="rcp-row">
+      <span class="rcp-label">Cỡ chữ</span>
+      <div class="rcp-size-ctrl">
+        <button type="button" id="rcp-size-dec" class="rcp-step-btn" title="Giảm cỡ chữ" aria-label="Giảm cỡ chữ">A-</button>
+        <span id="rcp-size-val" class="rcp-size-val">15.5px</span>
+        <button type="button" id="rcp-size-inc" class="rcp-step-btn" title="Tăng cỡ chữ" aria-label="Tăng cỡ chữ">A+</button>
+      </div>
+    </div>
+    <div class="rcp-row">
+      <span class="rcp-label">Giãn dòng</span>
+      <div class="segmented rcp-seg" id="rcp-lh-seg">
+        <button type="button" class="seg-btn" data-rf-lh="1.6">Gọn</button>
+        <button type="button" class="seg-btn active" data-rf-lh="1.8">Vừa</button>
+        <button type="button" class="seg-btn" data-rf-lh="2.05">Thoáng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Command Palette (Ctrl + K / Cmd + K) -->
+  <div id="cmd-palette" class="cmd-palette-backdrop hidden" role="dialog" aria-modal="true" aria-label="Tìm kiếm &amp; nhảy nhanh (Ctrl + K)">
+    <div class="cmd-palette-dialog">
+      <div class="cmd-palette-head">
+        <svg class="cmd-palette-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+        <input
+          type="text"
+          id="cmd-palette-input"
+          class="cmd-palette-input"
+          placeholder="Nhảy nhanh tới bài (vd: 21 1 r1, 18 2 w1, s2, bar chart) hoặc tra từ..."
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <button type="button" id="cmd-palette-close" class="cmd-esc-btn" title="Đóng (Esc)">Esc</button>
+      </div>
+      <div class="cmd-palette-scopes" id="cmd-palette-scopes" role="tablist" aria-label="Phạm vi tìm kiếm">
+        <button type="button" class="cmd-scope-chip active" data-cmd-scope="all">Tất cả</button>
+        <button type="button" class="cmd-scope-chip" data-cmd-scope="passage">Reading &amp; Listening</button>
+        <button type="button" class="cmd-scope-chip" data-cmd-scope="writing">Writing</button>
+        <button type="button" class="cmd-scope-chip" data-cmd-scope="speaking">Speaking</button>
+        <button type="button" class="cmd-scope-chip" data-cmd-scope="vocab">Từ vựng</button>
+      </div>
+      <div id="cmd-palette-results" class="cmd-palette-results" role="listbox"></div>
+      <div class="cmd-palette-foot">
+        <span><kbd>↑</kbd> <kbd>↓</kbd> Di chuyển</span>
+        <span><kbd>Enter</kbd> Mở mục</span>
+        <span><kbd>Esc</kbd> Đóng</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll to Top Button -->
+  <button type="button" id="btn-scroll-top" class="scroll-top-btn hidden" title="Lên đầu trang" aria-label="Lên đầu trang">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Điều hướng di động">
+    <button type="button" class="mobile-nav-item" data-screen="topics">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect width="7" height="7" x="3" y="3" rx="1" />
+        <rect width="7" height="7" x="14" y="3" rx="1" />
+        <rect width="7" height="7" x="14" y="14" rx="1" />
+        <rect width="7" height="7" x="3" y="14" rx="1" />
+      </svg>
+      <span>Chủ đề</span>
+    </button>
+    <button type="button" class="mobile-nav-item active" data-screen="cambridge">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+      </svg>
+      <span>Cambridge</span>
+    </button>
+    <button type="button" class="mobile-nav-item" data-screen="writing">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 20h9" />
+        <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+      </svg>
+      <span>Writing</span>
+    </button>
+    <button type="button" class="mobile-nav-item" data-screen="speaking">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+        <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+        <line x1="12" x2="12" y1="19" y2="22" />
+      </svg>
+      <span>Speaking</span>
+    </button>
+    <button type="button" class="mobile-nav-item" data-screen="bookmarks">
+      <span class="mobile-nav-icon-wrap">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" />
+        </svg>
+        <span class="mobile-nav-badge hidden" id="mobile-nav-count-bookmarks">0</span>
+      </span>
+      <span>Ôn tập</span>
+    </button>
+  </nav>
+
+  <!-- Mobile Reader & Audio Secondary Options Bottom Sheet -->
+  <div id="reader-more-backdrop" class="sheet-backdrop hidden"></div>
+  <div id="reader-more-sheet" class="reader-more-sheet hidden" role="dialog" aria-label="Tùy chọn đọc và audio">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="rcp-head">
+      <span class="rcp-title">Tùy chọn bài học &amp; Audio</span>
+      <button type="button" id="reader-more-close" class="icon-close-btn" aria-label="Đóng">&times;</button>
+    </div>
+    <div class="rms-list">
+      <button type="button" class="rms-item" data-rms-proxy="toggle-reader-highlight">
+        <span>Tô sáng từ vựng trong bài</span>
+        <span class="rms-state" id="rms-state-hl">Bật</span>
+      </button>
+      <button type="button" class="rms-item hidden" id="rms-row-transcript" data-rms-proxy="btn-toggle-transcript-text">
+        <span>Ẩn chữ transcript (luyện nghe)</span>
+        <span class="rms-state" id="rms-state-transcript">Đang hiện</span>
+      </button>
+      <button type="button" class="rms-item hidden" id="rms-row-loop" data-rms-proxy="audio-btn-loop">
+        <span>Lặp câu đang nghe (Shadowing)</span>
+        <span class="rms-state" id="rms-state-loop">Tắt</span>
+      </button>
+      <button type="button" class="rms-item hidden" id="rms-row-autoscroll" data-rms-proxy="audio-btn-autoscroll">
+        <span>Tự cuộn theo giọng đọc</span>
+        <span class="rms-state" id="rms-state-autoscroll">Bật</span>
+      </button>
+      <button type="button" class="rms-item hidden" id="rms-row-play-marked" data-rms-proxy="audio-btn-play-marked">
+        <span>Chỉ lặp lại câu đã đánh dấu</span>
+        <span class="rms-state" id="rms-state-play-marked">Tắt</span>
+      </button>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=70" defer></script>
+  <script src="./app.js?v=74" defer></script>
 </body>
 </html>
 
