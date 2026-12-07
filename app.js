@@ -55,6 +55,7 @@
     writingItems: [],
     writingById: new Map(),
     writingTaskFilter: 'all',
+    writingTypeFilters: new Set(),
     writingBookFilter: 'all',
     writingSearch: '',
     selectedWritingId: null,
@@ -2360,7 +2361,7 @@
         <button type="button" class="part-card ${hasDraft ? 'is-done' : ''}" data-open-writing="${escapeHtml(w.id)}">
           <div class="part-card-top">
             <span class="part-label">Task ${w.task}</span>
-            ${w.images && w.images.length ? '<span class="part-audio-badge">📊 Biểu đồ</span>' : ''}
+            ${w.question_type ? `<span class="writing-type-pill">${escapeHtml(w.question_type)}</span>` : ''}
             ${hasDraft ? '<span class="part-done-badge">✍️ Đã nháp</span>' : ''}
           </div>
           <div class="part-title">${escapeHtml(w.title)}</div>
@@ -6631,23 +6632,105 @@
     }
   }
 
+  const WRITING_TASK1_TYPES = [
+    'Bar Chart',
+    'Line',
+    'Table',
+    'Map',
+    'Process',
+    'Pie Chart',
+    'Mixed',
+  ];
+
+  const WRITING_TASK2_TYPES = [
+    'Agree & disagree',
+    'Discuss both views',
+    'Advantages & Disadvantages',
+    'Two-part questions',
+    'Problems-causes-solutions',
+  ];
+
+  function renderWritingTypeFilters() {
+    const wrap = document.getElementById('writing-type-filters');
+    if (!wrap) return;
+    const bookFilter = state.writingBookFilter !== 'all' ? Number(state.writingBookFilter) : 0;
+    const q = normalizeText(state.writingSearch || state.globalSearch || '');
+
+    // Count items per (task, question_type) matching current book & search
+    const counts = new Map();
+    for (const it of state.writingItems) {
+      if (bookFilter && it.book !== bookFilter) continue;
+      if (q) {
+        const hay = normalizeText(`${it.title} ${it.question_type || ''} ${(it.prompt || []).join(' ')} cam ${it.book} test ${it.test} task ${it.task}`);
+        if (!hay.includes(q)) continue;
+      }
+      if (it.question_type) {
+        const k = `${it.task}|${it.question_type}`;
+        counts.set(k, (counts.get(k) || 0) + 1);
+      }
+    }
+
+    const renderGroup = (taskNum, title, types) => {
+      const pills = types
+        .map((t) => {
+          const val = `${taskNum}|${t}`;
+          const active = state.writingTypeFilters.has(val);
+          const cnt = counts.get(val) || 0;
+          return `
+            <button type="button" class="writing-type-chip ${active ? 'is-active' : ''}" data-wtype="${escapeHtml(val)}" aria-pressed="${active}">
+              <span class="writing-type-check">${active ? '✓' : ''}</span>
+              <span>${escapeHtml(t)}</span>
+              <span class="writing-type-cnt">${cnt}</span>
+            </button>
+          `;
+        })
+        .join('');
+      return `
+        <div class="writing-type-group">
+          <span class="writing-type-group-label">${escapeHtml(title)}</span>
+          <div class="writing-type-chips">${pills}</div>
+        </div>
+      `;
+    };
+
+    const parts = [];
+    if (state.writingTaskFilter === 'all' || state.writingTaskFilter === '1') {
+      parts.push(renderGroup(1, 'Dạng đề Task 1 (7):', WRITING_TASK1_TYPES));
+    }
+    if (state.writingTaskFilter === 'all' || state.writingTaskFilter === '2') {
+      parts.push(renderGroup(2, 'Dạng đề Task 2 (5):', WRITING_TASK2_TYPES));
+    }
+    if (state.writingTypeFilters.size > 0) {
+      parts.push(
+        `<div class="writing-type-clear-row"><button type="button" class="text-btn" id="btn-clear-writing-types">✕ Bỏ lọc dạng đề (${state.writingTypeFilters.size})</button></div>`
+      );
+    }
+    wrap.innerHTML = parts.join('');
+  }
+
   function renderWritingList() {
     const gridEl = document.getElementById('writing-grid');
     const emptyEl = document.getElementById('writing-empty');
     const summaryEl = document.getElementById('writing-result-summary');
     if (!gridEl) return;
 
+    renderWritingTypeFilters();
+
     const q = normalizeText(state.writingSearch || state.globalSearch || '');
     const taskFilter = state.writingTaskFilter;
     const bookFilter = state.writingBookFilter !== 'all' ? Number(state.writingBookFilter) : 0;
+    const activeTypes = state.writingTypeFilters;
 
     // Show newest books first (Cam 21 -> Cam 1)
     const filtered = state.writingItems
       .filter((it) => {
         if (taskFilter !== 'all' && String(it.task) !== String(taskFilter)) return false;
         if (bookFilter && it.book !== bookFilter) return false;
+        if (activeTypes.size > 0 && !activeTypes.has(`${it.task}|${it.question_type || ''}`)) {
+          return false;
+        }
         if (q) {
-          const hay = normalizeText(`${it.title} ${(it.prompt || []).join(' ')} cam ${it.book} test ${it.test} task ${it.task}`);
+          const hay = normalizeText(`${it.title} ${it.question_type || ''} ${(it.prompt || []).join(' ')} cam ${it.book} test ${it.test} task ${it.task}`);
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -6676,7 +6759,8 @@
           <article class="writing-card ${hasDraft ? 'has-draft' : ''}" data-open-writing="${escapeHtml(it.id)}" role="button" tabindex="0">
             <div class="writing-card-top">
               <span class="writing-badge writing-badge-t${it.task}">Task ${it.task}</span>
-              <span class="writing-cam-label">Cam ${it.book} • Test ${it.test}</span>
+              ${it.question_type ? `<span class="writing-type-pill">${escapeHtml(it.question_type)}</span>` : ''}
+              <span class="writing-cam-label">Cam ${it.book} • T${it.test}</span>
               ${hasDraft ? '<span class="writing-draft-tag">✍️ Đã nháp</span>' : ''}
             </div>
             <h3 class="writing-card-title">${escapeHtml(it.title)}</h3>
@@ -6720,6 +6804,7 @@
     if (badgesEl) {
       badgesEl.innerHTML = `
         <span class="writing-badge writing-badge-t${item.task}">Writing Task ${item.task}</span>
+        ${item.question_type ? `<span class="writing-type-pill">${escapeHtml(item.question_type)}</span>` : ''}
         <span class="meta-pill">Cambridge ${item.book}</span>
         <span class="meta-pill">Test ${item.test}</span>
       `;
@@ -7916,7 +8001,31 @@
         const btn = e.target.closest('.seg-btn');
         if (!btn) return;
         state.writingTaskFilter = btn.dataset.value;
+        // Drop selected types from the other task when switching to Task 1 or Task 2
+        if (state.writingTaskFilter !== 'all') {
+          for (const val of Array.from(state.writingTypeFilters)) {
+            if (!val.startsWith(`${state.writingTaskFilter}|`)) {
+              state.writingTypeFilters.delete(val);
+            }
+          }
+        }
         writingTaskSeg.querySelectorAll('.seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        renderWritingList();
+      });
+    }
+    const writingTypeWrap = document.getElementById('writing-type-filters');
+    if (writingTypeWrap) {
+      writingTypeWrap.addEventListener('click', (e) => {
+        if (e.target.closest('#btn-clear-writing-types')) {
+          state.writingTypeFilters.clear();
+          renderWritingList();
+          return;
+        }
+        const chip = e.target.closest('[data-wtype]');
+        if (!chip) return;
+        const val = chip.dataset.wtype;
+        if (state.writingTypeFilters.has(val)) state.writingTypeFilters.delete(val);
+        else state.writingTypeFilters.add(val);
         renderWritingList();
       });
     }
