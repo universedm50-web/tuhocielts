@@ -5,13 +5,31 @@ const fs = require('fs');
 const path = require('path');
 const zlib = require('zlib');
 
-const ROOT = __dirname;
+const ROOT = path.resolve(__dirname);
+const ROOT_WITH_SEP = ROOT.endsWith(path.sep) ? ROOT : ROOT + path.sep;
 const PORT = Number(process.env.PORT) || 5500;
 const SYNC_PIN = String(process.env.SYNC_PIN || '').trim();
 const USER_DATA_DIR = path.join(ROOT, 'user-data');
 const PROGRESS_FILE = path.join(USER_DATA_DIR, 'progress.json');
 const PROGRESS_BACKUP_FILE = path.join(USER_DATA_DIR, 'progress.backup.json');
 const MAX_PROGRESS_BYTES = 10 * 1024 * 1024;
+const ALLOWED_ROOT_FILES = new Set([
+  '/index.html',
+  '/styles.css',
+  '/app.js',
+  '/manifest.json',
+  '/sw.js',
+  '/favicon.ico',
+]);
+const ALLOWED_DIR_PREFIXES = ['/data/', '/images/', '/audio/'];
+
+function isPublicStaticPath(urlPath) {
+  if (!urlPath || urlPath.includes('\0')) return false;
+  // Block hidden files/folders (e.g. /.git, /.jumpinto-profile) anywhere in path
+  if (urlPath.split('/').some((seg) => seg.startsWith('.'))) return false;
+  if (ALLOWED_ROOT_FILES.has(urlPath)) return true;
+  return ALLOWED_DIR_PREFIXES.some((prefix) => urlPath.startsWith(prefix));
+}
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
@@ -37,7 +55,7 @@ const MAX_CACHE_ENTRIES = 200;
 // Bounded LRU cache: filePath -> { mtimeMs, size, etag, raw, gzip, br }
 const cache = new Map();
 
-function loadEntry(filePath, stat) {
+async function loadEntryAsync(filePath, stat) {
   const hit = cache.get(filePath);
   if (hit && hit.mtimeMs === stat.mtimeMs && hit.size === stat.size) {
     // Refresh LRU position
@@ -45,7 +63,7 @@ function loadEntry(filePath, stat) {
     cache.set(filePath, hit);
     return hit;
   }
-  const raw = fs.readFileSync(filePath);
+  const raw = await fs.promises.readFile(filePath);
   const entry = {
     mtimeMs: stat.mtimeMs,
     size: stat.size,
@@ -83,17 +101,17 @@ function prewarmCoreAssets() {
     'index.html',
     'styles.css',
     'app.js',
+    'sw.js',
     path.join('data', 'db.json'),
-    path.join('data', 'vocab-extra.json'),
   ];
   let idx = 0;
   const step = () => {
     if (idx >= coreFiles.length) return;
     const fp = path.join(ROOT, coreFiles[idx++]);
-    fs.stat(fp, (err, stat) => {
+    fs.stat(fp, async (err, stat) => {
       if (!err && stat.isFile()) {
         try {
-          const entry = loadEntry(fp, stat);
+          const entry = await loadEntryAsync(fp, stat);
           if (entry.raw.length > 1024) compressed(entry, 'br');
         } catch (_) {}
       }
@@ -136,18 +154,20 @@ function handleProgressApi(req, res) {
   if (req.method === 'PUT' || req.method === 'POST') {
     const chunks = [];
     let totalBytes = 0;
+    let aborted = false;
     req.on('data', (chunk) => {
+      if (aborted) return;
       totalBytes += chunk.length;
       if (totalBytes > MAX_PROGRESS_BYTES) {
+        aborted = true;
+        sendJson(res, 413, { error: 'PAYLOAD_TOO_LARGE' });
         req.destroy();
         return;
       }
       chunks.push(chunk);
     });
     req.on('end', () => {
-      if (totalBytes > MAX_PROGRESS_BYTES) {
-        return sendJson(res, 413, { error: 'PAYLOAD_TOO_LARGE' });
-      }
+      if (aborted) return;
       try {
         const rawStr = Buffer.concat(chunks).toString('utf8');
         const parsed = JSON.parse(rawStr);
@@ -187,20 +207,21 @@ http
       return handleProgressApi(req, res);
     }
 
-    // Never expose personal progress folder directly as static files
-    if (urlPath === '/user-data' || urlPath.startsWith('/user-data/')) {
-      res.writeHead(403);
-      return res.end('Forbidden');
-    }
-
     if (urlPath.endsWith('/')) urlPath += 'index.html';
-    const filePath = path.normalize(path.join(ROOT, urlPath));
-    if (!filePath.startsWith(ROOT)) {
+
+    // Only serve explicitly public static assets (blocks /user-data, /.git, /.jumpinto-profile, /raw, scripts, etc.)
+    if (!isPublicStaticPath(urlPath)) {
       res.writeHead(403);
       return res.end('Forbidden');
     }
 
-    fs.stat(filePath, (err, stat) => {
+    const filePath = path.resolve(ROOT, '.' + urlPath);
+    if (filePath !== ROOT && !filePath.startsWith(ROOT_WITH_SEP)) {
+      res.writeHead(403);
+      return res.end('Forbidden');
+    }
+
+    fs.stat(filePath, async (err, stat) => {
       if (err || !stat.isFile()) {
         res.writeHead(404);
         return res.end('Not found');
@@ -249,7 +270,7 @@ http
 
       let entry;
       try {
-        entry = loadEntry(filePath, stat);
+        entry = await loadEntryAsync(filePath, stat);
       } catch (_) {
         res.writeHead(500);
         return res.end('Read error');
@@ -257,6 +278,7 @@ http
 
       const headers = {
         'Content-Type': TYPES[ext] || 'application/octet-stream',
+        'X-Content-Type-Options': 'nosniff',
         // Ảnh tĩnh cache 1 ngày; code/data hỏi lại qua ETag -> 304 tức thì khi không đổi
         'Cache-Control': LONG_CACHE_EXTS.has(ext) ? 'public, max-age=86400' : 'no-cache',
         ETag: entry.etag,

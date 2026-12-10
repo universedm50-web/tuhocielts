@@ -33,7 +33,7 @@
   <!-- Font tải không chặn việc vẽ trang -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="./styles.css?v=70" />
+  <link rel="stylesheet" href="./styles.css?v=73" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -509,15 +509,15 @@
                   <svg class="ui-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" x2="12" y1="17" y2="22"/><path d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"/></svg>
                   <span>Theo giọng</span>
                 </button>
-                <button type="button" id="audio-btn-mark-current" class="audio-toggle-btn" title="Đánh dấu câu đang phát vào mục Câu cần ôn (Phím M)">
+                <button type="button" id="audio-btn-mark-current" class="audio-toggle-btn" title="Đánh dấu / Bỏ đánh dấu câu đang phát vào mục Câu cần ôn (Phím ↓ hoặc M)">
                   <svg class="ui-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
-                  <span>Lưu câu (M)</span>
+                  <span>Lưu câu (↓)</span>
                 </button>
                 <button type="button" id="audio-btn-play-marked" class="audio-toggle-btn audio-mobile-secondary hidden" title="Chỉ phát lặp lại những câu bạn đã đánh dấu trong bài này">
                   <svg class="ui-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
                   <span>Lặp câu đã lưu</span>
                 </button>
-                <button type="button" class="audio-hint-btn audio-mobile-secondary" aria-label="Xem phím tắt audio" data-tooltip="Space: Phát/Dừng • ← →: Câu trước/sau • ↑: Nghe lại • M: Lưu câu" title="Phím tắt: Space (Phát/Dừng) • ← → (Câu trước/sau) • ↑ (Nghe lại) • M (Lưu câu)">?</button>
+                <button type="button" class="audio-hint-btn audio-mobile-secondary" aria-label="Xem phím tắt audio" data-tooltip="Space: Phát/Dừng • ← →: Câu trước/sau • ↑: Nghe lại • ↓ / M: Lưu câu" title="Phím tắt: Space (Phát/Dừng) • ← → (Câu trước/sau) • ↑ (Nghe lại) • ↓ hoặc M (Lưu câu)">?</button>
               </div>
             </div>
             <div id="passage-reader-body" class="reader-body"></div>
@@ -544,6 +544,28 @@
             </div>
 
             <div id="passage-tab-content"></div>
+          </div>
+
+          <!-- Study Mode Bottom Question Navigator Bar -->
+          <div id="study-q-nav" class="study-q-nav hidden" role="navigation" aria-label="Điều hướng nhanh câu hỏi">
+            <button type="button" id="study-q-flag-btn" class="study-q-flag-btn" title="Đánh dấu xem lại câu đang chọn (Alt + F)" aria-label="Đánh dấu xem lại câu đang chọn" aria-pressed="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+                <line x1="4" y1="22" x2="4" y2="15" />
+              </svg>
+            </button>
+            <div id="study-q-nav-list" class="study-q-nav-list"></div>
+            <div class="study-timer" id="study-timer" aria-label="Đồng hồ làm bài">
+              <select id="study-timer-preset" class="study-timer-preset" title="Chọn mốc thời gian" aria-label="Chọn thời gian bấm giờ">
+                <option value="1200">20m</option>
+                <option value="1800">30m</option>
+                <option value="3600">60m</option>
+                <option value="0">Xuôi</option>
+              </select>
+              <span id="study-timer-display" class="study-timer-display" title="Thời gian làm bài">20:00</span>
+              <button type="button" id="study-timer-toggle" class="study-timer-btn" title="Bắt đầu / Tạm dừng đồng hồ" aria-label="Bắt đầu hoặc tạm dừng đồng hồ">▶</button>
+              <button type="button" id="study-timer-reset" class="study-timer-btn" title="Đặt lại đồng hồ" aria-label="Đặt lại đồng hồ">↺</button>
+            </div>
           </div>
         </div>
       </div>
@@ -851,6 +873,19 @@
           </div>
 
           <div class="filter-group">
+            <span class="filter-label">Bài học:</span>
+            <select id="srs-filter-book" class="select-control" aria-label="Lọc SRS theo cuốn Cambridge">
+              <option value="all">Tất cả Cam</option>
+            </select>
+            <select id="srs-filter-test" class="select-control" aria-label="Lọc SRS theo Test">
+              <option value="all">Tất cả Test</option>
+            </select>
+            <select id="srs-filter-part" class="select-control" aria-label="Lọc SRS theo Passage hoặc Part">
+              <option value="all">Tất cả phần</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
             <span class="srs-progress-pill" id="srs-progress-pill">0 từ cần ôn</span>
           </div>
         </div>
@@ -880,9 +915,15 @@
           </div>
 
           <div class="filter-group">
-            <span class="filter-label">Cuốn sách:</span>
-            <select id="bm-filter-book" class="select-control">
-              <option value="all">Tất cả Cambridge (1–21)</option>
+            <span class="filter-label">Bài học:</span>
+            <select id="bm-filter-book" class="select-control" aria-label="Lọc câu cần ôn theo cuốn Cambridge">
+              <option value="all">Tất cả Cam</option>
+            </select>
+            <select id="bm-filter-test" class="select-control" aria-label="Lọc câu cần ôn theo Test">
+              <option value="all">Tất cả Test</option>
+            </select>
+            <select id="bm-filter-part" class="select-control" aria-label="Lọc câu cần ôn theo Passage hoặc Part">
+              <option value="all">Tất cả phần</option>
             </select>
           </div>
 
@@ -1156,7 +1197,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=74" defer></script>
+  <script src="./app.js?v=82" defer></script>
 </body>
 </html>
 

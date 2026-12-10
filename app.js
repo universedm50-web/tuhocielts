@@ -94,6 +94,9 @@
     srs: {
       mode: 'flashcard', // 'flashcard' | 'cloze' | 'audio'
       scope: 'due', // 'due' | 'all_flagged' | 'listening' | 'reading'
+      bookFilter: 'all',
+      testFilter: 'all',
+      partFilter: 'all',
       queue: [],
       idx: 0,
       revealed: false,
@@ -106,6 +109,8 @@
     bmSkillFilter: 'all',
     bmStatusFilter: 'unresolved',
     bmBookFilter: 'all',
+    bmTestFilter: 'all',
+    bmPartFilter: 'all',
     bmQuickSearch: '',
     bmClip: { activeId: '', start: 0, end: 0, loop: false, speed: 1 },
     sentenceMarkMode: false,
@@ -151,6 +156,10 @@
       activeSyncIdx: -1,
       loopSentence: false,
       autoScroll: true,
+      wasViewingListening: false,
+      lockIdx: -1,
+      lockUntil: 0,
+      rafId: 0,
     },
     // Modal state
     modalPassageId: null,
@@ -694,18 +703,80 @@
     el.textContent = text;
   }
 
-  function loadAllQuizAnswersRaw() {
+  const QUIZ_SCORES_STORAGE_KEY = 'ielts_kb_quiz_scores_v1';
+
+  function loadJsonStorageObj(key) {
     try {
-      const raw = localStorage.getItem(QUIZ_STORAGE_KEY);
-      return raw ? JSON.parse(raw) : {};
+      const raw = localStorage.getItem(key);
+      const parsed = raw ? JSON.parse(raw) : {};
+      return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
     } catch (_) {
       return {};
     }
   }
 
+  function loadAllQuizAnswersRaw() {
+    return loadJsonStorageObj(QUIZ_STORAGE_KEY);
+  }
+
+  function loadAllQuizScores() {
+    return loadJsonStorageObj(QUIZ_SCORES_STORAGE_KEY);
+  }
+
+  function savePassageQuizScore(passageId, correct, total) {
+    if (!passageId || !total || total <= 0) return;
+    const all = loadAllQuizScores();
+    const prev = all[passageId];
+    const prevBest = prev && typeof prev.bestCorrect === 'number' ? prev.bestCorrect : -1;
+    all[passageId] = {
+      correct,
+      total,
+      bestCorrect: Math.max(prevBest, correct),
+      updatedAt: new Date().toISOString(),
+    };
+    try {
+      localStorage.setItem(QUIZ_SCORES_STORAGE_KEY, JSON.stringify(all));
+    } catch (_) {}
+    scheduleServerSync();
+  }
+
+  function clearPassageQuizScore(passageId) {
+    if (!passageId) return;
+    const all = loadAllQuizScores();
+    if (Object.prototype.hasOwnProperty.call(all, passageId)) {
+      delete all[passageId];
+      try {
+        localStorage.setItem(QUIZ_SCORES_STORAGE_KEY, JSON.stringify(all));
+      } catch (_) {}
+      scheduleServerSync();
+    }
+  }
+
+  function estimateIeltsBand(correct, total, skill) {
+    if (!total || total <= 0) return null;
+    const scaled = Math.round((correct / total) * 40);
+    const isListening = String(skill || '').toLowerCase() === 'listening';
+    // Official IELTS Listening & Academic Reading band conversion thresholds (out of 40)
+    const table = isListening
+      ? [
+          [39, 9.0], [37, 8.5], [35, 8.0], [32, 7.5], [30, 7.0],
+          [26, 6.5], [23, 6.0], [18, 5.5], [16, 5.0], [13, 4.5],
+          [10, 4.0], [6, 3.5], [4, 3.0],
+        ]
+      : [
+          [39, 9.0], [37, 8.5], [35, 8.0], [33, 7.5], [30, 7.0],
+          [27, 6.5], [23, 6.0], [19, 5.5], [15, 5.0], [13, 4.5],
+          [10, 4.0], [8, 3.5], [6, 3.0],
+        ];
+    for (const [minScore, band] of table) {
+      if (scaled >= minScore) return band.toFixed(1);
+    }
+    return '2.5';
+  }
+
   function buildProgressPayload() {
     return {
-      version: 2,
+      version: 3,
       updated_at: new Date().toISOString(),
       masteredVocab: Array.from(state.progress.masteredVocab),
       masteredCollocations: Array.from(state.progress.masteredCollocations),
@@ -719,6 +790,9 @@
       vocabSrs: state.progress.vocabSrs || {},
       vocabNotes: state.progress.vocabNotes || {},
       quizAnswers: loadAllQuizAnswersRaw(),
+      quizScores: loadAllQuizScores(),
+      writingDrafts: loadJsonStorageObj('ielts_kb_writing_drafts_v1'),
+      speakingNotes: loadJsonStorageObj('ielts_kb_speaking_notes_v1'),
     };
   }
 
@@ -730,7 +804,10 @@
       (payload.flaggedVocab && payload.flaggedVocab.length > 0) ||
       (payload.flaggedQuestions && payload.flaggedQuestions.length > 0) ||
       (payload.savedSentences && payload.savedSentences.length > 0) ||
-      (payload.quizAnswers && Object.keys(payload.quizAnswers).length > 0)
+      (payload.quizAnswers && Object.keys(payload.quizAnswers).length > 0) ||
+      (payload.quizScores && Object.keys(payload.quizScores).length > 0) ||
+      (payload.writingDrafts && Object.keys(payload.writingDrafts).length > 0) ||
+      (payload.speakingNotes && Object.keys(payload.speakingNotes).length > 0)
     );
   }
 
@@ -767,6 +844,21 @@
             state.quizByPassage[pid].answers = { ...(ans || {}) };
           }
         }
+      }
+      if (parsed.quizScores && typeof parsed.quizScores === 'object') {
+        try {
+          localStorage.setItem(QUIZ_SCORES_STORAGE_KEY, JSON.stringify(parsed.quizScores));
+        } catch (_) {}
+      }
+      if (parsed.writingDrafts && typeof parsed.writingDrafts === 'object') {
+        try {
+          localStorage.setItem('ielts_kb_writing_drafts_v1', JSON.stringify(parsed.writingDrafts));
+        } catch (_) {}
+      }
+      if (parsed.speakingNotes && typeof parsed.speakingNotes === 'object') {
+        try {
+          localStorage.setItem('ielts_kb_speaking_notes_v1', JSON.stringify(parsed.speakingNotes));
+        } catch (_) {}
       }
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
@@ -869,17 +961,8 @@
 
   function exportProgress() {
     const payload = {
-      version: 1,
+      ...buildProgressPayload(),
       exported_at: new Date().toISOString(),
-      masteredVocab: Array.from(state.progress.masteredVocab),
-      masteredCollocations: Array.from(state.progress.masteredCollocations),
-      masteredPhrasalVerbs: Array.from(state.progress.masteredPhrasalVerbs),
-      completedPassages: Array.from(state.progress.completedPassages),
-      flaggedVocab: Array.from(state.progress.flaggedVocab),
-      flaggedCollocations: Array.from(state.progress.flaggedCollocations),
-      flaggedPhrasalVerbs: Array.from(state.progress.flaggedPhrasalVerbs),
-      flaggedQuestions: Array.from(state.progress.flaggedQuestions),
-      savedSentences: Array.from(state.progress.savedSentences.values()),
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], {
       type: 'application/json',
@@ -893,7 +976,7 @@
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
-    showToast('Đã xuất file tiến độ JSON thành công.');
+    showToast('Đã xuất đầy đủ tiến độ (từ vựng, SRS, bài làm, Writing & Speaking) ra JSON.');
   }
 
   function importProgressFile(file) {
@@ -905,30 +988,18 @@
         if (
           !Array.isArray(parsed.masteredVocab) &&
           !Array.isArray(parsed.masteredCollocations) &&
-          !Array.isArray(parsed.completedPassages)
+          !Array.isArray(parsed.completedPassages) &&
+          !(parsed.quizAnswers && typeof parsed.quizAnswers === 'object')
         ) {
           throw new Error('Định dạng JSON không hợp lệ.');
         }
         if (!window.confirm('Nhập file JSON sẽ ghi đè toàn bộ tiến độ học hiện tại. Bạn có chắc chắn muốn tiếp tục không?')) {
           return;
         }
-        state.progress.masteredVocab = migrateVocabKeys(parsed.masteredVocab || []);
-        state.progress.masteredCollocations = new Set(parsed.masteredCollocations || []);
-        state.progress.masteredPhrasalVerbs = new Set(parsed.masteredPhrasalVerbs || []);
-        state.progress.completedPassages = new Set(parsed.completedPassages || []);
-        state.progress.flaggedVocab = migrateVocabKeys(parsed.flaggedVocab || []);
-        state.progress.flaggedCollocations = new Set(parsed.flaggedCollocations || []);
-        state.progress.flaggedPhrasalVerbs = new Set(parsed.flaggedPhrasalVerbs || []);
-        state.progress.flaggedQuestions = new Set(parsed.flaggedQuestions || []);
-        state.progress.savedSentences = new Map();
-        if (Array.isArray(parsed.savedSentences)) {
-          for (const item of parsed.savedSentences) {
-            if (item && item.id) state.progress.savedSentences.set(item.id, item);
-          }
-        }
+        applyProgressPayload(parsed);
         saveProgress();
         renderAll();
-        showToast('Đã nhập tiến độ học thành công!');
+        showToast('Đã nhập toàn bộ tiến độ học thành công!');
       } catch (err) {
         showToast(`Lỗi nhập file: ${err.message}`);
       }
@@ -1179,9 +1250,44 @@
     } catch (_) {}
   }
 
+  function isViewingListeningPassage() {
+    if (state.activeScreen !== 'cambridge' || !state.selectedPassageId) return false;
+    const camScreen = document.getElementById('screen-cambridge');
+    const passageView = document.getElementById('cam-passage-detail-view');
+    const bar = document.getElementById('listening-audio-bar');
+    if (!camScreen || camScreen.classList.contains('hidden')) return false;
+    if (!passageView || passageView.classList.contains('hidden')) return false;
+    if (!bar || bar.classList.contains('hidden')) return false;
+    const p = state.passagesById.get(state.selectedPassageId);
+    return Boolean(p && String(p.skill || '').toLowerCase() === 'listening' && (p.has_audio || p.audio));
+  }
+
+  function isListeningPortalVisible() {
+    const portal = document.getElementById('return-passage-portal');
+    const audioControls = document.getElementById('return-portal-audio-controls');
+    if (!portal || portal.classList.contains('hidden')) return false;
+    if (!audioControls || audioControls.classList.contains('hidden')) return false;
+    if (state.portalDismissed || state.lastActiveKind !== 'passage' || !state.lastActivePassageId) return false;
+    const p = state.passagesById.get(state.lastActivePassageId);
+    return Boolean(p && String(p.skill || '').toLowerCase() === 'listening' && (p.has_audio || p.audio));
+  }
+
+  function enforceListeningAudioPolicy() {
+    const viewingNow = isViewingListeningPassage();
+    const portalVisible = isListeningPortalVisible();
+    if ((state.audio.wasViewingListening && !viewingNow) || (!viewingNow && !portalVisible)) {
+      stopListeningAudio();
+      syncPortalAudioUI();
+    }
+    state.audio.wasViewingListening = viewingNow;
+  }
+
   function syncReturnPassagePortal() {
     const portal = document.getElementById('return-passage-portal');
-    if (!portal) return;
+    if (!portal) {
+      enforceListeningAudioPolicy();
+      return;
+    }
 
     const pid = state.lastActivePassageId;
     const iconEl = document.getElementById('return-portal-icon');
@@ -1195,6 +1301,7 @@
         state.activeScreen === 'writing' && state.selectedWritingId === pid;
       if (!w || isViewingThisWriting || state.portalDismissed) {
         portal.classList.add('hidden');
+        enforceListeningAudioPolicy();
         return;
       }
       if (iconEl) iconEl.textContent = '✍️';
@@ -1206,6 +1313,7 @@
       }
       if (audioControls) audioControls.classList.add('hidden');
       portal.classList.remove('hidden');
+      enforceListeningAudioPolicy();
       return;
     }
 
@@ -1215,6 +1323,7 @@
         state.activeScreen === 'speaking' && state.selectedSpeakingId === pid;
       if (!s || isViewingThisSpeaking || state.portalDismissed) {
         portal.classList.add('hidden');
+        enforceListeningAudioPolicy();
         return;
       }
       if (iconEl) iconEl.textContent = '🗣️';
@@ -1226,6 +1335,7 @@
       }
       if (audioControls) audioControls.classList.add('hidden');
       portal.classList.remove('hidden');
+      enforceListeningAudioPolicy();
       return;
     }
 
@@ -1235,6 +1345,7 @@
 
     if (!p || isViewingThisPassage || state.portalDismissed) {
       portal.classList.add('hidden');
+      enforceListeningAudioPolicy();
       return;
     }
 
@@ -1257,6 +1368,7 @@
       if (hasAudio) syncPortalAudioUI();
     }
     portal.classList.remove('hidden');
+    enforceListeningAudioPolicy();
   }
 
   function syncPortalAudioUI() {
@@ -1501,7 +1613,50 @@
     return raw;
   }
 
+  let vocabExtraPromise = null;
+  function ensureVocabExtraLoaded() {
+    if (state.vocabExtra || vocabExtraPromise) return vocabExtraPromise;
+    vocabExtraPromise = fetch('./data/vocab-extra.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((rawExtra) => {
+        const extra = rawExtra && rawExtra.v === 2 && rawExtra.d ? rawExtra.d : rawExtra;
+        if (extra && typeof extra === 'object') {
+          state.vocabExtra = extra;
+          state.dirtyScreens.cambridge = true;
+          state.dirtyScreens.bookmarks = true;
+          if (state.activeScreen === 'topics') {
+            const cards = document.querySelectorAll('#vocab-grid .entry-card[data-card-type="vocab"]');
+            for (let i = 0; i < cards.length; i++) {
+              const card = cards[i];
+              if (card.querySelector('.entry-extra-block')) continue;
+              const key = card.getAttribute('data-card-key');
+              const html = renderVocabExtraHtml(key, true);
+              if (html) {
+                const anchor = card.querySelector('.entry-meta-toggles');
+                if (anchor) anchor.insertAdjacentHTML('beforebegin', html);
+              }
+            }
+          } else {
+            state.dirtyScreens.topics = true;
+            if (state.activeScreen === 'cambridge' && state.selectedPassageId && state.passageSubTab === 'vocab') {
+              renderPassageDetail();
+            } else if (state.activeScreen === 'bookmarks' && state.reviewSubTab === 'vocab_srs') {
+              renderSrsVocabPanel();
+            }
+          }
+        }
+      })
+      .catch(() => {
+        vocabExtraPromise = null;
+      });
+    return vocabExtraPromise;
+  }
+
   function renderVocabExtraHtml(key, compact = true) {
+    if (!state.vocabExtra) {
+      ensureVocabExtraLoaded();
+      return '';
+    }
     const extra = getVocabExtra(key);
     if (!extra) return '';
     const rows = [];
@@ -2477,6 +2632,26 @@
     const readingSlots = ['Passage 1', 'Passage 2', 'Passage 3'];
     const listeningSlots = ['Part 1', 'Part 2', 'Part 3', 'Part 4'];
 
+    const quizScores = loadAllQuizScores();
+    const renderSkillBandBadge = (skill, slots) => {
+      let sumCorrect = 0;
+      let sumTotal = 0;
+      let scoredParts = 0;
+      for (const slot of slots) {
+        const p = findSlot(skill, slot);
+        if (!p) continue;
+        const sc = quizScores[p.id];
+        if (sc && sc.total > 0) {
+          sumCorrect += sc.correct;
+          sumTotal += sc.total;
+          scoredParts++;
+        }
+      }
+      if (scoredParts === 0 || sumTotal === 0) return '';
+      const band = estimateIeltsBand(sumCorrect, sumTotal, skill);
+      return `<span class="test-band-badge" title="Tổng điểm các phần đã chấm trong Test này">${sumCorrect}/${sumTotal} · ~Band ${band}</span>`;
+    };
+
     const renderSlotCard = (skill, partLabel) => {
       const p = findSlot(skill, partLabel);
       if (!p) {
@@ -2490,11 +2665,23 @@
         `;
       }
       const isDone = state.progress.completedPassages.has(p.id);
+      const sc = quizScores[p.id];
+      let scoreBadgeHtml = '';
+      if (sc && sc.total > 0) {
+        const ratio = sc.correct / sc.total;
+        const cls = ratio >= 0.8 ? 'is-high' : ratio >= 0.5 ? 'is-mid' : 'is-low';
+        const bestHint =
+          typeof sc.bestCorrect === 'number' && sc.bestCorrect > sc.correct
+            ? ` (cao nhất: ${sc.bestCorrect}/${sc.total})`
+            : '';
+        scoreBadgeHtml = `<span class="passage-score-badge ${cls}" title="Điểm lần chấm gần nhất${bestHint}">🎯 ${sc.correct}/${sc.total}</span>`;
+      }
       return `
         <button type="button" class="part-card ${isDone ? 'is-done' : ''}" data-open-passage="${escapeHtml(p.id)}">
           <div class="part-card-top">
             <span class="part-label">${escapeHtml(p.part)}</span>
             ${p.has_audio ? '<span class="part-audio-badge">🔊 Audio</span>' : ''}
+            ${scoreBadgeHtml}
             ${isDone ? '<span class="part-done-badge">✓ Đã hoàn thành</span>' : ''}
           </div>
           <div class="part-title">${escapeHtml(p.title)}</div>
@@ -2594,14 +2781,20 @@
 
     document.getElementById('book-test-content').innerHTML = `
       <div class="skill-panel">
-        <h2 class="skill-panel-title">📖 Reading (Passages 1–3)</h2>
+        <h2 class="skill-panel-title" style="display:flex;align-items:center;gap:8px;">
+          <span>📖 Reading (Passages 1–3)</span>
+          ${renderSkillBandBadge('reading', readingSlots)}
+        </h2>
         <div class="part-list">
           ${readingSlots.map((slot) => renderSlotCard('reading', slot)).join('')}
         </div>
       </div>
 
       <div class="skill-panel">
-        <h2 class="skill-panel-title">🎧 Listening (Parts 1–4)</h2>
+        <h2 class="skill-panel-title" style="display:flex;align-items:center;gap:8px;">
+          <span>🎧 Listening (Parts 1–4)</span>
+          ${renderSkillBandBadge('listening', listeningSlots)}
+        </h2>
         <div class="part-list">
           ${listeningSlots.map((slot) => renderSlotCard('listening', slot)).join('')}
         </div>
@@ -2869,9 +3062,6 @@
     const existing = state.progress.savedSentences.get(sentKey);
     let added = false;
     if (existing) {
-      if (!window.confirm('Bạn có chắc chắn muốn xóa dấu câu này khỏi danh sách "Câu cần ôn" không?')) {
-        return;
-      }
       state.progress.savedSentences.delete(sentKey);
       showToast('Đã bỏ đánh dấu câu này.');
     } else {
@@ -3009,6 +3199,7 @@
       stopListeningAudio();
       state.audio.passageId = null;
       state.audio.activeSyncIdx = -1;
+      state.audio.wasViewingListening = false;
       return;
     }
 
@@ -3023,6 +3214,38 @@
       if (timeEl) timeEl.textContent = `0:00 / ${formatAudioTime(passage.audio_duration || 0)}`;
       if (playBtn) playBtn.textContent = '▶';
     }
+    state.audio.wasViewingListening = isViewingListeningPassage();
+  }
+
+  function getSentencePlaybackWindow(audioSync, syncIdx, playbackRate = 1) {
+    const seg = Array.isArray(audioSync) ? audioSync[syncIdx] : null;
+    if (!seg) return null;
+    const rawStart = Math.max(0, Number(seg[3]) || 0);
+    const rawEnd = Math.max(rawStart, Number(seg[4]) || rawStart);
+    const prevEnd = syncIdx > 0 ? Math.max(0, Number(audioSync[syncIdx - 1][4]) || 0) : 0;
+    const nextStart =
+      syncIdx + 1 < audioSync.length ? Math.max(rawEnd, Number(audioSync[syncIdx + 1][3]) || Infinity) : Infinity;
+
+    const gapBefore = syncIdx > 0 ? Math.max(0, rawStart - prevEnd) : 0.4;
+    const gapAfter = Number.isFinite(nextStart) ? Math.max(0, nextStart - rawEnd) : 0.4;
+    const rateScale = Math.max(1, Number(playbackRate) || 1);
+
+    // Pre-roll cushion so MP3 seek frame snapping + Whisper onset tightness never clips the first syllable
+    let baseLeadIn;
+    if (gapBefore >= 0.26) baseLeadIn = 0.22;
+    else if (gapBefore >= 0.08) baseLeadIn = Math.max(0.16, gapBefore * 0.85);
+    else baseLeadIn = 0.18;
+    const leadIn = Math.min(0.30, baseLeadIn * rateScale);
+    const start = Math.max(0, rawStart - leadIn);
+
+    // Post-roll cushion so final consonant finishes cleanly without bleeding into next sentence
+    let tailOut;
+    if (gapAfter >= 0.22) tailOut = 0.15;
+    else if (gapAfter >= 0.06) tailOut = Math.min(0.12, gapAfter * 0.65);
+    else tailOut = 0.06;
+    const end = rawEnd + tailOut;
+
+    return { start, end, rawStart, rawEnd };
   }
 
   function playSyncedSentence(syncIdx, shouldScroll = false) {
@@ -3030,12 +3253,14 @@
     const audioEl = document.getElementById('listening-audio-el');
     if (!p || !audioEl || !Array.isArray(p.audio_sync) || !p.audio_sync[syncIdx]) return;
 
-    const [, , , st] = p.audio_sync[syncIdx];
-    const targetTime = Math.max(0, Number(st) || 0);
+    const win = getSentencePlaybackWindow(p.audio_sync, syncIdx, audioEl.playbackRate || 1);
+    if (!win) return;
 
     const seekAndPlay = () => {
+      state.audio.lockIdx = syncIdx;
+      state.audio.lockUntil = performance.now() + 550;
       try {
-        audioEl.currentTime = targetTime;
+        audioEl.currentTime = win.start;
       } catch (_) {}
       updateActiveSyncSentence(syncIdx, shouldScroll);
       audioEl.play().catch(() => {});
@@ -3134,16 +3359,76 @@
       scrollBtn.classList.toggle('is-active', state.audio.autoScroll);
     });
 
+    const stopAudioRaf = () => {
+      if (state.audio.rafId) {
+        cancelAnimationFrame(state.audio.rafId);
+        state.audio.rafId = 0;
+      }
+    };
+
+    const checkLoopBounds = () => {
+      if (audioEl.paused) return false;
+      const p = state.passagesById.get(state.audio.passageId);
+      if (!p || !Array.isArray(p.audio_sync) || p.audio_sync.length === 0) return false;
+      const cur = audioEl.currentTime || 0;
+
+      // Play ONLY marked sentences loop mode
+      if (state.playMarkedOnly) {
+        const marked = getMarkedSyncIndices(p.id);
+        if (marked.length > 0 && state.audio.activeSyncIdx >= 0) {
+          const win = getSentencePlaybackWindow(p.audio_sync, state.audio.activeSyncIdx, audioEl.playbackRate || 1);
+          if (win && cur >= win.end) {
+            const pos = marked.indexOf(state.audio.activeSyncIdx);
+            const nextSyncIdx = marked[(pos + 1) % marked.length];
+            playSyncedSentence(nextSyncIdx, true);
+            return true;
+          }
+        }
+      }
+
+      // Single-sentence loop mode (Shadowing) — 16ms precision with pre-roll + highlight lock
+      if (state.audio.loopSentence && state.audio.activeSyncIdx >= 0) {
+        const win = getSentencePlaybackWindow(p.audio_sync, state.audio.activeSyncIdx, audioEl.playbackRate || 1);
+        if (win && cur >= win.end) {
+          state.audio.lockIdx = state.audio.activeSyncIdx;
+          state.audio.lockUntil = performance.now() + 550;
+          try {
+            audioEl.currentTime = win.start;
+          } catch (_) {}
+          return true;
+        }
+      }
+      return false;
+    };
+
+    const startAudioRaf = () => {
+      stopAudioRaf();
+      const tick = () => {
+        if (audioEl.paused) {
+          state.audio.rafId = 0;
+          return;
+        }
+        if (state.audio.loopSentence || state.playMarkedOnly) {
+          checkLoopBounds();
+        }
+        state.audio.rafId = requestAnimationFrame(tick);
+      };
+      state.audio.rafId = requestAnimationFrame(tick);
+    };
+
     audioEl.addEventListener('play', () => {
       if (playBtn) playBtn.textContent = '⏸';
+      startAudioRaf();
     });
 
     audioEl.addEventListener('pause', () => {
       if (playBtn) playBtn.textContent = '▶';
+      stopAudioRaf();
     });
 
     audioEl.addEventListener('ended', () => {
       if (playBtn) playBtn.textContent = '▶';
+      stopAudioRaf();
       updateActiveSyncSentence(-1, false);
     });
 
@@ -3154,31 +3439,13 @@
       const p = state.passagesById.get(state.audio.passageId);
       if (!p || !Array.isArray(p.audio_sync) || p.audio_sync.length === 0) return;
 
+      if (checkLoopBounds()) return;
+
+      // Never let pre-roll or single-sentence loop overwrite the locked active sentence highlight
+      if (state.audio.loopSentence && state.audio.activeSyncIdx >= 0) return;
+      if (state.audio.lockIdx >= 0 && performance.now() < state.audio.lockUntil) return;
+
       const cur = audioEl.currentTime || 0;
-
-      // Play ONLY marked sentences loop mode
-      if (state.playMarkedOnly) {
-        const marked = getMarkedSyncIndices(p.id);
-        if (marked.length > 0 && state.audio.activeSyncIdx >= 0) {
-          const activeSeg = p.audio_sync[state.audio.activeSyncIdx];
-          if (activeSeg && cur >= activeSeg[4] + 0.12) {
-            const pos = marked.indexOf(state.audio.activeSyncIdx);
-            const nextSyncIdx = marked[(pos + 1) % marked.length];
-            playSyncedSentence(nextSyncIdx, true);
-            return;
-          }
-        }
-      }
-
-      // Single-sentence loop mode (Shadowing)
-      if (state.audio.loopSentence && state.audio.activeSyncIdx >= 0) {
-        const activeSeg = p.audio_sync[state.audio.activeSyncIdx];
-        if (activeSeg && cur >= activeSeg[4] + 0.12) {
-          audioEl.currentTime = activeSeg[3];
-          return;
-        }
-      }
-
       const idx = findSyncIndexAtTime(p.audio_sync, cur);
       if (idx !== state.audio.activeSyncIdx) {
         updateActiveSyncSentence(idx, !audioEl.paused);
@@ -3186,11 +3453,11 @@
     });
 
     // Keyboard shortcuts for Listening player:
-    // Space = Play/Pause, ArrowLeft = Previous sentence, ArrowRight = Next sentence, ArrowUp = Replay current sentence, M = Mark sentence
+    // Space = Play/Pause, ArrowLeft = Previous sentence, ArrowRight = Next sentence, ArrowUp = Replay current sentence, ArrowDown / M = Mark sentence
     document.addEventListener('keydown', (e) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       const key = e.key;
-      if (key !== ' ' && key !== 'ArrowLeft' && key !== 'ArrowRight' && key !== 'ArrowUp' && key !== 'm' && key !== 'M') return;
+      if (key !== ' ' && key !== 'ArrowLeft' && key !== 'ArrowRight' && key !== 'ArrowUp' && key !== 'ArrowDown' && key !== 'm' && key !== 'M') return;
 
       // Skip when user is typing in an input/textarea/select/contenteditable
       const activeEl = document.activeElement;
@@ -3200,16 +3467,17 @@
         if (tag === 'INPUT' && activeEl.id !== 'audio-seek-bar') return;
       }
 
-      // Only active when Listening audio bar is visible on screen
-      const bar = document.getElementById('listening-audio-bar');
-      const passageView = document.getElementById('cam-passage-detail-view');
-      if (!bar || bar.classList.contains('hidden')) return;
-      if (passageView && passageView.classList.contains('hidden')) return;
+      // Only active when user is actually viewing the Listening passage screen (not on other tabs/screens/modals)
+      if (!isViewingListeningPassage()) return;
+      if (state.cmdPalette && state.cmdPalette.open) return;
+      const ctxModal = document.getElementById('context-modal');
+      if (ctxModal && !ctxModal.classList.contains('hidden')) return;
+      if (state.audio.passageId !== state.selectedPassageId) return;
 
       const p = state.passagesById.get(state.audio.passageId);
       if (!p || !p.audio) return;
 
-      if (key === 'm' || key === 'M') {
+      if (key === 'ArrowDown' || key === 'm' || key === 'M') {
         e.preventDefault();
         bookmarkCurrentListeningSentence();
         return;
@@ -4400,10 +4668,18 @@
         showExplanations: false,
         revealedQs: new Set(),
         explainedQs: new Set(),
+        flaggedQs: new Set(),
+        activeQ: '',
       };
     }
     if (!state.quizByPassage[passageId].explainedQs) {
       state.quizByPassage[passageId].explainedQs = new Set();
+    }
+    if (!state.quizByPassage[passageId].flaggedQs) {
+      state.quizByPassage[passageId].flaggedQs = new Set();
+    }
+    if (typeof state.quizByPassage[passageId].activeQ !== 'string') {
+      state.quizByPassage[passageId].activeQ = '';
     }
     return state.quizByPassage[passageId];
   }
@@ -5186,7 +5462,7 @@
                 : '';
               const showKey = (qState.checked && val !== correctAns) || qState.showAnswers || isRevealed;
               return `
-                <div class="ji-q-block ${blockCls}">
+                <div class="ji-q-block ${blockCls}" data-q-anchor="${escapeHtml(it.num)}">
                   <div class="ji-q-stem">
                     <span class="ji-q-circle ${blockCls}">${escapeHtml(digits)}</span>
                     <div class="ji-q-stem-text">${escapeHtml(it.text)}</div>
@@ -5254,7 +5530,7 @@
 
       bodyHtml = `
         <div class="ji-q-list">
-          <div class="ji-q-block ${blockCls}">
+          <div class="ji-q-block ${blockCls}" data-q-anchors="${escapeHtml(items.map((it) => it.num).join(','))}">
             <div class="ji-q-stem">
               <span class="ji-q-circle ${blockCls}">${escapeHtml(numsLabel)}</span>
               <div class="ji-q-stem-text">${escapeHtml(stem)}</div>
@@ -5314,7 +5590,7 @@
                 : '';
               const showKey = (qState.checked && val !== correctAns) || qState.showAnswers || isRevealed;
               return `
-                <div class="ji-q-block ${blockCls}">
+                <div class="ji-q-block ${blockCls}" data-q-anchor="${escapeHtml(it.num)}">
                   <div class="ji-q-stem">
                     <span class="ji-q-circle ${blockCls}">${escapeHtml(digits)}</span>
                     <div class="ji-q-stem-text">${escapeHtml(stem)}</div>
@@ -5369,7 +5645,7 @@
               const rowCls = qState.checked ? (isRight ? 'is-correct' : 'is-wrong') : '';
               const showKey = (qState.checked && !isRight) || qState.showAnswers || isRevealed;
               return `
-                <div class="ji-matching-row ${rowCls}" style="flex-wrap:wrap;">
+                <div class="ji-matching-row ${rowCls}" data-q-anchor="${escapeHtml(it.num)}" style="flex-wrap:wrap;">
                   <div class="ji-matching-left">
                     <span class="ji-q-circle ${rowCls}">${escapeHtml(digits)}</span>
                     <span>${escapeHtml(it.text)}</span>
@@ -5409,7 +5685,7 @@
               const cls = qState.checked ? (isRight ? 'is-correct' : 'is-wrong') : '';
               const showKey = (qState.checked && !isRight) || qState.showAnswers || isRevealed;
               return `
-                <div class="ji-q-block ${cls}">
+                <div class="ji-q-block ${cls}" data-q-anchor="${escapeHtml(it.num)}">
                   <div class="ji-q-stem">
                     <span class="ji-q-circle ${cls}">${escapeHtml(digits)}</span>
                     <div class="ji-q-stem-text">${escapeHtml(it.text)}</div>
@@ -5629,6 +5905,7 @@
           stemRevealAdded.add(mg.groupKey);
           const stemRow = findStemRowFor(btn);
           if (stemRow) {
+            stemRow.dataset.qAnchors = mg.nums.map((n) => `Q${n}`).join(',');
             const revBtn = createRevealBtnEl(mg.groupKey, isRevealed);
             stemRow.appendChild(revBtn);
             stemRow.appendChild(createExpBtnEl(mg.groupKey, isExpOpen));
@@ -5686,6 +5963,7 @@
           stemRevealAdded.add(qNum);
           const stemRow = findStemRowFor(btn);
           if (stemRow) {
+            stemRow.dataset.qAnchor = qNum;
             const revBtn = createRevealBtnEl(qNum, isRevealed);
             stemRow.appendChild(revBtn);
             stemRow.appendChild(createExpBtnEl(qNum, isExpOpen));
@@ -5860,6 +6138,247 @@
     if (hasRawHtml) {
       hydrateRawJumpIntoHtml(container, p, qState);
     }
+
+    renderStudyQuestionNav(p);
+  }
+
+  function collectPassageQuestionNavItems(p, qState) {
+    const qGroups = Array.isArray(p?.questions) ? p.questions : [];
+    const result = [];
+    for (let gIdx = 0; gIdx < qGroups.length; gIdx++) {
+      const grp = qGroups[gIdx];
+      const items = Array.isArray(grp.items) ? grp.items : [];
+      const parsedInst = parseGroupInstruction(grp.instruction);
+      const gType = detectGroupType(grp, parsedInst);
+
+      if (gType === 'multi_checkbox') {
+        const groupKey = `__multi_${gIdx}`;
+        const picked = Array.isArray(qState.answers[groupKey]) ? qState.answers[groupKey] : [];
+        const expectedSet = new Set(items.map((it) => String(it.answer || '').trim().toUpperCase()));
+        const correctCount = picked.filter((ch) => expectedSet.has(String(ch).toUpperCase())).length;
+        items.forEach((it, idx) => {
+          const digits = stripQNumDigits(it.num);
+          result.push({
+            qNum: it.num,
+            digits: digits || String(it.num || ''),
+            groupKey,
+            answered: idx < picked.length,
+            status: qState.checked ? (idx < correctCount ? 'correct' : 'wrong') : '',
+          });
+        });
+      } else {
+        for (const it of items) {
+          const digits = stripQNumDigits(it.num);
+          const userVal = qState.answers[it.num];
+          const answered = typeof userVal === 'string' && userVal.trim().length > 0;
+          const status = qState.checked
+            ? checkSingleAnswer(userVal, it.answer)
+              ? 'correct'
+              : 'wrong'
+            : '';
+          result.push({
+            qNum: it.num,
+            digits: digits || String(it.num || ''),
+            groupKey: '',
+            answered,
+            status,
+          });
+        }
+      }
+    }
+    return result;
+  }
+
+  function renderStudyQuestionNav(p) {
+    const navEl = document.getElementById('study-q-nav');
+    const listEl = document.getElementById('study-q-nav-list');
+    const flagBtn = document.getElementById('study-q-flag-btn');
+    const ws = document.getElementById('passage-workspace');
+    if (!navEl || !listEl) return;
+
+    if (!p) {
+      navEl.classList.add('hidden');
+      if (ws) ws.classList.remove('has-study-q-nav');
+      listEl.innerHTML = '';
+      return;
+    }
+
+    const qState = getQuizState(p.id);
+    const items = collectPassageQuestionNavItems(p, qState);
+    if (items.length === 0) {
+      navEl.classList.add('hidden');
+      if (ws) ws.classList.remove('has-study-q-nav');
+      listEl.innerHTML = '';
+      return;
+    }
+
+    if (!qState.activeQ || !items.some((it) => it.qNum === qState.activeQ)) {
+      qState.activeQ = items[0].qNum;
+    }
+
+    navEl.classList.remove('hidden');
+    if (ws) ws.classList.add('has-study-q-nav');
+
+    listEl.innerHTML = items
+      .map((it) => {
+        const cls = ['study-q-num-btn'];
+        if (it.qNum === qState.activeQ) cls.push('is-active');
+        if (it.answered) cls.push('is-answered');
+        if (it.status === 'correct') cls.push('is-correct');
+        if (it.status === 'wrong') cls.push('is-wrong');
+        if (qState.flaggedQs.has(it.qNum)) cls.push('is-flagged');
+        return `<button type="button" class="${cls.join(' ')}" data-study-q="${escapeHtml(it.qNum)}" title="Nhảy tới câu ${escapeHtml(it.digits)} (Chuột phải để cắm cờ)">${escapeHtml(it.digits)}</button>`;
+      })
+      .join('');
+
+    if (flagBtn) {
+      const isCurFlagged = qState.flaggedQs.has(qState.activeQ);
+      flagBtn.classList.toggle('is-flagged', isCurFlagged);
+      flagBtn.setAttribute('aria-pressed', isCurFlagged ? 'true' : 'false');
+    }
+  }
+
+  function syncStudyQuestionNavStates() {
+    if (!state.selectedPassageId) return;
+    const p = state.passagesById.get(state.selectedPassageId);
+    if (!p) return;
+    const navEl = document.getElementById('study-q-nav');
+    const listEl = document.getElementById('study-q-nav-list');
+    const flagBtn = document.getElementById('study-q-flag-btn');
+    if (!navEl || !listEl || navEl.classList.contains('hidden')) return;
+
+    const qState = getQuizState(p.id);
+    const items = collectPassageQuestionNavItems(p, qState);
+    const byQ = new Map(items.map((it) => [it.qNum, it]));
+
+    listEl.querySelectorAll('.study-q-num-btn').forEach((btn) => {
+      const qNum = btn.dataset.studyQ;
+      const it = byQ.get(qNum);
+      if (!it) return;
+      btn.classList.toggle('is-active', qNum === qState.activeQ);
+      btn.classList.toggle('is-answered', it.answered);
+      btn.classList.toggle('is-correct', it.status === 'correct');
+      btn.classList.toggle('is-wrong', it.status === 'wrong');
+      btn.classList.toggle('is-flagged', qState.flaggedQs.has(qNum));
+    });
+
+    if (flagBtn) {
+      const isCurFlagged = qState.flaggedQs.has(qState.activeQ);
+      flagBtn.classList.toggle('is-flagged', isCurFlagged);
+      flagBtn.setAttribute('aria-pressed', isCurFlagged ? 'true' : 'false');
+    }
+  }
+
+  function findQuestionTargetEl(container, qNum) {
+    if (!container || !qNum) return { scrollEl: null, focusEl: null };
+    const digits = stripQNumDigits(qNum);
+    const normQ = /^Q/i.test(qNum) ? qNum : `Q${digits}`;
+    const qEsc = CSS.escape(qNum);
+    const normEsc = CSS.escape(normQ);
+
+    let scrollEl = container.querySelector(`[data-q-anchor="${qEsc}"], [data-q-anchor="${normEsc}"]`);
+    let focusEl = container.querySelector(
+      `[data-ji-input="text"][data-q="${qEsc}"], [data-ji-input="text"][data-q="${normEsc}"], [data-ji-input="select"][data-q="${qEsc}"], [data-ji-input="select"][data-q="${normEsc}"]`
+    );
+
+    if (!scrollEl) {
+      const multiAnchors = container.querySelectorAll('[data-q-anchors]');
+      for (const el of multiAnchors) {
+        const list = String(el.dataset.qAnchors || '').split(',').map((s) => s.trim());
+        if (list.includes(qNum) || list.includes(normQ)) {
+          scrollEl = el;
+          break;
+        }
+      }
+    }
+
+    if (!scrollEl && focusEl) {
+      scrollEl = focusEl.closest('.ji-q-block, .ji-matching-row, tr, li, p') || focusEl;
+    }
+
+    if (!scrollEl) {
+      const radioEl = container.querySelector(
+        `[data-ji-input="radio"][data-q="${qEsc}"], [data-ji-input="radio"][data-q="${normEsc}"]`
+      );
+      if (radioEl) {
+        scrollEl = radioEl.closest('.ji-q-block, .ji-raw-choice-wrap') || radioEl;
+      }
+    }
+
+    if (!scrollEl && digits) {
+      const targetNum = Number(digits);
+      const circles = container.querySelectorAll('.ji-q-circle');
+      for (const c of circles) {
+        const t = (c.textContent || '').trim();
+        if (t === digits) {
+          scrollEl = c.closest('.ji-q-block, .ji-matching-row, .ji-raw-stem-row, tr, li, div') || c;
+          break;
+        }
+        const rm = t.match(/^(\d{1,2})\s*[-–]\s*(\d{1,2})$/);
+        if (rm && targetNum >= Number(rm[1]) && targetNum <= Number(rm[2])) {
+          scrollEl = c.closest('.ji-q-block, .ji-matching-row, .ji-raw-stem-row, tr, li, div') || c;
+          break;
+        }
+      }
+    }
+
+    return { scrollEl, focusEl };
+  }
+
+  function jumpToStudyQuestion(qNum) {
+    if (!state.selectedPassageId || !qNum) return;
+    const p = state.passagesById.get(state.selectedPassageId);
+    if (!p) return;
+    const qState = getQuizState(p.id);
+    qState.activeQ = qNum;
+
+    if (state.passageSubTab !== 'questions') {
+      state.passageSubTab = 'questions';
+      renderPassageDetail();
+    } else {
+      syncStudyQuestionNavStates();
+    }
+
+    const activeBtn = document.querySelector(`#study-q-nav-list .study-q-num-btn[data-study-q="${CSS.escape(qNum)}"]`);
+    if (activeBtn && typeof activeBtn.scrollIntoView === 'function') {
+      activeBtn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    }
+
+    const tabContentEl = document.getElementById('passage-tab-content');
+    if (!tabContentEl) return;
+    const { scrollEl, focusEl } = findQuestionTargetEl(tabContentEl, qNum);
+    if (!scrollEl) return;
+
+    const cRect = tabContentEl.getBoundingClientRect();
+    const eRect = scrollEl.getBoundingClientRect();
+    const targetTop = tabContentEl.scrollTop + (eRect.top - cRect.top) - Math.max(24, cRect.height * 0.22);
+    tabContentEl.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+
+    scrollEl.classList.remove('ji-q-jump-flash');
+    void scrollEl.offsetWidth;
+    scrollEl.classList.add('ji-q-jump-flash');
+    window.setTimeout(() => {
+      scrollEl.classList.remove('ji-q-jump-flash');
+    }, 1150);
+
+    if (focusEl && typeof focusEl.focus === 'function') {
+      try {
+        focusEl.focus({ preventScroll: true });
+      } catch (_) {
+        // ignore
+      }
+    }
+  }
+
+  function toggleStudyQuestionFlag(qNum) {
+    if (!state.selectedPassageId || !qNum) return;
+    const qState = getQuizState(state.selectedPassageId);
+    if (qState.flaggedQs.has(qNum)) {
+      qState.flaggedQs.delete(qNum);
+    } else {
+      qState.flaggedQs.add(qNum);
+    }
+    syncStudyQuestionNavStates();
   }
 
   function renderPassagePartSwitcher(p) {
@@ -5941,6 +6460,7 @@
       : 'Hoàn thành';
 
     renderPassageReader(p);
+    renderStudyQuestionNav(p);
     const readerBodyForSubtle = document.getElementById('passage-reader-body');
     if (readerBodyForSubtle) {
       readerBodyForSubtle.classList.toggle(
@@ -6445,11 +6965,96 @@
   const SRS_INTERVAL_DAYS = [3, 7, 14, 30, 60];
   const ONE_DAY_MS = 24 * 60 * 60 * 1000;
 
-  function getDueSrsEntries(scope = state.srs.scope) {
+  function matchesPassageLocation(p, bookVal, testVal, partVal) {
+    if (!p) return false;
+    if (bookVal !== 'all' && String(p.book) !== String(bookVal)) return false;
+    if (testVal !== 'all' && String(p.test) !== String(testVal)) return false;
+    if (partVal !== 'all') {
+      const pKey = `${String(p.skill || '').toLowerCase()}|${String(p.part || '').toLowerCase()}`;
+      if (pKey !== String(partVal).toLowerCase()) return false;
+    }
+    return true;
+  }
+
+  function populateReviewLocationFilters(prefix, bookVal, testVal, partVal, skillLimit = 'all') {
+    const bookSel = document.getElementById(`${prefix}-filter-book`);
+    const testSel = document.getElementById(`${prefix}-filter-test`);
+    const partSel = document.getElementById(`${prefix}-filter-part`);
+    if (!bookSel || !testSel || !partSel) return { book: bookVal, test: testVal, part: partVal };
+
+    if (bookSel.options.length <= 1) {
+      let bHtml = '<option value="all">Tất cả Cam</option>';
+      for (let b = TOTAL_CAMBRIDGE_BOOKS; b >= 1; b--) {
+        bHtml += `<option value="${b}">Cambridge ${b}</option>`;
+      }
+      bookSel.innerHTML = bHtml;
+    }
+    bookSel.value = bookVal;
+    bookSel.classList.toggle('filter-active', bookVal !== 'all');
+
+    if (testSel.options.length <= 1) {
+      let tHtml = '<option value="all">Tất cả Test</option>';
+      for (let t = 1; t <= 4; t++) {
+        tHtml += `<option value="${t}">Test ${t}</option>`;
+      }
+      testSel.innerHTML = tHtml;
+    }
+    testSel.value = testVal;
+    testSel.classList.toggle('filter-active', testVal !== 'all');
+
+    const slots = [];
+    if (skillLimit !== 'listening') {
+      slots.push(
+        { value: 'reading|passage 1', skill: 'reading', part: 'Passage 1', label: 'Reading • Passage 1' },
+        { value: 'reading|passage 2', skill: 'reading', part: 'Passage 2', label: 'Reading • Passage 2' },
+        { value: 'reading|passage 3', skill: 'reading', part: 'Passage 3', label: 'Reading • Passage 3' }
+      );
+    }
+    if (skillLimit !== 'reading') {
+      slots.push(
+        { value: 'listening|part 1', skill: 'listening', part: 'Part 1', label: 'Listening • Part 1' },
+        { value: 'listening|part 2', skill: 'listening', part: 'Part 2', label: 'Listening • Part 2' },
+        { value: 'listening|part 3', skill: 'listening', part: 'Part 3', label: 'Listening • Part 3' },
+        { value: 'listening|part 4', skill: 'listening', part: 'Part 4', label: 'Listening • Part 4' }
+      );
+    }
+
+    const canShowTitle = bookVal !== 'all' && testVal !== 'all' && state.db && Array.isArray(state.db.passages);
+    const matchingPassages = canShowTitle
+      ? state.db.passages.filter((p) => String(p.book) === String(bookVal) && String(p.test) === String(testVal))
+      : [];
+
+    let pHtml = '<option value="all">Tất cả phần</option>';
+    for (const s of slots) {
+      let label = s.label;
+      if (canShowTitle) {
+        const found = matchingPassages.find(
+          (p) =>
+            String(p.skill || '').toLowerCase() === s.skill &&
+            String(p.part || '').toLowerCase() === s.part.toLowerCase()
+        );
+        if (found && found.title) {
+          label = `${s.label} — ${found.title}`;
+        }
+      }
+      pHtml += `<option value="${escapeHtml(s.value)}">${escapeHtml(label)}</option>`;
+    }
+    partSel.innerHTML = pHtml;
+
+    const validPart = partVal === 'all' || slots.some((s) => s.value === partVal) ? partVal : 'all';
+    partSel.value = validPart;
+    partSel.classList.toggle('filter-active', validPart !== 'all');
+    return { book: bookVal, test: testVal, part: validPart };
+  }
+
+  function getDueSrsEntries(scope = state.srs.scope, applyLocationFilter = false) {
     if (!state.allEntries || state.allEntries.length === 0) return [];
     const now = Date.now();
     const srsMap = state.progress.vocabSrs || {};
     const out = [];
+    const hasLoc =
+      applyLocationFilter &&
+      (state.srs.bookFilter !== 'all' || state.srs.testFilter !== 'all' || state.srs.partFilter !== 'all');
 
     for (const entry of state.allEntries) {
       if (!isEntryFlagged(entry.type, entry.key)) continue;
@@ -6458,12 +7063,19 @@
       const due = rec && typeof rec.due === 'number' ? rec.due : 0;
 
       if (scope === 'due' && due > now) continue;
-      if (scope === 'listening' || scope === 'reading') {
-        const hasSkill = (entry.occurrences || []).some((o) => {
+      if (scope === 'listening' || scope === 'reading' || hasLoc) {
+        const hasMatch = (entry.occurrences || []).some((o) => {
           const p = state.passagesById.get(o.passage_id);
-          return p && String(p.skill || '').toLowerCase() === scope;
+          if (!p) return false;
+          if ((scope === 'listening' || scope === 'reading') && String(p.skill || '').toLowerCase() !== scope) {
+            return false;
+          }
+          if (hasLoc && !matchesPassageLocation(p, state.srs.bookFilter, state.srs.testFilter, state.srs.partFilter)) {
+            return false;
+          }
+          return true;
         });
-        if (!hasSkill) continue;
+        if (!hasMatch) continue;
       }
       out.push({ entry, fullKey, due, reps: rec ? rec.reps || 0 : 0, interval: rec ? rec.interval || 0 : 0 });
     }
@@ -6477,7 +7089,7 @@
   }
 
   function rebuildSrsQueue() {
-    state.srs.queue = getDueSrsEntries(state.srs.scope);
+    state.srs.queue = getDueSrsEntries(state.srs.scope, true);
     state.srs.idx = 0;
     state.srs.revealed = false;
     state.srs.typedVal = '';
@@ -6486,8 +7098,21 @@
   }
 
   function getSrsContextForEntry(entry) {
-    const occs = entry.occurrences || [];
-    for (const o of occs) {
+    const rawOccs = entry.occurrences || [];
+    const hasLoc =
+      state.srs.bookFilter !== 'all' || state.srs.testFilter !== 'all' || state.srs.partFilter !== 'all';
+    const occs = hasLoc
+      ? rawOccs.filter((o) =>
+          matchesPassageLocation(
+            state.passagesById.get(o.passage_id),
+            state.srs.bookFilter,
+            state.srs.testFilter,
+            state.srs.partFilter
+          )
+        )
+      : rawOccs;
+    const pool = occs.length > 0 ? occs : rawOccs;
+    for (const o of pool) {
       const p = state.passagesById.get(o.passage_id);
       if (p && p._fullLoaded) {
         const list = entry.type === 'phrasal_verb' ? p.phrasal_verbs || [] : p.vocab || [];
@@ -6497,8 +7122,8 @@
       }
     }
     // Kick off lazy-load of first occurrence passage so context appears automatically
-    if (occs.length > 0) {
-      const firstPid = occs[0].passage_id;
+    if (pool.length > 0) {
+      const firstPid = pool[0].passage_id;
       const firstP = state.passagesById.get(firstPid);
       if (firstP && !firstP._fullLoaded) {
         ensurePassageLoaded(firstPid).then(() => {
@@ -6601,6 +7226,19 @@
     const stage = document.getElementById('srs-stage');
     const pill = document.getElementById('srs-progress-pill');
     if (!stage) return;
+
+    const srsSkillLimit = state.srs.scope === 'listening' || state.srs.scope === 'reading' ? state.srs.scope : 'all';
+    const syncedSrsLoc = populateReviewLocationFilters(
+      'srs',
+      state.srs.bookFilter,
+      state.srs.testFilter,
+      state.srs.partFilter,
+      srsSkillLimit
+    );
+    if (syncedSrsLoc.part !== state.srs.partFilter) {
+      state.srs.partFilter = syncedSrsLoc.part;
+      state.srs.queueDirty = true;
+    }
 
     if (state.srs.queueDirty) {
       rebuildSrsQueue();
@@ -6804,6 +7442,7 @@
       else delete all[id];
       localStorage.setItem(WRITING_DRAFTS_KEY, JSON.stringify(all));
     } catch (_) {}
+    scheduleServerSync();
   }
 
   function getAllWritingDraftIds() {
@@ -7207,6 +7846,7 @@
       else delete all[id];
       localStorage.setItem(SPEAKING_NOTES_KEY, JSON.stringify(all));
     } catch (_) {}
+    scheduleServerSync();
   }
 
   function getAllSpeakingNoteIds() {
@@ -7525,6 +8165,10 @@
   }
 
   function stopBookmarkClip() {
+    if (state.bmClip.rafId) {
+      cancelAnimationFrame(state.bmClip.rafId);
+      state.bmClip.rafId = 0;
+    }
     const clipEl = document.getElementById('bm-clip-audio');
     if (clipEl) {
       try { clipEl.pause(); } catch (_) {}
@@ -7547,14 +8191,37 @@
 
     stopBookmarkClip();
     state.bmClip.activeId = item.id;
-    state.bmClip.start = item.start;
-    state.bmClip.end = typeof item.end === 'number' ? item.end : item.start + 6;
+    // Apply pre-roll (180ms) & post-roll (150ms) so saved sentence clips never lose first/last syllable
+    const rawStart = Math.max(0, Number(item.start) || 0);
+    const rawEnd = typeof item.end === 'number' ? item.end : rawStart + 6;
+    state.bmClip.start = Math.max(0, rawStart - 0.18);
+    state.bmClip.end = rawEnd + 0.15;
 
     const src = `./${item.audio.replace(/^\.\//, '')}`;
+    const startClipRaf = () => {
+      if (state.bmClip.rafId) cancelAnimationFrame(state.bmClip.rafId);
+      const tick = () => {
+        if (!state.bmClip.activeId || clipEl.paused) {
+          state.bmClip.rafId = 0;
+          return;
+        }
+        if (clipEl.currentTime >= state.bmClip.end) {
+          if (state.bmClip.loop) {
+            try { clipEl.currentTime = state.bmClip.start; } catch (_) {}
+          } else {
+            stopBookmarkClip();
+            return;
+          }
+        }
+        state.bmClip.rafId = requestAnimationFrame(tick);
+      };
+      state.bmClip.rafId = requestAnimationFrame(tick);
+    };
+
     const startPlay = () => {
       clipEl.playbackRate = state.bmClip.speed || 1;
-      clipEl.currentTime = state.bmClip.start;
-      clipEl.play().catch(() => {});
+      try { clipEl.currentTime = state.bmClip.start; } catch (_) {}
+      clipEl.play().then(startClipRaf).catch(() => {});
     };
 
     if (clipEl.dataset.src !== src) {
@@ -7566,9 +8233,15 @@
       startPlay();
     }
 
-    if (btnEl) {
-      btnEl.classList.add('is-playing');
-      btnEl.textContent = '⏹ Đang phát...';
+    const playBtn = btnEl || document.querySelector(`.bm-clip-btn[data-bm-play="${CSS.escape(item.id)}"]`);
+    state.bmClip.focusedId = item.id;
+    document.querySelectorAll('#bookmarks-list .bm-card').forEach((c) => {
+      c.classList.toggle('is-bm-focused', c.dataset.bmId === item.id);
+    });
+
+    if (playBtn) {
+      playBtn.classList.add('is-playing');
+      playBtn.textContent = '⏹ Đang phát...';
     }
   }
 
@@ -7586,7 +8259,15 @@
       return;
     }
 
-    populateBookmarkBookFilter();
+    const syncedBmLoc = populateReviewLocationFilters(
+      'bm',
+      state.bmBookFilter,
+      state.bmTestFilter,
+      state.bmPartFilter,
+      state.bmSkillFilter
+    );
+    state.bmPartFilter = syncedBmLoc.part;
+
     const listEl = document.getElementById('bookmarks-list');
     const emptyEl = document.getElementById('bookmarks-empty');
     const summaryEl = document.getElementById('bm-result-summary');
@@ -7601,12 +8282,15 @@
     } else if (state.bmStatusFilter === 'resolved') {
       items = items.filter((it) => Boolean(it.resolved));
     }
-    if (state.bmBookFilter !== 'all') {
-      const targetBook = Number(state.bmBookFilter);
-      items = items.filter((it) => {
-        const p = state.passagesById.get(it.passage_id);
-        return p && p.book === targetBook;
-      });
+    if (state.bmBookFilter !== 'all' || state.bmTestFilter !== 'all' || state.bmPartFilter !== 'all') {
+      items = items.filter((it) =>
+        matchesPassageLocation(
+          state.passagesById.get(it.passage_id),
+          state.bmBookFilter,
+          state.bmTestFilter,
+          state.bmPartFilter
+        )
+      );
     }
     const q = (state.bmQuickSearch || '').trim().toLowerCase();
     if (q) {
@@ -9058,6 +9742,7 @@
     });
     document.getElementById('btn-dismiss-portal')?.addEventListener('click', () => {
       state.portalDismissed = true;
+      stopListeningAudio();
       syncReturnPassagePortal();
     });
 
@@ -9168,6 +9853,21 @@
         renderSrsVocabPanel();
       });
     }
+    document.getElementById('srs-filter-book')?.addEventListener('change', (e) => {
+      state.srs.bookFilter = e.target.value;
+      state.srs.queueDirty = true;
+      renderSrsVocabPanel();
+    });
+    document.getElementById('srs-filter-test')?.addEventListener('change', (e) => {
+      state.srs.testFilter = e.target.value;
+      state.srs.queueDirty = true;
+      renderSrsVocabPanel();
+    });
+    document.getElementById('srs-filter-part')?.addEventListener('change', (e) => {
+      state.srs.partFilter = e.target.value;
+      state.srs.queueDirty = true;
+      renderSrsVocabPanel();
+    });
 
     const srsStageEl = document.getElementById('srs-stage');
     if (srsStageEl) {
@@ -9247,6 +9947,96 @@
       }
     });
 
+    // Saved Sentences ("Câu cần ôn") keyboard shortcuts (matches Listening player muscle memory):
+    // Space = Play/Pause, ArrowUp = Replay current sentence, ArrowRight = Next sentence, ArrowLeft = Previous sentence
+    document.addEventListener('keydown', (e) => {
+      if (state.activeScreen !== 'bookmarks' || state.reviewSubTab !== 'sentences') return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (state.cmdPalette && state.cmdPalette.open) return;
+      const activeTag = document.activeElement?.tagName;
+      if (activeTag === 'INPUT' || activeTag === 'TEXTAREA' || activeTag === 'SELECT' || document.activeElement?.isContentEditable) return;
+
+      const key = e.key;
+      if (key !== 'ArrowRight' && key !== 'ArrowLeft' && key !== 'ArrowUp' && key !== ' ') return;
+
+      const cards = Array.from(document.querySelectorAll('#bookmarks-list .bm-card[data-bm-id]'));
+      if (cards.length === 0) return;
+
+      const curId = state.bmClip.activeId || state.bmClip.focusedId || '';
+      const curIdx = curId ? cards.findIndex((c) => c.dataset.bmId === curId) : -1;
+
+      if (key === ' ') {
+        e.preventDefault();
+        const targetCard = cards[curIdx >= 0 ? curIdx : 0];
+        if (!targetCard) return;
+        const item = state.progress.savedSentences.get(targetCard.dataset.bmId);
+        if (!item) return;
+        const clipEl = document.getElementById('bm-clip-audio');
+        const btn = targetCard.querySelector('.bm-clip-btn');
+        if (item.skill === 'listening' && item.audio && typeof item.start === 'number') {
+          if (state.bmClip.activeId === item.id && clipEl && !clipEl.paused) {
+            clipEl.pause();
+            if (btn) {
+              btn.classList.remove('is-playing');
+              btn.textContent = '▶ Nghe câu này';
+            }
+          } else if (state.bmClip.activeId === item.id && clipEl && clipEl.paused && clipEl.currentTime >= state.bmClip.start && clipEl.currentTime < state.bmClip.end) {
+            clipEl.play().catch(() => {});
+            if (btn) {
+              btn.classList.add('is-playing');
+              btn.textContent = '⏹ Đang phát...';
+            }
+          } else {
+            playBookmarkClip(item, btn);
+          }
+        } else {
+          state.bmClip.focusedId = item.id;
+          cards.forEach((c) => c.classList.toggle('is-bm-focused', c === targetCard));
+          targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        return;
+      }
+
+      if (key === 'ArrowUp') {
+        e.preventDefault();
+        const targetCard = cards[curIdx >= 0 ? curIdx : 0];
+        if (!targetCard) return;
+        const targetId = targetCard.dataset.bmId;
+        state.bmClip.focusedId = targetId;
+        cards.forEach((c) => c.classList.toggle('is-bm-focused', c === targetCard));
+        targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        const item = state.progress.savedSentences.get(targetId);
+        if (item && item.skill === 'listening' && item.audio && typeof item.start === 'number') {
+          stopBookmarkClip();
+          playBookmarkClip(item, targetCard.querySelector('.bm-clip-btn'));
+        }
+        return;
+      }
+
+      e.preventDefault();
+      let nextIdx;
+      if (key === 'ArrowRight') {
+        nextIdx = curIdx < 0 ? 0 : Math.min(cards.length - 1, curIdx + 1);
+      } else {
+        nextIdx = curIdx <= 0 ? 0 : curIdx - 1;
+      }
+
+      const nextCard = cards[nextIdx];
+      if (!nextCard) return;
+      const nextId = nextCard.dataset.bmId;
+      state.bmClip.focusedId = nextId;
+      cards.forEach((c) => c.classList.toggle('is-bm-focused', c === nextCard));
+      nextCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+      const item = state.progress.savedSentences.get(nextId);
+      if (item && item.skill === 'listening' && item.audio && typeof item.start === 'number') {
+        stopBookmarkClip();
+        playBookmarkClip(item, nextCard.querySelector('.bm-clip-btn'));
+      } else {
+        stopBookmarkClip();
+      }
+    });
+
     // Screen 4: Bookmarks filters, clip player & actions
     const bmSkillWrap = document.getElementById('bm-filter-skill');
     if (bmSkillWrap) {
@@ -9272,6 +10062,14 @@
         renderBookmarksScreen();
       });
     }
+    document.getElementById('bm-filter-test')?.addEventListener('change', (e) => {
+      state.bmTestFilter = e.target.value;
+      renderBookmarksScreen();
+    });
+    document.getElementById('bm-filter-part')?.addEventListener('change', (e) => {
+      state.bmPartFilter = e.target.value;
+      renderBookmarksScreen();
+    });
     const bmSearchInput = document.getElementById('bm-quick-search');
     if (bmSearchInput) {
       bmSearchInput.addEventListener('input', (e) => {
@@ -9323,9 +10121,6 @@
         }
         const delBtn = e.target.closest('[data-bm-delete]');
         if (delBtn) {
-          if (!window.confirm('Bạn có chắc chắn muốn xóa câu này khỏi danh sách "Câu cần ôn" không?')) {
-            return;
-          }
           const id = delBtn.dataset.bmDelete;
           if (state.bmClip.activeId === id) stopBookmarkClip();
           state.progress.savedSentences.delete(id);
@@ -9386,7 +10181,26 @@
         if (!qNum) return;
         const qState = getQuizState(state.selectedPassageId);
         qState.answers[qNum] = inp.value;
+        qState.activeQ = qNum;
         persistQuizAnswers(state.selectedPassageId, qState.answers);
+        syncStudyQuestionNavStates();
+      });
+
+      tabContentEl.addEventListener('focusin', (e) => {
+        if (!state.selectedPassageId) return;
+        const inp = e.target.closest('[data-ji-input][data-q]');
+        if (inp && inp.dataset.q) {
+          const qState = getQuizState(state.selectedPassageId);
+          qState.activeQ = inp.dataset.q;
+          syncStudyQuestionNavStates();
+          return;
+        }
+        const anchor = e.target.closest('[data-q-anchor]');
+        if (anchor && anchor.dataset.qAnchor) {
+          const qState = getQuizState(state.selectedPassageId);
+          qState.activeQ = anchor.dataset.qAnchor;
+          syncStudyQuestionNavStates();
+        }
       });
 
       tabContentEl.addEventListener('change', (e) => {
@@ -9396,13 +10210,16 @@
         const sel = e.target.closest('[data-ji-input="select"]');
         if (sel && sel.dataset.q) {
           qState.answers[sel.dataset.q] = sel.value;
+          qState.activeQ = sel.dataset.q;
           persistQuizAnswers(state.selectedPassageId, qState.answers);
+          syncStudyQuestionNavStates();
           return;
         }
 
         const radio = e.target.closest('[data-ji-input="radio"]');
         if (radio && radio.dataset.q) {
           qState.answers[radio.dataset.q] = radio.value;
+          qState.activeQ = radio.dataset.q;
           persistQuizAnswers(state.selectedPassageId, qState.answers);
           const groupParent = radio.closest('.ji-radio-row, .ji-radio-col');
           if (groupParent) {
@@ -9410,6 +10227,7 @@
               lbl.classList.toggle('is-selected', lbl.contains(radio));
             });
           }
+          syncStudyQuestionNavStates();
           return;
         }
 
@@ -9437,6 +10255,16 @@
           persistQuizAnswers(state.selectedPassageId, qState.answers);
           const lbl = chk.closest('.ji-choice-label');
           if (lbl) lbl.classList.toggle('is-selected', chk.checked);
+          const anchorWrap = chk.closest('[data-q-anchors]');
+          if (anchorWrap && anchorWrap.dataset.qAnchors) {
+            const firstQ = anchorWrap.dataset.qAnchors.split(',')[0].trim();
+            if (firstQ) qState.activeQ = firstQ;
+          } else {
+            const pCur = state.passagesById.get(state.selectedPassageId);
+            const navMatch = pCur && collectPassageQuestionNavItems(pCur, qState).find((it) => it.groupKey === groupKey);
+            if (navMatch) qState.activeQ = navMatch.qNum;
+          }
+          syncStudyQuestionNavStates();
         }
       });
 
@@ -9485,7 +10313,13 @@
         if (action === 'check') {
           qState.checked = true;
           const { correct, total } = computeQuizScore(p, qState);
-          showToast(`Kết quả: đúng ${correct} / ${total} câu!`);
+          savePassageQuizScore(p.id, correct, total);
+          const band = estimateIeltsBand(correct, total, p.skill);
+          showToast(
+            band
+              ? `Kết quả: đúng ${correct} / ${total} câu (~Band ${band})!`
+              : `Kết quả: đúng ${correct} / ${total} câu!`
+          );
           renderPassageDetail();
         } else if (action === 'toggle-answers') {
           qState.showAnswers = !qState.showAnswers;
@@ -9506,12 +10340,163 @@
           qState.showAnswers = false;
           qState.revealedQs.clear();
           qState.explainedQs.clear();
+          qState.flaggedQs.clear();
           persistQuizAnswers(p.id, {});
+          clearPassageQuizScore(p.id);
           showToast('Đã xóa bài làm để làm lại từ đầu.');
           renderPassageDetail();
         }
       });
     }
+
+    const studyQNavListEl = document.getElementById('study-q-nav-list');
+    if (studyQNavListEl) {
+      studyQNavListEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.study-q-num-btn[data-study-q]');
+        if (!btn) return;
+        jumpToStudyQuestion(btn.dataset.studyQ);
+      });
+
+      studyQNavListEl.addEventListener('contextmenu', (e) => {
+        const btn = e.target.closest('.study-q-num-btn[data-study-q]');
+        if (!btn) return;
+        e.preventDefault();
+        toggleStudyQuestionFlag(btn.dataset.studyQ);
+      });
+    }
+
+    const studyQFlagBtn = document.getElementById('study-q-flag-btn');
+    if (studyQFlagBtn) {
+      studyQFlagBtn.addEventListener('click', () => {
+        if (!state.selectedPassageId) return;
+        const qState = getQuizState(state.selectedPassageId);
+        if (!qState.activeQ) return;
+        toggleStudyQuestionFlag(qState.activeQ);
+      });
+    }
+
+    // Study Mode Countdown / Stopwatch Timer
+    const studyTimer = {
+      intervalId: null,
+      presetSec: 1200,
+      remainingSec: 1200,
+      elapsedSec: 0,
+      running: false,
+    };
+
+    function formatStudyClock(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+    }
+
+    function renderStudyTimerUI() {
+      const wrap = document.getElementById('study-timer');
+      const disp = document.getElementById('study-timer-display');
+      const toggleBtn = document.getElementById('study-timer-toggle');
+      if (!wrap || !disp || !toggleBtn) return;
+      const isStopwatch = studyTimer.presetSec === 0;
+      const shownSec = isStopwatch ? studyTimer.elapsedSec : studyTimer.remainingSec;
+      disp.textContent = formatStudyClock(shownSec);
+      toggleBtn.textContent = studyTimer.running ? '⏸' : '▶';
+      wrap.classList.toggle('is-running', studyTimer.running);
+      wrap.classList.toggle('is-warn', !isStopwatch && studyTimer.remainingSec > 0 && studyTimer.remainingSec <= 300);
+      wrap.classList.toggle('is-danger', !isStopwatch && studyTimer.remainingSec === 0);
+    }
+
+    function stopStudyTimer() {
+      if (studyTimer.intervalId) {
+        clearInterval(studyTimer.intervalId);
+        studyTimer.intervalId = null;
+      }
+      studyTimer.running = false;
+      renderStudyTimerUI();
+    }
+
+    function resetStudyTimer(newPresetSec) {
+      stopStudyTimer();
+      if (typeof newPresetSec === 'number') {
+        studyTimer.presetSec = newPresetSec;
+      }
+      studyTimer.remainingSec = studyTimer.presetSec;
+      studyTimer.elapsedSec = 0;
+      renderStudyTimerUI();
+    }
+
+    function toggleStudyTimer() {
+      if (studyTimer.running) {
+        stopStudyTimer();
+        return;
+      }
+      if (studyTimer.presetSec > 0 && studyTimer.remainingSec <= 0) {
+        studyTimer.remainingSec = studyTimer.presetSec;
+      }
+      studyTimer.running = true;
+      renderStudyTimerUI();
+      studyTimer.intervalId = window.setInterval(() => {
+        if (studyTimer.presetSec === 0) {
+          studyTimer.elapsedSec++;
+        } else {
+          studyTimer.remainingSec = Math.max(0, studyTimer.remainingSec - 1);
+          if (studyTimer.remainingSec === 0) {
+            stopStudyTimer();
+            showToast('⏰ Hết giờ làm bài!');
+            return;
+          }
+        }
+        renderStudyTimerUI();
+      }, 1000);
+    }
+
+    document.getElementById('study-timer-toggle')?.addEventListener('click', toggleStudyTimer);
+    document.getElementById('study-timer-reset')?.addEventListener('click', () => resetStudyTimer());
+    document.getElementById('study-timer-preset')?.addEventListener('change', (e) => {
+      resetStudyTimer(Number(e.target.value) || 0);
+    });
+
+    function stepStudyQuestion(delta) {
+      if (!state.selectedPassageId) return;
+      const p = state.passagesById.get(state.selectedPassageId);
+      if (!p) return;
+      const qState = getQuizState(p.id);
+      const items = collectPassageQuestionNavItems(p, qState);
+      if (items.length === 0) return;
+      const curIdx = items.findIndex((it) => it.qNum === qState.activeQ);
+      const nextIdx =
+        curIdx === -1
+          ? 0
+          : Math.min(items.length - 1, Math.max(0, curIdx + delta));
+      jumpToStudyQuestion(items[nextIdx].qNum);
+    }
+
+    // Study Mode keyboard shortcuts: Enter in fill-in-blank -> next Q; Alt+Left/Right -> prev/next Q; Alt+F -> flag
+    if (tabContentEl) {
+      tabContentEl.addEventListener('keydown', (e) => {
+        if (!state.studyMode || e.key !== 'Enter') return;
+        const inp = e.target.closest('[data-ji-input="text"]');
+        if (!inp) return;
+        e.preventDefault();
+        stepStudyQuestion(1);
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (!state.studyMode || state.activeScreen !== 'cambridge' || !state.selectedPassageId) return;
+      if (e.altKey && !e.ctrlKey && !e.metaKey) {
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          stepStudyQuestion(1);
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          stepStudyQuestion(-1);
+        } else if (e.key.toLowerCase() === 'f') {
+          e.preventDefault();
+          const qState = getQuizState(state.selectedPassageId);
+          if (qState.activeQ) toggleStudyQuestionFlag(qState.activeQ);
+        }
+      }
+    });
 
     document.getElementById('btn-toggle-passage-done').addEventListener('click', () => {
       if (state.selectedPassageId) {
@@ -9531,6 +10516,7 @@
           state.showReaderPane = true;
           renderPassageReader(p);
         }
+        renderStudyQuestionNav(p);
       }
       state.studyMode = true;
       document.body.classList.add('study-mode');
@@ -9551,6 +10537,7 @@
 
     function exitStudyMode() {
       if (!state.studyMode && !document.body.classList.contains('study-mode')) return;
+      stopStudyTimer();
       state.studyMode = false;
       document.body.classList.remove('study-mode');
 
@@ -10877,36 +11864,10 @@
         }
       });
 
-      // Optional central Collocations / Synonyms / Breakdown dictionary (v2 compact or v1 object)
-      fetch('./data/vocab-extra.json')
-        .then((r) => (r.ok ? r.json() : null))
-        .then((rawExtra) => {
-          const extra = rawExtra && rawExtra.v === 2 && rawExtra.d ? rawExtra.d : rawExtra;
-          if (extra && typeof extra === 'object') {
-            state.vocabExtra = extra;
-            state.dirtyScreens.cambridge = true;
-            state.dirtyScreens.bookmarks = true;
-            if (state.activeScreen === 'topics') {
-              // Smoothly patch only currently rendered cards in-place (no full grid nuke / scroll jump)
-              const cards = document.querySelectorAll('#vocab-grid .entry-card[data-card-type="vocab"]');
-              for (let i = 0; i < cards.length; i++) {
-                const card = cards[i];
-                if (card.querySelector('.entry-extra-block')) continue;
-                const key = card.getAttribute('data-card-key');
-                const html = renderVocabExtraHtml(key, true);
-                if (html) {
-                  const anchor = card.querySelector('.entry-meta-toggles');
-                  if (anchor) anchor.insertAdjacentHTML('beforebegin', html);
-                }
-              }
-            } else {
-              state.dirtyScreens.topics = true;
-              if (state.activeScreen === 'cambridge' && state.selectedPassageId) renderPassageDetail();
-              else if (state.activeScreen === 'bookmarks' && state.reviewSubTab === 'vocab_srs') renderSrsVocabPanel();
-            }
-          }
-        })
-        .catch(() => {});
+      // Register Service Worker for offline PWA support & fast repeat loads
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
 
       const syncPillBtn = document.getElementById('sync-status-pill');
       if (syncPillBtn) {
