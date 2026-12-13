@@ -704,6 +704,8 @@
   }
 
   const QUIZ_SCORES_STORAGE_KEY = 'ielts_kb_quiz_scores_v1';
+  const AI_HISTORY_STORAGE = 'ielts_kb_ai_history_v1';
+  const AI_PROFILE_STORAGE = 'ielts_kb_ai_profile_v1';
 
   function loadJsonStorageObj(key) {
     try {
@@ -793,6 +795,8 @@
       quizScores: loadAllQuizScores(),
       writingDrafts: loadJsonStorageObj('ielts_kb_writing_drafts_v1'),
       speakingNotes: loadJsonStorageObj('ielts_kb_speaking_notes_v1'),
+      aiChatHistory: loadJsonStorageObj(AI_HISTORY_STORAGE),
+      aiLearnerProfile: (localStorage.getItem(AI_PROFILE_STORAGE) || '').trim(),
     };
   }
 
@@ -807,7 +811,8 @@
       (payload.quizAnswers && Object.keys(payload.quizAnswers).length > 0) ||
       (payload.quizScores && Object.keys(payload.quizScores).length > 0) ||
       (payload.writingDrafts && Object.keys(payload.writingDrafts).length > 0) ||
-      (payload.speakingNotes && Object.keys(payload.speakingNotes).length > 0)
+      (payload.speakingNotes && Object.keys(payload.speakingNotes).length > 0) ||
+      (payload.aiChatHistory && Object.keys(payload.aiChatHistory).length > 0)
     );
   }
 
@@ -858,6 +863,21 @@
       if (parsed.speakingNotes && typeof parsed.speakingNotes === 'object') {
         try {
           localStorage.setItem('ielts_kb_speaking_notes_v1', JSON.stringify(parsed.speakingNotes));
+        } catch (_) {}
+      }
+      if (parsed.aiChatHistory && typeof parsed.aiChatHistory === 'object') {
+        try {
+          localStorage.setItem(AI_HISTORY_STORAGE, JSON.stringify(parsed.aiChatHistory));
+        } catch (_) {}
+        if (typeof aiState !== 'undefined' && aiState.hydrateHistory) {
+          aiState.hydrateHistory();
+          if (aiState.open && aiState.rerender) aiState.rerender();
+        }
+      }
+      if (typeof parsed.aiLearnerProfile === 'string') {
+        try {
+          if (parsed.aiLearnerProfile.trim()) localStorage.setItem(AI_PROFILE_STORAGE, parsed.aiLearnerProfile.trim());
+          else localStorage.removeItem(AI_PROFILE_STORAGE);
         } catch (_) {}
       }
       try {
@@ -1434,6 +1454,7 @@
       renderBookmarksScreen();
     }
     syncReturnPassagePortal();
+    syncAiDrawerIfOpen();
   }
 
   function jumpToPassage(passageId, subTab = 'vocab') {
@@ -4668,12 +4689,16 @@
         showExplanations: false,
         revealedQs: new Set(),
         explainedQs: new Set(),
+        hiddenExpQs: new Set(),
         flaggedQs: new Set(),
         activeQ: '',
       };
     }
     if (!state.quizByPassage[passageId].explainedQs) {
       state.quizByPassage[passageId].explainedQs = new Set();
+    }
+    if (!state.quizByPassage[passageId].hiddenExpQs) {
+      state.quizByPassage[passageId].hiddenExpQs = new Set();
     }
     if (!state.quizByPassage[passageId].flaggedQs) {
       state.quizByPassage[passageId].flaggedQs = new Set();
@@ -4682,6 +4707,14 @@
       state.quizByPassage[passageId].activeQ = '';
     }
     return state.quizByPassage[passageId];
+  }
+
+  function isQuestionExpOpen(qState, qKey) {
+    if (!qState || !qKey) return false;
+    if (qState.showExplanations) {
+      return !(qState.hiddenExpQs && qState.hiddenExpQs.has(qKey));
+    }
+    return Boolean(qState.explainedQs && qState.explainedQs.has(qKey));
   }
 
   function renderRevealBtnHtml(qKey, isRevealed) {
@@ -4905,7 +4938,7 @@
       stateCls = checkSingleAnswer(val, answerStr) ? 'is-correct' : 'is-wrong';
     }
     const isRevealed = qState.revealedQs.has(qNum);
-    const isExpOpen = qState.explainedQs.has(qNum);
+    const isExpOpen = isQuestionExpOpen(qState, qNum);
     const showKey = (qState.checked && stateCls === 'is-wrong') || qState.showAnswers || isRevealed;
     return `
       <span class="ji-blank-wrap" data-q-wrap="${escapeHtml(qNum)}">
@@ -5454,7 +5487,7 @@
               const val = String(qState.answers[it.num] || '').toUpperCase();
               const correctAns = String(it.answer || '').trim().toUpperCase();
               const isRevealed = qState.revealedQs.has(it.num);
-              const isExpOpen = qState.explainedQs.has(it.num);
+              const isExpOpen = isQuestionExpOpen(qState, it.num);
               const blockCls = qState.checked
                 ? val === correctAns
                   ? 'is-correct'
@@ -5520,7 +5553,7 @@
       }
       const numsLabel = items.map((it) => stripQNumDigits(it.num)).join('–');
       const isRevealed = qState.revealedQs.has(groupKey);
-      const isExpOpen = qState.explainedQs.has(groupKey);
+      const isExpOpen = isQuestionExpOpen(qState, groupKey);
       const allCorrect =
         qState.checked &&
         picked.length === expectedSet.size &&
@@ -5582,7 +5615,7 @@
               const val = String(qState.answers[it.num] || '').toUpperCase();
               const correctAns = String(it.answer || '').trim().toUpperCase();
               const isRevealed = qState.revealedQs.has(it.num);
-              const isExpOpen = qState.explainedQs.has(it.num);
+              const isExpOpen = isQuestionExpOpen(qState, it.num);
               const blockCls = qState.checked
                 ? val === correctAns
                   ? 'is-correct'
@@ -5641,7 +5674,7 @@
               const val = String(qState.answers[it.num] || '');
               const isRight = checkSingleAnswer(val, it.answer);
               const isRevealed = qState.revealedQs.has(it.num);
-              const isExpOpen = qState.explainedQs.has(it.num);
+              const isExpOpen = isQuestionExpOpen(qState, it.num);
               const rowCls = qState.checked ? (isRight ? 'is-correct' : 'is-wrong') : '';
               const showKey = (qState.checked && !isRight) || qState.showAnswers || isRevealed;
               return `
@@ -5681,7 +5714,7 @@
               const val = typeof qState.answers[it.num] === 'string' ? qState.answers[it.num] : '';
               const isRight = checkSingleAnswer(val, it.answer);
               const isRevealed = qState.revealedQs.has(it.num);
-              const isExpOpen = qState.explainedQs.has(it.num);
+              const isExpOpen = isQuestionExpOpen(qState, it.num);
               const cls = qState.checked ? (isRight ? 'is-correct' : 'is-wrong') : '';
               const showKey = (qState.checked && !isRight) || qState.showAnswers || isRevealed;
               return `
@@ -5798,7 +5831,7 @@
       const ans = answerByQ.get(qNum) || '';
       const saved = qState.answers[qNum];
       const isRevealed = qState.revealedQs.has(qNum);
-      const isExpOpen = qState.explainedQs.has(qNum);
+      const isExpOpen = isQuestionExpOpen(qState, qNum);
       el.dataset.jiInput = 'text';
       el.classList.add('ji-input');
       el.value = typeof saved === 'string' ? saved : '';
@@ -5900,7 +5933,7 @@
         if (!mg || !optCode) continue;
 
         const isRevealed = qState.revealedQs.has(mg.groupKey);
-        const isExpOpen = qState.explainedQs.has(mg.groupKey);
+        const isExpOpen = isQuestionExpOpen(qState, mg.groupKey);
         if (!stemRevealAdded.has(mg.groupKey)) {
           stemRevealAdded.add(mg.groupKey);
           const stemRow = findStemRowFor(btn);
@@ -5958,7 +5991,7 @@
 
         const ans = String(answerByQ.get(qNum) || '').trim().toUpperCase();
         const isRevealed = qState.revealedQs.has(qNum);
-        const isExpOpen = qState.explainedQs.has(qNum);
+        const isExpOpen = isQuestionExpOpen(qState, qNum);
         if (ans && !stemRevealAdded.has(qNum)) {
           stemRevealAdded.add(qNum);
           const stemRow = findStemRowFor(btn);
@@ -6039,7 +6072,7 @@
       btn.replaceWith(sel);
 
       let afterSel = sel;
-      const isExpOpen = qState.explainedQs.has(qNum);
+      const isExpOpen = isQuestionExpOpen(qState, qNum);
       if (ans) {
         const revBtn = createRevealBtnEl(qNum, isRevealed);
         sel.insertAdjacentElement('afterend', revBtn);
@@ -6126,7 +6159,7 @@
               ${qState.showAnswers ? '🙈 Ẩn đáp án' : '👁️ Đáp án'}
             </button>
             <button type="button" class="ji-btn ${qState.showExplanations ? 'is-active' : ''}" data-ji-action="toggle-exp">
-              💡 Giải thích
+              ${qState.showExplanations ? '💡 Ẩn giải thích' : '💡 Giải thích'}
             </button>
             <button type="button" class="ji-btn" data-ji-action="reset">🔄 Làm lại</button>
           </div>
@@ -6414,6 +6447,7 @@
     const p = state.passagesById.get(state.selectedPassageId);
     if (!p) return;
     rememberActivePassage(p.id, state.passageSubTab);
+    syncAiDrawerIfOpen();
 
     if (!p._fullLoaded && !Array.isArray(p.passage_text)) {
       document.getElementById('passage-meta-badges').innerHTML = renderPassageMetaSelectors(p);
@@ -7378,22 +7412,40 @@
               class="srs-note-input"
               data-srs-note="${escapeHtml(item.fullKey)}"
               value="${escapeHtml(savedNote)}"
-              placeholder="✏️ Mẹo nhớ / ghi chú riêng của bạn cho từ này (tự đồng bộ VPS)..."
+              placeholder="Ghi chú mẹo nhớ riêng của bạn cho từ này..."
             />
           </div>
           <div class="srs-rating-grid">
-            <button type="button" class="srs-rate-btn rate-again" data-srs-rate="again"><span>😵 Quên</span><small>Hỏi lại ngay (1)</small></button>
-            <button type="button" class="srs-rate-btn rate-hard" data-srs-rate="hard"><span>🤔 Hơi nhớ</span><small>1 ngày (2)</small></button>
-            <button type="button" class="srs-rate-btn rate-good" data-srs-rate="good"><span>🙂 Nhớ</span><small>${nextGoodDays} ngày (3)</small></button>
-            <button type="button" class="srs-rate-btn rate-easy" data-srs-rate="easy"><span>⚡ Thuộc hẳn</span><small>Hoàn thành (4)</small></button>
+            <button type="button" class="srs-rate-btn rate-again" data-srs-rate="again"><span>Quên</span><small>Hỏi lại ngay · 1</small></button>
+            <button type="button" class="srs-rate-btn rate-hard" data-srs-rate="hard"><span>Hơi nhớ</span><small>1 ngày · 2</small></button>
+            <button type="button" class="srs-rate-btn rate-good" data-srs-rate="good"><span>Nhớ</span><small>${nextGoodDays} ngày · 3</small></button>
+            <button type="button" class="srs-rate-btn rate-easy" data-srs-rate="easy"><span>Thuộc hẳn</span><small>Hoàn thành · 4</small></button>
           </div>
         </div>
       `
       : `
         <div class="srs-reveal-wrap">
-          <button type="button" class="btn btn-primary" data-srs-action="reveal">👁️ Hiện đáp án (Space)</button>
+          <button type="button" class="btn btn-study-mode srs-reveal-btn" data-srs-action="reveal">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span>Hiện đáp án</span>
+            <kbd class="srs-kbd">Space</kbd>
+          </button>
         </div>
       `;
+
+    const canPrev = state.srs.idx > 0;
+    const canNext = state.srs.idx < total - 1;
+    const navBarHtml = `
+      <div class="srs-card-nav" role="navigation" aria-label="Điều hướng thẻ từ vựng">
+        <button type="button" class="srs-nav-btn" data-srs-action="prev" ${canPrev ? '' : 'disabled'} title="Thẻ trước (←)" aria-label="Quay lại thẻ trước">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        </button>
+        <span class="srs-nav-counter">${state.srs.idx + 1} / ${total}</span>
+        <button type="button" class="srs-nav-btn" data-srs-action="next" ${canNext ? '' : 'disabled'} title="Thẻ tiếp theo (→)" aria-label="Chuyển sang thẻ kế tiếp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+    `;
 
     stage.innerHTML = `
       <div class="srs-card">
@@ -7408,6 +7460,7 @@
         </div>
         <div class="srs-prompt-area">${promptHtml}</div>
         ${answerHtml}
+        ${navBarHtml}
       </div>
     `;
 
@@ -7418,6 +7471,7 @@
       const inp = document.getElementById('srs-type-input');
       if (inp) inp.focus();
     }
+    syncAiDrawerIfOpen();
   }
 
   // =========================================================
@@ -7822,6 +7876,7 @@
         });
       }
     }
+    syncAiDrawerIfOpen();
   }
 
   // =========================================================
@@ -8147,6 +8202,7 @@
         showToast('Đã xóa ghi chú.');
       });
     }
+    syncAiDrawerIfOpen();
   }
 
   // =========================================================
@@ -9869,6 +9925,18 @@
       renderSrsVocabPanel();
     });
 
+    const stepSrsCard = (delta) => {
+      const total = state.srs.queue.length;
+      if (total === 0) return;
+      const nextIdx = state.srs.idx + delta;
+      if (nextIdx < 0 || nextIdx >= total) return;
+      state.srs.idx = nextIdx;
+      state.srs.revealed = false;
+      state.srs.typedVal = '';
+      state.srs.checkResult = null;
+      renderSrsVocabPanel();
+    };
+
     const srsStageEl = document.getElementById('srs-stage');
     if (srsStageEl) {
       srsStageEl.addEventListener('click', (e) => {
@@ -9894,6 +9962,10 @@
         if (act === 'reveal') {
           state.srs.revealed = true;
           renderSrsVocabPanel();
+        } else if (act === 'prev') {
+          stepSrsCard(-1);
+        } else if (act === 'next') {
+          stepSrsCard(1);
         } else if (act === 'check-type') {
           checkSrsTypedAnswer();
         } else if (act === 'switch-all') {
@@ -9921,6 +9993,26 @@
           checkSrsTypedAnswer();
         }
       });
+
+      // Touch horizontal swipe left/right on SRS Flashcard (Mobile)
+      let srsTouchX = 0;
+      let srsTouchY = 0;
+      srsStageEl.addEventListener('touchstart', (e) => {
+        if (!e.touches || e.touches.length !== 1) return;
+        srsTouchX = e.touches[0].clientX;
+        srsTouchY = e.touches[0].clientY;
+      }, { passive: true });
+      srsStageEl.addEventListener('touchend', (e) => {
+        if (!e.changedTouches || e.changedTouches.length !== 1) return;
+        const tag = e.target?.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'BUTTON') return;
+        const dx = e.changedTouches[0].clientX - srsTouchX;
+        const dy = e.changedTouches[0].clientY - srsTouchY;
+        if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          if (dx < 0) stepSrsCard(1);
+          else stepSrsCard(-1);
+        }
+      }, { passive: true });
     }
 
     // SRS global keyboard shortcuts (Space to flip, 1-4 to rate) & Esc to close Quick Popover
@@ -9935,7 +10027,13 @@
       if (activeTag === 'INPUT' || activeTag === 'TEXTAREA' || activeTag === 'SELECT') return;
       if (!state.srs.queue[state.srs.idx]) return;
 
-      if (e.key === ' ' && !state.srs.revealed) {
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        stepSrsCard(-1);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        stepSrsCard(1);
+      } else if (e.key === ' ' && !state.srs.revealed) {
         e.preventDefault();
         state.srs.revealed = true;
         renderSrsVocabPanel();
@@ -10273,10 +10371,12 @@
         if (expBtn && state.selectedPassageId) {
           const qKey = expBtn.dataset.jiExp;
           const qState = getQuizState(state.selectedPassageId);
-          if (qState.explainedQs.has(qKey)) {
-            qState.explainedQs.delete(qKey);
+          if (qState.showExplanations) {
+            if (qState.hiddenExpQs.has(qKey)) qState.hiddenExpQs.delete(qKey);
+            else qState.hiddenExpQs.add(qKey);
           } else {
-            qState.explainedQs.add(qKey);
+            if (qState.explainedQs.has(qKey)) qState.explainedQs.delete(qKey);
+            else qState.explainedQs.add(qKey);
           }
           const scrollY = window.scrollY;
           const paneScroll = tabContentEl.scrollTop;
@@ -10326,6 +10426,8 @@
           renderPassageDetail();
         } else if (action === 'toggle-exp') {
           qState.showExplanations = !qState.showExplanations;
+          qState.explainedQs.clear();
+          qState.hiddenExpQs.clear();
           renderPassageDetail();
         } else if (action === 'reset') {
           const hasWork =
@@ -10338,8 +10440,10 @@
           qState.answers = {};
           qState.checked = false;
           qState.showAnswers = false;
+          qState.showExplanations = false;
           qState.revealedQs.clear();
           qState.explainedQs.clear();
+          qState.hiddenExpQs.clear();
           qState.flaggedQs.clear();
           persistQuizAnswers(p.id, {});
           clearPassageQuizScore(p.id);
@@ -11779,6 +11883,1847 @@
     });
   }
 
+  // =========================================================
+  // GEMINI AI TUTOR (AUTO-CONTEXT + STREAMING + HYBRID PROXY/BYOK)
+  // =========================================================
+  const AI_KEY_STORAGE = 'ielts_kb_gemini_key_v1';
+  const AI_MODEL_STORAGE = 'ielts_kb_gemini_model_v1';
+  const AI_DEFAULT_MODEL = 'gemini-3.5-flash-lite';
+  const aiState = {
+    open: false,
+    serverConfigured: false,
+    model: localStorage.getItem(AI_MODEL_STORAGE) || AI_DEFAULT_MODEL,
+    selectedText: '',
+    streaming: false,
+    abortCtrl: null,
+    historyByCtx: new Map(), // contextId -> [{ role: 'user'|'model', text: string }]
+    hydrateHistory: null,
+    rerender: null,
+  };
+
+  function syncAiDrawerIfOpen() {
+    if (typeof aiState !== 'undefined' && aiState.open && !aiState.streaming && aiState.rerender) {
+      aiState.rerender();
+    }
+  }
+
+  function hydrateAiHistoryFromStorage() {
+    aiState.historyByCtx.clear();
+    const raw = loadJsonStorageObj(AI_HISTORY_STORAGE);
+    for (const [ctxId, list] of Object.entries(raw)) {
+      if (!Array.isArray(list) || list.length === 0) continue;
+      const clean = list
+        .filter((m) => m && !m.isError && (m.role === 'user' || m.role === 'model') && typeof m.text === 'string' && m.text.trim())
+        .slice(-40)
+        .map((m) => ({
+          role: m.role,
+          text: m.text,
+          isError: false,
+          streaming: false,
+        }));
+      if (clean.length > 0) aiState.historyByCtx.set(ctxId, clean);
+    }
+  }
+  aiState.hydrateHistory = hydrateAiHistoryFromStorage;
+
+  function persistAiHistory({ syncServer = true } = {}) {
+    const out = {};
+    // Keep at most 150 most recent lesson threads, 40 clean messages each (never persist error boxes)
+    const entries = Array.from(aiState.historyByCtx.entries());
+    const startIdx = Math.max(0, entries.length - 150);
+    for (let i = startIdx; i < entries.length; i++) {
+      const [ctxId, list] = entries[i];
+      if (!Array.isArray(list) || list.length === 0) continue;
+      const clean = list
+        .filter((m) => m && !m.streaming && !m.isError && typeof m.text === 'string' && m.text.trim())
+        .slice(-40)
+        .map((m) => ({ role: m.role, text: m.text }));
+      if (clean.length > 0) out[ctxId] = clean;
+    }
+    const keys = Object.keys(out);
+    while (true) {
+      try {
+        localStorage.setItem(AI_HISTORY_STORAGE, JSON.stringify(out));
+        break;
+      } catch (_) {
+        // If localStorage is nearly full, drop oldest chat thread and retry
+        if (keys.length === 0) break;
+        delete out[keys.shift()];
+      }
+    }
+    if (syncServer) scheduleServerSync();
+  }
+
+  function getSavedGeminiKey() {
+    try { return (localStorage.getItem(AI_KEY_STORAGE) || '').trim(); } catch (_) { return ''; }
+  }
+
+  function renderAiMarkdown(md) {
+    const raw = String(md || '')
+      .replace(/\$\\(?:rightarrow|to)\$/g, '→')
+      .replace(/\$\\leftarrow\$/g, '←')
+      .replace(/\$\\leftrightarrow\$/g, '↔')
+      .replace(/\$\\Rightarrow\$/g, '⇒')
+      .replace(/\$\\approx\$/g, '≈')
+      .replace(/\$\\times\$/g, '×')
+      .replace(/\\(?:rightarrow|to)\b/g, '→')
+      .replace(/\\leftarrow\b/g, '←')
+      .replace(/\\leftrightarrow\b/g, '↔')
+      .replace(/\\Rightarrow\b/g, '⇒');
+    const esc = escapeHtml(raw);
+    const lines = esc.split(/\r?\n/);
+    const out = [];
+    let inUl = false;
+    let inOl = false;
+
+    const closeLists = () => {
+      if (inUl) { out.push('</ul>'); inUl = false; }
+      if (inOl) { out.push('</ol>'); inOl = false; }
+    };
+
+    const fmtInline = (s) =>
+      s
+        .replace(/`([^`]+)`/g, '<code>$1</code>')
+        .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/(^|[^*])\*([^*]+)\*(?!\*)/g, '$1<em>$2</em>');
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      const trimmed = line.trim();
+      if (!trimmed) {
+        closeLists();
+        continue;
+      }
+      const hMatch = trimmed.match(/^(#{1,4})\s+(.+)$/);
+      if (hMatch) {
+        closeLists();
+        const tag = hMatch[1].length <= 2 ? 'h3' : 'h4';
+        out.push(`<${tag}>${fmtInline(hMatch[2])}</${tag}>`);
+        continue;
+      }
+      if (trimmed.startsWith('&gt; ')) {
+        closeLists();
+        out.push(`<blockquote>${fmtInline(trimmed.slice(5))}</blockquote>`);
+        continue;
+      }
+      const ulMatch = trimmed.match(/^[-*•]\s+(.+)$/);
+      if (ulMatch) {
+        if (inOl) { out.push('</ol>'); inOl = false; }
+        if (!inUl) { out.push('<ul>'); inUl = true; }
+        out.push(`<li>${fmtInline(ulMatch[1])}</li>`);
+        continue;
+      }
+      const olMatch = trimmed.match(/^\d+\.\s+(.+)$/);
+      if (olMatch) {
+        if (inUl) { out.push('</ul>'); inUl = false; }
+        if (!inOl) { out.push('<ol>'); inOl = true; }
+        out.push(`<li>${fmtInline(olMatch[1])}</li>`);
+        continue;
+      }
+      closeLists();
+      out.push(`<p>${fmtInline(trimmed)}</p>`);
+    }
+    closeLists();
+    return out.join('');
+  }
+
+  function getSavedAiProfile() {
+    try { return (localStorage.getItem(AI_PROFILE_STORAGE) || '').trim(); } catch (_) { return ''; }
+  }
+
+  function collectActiveAiContext() {
+    const learnerProfile = getSavedAiProfile();
+    const baseRole =
+      'Bạn là gia sư IELTS 8.5+ tiếng Việt ngắn gọn, rõ ràng, sát thực tế phòng thi Cambridge. ' +
+      'Trả lời mặc định bằng tiếng Việt (giữ thuật ngữ, trích dẫn, ví dụ tiếng Anh chính xác). ' +
+      'Trình bày gọn bằng gạch đầu dòng, in đậm ý cốt lõi. Dùng mũi tên Unicode (→) thay cho ký hiệu LaTeX ($\\rightarrow$).' +
+      (learnerProfile ? `\nHỒ SƠ MỤC TIÊU CỦA HỌC VIÊN: ${learnerProfile}` : '');
+
+    const selNote = aiState.selectedText
+      ? `\n\n[ĐOẠN VĂN NGƯỜI DÙNG VỪA BÔI ĐEN TRÊN MÀN HÌNH]:\n"${aiState.selectedText}"`
+      : '';
+
+    // 1. Reading or Listening Passage Detail
+    if (state.activeScreen === 'cambridge' && state.selectedPassageId) {
+      const p = state.passagesById.get(state.selectedPassageId);
+      if (p) {
+        const isL = String(p.skill || '').toLowerCase() === 'listening';
+        const qState = getQuizState(p.id);
+        const paras = Array.isArray(p.passage_text) ? p.passage_text : [];
+        const textBlock = paras.map((t, i) => `[Đoạn ${i + 1}] ${t}`).join('\n').slice(0, 18000);
+
+        const qLines = [];
+        const wrongNums = [];
+        for (const grp of p.questions || []) {
+          for (const it of grp.items || []) {
+            const num = String(it.num || '').trim();
+            const ans = String(it.answer || '').trim();
+            const userVal = qState && qState.answers ? String(qState.answers[num] || '').trim() : '';
+            let status = '';
+            if (userVal) {
+              const ok = checkSingleAnswer(userVal, ans);
+              status = ok ? ' [NGƯỜI DÙNG LÀM ĐÚNG]' : ` [NGƯỜI DÙNG ĐIỀN: "${userVal}" -> SAI]`;
+              if (!ok) wrongNums.push(num);
+            }
+            qLines.push(`- ${num}: ${String(it.text || '').slice(0, 140)} | Đáp án chuẩn: ${ans}${status}`);
+          }
+        }
+
+        const label = `Cam ${p.book} • T${p.test} • ${isL ? 'Listening' : 'Reading'} ${p.part} — ${p.title}`;
+        const chips = [];
+        if (aiState.selectedText) {
+          chips.push({ label: 'Dịch & phân tích đoạn đang chọn', prompt: 'Dịch tự nhiên sang tiếng Việt và phân tích cấu trúc ngữ pháp + từ vựng quan trọng trong đoạn mình vừa bôi đen.' });
+        }
+        chips.push(
+          { label: 'Tóm tắt bài (VI)', prompt: `Tóm tắt nội dung chính của bài ${isL ? 'nghe' : 'đọc'} này bằng tiếng Việt ngắn gọn, dễ nhớ theo mạch ý.` },
+          { label: 'Ý chính từng đoạn', prompt: 'Liệt kê ý chính (main idea) của từng đoạn trong bài (mỗi đoạn 1 dòng ngắn gọn).' },
+          {
+            label: wrongNums.length > 0 ? `Giải thích ${wrongNums.length} câu sai` : 'Giải thích bẫy câu hỏi',
+            prompt:
+              wrongNums.length > 0
+                ? `Giải thích chi tiết các câu mình vừa làm sai (${wrongNums.join(', ')}): chỉ ra dẫn chứng chính xác trong bài và vì sao đáp án chuẩn đúng.`
+                : 'Chỉ ra 5 câu hỏi dễ dính bẫy paraphrase nhất trong bài này và giải thích cách tránh bẫy.',
+          },
+          { label: '8 cụm Band 8+', prompt: 'Rút ra 8 từ/collocations hay nhất Band 7.5–8.5 trong bài kèm nghĩa tiếng Việt và cách áp dụng vào Writing/Speaking.' }
+        );
+
+        const ctxBody =
+          `BÀI ĐANG HỌC: ${label}\n` +
+          `Chủ đề: ${(p.topics || []).join(', ')}\n\n` +
+          `NỘI DUNG ${isL ? 'TRANSCRIPT' : 'BÀI ĐỌC'}:\n${textBlock}\n\n` +
+          (qLines.length ? `CÂU HỎI & ĐÁP ÁN:\n${qLines.join('\n').slice(0, 6000)}` : '') +
+          selNote;
+
+        return {
+          contextId: `passage:${p.id}`,
+          label,
+          kind: isL ? 'listening' : 'reading',
+          imagePaths: [],
+          chips,
+          systemPrompt: `${baseRole}\n\nNgữ cảnh bài đang mở của người dùng:\n${ctxBody}`,
+          externalPrompt: ctxBody,
+        };
+      }
+    }
+
+    // 2. Writing Detail
+    if (state.activeScreen === 'writing' && state.selectedWritingId) {
+      const w = state.writingById.get(state.selectedWritingId);
+      if (w) {
+        const draft = loadWritingDraft(w.id).trim();
+        const label = `Cam ${w.book} • T${w.test} • Writing Task ${w.task}${w.question_type ? ` (${w.question_type})` : ''}`;
+        const chips = [];
+        if (draft) {
+          chips.push({
+            label: 'Chấm & sửa bài tự viết',
+            prompt: 'Chấm điểm bài tự viết của mình theo 4 tiêu chí IELTS (TR/TA, CC, LR, GRA), chỉ rõ lỗi ngữ pháp/từ vựng và viết lại các câu yếu lên Band 7.5–8.0.',
+          });
+        }
+        chips.push(
+          { label: 'Phân tích bài mẫu', prompt: 'Phân tích cấu trúc, cách triển khai ý (Overview / Body) và lý do bài viết mẫu đạt điểm cao.' },
+          { label: 'Rút cụm từ Band 8+', prompt: 'Rút ra 10 cụm từ / cấu trúc câu đắt giá từ bài mẫu kèm nghĩa tiếng Việt và mẫu câu áp dụng.' },
+          { label: 'Gợi ý dàn ý khác', prompt: 'Lập một dàn ý khác ngắn gọn (Opening, Overview/Thesis, Body 1, Body 2) dễ viết đạt Band 7.5+ cho đề này.' }
+        );
+
+        const ctxBody =
+          `BÀI WRITING ĐANG HỌC: ${label} — ${w.title}\n\n` +
+          `ĐỀ BÀI:\n${(w.prompt || []).join('\n')}\n\n` +
+          `BÀI VIẾT MẪU (${w.sample_word_count || 0} từ):\n${(w.sample_answer || []).join('\n\n')}\n\n` +
+          (draft ? `BÀI TỰ VIẾT CỦA NGƯỜI DÙNG (${countWords(draft)} từ):\n${draft}` : 'BÀI TỰ VIẾT CỦA NGƯỜI DÙNG: (chưa viết nháp)') +
+          selNote;
+
+        return {
+          contextId: `writing:${w.id}`,
+          label,
+          kind: 'writing',
+          imagePaths: Array.isArray(w.images) ? w.images.slice(0, 2) : [],
+          chips,
+          systemPrompt: `${baseRole}\n\nNgữ cảnh bài Writing đang mở:\n${ctxBody}`,
+          externalPrompt: ctxBody,
+        };
+      }
+    }
+
+    // 3. Speaking Detail
+    if (state.activeScreen === 'speaking' && state.selectedSpeakingId) {
+      const s = state.speakingById.get(state.selectedSpeakingId);
+      if (s) {
+        const note = loadSpeakingNote(s.id).trim();
+        const label = `Cam ${s.book} • T${s.test} • Speaking Part ${s.part} — ${s.title}`;
+        let qText = '';
+        if (s.part === 2 && s.cue_card) {
+          qText = `Cue Card: ${s.cue_card.prompt}\nYou should say:\n- ${(s.cue_card.bullets || []).join('\n- ')}`;
+        } else {
+          qText = (s.sections || [])
+            .map((sec) => `${sec.heading}:\n${(sec.questions || []).map((q, i) => `${i + 1}. ${q}`).join('\n')}`)
+            .join('\n\n');
+        }
+        const chips = [
+          { label: 'Gợi ý dàn ý Band 7.5+', prompt: 'Gợi ý dàn ý trả lời tự nhiên Band 7.5+ kèm từ vựng ăn điểm cho các câu hỏi Speaking này.' },
+          { label: 'Bài nói mẫu tự nhiên', prompt: 'Viết câu trả lời mẫu tự nhiên như người bản xứ (Band 8.0, không học thuật cứng nhắc) kèm giải thích cụm từ hay.' },
+        ];
+        if (note) {
+          chips.unshift({ label: 'Nâng cấp ghi chú của mình', prompt: 'Dựa trên phần ghi chú dàn ý của mình, chỉnh lỗi diễn đạt và nâng cấp lên câu trả lời nói tự nhiên Band 7.5+.' });
+        }
+
+        const ctxBody =
+          `BÀI SPEAKING ĐANG HỌC: ${label}\n\n` +
+          `CÂU HỎI:\n${qText}\n\n` +
+          (note ? `GHI CHÚ / DÀN Ý CỦA NGƯỜI DÙNG:\n${note}` : 'GHI CHÚ CỦA NGƯỜI DÙNG: (trống)') +
+          selNote;
+
+        return {
+          contextId: `speaking:${s.id}`,
+          label,
+          kind: 'speaking',
+          imagePaths: [],
+          chips,
+          systemPrompt: `${baseRole}\n\nNgữ cảnh bài Speaking đang mở:\n${ctxBody}`,
+          externalPrompt: ctxBody,
+        };
+      }
+    }
+
+    // 4. SRS Vocabulary Review
+    if (state.activeScreen === 'bookmarks' && state.reviewSubTab === 'vocab_srs') {
+      const curItem = state.srs.queue[state.srs.idx];
+      if (curItem && curItem.entry) {
+        const e = curItem.entry;
+        const term = e.word || e.phrase || '';
+        const ctxObj = getSrsContextForEntry(e);
+        const label = `SRS Từ vựng: ${term} (${e.cefr || 'B2'})`;
+        const ctxBody =
+          `TỪ VỰNG ĐANG ÔN SRS: ${term} ${e.ipa || ''} (${e.pos || ''}, ${e.cefr || ''})\n` +
+          `Nghĩa tiếng Việt: ${e.meaning_vi || ''}\n` +
+          (ctxObj.context ? `Câu ngữ cảnh: ${ctxObj.context}\n` : '') +
+          selNote;
+        return {
+          contextId: `srs:${curItem.fullKey}`,
+          label,
+          kind: 'srs',
+          imagePaths: [],
+          chips: [
+            { label: 'Cách dùng & 2 ví dụ IELTS', prompt: `Giải thích sắc thái nghĩa của "${term}" và cho 2 câu ví dụ chuẩn IELTS Writing/Speaking kèm dịch tiếng Việt.` },
+            { label: 'Phân biệt từ đồng nghĩa', prompt: `Phân biệt "${term}" với 2–3 từ đồng nghĩa hay nhầm trong IELTS.` },
+            { label: 'Mẹo nhớ nhanh', prompt: `Cho mẹo nhớ nhanh từ "${term}" theo gốc từ hoặc ngữ cảnh thực tế.` },
+          ],
+          systemPrompt: `${baseRole}\n\n${ctxBody}`,
+          externalPrompt: ctxBody,
+        };
+      }
+    }
+
+    // 5. General IELTS mode
+    return {
+      contextId: 'general',
+      label: 'Trợ lý IELTS Cambridge (Chung)',
+      kind: 'general',
+      imagePaths: [],
+      chips: [
+        { label: 'Lộ trình học Cambridge 1–21', prompt: 'Gợi ý chiến lược luyện hiệu quả bộ Cambridge IELTS (Reading, Listening, Writing, Speaking) để tăng từ 6.0 lên 7.5.' },
+        { label: 'Cách tránh bẫy Reading', prompt: 'Tóm tắt 5 dạng bẫy paraphrase hay gặp nhất trong IELTS Reading và cách xử lý.' },
+      ],
+      systemPrompt: `${baseRole}${selNote}`,
+      externalPrompt: selNote.trim(),
+    };
+  }
+
+  async function fetchImageAsInlinePart(relPath) {
+    try {
+      const res = await fetch(`./${String(relPath).replace(/^\.\//, '')}`);
+      if (!res.ok) return null;
+      const blob = await res.blob();
+      const mimeType = blob.type || 'image/png';
+      const base64 = await new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onloadend = () => {
+          const s = String(reader.result || '');
+          const idx = s.indexOf(',');
+          resolve(idx >= 0 ? s.slice(idx + 1) : '');
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(blob);
+      });
+      if (!base64) return null;
+      return { inlineData: { mimeType, data: base64 } };
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function initGeminiAiTutor() {
+    const drawer = document.getElementById('ai-tutor-drawer');
+    const backdrop = document.getElementById('ai-tutor-backdrop');
+    const closeBtn = document.getElementById('btn-ai-close');
+    const clearBtn = document.getElementById('btn-ai-clear');
+    const configBtn = document.getElementById('btn-ai-config');
+    const configPanel = document.getElementById('ai-config-panel');
+    const keyInput = document.getElementById('ai-api-key-input');
+    const saveKeyBtn = document.getElementById('btn-ai-save-key');
+    const removeKeyBtn = document.getElementById('btn-ai-remove-key');
+    const keyStatusEl = document.getElementById('ai-key-status');
+    const modelSel = document.getElementById('ai-model-select');
+    const ctxBadgeEl = document.getElementById('ai-context-badge');
+    const selBarEl = document.getElementById('ai-selection-bar');
+    const selPrevEl = document.getElementById('ai-selection-preview');
+    const clearSelBtn = document.getElementById('btn-ai-clear-sel');
+    const chipsEl = document.getElementById('ai-quick-chips');
+    const copyProBtn = document.getElementById('btn-ai-copy-prompt');
+    const messagesEl = document.getElementById('ai-messages');
+    const formEl = document.getElementById('ai-composer');
+    const inputEl = document.getElementById('ai-input');
+    const sendBtn = document.getElementById('btn-ai-send');
+    if (!drawer || !messagesEl || !formEl || !inputEl) return;
+
+    hydrateAiHistoryFromStorage();
+
+    if (modelSel) {
+      if (Array.from(modelSel.options).some((o) => o.value === aiState.model)) {
+        modelSel.value = aiState.model;
+      } else {
+        // Auto-migrate deprecated saved model IDs (e.g. gemini-2.5-flash) to current default
+        aiState.model = modelSel.options[0]?.value || AI_DEFAULT_MODEL;
+        modelSel.value = aiState.model;
+        try { localStorage.setItem(AI_MODEL_STORAGE, aiState.model); } catch (_) {}
+      }
+      modelSel.addEventListener('change', () => {
+        aiState.model = modelSel.value;
+        try { localStorage.setItem(AI_MODEL_STORAGE, aiState.model); } catch (_) {}
+      });
+    }
+
+    const AI_BAD_MODELS_KEY = 'ielts_kb_gemini_bad_models_v1';
+    const getBadModels = () => {
+      try {
+        const arr = JSON.parse(localStorage.getItem(AI_BAD_MODELS_KEY) || '[]');
+        return new Set(Array.isArray(arr) ? arr : []);
+      } catch (_) {
+        return new Set();
+      }
+    };
+    const markModelBad = (modelId) => {
+      if (!modelId) return;
+      const bad = getBadModels();
+      bad.add(modelId);
+      try { localStorage.setItem(AI_BAD_MODELS_KEY, JSON.stringify(Array.from(bad))); } catch (_) {}
+      if (modelSel) {
+        const opt = Array.from(modelSel.options).find((o) => o.value === modelId);
+        if (opt && modelSel.options.length > 1) opt.remove();
+        const nextModel = modelSel.options[0]?.value;
+        if (nextModel && nextModel !== modelId) {
+          aiState.model = nextModel;
+          modelSel.value = nextModel;
+          try { localStorage.setItem(AI_MODEL_STORAGE, nextModel); } catch (_) {}
+        }
+      }
+    };
+
+    let modelsFetchedForKey = null;
+    const refreshAvailableModels = async (force = false) => {
+      if (!modelSel) return;
+      const localKey = getSavedGeminiKey();
+      const authTag = localKey || (aiState.serverConfigured ? '__server__' : '');
+      if (!authTag) return;
+      if (!force && modelsFetchedForKey === authTag) return;
+      modelsFetchedForKey = authTag;
+      try {
+        const res = localKey
+          ? await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=100', {
+              headers: { 'x-goog-api-key': localKey },
+            })
+          : await fetch('./api/gemini/models');
+        if (!res.ok) return;
+        const data = await res.json();
+        const rawList = Array.isArray(data?.models) ? data.models : [];
+        const badSet = getBadModels();
+        const excludedRe = /(embedding|aqa|imagen|veo|tts|audio|live|vision|robotics|computer-use|image-gen|-image\b|deep-research|learnlm|gemma|bison|gecko|customtools|thinking|-exp\b|exp-|-pro\b|-latest\b|001$|002$|^gemini-2\.0|^gemini-2\.5)/i;
+        const allowedFreeRe = /(hydrogen|neon|flash-lite|flash)/i;
+        const chatModels = rawList
+          .filter((m) => {
+            const id = String(m?.name || '').replace(/^models\//, '');
+            const methods = Array.isArray(m?.supportedGenerationMethods) ? m.supportedGenerationMethods : [];
+            return (
+              /^gemini-/i.test(id) &&
+              allowedFreeRe.test(id) &&
+              methods.includes('generateContent') &&
+              !excludedRe.test(id) &&
+              !badSet.has(id)
+            );
+          })
+          .map((m) => {
+            const id = String(m.name).replace(/^models\//, '');
+            const label = String(m.displayName || id)
+              .replace(/^Gemini\s+/i, '')
+              .trim();
+            return { id, label };
+          });
+        if (chatModels.length === 0) return;
+
+        // Sort newest version first, stable before preview
+        const parseVer = (id) => {
+          const match = id.match(/gemini-(\d+(?:\.\d+)?)/i);
+          return match ? parseFloat(match[1]) : 0;
+        };
+        chatModels.sort((a, b) => {
+          const va = parseVer(a.id);
+          const vb = parseVer(b.id);
+          if (vb !== va) return vb - va;
+          const isPrevA = /preview/i.test(a.id) ? 1 : 0;
+          const isPrevB = /preview/i.test(b.id) ? 1 : 0;
+          if (isPrevA !== isPrevB) return isPrevA - isPrevB;
+          return a.id.localeCompare(b.id);
+        });
+
+        modelSel.innerHTML = chatModels
+          .map((m) => `<option value="${escapeHtml(m.id)}">${escapeHtml(m.label)}</option>`)
+          .join('');
+
+        if (chatModels.some((m) => m.id === aiState.model)) {
+          modelSel.value = aiState.model;
+        } else {
+          const preferred =
+            chatModels.find((m) => /flash-lite/i.test(m.id)) ||
+            chatModels.find((m) => /flash/i.test(m.id)) ||
+            chatModels[0];
+          aiState.model = preferred.id;
+          modelSel.value = aiState.model;
+          try { localStorage.setItem(AI_MODEL_STORAGE, aiState.model); } catch (_) {}
+        }
+      } catch (_) {}
+    };
+
+    const syncKeyUI = () => {
+      const localKey = getSavedGeminiKey();
+      if (keyInput) keyInput.value = localKey;
+      if (removeKeyBtn) removeKeyBtn.classList.toggle('hidden', !localKey);
+      if (keyStatusEl) {
+        if (localKey) {
+          keyStatusEl.textContent = '✓ Đang dùng API Key cá nhân (trình duyệt)';
+          keyStatusEl.classList.add('is-ready');
+        } else if (aiState.serverConfigured) {
+          keyStatusEl.textContent = '✓ Server đã cấu hình sẵn GEMINI_API_KEY';
+          keyStatusEl.classList.add('is-ready');
+        } else {
+          keyStatusEl.textContent = 'Chưa có API Key — dán key miễn phí để chat';
+          keyStatusEl.classList.remove('is-ready');
+        }
+      }
+    };
+
+    // Check if local/VPS serve.js already has GEMINI_API_KEY configured
+    fetch('./api/gemini/status')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (data && data.serverConfigured) {
+          aiState.serverConfigured = true;
+          syncKeyUI();
+        }
+      })
+      .catch(() => {});
+
+    const syncSelectionUI = () => {
+      if (!selBarEl || !selPrevEl) return;
+      const hasSel = Boolean(aiState.selectedText);
+      selBarEl.classList.toggle('hidden', !hasSel);
+      if (hasSel) selPrevEl.textContent = aiState.selectedText;
+    };
+
+    let lastRenderedCtxId = '';
+    const renderMessages = () => {
+      const ctx = collectActiveAiContext();
+      if (lastRenderedCtxId && lastRenderedCtxId !== ctx.contextId) {
+        aiState.selectedText = '';
+      }
+      lastRenderedCtxId = ctx.contextId;
+      if (ctxBadgeEl) ctxBadgeEl.textContent = ctx.label;
+      if (chipsEl) {
+        chipsEl.innerHTML = ctx.chips
+          .map((c, idx) => `<button type="button" class="ai-chip-btn" data-ai-chip="${idx}">${escapeHtml(c.label)}</button>`)
+          .join('');
+      }
+      syncSelectionUI();
+
+      const history = aiState.historyByCtx.get(ctx.contextId) || [];
+      if (history.length === 0) {
+        messagesEl.innerHTML = `
+          <div class="ai-welcome-box">
+            <strong>Gemini đã đọc sẵn: ${escapeHtml(ctx.label)}</strong>
+            Bấm nhanh 1 gợi ý phía trên hoặc gõ câu hỏi của bạn bên dưới (ví dụ: <em>"Tóm tắt bài này cho mình"</em>, <em>"Giải thích câu 31"</em>).
+          </div>
+        `;
+        return;
+      }
+
+      messagesEl.innerHTML = history
+        .map(
+          (m, idx) => `
+          <div class="ai-msg ${m.role === 'user' ? 'is-user' : 'is-assistant'} ${m.isError ? 'is-error' : ''}">
+            <div class="ai-msg-bubble">${
+              m.role === 'user'
+                ? escapeHtml(m.text)
+                : m.streaming && !m.text
+                  ? '<span class="ai-typing-dots"><span></span><span></span><span></span></span>'
+                  : renderAiMarkdown(m.text)
+            }</div>
+            ${
+              m.role === 'model' && !m.streaming && m.text
+                ? `<div class="ai-msg-meta"><button type="button" class="ai-msg-copy-btn" data-ai-copy-msg="${idx}">Copy</button></div>`
+                : ''
+            }
+          </div>
+        `
+        )
+        .join('');
+      messagesEl.scrollTop = messagesEl.scrollHeight;
+    };
+    aiState.rerender = renderMessages;
+
+    const syncAiDockLayout = () => {
+      const isFs = drawer.classList.contains('is-fullscreen');
+      document.body.classList.toggle('ai-docked', Boolean(aiState.open && !isFs));
+    };
+
+    const openDrawer = (openConfig = false) => {
+      // Capture any highlighted text on screen before opening
+      try {
+        const sel = window.getSelection()?.toString().trim() || '';
+        if (sel.length >= 2 && sel.length <= 1200) {
+          aiState.selectedText = sel;
+        }
+      } catch (_) {}
+
+      aiState.open = true;
+      drawer.classList.remove('hidden');
+      backdrop?.classList.remove('hidden');
+      syncAiDockLayout();
+      syncKeyUI();
+      refreshAvailableModels(false);
+      if (configPanel) {
+        const needsKey = !getSavedGeminiKey() && !aiState.serverConfigured;
+        configPanel.classList.toggle('hidden', !(openConfig || needsKey));
+      }
+      renderMessages();
+      setTimeout(() => {
+        if (!openConfig) inputEl.focus();
+      }, 40);
+    };
+
+    const closeDrawer = () => {
+      if (!aiState.open) return;
+      aiState.open = false;
+      drawer.classList.add('hidden');
+      backdrop?.classList.add('hidden');
+      syncAiDockLayout();
+    };
+
+    const setStreamingUI = (busy) => {
+      aiState.streaming = busy;
+      if (sendBtn) {
+        sendBtn.title = busy ? 'Dừng trả lời' : 'Gửi (Enter)';
+        sendBtn.innerHTML = busy
+          ? '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>'
+          : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>';
+      }
+    };
+
+    const sendPrompt = async (promptText, opts = {}) => {
+      const text = String(promptText || '').trim();
+      if (!text) return;
+      if (aiState.streaming) return;
+
+      const localKey = getSavedGeminiKey();
+      if (!localKey && !aiState.serverConfigured) {
+        configPanel?.classList.remove('hidden');
+        keyInput?.focus();
+        showToast('Hãy dán Gemini API Key (miễn phí) hoặc bấm "Copy gửi Gemini Pro".');
+        return;
+      }
+
+      const ctx = collectActiveAiContext();
+      if (!aiState.historyByCtx.has(ctx.contextId)) {
+        aiState.historyByCtx.set(ctx.contextId, []);
+      }
+      const history = aiState.historyByCtx.get(ctx.contextId);
+
+      // Build Gemini contents from prior turns (last 10 messages) + new user message
+      const priorTurns = history
+        .filter((m) => !m.isError && m.text)
+        .slice(-10)
+        .map((m) => ({
+          role: m.role === 'user' ? 'user' : 'model',
+          parts: [{ text: m.text }],
+        }));
+
+      const userParts = [{ text }];
+      if (Array.isArray(opts.extraParts) && opts.extraParts.length > 0) {
+        for (const ep of opts.extraParts) {
+          if (ep) userParts.push(ep);
+        }
+      }
+      // Attach Task 1 chart image on first turn of a Writing task so Gemini can inspect the chart directly
+      if (ctx.kind === 'writing' && ctx.imagePaths.length > 0 && priorTurns.length === 0) {
+        for (const imgPath of ctx.imagePaths) {
+          const imgPart = await fetchImageAsInlinePart(imgPath);
+          if (imgPart) userParts.push(imgPart);
+        }
+      }
+
+      history.push({ role: 'user', text: String(opts.displayText || text) });
+      const assistantMsg = { role: 'model', text: '', streaming: true, isError: false };
+      history.push(assistantMsg);
+      inputEl.value = '';
+      inputEl.style.height = 'auto';
+      renderMessages();
+
+      const ctrl = new AbortController();
+      aiState.abortCtrl = ctrl;
+      setStreamingUI(true);
+
+      const callGeminiModel = async (modelId) => {
+        const reqBody = {
+          model: modelId,
+          systemInstruction: { parts: [{ text: ctx.systemPrompt }] },
+          contents: [...priorTurns, { role: 'user', parts: userParts }],
+          generationConfig: { temperature: 0.4 },
+        };
+        if (localKey) {
+          const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelId)}:streamGenerateContent?alt=sse`;
+          return fetch(url, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'x-goog-api-key': localKey,
+            },
+            body: JSON.stringify({
+              systemInstruction: reqBody.systemInstruction,
+              contents: reqBody.contents,
+              generationConfig: reqBody.generationConfig,
+            }),
+            signal: ctrl.signal,
+          });
+        }
+        return fetch('./api/gemini', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(reqBody),
+          signal: ctrl.signal,
+        });
+      };
+
+      try {
+        let res = await callGeminiModel(aiState.model);
+        let retryCount = 0;
+
+        while (!res.ok && retryCount < 3) {
+          let errMsg = `Lỗi HTTP ${res.status}`;
+          try {
+            const errJson = await res.json();
+            errMsg = errJson?.error?.message || errJson?.message || errMsg;
+          } catch (_) {}
+
+          const isUnusableModel =
+            /limit:\s*0/i.test(errMsg) ||
+            /no longer available/i.test(errMsg) ||
+            /not found/i.test(errMsg) ||
+            /not supported/i.test(errMsg);
+
+          if (isUnusableModel) {
+            const failedModel = aiState.model;
+            markModelBad(failedModel);
+            // If current model didn't change, force fallback to gemini-3.5-flash-lite
+            if (aiState.model === failedModel && failedModel !== AI_DEFAULT_MODEL) {
+              aiState.model = AI_DEFAULT_MODEL;
+              if (modelSel) modelSel.value = AI_DEFAULT_MODEL;
+            }
+            if (aiState.model !== failedModel) {
+              retryCount++;
+              res = await callGeminiModel(aiState.model);
+              continue;
+            }
+          }
+          throw new Error(errMsg);
+        }
+
+        if (!res.ok) {
+          let errMsg = `Lỗi HTTP ${res.status}`;
+          try {
+            const errJson = await res.json();
+            errMsg = errJson?.error?.message || errJson?.message || errMsg;
+          } catch (_) {}
+          throw new Error(errMsg);
+        }
+
+        const reader = res.body && res.body.getReader ? res.body.getReader() : null;
+        if (!reader) throw new Error('Trình duyệt không hỗ trợ streaming response.');
+
+        const decoder = new TextDecoder('utf-8');
+        let buf = '';
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          buf += decoder.decode(value, { stream: true });
+          const lines = buf.split(/\r?\n/);
+          buf = lines.pop() || '';
+          for (const line of lines) {
+            const trimmed = line.trim();
+            if (!trimmed.startsWith('data:')) continue;
+            const jsonStr = trimmed.slice(5).trim();
+            if (!jsonStr || jsonStr === '[DONE]') continue;
+            try {
+              const chunk = JSON.parse(jsonStr);
+              const parts = chunk?.candidates?.[0]?.content?.parts || [];
+              let delta = '';
+              for (const pt of parts) {
+                if (typeof pt.text === 'string') delta += pt.text;
+              }
+              if (delta) {
+                assistantMsg.text += delta;
+                const lastBubble = messagesEl.querySelector('.ai-msg:last-child .ai-msg-bubble');
+                if (lastBubble) {
+                  lastBubble.innerHTML = renderAiMarkdown(assistantMsg.text);
+                  messagesEl.scrollTop = messagesEl.scrollHeight;
+                }
+              }
+            } catch (_) {}
+          }
+        }
+        if (!assistantMsg.text.trim()) {
+          assistantMsg.text = 'Không nhận được nội dung phản hồi từ Gemini. Hãy thử gửi lại.';
+          assistantMsg.isError = true;
+        }
+      } catch (err) {
+        if (err && err.name === 'AbortError') {
+          if (!assistantMsg.text.trim()) assistantMsg.text = '*(Đã dừng trả lời)*';
+        } else {
+          assistantMsg.isError = true;
+          const rawErr = String(err?.message || 'Lỗi không xác định');
+          const failedModel = aiState.model;
+          if (/limit:\s*0/i.test(rawErr) || /no longer available/i.test(rawErr) || /not found/i.test(rawErr) || /not supported/i.test(rawErr)) {
+            markModelBad(failedModel);
+            assistantMsg.text = `Model "${failedModel}" không khả dụng trên gói miễn phí nên đã tự động ẩn khỏi danh sách và chuyển sang "${aiState.model}". Bạn gửi lại câu hỏi là được ngay!`;
+          } else {
+            assistantMsg.text = `Không thể kết nối Gemini: ${rawErr}`;
+          }
+        }
+      } finally {
+        assistantMsg.streaming = false;
+        aiState.abortCtrl = null;
+        setStreamingUI(false);
+        // Move updated contextId to the end of Map so LRU eviction keeps recently used lessons
+        if (aiState.historyByCtx.has(ctx.contextId)) {
+          const cur = aiState.historyByCtx.get(ctx.contextId);
+          aiState.historyByCtx.delete(ctx.contextId);
+          aiState.historyByCtx.set(ctx.contextId, cur);
+        }
+        persistAiHistory({ syncServer: true });
+        renderMessages();
+      }
+    };
+
+    aiState.sendWithAttachment = (promptText, extraParts, displayText) => {
+      if (!aiState.open) openDrawer(false);
+      sendPrompt(promptText, { extraParts, displayText });
+    };
+
+    // Delegated open triggers across Header, Reading/Listening, Writing, Speaking
+    document.addEventListener('click', (e) => {
+      const openBtn = e.target.closest('[data-open-ai-tutor]');
+      if (!openBtn) return;
+      e.preventDefault();
+      if (aiState.open) closeDrawer();
+      else openDrawer(false);
+    });
+
+    closeBtn?.addEventListener('click', closeDrawer);
+    backdrop?.addEventListener('click', closeDrawer);
+
+    configBtn?.addEventListener('click', () => {
+      configPanel?.classList.toggle('hidden');
+      syncKeyUI();
+      if (configPanel && !configPanel.classList.contains('hidden')) {
+        keyInput?.focus();
+      }
+    });
+
+    saveKeyBtn?.addEventListener('click', () => {
+      const val = (keyInput?.value || '').trim();
+      if (!val) {
+        showToast('Hãy dán Gemini API Key trước khi lưu.');
+        return;
+      }
+      try { localStorage.setItem(AI_KEY_STORAGE, val); } catch (_) {}
+      try { localStorage.removeItem(AI_BAD_MODELS_KEY); } catch (_) {}
+      syncKeyUI();
+      refreshAvailableModels(true);
+      configPanel?.classList.add('hidden');
+      showToast('✓ Đã lưu Gemini API Key!');
+    });
+
+    const profileInput = document.getElementById('ai-learner-profile');
+    const saveProfileBtn = document.getElementById('btn-ai-save-profile');
+    if (profileInput) profileInput.value = getSavedAiProfile();
+    const saveProfileNow = () => {
+      const val = (profileInput?.value || '').trim();
+      try {
+        if (val) localStorage.setItem(AI_PROFILE_STORAGE, val);
+        else localStorage.removeItem(AI_PROFILE_STORAGE);
+      } catch (_) {}
+      scheduleServerSync();
+      showToast(val ? '✓ Đã lưu hồ sơ mục tiêu IELTS cho Trợ lý AI!' : 'Đã xóa hồ sơ mục tiêu cá nhân.');
+    };
+    saveProfileBtn?.addEventListener('click', saveProfileNow);
+    profileInput?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        saveProfileNow();
+      }
+    });
+
+    removeKeyBtn?.addEventListener('click', () => {
+      try { localStorage.removeItem(AI_KEY_STORAGE); } catch (_) {}
+      syncKeyUI();
+      showToast('Đã xóa API Key khỏi trình duyệt.');
+    });
+
+    clearSelBtn?.addEventListener('click', () => {
+      aiState.selectedText = '';
+      syncSelectionUI();
+      renderMessages();
+    });
+
+    clearBtn?.addEventListener('click', () => {
+      const ctx = collectActiveAiContext();
+      aiState.historyByCtx.delete(ctx.contextId);
+      persistAiHistory({ syncServer: true });
+      renderMessages();
+      showToast('Đã xóa hội thoại của bài này.');
+    });
+
+    chipsEl?.addEventListener('click', (e) => {
+      const chip = e.target.closest('[data-ai-chip]');
+      if (!chip) return;
+      const ctx = collectActiveAiContext();
+      const item = ctx.chips[Number(chip.dataset.aiChip)];
+      if (item && item.prompt) sendPrompt(item.prompt);
+    });
+
+    copyProBtn?.addEventListener('click', () => {
+      const ctx = collectActiveAiContext();
+      const userAsk = (inputEl.value || '').trim() || 'Hãy tóm tắt ngắn gọn nội dung chính bằng tiếng Việt và chỉ ra các điểm quan trọng cần lưu ý.';
+      const bundle = `${ctx.externalPrompt}\n\n---\nYÊU CẦU CỦA TÔI:\n${userAsk}`;
+      navigator.clipboard
+        .writeText(bundle)
+        .then(() => {
+          flashCopyButton(copyProBtn, '✓ Đã copy ngữ cảnh bài + yêu cầu! Dán (Ctrl+V) vào Gemini Pro.');
+          window.open('https://gemini.google.com/app', '_blank', 'noopener,noreferrer');
+        })
+        .catch(() => showToast('Không thể copy tự động — hãy kiểm tra quyền clipboard.'));
+    });
+
+    messagesEl.addEventListener('click', (e) => {
+      const cpBtn = e.target.closest('[data-ai-copy-msg]');
+      if (!cpBtn) return;
+      const ctx = collectActiveAiContext();
+      const history = aiState.historyByCtx.get(ctx.contextId) || [];
+      const msg = history[Number(cpBtn.dataset.aiCopyMsg)];
+      if (msg && msg.text) {
+        navigator.clipboard.writeText(msg.text).then(() => flashCopyButton(cpBtn, '✓ Đã copy câu trả lời!'));
+      }
+    });
+
+    formEl.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (aiState.streaming) {
+        aiState.abortCtrl?.abort();
+        return;
+      }
+      sendPrompt(inputEl.value);
+    });
+
+    inputEl.addEventListener('input', () => {
+      inputEl.style.height = 'auto';
+      inputEl.style.height = `${Math.min(120, inputEl.scrollHeight)}px`;
+    });
+
+    inputEl.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        if (!aiState.streaming) sendPrompt(inputEl.value);
+      }
+    });
+
+    // Free drag-to-resize & Fullscreen toggle for AI Tutor Drawer (Desktop)
+    const aiResizer = document.getElementById('ai-drawer-resizer');
+    const aiExpandBtn = document.getElementById('btn-ai-expand');
+    const AI_WIDTH_STORAGE = 'ielts_kb_ai_drawer_w_v1';
+    const AI_FS_STORAGE = 'ielts_kb_ai_drawer_fs_v1';
+    const ICON_EXPAND =
+      '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>';
+    const ICON_SHRINK =
+      '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg>';
+
+    const setDrawerFullscreen = (on, persist = true) => {
+      drawer.classList.toggle('is-fullscreen', Boolean(on));
+      syncAiDockLayout();
+      if (aiExpandBtn) {
+        aiExpandBtn.innerHTML = on ? ICON_SHRINK : ICON_EXPAND;
+        aiExpandBtn.title = on ? 'Thu gọn khung AI' : 'Phóng to toàn màn hình';
+        aiExpandBtn.setAttribute('aria-label', aiExpandBtn.title);
+      }
+      if (persist) {
+        try { localStorage.setItem(AI_FS_STORAGE, on ? '1' : '0'); } catch (_) {}
+      }
+    };
+
+    const setSharedDrawerWidth = (px) => {
+      const val = `${Math.round(px)}px`;
+      document.documentElement.style.setProperty('--ai-drawer-w', val);
+    };
+
+    const applyDrawerWidth = (px) => {
+      const vw = window.innerWidth || 1280;
+      const clamped = Math.min(vw, Math.max(320, Math.round(px)));
+      if (clamped >= vw - 24) {
+        setDrawerFullscreen(true, true);
+        return;
+      }
+      setDrawerFullscreen(false, true);
+      setSharedDrawerWidth(clamped);
+      try { localStorage.setItem(AI_WIDTH_STORAGE, String(clamped)); } catch (_) {}
+    };
+
+    // Restore saved drawer width / fullscreen state
+    try {
+      const savedW = parseInt(localStorage.getItem(AI_WIDTH_STORAGE) || '', 10);
+      if (Number.isFinite(savedW) && savedW >= 320) {
+        setSharedDrawerWidth(Math.min(savedW, window.innerWidth));
+      }
+      if (localStorage.getItem(AI_FS_STORAGE) === '1') {
+        setDrawerFullscreen(true, false);
+      }
+    } catch (_) {}
+
+    aiExpandBtn?.addEventListener('click', () => {
+      const nextFs = !drawer.classList.contains('is-fullscreen');
+      setDrawerFullscreen(nextFs, true);
+    });
+
+    if (aiResizer) {
+      let dragging = false;
+      aiResizer.addEventListener('pointerdown', (e) => {
+        if (window.matchMedia('(max-width: 768px)').matches) return;
+        e.preventDefault();
+        dragging = true;
+        drawer.classList.add('is-resizing');
+        document.body.classList.add('ai-resizing');
+        document.body.style.cursor = 'ew-resize';
+        aiResizer.setPointerCapture?.(e.pointerId);
+      });
+      aiResizer.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        const vw = window.innerWidth || 1280;
+        const nextW = Math.min(vw, Math.max(320, vw - e.clientX));
+        if (nextW >= vw - 24) {
+          drawer.classList.add('is-fullscreen');
+          document.body.classList.remove('ai-docked');
+          if (aiExpandBtn) aiExpandBtn.innerHTML = ICON_SHRINK;
+        } else {
+          drawer.classList.remove('is-fullscreen');
+          document.body.classList.toggle('ai-docked', aiState.open);
+          if (aiExpandBtn) aiExpandBtn.innerHTML = ICON_EXPAND;
+          setSharedDrawerWidth(nextW);
+        }
+      });
+      const stopResize = (e) => {
+        if (!dragging) return;
+        dragging = false;
+        drawer.classList.remove('is-resizing');
+        document.body.classList.remove('ai-resizing');
+        document.body.style.cursor = '';
+        aiResizer.releasePointerCapture?.(e.pointerId);
+        const vw = window.innerWidth || 1280;
+        const finalW = vw - e.clientX;
+        applyDrawerWidth(finalW);
+      };
+      aiResizer.addEventListener('pointerup', stopResize);
+      aiResizer.addEventListener('pointercancel', stopResize);
+      aiResizer.addEventListener('dblclick', () => {
+        setDrawerFullscreen(false, true);
+        document.documentElement.style.removeProperty('--ai-drawer-w');
+        try { localStorage.removeItem(AI_WIDTH_STORAGE); } catch (_) {}
+      });
+    }
+
+    // Live-sync highlighted text from lesson workspace while AI side-by-side panel is open
+    document.querySelector('.app-main')?.addEventListener('mouseup', () => {
+      if (!aiState.open) return;
+      try {
+        const sel = window.getSelection()?.toString().trim() || '';
+        if (sel.length >= 2 && sel.length <= 1200 && sel !== aiState.selectedText) {
+          aiState.selectedText = sel;
+          renderMessages();
+        }
+      } catch (_) {}
+    });
+
+    // Global Alt+A to toggle AI Tutor, Esc to close
+    document.addEventListener('keydown', (e) => {
+      if (e.altKey && !e.ctrlKey && !e.metaKey && e.key.toLowerCase() === 'a') {
+        e.preventDefault();
+        if (aiState.open) closeDrawer();
+        else openDrawer(false);
+      } else if (e.key === 'Escape' && aiState.open) {
+        e.preventDefault();
+        closeDrawer();
+      }
+    });
+  }
+
+  // =========================================================
+  // NOTEBOOKLM EXPORT STUDIO (4 SCENARIOS: LESSON / REVIEW / TOPICS / WRITING)
+  // =========================================================
+  function slugifyFilename(str) {
+    return String(str || 'pack')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-zA-Z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '')
+      .slice(0, 48) || 'pack';
+  }
+
+  function initNotebookLmStudio() {
+    const modal = document.getElementById('nlm-modal');
+    const closeBtn = document.getElementById('nlm-modal-close');
+    const subEl = document.getElementById('nlm-modal-sub');
+    const optionsEl = document.getElementById('nlm-options-row');
+    const statsEl = document.getElementById('nlm-stats-pill');
+    const previewEl = document.getElementById('nlm-preview-code');
+    const promptEl = document.getElementById('nlm-podcast-prompt');
+    const copyPromptBtn = document.getElementById('btn-nlm-copy-prompt');
+    const downloadBtn = document.getElementById('btn-nlm-download');
+    const copyOpenBtn = document.getElementById('btn-nlm-copy-open');
+    if (!modal || !previewEl || !promptEl) return;
+
+    const nlmState = {
+      mode: 'passage',
+      opts: {
+        includeVocab: true,
+        includeQA: true,
+        includeSrs: true,
+        includeBm: true,
+      },
+      currentPack: null,
+    };
+
+    const getFilteredBookmarksForExport = () => {
+      const all = Array.from(state.progress.savedSentences.values());
+      const q = normalizeText(state.bmQuickSearch || '');
+      return all.filter((item) => {
+        if (state.bmSkillFilter !== 'all' && item.skill !== state.bmSkillFilter) return false;
+        if (state.bmStatusFilter === 'unresolved' && item.resolved) return false;
+        if (state.bmStatusFilter === 'resolved' && !item.resolved) return false;
+        if (state.bmBookFilter !== 'all' && String(item.book) !== String(state.bmBookFilter)) return false;
+        if (state.bmTestFilter !== 'all' && String(item.test) !== String(state.bmTestFilter)) return false;
+        if (state.bmPartFilter !== 'all') {
+          const p = state.passagesById.get(item.passageId);
+          const pk = p
+            ? `${String(p.skill || '').toLowerCase()}|${String(p.part || '').toLowerCase()}`
+            : `${String(item.skill || '').toLowerCase()}|${String(item.part || '').toLowerCase()}`;
+          if (pk !== state.bmPartFilter) return false;
+        }
+        if (q) {
+          const hay = normalizeText(`${item.text || ''} ${item.note || ''} ${item.title || ''}`);
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    };
+
+    const formatVocabBullet = (e) => {
+      const term = e.word || e.phrase || '';
+      const extra = e.type === 'vocab' ? getVocabExtra(e.key) : null;
+      const meta = [e.cefr, e.pos, e.ipa].filter(Boolean).join(' • ');
+      let line = `- **${term}**${meta ? ` (${meta})` : ''}: ${e.meaning_vi || ''}`;
+      if (extra && Array.isArray(extra.collocations) && extra.collocations.length) {
+        line += ` | Collocations: *${extra.collocations.slice(0, 3).join(', ')}*`;
+      }
+      if (extra && extra.example_en) {
+        line += `\n  - Example: "${extra.example_en}"`;
+      }
+      const userNote = state.progress.vocabNotes?.[`${e.type}|${e.key}`];
+      if (userNote) line += `\n  - My note: ${userNote}`;
+      return line;
+    };
+
+    const buildPack = (mode) => {
+      const dateStr = new Date().toISOString().slice(0, 10);
+
+      // 1A. Reading / Listening Passage
+      if (mode === 'passage') {
+        const p = state.passagesById.get(state.selectedPassageId);
+        if (!p) {
+          return {
+            subtitle: 'Chưa mở bài Reading / Listening nào',
+            filename: `10ielts-passage-${dateStr}.md`,
+            markdown: '# Chưa có bài học đang mở\nHãy mở một bài Reading hoặc Listening trong mục Cambridge trước.',
+            podcastPrompt: '',
+            statsLabel: '0 từ',
+          };
+        }
+        const isL = String(p.skill || '').toLowerCase() === 'listening';
+        const skillLabel = isL ? 'Listening' : 'Reading';
+        const paras = Array.isArray(p.passage_text) ? p.passage_text : [];
+        const lines = [
+          `# IELTS Cambridge ${p.book} — Test ${p.test} — ${skillLabel} ${p.part}: ${p.title}`,
+          '',
+          `- **Skill:** ${skillLabel}`,
+          `- **Part:** ${p.part}`,
+          `- **Topics:** ${(p.topics || []).join(', ') || 'General'}`,
+          '',
+          `## ${isL ? 'Audio Transcript' : 'Reading Passage'} (Structured by Section)`,
+          '',
+        ];
+        paras.forEach((txt, idx) => {
+          lines.push(`### ${isL ? 'Segment' : 'Paragraph'} ${idx + 1}`);
+          lines.push(String(txt || '').trim());
+          lines.push('');
+        });
+
+        if (nlmState.opts.includeVocab) {
+          const pEntries = state.allEntries.filter((e) =>
+            (e.occurrences || []).some((o) => o.passage_id === p.id)
+          );
+          const cefrRank = { C2: 4, C1: 3, B2: 2, B1: 1 };
+          const topVocab = pEntries
+            .slice()
+            .sort((a, b) => (cefrRank[b.cefr] || 0) - (cefrRank[a.cefr] || 0))
+            .slice(0, 45);
+          if (topVocab.length > 0) {
+            lines.push(`## Key Academic Vocabulary & Phrasal Verbs (${topVocab.length} items)`);
+            lines.push('');
+            topVocab.forEach((e) => lines.push(formatVocabBullet(e)));
+            lines.push('');
+          }
+        }
+
+        if (nlmState.opts.includeQA && Array.isArray(p.questions) && p.questions.length > 0) {
+          const qState = getQuizState(p.id);
+          lines.push('## Questions, Official Answers & Traps');
+          lines.push('');
+          for (const grp of p.questions) {
+            if (grp.title) lines.push(`### ${grp.title}`);
+            for (const it of grp.items || []) {
+              const num = String(it.num || '').trim();
+              const ans = String(it.answer || '').trim();
+              const userVal = qState?.answers ? String(qState.answers[num] || '').trim() : '';
+              let userTag = '';
+              if (userVal) {
+                userTag = checkSingleAnswer(userVal, ans)
+                  ? ' [User answered: CORRECT]'
+                  : ` [USER MISTAKE: answered "${userVal}" instead of "${ans}"]`;
+              }
+              lines.push(`- **${num}:** ${String(it.text || '').trim()} → **Answer:** \`${ans}\`${userTag}`);
+              if (it.explanation) lines.push(`  - Explanation: ${String(it.explanation).trim()}`);
+            }
+            lines.push('');
+          }
+        }
+
+        const md = lines.join('\n').trim();
+        return {
+          subtitle: `Cam ${p.book} • Test ${p.test} • ${skillLabel} ${p.part} — ${p.title}`,
+          filename: `10ielts-Cam${p.book}-T${p.test}-${isL ? 'L' : 'R'}${slugifyFilename(p.part)}.md`,
+          markdown: md,
+          podcastPrompt:
+            `Host an engaging 8–10 minute IELTS study podcast in clear upper-intermediate (B2) English about "${p.title}" (Cambridge ${p.book} Test ${p.test}). ` +
+            `Walk through the main ideas section by section, naturally explain 6–8 key B2–C2 academic words with everyday examples, and highlight the trickiest IELTS question traps or paraphrases.`,
+          statsLabel: `${paras.length} đoạn • ~${countWords(md).toLocaleString()} từ`,
+        };
+      }
+
+      // 1B. Single Writing Task
+      if (mode === 'writing_single') {
+        const w = state.writingById.get(state.selectedWritingId);
+        if (!w) {
+          return {
+            subtitle: 'Chưa mở bài Writing nào',
+            filename: `10ielts-writing-${dateStr}.md`,
+            markdown: '# Chưa có bài Writing đang mở',
+            podcastPrompt: '',
+            statsLabel: '0 từ',
+          };
+        }
+        const draft = loadWritingDraft(w.id).trim();
+        const lines = [
+          `# IELTS Writing Task ${w.task} — Cambridge ${w.book} Test ${w.test}: ${w.title}`,
+          '',
+          `- **Task:** Writing Task ${w.task}`,
+          `- **Question Type:** ${w.question_type || 'General'}`,
+          '',
+          '## Official Prompt',
+          '',
+          ...(w.prompt || []).map((t) => String(t).trim()),
+          '',
+          `## Band 8+ Model Essay (${w.sample_word_count || 0} words)`,
+          '',
+          ...(w.sample_answer || []).map((t, i) => `### Paragraph ${i + 1}\n${String(t).trim()}\n`),
+        ];
+        if (draft) {
+          lines.push(`## My Practice Draft (${countWords(draft)} words)`, '', draft, '');
+        }
+        const md = lines.join('\n').trim();
+        return {
+          subtitle: `Cam ${w.book} • Test ${w.test} • Writing Task ${w.task}${w.question_type ? ` (${w.question_type})` : ''}`,
+          filename: `10ielts-Cam${w.book}-T${w.test}-Writing-T${w.task}.md`,
+          markdown: md,
+          podcastPrompt:
+            `Act as two Band 8.5 IELTS Writing examiners discussing this Task ${w.task} (${w.question_type || 'essay'}) prompt in clear English. ` +
+            `Break down why the Overview/Thesis and paragraph structure score high, highlight 8 reusable Band 8 collocations` +
+            (draft ? `, and critique the included user draft with specific upgrade suggestions.` : '.'),
+          statsLabel: `Bài mẫu ${w.sample_word_count || 0} từ${draft ? ` + Bài tự viết ${countWords(draft)} từ` : ''}`,
+        };
+      }
+
+      // 1C. Single Speaking Part
+      if (mode === 'speaking_single') {
+        const s = state.speakingById.get(state.selectedSpeakingId);
+        if (!s) {
+          return {
+            subtitle: 'Chưa mở bài Speaking nào',
+            filename: `10ielts-speaking-${dateStr}.md`,
+            markdown: '# Chưa có bài Speaking đang mở',
+            podcastPrompt: '',
+            statsLabel: '0 từ',
+          };
+        }
+        const note = loadSpeakingNote(s.id).trim();
+        const lines = [
+          `# IELTS Speaking Part ${s.part} — Cambridge ${s.book} Test ${s.test}: ${s.title}`,
+          '',
+        ];
+        if (s.part === 2 && s.cue_card) {
+          lines.push('## Part 2 Cue Card', '', `**${s.cue_card.prompt}**`, '', 'You should say:');
+          (s.cue_card.bullets || []).forEach((b) => lines.push(`- ${b}`));
+          lines.push('');
+        } else {
+          lines.push(`## Part ${s.part} Questions`, '');
+          (s.sections || []).forEach((sec) => {
+            if (sec.heading) lines.push(`### ${sec.heading}`);
+            (sec.questions || []).forEach((q, idx) => lines.push(`${idx + 1}. ${q}`));
+            lines.push('');
+          });
+        }
+        if (note) lines.push('## My Speaking Notes & Ideas', '', note, '');
+        const md = lines.join('\n').trim();
+        return {
+          subtitle: `Cam ${s.book} • Test ${s.test} • Speaking Part ${s.part} — ${s.title}`,
+          filename: `10ielts-Cam${s.book}-T${s.test}-Speaking-P${s.part}.md`,
+          markdown: md,
+          podcastPrompt:
+            `Run a lively IELTS Speaking Part ${s.part} coaching podcast in natural conversational English. ` +
+            `Model natural Band 8 spoken answers (avoid robotic academic phrasing), explain 6–8 idiomatic expressions, and encourage the listener to jump in using Interactive Mode to practice answering.`,
+          statsLabel: `~${countWords(md).toLocaleString()} từ`,
+        };
+      }
+
+      // 2. Review Screen (SRS Vocabulary + Saved Sentences)
+      if (mode === 'review') {
+        const srsItems = nlmState.opts.includeSrs ? (state.srs.queue || []).slice(0, 80) : [];
+        const bmItems = nlmState.opts.includeBm ? getFilteredBookmarksForExport().slice(0, 60) : [];
+        const lines = [
+          `# IELTS Personal Review Pack — ${dateStr}`,
+          '',
+          `- **SRS Vocabulary included:** ${srsItems.length}`,
+          `- **Saved Sentences included:** ${bmItems.length}`,
+          '',
+        ];
+        if (srsItems.length > 0) {
+          lines.push(`## 1. Target Vocabulary to Master (${srsItems.length} words)`, '');
+          srsItems.forEach((it) => {
+            if (it && it.entry) lines.push(formatVocabBullet(it.entry));
+          });
+          lines.push('');
+        }
+        if (bmItems.length > 0) {
+          lines.push(`## 2. Challenging Reading & Listening Sentences (${bmItems.length} sentences)`, '');
+          bmItems.forEach((b, idx) => {
+            const tag = b.skill === 'listening' ? 'Listening (hard to catch)' : 'Reading (hard to understand)';
+            lines.push(`${idx + 1}. **"${String(b.text || '').trim()}"**`);
+            lines.push(`   - Source: Cam ${b.book} Test ${b.test} ${b.part || ''} — ${b.title || ''} (${tag})`);
+            if (b.note) lines.push(`   - My note: ${b.note}`);
+          });
+          lines.push('');
+        }
+        if (srsItems.length === 0 && bmItems.length === 0) {
+          lines.push('*(Chưa có từ SRS hoặc câu cần ôn nào khớp bộ lọc hiện tại. Hãy gắn ★ Lưu ý từ vựng hoặc lưu câu cần ôn trước nhé!)*');
+        }
+        const md = lines.join('\n').trim();
+        return {
+          subtitle: `Bộ lọc Ôn tập hiện tại (${srsItems.length} từ SRS • ${bmItems.length} câu cần ôn)`,
+          filename: `10ielts-Review-SRS-${dateStr}.md`,
+          markdown: md,
+          podcastPrompt:
+            `Create a 10-minute active-recall IELTS vocabulary and listening review podcast in clear English. ` +
+            `Weave the target words and tricky sentences from this source naturally into realistic conversations, briefly explaining nuances, collocations, and pronunciation/linking traps so the listener remembers them effortlessly.`,
+          statsLabel: `${srsItems.length} từ SRS • ${bmItems.length} câu • ~${countWords(md).toLocaleString()} từ`,
+        };
+      }
+
+      // 3. Topics Screen (Filtered Vocab + Paraphrases by Topic)
+      if (mode === 'topics') {
+        const topicLabel = state.topicFilter === 'all' ? 'All IELTS Topics' : state.topicFilter;
+        const cefrLabel = state.cefrFilter === 'all' ? 'B1–C2' : state.cefrFilter;
+        const items = (state.vocabRender.items || []).slice(0, 100);
+        const byCefr = { C2: [], C1: [], B2: [], B1: [] };
+        items.forEach((e) => {
+          const lv = byCefr[e.cefr] ? e.cefr : 'B2';
+          byCefr[lv].push(e);
+        });
+        const lines = [
+          `# IELTS Vocabulary & Paraphrase Bank — ${topicLabel} (${cefrLabel})`,
+          '',
+          `- **Topic Filter:** ${topicLabel}`,
+          `- **CEFR Filter:** ${cefrLabel}`,
+          `- **Total Exported Entries:** ${items.length}`,
+          '',
+        ];
+        for (const lv of ['C2', 'C1', 'B2', 'B1']) {
+          if (byCefr[lv].length === 0) continue;
+          lines.push(`## CEFR ${lv} (${byCefr[lv].length} items)`, '');
+          byCefr[lv].forEach((e) => lines.push(formatVocabBullet(e)));
+          lines.push('');
+        }
+        if (state.db && Array.isArray(state.db.paraphrases) && state.db.paraphrases.length > 0 && state.topicFilter !== 'all') {
+          const paras = state.db.paraphrases
+            .filter((pr) => (pr.topics || []).includes(state.topicFilter))
+            .slice(0, 30);
+          if (paras.length > 0) {
+            lines.push(`## High-Frequency Cambridge Paraphrases (${paras.length})`, '');
+            paras.forEach((pr) => {
+              lines.push(`- **In Question:** "${pr.in_question}" ↔ **In Passage:** "${pr.in_passage}" *(Cam ${pr.book} T${pr.test})*`);
+            });
+            lines.push('');
+          }
+        }
+        const md = lines.join('\n').trim();
+        return {
+          subtitle: `Chủ đề: ${topicLabel} • CEFR: ${cefrLabel} (${items.length} mục đầu tiên)`,
+          filename: `10ielts-Topic-${slugifyFilename(topicLabel)}.md`,
+          markdown: md,
+          podcastPrompt:
+            `Host a thematic IELTS vocabulary deep-dive podcast on "${topicLabel}" in clear English. ` +
+            `Group the vocabulary and collocations by sub-themes, show how to apply them naturally in Writing Task 2 and Speaking Part 3, and highlight key Cambridge paraphrases.`,
+          statsLabel: `${items.length} từ/cụm • ~${countWords(md).toLocaleString()} từ`,
+        };
+      }
+
+      // 4. Writing List Screen (Filtered Collection of Model Essays)
+      const q = normalizeText(state.writingSearch || '');
+      const filteredW = (state.writingItems || []).filter((w) => {
+        if (state.writingTaskFilter !== 'all' && String(w.task) !== String(state.writingTaskFilter)) return false;
+        if (state.writingBookFilter !== 'all' && String(w.book) !== String(state.writingBookFilter)) return false;
+        if (state.writingTypeFilters && state.writingTypeFilters.size > 0) {
+          if (!state.writingTypeFilters.has(w.question_type)) return false;
+        }
+        if (q) {
+          const hay = normalizeText(`${w.title} ${w.question_type || ''} ${(w.prompt || []).join(' ')}`);
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      const picked = filteredW.slice(0, 24);
+      const typeNames = state.writingTypeFilters && state.writingTypeFilters.size > 0
+        ? Array.from(state.writingTypeFilters).join(', ')
+        : state.writingTaskFilter === 'all'
+          ? 'Task 1 & Task 2'
+          : `Task ${state.writingTaskFilter}`;
+      const lines = [
+        `# IELTS Cambridge Writing Model Collection — ${typeNames}`,
+        '',
+        `- **Filter:** ${typeNames}${state.writingBookFilter !== 'all' ? ` • Cambridge ${state.writingBookFilter}` : ' • Cambridge 1–21'}`,
+        `- **Essays Included:** ${picked.length} / ${filteredW.length}`,
+        '',
+      ];
+      picked.forEach((w) => {
+        lines.push(`## Cam ${w.book} Test ${w.test} — Task ${w.task}${w.question_type ? ` (${w.question_type})` : ''}: ${w.title}`);
+        lines.push('');
+        lines.push('**Prompt:** ' + (w.prompt || []).join(' '));
+        lines.push('');
+        lines.push(`**Model Essay (${w.sample_word_count || 0} words):**`);
+        lines.push('');
+        (w.sample_answer || []).forEach((para) => lines.push(para, ''));
+      });
+      const md = lines.join('\n').trim();
+      return {
+        subtitle: `Tuyển tập Writing: ${typeNames} (${picked.length} bài mẫu)`,
+        filename: `10ielts-Writing-${slugifyFilename(typeNames)}.md`,
+        markdown: md,
+        podcastPrompt:
+          `Act as two senior IELTS Writing coaches analyzing this collection of Cambridge "${typeNames}" model essays. ` +
+          `Synthesize the common winning blueprint (Introduction, Overview/Thesis, Body paragraph logic), top 10 reusable Band 8+ linking structures, and the biggest mistakes students make on this question type.`,
+        statsLabel: `${picked.length} bài mẫu • ~${countWords(md).toLocaleString()} từ`,
+      };
+    };
+
+    const renderOptions = (mode) => {
+      if (!optionsEl) return;
+      if (mode === 'passage') {
+        optionsEl.innerHTML = `
+          <label class="nlm-check-label"><input type="checkbox" data-nlm-opt="includeVocab" ${nlmState.opts.includeVocab ? 'checked' : ''} /> Kèm từ vựng B2–C2</label>
+          <label class="nlm-check-label"><input type="checkbox" data-nlm-opt="includeQA" ${nlmState.opts.includeQA ? 'checked' : ''} /> Kèm Câu hỏi, Đáp án &amp; Câu làm sai</label>
+        `;
+      } else if (mode === 'review') {
+        optionsEl.innerHTML = `
+          <label class="nlm-check-label"><input type="checkbox" data-nlm-opt="includeSrs" ${nlmState.opts.includeSrs ? 'checked' : ''} /> Từ vựng SRS đang lọc</label>
+          <label class="nlm-check-label"><input type="checkbox" data-nlm-opt="includeBm" ${nlmState.opts.includeBm ? 'checked' : ''} /> Câu cần ôn đang lọc</label>
+        `;
+      } else {
+        optionsEl.innerHTML = '';
+      }
+    };
+
+    const refreshModalContent = () => {
+      const pack = buildPack(nlmState.mode);
+      nlmState.currentPack = pack;
+      if (subEl) subEl.textContent = pack.subtitle;
+      if (statsEl) statsEl.textContent = pack.statsLabel;
+      previewEl.textContent = pack.markdown.length > 6000
+        ? `${pack.markdown.slice(0, 6000)}\n\n... (còn tiếp — bản copy/tải về chứa đầy đủ 100% nội dung)`
+        : pack.markdown;
+      promptEl.value = pack.podcastPrompt;
+    };
+
+    const openNlmModal = (mode) => {
+      nlmState.mode = mode || 'passage';
+      renderOptions(nlmState.mode);
+      refreshModalContent();
+      modal.classList.remove('hidden');
+    };
+
+    const closeNlmModal = () => {
+      modal.classList.add('hidden');
+    };
+
+    document.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-open-nlm]');
+      if (!btn) return;
+      e.preventDefault();
+      openNlmModal(btn.dataset.openNlm);
+    });
+
+    optionsEl?.addEventListener('change', (e) => {
+      const chk = e.target.closest('input[data-nlm-opt]');
+      if (!chk) return;
+      nlmState.opts[chk.dataset.nlmOpt] = chk.checked;
+      refreshModalContent();
+    });
+
+    closeBtn?.addEventListener('click', closeNlmModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeNlmModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        e.preventDefault();
+        closeNlmModal();
+      }
+    });
+
+    copyPromptBtn?.addEventListener('click', () => {
+      const text = (promptEl.value || '').trim();
+      if (!text) return;
+      navigator.clipboard
+        .writeText(text)
+        .then(() => flashCopyButton(copyPromptBtn, '✓ Đã copy lệnh Customize Podcast!'))
+        .catch(() => showToast('Không thể copy tự động — hãy bôi đen và Ctrl+C.'));
+    });
+
+    downloadBtn?.addEventListener('click', () => {
+      const pack = nlmState.currentPack;
+      if (!pack || !pack.markdown) return;
+      const blob = new Blob([pack.markdown], { type: 'text/markdown;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = pack.filename || '10ielts-notebooklm.md';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      showToast(`✓ Đã tải ${pack.filename} — kéo thả file vào NotebookLM!`);
+    });
+
+    copyOpenBtn?.addEventListener('click', () => {
+      const pack = nlmState.currentPack;
+      if (!pack || !pack.markdown) return;
+      navigator.clipboard
+        .writeText(pack.markdown)
+        .then(() => {
+          flashCopyButton(copyOpenBtn, '✓ Đã copy! Trong NotebookLM bấm Add source → Copied text → Ctrl+V.');
+          window.open('https://notebooklm.google.com', '_blank', 'noopener,noreferrer');
+        })
+        .catch(() => {
+          showToast('Không thể copy tự động — hãy bấm "Tải file .md" để kéo thả vào NotebookLM.');
+        });
+    });
+  }
+
+  // =========================================================
+  // SPEAKING AI VOICE STUDIO (MIC RECORD + TRANSCRIBE + 4-CRITERIA GRADING)
+  // =========================================================
+  function initSpeakingAiStudio() {
+    const recBtn = document.getElementById('btn-speaking-rec');
+    const recLabel = document.getElementById('speaking-rec-label');
+    const recTime = document.getElementById('speaking-rec-time');
+    const gradeBtn = document.getElementById('btn-speaking-grade');
+    const transBtn = document.getElementById('btn-speaking-transcribe');
+    const clearBtn = document.getElementById('btn-speaking-rec-clear');
+    const playerWrap = document.getElementById('speaking-rec-player-wrap');
+    const audioEl = document.getElementById('speaking-rec-audio');
+    if (!recBtn) return;
+
+    const spRec = {
+      recording: false,
+      mediaRecorder: null,
+      stream: null,
+      chunks: [],
+      blob: null,
+      mimeType: 'audio/webm',
+      objectUrl: '',
+      timerId: null,
+      seconds: 0,
+      busyTranscribe: false,
+    };
+
+    const fmtSec = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+
+    const syncRecUI = () => {
+      recBtn.classList.toggle('is-recording', spRec.recording);
+      if (recLabel) recLabel.textContent = spRec.recording ? 'Dừng ghi âm' : spRec.blob ? 'Ghi âm lại' : 'Bắt đầu nói';
+      if (recTime) {
+        recTime.classList.toggle('hidden', !spRec.recording);
+        recTime.textContent = fmtSec(spRec.seconds);
+      }
+      const hasClip = Boolean(spRec.blob) && !spRec.recording;
+      gradeBtn?.classList.toggle('hidden', !hasClip);
+      transBtn?.classList.toggle('hidden', !hasClip);
+      clearBtn?.classList.toggle('hidden', !hasClip);
+      playerWrap?.classList.toggle('hidden', !hasClip);
+    };
+
+    const clearClip = () => {
+      if (spRec.objectUrl) {
+        try { URL.revokeObjectURL(spRec.objectUrl); } catch (_) {}
+        spRec.objectUrl = '';
+      }
+      spRec.blob = null;
+      if (audioEl) audioEl.removeAttribute('src');
+      syncRecUI();
+    };
+
+    const stopRecording = () => {
+      if (spRec.timerId) {
+        clearInterval(spRec.timerId);
+        spRec.timerId = null;
+      }
+      if (spRec.mediaRecorder && spRec.mediaRecorder.state !== 'inactive') {
+        try { spRec.mediaRecorder.stop(); } catch (_) {}
+      }
+      if (spRec.stream) {
+        spRec.stream.getTracks().forEach((t) => {
+          try { t.stop(); } catch (_) {}
+        });
+        spRec.stream = null;
+      }
+      spRec.recording = false;
+      syncRecUI();
+    };
+
+    const startRecording = async () => {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        showToast('Trình duyệt không hỗ trợ ghi âm micro (hãy mở bằng Chrome/Edge trên localhost hoặc HTTPS).');
+        return;
+      }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        spRec.stream = stream;
+        spRec.chunks = [];
+        const isAppleTouch = /iPad|iPhone|iPod|Macintosh/i.test(navigator.userAgent || '') && 'ontouchend' in document;
+        const preferredTypes = isAppleTouch
+          ? ['audio/mp4', 'audio/aac', 'audio/webm;codecs=opus', 'audio/webm']
+          : ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg'];
+        const chosen = preferredTypes.find((t) => typeof MediaRecorder !== 'undefined' && MediaRecorder.isTypeSupported(t)) || '';
+        const mr = chosen ? new MediaRecorder(stream, { mimeType: chosen }) : new MediaRecorder(stream);
+        spRec.mediaRecorder = mr;
+        const rawMime = (mr.mimeType || chosen || (isAppleTouch ? 'audio/mp4' : 'audio/webm')).split(';')[0].trim();
+        spRec.mimeType = rawMime === 'video/mp4' ? 'audio/mp4' : rawMime;
+
+        mr.ondataavailable = (ev) => {
+          if (ev.data && ev.data.size > 0) spRec.chunks.push(ev.data);
+        };
+        mr.onstop = () => {
+          if (spRec.chunks.length > 0) {
+            const blob = new Blob(spRec.chunks, { type: spRec.mimeType });
+            if (spRec.objectUrl) {
+              try { URL.revokeObjectURL(spRec.objectUrl); } catch (_) {}
+            }
+            spRec.blob = blob;
+            spRec.objectUrl = URL.createObjectURL(blob);
+            if (audioEl) audioEl.src = spRec.objectUrl;
+          }
+          spRec.recording = false;
+          syncRecUI();
+        };
+
+        mr.start(250);
+        spRec.recording = true;
+        spRec.seconds = 0;
+        syncRecUI();
+        spRec.timerId = setInterval(() => {
+          spRec.seconds++;
+          if (recTime) recTime.textContent = fmtSec(spRec.seconds);
+          if (spRec.seconds >= 240) {
+            stopRecording();
+            showToast('Đã tự dừng ghi âm ở mốc 4 phút để tối ưu dung lượng gửi AI.');
+          }
+        }, 1000);
+      } catch (err) {
+        showToast('Không truy cập được Micro — hãy bấm "Cho phép (Allow)" quyền micro trên trình duyệt.');
+      }
+    };
+
+    const blobToInlineAudioPart = (blob, mimeType) =>
+      new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onloadend = () => {
+          const s = String(reader.result || '');
+          const idx = s.indexOf(',');
+          const base64 = idx >= 0 ? s.slice(idx + 1) : '';
+          if (!base64) return reject(new Error('Không đọc được dữ liệu âm thanh.'));
+          resolve({ inlineData: { mimeType: mimeType || 'audio/webm', data: base64 } });
+        };
+        reader.onerror = () => reject(new Error('Lỗi đọc file ghi âm.'));
+        reader.readAsDataURL(blob);
+      });
+
+    recBtn.addEventListener('click', () => {
+      if (spRec.recording) stopRecording();
+      else startRecording();
+    });
+
+    clearBtn?.addEventListener('click', () => {
+      stopRecording();
+      clearClip();
+    });
+
+    gradeBtn?.addEventListener('click', async () => {
+      if (!spRec.blob) return;
+      if (typeof aiState === 'undefined' || !aiState.sendWithAttachment) return;
+      try {
+        const audioPart = await blobToInlineAudioPart(spRec.blob, spRec.mimeType);
+        const s = state.speakingById.get(state.selectedSpeakingId);
+        const partNum = s ? s.part : '';
+        const durStr = fmtSec(spRec.seconds || Math.round(audioEl?.duration || 0));
+        const fullPrompt =
+          `Người dùng vừa ghi âm trực tiếp câu trả lời IELTS Speaking Part ${partNum} (thời lượng ${durStr}) trong file âm thanh đính kèm.\n` +
+          `Hãy nghe thật kỹ file ghi âm và trả lời theo đúng 4 mục gọn rõ:\n` +
+          `1. **Bản gỡ băng (Transcript)**: Viết lại chính xác những gì người dùng nói (kể cả chỗ ngập ngừng uh/um hay lỗi ngữ pháp).\n` +
+          `2. **Điểm Band ước tính (Overall + 4 tiêu chí)**: Fluency & Coherence, Lexical Resource, Grammatical Range & Accuracy, và **Pronunciation** (nhận xét phát âm, âm cuối, trọng âm, ngữ điệu nghe được từ file).\n` +
+          `3. **Lỗi cần sửa ngay**: Chỉ rõ 3–5 lỗi đắt nhất (câu gốc → câu sửa tự nhiên).\n` +
+          `4. **Phiên bản nâng cấp Band 7.5–8.0**: Viết lại câu trả lời giữ nguyên ý của người dùng nhưng tự nhiên như người bản xứ.`;
+        const displayLabel = `🎙️ [Ghi âm bài nói Speaking Part ${partNum} • ${durStr}] Gỡ băng, chấm điểm 4 tiêu chí IELTS Speaking (kể cả phát âm) và sửa nâng band giúp mình.`;
+        aiState.sendWithAttachment(fullPrompt, [audioPart], displayLabel);
+      } catch (err) {
+        showToast(err?.message || 'Không thể xử lý file ghi âm.');
+      }
+    });
+
+    transBtn?.addEventListener('click', async () => {
+      if (!spRec.blob || spRec.busyTranscribe) return;
+      const localKey = getSavedGeminiKey();
+      if (!localKey && !aiState.serverConfigured) {
+        showToast('Hãy mở Trợ lý Gemini (✨) và lưu API Key miễn phí trước khi chép lời.');
+        return;
+      }
+      spRec.busyTranscribe = true;
+      const origHtml = transBtn.innerHTML;
+      transBtn.disabled = true;
+      transBtn.textContent = '⏳ Đang gỡ băng...';
+      try {
+        const audioPart = await blobToInlineAudioPart(spRec.blob, spRec.mimeType);
+        const modelId = aiState.model || AI_DEFAULT_MODEL;
+        const payload = {
+          contents: [
+            {
+              role: 'user',
+              parts: [
+                { text: 'Transcribe this English IELTS Speaking recording verbatim as clean plain text. Return ONLY the English transcript, no extra commentary.' },
+                audioPart,
+              ],
+            },
+          ],
+          generationConfig: { temperature: 0.1 },
+        };
+        const res = localKey
+          ? await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelId)}:generateContent`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'x-goog-api-key': localKey },
+              body: JSON.stringify(payload),
+            })
+          : await fetch('./api/gemini', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ model: modelId, ...payload }),
+            });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        let transcript = '';
+        if (localKey) {
+          const data = await res.json();
+          transcript = (data?.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('').trim();
+        } else {
+          // Server proxy returns SSE stream
+          const rawText = await res.text();
+          for (const line of rawText.split(/\r?\n/)) {
+            const tr = line.trim();
+            if (!tr.startsWith('data:')) continue;
+            try {
+              const ch = JSON.parse(tr.slice(5).trim());
+              for (const pt of ch?.candidates?.[0]?.content?.parts || []) {
+                if (pt.text) transcript += pt.text;
+              }
+            } catch (_) {}
+          }
+          transcript = transcript.trim();
+        }
+        if (!transcript) throw new Error('Không nghe rõ nội dung nói trong bản ghi.');
+        const ta = document.getElementById('speaking-note-textarea');
+        if (ta) {
+          const prefix = ta.value.trim() ? `${ta.value.trim()}\n\n` : '';
+          ta.value = `${prefix}[🎙️ Ghi âm ${fmtSec(spRec.seconds || 0)}]\n${transcript}`;
+          if (state.selectedSpeakingId) saveSpeakingNote(state.selectedSpeakingId, ta.value);
+          ta.scrollTop = ta.scrollHeight;
+          showToast('✓ Đã chép lời nói vào ghi chú Speaking!');
+        }
+      } catch (err) {
+        showToast(`Lỗi gỡ băng: ${err?.message || 'Hãy thử lại'}`);
+      } finally {
+        spRec.busyTranscribe = false;
+        transBtn.disabled = false;
+        transBtn.innerHTML = origHtml;
+      }
+    });
+
+    // Stop active recording when leaving Speaking detail or switching parts
+    document.getElementById('btn-back-to-speaking-list')?.addEventListener('click', () => {
+      stopRecording();
+      clearClip();
+    });
+    document.getElementById('speaking-part-switcher')?.addEventListener('click', () => {
+      stopRecording();
+      clearClip();
+    });
+  }
+
   async function init() {
     syncThemeUI();
     initSettingsMenu();
@@ -11787,6 +13732,9 @@
     initMobileWorkspaceTabs();
     initReaderMoreSheet();
     initScrollTopBtn();
+    initGeminiAiTutor();
+    initNotebookLmStudio();
+    initSpeakingAiStudio();
     document.getElementById('btn-theme-toggle')?.addEventListener('click', toggleTheme);
     syncHeaderHeight();
     syncAccentUI();

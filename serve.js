@@ -1,14 +1,43 @@
 // Server tĩnh chạy local: nén gzip/brotli được CACHE trong RAM, ETag + 304, không nén lại mỗi request.
 // Chạy: node serve.js
 const http = require('http');
+const https = require('https');
 const fs = require('fs');
 const path = require('path');
 const zlib = require('zlib');
 
 const ROOT = path.resolve(__dirname);
 const ROOT_WITH_SEP = ROOT.endsWith(path.sep) ? ROOT : ROOT + path.sep;
+
+// Load optional .env file (never pushed to git) for GEMINI_API_KEY / SYNC_PIN / PORT
+(function loadDotEnv() {
+  for (const name of ['.env', '.env.local']) {
+    const envPath = path.join(ROOT, name);
+    if (!fs.existsSync(envPath)) continue;
+    try {
+      const lines = fs.readFileSync(envPath, 'utf8').split(/\r?\n/);
+      for (const raw of lines) {
+        const line = raw.trim();
+        if (!line || line.startsWith('#')) continue;
+        const eq = line.indexOf('=');
+        if (eq <= 0) continue;
+        const key = line.slice(0, eq).trim();
+        let val = line.slice(eq + 1).trim();
+        if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
+          val = val.slice(1, -1);
+        }
+        if (key && !(key in process.env)) {
+          process.env[key] = val;
+        }
+      }
+    } catch (_) {}
+  }
+})();
+
 const PORT = Number(process.env.PORT) || 5500;
 const SYNC_PIN = String(process.env.SYNC_PIN || '').trim();
+const DEFAULT_GEMINI_MODEL = String(process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite').trim();
+const MAX_GEMINI_BODY_BYTES = 8 * 1024 * 1024;
 const USER_DATA_DIR = path.join(ROOT, 'user-data');
 const PROGRESS_FILE = path.join(USER_DATA_DIR, 'progress.json');
 const PROGRESS_BACKUP_FILE = path.join(USER_DATA_DIR, 'progress.backup.json');
@@ -193,6 +222,141 @@ function handleProgressApi(req, res) {
   return sendJson(res, 405, { error: 'METHOD_NOT_ALLOWED' });
 }
 
+function handleGeminiApi(req, res, urlPath) {
+  if (urlPath === '/api/gemini/status') {
+    if (req.method !== 'GET') return sendJson(res, 405, { error: 'METHOD_NOT_ALLOWED' });
+    const hasKey = Boolean(String(process.env.GEMINI_API_KEY || '').trim());
+    return sendJson(res, 200, { serverConfigured: hasKey, defaultModel: DEFAULT_GEMINI_MODEL });
+  }
+
+  if (urlPath === '/api/gemini/models') {
+    if (req.method !== 'GET') return sendJson(res, 405, { error: 'METHOD_NOT_ALLOWED' });
+    const serverKey = String(process.env.GEMINI_API_KEY || '').trim();
+    if (!serverKey) return sendJson(res, 503, { error: 'NO_SERVER_KEY' });
+    const listReq = https.request(
+      {
+        hostname: 'generativelanguage.googleapis.com',
+        path: '/v1beta/models?pageSize=100',
+        method: 'GET',
+        headers: { 'x-goog-api-key': serverKey },
+        timeout: 15000,
+      },
+      (upRes) => {
+        const chunks = [];
+        upRes.on('data', (c) => chunks.push(c));
+        upRes.on('end', () => {
+          const body = Buffer.concat(chunks);
+          res.writeHead(upRes.statusCode || 200, {
+            'Content-Type': 'application/json; charset=utf-8',
+            'Cache-Control': 'no-store',
+          });
+          res.end(body);
+        });
+      }
+    );
+    listReq.on('error', () => sendJson(res, 502, { error: 'UPSTREAM_ERROR' }));
+    listReq.end();
+    return;
+  }
+
+  if (req.method !== 'POST') {
+    return sendJson(res, 405, { error: 'METHOD_NOT_ALLOWED' });
+  }
+
+  const serverKey = String(process.env.GEMINI_API_KEY || '').trim();
+  if (!serverKey) {
+    return sendJson(res, 503, { error: 'NO_SERVER_KEY', message: 'Server chưa cấu hình GEMINI_API_KEY.' });
+  }
+
+  const chunks = [];
+  let total = 0;
+  let aborted = false;
+  req.on('data', (chunk) => {
+    total += chunk.length;
+    if (total > MAX_GEMINI_BODY_BYTES) {
+      aborted = true;
+      sendJson(res, 413, { error: 'PAYLOAD_TOO_LARGE' });
+      req.destroy();
+      return;
+    }
+    chunks.push(chunk);
+  });
+
+  req.on('end', () => {
+    if (aborted) return;
+    let payload;
+    try {
+      payload = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+    } catch (_) {
+      return sendJson(res, 400, { error: 'INVALID_JSON' });
+    }
+
+    const modelRaw = String(payload.model || DEFAULT_GEMINI_MODEL).trim();
+    if (!/^[a-z0-9._-]+$/i.test(modelRaw)) {
+      return sendJson(res, 400, { error: 'INVALID_MODEL' });
+    }
+
+    const upstreamBody = JSON.stringify({
+      systemInstruction: payload.systemInstruction,
+      contents: Array.isArray(payload.contents) ? payload.contents : [],
+      generationConfig: payload.generationConfig || { temperature: 0.4 },
+    });
+
+    const upstreamReq = https.request(
+      {
+        hostname: 'generativelanguage.googleapis.com',
+        path: `/v1beta/models/${encodeURIComponent(modelRaw)}:streamGenerateContent?alt=sse`,
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'x-goog-api-key': serverKey,
+          'Content-Length': Buffer.byteLength(upstreamBody),
+        },
+        timeout: 60000,
+      },
+      (upstreamRes) => {
+        const status = upstreamRes.statusCode || 502;
+        if (status >= 400) {
+          const errChunks = [];
+          upstreamRes.on('data', (c) => errChunks.push(c));
+          upstreamRes.on('end', () => {
+            const rawErr = Buffer.concat(errChunks).toString('utf8');
+            res.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
+            res.end(rawErr || JSON.stringify({ error: 'UPSTREAM_ERROR', status }));
+          });
+          return;
+        }
+        res.writeHead(200, {
+          'Content-Type': 'text/event-stream; charset=utf-8',
+          'Cache-Control': 'no-store',
+          Connection: 'keep-alive',
+          'X-Accel-Buffering': 'no',
+        });
+        upstreamRes.pipe(res);
+      }
+    );
+
+    upstreamReq.on('timeout', () => {
+      upstreamReq.destroy(new Error('UPSTREAM_TIMEOUT'));
+    });
+
+    upstreamReq.on('error', (err) => {
+      if (!res.headersSent) {
+        sendJson(res, 502, { error: 'UPSTREAM_FAILED', message: err.message });
+      } else {
+        res.end();
+      }
+    });
+
+    req.on('close', () => {
+      if (!res.writableEnded) upstreamReq.destroy();
+    });
+
+    upstreamReq.write(upstreamBody);
+    upstreamReq.end();
+  });
+}
+
 http
   .createServer((req, res) => {
     let urlPath;
@@ -205,6 +369,9 @@ http
 
     if (urlPath === '/api/progress') {
       return handleProgressApi(req, res);
+    }
+    if (urlPath === '/api/gemini' || urlPath === '/api/gemini/status' || urlPath === '/api/gemini/models') {
+      return handleGeminiApi(req, res, urlPath);
     }
 
     if (urlPath.endsWith('/')) urlPath += 'index.html';

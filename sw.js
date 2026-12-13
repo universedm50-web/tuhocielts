@@ -1,5 +1,5 @@
 // Service Worker — Offline App Shell & Fast Repeat Loads for 10.Ielts
-const CACHE_NAME = 'ielts-kb-cache-v1';
+const CACHE_NAME = 'ielts-kb-cache-v2';
 const CORE_SHELL = [
   './',
   './index.html',

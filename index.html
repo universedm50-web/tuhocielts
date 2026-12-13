@@ -33,7 +33,7 @@
   <!-- Font tải không chặn việc vẽ trang -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="./styles.css?v=73" />
+  <link rel="stylesheet" href="./styles.css?v=83" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -85,6 +85,12 @@
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="11" cy="11" r="8" />
               <path d="m21 21-4.3-4.3" />
+            </svg>
+          </button>
+
+          <button type="button" id="btn-ai-tutor-header" class="btn btn-ghost btn-icon ai-trigger-icon" data-open-ai-tutor="1" title="Hỏi Trợ lý AI Gemini về bài đang học (Alt + A)" aria-label="Mở Trợ lý AI Gemini">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
             </svg>
           </button>
 
@@ -304,8 +310,12 @@
             </div>
           </div>
 
-          <div class="results-meta">
+          <div class="results-meta results-meta-bar">
             <span id="topics-result-summary">Hiển thị 0 mục</span>
+            <button type="button" class="btn btn-secondary btn-sm nlm-inline-btn" data-open-nlm="topics" title="Xuất gói từ vựng &amp; paraphrase theo chủ đề đang lọc sang NotebookLM (tạo Mind Map / Podcast)">
+              <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
+              <span>Xuất NotebookLM</span>
+            </button>
           </div>
 
           <div id="vocab-grid" class="vocab-grid"></div>
@@ -407,6 +417,18 @@
               <span class="check-icon">✓</span>
               <span id="btn-passage-done-label">Hoàn thành</span>
             </button>
+
+            <button type="button" class="btn btn-secondary btn-sm ai-inline-btn" data-open-ai-tutor="1" title="Hỏi Trợ lý Gemini về bài này (Alt + A)">
+              <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+              </svg>
+              <span>Hỏi AI</span>
+            </button>
+
+            <button type="button" class="btn btn-secondary btn-sm nlm-inline-btn" data-open-nlm="passage" title="Xuất bài này chuẩn format sang NotebookLM (vẽ Mind Map &amp; nghe Podcast Interactive)">
+              <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
+              <span>NotebookLM</span>
+            </button>
           </div>
         </div>
 
@@ -455,6 +477,10 @@
                 </label>
                 <button type="button" id="btn-reader-more" class="btn-transcript-toggle btn-toolbar-icon reader-more-btn" title="Thêm tùy chọn đọc &amp; audio" aria-label="Thêm tùy chọn" aria-haspopup="dialog" aria-expanded="false">
                   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                </button>
+                <button type="button" class="btn-study-ai" data-open-ai-tutor="1" title="Mở Trợ lý Gemini song song (Alt + A)">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+                  <span>Hỏi AI</span>
                 </button>
                 <button type="button" id="btn-exit-study-mode" class="btn-exit-study-mode" title="Thoát chế độ làm bài">
                   ✕ Thoát
@@ -612,8 +638,12 @@
 
         <div id="writing-type-filters" class="writing-type-filters" aria-label="Lọc theo dạng đề bài Writing"></div>
 
-        <div class="results-meta">
+        <div class="results-meta results-meta-bar">
           <span id="writing-result-summary">Đang tải dữ liệu Writing...</span>
+          <button type="button" class="btn btn-secondary btn-sm nlm-inline-btn" data-open-nlm="writing_list" title="Xuất tuyển tập bài mẫu Writing đang lọc sang NotebookLM để rút công thức chung">
+            <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
+            <span>Xuất tuyển tập NotebookLM</span>
+          </button>
         </div>
 
         <div id="writing-grid" class="writing-grid"></div>
@@ -651,6 +681,16 @@
                 <line x1="10" y1="14" x2="21" y2="3" />
               </svg>
             </a>
+            <button type="button" class="btn btn-secondary btn-sm ai-inline-btn" data-open-ai-tutor="1" title="Hỏi Trợ lý Gemini phân tích bài mẫu hoặc chấm bài tự viết (Alt + A)">
+              <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+              </svg>
+              <span>Hỏi AI</span>
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm nlm-inline-btn" data-open-nlm="writing_single" title="Xuất bài Writing này sang NotebookLM">
+              <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
+              <span>NotebookLM</span>
+            </button>
           </div>
         </div>
 
@@ -668,6 +708,10 @@
               <span id="writing-task-heading" class="writing-task-heading">TASK 1</span>
               <div class="writing-pane-head-right">
                 <span id="writing-task-req" class="writing-req-pill">20 phút • ≥ 150 từ</span>
+                <button type="button" class="btn-study-ai" data-open-ai-tutor="1" title="Mở Trợ lý Gemini song song (Alt + A)">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+                  <span>Hỏi AI</span>
+                </button>
                 <button type="button" id="btn-exit-writing-study-mode" class="btn-exit-study-mode" title="Thoát chế độ làm bài (Esc)">
                   ✕ Thoát
                 </button>
@@ -783,6 +827,16 @@
                 <line x1="10" y1="14" x2="21" y2="3" />
               </svg>
             </a>
+            <button type="button" class="btn btn-secondary btn-sm ai-inline-btn" data-open-ai-tutor="1" title="Hỏi Trợ lý Gemini gợi ý dàn ý hoặc nâng cấp câu trả lời (Alt + A)">
+              <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+              </svg>
+              <span>Hỏi AI</span>
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm nlm-inline-btn" data-open-nlm="speaking_single" title="Xuất bài Speaking này sang NotebookLM (luyện đối đáp Podcast Interactive)">
+              <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
+              <span>NotebookLM</span>
+            </button>
           </div>
         </div>
 
@@ -792,6 +846,32 @@
           <button type="button" class="mobile-view-tab" data-msview="notes" role="tab" aria-selected="false">Ghi chú &amp; Đồng hồ</button>
         </div>
 
+        <!-- Always-accessible Speaking AI Voice Studio (visible on both Mobile tabs & Desktop) -->
+        <div id="speaking-ai-studio" class="speaking-ai-studio">
+          <div class="speaking-rec-row">
+            <button type="button" id="btn-speaking-rec" class="btn btn-sm speaking-rec-btn" title="Ghi âm câu trả lời Speaking bằng micro">
+              <span class="rec-dot" aria-hidden="true"></span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+              <span id="speaking-rec-label">Bắt đầu nói</span>
+              <span id="speaking-rec-time" class="speaking-rec-time hidden">0:00</span>
+            </button>
+            <button type="button" id="btn-speaking-grade" class="btn btn-study-mode btn-sm hidden" title="Gửi file ghi âm cho Gemini nghe, gỡ băng &amp; chấm 4 tiêu chí IELTS Speaking (gồm cả phát âm)">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+              <span>Chấm bài nói AI</span>
+            </button>
+            <button type="button" id="btn-speaking-transcribe" class="btn btn-secondary btn-sm hidden" title="Chuyển giọng nói thành chữ và chép vào ô ghi chú bên dưới">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              <span>Chép lời</span>
+            </button>
+            <button type="button" id="btn-speaking-rec-clear" class="btn btn-ghost btn-icon hidden" title="Xóa bản ghi âm hiện tại" aria-label="Xóa ghi âm">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+            </button>
+          </div>
+          <div id="speaking-rec-player-wrap" class="speaking-rec-player-wrap hidden">
+            <audio id="speaking-rec-audio" controls preload="metadata"></audio>
+          </div>
+        </div>
+
         <div id="speaking-workspace" class="writing-split" data-mobile-view="prompt">
           <!-- Left: Speaking Questions / Cue Card -->
           <div class="writing-prompt-pane">
@@ -799,6 +879,10 @@
               <span id="speaking-part-heading" class="writing-task-heading">PART 1</span>
               <div class="writing-pane-head-right">
                 <span id="speaking-part-req" class="writing-req-pill">4–5 phút</span>
+                <button type="button" class="btn-study-ai" data-open-ai-tutor="1" title="Mở Trợ lý Gemini song song (Alt + A)">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+                  <span>Hỏi AI</span>
+                </button>
                 <button type="button" id="btn-exit-speaking-study-mode" class="btn-exit-study-mode" title="Thoát chế độ làm bài (Esc)">
                   ✕ Thoát
                 </button>
@@ -837,6 +921,10 @@
           <h1 class="page-title">Khu vực Ôn tập</h1>
           <p class="page-subtitle">Ôn lại từ vựng bạn hay quên bằng phương pháp Lặp ngắt quãng (SRS) và các câu Reading / Listening đã đánh dấu.</p>
         </div>
+        <button type="button" class="btn btn-secondary btn-sm nlm-inline-btn" data-open-nlm="review" title="Xuất bộ từ SRS &amp; câu cần ôn đang lọc sang NotebookLM để tạo Podcast ôn bài">
+          <svg class="ui-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
+          <span>Xuất Podcast NotebookLM</span>
+        </button>
       </div>
 
       <div class="sub-tabs review-main-tabs" id="review-sub-tabs">
@@ -1194,10 +1282,161 @@
     </div>
   </div>
 
+  <!-- Gemini AI Tutor Slide-Over Drawer (Desktop) / Bottom Sheet (Mobile) -->
+  <div id="ai-tutor-backdrop" class="ai-tutor-backdrop hidden"></div>
+  <aside id="ai-tutor-drawer" class="ai-tutor-drawer hidden" role="dialog" aria-modal="false" aria-label="Trợ lý AI Gemini">
+    <div id="ai-drawer-resizer" class="ai-drawer-resizer" role="separator" aria-orientation="vertical" aria-label="Kéo để thay đổi độ rộng khung AI" title="Kéo để thay đổi độ rộng (nhấp đúp để đặt lại)"></div>
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="ai-drawer-head">
+      <div class="ai-drawer-title-wrap">
+        <span class="ai-spark-badge" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+        </span>
+        <div class="ai-drawer-heading-col">
+          <strong class="ai-drawer-title">Trợ lý Gemini</strong>
+          <span id="ai-context-badge" class="ai-context-badge">Tự động nhận diện bài đang mở</span>
+        </div>
+      </div>
+      <div class="ai-drawer-head-actions">
+        <select id="ai-model-select" class="select-control ai-model-select" title="Chọn model Gemini" aria-label="Chọn model Gemini">
+          <option value="gemini-4-hydrogen">4 Hydrogen</option>
+          <option value="gemini-4-neon">4 Neon</option>
+          <option value="gemini-3.8-flash">3.8 Flash</option>
+          <option value="gemini-3.6-flash">3.6 Flash</option>
+          <option value="gemini-3.5-flash-lite">3.5 Flash-Lite</option>
+          <option value="gemini-3.1-flash-lite">3.1 Flash-Lite</option>
+        </select>
+        <button type="button" id="btn-ai-config" class="btn btn-ghost btn-icon" title="Cấu hình Gemini API Key" aria-label="Cấu hình API Key">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>
+        </button>
+        <button type="button" id="btn-ai-clear" class="btn btn-ghost btn-icon" title="Xóa lịch sử chat bài này" aria-label="Xóa hội thoại">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+        </button>
+        <button type="button" id="btn-ai-expand" class="btn btn-ghost btn-icon ai-expand-btn" title="Phóng to toàn màn hình" aria-label="Phóng to toàn màn hình">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+        </button>
+        <button type="button" id="btn-ai-close" class="icon-close-btn" title="Đóng (Esc)" aria-label="Đóng">&times;</button>
+      </div>
+    </div>
+
+    <!-- Collapsible API Key Config Panel -->
+    <div id="ai-config-panel" class="ai-config-panel hidden">
+      <div class="ai-config-row">
+        <span id="ai-key-status" class="ai-key-status">Chưa nhập API Key</span>
+        <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="text-btn">Lấy Key miễn phí &rarr;</a>
+      </div>
+      <div class="ai-config-input-row">
+        <input type="password" id="ai-api-key-input" class="text-input ai-key-input" placeholder="Dán Gemini API Key (AQ... hoặc AIza...) vào đây" autocomplete="off" />
+        <button type="button" id="btn-ai-save-key" class="btn btn-primary btn-sm">Lưu</button>
+        <button type="button" id="btn-ai-remove-key" class="btn btn-ghost btn-sm hidden">Xóa</button>
+      </div>
+      <p class="ai-config-hint">Key chỉ lưu cục bộ trên trình duyệt của bạn (hoặc đặt <code>GEMINI_API_KEY</code> trong file <code>.env</code> của <code>serve.js</code>).</p>
+      <div class="ai-profile-section">
+        <div class="ai-config-row">
+          <span class="ai-key-status">Mục tiêu IELTS cá nhân (tùy chọn)</span>
+        </div>
+        <div class="ai-config-input-row">
+          <input type="text" id="ai-learner-profile" class="text-input ai-key-input" placeholder="VD: Aim Band 7.0, hay sai thì quá khứ &amp; phát âm âm cuối..." autocomplete="off" />
+          <button type="button" id="btn-ai-save-profile" class="btn btn-secondary btn-sm">Lưu</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Optional Selected Text Bar -->
+    <div id="ai-selection-bar" class="ai-selection-bar hidden">
+      <span class="ai-selection-label">Đang chọn:</span>
+      <span id="ai-selection-preview" class="ai-selection-preview"></span>
+      <button type="button" id="btn-ai-clear-sel" class="icon-close-btn" title="Bỏ đoạn đang chọn" aria-label="Bỏ chọn">&times;</button>
+    </div>
+
+    <!-- Quick Prompt Chips + Send to Gemini Pro -->
+    <div class="ai-quick-bar">
+      <div id="ai-quick-chips" class="ai-quick-chips"></div>
+      <button type="button" id="btn-ai-copy-prompt" class="ai-ext-pro-btn" title="Copy sẵn toàn bộ ngữ cảnh bài + câu hỏi để dán sang gemini.google.com (dùng gói Pro không tốn API)">
+        <span>Copy gửi Gemini Pro</span>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+      </button>
+    </div>
+
+    <!-- Messages Thread -->
+    <div id="ai-messages" class="ai-messages" aria-live="polite"></div>
+
+    <!-- Composer -->
+    <form id="ai-composer" class="ai-composer">
+      <div class="ai-composer-box">
+        <textarea
+          id="ai-input"
+          class="ai-input"
+          rows="1"
+          placeholder="Hỏi AI về bài đang học (Enter để gửi)..."
+        ></textarea>
+        <button type="submit" id="btn-ai-send" class="btn btn-study-mode btn-sm ai-send-btn" title="Gửi (Enter)" aria-label="Gửi câu hỏi">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        </button>
+      </div>
+    </form>
+  </aside>
+
+  <!-- NotebookLM Export Studio Modal -->
+  <div id="nlm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="nlm-modal-title">
+    <div class="modal-dialog nlm-modal-dialog">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="modal-header">
+        <div class="nlm-head-title">
+          <span class="nlm-badge-ico" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/><path d="M8 11h8"/></svg>
+          </span>
+          <div>
+            <h2 id="nlm-modal-title" class="modal-title">Xuất nguồn sang NotebookLM</h2>
+            <p id="nlm-modal-sub" class="nlm-modal-sub"></p>
+          </div>
+        </div>
+        <button type="button" id="nlm-modal-close" class="icon-close-btn" aria-label="Đóng">&times;</button>
+      </div>
+
+      <div class="modal-body nlm-modal-body">
+        <div id="nlm-options-row" class="nlm-options-row"></div>
+
+        <div class="nlm-stats-row">
+          <span id="nlm-stats-pill" class="nlm-stats-pill">Đang tổng hợp...</span>
+          <span class="nlm-format-tag">Chuẩn Mind Map &amp; Podcast</span>
+        </div>
+
+        <div class="nlm-preview-wrap">
+          <div class="nlm-section-label">Xem trước nội dung nguồn (Markdown)</div>
+          <pre id="nlm-preview-code" class="nlm-preview-code"></pre>
+        </div>
+
+        <div class="nlm-prompt-box">
+          <div class="nlm-prompt-head">
+            <span class="nlm-section-label">Lệnh gợi ý cho Audio Overview (Podcast Customize)</span>
+            <button type="button" id="btn-nlm-copy-prompt" class="btn btn-ghost btn-sm">Copy lệnh Podcast</button>
+          </div>
+          <textarea id="nlm-podcast-prompt" class="nlm-podcast-prompt" rows="3"></textarea>
+        </div>
+
+        <p class="nlm-howto">
+          <strong>Cách dùng nhanh (2 bước):</strong> Bấm <strong>Copy &amp; Mở NotebookLM</strong> &rarr; trong NotebookLM chọn <strong>Add source &rarr; Copied text</strong> (hoặc tải file <code>.md</code> rồi kéo thả) &rarr; bấm <strong>Mind Map</strong> hoặc <strong>Audio Overview</strong> (dán lệnh gợi ý trên vào ô Customize).
+        </p>
+      </div>
+
+      <div class="modal-footer nlm-modal-footer">
+        <button type="button" id="btn-nlm-download" class="btn btn-secondary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Tải file .md</span>
+        </button>
+        <button type="button" id="btn-nlm-copy-open" class="btn btn-study-mode">
+          <span>Copy &amp; Mở NotebookLM</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=82" defer></script>
+  <script src="./app.js?v=100" defer></script>
 </body>
 </html>
 
