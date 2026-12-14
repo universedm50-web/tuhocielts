@@ -28,12 +28,14 @@
       }catch(e){}
     })();
   </script>
-  <!-- Bắt đầu tải dữ liệu ngay, song song với CSS/JS -->
-  <script>window.__dbPromise = fetch('./data/db.json');</script>
+  <!-- Bắt đầu tải dữ liệu & tài nguyên chính song song với ưu tiên cao nhất -->
+  <link rel="preload" href="./styles.css?v=85" as="style" />
+  <link rel="preload" href="./app.js?v=102" as="script" />
+  <script>window.__dbPromise = fetch('./data/db.json', { priority: 'high' });</script>
   <!-- Font tải không chặn việc vẽ trang -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="./styles.css?v=84" />
+  <link rel="stylesheet" href="./styles.css?v=85" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -41,7 +43,7 @@
     <div class="header-inner">
       <div class="brand" id="brand-home" role="button" tabindex="0" title="Về trang chủ Mục lục Cambridge">
         <div class="brand-logo" aria-hidden="true">
-          <img src="./images/targaryen-logo.png" alt="House Targaryen Dragon" class="brand-logo-img" />
+          <img src="./images/targaryen-logo.png" alt="House Targaryen Dragon" class="brand-logo-img" width="34" height="34" decoding="async" fetchpriority="high" />
         </div>
         <div class="brand-text">
           <span class="brand-title">10.Ielts &lt;^~^&gt;</span>
@@ -1445,7 +1447,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=101" defer></script>
+  <script src="./app.js?v=102" defer></script>
 </body>
 </html>
 

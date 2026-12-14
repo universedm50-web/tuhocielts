@@ -11574,6 +11574,15 @@ body.study-mode .btn-study-ai {
   }
 }
 
+/* Paint & Layout Containment for Long Card Grids (faster initial paint & 60fps mobile scroll) */
+.book-card,
+.writing-card,
+.entry-card,
+.bm-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 148px;
+}
+
 /* Respect Reduced Motion (ui-taste Motion Law) */
 @media (prefers-reduced-motion: reduce) {
   *,

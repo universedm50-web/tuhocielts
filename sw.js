@@ -1,5 +1,5 @@
-// Service Worker — Offline App Shell & Fast Repeat Loads for 10.Ielts
-const CACHE_NAME = 'ielts-kb-cache-v2';
+// Service Worker — Offline App Shell & Instant Repeat Loads for 10.Ielts (localhost + GitHub Pages subpath)
+const CACHE_NAME = 'ielts-kb-cache-v3';
 const CORE_SHELL = [
   './',
   './index.html',
@@ -34,13 +34,14 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Never intercept progress sync API or Range-streamed audio files
-  if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/audio/') || req.headers.has('range')) {
+  // Never intercept progress/AI APIs or Range-streamed audio files (works for both root & /tuhocielts/ subpath)
+  if (url.pathname.includes('/api/') || url.pathname.includes('/audio/') || req.headers.has('range')) {
     return;
   }
 
-  // Static images: Cache-first
-  if (url.pathname.startsWith('/images/')) {
+  // Versioned CSS/JS (?v=...) and static images: Cache-First (0ms instant load; ?v= bump auto-updates)
+  const isVersionedAsset = /\.(css|js)$/i.test(url.pathname) && url.searchParams.has('v');
+  if (isVersionedAsset || url.pathname.includes('/images/')) {
     event.respondWith(
       caches.match(req).then((cached) => {
         if (cached) return cached;
@@ -56,8 +57,9 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // JSON datasets: Stale-while-revalidate (instant repeat loads + background refresh)
-  if (url.pathname.startsWith('/data/') && url.pathname.endsWith('.json')) {
+  // JSON datasets (db.json, writing.json, speaking.json, vocab-extra.json, cam*/*.json):
+  // Stale-while-revalidate (instant 0ms repeat load + background refresh, works on GitHub Pages subpath)
+  if (url.pathname.includes('/data/') && url.pathname.endsWith('.json')) {
     event.respondWith(
       caches.open(CACHE_NAME).then((cache) =>
         cache.match(req).then((cached) => {
@@ -74,7 +76,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // App shell (HTML / CSS / JS): Network-first with offline cache fallback
+  // App shell HTML (index.html): Network-first so new ?v= asset versions apply immediately
   event.respondWith(
     fetch(req)
       .then((res) => {

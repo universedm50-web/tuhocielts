@@ -12419,16 +12419,22 @@
       }
     };
 
-    // Check if local/VPS serve.js already has GEMINI_API_KEY configured
-    fetch('./api/gemini/status')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data) => {
-        if (data && data.serverConfigured) {
-          aiState.serverConfigured = true;
-          syncKeyUI();
-        }
-      })
-      .catch(() => {});
+    // Lazy-check local/VPS serve.js GEMINI_API_KEY only when AI drawer is actually opened (avoids extra network request on cold page load)
+    let serverStatusChecked = false;
+    const ensureServerGeminiStatus = () => {
+      if (serverStatusChecked) return;
+      serverStatusChecked = true;
+      fetch('./api/gemini/status')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          if (data && data.serverConfigured) {
+            aiState.serverConfigured = true;
+            syncKeyUI();
+            refreshAvailableModels(false);
+          }
+        })
+        .catch(() => {});
+    };
 
     const syncSelectionUI = () => {
       if (!selBarEl || !selPrevEl) return;
@@ -12506,6 +12512,7 @@
       backdrop?.classList.remove('hidden');
       syncAiDockLayout();
       syncKeyUI();
+      ensureServerGeminiStatus();
       refreshAvailableModels(false);
       if (configPanel) {
         const needsKey = !getSavedGeminiKey() && !aiState.serverConfigured;
@@ -13873,26 +13880,28 @@
       state.passagesById = unpacked.passagesById;
       state.allEntries = unpacked.allEntries;
 
-      state.entriesByKey = new Map(state.allEntries.map((e) => [`${e.type}|${e.key}`, e]));
+      // Single-pass indexing over all 16k+ entries (eliminates 2 redundant full-array loops at startup)
+      state.entriesByKey = new Map();
       state.passageEntryKeyMap = new Map();
-      // Only index secondary senses (e.key !== termLower); primary senses fall back to `base` in O(1)
-      for (let i = 0; i < state.allEntries.length; i++) {
-        const e = state.allEntries[i];
-        const termLower = (e.word || e.phrase || '').toLowerCase().trim();
-        if (e.key === termLower) continue;
-        const occs = e.occurrences || [];
-        for (let j = 0; j < occs.length; j++) {
-          const mapKey = `${e.type}|${occs[j].passage_id}|${termLower}`;
-          if (!state.passageEntryKeyMap.has(mapKey)) {
-            state.passageEntryKeyMap.set(mapKey, e.key);
-          }
-        }
-      }
-
       state.topicCounts = new Map();
       FIXED_TOPICS.forEach((t) => state.topicCounts.set(t, 0));
+
       for (let i = 0; i < state.allEntries.length; i++) {
-        const topics = state.allEntries[i].topics || [];
+        const e = state.allEntries[i];
+        state.entriesByKey.set(`${e.type}|${e.key}`, e);
+
+        const termLower = (e.word || e.phrase || '').toLowerCase().trim();
+        if (e.key !== termLower) {
+          const occs = e.occurrences || [];
+          for (let j = 0; j < occs.length; j++) {
+            const mapKey = `${e.type}|${occs[j].passage_id}|${termLower}`;
+            if (!state.passageEntryKeyMap.has(mapKey)) {
+              state.passageEntryKeyMap.set(mapKey, e.key);
+            }
+          }
+        }
+
+        const topics = e.topics || [];
         for (let j = 0; j < topics.length; j++) {
           const topic = topics[j];
           if (state.topicCounts.has(topic)) {
@@ -13903,34 +13912,48 @@
 
       syncNavQuickJump();
       loadRememberedPassage();
-      populatePassageFilters();
-      populateFrequencyFilter();
-      populateParaphraseFilters();
       setupListeningAudioPlayer();
       loadingEl.classList.add('hidden');
       renderAll();
 
+      // Defer non-critical filter population, Writing/Speaking preloads & search indexing until after first paint
+      const scheduleIdle = (fn, timeout = 1500) => {
+        if (typeof requestIdleCallback === 'function') {
+          requestIdleCallback(fn, { timeout });
+        } else {
+          setTimeout(fn, 60);
+        }
+      };
+
+      requestAnimationFrame(() => {
+        populatePassageFilters();
+        populateFrequencyFilter();
+        populateParaphraseFilters();
+      });
+
       // Auto-sync progress from Node server / VPS across all devices
       syncPullFromServer({ silent: true });
 
-      // Preload Writing & Speaking indexes in background so Quick Jump & Cambridge catalog show W1/W2 & S1/S2/S3 immediately
-      Promise.all([ensureWritingLoaded(), ensureSpeakingLoaded()]).then(() => {
-        syncNavQuickJump();
-        syncReturnPassagePortal();
-        if (state.activeScreen === 'cambridge') {
-          if (state.selectedPassageId) {
-            const p = state.passagesById.get(state.selectedPassageId);
-            const badgesEl = document.getElementById('passage-meta-badges');
-            if (p && badgesEl) badgesEl.innerHTML = renderPassageMetaSelectors(p);
-          } else if (state.selectedBook) {
-            renderBookDetail();
-          } else {
-            renderBooksGrid();
+      // Preload Writing & Speaking indexes during idle time so initial page load & paint stay instant
+      scheduleIdle(() => {
+        Promise.all([ensureWritingLoaded(), ensureSpeakingLoaded()]).then(() => {
+          syncNavQuickJump();
+          syncReturnPassagePortal();
+          if (state.activeScreen === 'cambridge') {
+            if (state.selectedPassageId) {
+              const p = state.passagesById.get(state.selectedPassageId);
+              const badgesEl = document.getElementById('passage-meta-badges');
+              if (p && badgesEl) badgesEl.innerHTML = renderPassageMetaSelectors(p);
+            } else if (state.selectedBook) {
+              renderBookDetail();
+            } else {
+              renderBooksGrid();
+            }
           }
-        }
-      });
+        });
+      }, 1800);
 
-      // Register Service Worker for offline PWA support & fast repeat loads
+      // Register Service Worker for offline PWA support & instant repeat loads
       if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
         navigator.serviceWorker.register('./sw.js').catch(() => {});
       }
