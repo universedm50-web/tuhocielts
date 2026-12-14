@@ -11521,6 +11521,59 @@ body.study-mode .btn-study-ai {
   }
 }
 
+/* Header Back / Forward 1-Step History Arrows */
+.nav-history-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: var(--radius-control);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+.nav-hist-btn {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, transform 0.1s ease;
+}
+
+.nav-hist-btn:hover:not(:disabled) {
+  background: var(--bg-surface);
+  color: var(--accent);
+  box-shadow: var(--shadow-xs);
+}
+
+.nav-hist-btn:active:not(:disabled) {
+  transform: scale(0.92);
+}
+
+.nav-hist-btn:disabled {
+  color: var(--text-muted);
+  opacity: 0.34;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .nav-history-group {
+    gap: 1px;
+    padding: 2px;
+  }
+  .nav-hist-btn {
+    width: 28px;
+    height: 28px;
+  }
+}
+
 /* Respect Reduced Motion (ui-taste Motion Law) */
 @media (prefers-reduced-motion: reduce) {
   *,

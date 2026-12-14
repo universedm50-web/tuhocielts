@@ -1455,6 +1455,7 @@
     }
     syncReturnPassagePortal();
     syncAiDrawerIfOpen();
+    recordNavHistory();
   }
 
   function jumpToPassage(passageId, subTab = 'vocab') {
@@ -2393,6 +2394,7 @@
       passageDetailView.classList.add('hidden');
       renderBooksGrid();
     }
+    recordNavHistory();
   }
 
   function renderCambridgeBreadcrumb() {
@@ -6448,6 +6450,7 @@
     if (!p) return;
     rememberActivePassage(p.id, state.passageSubTab);
     syncAiDrawerIfOpen();
+    recordNavHistory();
 
     if (!p._fullLoaded && !Array.isArray(p.passage_text)) {
       document.getElementById('passage-meta-badges').innerHTML = renderPassageMetaSelectors(p);
@@ -7472,6 +7475,7 @@
       if (inp) inp.focus();
     }
     syncAiDrawerIfOpen();
+    recordNavHistory();
   }
 
   // =========================================================
@@ -7569,6 +7573,7 @@
       renderWritingList();
       syncReturnPassagePortal();
     }
+    recordNavHistory();
   }
 
   const WRITING_TASK1_TYPES = [
@@ -7877,6 +7882,7 @@
       }
     }
     syncAiDrawerIfOpen();
+    recordNavHistory();
   }
 
   // =========================================================
@@ -8022,6 +8028,7 @@
       renderSpeakingList();
       syncReturnPassagePortal();
     }
+    recordNavHistory();
   }
 
   function renderSpeakingList() {
@@ -8203,6 +8210,7 @@
       });
     }
     syncAiDrawerIfOpen();
+    recordNavHistory();
   }
 
   // =========================================================
@@ -8314,6 +8322,7 @@
       renderSrsVocabPanel();
       return;
     }
+    recordNavHistory();
 
     const syncedBmLoc = populateReviewLocationFilters(
       'bm',
@@ -13724,9 +13733,118 @@
     });
   }
 
+  // =========================================================
+  // IN-APP 1-STEP BACK / FORWARD NAVIGATION HISTORY
+  // =========================================================
+  const navHistory = {
+    stack: [],
+    idx: -1,
+    applying: false,
+  };
+
+  function captureNavSnapshot() {
+    return {
+      activeScreen: state.activeScreen,
+      selectedBook: state.selectedBook,
+      selectedTest: state.selectedTest,
+      selectedPassageId: state.selectedPassageId,
+      passageSubTab: state.passageSubTab,
+      selectedWritingId: state.selectedWritingId,
+      writingSubTab: state.writingSubTab,
+      selectedSpeakingId: state.selectedSpeakingId,
+      reviewSubTab: state.reviewSubTab,
+    };
+  }
+
+  function navSnapshotKey(s) {
+    return [
+      s.activeScreen,
+      s.selectedBook ?? '',
+      s.selectedTest ?? '',
+      s.selectedPassageId ?? '',
+      s.passageSubTab ?? '',
+      s.selectedWritingId ?? '',
+      s.writingSubTab ?? '',
+      s.selectedSpeakingId ?? '',
+      s.reviewSubTab ?? '',
+    ].join('|');
+  }
+
+  function syncHistoryButtons() {
+    const backBtn = document.getElementById('btn-hist-back');
+    const fwdBtn = document.getElementById('btn-hist-fwd');
+    if (backBtn) backBtn.disabled = navHistory.idx <= 0;
+    if (fwdBtn) fwdBtn.disabled = navHistory.idx < 0 || navHistory.idx >= navHistory.stack.length - 1;
+  }
+
+  function recordNavHistory() {
+    if (navHistory.applying || !state.db) return;
+    const snap = captureNavSnapshot();
+    const key = navSnapshotKey(snap);
+    const cur = navHistory.stack[navHistory.idx];
+    if (cur && navSnapshotKey(cur) === key) {
+      syncHistoryButtons();
+      return;
+    }
+    if (navHistory.idx < navHistory.stack.length - 1) {
+      navHistory.stack = navHistory.stack.slice(0, navHistory.idx + 1);
+    }
+    navHistory.stack.push(snap);
+    if (navHistory.stack.length > 60) {
+      navHistory.stack.shift();
+    }
+    navHistory.idx = navHistory.stack.length - 1;
+    syncHistoryButtons();
+  }
+
+  function navigateHistory(delta) {
+    const targetIdx = navHistory.idx + delta;
+    if (targetIdx < 0 || targetIdx >= navHistory.stack.length) return;
+    const snap = navHistory.stack[targetIdx];
+    if (!snap) return;
+
+    navHistory.applying = true;
+    navHistory.idx = targetIdx;
+    try {
+      state.selectedBook = snap.selectedBook;
+      state.selectedTest = snap.selectedTest;
+      state.selectedPassageId = snap.selectedPassageId;
+      state.passageSubTab = snap.passageSubTab || 'vocab';
+      state.selectedWritingId = snap.selectedWritingId;
+      state.writingSubTab = snap.writingSubTab || 'sample';
+      state.selectedSpeakingId = snap.selectedSpeakingId;
+      state.reviewSubTab = snap.reviewSubTab || 'vocab_srs';
+      state.dirtyScreens[snap.activeScreen] = true;
+      switchScreen(snap.activeScreen, true);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } finally {
+      navHistory.applying = false;
+      syncHistoryButtons();
+    }
+  }
+
+  function initNavHistory() {
+    const backBtn = document.getElementById('btn-hist-back');
+    const fwdBtn = document.getElementById('btn-hist-fwd');
+    backBtn?.addEventListener('click', () => navigateHistory(-1));
+    fwdBtn?.addEventListener('click', () => navigateHistory(1));
+    document.addEventListener('keydown', (e) => {
+      if (!e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        navigateHistory(-1);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        navigateHistory(1);
+      }
+    });
+    syncHistoryButtons();
+  }
+
   async function init() {
     syncThemeUI();
     initSettingsMenu();
+    initNavHistory();
     initReadingComfort();
     initCommandPalette();
     initMobileWorkspaceTabs();
