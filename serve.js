@@ -296,11 +296,15 @@ function handleGeminiApi(req, res, urlPath) {
       return sendJson(res, 400, { error: 'INVALID_MODEL' });
     }
 
-    const upstreamBody = JSON.stringify({
+    const upstreamPayload = {
       systemInstruction: payload.systemInstruction,
       contents: Array.isArray(payload.contents) ? payload.contents : [],
       generationConfig: payload.generationConfig || { temperature: 0.4 },
-    });
+    };
+    if (Array.isArray(payload.tools) && payload.tools.length > 0) {
+      upstreamPayload.tools = payload.tools;
+    }
+    const upstreamBody = JSON.stringify(upstreamPayload);
 
     const upstreamReq = https.request(
       {

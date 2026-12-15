@@ -29,13 +29,13 @@
     })();
   </script>
   <!-- Bắt đầu tải dữ liệu & tài nguyên chính song song với ưu tiên cao nhất -->
-  <link rel="preload" href="./styles.css?v=85" as="style" />
-  <link rel="preload" href="./app.js?v=102" as="script" />
+  <link rel="preload" href="./styles.css?v=90" as="style" />
+  <link rel="preload" href="./app.js?v=111" as="script" />
   <script>window.__dbPromise = fetch('./data/db.json', { priority: 'high' });</script>
   <!-- Font tải không chặn việc vẽ trang -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="./styles.css?v=85" />
+  <link rel="stylesheet" href="./styles.css?v=90" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -99,6 +99,14 @@
             </svg>
           </button>
 
+          <button type="button" id="btn-ai-voice-quick" class="btn btn-ghost btn-icon ai-voice-quick-btn" title="Nói ra lệnh nhanh cho AI (Alt + V)" aria-label="Nói ra lệnh cho AI">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+              <line x1="12" y1="19" x2="12" y2="22" />
+            </svg>
+          </button>
+
           <button type="button" id="btn-ai-tutor-header" class="btn btn-ghost btn-icon ai-trigger-icon" data-open-ai-tutor="1" title="Hỏi Trợ lý AI Gemini về bài đang học (Alt + A)" aria-label="Mở Trợ lý AI Gemini">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
@@ -129,6 +137,13 @@
                 <div class="accent-toggle" id="settings-reader-font-toggle" title="Chọn phông chữ bài đọc &amp; bài mẫu">
                   <button type="button" class="accent-btn active" data-rf-font="sans">Sans</button>
                   <button type="button" class="accent-btn" data-rf-font="serif">Serif</button>
+                </div>
+              </div>
+              <div class="settings-popover-row">
+                <span class="settings-popover-label">Tự bật Mic AI</span>
+                <div class="accent-toggle" id="auto-voice-toggle" title="Tự động bật Mic chờ ra lệnh AI khi vừa mở web">
+                  <button type="button" class="accent-btn active" data-auto-voice="1">Bật</button>
+                  <button type="button" class="accent-btn" data-auto-voice="0">Tắt</button>
                 </div>
               </div>
               <button type="button" id="sync-status-pill" class="sync-pill settings-popover-item hidden" title="Trạng thái đồng bộ dữ liệu lên server">
@@ -984,10 +999,16 @@
             </select>
           </div>
 
-          <div class="filter-group">
+          <div class="filter-group srs-filter-actions">
             <span class="srs-progress-pill" id="srs-progress-pill">0 từ cần ôn</span>
+            <button type="button" id="btn-srs-story" class="btn btn-secondary btn-sm srs-story-trigger" title="Ghép các từ SRS đang lọc thành 1 đoạn văn IELTS ngắn kèm giọng đọc">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+              <span>Tạo đoạn văn ôn từ</span>
+            </button>
           </div>
         </div>
+
+        <div id="srs-story-panel" class="srs-story-panel hidden" aria-live="polite"></div>
 
         <div id="srs-stage" class="srs-stage"></div>
       </div>
@@ -1125,9 +1146,33 @@
     <button type="button" class="hl-swatch hl-swatch-pink" data-hl-color="pink" title="Tô màu hồng"></button>
     <span class="hl-sep"></span>
     <button type="button" id="hl-note-btn" class="hl-action-btn hl-note-trigger" title="Thêm hoặc sửa ghi chú (Note) cho đoạn này">📝 Note</button>
+    <span class="hl-sep"></span>
+    <button type="button" id="hl-ai-analyze-btn" class="hl-action-btn hl-ai-trigger" title="Dịch mượt &amp; tách cấu trúc ngữ pháp ngay tại chỗ bằng Gemini">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+      <span>Dịch &amp; phân tích</span>
+    </button>
     <span class="hl-sep hidden" id="hl-remove-sep"></span>
     <button type="button" id="hl-remove-one-btn" class="hl-action-btn hidden" title="Bỏ tô màu đoạn này">✕ Bỏ màu</button>
     <button type="button" id="hl-clear-all-btn" class="hl-action-btn hidden" title="Xóa toàn bộ bút tô sáng trên trang này">🧹 Xóa hết</button>
+  </div>
+
+  <!-- Inline AI Selection Translate & Grammar Popover -->
+  <div id="ai-inline-popover" class="ai-inline-popover hidden" role="dialog" aria-label="Dịch và tách cấu trúc AI">
+    <div class="aip-head">
+      <span class="aip-title">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+        <span>Dịch &amp; Tách cấu trúc</span>
+      </span>
+      <div class="aip-head-actions">
+        <button type="button" id="aip-copy-btn" class="text-btn hidden" title="Sao chép kết quả">Copy</button>
+        <button type="button" id="aip-close-btn" class="icon-close-btn" aria-label="Đóng">&times;</button>
+      </div>
+    </div>
+    <div id="aip-quote" class="aip-quote"></div>
+    <div id="aip-body" class="aip-body"></div>
+    <div class="aip-foot">
+      <button type="button" id="aip-ask-more-btn" class="text-btn">Hỏi sâu hơn trong Trợ lý AI &rarr;</button>
+    </div>
   </div>
 
   <!-- IELTS Inline Note Popover -->
@@ -1379,8 +1424,11 @@
           id="ai-input"
           class="ai-input"
           rows="1"
-          placeholder="Hỏi AI về bài đang học (Enter để gửi)..."
+          placeholder="Hỏi AI hoặc ra lệnh (vd: Mở Cam 1 List 1 phát luôn)..."
         ></textarea>
+        <button type="button" id="btn-ai-voice" class="btn btn-ghost btn-icon ai-voice-btn" title="Ra lệnh / hỏi bằng giọng nói (Mic)" aria-label="Ra lệnh bằng giọng nói">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+        </button>
         <button type="submit" id="btn-ai-send" class="btn btn-study-mode btn-sm ai-send-btn" title="Gửi (Enter)" aria-label="Gửi câu hỏi">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
         </button>
@@ -1444,10 +1492,18 @@
     </div>
   </div>
 
+  <!-- Floating Voice Command Live Pill -->
+  <div id="ai-voice-live-pill" class="ai-voice-live-pill hidden" role="status" aria-live="polite">
+    <span class="ai-voice-live-dot" aria-hidden="true"></span>
+    <span id="ai-voice-live-text" class="ai-voice-live-text">Đang nghe lệnh...</span>
+    <button type="button" id="btn-ai-voice-done" class="btn btn-primary btn-sm">Gửi</button>
+    <button type="button" id="btn-ai-voice-cancel" class="btn btn-ghost btn-sm">Hủy</button>
+  </div>
+
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=102" defer></script>
+  <script src="./app.js?v=111" defer></script>
 </body>
 </html>
 

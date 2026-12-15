@@ -8309,6 +8309,92 @@
     }
   }
 
+  const BM_PHONETICS_CACHE_KEY = 'ielts_kb_bm_phonetics_v1';
+  const bmPhoneticsOpenIds = new Set();
+  const bmPhoneticsLoadingIds = new Set();
+
+  function loadBmPhoneticsCache() {
+    try {
+      const raw = localStorage.getItem(BM_PHONETICS_CACHE_KEY);
+      const parsed = raw ? JSON.parse(raw) : {};
+      return parsed && typeof parsed === 'object' ? parsed : {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function saveBmPhoneticsCache(cacheObj) {
+    try {
+      const keys = Object.keys(cacheObj || {});
+      if (keys.length > 200) {
+        const trimmed = {};
+        for (const k of keys.slice(-200)) trimmed[k] = cacheObj[k];
+        localStorage.setItem(BM_PHONETICS_CACHE_KEY, JSON.stringify(trimmed));
+      } else {
+        localStorage.setItem(BM_PHONETICS_CACHE_KEY, JSON.stringify(cacheObj));
+      }
+    } catch (_) {}
+  }
+
+  async function analyzeBookmarkPhonetics(bmId, forceRefresh = false) {
+    const item = state.progress.savedSentences.get(bmId);
+    if (!item) return;
+    const cache = loadBmPhoneticsCache();
+
+    if (!forceRefresh && cache[bmId]) {
+      if (bmPhoneticsOpenIds.has(bmId)) bmPhoneticsOpenIds.delete(bmId);
+      else bmPhoneticsOpenIds.add(bmId);
+      renderBookmarksScreen();
+      return;
+    }
+    if (bmPhoneticsLoadingIds.has(bmId)) return;
+
+    bmPhoneticsOpenIds.add(bmId);
+    bmPhoneticsLoadingIds.add(bmId);
+    renderBookmarksScreen();
+
+    const p = state.passagesById.get(item.passage_id);
+    const ctxLine = p
+      ? `Bài Listening: Cam ${p.book} Test ${p.test} ${p.part} — ${p.title}`
+      : 'Bài IELTS Listening Cambridge';
+    const sysPrompt =
+      'Bạn là chuyên gia phát âm & luyện nghe IELTS Listening (giọng Anh-Anh & Anh-Úc Cambridge). ' +
+      'Trả lời cực kỳ ngắn gọn, dễ nhìn bằng tiếng Việt, dùng gạch đầu dòng và mũi tên Unicode (→), không dùng LaTeX.';
+    const userPrompt =
+      `${ctxLine}\n` +
+      `Câu Listening học viên nghe chưa rõ:\n"${String(item.text || '').trim()}"\n\n` +
+      'Hãy phân tích đúng 4 ý ngắn gọn để học viên nghe ra ngay:\n' +
+      '1. **Nối âm (Linking):** liệt kê các cặp từ nối dính nhau (vd: `turn_it_off` → đọc liền thành một cụm).\n' +
+      '2. **Nuốt âm & Biến âm (Elision / Assimilation):** chỉ chỗ `/t/`, `/d/`, `/h/` bị nuốt hoặc biến âm.\n' +
+      '3. **Từ đọc lướt (Weak forms):** các từ chức năng lướt rất nhanh dễ gây trượt nhịp.\n' +
+      '4. **Mẹo bắt từ khóa:** 1 câu thực chiến để nghe lại bắt đúng trọng âm.';
+
+    try {
+      let bodyEl = document.querySelector(`.bm-card[data-bm-id="${CSS.escape(bmId)}"] .bm-phonetics-body`);
+      const result = await callGeminiQuickText(sysPrompt, userPrompt, {
+        preferFast: true,
+        temperature: 0.25,
+        maxOutputTokens: 520,
+        onChunk: (partial) => {
+          if (!bodyEl || !bodyEl.isConnected) {
+            bodyEl = document.querySelector(`.bm-card[data-bm-id="${CSS.escape(bmId)}"] .bm-phonetics-body`);
+          }
+          if (bodyEl) bodyEl.innerHTML = renderAiMarkdown(partial);
+        },
+      });
+      const latestCache = loadBmPhoneticsCache();
+      latestCache[bmId] = result;
+      saveBmPhoneticsCache(latestCache);
+    } catch (err) {
+      const latestCache = loadBmPhoneticsCache();
+      latestCache[bmId] = `⚠️ ${err?.message || 'Không thể phân tích nối âm lúc này.'}`;
+      saveBmPhoneticsCache(latestCache);
+    } finally {
+      bmPhoneticsLoadingIds.delete(bmId);
+      renderBookmarksScreen();
+    }
+  }
+
   function renderBookmarksScreen() {
     document.querySelectorAll('#review-sub-tabs .sub-tab').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.reviewTab === state.reviewSubTab);
@@ -8376,6 +8462,8 @@
     }
     if (emptyEl) emptyEl.classList.add('hidden');
 
+    const phoneticsCache = loadBmPhoneticsCache();
+
     listEl.innerHTML = items
       .map((it) => {
         const p = state.passagesById.get(it.passage_id);
@@ -8385,6 +8473,15 @@
           : it.passage_id;
         const hasClip = isListening && it.audio && typeof it.start === 'number';
         const isPlaying = state.bmClip.activeId === it.id;
+        const cachedPhonetics = isListening ? phoneticsCache[it.id] || '' : '';
+        const isPhoneticsOpen = isListening && bmPhoneticsOpenIds.has(it.id);
+        const isPhoneticsLoading = isListening && bmPhoneticsLoadingIds.has(it.id);
+        const phoneticsBtnHtml = isListening
+          ? `<button type="button" class="bm-phonetics-btn ${cachedPhonetics ? 'has-result' : ''} ${isPhoneticsOpen ? 'is-open' : ''}" data-bm-phonetics="${escapeHtml(it.id)}" title="Phân tích nối âm, nuốt âm và âm lướt bằng Gemini AI">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+              <span>${isPhoneticsLoading ? 'Đang phân tích...' : isPhoneticsOpen ? 'Ẩn nối âm AI' : cachedPhonetics ? 'Xem nối âm AI' : 'Phân tích nối âm'}</span>
+            </button>`
+          : '';
 
         return `
           <article class="bm-card ${isListening ? 'is-listening' : 'is-reading'} ${it.resolved ? 'is-resolved' : ''}" data-bm-id="${escapeHtml(it.id)}">
@@ -8421,7 +8518,28 @@
                     <button type="button" class="audio-toggle-btn ${state.bmClip.loop ? 'is-active' : ''}" data-bm-loop="1" title="Lặp lại câu này">
                       🔁 Lặp
                     </button>
+                    ${phoneticsBtnHtml}
                     <span class="bm-clip-time">${formatAudioTime(it.start)} – ${formatAudioTime(it.end || it.start)}</span>
+                  </div>`
+                : isListening
+                  ? `<div class="bm-clip-bar">${phoneticsBtnHtml}</div>`
+                  : ''
+            }
+            ${
+              isPhoneticsOpen
+                ? `<div class="bm-phonetics-box">
+                    <div class="bm-phonetics-head">
+                      <span class="bm-phonetics-title">Phân tích nối âm &amp; nuốt âm AI</span>
+                      <div class="bm-phonetics-head-actions">
+                        <button type="button" class="text-btn" data-bm-phonetics-refresh="${escapeHtml(it.id)}" ${isPhoneticsLoading ? 'disabled' : ''}>Phân tích lại</button>
+                        <button type="button" class="text-btn" data-bm-phonetics-close="${escapeHtml(it.id)}">Ẩn</button>
+                      </div>
+                    </div>
+                    <div class="bm-phonetics-body">${
+                      isPhoneticsLoading
+                        ? '<div class="aip-loading"><span class="ai-typing-dots"><span></span><span></span><span></span></span><span>Đang tách nối âm, nuốt âm /t/, /d/ và âm lướt...</span></div>'
+                        : renderAiMarkdown(cachedPhonetics)
+                    }</div>
                   </div>`
                 : ''
             }
@@ -9463,15 +9581,39 @@
       setReaderSearchOpen(true);
     });
 
-    // IELTS Computer-Delivered Text Highlighter + Note (Reading Passage + Questions)
+    // IELTS Computer-Delivered Text Highlighter + Note + Inline AI (Reading Passage + Questions)
     const hlToolbar = document.getElementById('ielts-hl-toolbar');
     const notePopover = document.getElementById('ielts-note-popover');
+    const aiInlinePopover = document.getElementById('ai-inline-popover');
     if (hlToolbar) {
       let pendingRange = null;
       let activeHlGroupId = '';
       let noteGroupId = '';
       let hlSeq = 0;
       const hlNotesByGroup = new Map();
+      const INLINE_AI_CACHE_KEY = 'ielts_kb_inline_ai_v1';
+      const inlineAiCache = new Map();
+      try {
+        const savedInline = JSON.parse(localStorage.getItem(INLINE_AI_CACHE_KEY) || '{}');
+        if (savedInline && typeof savedInline === 'object') {
+          for (const [k, v] of Object.entries(savedInline)) {
+            if (typeof v === 'string' && v) inlineAiCache.set(k, v);
+          }
+        }
+      } catch (_) {}
+      const persistInlineAiCache = () => {
+        try {
+          while (inlineAiCache.size > 150) {
+            const oldest = inlineAiCache.keys().next().value;
+            if (oldest !== undefined) inlineAiCache.delete(oldest);
+            else break;
+          }
+          localStorage.setItem(INLINE_AI_CACHE_KEY, JSON.stringify(Object.fromEntries(inlineAiCache)));
+        } catch (_) {}
+      };
+      let inlineAiAbortCtrl = null;
+      let inlineAiLastSelection = '';
+      let inlineAiLastResult = '';
 
       const removeOneBtn = document.getElementById('hl-remove-one-btn');
       const clearAllBtn = document.getElementById('hl-clear-all-btn');
@@ -9479,6 +9621,11 @@
       const inpQuote = document.getElementById('inp-quote');
       const inpTextarea = document.getElementById('inp-textarea');
       const inpDeleteBtn = document.getElementById('inp-delete-btn');
+      const aipQuote = document.getElementById('aip-quote');
+      const aipBody = document.getElementById('aip-body');
+      const aipCopyBtn = document.getElementById('aip-copy-btn');
+      const aipCloseBtn = document.getElementById('aip-close-btn');
+      const aipAskMoreBtn = document.getElementById('aip-ask-more-btn');
 
       const hideHlToolbar = () => {
         hlToolbar.classList.add('hidden');
@@ -9489,6 +9636,14 @@
       const hideNotePopover = () => {
         if (notePopover) notePopover.classList.add('hidden');
         noteGroupId = '';
+      };
+
+      const hideAiInlinePopover = () => {
+        if (inlineAiAbortCtrl) {
+          try { inlineAiAbortCtrl.abort(); } catch (_) {}
+          inlineAiAbortCtrl = null;
+        }
+        if (aiInlinePopover) aiInlinePopover.classList.add('hidden');
       };
 
       const positionFloatingBox = (el, rect, preferAbove = true) => {
@@ -9624,8 +9779,96 @@
         return groupId;
       };
 
+      const openInlineAiAnalysis = async (selectedText, anchorRect) => {
+        if (!aiInlinePopover || !aipBody) return;
+        const cleanText = String(selectedText || '').replace(/\s+/g, ' ').trim();
+        if (!cleanText) return;
+
+        if (inlineAiAbortCtrl) {
+          try { inlineAiAbortCtrl.abort(); } catch (_) {}
+          inlineAiAbortCtrl = null;
+        }
+        hideNotePopover();
+        hideHlToolbar();
+
+        inlineAiLastSelection = cleanText;
+        inlineAiLastResult = '';
+        if (aipQuote) {
+          aipQuote.textContent = `"${cleanText.slice(0, 180)}${cleanText.length > 180 ? '…' : ''}"`;
+        }
+        if (aipCopyBtn) aipCopyBtn.classList.add('hidden');
+
+        const p = state.selectedPassageId ? state.passagesById.get(state.selectedPassageId) : null;
+        const cacheKey = `${p ? p.id : 'global'}|${cleanText.slice(0, 220)}`;
+        const cached = inlineAiCache.get(cacheKey);
+        if (cached) {
+          inlineAiLastResult = cached;
+          aipBody.innerHTML = renderAiMarkdown(cached);
+          if (aipCopyBtn) aipCopyBtn.classList.remove('hidden');
+          positionFloatingBox(aiInlinePopover, anchorRect, false);
+          return;
+        }
+
+        aipBody.innerHTML = `
+          <div class="aip-loading">
+            <span class="ai-typing-dots"><span></span><span></span><span></span></span>
+            <span>Đang dịch mượt &amp; tách cấu trúc câu...</span>
+          </div>
+        `;
+        positionFloatingBox(aiInlinePopover, anchorRect, false);
+
+        const ctrl = new AbortController();
+        inlineAiAbortCtrl = ctrl;
+
+        const wordCount = cleanText.split(/\s+/).filter(Boolean).length;
+        const passageCtx = p
+          ? `Bài: Cam ${p.book} T${p.test} ${p.part} — ${p.title}`
+          : 'IELTS Cambridge';
+        const sysPrompt =
+          'Gia sư IELTS tiếng Việt siêu ngắn gọn. Trả lời thẳng vào ý chính, dùng mũi tên →, không chào hỏi.';
+        const userPrompt =
+          wordCount <= 6
+            ? `${passageCtx}\nCụm từ: "${cleanText}"\nTrả lời tối đa 3 dòng:\n- **Nghĩa trong ngữ cảnh:** ...\n- **Ngữ pháp / Cách dùng:** ...`
+            : `${passageCtx}\nĐoạn: "${cleanText.slice(0, 700)}"\nPhân tích thật gọn (tối đa 6 dòng):\n- **Dịch mượt:** ...\n- **Cấu trúc (S / V / Bổ ngữ):** ...\n- **Từ khóa hay:** tối đa 2 cụm + nghĩa Việt.`;
+
+        try {
+          let repositionedOnce = false;
+          const result = await callGeminiQuickText(sysPrompt, userPrompt, {
+            preferFast: true,
+            temperature: 0.2,
+            maxOutputTokens: wordCount <= 6 ? 220 : 420,
+            signal: ctrl.signal,
+            onChunk: (partial) => {
+              if (inlineAiAbortCtrl !== ctrl) return;
+              aipBody.innerHTML = renderAiMarkdown(partial);
+              if (!repositionedOnce) {
+                repositionedOnce = true;
+                positionFloatingBox(aiInlinePopover, anchorRect, false);
+              }
+            },
+          });
+          if (inlineAiAbortCtrl !== ctrl) return;
+          inlineAiAbortCtrl = null;
+          inlineAiLastResult = result;
+          inlineAiCache.set(cacheKey, result);
+          persistInlineAiCache();
+          aipBody.innerHTML = renderAiMarkdown(result);
+          if (aipCopyBtn) aipCopyBtn.classList.remove('hidden');
+          positionFloatingBox(aiInlinePopover, anchorRect, false);
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+          if (inlineAiAbortCtrl === ctrl) inlineAiAbortCtrl = null;
+          aipBody.innerHTML = `<div class="aip-error">${escapeHtml(err?.message || 'Không thể phân tích lúc này.')}</div>`;
+          positionFloatingBox(aiInlinePopover, anchorRect, false);
+        }
+      };
+
       const checkSelectionForHighlight = (e) => {
-        if (hlToolbar.contains(e.target) || (notePopover && notePopover.contains(e.target))) return;
+        if (
+          hlToolbar.contains(e.target) ||
+          (notePopover && notePopover.contains(e.target)) ||
+          (aiInlinePopover && aiInlinePopover.contains(e.target))
+        ) return;
         const tag = e.target?.tagName;
         if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || tag === 'BUTTON') return;
 
@@ -9688,6 +9931,27 @@
       hlToolbar.addEventListener('mousedown', (e) => e.preventDefault());
 
       hlToolbar.addEventListener('click', (e) => {
+        if (e.target.closest('#hl-ai-analyze-btn')) {
+          let selText = '';
+          let rect = null;
+          if (activeHlGroupId) {
+            const marks = Array.from(
+              document.querySelectorAll(`#passage-workspace mark.user-hl[data-hl-group="${CSS.escape(activeHlGroupId)}"]`)
+            );
+            if (marks.length > 0) {
+              selText = marks.map((m) => m.textContent).join(' ');
+              rect = marks[marks.length - 1].getBoundingClientRect();
+            }
+          } else if (pendingRange) {
+            selText = pendingRange.toString();
+            rect = pendingRange.getBoundingClientRect();
+          }
+          if (selText.trim() && rect) {
+            openInlineAiAnalysis(selText, rect);
+          }
+          return;
+        }
+
         if (e.target.closest('#hl-note-btn')) {
           let gid = activeHlGroupId;
           if (!gid && pendingRange) {
@@ -9771,6 +10035,26 @@
         });
       }
 
+      if (aiInlinePopover) {
+        aipCloseBtn?.addEventListener('click', hideAiInlinePopover);
+        aipCopyBtn?.addEventListener('click', () => {
+          if (!inlineAiLastResult) return;
+          navigator.clipboard?.writeText(inlineAiLastResult).then(() => {
+            showToast('✓ Đã sao chép bản dịch & phân tích.');
+          }).catch(() => {});
+        });
+        aipAskMoreBtn?.addEventListener('click', () => {
+          const text = inlineAiLastSelection;
+          hideAiInlinePopover();
+          if (text) aiState.selectedText = text;
+          if (typeof aiState.openDrawer === 'function') {
+            aiState.openDrawer(false);
+          } else {
+            document.getElementById('btn-ai-tutor')?.click();
+          }
+        });
+      }
+
       document.addEventListener('mousedown', (e) => {
         if (!hlToolbar.classList.contains('hidden') && !hlToolbar.contains(e.target) && !e.target.closest('mark.user-hl')) {
           hideHlToolbar();
@@ -9784,12 +10068,21 @@
         ) {
           hideNotePopover();
         }
+        if (
+          aiInlinePopover &&
+          !aiInlinePopover.classList.contains('hidden') &&
+          !aiInlinePopover.contains(e.target) &&
+          !e.target.closest('#hl-ai-analyze-btn')
+        ) {
+          hideAiInlinePopover();
+        }
       });
 
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
           if (!hlToolbar.classList.contains('hidden')) hideHlToolbar();
           if (notePopover && !notePopover.classList.contains('hidden')) hideNotePopover();
+          if (aiInlinePopover && !aiInlinePopover.classList.contains('hidden')) hideAiInlinePopover();
         }
       });
     }
@@ -10024,6 +10317,260 @@
       }, { passive: true });
     }
 
+    // Feature #5: Personalized SRS Mini-Passage / Story Generator + Audio TTS
+    const srsStoryBtn = document.getElementById('btn-srs-story');
+    const srsStoryPanel = document.getElementById('srs-story-panel');
+    if (srsStoryBtn && srsStoryPanel) {
+      let srsStoryAbortCtrl = null;
+      let srsStoryPlainText = '';
+      let srsStoryShowTrans = false;
+
+      const stopStorySpeech = () => {
+        try { window.speechSynthesis?.cancel(); } catch (_) {}
+      };
+
+      const pickSrsStoryWords = (shuffle = false) => {
+        let pool = Array.isArray(state.srs.queue) && state.srs.queue.length > 0
+          ? state.srs.queue.slice()
+          : getDueSrsEntries('all_flagged', false);
+        if (shuffle && pool.length > 1) {
+          for (let i = pool.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [pool[i], pool[j]] = [pool[j], pool[i]];
+          }
+        }
+        const seen = new Set();
+        const picked = [];
+        for (const item of pool) {
+          const term = String(item?.entry?.word || item?.entry?.phrase || '').trim();
+          const low = term.toLowerCase();
+          if (!term || seen.has(low)) continue;
+          seen.add(low);
+          picked.push({
+            word: term,
+            pos: item.entry.pos || '',
+            cefr: item.entry.cefr || '',
+            meaning_vi: item.entry.meaning_vi || '',
+          });
+          if (picked.length >= 12) break;
+        }
+        return picked;
+      };
+
+      const findMeaningForStoryWord = (surfaceText, targetWords) => {
+        const clean = String(surfaceText || '').replace(/[^a-zA-Z\s'-]/g, '').trim().toLowerCase();
+        if (!clean) return '';
+        const list = Array.isArray(targetWords) ? targetWords : [];
+        // 1. Exact match
+        let hit = list.find((w) => String(w.word || '').trim().toLowerCase() === clean);
+        if (hit && hit.meaning_vi) return hit.meaning_vi;
+        // 2. Inflection / prefix match (e.g. warranted -> warrant, studied -> study)
+        hit = list.find((w) => {
+          const base = String(w.word || '').trim().toLowerCase();
+          if (!base) return false;
+          if (clean.startsWith(base) || base.startsWith(clean)) return true;
+          const stem = base.length >= 4 ? base.slice(0, base.length - 1) : base;
+          return stem.length >= 3 && clean.startsWith(stem);
+        });
+        if (hit && hit.meaning_vi) return hit.meaning_vi;
+        // 3. Fallback to global Cambridge dictionary
+        const dictHit = findVocabEntryByWord(clean);
+        return dictHit && dictHit.meaning_vi ? dictHit.meaning_vi : '';
+      };
+
+      const renderStoryPassageHtml = (rawPassage, targetWords) => {
+        const escaped = escapeHtml(String(rawPassage || '').trim());
+        return escaped
+          .replace(/\*\*([^*\n]+?)\*\*/g, (_, w) => {
+            const plainW = String(w || '').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+            const vi = findMeaningForStoryWord(plainW, targetWords);
+            if (vi) {
+              return `<button type="button" class="srs-story-word" data-story-flip="1" data-en="${escapeHtml(plainW)}" data-vi="${escapeHtml(vi)}" title="Bấm để lật sang tiếng Việt">${w}</button>`;
+            }
+            return `<button type="button" class="srs-story-word" data-story-speak="${escapeHtml(plainW)}" title="Bấm để nghe phát âm">${w}</button>`;
+          })
+          .replace(/\n{2,}/g, '</p><p>')
+          .replace(/\n/g, '<br>');
+      };
+
+      const generateSrsStory = async (shuffle = false) => {
+        const words = pickSrsStoryWords(shuffle);
+        if (words.length === 0) {
+          showToast('Chưa có từ ★ Lưu ý nào trong bộ lọc hiện tại để tạo đoạn văn.');
+          return;
+        }
+        if (srsStoryAbortCtrl) {
+          try { srsStoryAbortCtrl.abort(); } catch (_) {}
+        }
+        stopStorySpeech();
+        srsStoryShowTrans = false;
+        srsStoryPlainText = '';
+
+        const ctrl = new AbortController();
+        srsStoryAbortCtrl = ctrl;
+
+        srsStoryPanel.classList.remove('hidden');
+        srsStoryPanel.innerHTML = `
+          <div class="srs-story-head">
+            <div class="srs-story-title-wrap">
+              <span class="srs-story-kicker">ĐOẠN VĂN ÔN TẬP AI • ${words.length} TỪ SRS</span>
+              <h3 class="srs-story-title">Đang ghép ${words.length} từ vựng thành đoạn văn dễ hiểu...</h3>
+            </div>
+            <button type="button" class="icon-close-btn" data-story-action="close" aria-label="Đóng">&times;</button>
+          </div>
+          <div class="aip-loading">
+            <span class="ai-typing-dots"><span></span><span></span><span></span></span>
+            <span>Gemini đang viết câu chuyện ngắn dùng từ vựng cơ bản để bạn dễ nhớ trọn bộ từ SRS...</span>
+          </div>
+        `;
+
+        const wordListText = words
+          .map((w, i) => `${i + 1}. ${w.word}${w.meaning_vi ? ` (${w.meaning_vi})` : ''}`)
+          .join('\n');
+
+        const sysPrompt =
+          'Bạn là giáo viên tiếng Anh chuyên viết truyện ngắn siêu dễ hiểu trình độ cơ bản (A2–B1) giúp học viên nhớ từ vựng mới. ' +
+          'Chỉ dùng từ vựng thông dụng hằng ngày, câu ngắn gọn rõ nghĩa, KHÔNG dùng thêm từ khó hay cấu trúc hàn lâm phức tạp ngoài danh sách từ mục tiêu. ' +
+          'Tuân thủ đúng 3 nhãn TITLE:, PASSAGE:, TRANSLATION: và không thêm lời mở đầu/kết thúc.';
+        const userPrompt =
+          `Hãy viết 1 câu chuyện / đoạn văn tiếng Anh ngắn (khoảng 130–170 từ, 2 đoạn nhỏ) thật ĐƠN GIẢN, DỄ ĐỌC (từ vựng xung quanh chỉ ở mức cơ bản A2, câu ngắn rõ ý, ngữ cảnh đời thường dễ hình dung) để lồng ghép TẤT CẢ ${words.length} từ mục tiêu sau đây (có thể chia thì/số nhiều tự nhiên nếu cần). BẮT BUỘC in đậm mọi từ mục tiêu bằng cú pháp **từ**.\n\n` +
+          `DANH SÁCH TỪ MỤC TIÊU:\n${wordListText}\n\n` +
+          'Trả về đúng cấu trúc:\n' +
+          'TITLE: <Tiêu đề ngắn dễ hiểu bằng tiếng Anh>\n' +
+          'PASSAGE:\n<Đoạn văn tiếng Anh cơ bản dễ hiểu, có **in đậm** các từ mục tiêu>\n' +
+          'TRANSLATION:\n<Bản dịch tiếng Việt tự nhiên, dễ hiểu>';
+
+        try {
+          const raw = await callGeminiQuickText(sysPrompt, userPrompt, {
+            temperature: 0.6,
+            maxOutputTokens: 1100,
+            signal: ctrl.signal,
+          });
+          if (srsStoryAbortCtrl !== ctrl) return;
+          srsStoryAbortCtrl = null;
+
+          const titleMatch = raw.match(/TITLE:\s*(.+)/i);
+          const passMatch = raw.match(/PASSAGE:\s*([\s\S]*?)(?=\n\s*TRANSLATION:|$)/i);
+          const transMatch = raw.match(/TRANSLATION:\s*([\s\S]*)$/i);
+
+          const title = titleMatch ? titleMatch[1].trim().replace(/^\*\*|\*\*$/g, '') : 'Personalized IELTS Mini-Passage';
+          const passageRaw = passMatch ? passMatch[1].trim() : raw.trim();
+          const transRaw = transMatch ? transMatch[1].trim() : '';
+
+          srsStoryPlainText = passageRaw.replace(/\*\*/g, '').replace(/\s+/g, ' ').trim();
+
+          const chipsHtml = words
+            .map(
+              (w) => `
+              <button type="button" class="srs-story-chip" data-story-speak="${escapeHtml(w.word)}" title="Bấm để nghe phát âm">
+                <strong>${escapeHtml(w.word)}</strong>
+                ${w.meaning_vi ? `<span>${escapeHtml(w.meaning_vi)}</span>` : ''}
+              </button>
+            `
+            )
+            .join('');
+
+          srsStoryPanel.innerHTML = `
+            <div class="srs-story-head">
+              <div class="srs-story-title-wrap">
+                <span class="srs-story-kicker">ĐOẠN VĂN ÔN TẬP AI • ${words.length} TỪ SRS</span>
+                <h3 class="srs-story-title">${escapeHtml(title)}</h3>
+              </div>
+              <div class="srs-story-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-story-action="speak" title="Nghe đọc cả đoạn văn">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                  <span>Nghe đọc</span>
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm" data-story-action="stop" title="Dừng đọc">Dừng</button>
+                <button type="button" class="btn btn-secondary btn-sm" data-story-action="regen" title="Tạo đoạn văn mới với ngữ cảnh khác">Đoạn mới</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-story-action="copy" title="Sao chép đoạn văn">Copy</button>
+                <button type="button" class="icon-close-btn" data-story-action="close" aria-label="Đóng">&times;</button>
+              </div>
+            </div>
+            <div class="srs-story-body">
+              <p>${renderStoryPassageHtml(passageRaw, words)}</p>
+            </div>
+            ${
+              transRaw
+                ? `<div class="srs-story-trans-wrap">
+                    <button type="button" class="text-btn srs-story-trans-toggle" data-story-action="toggle-trans">Xem bản dịch tiếng Việt</button>
+                    <div id="srs-story-trans-box" class="srs-story-trans-box hidden">${renderAiMarkdown(transRaw)}</div>
+                  </div>`
+                : ''
+            }
+            <div class="srs-story-chips">${chipsHtml}</div>
+          `;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+          if (srsStoryAbortCtrl === ctrl) srsStoryAbortCtrl = null;
+          srsStoryPanel.innerHTML = `
+            <div class="srs-story-head">
+              <div class="srs-story-title-wrap">
+                <span class="srs-story-kicker">ĐOẠN VĂN ÔN TẬP AI</span>
+                <h3 class="srs-story-title">Không thể tạo đoạn văn</h3>
+              </div>
+              <button type="button" class="icon-close-btn" data-story-action="close" aria-label="Đóng">&times;</button>
+            </div>
+            <div class="aip-error">${escapeHtml(err?.message || 'Đã xảy ra lỗi khi gọi Gemini.')}</div>
+          `;
+        }
+      };
+
+      srsStoryBtn.addEventListener('click', () => generateSrsStory(false));
+
+      srsStoryPanel.addEventListener('click', (e) => {
+        const flipWordBtn = e.target.closest('[data-story-flip]');
+        if (flipWordBtn) {
+          const en = flipWordBtn.dataset.en || '';
+          const vi = flipWordBtn.dataset.vi || '';
+          const willFlip = !flipWordBtn.classList.contains('is-flipped');
+          flipWordBtn.classList.toggle('is-flipped', willFlip);
+          if (willFlip && vi) {
+            flipWordBtn.textContent = vi;
+            flipWordBtn.title = `${en} — Bấm để lật lại tiếng Anh`;
+            if (en) speakText(en);
+          } else {
+            flipWordBtn.textContent = en;
+            flipWordBtn.title = 'Bấm để lật sang tiếng Việt';
+          }
+          return;
+        }
+        const speakWordBtn = e.target.closest('[data-story-speak]');
+        if (speakWordBtn) {
+          speakText(speakWordBtn.dataset.storySpeak || '');
+          return;
+        }
+        const actBtn = e.target.closest('[data-story-action]');
+        if (!actBtn) return;
+        const act = actBtn.dataset.storyAction;
+        if (act === 'close') {
+          if (srsStoryAbortCtrl) {
+            try { srsStoryAbortCtrl.abort(); } catch (_) {}
+            srsStoryAbortCtrl = null;
+          }
+          stopStorySpeech();
+          srsStoryPanel.classList.add('hidden');
+        } else if (act === 'speak') {
+          if (srsStoryPlainText) speakText(srsStoryPlainText);
+        } else if (act === 'stop') {
+          stopStorySpeech();
+        } else if (act === 'regen') {
+          generateSrsStory(true);
+        } else if (act === 'copy') {
+          if (srsStoryPlainText) {
+            navigator.clipboard?.writeText(srsStoryPlainText).then(() => {
+              showToast('✓ Đã sao chép đoạn văn ôn từ.');
+            }).catch(() => {});
+          }
+        } else if (act === 'toggle-trans') {
+          srsStoryShowTrans = !srsStoryShowTrans;
+          const box = document.getElementById('srs-story-trans-box');
+          if (box) box.classList.toggle('hidden', !srsStoryShowTrans);
+          actBtn.textContent = srsStoryShowTrans ? 'Ẩn bản dịch tiếng Việt' : 'Xem bản dịch tiếng Việt';
+        }
+      });
+    }
+
     // SRS global keyboard shortcuts (Space to flip, 1-4 to rate) & Esc to close Quick Popover
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
@@ -10202,6 +10749,22 @@
     const bmListEl = document.getElementById('bookmarks-list');
     if (bmListEl) {
       bmListEl.addEventListener('click', (e) => {
+        const phoneticsBtn = e.target.closest('[data-bm-phonetics]');
+        if (phoneticsBtn) {
+          analyzeBookmarkPhonetics(phoneticsBtn.dataset.bmPhonetics, false);
+          return;
+        }
+        const phoneticsRef = e.target.closest('[data-bm-phonetics-refresh]');
+        if (phoneticsRef) {
+          analyzeBookmarkPhonetics(phoneticsRef.dataset.bmPhoneticsRefresh, true);
+          return;
+        }
+        const phoneticsClose = e.target.closest('[data-bm-phonetics-close]');
+        if (phoneticsClose) {
+          bmPhoneticsOpenIds.delete(phoneticsClose.dataset.bmPhoneticsClose);
+          renderBookmarksScreen();
+          return;
+        }
         const playBtn = e.target.closest('[data-bm-play]');
         if (playBtn) {
           const item = state.progress.savedSentences.get(playBtn.dataset.bmPlay);
@@ -11922,11 +12485,12 @@
     for (const [ctxId, list] of Object.entries(raw)) {
       if (!Array.isArray(list) || list.length === 0) continue;
       const clean = list
-        .filter((m) => m && !m.isError && (m.role === 'user' || m.role === 'model') && typeof m.text === 'string' && m.text.trim())
+        .filter((m) => m && !m.isError && (m.role === 'user' || m.role === 'model') && ((typeof m.text === 'string' && m.text.trim()) || (Array.isArray(m.steps) && m.steps.length > 0)))
         .slice(-40)
         .map((m) => ({
           role: m.role,
-          text: m.text,
+          text: typeof m.text === 'string' ? m.text : '',
+          steps: Array.isArray(m.steps) ? m.steps.map((s) => ({ ok: Boolean(s.ok), summary: String(s.summary || '') })) : [],
           isError: false,
           streaming: false,
         }));
@@ -11944,9 +12508,15 @@
       const [ctxId, list] = entries[i];
       if (!Array.isArray(list) || list.length === 0) continue;
       const clean = list
-        .filter((m) => m && !m.streaming && !m.isError && typeof m.text === 'string' && m.text.trim())
+        .filter((m) => m && !m.streaming && !m.isError && ((typeof m.text === 'string' && m.text.trim()) || (Array.isArray(m.steps) && m.steps.length > 0)))
         .slice(-40)
-        .map((m) => ({ role: m.role, text: m.text }));
+        .map((m) => {
+          const item = { role: m.role, text: typeof m.text === 'string' ? m.text : '' };
+          if (Array.isArray(m.steps) && m.steps.length > 0) {
+            item.steps = m.steps.map((s) => ({ ok: Boolean(s.ok), summary: String(s.summary || '') }));
+          }
+          return item;
+        });
       if (clean.length > 0) out[ctxId] = clean;
     }
     const keys = Object.keys(out);
@@ -12040,12 +12610,1033 @@
     try { return (localStorage.getItem(AI_PROFILE_STORAGE) || '').trim(); } catch (_) { return ''; }
   }
 
+  // =========================================================
+  // AI AGENT TOOLS (PART 1: LESSON NAV + PART 2: LISTENING AUDIO CONTROL)
+  // =========================================================
+  const AI_AGENT_TOOLS = [
+    {
+      functionDeclarations: [
+        {
+          name: 'open_lesson',
+          description:
+            'Mở một bài học IELTS Cambridge (Reading, Listening, Writing hoặc Speaking) theo cuốn sách, test, phần, chủ đề hoặc trạng thái chưa làm; có thể tự phát âm thanh ngay nếu là Listening.',
+          parameters: {
+            type: 'OBJECT',
+            properties: {
+              skill: {
+                type: 'STRING',
+                description: 'Kỹ năng muốn mở: reading, listening, writing, hoặc speaking.',
+                enum: ['reading', 'listening', 'writing', 'speaking'],
+              },
+              book: {
+                type: 'INTEGER',
+                description: 'Số cuốn Cambridge từ 1 đến 21 (bỏ trống nếu người dùng không nêu cụ thể).',
+              },
+              test: {
+                type: 'INTEGER',
+                description: 'Số Test từ 1 đến 4 (mặc định 1 nếu người dùng chỉ nêu cuốn và phần).',
+              },
+              part: {
+                type: 'INTEGER',
+                description: 'Số Passage (Reading 1-3), Part (Listening 1-4 / Speaking 1-3), hoặc Task (Writing 1-2).',
+              },
+              topic: {
+                type: 'STRING',
+                description: 'Chủ đề tiếng Anh hoặc từ khóa tên bài (ví dụ: Environment, Technology, Health, Education).',
+              },
+              uncompleted_only: {
+                type: 'BOOLEAN',
+                description: 'true nếu người dùng muốn mở 1 bài chưa học / chưa hoàn thành.',
+              },
+              auto_play: {
+                type: 'BOOLEAN',
+                description: 'true nếu người dùng muốn tự động phát âm thanh ngay khi mở bài Listening.',
+              },
+            },
+            required: ['skill'],
+          },
+        },
+        {
+          name: 'open_screen',
+          description: 'Chuyển sang một màn hình chính của web 10.Ielts (mục lục Cambridge, Kho Chủ đề, Writing, Speaking, Ôn tập SRS, Câu cần ôn) hoặc mở mục lục 1 cuốn sách cụ thể.',
+          parameters: {
+            type: 'OBJECT',
+            properties: {
+              screen: {
+                type: 'STRING',
+                enum: ['cambridge', 'topics', 'writing', 'speaking', 'review_srs', 'review_sentences'],
+                description: 'Tên màn hình cần chuyển đến.',
+              },
+              book: {
+                type: 'INTEGER',
+                description: 'Nếu screen là cambridge và muốn mở mục lục một cuốn cụ thể (1-21).',
+              },
+            },
+            required: ['screen'],
+          },
+        },
+        {
+          name: 'control_audio',
+          description:
+            'Điều khiển trình phát âm thanh Listening hiện tại: phát, dừng, tua, chỉnh tốc độ, bật/tắt lặp câu, ẩn/hiện transcript, nhảy câu trước/sau, hoặc lưu câu đang nghe vào Câu cần ôn.',
+          parameters: {
+            type: 'OBJECT',
+            properties: {
+              action: {
+                type: 'STRING',
+                enum: [
+                  'play',
+                  'pause',
+                  'toggle',
+                  'seek_relative',
+                  'set_speed',
+                  'toggle_loop',
+                  'set_loop',
+                  'hide_transcript',
+                  'show_transcript',
+                  'toggle_transcript',
+                  'bookmark_sentence',
+                  'prev_sentence',
+                  'next_sentence',
+                  'replay_sentence',
+                ],
+                description: 'Hành động điều khiển audio.',
+              },
+              seconds: {
+                type: 'NUMBER',
+                description: 'Số giây tua tương đối cho seek_relative (âm để tua lùi, dương để tua tới, vd: -10 hoặc 15).',
+              },
+              speed: {
+                type: 'NUMBER',
+                description: 'Tốc độ phát cho set_speed (từ 0.5 đến 2.0, vd: 0.75, 0.8, 1.0, 1.25).',
+              },
+              enabled: {
+                type: 'BOOLEAN',
+                description: 'Bật (true) hoặc tắt (false) cho set_loop.',
+              },
+            },
+            required: ['action'],
+          },
+        },
+        {
+          name: 'manage_vocab',
+          description:
+            'Quản lý từ vựng và SRS hàng loạt: lưu từ vào mục Ôn tập SRS (★ Lưu ý), bỏ lưu, đánh dấu Đã thuộc, gắn ghi chú mẹo nhớ tiếng Việt, hoặc liệt kê danh sách từ vựng B2/C1/C2 chưa thuộc của bài đang mở.',
+          parameters: {
+            type: 'OBJECT',
+            properties: {
+              action: {
+                type: 'STRING',
+                enum: ['flag_srs', 'unflag_srs', 'mark_mastered', 'unmark_mastered', 'set_note', 'list_passage_vocab'],
+                description: 'Thao tác cần thực hiện trên từ vựng.',
+              },
+              words: {
+                type: 'ARRAY',
+                items: { type: 'STRING' },
+                description: 'Danh sách các từ tiếng Anh hoặc phrasal verbs cần thao tác (ví dụ: ["amass", "warrant"]).',
+              },
+              notes: {
+                type: 'ARRAY',
+                items: { type: 'STRING' },
+                description: 'Mẹo nhớ / ghi chú tiếng Việt tương ứng với từng từ trong mảng words (tùy chọn).',
+              },
+              cefr: {
+                type: 'STRING',
+                enum: ['all', 'B1', 'B2', 'C1', 'C2'],
+                description: 'Lọc trình độ CEFR khi dùng list_passage_vocab.',
+              },
+              limit: {
+                type: 'INTEGER',
+                description: 'Số lượng từ tối đa trả về khi dùng list_passage_vocab (mặc định 15).',
+              },
+            },
+            required: ['action'],
+          },
+        },
+        {
+          name: 'control_workspace',
+          description:
+            'Điều khiển phòng thi & công cụ bài học: bật/tắt Toàn màn hình, chạy/dừng/đặt lại đồng hồ làm bài, bật/tắt Chế độ Gợi ý (Guided Mode), chấm điểm bài làm, hiện giải thích, dóng & tô sáng dẫn chứng trong bài đọc, đánh dấu hoàn thành bài, đổi giao diện Sáng/Tối.',
+          parameters: {
+            type: 'OBJECT',
+            properties: {
+              action: {
+                type: 'STRING',
+                enum: [
+                  'enter_fullscreen',
+                  'exit_fullscreen',
+                  'start_timer',
+                  'pause_timer',
+                  'reset_timer',
+                  'set_guided_mode',
+                  'grade_quiz',
+                  'show_explanations',
+                  'locate_evidence',
+                  'mark_passage_done',
+                  'set_theme',
+                ],
+                description: 'Hành động điều khiển không gian học.',
+              },
+              minutes: {
+                type: 'INTEGER',
+                description: 'Số phút đồng hồ đếm ngược cho start_timer (ví dụ: 20, 30, 40, 60; hoặc 0 để đếm xuôi).',
+              },
+              enabled: {
+                type: 'BOOLEAN',
+                description: 'true/false cho set_guided_mode hoặc mark_passage_done.',
+              },
+              query: {
+                type: 'STRING',
+                description: 'Từ khóa, cụm từ hoặc số câu hỏi (ví dụ: "inheritance" hoặc "Q7") cho locate_evidence.',
+              },
+              theme: {
+                type: 'STRING',
+                enum: ['light', 'dark'],
+                description: 'Chế độ giao diện cho set_theme.',
+              },
+            },
+            required: ['action'],
+          },
+        },
+        {
+          name: 'get_study_progress',
+          description:
+            'Đọc thống kê tiến độ học tập thật của người dùng từ progress.json (số từ đã thuộc, số từ SRS đến hạn kèm ví dụ, số câu cần ôn, số bài đã hoàn thành, điểm các bài gần đây, số bài Writing/Speaking đã luyện) để phân tích điểm yếu và lập kế hoạch học.',
+          parameters: {
+            type: 'OBJECT',
+            properties: {
+              detail_level: {
+                type: 'STRING',
+                enum: ['summary', 'detailed'],
+                description: 'Mức độ chi tiết dữ liệu trả về.',
+              },
+            },
+          },
+        },
+        {
+          name: 'search_cambridge_kb',
+          description:
+            'Tra cứu chéo toàn bộ kho dữ liệu 21 cuốn Cambridge (16.109 từ vựng & collocations, 588 bài Reading/Listening, kho Paraphrase) để tìm từ xuất hiện ở đề nào, cách paraphrase hoặc tìm bài theo chủ đề.',
+          parameters: {
+            type: 'OBJECT',
+            properties: {
+              query: {
+                type: 'STRING',
+                description: 'Từ tiếng Anh, cụm từ, nghĩa tiếng Việt hoặc chủ đề cần tra cứu.',
+              },
+              scope: {
+                type: 'STRING',
+                enum: ['all', 'vocab', 'passages', 'paraphrases'],
+                description: 'Phạm vi tra cứu (mặc định all).',
+              },
+              cefr: {
+                type: 'STRING',
+                enum: ['all', 'B1', 'B2', 'C1', 'C2'],
+                description: 'Lọc trình độ CEFR (tùy chọn).',
+              },
+              limit: {
+                type: 'INTEGER',
+                description: 'Số kết quả tối đa mỗi nhóm (mặc định 8).',
+              },
+            },
+            required: ['query'],
+          },
+        },
+        {
+          name: 'edit_user_draft',
+          description:
+            'Chèn, thêm hoặc cập nhật trực tiếp nội dung vào ô Tự viết Writing hoặc ô Ghi chú Speaking đang mở của người dùng (tự động lưu và có nút Hoàn tác Undo).',
+          parameters: {
+            type: 'OBJECT',
+            properties: {
+              target: {
+                type: 'STRING',
+                enum: ['writing_draft', 'speaking_note'],
+                description: 'Ô cần ghi nội dung: writing_draft (Tự viết Writing) hoặc speaking_note (Ghi chú Speaking).',
+              },
+              mode: {
+                type: 'STRING',
+                enum: ['replace', 'append', 'prepend'],
+                description: 'replace (thay thế toàn bộ), append (thêm vào cuối), hoặc prepend (chèn vào đầu).',
+              },
+              content: {
+                type: 'STRING',
+                description: 'Nội dung văn bản cần ghi vào ô.',
+              },
+            },
+            required: ['target', 'mode', 'content'],
+          },
+        },
+      ],
+    },
+  ];
+
+  const aiUndoRegistry = new Map();
+  let aiUndoSeq = 0;
+  function registerAiUndo(fn) {
+    const id = `undo_${Date.now()}_${++aiUndoSeq}`;
+    aiUndoRegistry.set(id, fn);
+    if (aiUndoRegistry.size > 40) {
+      const oldest = aiUndoRegistry.keys().next().value;
+      if (oldest) aiUndoRegistry.delete(oldest);
+    }
+    return id;
+  }
+
+  function findVocabEntryByWord(rawWord) {
+    const clean = String(rawWord || '').trim().toLowerCase();
+    if (!clean) return null;
+    const direct =
+      state.entriesByKey.get(`vocab|${clean}`) ||
+      state.entriesByKey.get(`phrasal_verb|${clean}`);
+    if (direct) return direct;
+    // Lazy O(1) word-lowercase index (avoids scanning 16k+ entries per lookup)
+    if (!state.entriesByWordLower || state.entriesByWordLower.size === 0) {
+      const m = new Map();
+      for (let i = 0; i < state.allEntries.length; i++) {
+        const e = state.allEntries[i];
+        const term = String(e.word || e.phrase || '').trim().toLowerCase();
+        if (term && !m.has(term)) m.set(term, e);
+      }
+      state.entriesByWordLower = m;
+    }
+    return state.entriesByWordLower.get(clean) || null;
+  }
+
+  async function executeAiAgentTool(name, rawArgs) {
+    const args = rawArgs && typeof rawArgs === 'object' ? rawArgs : {};
+
+    if (name === 'open_screen') {
+      const scr = String(args.screen || 'cambridge');
+      if (scr === 'review_srs' || scr === 'review_sentences') {
+        state.reviewSubTab = scr === 'review_sentences' ? 'sentences' : 'vocab_srs';
+        if (state.reviewSubTab === 'vocab_srs') state.srs.queueDirty = true;
+        state.dirtyScreens.bookmarks = true;
+        switchScreen('bookmarks', true);
+        const msg = scr === 'review_sentences' ? 'Đã chuyển sang mục Ôn tập → Câu cần ôn.' : 'Đã chuyển sang mục Ôn tập → Từ vựng SRS.';
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+      if (scr === 'cambridge') {
+        const b = Number(args.book);
+        state.selectedPassageId = null;
+        if (Number.isFinite(b) && b >= 1 && b <= 21) {
+          state.selectedBook = b;
+          state.selectedTest = 1;
+          state.dirtyScreens.cambridge = true;
+          switchScreen('cambridge', true);
+          const msg = `Đã mở mục lục Cambridge ${b}.`;
+          showToast(msg);
+          return { ok: true, summary: msg };
+        }
+        state.selectedBook = null;
+        state.dirtyScreens.cambridge = true;
+        switchScreen('cambridge', true);
+        showToast('Đã mở Mục lục Cambridge (1–21).');
+        return { ok: true, summary: 'Đã mở Mục lục Cambridge (1–21).' };
+      }
+      if (scr === 'writing') {
+        state.selectedWritingId = null;
+        switchScreen('writing', true);
+        showToast('Đã mở kho IELTS Writing.');
+        return { ok: true, summary: 'Đã mở kho IELTS Writing.' };
+      }
+      if (scr === 'speaking') {
+        state.selectedSpeakingId = null;
+        switchScreen('speaking', true);
+        showToast('Đã mở kho IELTS Speaking.');
+        return { ok: true, summary: 'Đã mở kho IELTS Speaking.' };
+      }
+      switchScreen('topics', true);
+      showToast('Đã mở Kho Chủ đề.');
+      return { ok: true, summary: 'Đã mở Kho Chủ đề.' };
+    }
+
+    if (name === 'open_lesson') {
+      const skill = String(args.skill || 'listening').toLowerCase();
+      const book = Number(args.book) || 0;
+      const test = Number(args.test) || (book ? 1 : 0);
+      const part = Number(args.part) || 0;
+      const topicQ = normalizeText(args.topic || '');
+      const uncompletedOnly = Boolean(args.uncompleted_only);
+      const autoPlay = Boolean(args.auto_play);
+
+      if (skill === 'writing') {
+        await ensureWritingLoaded();
+        let list = (state.writingItems || []).slice();
+        if (book) list = list.filter((w) => w.book === book);
+        if (test) list = list.filter((w) => w.test === test);
+        if (part) list = list.filter((w) => w.task === part);
+        if (topicQ) {
+          const hit = list.filter((w) =>
+            normalizeText(`${w.title} ${w.question_type || ''} ${(w.prompt || []).join(' ')}`).includes(topicQ)
+          );
+          if (hit.length > 0) list = hit;
+        }
+        if (list.length === 0) return { ok: false, summary: 'Không tìm thấy đề Writing phù hợp.' };
+        const picked = list[0];
+        openWritingTask(picked.id, 'sample');
+        const msg = `Đã mở Cam ${picked.book} • Test ${picked.test} • Writing Task ${picked.task} — ${picked.title}.`;
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+
+      if (skill === 'speaking') {
+        await ensureSpeakingLoaded();
+        let list = (state.speakingItems || []).slice();
+        if (book) list = list.filter((s) => s.book === book);
+        if (test) list = list.filter((s) => s.test === test);
+        if (part) list = list.filter((s) => s.part === part);
+        if (topicQ) {
+          const hit = list.filter((s) => normalizeText(`${s.title} ${(s.sections || []).map((x) => x.heading).join(' ')}`).includes(topicQ));
+          if (hit.length > 0) list = hit;
+        }
+        if (list.length === 0) return { ok: false, summary: 'Không tìm thấy đề Speaking phù hợp.' };
+        const picked = list[0];
+        openSpeakingPart(picked.id);
+        const msg = `Đã mở Cam ${picked.book} • Test ${picked.test} • Speaking Part ${picked.part} — ${picked.title}.`;
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+
+      // Reading or Listening
+      let list = (state.db?.passages || []).filter((p) => String(p.skill || '').toLowerCase() === skill);
+      if (book) list = list.filter((p) => p.book === book);
+      if (test) list = list.filter((p) => p.test === test);
+      if (part) {
+        list = list.filter((p) => Number(String(p.part || '').replace(/\D+/g, '')) === part);
+      }
+      if (topicQ) {
+        const hit = list.filter((p) => normalizeText(`${p.title} ${(p.topics || []).join(' ')}`).includes(topicQ));
+        if (hit.length > 0) list = hit;
+      }
+      if (uncompletedOnly || (!book && !test && !part)) {
+        const undone = list.filter((p) => !state.progress.completedPassages.has(p.id));
+        if (undone.length > 0) list = undone;
+      }
+      if (list.length === 0) {
+        return { ok: false, summary: `Không tìm thấy bài ${skill === 'listening' ? 'Listening' : 'Reading'} khớp yêu cầu.` };
+      }
+      // Prefer newest book if user didn't specify a book
+      if (!book) {
+        list = list.slice().sort((a, b) => (b.book !== a.book ? b.book - a.book : a.test - b.test));
+      }
+      const picked = list[0];
+      jumpToPassage(picked.id, 'vocab');
+      const fullP = await ensurePassageLoaded(picked.id);
+
+      let playNote = '';
+      if (skill === 'listening' && autoPlay && fullP && fullP.audio) {
+        syncListeningAudioBar(fullP);
+        const audioEl = document.getElementById('listening-audio-el');
+        if (audioEl) {
+          try {
+            await audioEl.play();
+            playNote = ' và đã bắt đầu phát âm thanh';
+          } catch (_) {
+            playNote = ' (hãy bấm nút ▶ nếu trình duyệt chặn tự phát)';
+          }
+        }
+      }
+      const label = `Cam ${picked.book} • Test ${picked.test} • ${skill === 'listening' ? 'Listening' : 'Reading'} ${picked.part} — ${picked.title}`;
+      const msg = `Đã mở ${label}${playNote}.`;
+      showToast(msg);
+      return { ok: true, summary: msg };
+    }
+
+    if (name === 'control_audio') {
+      const action = String(args.action || '').toLowerCase();
+      const audioEl = document.getElementById('listening-audio-el');
+      const curPassage = state.selectedPassageId ? state.passagesById.get(state.selectedPassageId) : null;
+      const isListeningOpen = curPassage && String(curPassage.skill || '').toLowerCase() === 'listening';
+
+      if (action === 'hide_transcript' || action === 'show_transcript' || action === 'toggle_transcript') {
+        if (!curPassage) return { ok: false, summary: 'Chưa mở bài nghe nào để ẩn/hiện transcript.' };
+        state.hideTranscriptText =
+          action === 'hide_transcript' ? true : action === 'show_transcript' ? false : !state.hideTranscriptText;
+        renderPassageReader(curPassage);
+        const msg = state.hideTranscriptText ? 'Đã ẩn chữ transcript để bạn luyện nghe chay.' : 'Đã hiện lại chữ transcript.';
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+
+      if (action === 'bookmark_sentence') {
+        if (!isListeningOpen) return { ok: false, summary: 'Hãy mở một bài Listening trước khi lưu câu đang nghe.' };
+        bookmarkCurrentListeningSentence();
+        return { ok: true, summary: 'Đã lưu/bỏ lưu câu đang nghe vào mục Câu cần ôn.' };
+      }
+
+      if (!audioEl || (!audioEl.src && !isListeningOpen)) {
+        return { ok: false, summary: 'Hiện chưa có file âm thanh Listening nào đang mở.' };
+      }
+      if (isListeningOpen && curPassage.audio && state.audio.passageId !== curPassage.id) {
+        syncListeningAudioBar(curPassage);
+      }
+
+      if (action === 'play') {
+        try {
+          await audioEl.play();
+          showToast('▶ Đang phát âm thanh.');
+          return { ok: true, summary: 'Đã bắt đầu phát âm thanh.' };
+        } catch (_) {
+          return { ok: false, summary: 'Trình duyệt chặn tự phát — hãy bấm nút ▶ 1 lần.' };
+        }
+      }
+      if (action === 'pause') {
+        audioEl.pause();
+        showToast('⏸ Đã tạm dừng âm thanh.');
+        return { ok: true, summary: 'Đã dừng phát âm thanh.' };
+      }
+      if (action === 'toggle') {
+        if (audioEl.paused) {
+          try { await audioEl.play(); } catch (_) {}
+          return { ok: true, summary: 'Đã tiếp tục phát âm thanh.' };
+        }
+        audioEl.pause();
+        return { ok: true, summary: 'Đã tạm dừng âm thanh.' };
+      }
+      if (action === 'seek_relative') {
+        const delta = Number(args.seconds);
+        const step = Number.isFinite(delta) ? delta : -5;
+        const dur = Number.isFinite(audioEl.duration) ? audioEl.duration : (audioEl.currentTime || 0) + Math.max(0, step);
+        audioEl.currentTime = Math.min(dur, Math.max(0, (audioEl.currentTime || 0) + step));
+        const msg = step < 0 ? `Đã tua lùi ${Math.abs(step)} giây.` : `Đã tua tới ${step} giây.`;
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+      if (action === 'set_speed') {
+        const rawSpd = Number(args.speed);
+        const spd = Number.isFinite(rawSpd) ? Math.min(2, Math.max(0.5, rawSpd)) : 1;
+        audioEl.playbackRate = spd;
+        const speedSel = document.getElementById('audio-speed-select');
+        if (speedSel) {
+          const match = Array.from(speedSel.options).find((o) => Math.abs(Number(o.value) - spd) < 0.06);
+          if (match) speedSel.value = match.value;
+        }
+        const msg = `Đã chỉnh tốc độ phát thành ${spd}x.`;
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+      if (action === 'toggle_loop' || action === 'set_loop') {
+        state.audio.loopSentence = action === 'set_loop' ? Boolean(args.enabled) : !state.audio.loopSentence;
+        const loopBtn = document.getElementById('audio-btn-loop');
+        if (loopBtn) loopBtn.classList.toggle('is-active', state.audio.loopSentence);
+        const msg = state.audio.loopSentence ? 'Đã bật chế độ lặp lại câu hiện tại.' : 'Đã tắt lặp câu.';
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+      if (action === 'prev_sentence' || action === 'next_sentence' || action === 'replay_sentence') {
+        if (!isListeningOpen || !Array.isArray(curPassage.audio_sync) || curPassage.audio_sync.length === 0) {
+          return { ok: false, summary: 'Bài nghe này chưa có dữ liệu đồng bộ từng câu.' };
+        }
+        const curIdx = Math.max(0, state.audio.activeSyncIdx);
+        const nextIdx =
+          action === 'replay_sentence'
+            ? curIdx
+            : action === 'prev_sentence'
+              ? Math.max(0, curIdx - 1)
+              : Math.min(curPassage.audio_sync.length - 1, curIdx + 1);
+        playSyncedSentence(nextIdx, true);
+        const labelMap = {
+          replay_sentence: 'Đã phát lặp lại câu hiện tại.',
+          prev_sentence: 'Đã lùi về câu trước và phát.',
+          next_sentence: 'Đã nhảy sang câu tiếp theo và phát.',
+        };
+        return { ok: true, summary: labelMap[action] };
+      }
+      return { ok: false, summary: `Không nhận diện được lệnh audio "${action}".` };
+    }
+
+    // #3: Bulk Vocab & SRS Manager
+    if (name === 'manage_vocab') {
+      const action = String(args.action || '');
+      const cefrFilter = String(args.cefr || 'all').toUpperCase();
+      const limit = Math.min(30, Math.max(1, Number(args.limit) || 15));
+
+      if (action === 'list_passage_vocab') {
+        const p = state.selectedPassageId ? state.passagesById.get(state.selectedPassageId) : null;
+        if (!p) return { ok: false, summary: 'Chưa mở bài Reading/Listening nào để liệt kê từ vựng.' };
+        const cefrRank = { C2: 4, C1: 3, B2: 2, B1: 1 };
+        let list = state.allEntries.filter((e) => (e.occurrences || []).some((o) => o.passage_id === p.id));
+        if (cefrFilter !== 'ALL') {
+          list = list.filter((e) => String(e.cefr || '').toUpperCase() === cefrFilter);
+        }
+        list = list
+          .filter((e) => !isEntryMastered(e.type, e.key))
+          .sort((a, b) => (cefrRank[b.cefr] || 0) - (cefrRank[a.cefr] || 0) || (b.occurrences?.length || 0) - (a.occurrences?.length || 0))
+          .slice(0, limit);
+        const rows = list.map((e) => ({
+          word: e.word || e.phrase,
+          type: e.type,
+          cefr: e.cefr,
+          pos: e.pos || '',
+          meaning_vi: e.meaning_vi || '',
+          flagged_srs: isEntryFlagged(e.type, e.key),
+          freq_passages: e.occurrences?.length || 1,
+        }));
+        return {
+          ok: true,
+          needsFollowUp: true,
+          summary: `Đã đọc ${rows.length} từ chưa thuộc (${cefrFilter === 'ALL' ? 'B1–C2' : cefrFilter}) của bài đang mở.`,
+          data: { passage: `Cam ${p.book} T${p.test} ${p.part}`, count: rows.length, vocab: rows },
+        };
+      }
+
+      const rawWords = Array.isArray(args.words) ? args.words : [];
+      const rawNotes = Array.isArray(args.notes) ? args.notes : [];
+      if (rawWords.length === 0) {
+        return { ok: false, summary: 'Chưa có danh sách từ vựng cần thao tác.' };
+      }
+
+      const matched = [];
+      const notFound = [];
+      const prevSnap = [];
+
+      for (let i = 0; i < rawWords.length; i++) {
+        const w = String(rawWords[i] || '').trim();
+        const entry = findVocabEntryByWord(w);
+        if (!entry) {
+          notFound.push(w);
+          continue;
+        }
+        const fullKey = `${entry.type}|${entry.key}`;
+        const flagSet = entry.type === 'phrasal_verb' ? state.progress.flaggedPhrasalVerbs : state.progress.flaggedVocab;
+        const mastSet = entry.type === 'phrasal_verb' ? state.progress.masteredPhrasalVerbs : state.progress.masteredVocab;
+        prevSnap.push({
+          entry,
+          fullKey,
+          wasFlagged: flagSet.has(entry.key),
+          wasMastered: mastSet.has(entry.key),
+          prevNote: state.progress.vocabNotes?.[fullKey],
+        });
+
+        if (action === 'flag_srs') {
+          flagSet.add(entry.key);
+          if (rawNotes[i] && String(rawNotes[i]).trim()) {
+            if (!state.progress.vocabNotes) state.progress.vocabNotes = {};
+            state.progress.vocabNotes[fullKey] = String(rawNotes[i]).trim();
+          }
+        } else if (action === 'unflag_srs') {
+          flagSet.delete(entry.key);
+        } else if (action === 'mark_mastered') {
+          mastSet.add(entry.key);
+          flagSet.delete(entry.key);
+        } else if (action === 'unmark_mastered') {
+          mastSet.delete(entry.key);
+        } else if (action === 'set_note') {
+          if (!state.progress.vocabNotes) state.progress.vocabNotes = {};
+          const noteVal = String(rawNotes[i] || rawNotes[0] || '').trim();
+          if (noteVal) state.progress.vocabNotes[fullKey] = noteVal;
+        }
+        matched.push(entry.word || entry.phrase);
+      }
+
+      if (matched.length === 0) {
+        return {
+          ok: false,
+          needsFollowUp: true,
+          summary: `Không tìm thấy từ nào khớp trong kho 16.109 từ (${notFound.join(', ')}).`,
+          data: { notFound },
+        };
+      }
+
+      state.srs.queueDirty = true;
+      state.dirtyScreens.topics = true;
+      state.dirtyScreens.cambridge = true;
+      state.dirtyScreens.bookmarks = true;
+      saveProgress();
+      updateHeaderStats();
+      if (state.activeScreen === 'cambridge' && state.selectedPassageId) renderPassageDetail();
+      else if (state.activeScreen === 'bookmarks') renderBookmarksScreen();
+
+      const undoId = registerAiUndo(() => {
+        for (const snap of prevSnap) {
+          const flagSet = snap.entry.type === 'phrasal_verb' ? state.progress.flaggedPhrasalVerbs : state.progress.flaggedVocab;
+          const mastSet = snap.entry.type === 'phrasal_verb' ? state.progress.masteredPhrasalVerbs : state.progress.masteredVocab;
+          if (snap.wasFlagged) flagSet.add(snap.entry.key);
+          else flagSet.delete(snap.entry.key);
+          if (snap.wasMastered) mastSet.add(snap.entry.key);
+          else mastSet.delete(snap.entry.key);
+          if (snap.prevNote !== undefined) state.progress.vocabNotes[snap.fullKey] = snap.prevNote;
+          else if (state.progress.vocabNotes) delete state.progress.vocabNotes[snap.fullKey];
+        }
+        state.srs.queueDirty = true;
+        saveProgress();
+        updateHeaderStats();
+        if (state.activeScreen === 'cambridge' && state.selectedPassageId) renderPassageDetail();
+        else if (state.activeScreen === 'bookmarks') renderBookmarksScreen();
+        showToast('↩ Đã hoàn tác thay đổi từ vựng.');
+      });
+
+      const actionLabels = {
+        flag_srs: 'Đã lưu vào Ôn tập SRS',
+        unflag_srs: 'Đã bỏ khỏi SRS',
+        mark_mastered: 'Đã đánh dấu Đã thuộc',
+        unmark_mastered: 'Đã bỏ Đã thuộc',
+        set_note: 'Đã lưu ghi chú mẹo nhớ cho',
+      };
+      const summary = `${actionLabels[action] || 'Đã cập nhật'} ${matched.length} từ: ${matched.slice(0, 6).join(', ')}${matched.length > 6 ? '…' : ''}.`;
+      showToast(`✓ ${summary}`);
+      return {
+        ok: true,
+        summary,
+        undoId,
+        data: { updated: matched, notFound },
+      };
+    }
+
+    // #4: Exam Room, Timer, Grading & Evidence Locator
+    if (name === 'control_workspace') {
+      const action = String(args.action || '');
+      if (action === 'set_theme') {
+        const targetTheme = args.theme === 'dark' ? 'dark' : 'light';
+        const isDarkNow = document.documentElement.getAttribute('data-theme') === 'dark';
+        if ((targetTheme === 'dark') !== isDarkNow) toggleTheme();
+        const msg = targetTheme === 'dark' ? 'Đã chuyển sang chế độ Tối (Dark Mode).' : 'Đã chuyển sang chế độ Sáng (Light Mode).';
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+      if (action === 'enter_fullscreen') {
+        if (!state.studyMode) {
+          const btn =
+            state.activeScreen === 'writing'
+              ? document.getElementById('btn-writing-study-mode')
+              : state.activeScreen === 'speaking'
+                ? document.getElementById('btn-speaking-study-mode')
+                : document.getElementById('btn-study-mode');
+          btn?.click();
+        }
+        return { ok: true, summary: 'Đã bật chế độ Toàn màn hình làm bài.' };
+      }
+      if (action === 'exit_fullscreen') {
+        if (state.studyMode) document.getElementById('btn-exit-study-mode')?.click();
+        return { ok: true, summary: 'Đã thoát chế độ Toàn màn hình.' };
+      }
+      if (action === 'start_timer' || action === 'pause_timer' || action === 'reset_timer') {
+        const presetEl = document.getElementById('study-timer-preset');
+        const toggleBtn = document.getElementById('study-timer-toggle');
+        const resetBtn = document.getElementById('study-timer-reset');
+        const wrap = document.getElementById('study-timer');
+        if (!toggleBtn || !wrap) {
+          return { ok: false, summary: 'Đồng hồ làm bài hiện chỉ khả dụng trong bài Reading/Listening.' };
+        }
+        if (action === 'reset_timer') {
+          resetBtn?.click();
+          return { ok: true, summary: 'Đã đặt lại đồng hồ làm bài.' };
+        }
+        if (action === 'pause_timer') {
+          if (wrap.classList.contains('is-running')) toggleBtn.click();
+          return { ok: true, summary: 'Đã tạm dừng đồng hồ làm bài.' };
+        }
+        // start_timer
+        const mins = Number(args.minutes);
+        if (presetEl && Number.isFinite(mins)) {
+          const secVal = String(Math.max(0, Math.round(mins * 60)));
+          if (!Array.from(presetEl.options).some((o) => o.value === secVal)) {
+            const opt = document.createElement('option');
+            opt.value = secVal;
+            opt.textContent = mins > 0 ? `${mins}m` : 'Xuôi';
+            presetEl.appendChild(opt);
+          }
+          presetEl.value = secVal;
+          presetEl.dispatchEvent(new Event('change'));
+        }
+        if (!wrap.classList.contains('is-running')) toggleBtn.click();
+        const msg = Number.isFinite(mins) && mins > 0 ? `Đã bật đồng hồ đếm ngược ${mins} phút.` : 'Đã bắt đầu chạy đồng hồ làm bài.';
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+      if (action === 'set_guided_mode') {
+        const p = state.selectedPassageId ? state.passagesById.get(state.selectedPassageId) : null;
+        if (!p) return { ok: false, summary: 'Hãy mở một bài Reading/Listening trước khi bật Chế độ Gợi ý.' };
+        const want = args.enabled !== undefined ? Boolean(args.enabled) : !state.guidedMode;
+        if (state.guidedMode !== want) {
+          document.getElementById('btn-toggle-guided-mode')?.click();
+        }
+        const msg = want ? 'Đã bật Chế độ Gợi ý (Guided Mode) tô sáng vị trí đáp án.' : 'Đã tắt Chế độ Gợi ý.';
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+      if (action === 'grade_quiz') {
+        if (!state.selectedPassageId) return { ok: false, summary: 'Chưa mở bài Reading/Listening nào để chấm điểm.' };
+        if (state.passageSubTab !== 'questions') {
+          state.passageSubTab = 'questions';
+          renderPassageDetail();
+        }
+        const checkBtn = document.querySelector('#passage-tab-content [data-ji-action="check"]');
+        if (!checkBtn) return { ok: false, summary: 'Bài này không có bộ câu hỏi trắc nghiệm tương tác.' };
+        checkBtn.click();
+        const p = state.passagesById.get(state.selectedPassageId);
+        const qState = getQuizState(state.selectedPassageId);
+        const wrongNums = [];
+        let totalQ = 0;
+        let correctQ = 0;
+        for (const grp of p?.questions || []) {
+          for (const it of grp.items || []) {
+            totalQ++;
+            const num = String(it.num || '').trim();
+            const uVal = String(qState?.answers?.[num] || '').trim();
+            if (uVal && checkSingleAnswer(uVal, String(it.answer || ''))) correctQ++;
+            else wrongNums.push({ num, user: uVal || '(bỏ trống)', answer: String(it.answer || '') });
+          }
+        }
+        return {
+          ok: true,
+          needsFollowUp: true,
+          summary: `Đã chấm điểm bài làm: ${correctQ}/${totalQ} câu đúng.`,
+          data: { correct: correctQ, total: totalQ, wrong: wrongNums.slice(0, 15) },
+        };
+      }
+      if (action === 'show_explanations') {
+        if (!state.selectedPassageId) return { ok: false, summary: 'Chưa mở bài Reading/Listening nào.' };
+        if (state.passageSubTab !== 'questions') {
+          state.passageSubTab = 'questions';
+          renderPassageDetail();
+        }
+        const qState = getQuizState(state.selectedPassageId);
+        if (!qState.showExplanations) {
+          document.querySelector('#passage-tab-content [data-ji-action="toggle-exp"]')?.click();
+        }
+        return { ok: true, summary: 'Đã mở toàn bộ giải thích chi tiết cho các câu hỏi.' };
+      }
+      if (action === 'locate_evidence') {
+        const q = String(args.query || '').trim();
+        if (!q || !state.selectedPassageId) {
+          return { ok: false, summary: 'Cần mở bài Reading/Listening và cung cấp từ khóa hoặc số câu cần dóng.' };
+        }
+        const qNumMatch = q.match(/^q?\s*(\d+)$/i);
+        if (qNumMatch) {
+          jumpToGuidedEvidence(qNumMatch[1], '');
+          return { ok: true, summary: `Đã cuộn & tô sáng dẫn chứng câu ${qNumMatch[1]} trong bài đọc.` };
+        }
+        locateInPassage(q);
+        return { ok: true, summary: `Đã tìm và tô sáng "${q}" trong bài đọc.` };
+      }
+      if (action === 'mark_passage_done') {
+        const p = state.selectedPassageId ? state.passagesById.get(state.selectedPassageId) : null;
+        if (!p) return { ok: false, summary: 'Chưa mở bài học nào.' };
+        const want = args.enabled !== undefined ? Boolean(args.enabled) : true;
+        if (want) state.progress.completedPassages.add(p.id);
+        else state.progress.completedPassages.delete(p.id);
+        saveProgress();
+        updateHeaderStats();
+        renderPassageDetail();
+        const msg = want ? `Đã đánh dấu hoàn thành Cam ${p.book} T${p.test} ${p.part}.` : `Đã bỏ đánh dấu hoàn thành.`;
+        showToast(msg);
+        return { ok: true, summary: msg };
+      }
+      return { ok: false, summary: `Không nhận diện được thao tác "${action}".` };
+    }
+
+    // #5: Real Study Progress & Weakness Analytics
+    if (name === 'get_study_progress') {
+      const dueList = getDueSrsEntries('due', false);
+      const allFlaggedSrs = state.progress.flaggedVocab.size + state.progress.flaggedPhrasalVerbs.size;
+      const totalMastered = state.progress.masteredVocab.size + state.progress.masteredPhrasalVerbs.size;
+      const allBm = Array.from(state.progress.savedSentences.values());
+      const unresolvedBm = allBm.filter((b) => !b.resolved);
+      const unresolvedL = unresolvedBm.filter((b) => b.skill === 'listening');
+      const unresolvedR = unresolvedBm.filter((b) => b.skill !== 'listening');
+      const scoresObj = loadAllQuizScores();
+      const scoreEntries = Object.entries(scoresObj)
+        .map(([pid, s]) => {
+          const p = state.passagesById.get(pid);
+          return {
+            passage: p ? `Cam ${p.book} T${p.test} ${p.skill} ${p.part}` : pid,
+            correct: s.correct,
+            total: s.total,
+            pct: s.total ? Math.round((s.correct / s.total) * 100) : 0,
+            updatedAt: s.updatedAt || '',
+          };
+        })
+        .sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt)));
+
+      const writingDraftCount = Object.keys(loadJsonStorageObj('ielts_kb_writing_drafts_v1')).length;
+      const speakingNoteCount = Object.keys(loadJsonStorageObj('ielts_kb_speaking_notes_v1')).length;
+
+      const analytics = {
+        completed_passages: state.progress.completedPassages.size,
+        total_passages: state.db?.passages?.length || 588,
+        mastered_vocab: totalMastered,
+        total_vocab: state.allEntries.length,
+        flagged_srs_total: allFlaggedSrs,
+        due_srs_today: dueList.length,
+        sample_due_words: dueList.slice(0, 10).map((d) => `${d.entry.word || d.entry.phrase} (${d.entry.cefr}: ${d.entry.meaning_vi})`),
+        unresolved_saved_sentences: {
+          total: unresolvedBm.length,
+          listening: unresolvedL.length,
+          reading: unresolvedR.length,
+          recent_samples: unresolvedBm.slice(0, 6).map((b) => `[${b.skill}] Cam ${b.book} T${b.test}: "${String(b.text || '').slice(0, 90)}"`),
+        },
+        recent_quiz_scores: scoreEntries.slice(0, 8),
+        writing_drafts_count: writingDraftCount,
+        speaking_notes_count: speakingNoteCount,
+      };
+      return {
+        ok: true,
+        needsFollowUp: true,
+        summary: `Đã đọc thống kê thật: ${analytics.completed_passages}/${analytics.total_passages} bài • ${analytics.due_srs_today} từ SRS đến hạn • ${unresolvedBm.length} câu cần ôn.`,
+        data: analytics,
+      };
+    }
+
+    // #8: Cross-Cambridge Knowledge Base Search (Local RAG across 21 Books)
+    if (name === 'search_cambridge_kb') {
+      const qRaw = String(args.query || '').trim();
+      const q = normalizeText(qRaw);
+      if (!q) return { ok: false, summary: 'Chưa có từ khóa tra cứu.' };
+      const scope = String(args.scope || 'all');
+      const cefrF = String(args.cefr || 'all').toUpperCase();
+      const lim = Math.min(15, Math.max(1, Number(args.limit) || 8));
+
+      const resultData = { query: qRaw };
+      let totalHits = 0;
+
+      if (scope === 'all' || scope === 'vocab') {
+        const vHits = [];
+        for (let i = 0; i < state.allEntries.length; i++) {
+          const e = state.allEntries[i];
+          if (cefrF !== 'ALL' && String(e.cefr || '').toUpperCase() !== cefrF) continue;
+          const term = normalizeText(e.word || e.phrase || '');
+          const mean = normalizeText(e.meaning_vi || '');
+          const topicsStr = normalizeText((e.topics || []).join(' '));
+          if (term.includes(q) || mean.includes(q) || topicsStr.includes(q)) {
+            const extra = e.type === 'vocab' ? getVocabExtra(e.key) : null;
+            vHits.push({
+              word: e.word || e.phrase,
+              cefr: e.cefr,
+              pos: e.pos || '',
+              meaning_vi: e.meaning_vi || '',
+              collocations: extra?.collocations?.slice(0, 3) || [],
+              occurrences: (e.occurrences || []).slice(0, 4).map((o) => `Cam ${o.book} T${o.test} ${o.part}`),
+              total_passages: e.occurrences?.length || 0,
+            });
+            if (vHits.length >= lim) break;
+          }
+        }
+        resultData.vocab = vHits;
+        totalHits += vHits.length;
+      }
+
+      if (scope === 'all' || scope === 'passages') {
+        const pHits = (state.db?.passages || [])
+          .filter((p) => normalizeText(`${p.title} ${(p.topics || []).join(' ')} cam ${p.book}`).includes(q))
+          .slice(0, lim)
+          .map((p) => ({
+            id: p.id,
+            label: `Cam ${p.book} Test ${p.test} ${p.skill} ${p.part}`,
+            title: p.title,
+            topics: p.topics || [],
+            completed: state.progress.completedPassages.has(p.id),
+          }));
+        resultData.passages = pHits;
+        totalHits += pHits.length;
+      }
+
+      if (scope === 'all' || scope === 'paraphrases') {
+        if (!state.paraphrasesLoaded) await ensureParaphrasesLoaded();
+        const prHits = (state.db?.paraphrases || [])
+          .filter((pr) => normalizeText(`${pr.in_question} ${pr.in_passage} ${pr.title || ''} ${(pr.topics || []).join(' ')}`).includes(q))
+          .slice(0, lim)
+          .map((pr) => ({
+            cam: `Cam ${pr.book} T${pr.test} ${pr.question_num || ''}`.trim(),
+            in_question: pr.in_question,
+            in_passage: pr.in_passage,
+          }));
+        resultData.paraphrases = prHits;
+        totalHits += prHits.length;
+      }
+
+      return {
+        ok: true,
+        needsFollowUp: true,
+        summary: `Đã tra cứu kho 21 cuốn Cam cho "${qRaw}": tìm thấy ${totalHits} kết quả.`,
+        data: resultData,
+      };
+    }
+
+    // #9: Co-Writer directly inside Writing Practice or Speaking Notes (with 1-click Undo!)
+    if (name === 'edit_user_draft') {
+      const target = String(args.target || '');
+      const mode = String(args.mode || 'append');
+      const content = String(args.content || '').trim();
+      if (!content) return { ok: false, summary: 'Nội dung cần ghi đang trống.' };
+
+      if (target === 'writing_draft') {
+        if (state.activeScreen !== 'writing' || !state.selectedWritingId) {
+          return { ok: false, summary: 'Hãy mở một đề Writing trước khi chèn vào ô Tự viết.' };
+        }
+        const wid = state.selectedWritingId;
+        const prevText = loadWritingDraft(wid);
+        const nextText =
+          mode === 'replace'
+            ? content
+            : mode === 'prepend'
+              ? (prevText.trim() ? `${content}\n\n${prevText}` : content)
+              : (prevText.trim() ? `${prevText}\n\n${content}` : content);
+
+        saveWritingDraft(wid, nextText);
+        state.writingSubTab = 'practice';
+        const w = state.writingById.get(wid);
+        if (w) renderWritingDetail(w);
+
+        const undoId = registerAiUndo(() => {
+          saveWritingDraft(wid, prevText);
+          const wCur = state.writingById.get(wid);
+          if (wCur && state.activeScreen === 'writing' && state.selectedWritingId === wid) {
+            renderWritingDetail(wCur);
+          }
+          showToast('↩ Đã khôi phục bản nháp Writing trước đó.');
+        });
+        const msg = `Đã ${mode === 'replace' ? 'cập nhật' : mode === 'prepend' ? 'chèn lên đầu' : 'thêm vào'} ô Tự viết Writing (${countWords(nextText)} từ).`;
+        showToast(`✓ ${msg}`);
+        return { ok: true, summary: msg, undoId };
+      }
+
+      if (target === 'speaking_note') {
+        if (state.activeScreen !== 'speaking' || !state.selectedSpeakingId) {
+          return { ok: false, summary: 'Hãy mở một phần Speaking trước khi ghi vào Ghi chú luyện nói.' };
+        }
+        const sid = state.selectedSpeakingId;
+        const prevNote = loadSpeakingNote(sid);
+        const nextNote =
+          mode === 'replace'
+            ? content
+            : mode === 'prepend'
+              ? (prevNote.trim() ? `${content}\n\n${prevNote}` : content)
+              : (prevNote.trim() ? `${prevNote}\n\n${content}` : content);
+
+        saveSpeakingNote(sid, nextNote);
+        const s = state.speakingById.get(sid);
+        if (s) renderSpeakingDetail(s);
+
+        const undoId = registerAiUndo(() => {
+          saveSpeakingNote(sid, prevNote);
+          const sCur = state.speakingById.get(sid);
+          if (sCur && state.activeScreen === 'speaking' && state.selectedSpeakingId === sid) {
+            renderSpeakingDetail(sCur);
+          }
+          showToast('↩ Đã khôi phục ghi chú Speaking trước đó.');
+        });
+        const msg = `Đã ${mode === 'replace' ? 'cập nhật' : 'thêm vào'} Ghi chú luyện nói Speaking.`;
+        showToast(`✓ ${msg}`);
+        return { ok: true, summary: msg, undoId };
+      }
+
+      return { ok: false, summary: `Không hỗ trợ target "${target}".` };
+    }
+
+    return { ok: false, summary: `Công cụ "${name}" chưa được hỗ trợ.` };
+  }
+
   function collectActiveAiContext() {
     const learnerProfile = getSavedAiProfile();
     const baseRole =
-      'Bạn là gia sư IELTS 8.5+ tiếng Việt ngắn gọn, rõ ràng, sát thực tế phòng thi Cambridge. ' +
+      'Bạn là gia sư AI Agent IELTS 8.5+ tiếng Việt ngắn gọn, rõ ràng, sát thực tế phòng thi Cambridge. ' +
       'Trả lời mặc định bằng tiếng Việt (giữ thuật ngữ, trích dẫn, ví dụ tiếng Anh chính xác). ' +
-      'Trình bày gọn bằng gạch đầu dòng, in đậm ý cốt lõi. Dùng mũi tên Unicode (→) thay cho ký hiệu LaTeX ($\\rightarrow$).' +
+      'Trình bày gọn bằng gạch đầu dòng, in đậm ý cốt lõi. Dùng mũi tên Unicode (→) thay cho ký hiệu LaTeX ($\\rightarrow$). ' +
+      'Bạn có toàn quyền điều khiển website 10.Ielts bằng bộ tools: mở bài học (open_lesson), chuyển màn hình (open_screen), điều khiển audio Listening (control_audio), lưu/quản lý từ vựng SRS & mẹo nhớ hàng loạt (manage_vocab), điều khiển phòng thi/đồng hồ/chấm điểm/dóng dẫn chứng/chế độ sáng tối (control_workspace), đọc tiến độ học thật (get_study_progress), tra cứu chéo 21 cuốn Cambridge & Paraphrase (search_cambridge_kb), và viết/sửa trực tiếp vào ô Tự viết Writing hoặc Ghi chú Speaking (edit_user_draft). ' +
+      'Bạn CÓ THỂ gọi nhiều tool nối tiếp nhau để hoàn thành yêu cầu phức tạp (vd: đọc tiến độ → mở bài chưa làm → đọc từ C1 của bài → lưu vào SRS). Khi người dùng ra lệnh hành động, HÃY GỌI TOOL NGAY thay vì chỉ hướng dẫn họ tự bấm.' +
       (learnerProfile ? `\nHỒ SƠ MỤC TIÊU CỦA HỌC VIÊN: ${learnerProfile}` : '');
 
     const selNote = aiState.selectedText
@@ -12260,6 +13851,135 @@
     }
   }
 
+  // Shared lightweight streaming Gemini helper for Inline AI features (selection breakdown, Listening phonetics, SRS stories)
+  async function callGeminiQuickText(systemPrompt, userPrompt, opts = {}) {
+    let localKey = getSavedGeminiKey();
+    if (!localKey && !aiState.serverConfigured) {
+      try {
+        const stRes = await fetch('./api/gemini/status');
+        if (stRes.ok) {
+          const stData = await stRes.json();
+          if (stData && stData.serverConfigured) aiState.serverConfigured = true;
+        }
+      } catch (_) {}
+    }
+    localKey = getSavedGeminiKey();
+    if (!localKey && !aiState.serverConfigured) {
+      throw new Error('Chưa có Gemini API Key. Bấm nút ✨ ở góc trên bên phải để dán API Key miễn phí.');
+    }
+
+    const preferFast = opts.preferFast !== false;
+    const rawOrder = preferFast
+      ? [AI_DEFAULT_MODEL, 'gemini-3.1-flash-lite', aiState.model, 'gemini-3.8-flash']
+      : [aiState.model || AI_DEFAULT_MODEL, AI_DEFAULT_MODEL, 'gemini-3.8-flash', 'gemini-3.1-flash-lite'];
+    const fallbackOrder = rawOrder.filter((v, i, arr) => v && arr.indexOf(v) === i);
+
+    const temperature = typeof opts.temperature === 'number' ? opts.temperature : 0.3;
+    const maxOutputTokens = typeof opts.maxOutputTokens === 'number' ? opts.maxOutputTokens : 900;
+    const signal = opts.signal;
+    const onChunk = typeof opts.onChunk === 'function' ? opts.onChunk : null;
+
+    let lastErr = null;
+    for (let i = 0; i < fallbackOrder.length; i++) {
+      const modelId = fallbackOrder[i];
+      const sysObj = { parts: [{ text: String(systemPrompt || '') }] };
+      const contents = [{ role: 'user', parts: [{ text: String(userPrompt || '') }] }];
+      const genCfg = { temperature, maxOutputTokens };
+
+      try {
+        let res;
+        if (localKey) {
+          const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelId)}:streamGenerateContent?alt=sse`;
+          res = await fetch(url, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'x-goog-api-key': localKey,
+            },
+            body: JSON.stringify({
+              systemInstruction: sysObj,
+              contents,
+              generationConfig: genCfg,
+            }),
+            signal,
+          });
+        } else {
+          res = await fetch('./api/gemini', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              model: modelId,
+              systemInstruction: sysObj,
+              contents,
+              generationConfig: genCfg,
+            }),
+            signal,
+          });
+        }
+
+        if (!res.ok) {
+          let errMsg = `Lỗi HTTP ${res.status}`;
+          try {
+            const ej = await res.json();
+            errMsg = ej?.error?.message || ej?.message || errMsg;
+          } catch (_) {}
+          const isUnusable = /limit:\s*0|no longer available|not found|not supported/i.test(errMsg);
+          if (isUnusable && i < fallbackOrder.length - 1) {
+            lastErr = new Error(errMsg);
+            continue;
+          }
+          throw new Error(errMsg);
+        }
+
+        const reader = res.body.getReader();
+        const decoder = new TextDecoder('utf-8');
+        let buf = '';
+        let out = '';
+        let lastEmitTs = 0;
+
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buf += decoder.decode(value, { stream: true });
+          const lines = buf.split('\n');
+          buf = lines.pop() || '';
+          let gotText = false;
+          for (const rawLine of lines) {
+            const line = rawLine.trim();
+            if (!line.startsWith('data:')) continue;
+            const jsonStr = line.slice(5).trim();
+            if (!jsonStr || jsonStr === '[DONE]') continue;
+            try {
+              const parsed = JSON.parse(jsonStr);
+              const parts = parsed?.candidates?.[0]?.content?.parts || [];
+              for (const part of parts) {
+                if (typeof part.text === 'string') {
+                  out += part.text;
+                  gotText = true;
+                }
+              }
+            } catch (_) {}
+          }
+          if (gotText && onChunk) {
+            const now = performance.now();
+            if (now - lastEmitTs >= 45) {
+              lastEmitTs = now;
+              onChunk(out);
+            }
+          }
+        }
+        if (!out.trim()) throw new Error('Gemini không trả về nội dung.');
+        if (onChunk) onChunk(out.trim());
+        return out.trim();
+      } catch (err) {
+        if (err && err.name === 'AbortError') throw err;
+        lastErr = err;
+        if (i === fallbackOrder.length - 1) throw err;
+      }
+    }
+    throw lastErr || new Error('Không thể kết nối Gemini.');
+  }
+
   function initGeminiAiTutor() {
     const drawer = document.getElementById('ai-tutor-drawer');
     const backdrop = document.getElementById('ai-tutor-backdrop');
@@ -12469,6 +14189,19 @@
         return;
       }
 
+      const renderStepsHtml = (steps) => {
+        if (!Array.isArray(steps) || steps.length === 0) return '';
+        return `<div class="ai-steps-list">${steps
+          .map((st) => {
+            const hasUndo = st.undoId && aiUndoRegistry.has(st.undoId);
+            const undoBtn = hasUndo
+              ? `<button type="button" class="ai-undo-btn" data-ai-undo="${escapeHtml(st.undoId)}" ${st.undone ? 'disabled' : ''}>${st.undone ? 'Đã hoàn tác' : 'Hoàn tác'}</button>`
+              : '';
+            return `<div class="ai-step-pill ${st.ok ? '' : 'is-fail'}"><span class="ai-step-text"><span class="ai-step-icon">${st.ok ? '✓' : '⚠'}</span><span>${escapeHtml(st.summary || '')}</span></span>${undoBtn}</div>`;
+          })
+          .join('')}</div>`;
+      };
+
       messagesEl.innerHTML = history
         .map(
           (m, idx) => `
@@ -12476,9 +14209,13 @@
             <div class="ai-msg-bubble">${
               m.role === 'user'
                 ? escapeHtml(m.text)
-                : m.streaming && !m.text
-                  ? '<span class="ai-typing-dots"><span></span><span></span><span></span></span>'
-                  : renderAiMarkdown(m.text)
+                : `${renderStepsHtml(m.steps)}${
+                    m.streaming && !m.text
+                      ? '<span class="ai-typing-dots"><span></span><span></span><span></span></span>'
+                      : m.text
+                        ? renderAiMarkdown(m.text)
+                        : ''
+                  }`
             }</div>
             ${
               m.role === 'model' && !m.streaming && m.text
@@ -12585,7 +14322,7 @@
       }
 
       history.push({ role: 'user', text: String(opts.displayText || text) });
-      const assistantMsg = { role: 'model', text: '', streaming: true, isError: false };
+      const assistantMsg = { role: 'model', text: '', steps: [], streaming: true, isError: false };
       history.push(assistantMsg);
       inputEl.value = '';
       inputEl.style.height = 'auto';
@@ -12595,11 +14332,14 @@
       aiState.abortCtrl = ctrl;
       setStreamingUI(true);
 
-      const callGeminiModel = async (modelId) => {
+      const conversationContents = [...priorTurns, { role: 'user', parts: userParts }];
+
+      const callGeminiModel = async (modelId, activeSysPrompt, activeContents) => {
         const reqBody = {
           model: modelId,
-          systemInstruction: { parts: [{ text: ctx.systemPrompt }] },
-          contents: [...priorTurns, { role: 'user', parts: userParts }],
+          systemInstruction: { parts: [{ text: activeSysPrompt }] },
+          contents: activeContents,
+          tools: AI_AGENT_TOOLS,
           generationConfig: { temperature: 0.4 },
         };
         if (localKey) {
@@ -12613,6 +14353,7 @@
             body: JSON.stringify({
               systemInstruction: reqBody.systemInstruction,
               contents: reqBody.contents,
+              tools: reqBody.tools,
               generationConfig: reqBody.generationConfig,
             }),
             signal: ctrl.signal,
@@ -12626,8 +14367,8 @@
         });
       };
 
-      try {
-        let res = await callGeminiModel(aiState.model);
+      const fetchWithModelFallback = async (activeSysPrompt, activeContents) => {
+        let res = await callGeminiModel(aiState.model, activeSysPrompt, activeContents);
         let retryCount = 0;
 
         while (!res.ok && retryCount < 3) {
@@ -12646,14 +14387,13 @@
           if (isUnusableModel) {
             const failedModel = aiState.model;
             markModelBad(failedModel);
-            // If current model didn't change, force fallback to gemini-3.5-flash-lite
             if (aiState.model === failedModel && failedModel !== AI_DEFAULT_MODEL) {
               aiState.model = AI_DEFAULT_MODEL;
               if (modelSel) modelSel.value = AI_DEFAULT_MODEL;
             }
             if (aiState.model !== failedModel) {
               retryCount++;
-              res = await callGeminiModel(aiState.model);
+              res = await callGeminiModel(aiState.model, activeSysPrompt, activeContents);
               continue;
             }
           }
@@ -12668,42 +14408,121 @@
           } catch (_) {}
           throw new Error(errMsg);
         }
+        return res;
+      };
 
-        const reader = res.body && res.body.getReader ? res.body.getReader() : null;
-        if (!reader) throw new Error('Trình duyệt không hỗ trợ streaming response.');
+      const renderLiveAssistantBubble = () => {
+        const lastBubble = messagesEl.querySelector('.ai-msg:last-child .ai-msg-bubble');
+        if (!lastBubble) return;
+        const stepsHtml =
+          assistantMsg.steps.length > 0
+            ? `<div class="ai-steps-list">${assistantMsg.steps
+                .map(
+                  (st) =>
+                    `<div class="ai-step-pill ${st.ok ? '' : 'is-fail'}"><span class="ai-step-text"><span class="ai-step-icon">${st.ok ? '✓' : '⚠'}</span><span>${escapeHtml(st.summary || '')}</span></span></div>`
+                )
+                .join('')}</div>`
+            : '';
+        const bodyHtml = assistantMsg.text
+          ? renderAiMarkdown(assistantMsg.text)
+          : '<span class="ai-typing-dots"><span></span><span></span><span></span></span>';
+        lastBubble.innerHTML = `${stepsHtml}${bodyHtml}`;
+        messagesEl.scrollTop = messagesEl.scrollHeight;
+      };
 
-        const decoder = new TextDecoder('utf-8');
-        let buf = '';
-        while (true) {
-          const { done, value } = await reader.read();
-          if (done) break;
-          buf += decoder.decode(value, { stream: true });
-          const lines = buf.split(/\r?\n/);
-          buf = lines.pop() || '';
-          for (const line of lines) {
-            const trimmed = line.trim();
-            if (!trimmed.startsWith('data:')) continue;
-            const jsonStr = trimmed.slice(5).trim();
-            if (!jsonStr || jsonStr === '[DONE]') continue;
-            try {
-              const chunk = JSON.parse(jsonStr);
-              const parts = chunk?.candidates?.[0]?.content?.parts || [];
-              let delta = '';
-              for (const pt of parts) {
-                if (typeof pt.text === 'string') delta += pt.text;
-              }
-              if (delta) {
-                assistantMsg.text += delta;
-                const lastBubble = messagesEl.querySelector('.ai-msg:last-child .ai-msg-bubble');
-                if (lastBubble) {
-                  lastBubble.innerHTML = renderAiMarkdown(assistantMsg.text);
-                  messagesEl.scrollTop = messagesEl.scrollHeight;
+      try {
+        const MAX_REACT_ROUNDS = 4;
+        for (let round = 0; round < MAX_REACT_ROUNDS; round++) {
+          const liveCtx = round === 0 ? ctx : collectActiveAiContext();
+          const res = await fetchWithModelFallback(liveCtx.systemPrompt, conversationContents);
+          const reader = res.body && res.body.getReader ? res.body.getReader() : null;
+          if (!reader) throw new Error('Trình duyệt không hỗ trợ streaming response.');
+
+          const decoder = new TextDecoder('utf-8');
+          let buf = '';
+          const roundToolCalls = [];
+          const roundModelParts = [];
+          let roundText = '';
+
+          while (true) {
+            const { done, value } = await reader.read();
+            if (done) break;
+            buf += decoder.decode(value, { stream: true });
+            const lines = buf.split(/\r?\n/);
+            buf = lines.pop() || '';
+            for (const line of lines) {
+              const trimmed = line.trim();
+              if (!trimmed.startsWith('data:')) continue;
+              const jsonStr = trimmed.slice(5).trim();
+              if (!jsonStr || jsonStr === '[DONE]') continue;
+              try {
+                const chunk = JSON.parse(jsonStr);
+                const parts = chunk?.candidates?.[0]?.content?.parts || [];
+                let delta = '';
+                for (const pt of parts) {
+                  if (typeof pt.text === 'string') {
+                    delta += pt.text;
+                    roundText += pt.text;
+                  }
+                  if (pt.functionCall && pt.functionCall.name) {
+                    roundToolCalls.push(pt.functionCall);
+                    roundModelParts.push(pt);
+                  }
                 }
-              }
-            } catch (_) {}
+                if (delta) {
+                  assistantMsg.text += delta;
+                  renderLiveAssistantBubble();
+                }
+              } catch (_) {}
+            }
           }
+
+          if (roundToolCalls.length === 0) break;
+
+          const fnResponseParts = [];
+          let wantsFollowUp = false;
+
+          for (const fc of roundToolCalls) {
+            let result;
+            try {
+              result = await executeAiAgentTool(fc.name, fc.args);
+            } catch (toolErr) {
+              result = { ok: false, summary: `Không thể thực hiện lệnh ${fc.name}.` };
+            }
+            assistantMsg.steps.push({
+              ok: Boolean(result?.ok),
+              summary: result?.summary || `Đã gọi ${fc.name}`,
+              undoId: result?.undoId || '',
+              undone: false,
+            });
+            if (result?.needsFollowUp) wantsFollowUp = true;
+            fnResponseParts.push({
+              functionResponse: {
+                name: fc.name,
+                response: {
+                  ok: Boolean(result?.ok),
+                  summary: result?.summary || '',
+                  data: result?.data || null,
+                },
+              },
+            });
+          }
+
+          renderLiveAssistantBubble();
+
+          // Multi-step ReAct follow-up if tool returned data for Gemini to inspect/chain
+          if (wantsFollowUp && round < MAX_REACT_ROUNDS - 1) {
+            const modelParts = [];
+            if (roundText.trim()) modelParts.push({ text: roundText });
+            modelParts.push(...roundModelParts);
+            conversationContents.push({ role: 'model', parts: modelParts });
+            conversationContents.push({ role: 'user', parts: fnResponseParts });
+            continue;
+          }
+          break;
         }
-        if (!assistantMsg.text.trim()) {
+
+        if (!assistantMsg.text.trim() && assistantMsg.steps.length === 0) {
           assistantMsg.text = 'Không nhận được nội dung phản hồi từ Gemini. Hãy thử gửi lại.';
           assistantMsg.isError = true;
         }
@@ -12837,6 +14656,27 @@
     });
 
     messagesEl.addEventListener('click', (e) => {
+      const undoBtn = e.target.closest('[data-ai-undo]');
+      if (undoBtn) {
+        const uid = undoBtn.dataset.aiUndo;
+        const fn = uid ? aiUndoRegistry.get(uid) : null;
+        if (fn) {
+          fn();
+          aiUndoRegistry.delete(uid);
+          const ctx = collectActiveAiContext();
+          const history = aiState.historyByCtx.get(ctx.contextId) || [];
+          for (const m of history) {
+            if (Array.isArray(m.steps)) {
+              for (const st of m.steps) {
+                if (st.undoId === uid) st.undone = true;
+              }
+            }
+          }
+          undoBtn.disabled = true;
+          undoBtn.textContent = 'Đã hoàn tác';
+        }
+        return;
+      }
       const cpBtn = e.target.closest('[data-ai-copy-msg]');
       if (!cpBtn) return;
       const ctx = collectActiveAiContext();
@@ -12867,6 +14707,181 @@
         if (!aiState.streaming) sendPrompt(inputEl.value);
       }
     });
+
+    // Part 7: Hands-Free Voice Command Mic (Header Quick Button + AI Composer Mic + Auto-Start + Alt+V)
+    const AUTO_VOICE_KEY = 'ielts_kb_auto_voice_v1';
+    const isAutoVoiceEnabled = () => {
+      try {
+        const v = localStorage.getItem(AUTO_VOICE_KEY);
+        return v === null ? true : v === '1';
+      } catch (_) {
+        return true;
+      }
+    };
+    const autoVoiceToggleEl = document.getElementById('auto-voice-toggle');
+    const syncAutoVoiceUI = () => {
+      if (!autoVoiceToggleEl) return;
+      const on = isAutoVoiceEnabled();
+      autoVoiceToggleEl.querySelectorAll('[data-auto-voice]').forEach((b) => {
+        b.classList.toggle('active', (b.dataset.autoVoice === '1') === on);
+      });
+    };
+    syncAutoVoiceUI();
+    autoVoiceToggleEl?.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-auto-voice]');
+      if (!btn) return;
+      const on = btn.dataset.autoVoice === '1';
+      try { localStorage.setItem(AUTO_VOICE_KEY, on ? '1' : '0'); } catch (_) {}
+      syncAutoVoiceUI();
+      showToast(on ? '🎙️ Đã bật tự động mở Mic chờ lệnh khi mở web.' : 'Đã tắt tự động mở Mic khi mở web.');
+    });
+
+    const voiceBtn = document.getElementById('btn-ai-voice');
+    const quickVoiceBtn = document.getElementById('btn-ai-voice-quick');
+    const voiceLivePill = document.getElementById('ai-voice-live-pill');
+    const voiceLiveText = document.getElementById('ai-voice-live-text');
+    const voiceDoneBtn = document.getElementById('btn-ai-voice-done');
+    const voiceCancelBtn = document.getElementById('btn-ai-voice-cancel');
+    let toggleVoiceCommand = null;
+
+    if (voiceBtn || quickVoiceBtn) {
+      const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      let rec = null;
+      let listening = false;
+      let latestTranscript = '';
+      let voiceCancelled = false;
+      let gestureArmed = false;
+
+      const setListeningUI = (on) => {
+        listening = on;
+        [voiceBtn, quickVoiceBtn].forEach((b) => {
+          if (!b) return;
+          b.classList.toggle('is-listening', on);
+          b.title = on ? 'Đang nghe... (bấm để gửi ngay)' : (b === quickVoiceBtn ? 'Nói ra lệnh nhanh cho AI (Alt + V)' : 'Ra lệnh / hỏi bằng giọng nói (Mic)');
+        });
+        if (voiceLivePill) {
+          voiceLivePill.classList.toggle('hidden', !on);
+        }
+        if (!on && voiceLiveText) {
+          voiceLiveText.textContent = 'Đang nghe lệnh...';
+        }
+      };
+
+      const stopVoice = (cancel = false) => {
+        voiceCancelled = cancel;
+        if (rec) {
+          try { rec.stop(); } catch (_) {}
+        }
+        if (cancel) setListeningUI(false);
+      };
+
+      const armFirstGestureAutoMic = () => {
+        if (gestureArmed || !isAutoVoiceEnabled()) return;
+        gestureArmed = true;
+        const onFirstGesture = (ev) => {
+          document.removeEventListener('pointerdown', onFirstGesture, true);
+          document.removeEventListener('keydown', onFirstGesture, true);
+          gestureArmed = false;
+          if (!isAutoVoiceEnabled() || listening) return;
+          // If user clicked directly on mic button, let its own click handler run
+          if (ev.target && (ev.target.closest?.('#btn-ai-voice-quick') || ev.target.closest?.('#btn-ai-voice'))) return;
+          startVoiceSession({ autoTriggered: true });
+        };
+        document.addEventListener('pointerdown', onFirstGesture, true);
+        document.addEventListener('keydown', onFirstGesture, true);
+      };
+
+      const startVoiceSession = (opts = {}) => {
+        const autoTriggered = Boolean(opts.autoTriggered);
+        if (!SpeechRec) {
+          if (!autoTriggered) showToast('Trình duyệt chưa hỗ trợ nhận diện giọng nói (hãy dùng Chrome hoặc Edge).');
+          return;
+        }
+        if (listening && rec) {
+          if (!autoTriggered) stopVoice(false);
+          return;
+        }
+        // Pause any playing Listening audio so mic hears user clearly
+        try {
+          const ap = document.getElementById('audio-player');
+          if (ap && !ap.paused) ap.pause();
+          const bcp = document.getElementById('bm-clip-audio');
+          if (bcp && !bcp.paused) bcp.pause();
+        } catch (_) {}
+
+        try {
+          rec = new SpeechRec();
+          rec.lang = 'vi-VN';
+          rec.interimResults = true;
+          rec.continuous = false;
+          latestTranscript = '';
+          voiceCancelled = false;
+
+          rec.onstart = () => {
+            setListeningUI(true);
+            if (voiceLiveText) voiceLiveText.textContent = 'Đang nghe... hãy nói lệnh (vd: "Mở Cam 1 List 1")';
+          };
+          rec.onresult = (ev) => {
+            let full = '';
+            for (let i = 0; i < ev.results.length; i++) {
+              full += ev.results[i][0]?.transcript || '';
+            }
+            latestTranscript = full.trim();
+            if (voiceLiveText && latestTranscript) {
+              voiceLiveText.textContent = `"${latestTranscript}"`;
+            }
+            inputEl.value = latestTranscript;
+            inputEl.style.height = 'auto';
+            inputEl.style.height = `${Math.min(120, inputEl.scrollHeight)}px`;
+          };
+          rec.onerror = (ev) => {
+            setListeningUI(false);
+            if (autoTriggered) {
+              // Browsers may block mic before first user gesture; arm on first click/key
+              if (ev.error === 'not-allowed' || ev.error === 'aborted') {
+                armFirstGestureAutoMic();
+              }
+              return;
+            }
+            if (ev.error === 'not-allowed') {
+              showToast('Hãy cho phép quyền Micro trên trình duyệt để ra lệnh bằng giọng nói.');
+            } else if (ev.error !== 'no-speech' && ev.error !== 'aborted') {
+              showToast(`Lỗi nhận diện giọng nói: ${ev.error}`);
+            }
+          };
+          rec.onend = () => {
+            const wasCancelled = voiceCancelled;
+            setListeningUI(false);
+            const spoken = latestTranscript.trim();
+            if (!wasCancelled && spoken && !aiState.streaming) {
+              if (!aiState.open) openDrawer(false);
+              sendPrompt(spoken);
+            }
+          };
+          rec.start();
+        } catch (_) {
+          setListeningUI(false);
+          if (autoTriggered) armFirstGestureAutoMic();
+          else showToast('Không thể khởi động Micro — hãy thử lại.');
+        }
+      };
+
+      toggleVoiceCommand = () => startVoiceSession({ autoTriggered: false });
+
+      voiceBtn?.addEventListener('click', toggleVoiceCommand);
+      quickVoiceBtn?.addEventListener('click', toggleVoiceCommand);
+      voiceDoneBtn?.addEventListener('click', () => stopVoice(false));
+      voiceCancelBtn?.addEventListener('click', () => stopVoice(true));
+
+      // Auto-open Mic on page load when enabled
+      if (isAutoVoiceEnabled() && SpeechRec) {
+        setTimeout(() => {
+          if (isAutoVoiceEnabled() && !listening) {
+            startVoiceSession({ autoTriggered: true });
+          }
+        }, 350);
+      }
+    }
 
     // Free drag-to-resize & Fullscreen toggle for AI Tutor Drawer (Desktop)
     const aiResizer = document.getElementById('ai-drawer-resizer');
@@ -12982,12 +14997,15 @@
       } catch (_) {}
     });
 
-    // Global Alt+A to toggle AI Tutor, Esc to close
+    // Global Alt+A to toggle AI Tutor, Alt+V to speak voice command, Esc to close
     document.addEventListener('keydown', (e) => {
       if (e.altKey && !e.ctrlKey && !e.metaKey && e.key.toLowerCase() === 'a') {
         e.preventDefault();
         if (aiState.open) closeDrawer();
         else openDrawer(false);
+      } else if (e.altKey && !e.ctrlKey && !e.metaKey && e.key.toLowerCase() === 'v') {
+        e.preventDefault();
+        if (typeof toggleVoiceCommand === 'function') toggleVoiceCommand();
       } else if (e.key === 'Escape' && aiState.open) {
         e.preventDefault();
         closeDrawer();
