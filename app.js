@@ -14708,8 +14708,79 @@
       }
     });
 
-    // Part 7: Hands-Free Voice Command Mic (Header Quick Button + AI Composer Mic + Auto-Start + Alt+V)
+    // Part 7: Always-On Hands-Free Voice Command Mic ("Hey AI ... Let go" + Header Quick Mic + Auto-Mute during Audio + Alt+V)
     const AUTO_VOICE_KEY = 'ielts_kb_auto_voice_v1';
+    const VOICE_LETGO_KEY = 'ielts_kb_voice_letgo_v1';
+
+    // Strip Vietnamese diacritics for resilient ASR matching (so "hây/hãy/hay", "lét gô/lết gô" all match reliably)
+    const stripDiacriticsForVoice = (str) =>
+      String(str || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/đ/gi, 'd');
+
+    // Matches: hey ai, hey a i, hey i, hay ai, he ai, ai oi, ok ai, hey gemini, gemini oi, tro ly oi
+    const WAKE_WORD_NORM_RE = /(?:^|[\s,.;:!?])((?:h[ae][iy]?|ok(?:ay)?|e)\s*(?:a\.?\s*[iy]\.?|i|gemini)|(?:a\.?\s*i\.?|gemini|tro\s*ly)\s*oi)(?=$|[\s,.;:!?])/gi;
+    // Matches: let go, let's go, lets go, letgo, less go, le go, lego, lat go, led go, net go, next go, let co, gui di
+    const LET_GO_NORM_RE = /(?:^|[\s,.;:!?])((?:l[ea](?:t['’]?s?|s+|[dt])?|n[e]x?t|d[e]t)\s*g[oau]+|letgo|lego|(?:l[ea]t|le)\s*co|gui\s*di)\s*[.!?,]*$/i;
+
+    const stripTrailingLetGo = (rawText) => {
+      const words = String(rawText || '').trim().split(/\s+/).filter(Boolean);
+      if (words.length === 0) return null;
+      const normWords = words.map((w) => stripDiacriticsForVoice(w).toLowerCase().replace(/[^a-z0-9]/g, ''));
+      const n = normWords.length;
+      const last1 = normWords[n - 1] || '';
+      const last2 = n >= 2 ? normWords[n - 2] : '';
+
+      // 1-word combined: "letgo", "lego", "letsgo"
+      if (last1 === 'letgo' || last1 === 'letsgo' || last1 === 'lego') {
+        return words.slice(0, n - 1).join(' ').replace(/[,.;:!?]+$/, '').trim();
+      }
+      // 2-word: ("let/lets/less/les/le/lat/led/net/next/det/lai" + "go/gau/co/g") or ("gui" + "di")
+      const isLetPart = /^(l[ea](t|ts|s+|d)?|n[ea]x?t|det|ret|lai)$/.test(last2);
+      const isGoPart = /^(g[oau]+|co|goi)$/.test(last1);
+      if (n >= 2 && ((isLetPart && isGoPart) || (last2 === 'gui' && last1 === 'di'))) {
+        return words.slice(0, n - 2).join(' ').replace(/[,.;:!?]+$/, '').trim();
+      }
+      // 3-word: "let s go"
+      const last3 = n >= 3 ? normWords[n - 3] : '';
+      if (n >= 3 && /^l[ea]t$/.test(last3) && last2 === 's' && isGoPart) {
+        return words.slice(0, n - 3).join(' ').replace(/[,.;:!?]+$/, '').trim();
+      }
+      return null;
+    };
+    const findAfterLastWakeWord = (rawText) => {
+      const words = String(rawText || '').trim().split(/\s+/).filter(Boolean);
+      if (words.length === 0) return null;
+      const normWords = words.map((w) => stripDiacriticsForVoice(w).toLowerCase().replace(/[^a-z0-9]/g, ''));
+      const isOne = (w) => w === '1' || w === 'mot';
+      const isTwo = (w) => w === '2' || w === 'hai';
+      const isThree = (w) => w === '3' || w === 'ba';
+      let lastEndIdx = -1;
+      for (let i = 0; i < normWords.length; i++) {
+        const w0 = normWords[i];
+        const w1 = normWords[i + 1] || '';
+        const w2 = normWords[i + 2] || '';
+        // 1-word: "123"
+        if (w0 === '123') {
+          lastEndIdx = i + 1;
+          continue;
+        }
+        // 2-word: "12 3", "1 23"
+        if ((w0 === '12' && isThree(w1)) || (isOne(w0) && w1 === '23')) {
+          lastEndIdx = i + 2;
+          continue;
+        }
+        // 3-word: "1 2 3", "một hai ba", or mixed ("1 hai 3", "một 2 3", ...)
+        if (isOne(w0) && isTwo(w1) && isThree(w2)) {
+          lastEndIdx = i + 3;
+          continue;
+        }
+      }
+      if (lastEndIdx < 0) return null;
+      return words.slice(lastEndIdx).join(' ').trim();
+    };
+
     const isAutoVoiceEnabled = () => {
       try {
         const v = localStorage.getItem(AUTO_VOICE_KEY);
@@ -14718,6 +14789,15 @@
         return true;
       }
     };
+    const isVoiceLetGoEnabled = () => {
+      try {
+        const v = localStorage.getItem(VOICE_LETGO_KEY);
+        return v === null ? true : v === '1';
+      } catch (_) {
+        return true;
+      }
+    };
+
     const autoVoiceToggleEl = document.getElementById('auto-voice-toggle');
     const syncAutoVoiceUI = () => {
       if (!autoVoiceToggleEl) return;
@@ -14727,14 +14807,16 @@
       });
     };
     syncAutoVoiceUI();
-    autoVoiceToggleEl?.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-auto-voice]');
-      if (!btn) return;
-      const on = btn.dataset.autoVoice === '1';
-      try { localStorage.setItem(AUTO_VOICE_KEY, on ? '1' : '0'); } catch (_) {}
-      syncAutoVoiceUI();
-      showToast(on ? '🎙️ Đã bật tự động mở Mic chờ lệnh khi mở web.' : 'Đã tắt tự động mở Mic khi mở web.');
-    });
+
+    const voiceLetGoToggleEl = document.getElementById('voice-letgo-toggle');
+    const syncVoiceLetGoUI = () => {
+      if (!voiceLetGoToggleEl) return;
+      const on = isVoiceLetGoEnabled();
+      voiceLetGoToggleEl.querySelectorAll('[data-voice-letgo]').forEach((b) => {
+        b.classList.toggle('active', (b.dataset.voiceLetgo === '1') === on);
+      });
+    };
+    syncVoiceLetGoUI();
 
     const voiceBtn = document.getElementById('btn-ai-voice');
     const quickVoiceBtn = document.getElementById('btn-ai-voice-quick');
@@ -14748,136 +14830,353 @@
       const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
       let rec = null;
       let listening = false;
+      let wakeArmed = false; // true = actively capturing command (either after "Hey AI" or manual click)
+      let standbyMode = false; // true = listening silently for "Hey AI"
       let latestTranscript = '';
       let voiceCancelled = false;
+      let voiceManualSend = false;
+      let voiceSentByLetGo = false;
       let gestureArmed = false;
+      let micBlockedNeedsGesture = false;
+      let restartTimer = null;
+      let consecutiveErrors = 0;
 
-      const setListeningUI = (on) => {
-        listening = on;
-        [voiceBtn, quickVoiceBtn].forEach((b) => {
-          if (!b) return;
-          b.classList.toggle('is-listening', on);
-          b.title = on ? 'Đang nghe... (bấm để gửi ngay)' : (b === quickVoiceBtn ? 'Nói ra lệnh nhanh cho AI (Alt + V)' : 'Ra lệnh / hỏi bằng giọng nói (Mic)');
-        });
-        if (voiceLivePill) {
-          voiceLivePill.classList.toggle('hidden', !on);
-        }
-        if (!on && voiceLiveText) {
-          voiceLiveText.textContent = 'Đang nghe lệnh...';
+      const isAnyLessonAudioPlaying = () => {
+        const ap = document.getElementById('audio-player');
+        if (ap && !ap.paused && !ap.ended) return true;
+        const bcp = document.getElementById('bm-clip-audio');
+        if (bcp && !bcp.paused && !bcp.ended) return true;
+        return false;
+      };
+
+      const clearRestartTimer = () => {
+        if (restartTimer) {
+          clearTimeout(restartTimer);
+          restartTimer = null;
         }
       };
 
-      const stopVoice = (cancel = false) => {
+      const syncVoiceVisualUI = () => {
+        const isActiveCapture = listening && wakeArmed;
+        const isStandby = listening && standbyMode && !wakeArmed;
+        [voiceBtn, quickVoiceBtn].forEach((b) => {
+          if (!b) return;
+          b.classList.toggle('is-listening', isActiveCapture);
+          b.classList.toggle('is-standby', isStandby);
+          if (isActiveCapture) {
+            b.title = 'Đang ghi lệnh... (nói "Let go" hoặc bấm để gửi ngay)';
+          } else if (isStandby) {
+            b.title = 'Đang trực chờ "1 2 3 ... Let go" (bấm để nói ngay)';
+          } else {
+            b.title = b === quickVoiceBtn ? 'Nói ra lệnh nhanh cho AI (Alt + V)' : 'Ra lệnh / hỏi bằng giọng nói (Mic)';
+          }
+        });
+        if (voiceLivePill) {
+          voiceLivePill.classList.toggle('hidden', !(isActiveCapture || isStandby));
+          voiceLivePill.classList.toggle('is-standby', isStandby);
+        }
+        if (voiceDoneBtn) {
+          voiceDoneBtn.classList.toggle('hidden', isStandby);
+        }
+        if (voiceLiveText) {
+          if (isStandby) {
+            voiceLiveText.textContent = 'Đang chờ: "1 2 3 ... Let go"';
+          } else if (!isActiveCapture) {
+            voiceLiveText.textContent = 'Đang nghe lệnh...';
+          }
+        }
+      };
+
+      const stopVoice = (cancel = false, manualSend = false) => {
+        clearRestartTimer();
         voiceCancelled = cancel;
+        voiceManualSend = manualSend;
         if (rec) {
           try { rec.stop(); } catch (_) {}
         }
-        if (cancel) setListeningUI(false);
+        if (cancel) {
+          listening = false;
+          wakeArmed = false;
+          standbyMode = false;
+          syncVoiceVisualUI();
+        }
+      };
+
+      const scheduleStandbyRestart = (delayMs = 500) => {
+        clearRestartTimer();
+        if (!isAutoVoiceEnabled() || !isVoiceLetGoEnabled() || !SpeechRec) return;
+        if (document.visibilityState === 'hidden' || isAnyLessonAudioPlaying()) return;
+        restartTimer = setTimeout(() => {
+          restartTimer = null;
+          if (!listening && isAutoVoiceEnabled() && isVoiceLetGoEnabled() && document.visibilityState !== 'hidden' && !isAnyLessonAudioPlaying()) {
+            startVoiceSession({ autoTriggered: true, standby: true });
+          }
+        }, delayMs);
       };
 
       const armFirstGestureAutoMic = () => {
         if (gestureArmed || !isAutoVoiceEnabled()) return;
         gestureArmed = true;
+        showToast('🎙️ Bấm bất kỳ đâu trên trang (hoặc nút Mic) 1 lần để bật chế độ "1 2 3 ... Let go".');
         const onFirstGesture = (ev) => {
           document.removeEventListener('pointerdown', onFirstGesture, true);
           document.removeEventListener('keydown', onFirstGesture, true);
           gestureArmed = false;
           if (!isAutoVoiceEnabled() || listening) return;
-          // If user clicked directly on mic button, let its own click handler run
           if (ev.target && (ev.target.closest?.('#btn-ai-voice-quick') || ev.target.closest?.('#btn-ai-voice'))) return;
-          startVoiceSession({ autoTriggered: true });
+          startVoiceSession({ autoTriggered: true, standby: isVoiceLetGoEnabled() });
         };
         document.addEventListener('pointerdown', onFirstGesture, true);
         document.addEventListener('keydown', onFirstGesture, true);
       };
 
+      const extractAfterLastWakeWord = (text) => findAfterLastWakeWord(text);
+
       const startVoiceSession = (opts = {}) => {
         const autoTriggered = Boolean(opts.autoTriggered);
+        const wantStandby = Boolean(opts.standby);
+        clearRestartTimer();
+
         if (!SpeechRec) {
           if (!autoTriggered) showToast('Trình duyệt chưa hỗ trợ nhận diện giọng nói (hãy dùng Chrome hoặc Edge).');
           return;
         }
+
+        // If already running in background standby and user clicks Mic manually -> switch straight to Armed capture!
         if (listening && rec) {
-          if (!autoTriggered) stopVoice(false);
+          if (standbyMode && !wakeArmed && !autoTriggered) {
+            standbyMode = false;
+            wakeArmed = true;
+            latestTranscript = '';
+            if (voiceLiveText) {
+              voiceLiveText.textContent = isVoiceLetGoEnabled()
+                ? 'Đang nghe... nói lệnh rồi nói "Let go" để gửi'
+                : 'Đang nghe... hãy nói lệnh (vd: "Mở Cam 1 List 1")';
+            }
+            syncVoiceVisualUI();
+            return;
+          }
+          if (!autoTriggered) stopVoice(false, true);
           return;
         }
-        // Pause any playing Listening audio so mic hears user clearly
-        try {
-          const ap = document.getElementById('audio-player');
-          if (ap && !ap.paused) ap.pause();
-          const bcp = document.getElementById('bm-clip-audio');
-          if (bcp && !bcp.paused) bcp.pause();
-        } catch (_) {}
+
+        if (!autoTriggered) {
+          // Manual click pauses any playing Listening audio so mic hears user clearly
+          try {
+            const ap = document.getElementById('audio-player');
+            if (ap && !ap.paused) ap.pause();
+            const bcp = document.getElementById('bm-clip-audio');
+            if (bcp && !bcp.paused) bcp.pause();
+          } catch (_) {}
+        } else if (isAnyLessonAudioPlaying()) {
+          return;
+        }
 
         try {
+          const letGoMode = isVoiceLetGoEnabled();
+          standbyMode = wantStandby && letGoMode;
+          wakeArmed = !standbyMode;
+          latestTranscript = '';
+          voiceCancelled = false;
+          voiceManualSend = false;
+          voiceSentByLetGo = false;
+
           rec = new SpeechRec();
           rec.lang = 'vi-VN';
           rec.interimResults = true;
-          rec.continuous = false;
-          latestTranscript = '';
-          voiceCancelled = false;
+          rec.continuous = letGoMode;
 
           rec.onstart = () => {
-            setListeningUI(true);
-            if (voiceLiveText) voiceLiveText.textContent = 'Đang nghe... hãy nói lệnh (vd: "Mở Cam 1 List 1")';
+            listening = true;
+            consecutiveErrors = 0;
+            micBlockedNeedsGesture = false;
+            syncVoiceVisualUI();
+            if (wakeArmed && voiceLiveText) {
+              voiceLiveText.textContent = letGoMode
+                ? 'Đang nghe... nói lệnh rồi nói "Let go" để gửi'
+                : 'Đang nghe... hãy nói lệnh (vd: "Mở Cam 1 List 1")';
+            }
           };
+
           rec.onresult = (ev) => {
             let full = '';
             for (let i = 0; i < ev.results.length; i++) {
               full += ev.results[i][0]?.transcript || '';
             }
-            latestTranscript = full.trim();
-            if (voiceLiveText && latestTranscript) {
-              voiceLiveText.textContent = `"${latestTranscript}"`;
-            }
-            inputEl.value = latestTranscript;
-            inputEl.style.height = 'auto';
-            inputEl.style.height = `${Math.min(120, inputEl.scrollHeight)}px`;
-          };
-          rec.onerror = (ev) => {
-            setListeningUI(false);
-            if (autoTriggered) {
-              // Browsers may block mic before first user gesture; arm on first click/key
-              if (ev.error === 'not-allowed' || ev.error === 'aborted') {
-                armFirstGestureAutoMic();
+            const rawTrim = full.trim();
+            if (!rawTrim) return;
+
+            let commandText = rawTrim;
+
+            // In Always-On Standby ("Hey AI ... Let go"), stay in standby until "Hey AI" is spoken!
+            if (standbyMode) {
+              const afterWake = extractAfterLastWakeWord(rawTrim);
+              if (afterWake === null) {
+                // Show brief muted live tail so user sees Mic is alive & what ASR hears
+                if (voiceLiveText && !wakeArmed) {
+                  const tail = rawTrim.split(/\s+/).slice(-4).join(' ');
+                  voiceLiveText.textContent = `Chờ "1 2 3"... (nghe: ${tail})`;
+                }
+                return;
               }
+              if (!wakeArmed) {
+                wakeArmed = true;
+                syncVoiceVisualUI();
+              }
+              commandText = afterWake;
+            } else if (letGoMode) {
+              // If user started manually OR said "Hey AI" anyway, strip leading wake word cleanly
+              const afterWake = extractAfterLastWakeWord(rawTrim);
+              if (afterWake !== null) commandText = afterWake;
+            }
+
+            if (letGoMode && !voiceSentByLetGo) {
+              const cleanedCmd = stripTrailingLetGo(commandText);
+              if (cleanedCmd) {
+                voiceSentByLetGo = true;
+                latestTranscript = cleanedCmd;
+                inputEl.value = cleanedCmd;
+                inputEl.style.height = 'auto';
+                inputEl.style.height = `${Math.min(120, inputEl.scrollHeight)}px`;
+                if (voiceLiveText) voiceLiveText.textContent = `🚀 Đang gửi: "${cleanedCmd}"`;
+                try { rec.stop(); } catch (_) {}
+                if (!aiState.streaming) {
+                  if (!aiState.open) openDrawer(false);
+                  sendPrompt(cleanedCmd);
+                }
+                return;
+              }
+            }
+
+            latestTranscript = commandText;
+            if (wakeArmed && voiceLiveText) {
+              voiceLiveText.textContent = commandText
+                ? (letGoMode ? `"${commandText}" — nói "Let go" để gửi` : `"${commandText}"`)
+                : 'Đã nghe "1 2 3"... mời bạn đọc lệnh rồi nói "Let go"';
+            }
+            if (wakeArmed) {
+              inputEl.value = commandText;
+              inputEl.style.height = 'auto';
+              inputEl.style.height = `${Math.min(120, inputEl.scrollHeight)}px`;
+            }
+          };
+
+          rec.onerror = (ev) => {
+            listening = false;
+            wakeArmed = false;
+            standbyMode = false;
+            syncVoiceVisualUI();
+            if (ev.error === 'not-allowed' || ev.error === 'service-not-allowed') {
+              micBlockedNeedsGesture = true;
+              if (autoTriggered) armFirstGestureAutoMic();
+              else showToast('Hãy cho phép quyền Micro trên trình duyệt để ra lệnh bằng giọng nói.');
               return;
             }
-            if (ev.error === 'not-allowed') {
-              showToast('Hãy cho phép quyền Micro trên trình duyệt để ra lệnh bằng giọng nói.');
-            } else if (ev.error !== 'no-speech' && ev.error !== 'aborted') {
+            if (ev.error === 'no-speech' || ev.error === 'aborted') {
+              return;
+            }
+            consecutiveErrors++;
+            if (!autoTriggered) {
               showToast(`Lỗi nhận diện giọng nói: ${ev.error}`);
             }
           };
+
           rec.onend = () => {
             const wasCancelled = voiceCancelled;
-            setListeningUI(false);
-            const spoken = latestTranscript.trim();
-            if (!wasCancelled && spoken && !aiState.streaming) {
-              if (!aiState.open) openDrawer(false);
-              sendPrompt(spoken);
+            const wasManualSend = voiceManualSend;
+            const alreadySent = voiceSentByLetGo;
+            const wasArmed = wakeArmed;
+            listening = false;
+            wakeArmed = false;
+            standbyMode = false;
+            syncVoiceVisualUI();
+
+            const strippedEnd = stripTrailingLetGo(latestTranscript);
+            const spoken = (strippedEnd !== null ? strippedEnd : latestTranscript).trim();
+            if (!alreadySent && !wasCancelled && wasArmed && spoken && !aiState.streaming) {
+              if (!letGoMode || wasManualSend) {
+                if (!aiState.open) openDrawer(false);
+                sendPrompt(spoken);
+              }
+            }
+
+            // Always-On Standby: automatically resume listening for next "Hey AI ... Let go"
+            if (!micBlockedNeedsGesture && isAutoVoiceEnabled() && isVoiceLetGoEnabled() && consecutiveErrors < 4) {
+              const delay = alreadySent ? 900 : Math.min(3000, 450 + consecutiveErrors * 500);
+              scheduleStandbyRestart(delay);
             }
           };
+
           rec.start();
         } catch (_) {
-          setListeningUI(false);
+          listening = false;
+          wakeArmed = false;
+          standbyMode = false;
+          syncVoiceVisualUI();
           if (autoTriggered) armFirstGestureAutoMic();
           else showToast('Không thể khởi động Micro — hãy thử lại.');
         }
       };
 
-      toggleVoiceCommand = () => startVoiceSession({ autoTriggered: false });
+      toggleVoiceCommand = () => startVoiceSession({ autoTriggered: false, standby: false });
 
       voiceBtn?.addEventListener('click', toggleVoiceCommand);
       quickVoiceBtn?.addEventListener('click', toggleVoiceCommand);
-      voiceDoneBtn?.addEventListener('click', () => stopVoice(false));
-      voiceCancelBtn?.addEventListener('click', () => stopVoice(true));
+      voiceDoneBtn?.addEventListener('click', () => stopVoice(false, true));
+      voiceCancelBtn?.addEventListener('click', () => stopVoice(true, false));
 
-      // Auto-open Mic on page load when enabled
+      autoVoiceToggleEl?.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-auto-voice]');
+        if (!btn) return;
+        const on = btn.dataset.autoVoice === '1';
+        try { localStorage.setItem(AUTO_VOICE_KEY, on ? '1' : '0'); } catch (_) {}
+        syncAutoVoiceUI();
+        if (on) {
+          showToast('🎙️ Đã bật chế độ luôn nghe rảnh tay ("1 2 3 ... Let go").');
+          if (!listening) startVoiceSession({ autoTriggered: false, standby: isVoiceLetGoEnabled() });
+        } else {
+          stopVoice(true, false);
+          showToast('Đã tắt chế độ luôn nghe rảnh tay.');
+        }
+      });
+
+      voiceLetGoToggleEl?.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-voice-letgo]');
+        if (!btn) return;
+        const on = btn.dataset.voiceLetgo === '1';
+        try { localStorage.setItem(VOICE_LETGO_KEY, on ? '1' : '0'); } catch (_) {}
+        syncVoiceLetGoUI();
+        if (listening) stopVoice(true, false);
+        showToast(on ? '🚀 Đã bật khẩu lệnh "1 2 3 ... Let go".' : 'Đã tắt "1 2 3 ... Let go" — tự gửi khi ngừng nói.');
+        if (on && isAutoVoiceEnabled()) scheduleStandbyRestart(400);
+      });
+
+      // Auto-mute standby mic while Listening audio plays; auto-resume when paused/ended
+      ['audio-player', 'bm-clip-audio'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.addEventListener('play', () => {
+          if (listening && standbyMode && !wakeArmed) {
+            stopVoice(true, false);
+          }
+        });
+        el.addEventListener('pause', () => scheduleStandbyRestart(550));
+        el.addEventListener('ended', () => scheduleStandbyRestart(550));
+      });
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'hidden') {
+          if (listening && standbyMode && !wakeArmed) stopVoice(true, false);
+        } else {
+          scheduleStandbyRestart(500);
+        }
+      });
+
+      // Auto-open Standby Mic on page load when enabled
       if (isAutoVoiceEnabled() && SpeechRec) {
         setTimeout(() => {
-          if (isAutoVoiceEnabled() && !listening) {
-            startVoiceSession({ autoTriggered: true });
+          if (isAutoVoiceEnabled() && !listening && !isAnyLessonAudioPlaying()) {
+            startVoiceSession({ autoTriggered: true, standby: isVoiceLetGoEnabled() });
           }
         }, 350);
       }

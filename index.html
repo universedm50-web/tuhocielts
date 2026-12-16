@@ -29,13 +29,13 @@
     })();
   </script>
   <!-- Bắt đầu tải dữ liệu & tài nguyên chính song song với ưu tiên cao nhất -->
-  <link rel="preload" href="./styles.css?v=90" as="style" />
-  <link rel="preload" href="./app.js?v=111" as="script" />
+  <link rel="preload" href="./styles.css?v=93" as="style" />
+  <link rel="preload" href="./app.js?v=117" as="script" />
   <script>window.__dbPromise = fetch('./data/db.json', { priority: 'high' });</script>
   <!-- Font tải không chặn việc vẽ trang -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" /></noscript>
-  <link rel="stylesheet" href="./styles.css?v=90" />
+  <link rel="stylesheet" href="./styles.css?v=93" />
 </head>
 <body>
   <!-- Fixed Top Header -->
@@ -140,10 +140,17 @@
                 </div>
               </div>
               <div class="settings-popover-row">
-                <span class="settings-popover-label">Tự bật Mic AI</span>
-                <div class="accent-toggle" id="auto-voice-toggle" title="Tự động bật Mic chờ ra lệnh AI khi vừa mở web">
+                <span class="settings-popover-label">Luôn nghe rảnh tay</span>
+                <div class="accent-toggle" id="auto-voice-toggle" title="Tự động giữ Mic ở chế độ chờ rảnh tay suốt buổi học">
                   <button type="button" class="accent-btn active" data-auto-voice="1">Bật</button>
                   <button type="button" class="accent-btn" data-auto-voice="0">Tắt</button>
+                </div>
+              </div>
+              <div class="settings-popover-row">
+                <span class="settings-popover-label">1 2 3 ... Let go</span>
+                <div class="accent-toggle" id="voice-letgo-toggle" title="Nói &quot;1 2 3&quot; để bắt đầu lệnh và nói &quot;Let go&quot; để tự động gửi">
+                  <button type="button" class="accent-btn active" data-voice-letgo="1">Bật</button>
+                  <button type="button" class="accent-btn" data-voice-letgo="0">Tắt</button>
                 </div>
               </div>
               <button type="button" id="sync-status-pill" class="sync-pill settings-popover-item hidden" title="Trạng thái đồng bộ dữ liệu lên server">
@@ -1503,7 +1510,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=111" defer></script>
+  <script src="./app.js?v=117" defer></script>
 </body>
 </html>
 
